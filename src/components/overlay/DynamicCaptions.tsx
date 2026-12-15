@@ -85,8 +85,8 @@ export const DynamicCaptions: React.FC<{
         }}
       >
         {page.tokens.map((t, i) => {
-          const key = normalize(t.text);
-          const c = emph.get(key);
+          // token pode ter mais de uma palavra ("Em 1906,"): destaca se qualquer uma estiver na lista
+          const c = t.text.split(/\s+/).map(normalize).map((w) => emph.get(w)).find(Boolean);
           const color = c ? colors[c] : colors.textPrimary;
           return (
             <span

@@ -54,7 +54,12 @@ export const ParticleBurst: React.FC<{
   return (
     <instancedMesh ref={ref} args={[undefined, undefined, count]} position={position}>
       <icosahedronGeometry args={[1, 1]} />
-      <meshToonMaterial color={new Color(p.color)} />
+      {kind === "sparkle" || kind === "impact" ? (
+        // brilho e faíscas não recebem luz: ficam vivos em qualquer atmosfera
+        <meshBasicMaterial color={new Color(p.color)} toneMapped={false} />
+      ) : (
+        <meshToonMaterial color={new Color(p.color)} />
+      )}
     </instancedMesh>
   );
 };

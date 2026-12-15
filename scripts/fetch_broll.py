@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import argparse
 import html
+import os
 import json
 import re
 import sys
@@ -39,7 +40,7 @@ BY_RE = re.compile(r"cc[- ]by", re.I)
 
 
 def ua(env: dict[str, str]) -> str:
-    contact = env.get("WIKIMEDIA_CONTACT", "").strip()
+    contact = (os.environ.get("WIKIMEDIA_CONTACT") or env.get("WIKIMEDIA_CONTACT", "")).strip()
     return f"CamadaExtraStudio/1.0 (broll fetcher{'; ' + contact if contact else ''})"
 
 
@@ -80,7 +81,18 @@ def search_wikimedia(query: str, count: int, allow_by: bool, env: dict[str, str]
         },
     )
     r.raise_for_status()
-    pages = sorted(((r.json().get("query") or {}).get("pages") or {}).values(), key=lambda p: p.get("index", 999))
+    data = r.json()
+    for attempt in range(4):
+        # A API pode responder 200 com {"error": ...} (ex.: cirrussearch-too-busy-error)
+        if "error" not in data:
+            break
+        wait = 15 * (attempt + 1)
+        print(f"  … Wikimedia: {data['error'].get('code')}; tentando de novo em {wait}s", flush=True)
+        time.sleep(wait)
+        data = get(r.url, env).json()
+    if "error" in data:
+        raise ValueError(f"Wikimedia: {data['error'].get('info')}")
+    pages = sorted(((data.get("query") or {}).get("pages") or {}).values(), key=lambda p: p.get("index", 999))
     out = []
     for p in pages:
         ii = (p.get("imageinfo") or [{}])[0]

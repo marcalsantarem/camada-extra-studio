@@ -61,7 +61,7 @@ for (const s of sb.scenes) {
   if (s.sceneType === "three_3d") continue;
   const d = s.endMs - s.startMs;
   if (d < 1500 || d > 3500) warnings.push(`B-roll ${s.id} dura ${fmt(d)} (alvo 1,5–3,5s por foto)`);
-  if (/teste|desconhecido/i.test(s.credit.license + s.credit.author)) warnings.push(`crédito incompleto em ${s.id}`);
+  if (/teste|desconhecido|pendente/i.test(s.credit.license + s.credit.author)) warnings.push(`crédito incompleto em ${s.id}`);
 }
 
 // 5) SFX
@@ -83,7 +83,7 @@ if (existsSync(pub(sb.audio.captions))) {
   const last = caps[caps.length - 1];
   if (last && last.endMs > sb.durationMs) errors.push(`narração termina em ${fmt(last.endMs)}, depois do fim do vídeo (${fmt(sb.durationMs)})`);
   const norm = (w: string) => w.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9-]/g, "");
-  const words = new Set(caps.flatMap((c) => c.text.split(/\s+/).map(norm)));
+  const words = new Set(caps.flatMap((c) => c.text.trim().split(/\s+/).map(norm)));
   for (const e of sb.emphasis) if (!words.has(norm(e.word))) warnings.push(`palavra de destaque "${e.word}" não aparece na narração`);
   for (const c of sb.sfx) {
     if (c.word && !caps.some((k) => Math.abs(k.startMs - c.atMs) < 250 && norm(k.text).includes(norm(c.word!)))) {
