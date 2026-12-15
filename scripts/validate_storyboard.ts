@@ -1,0 +1,99 @@
+/**
+ * Valida um storyboard.json do Camada Extra: schema Zod + regras editoriais do guia de estilo.
+ *   npx tsx scripts/validate_storyboard.ts episodes/<slug>/storyboard.json [--pilot]
+ * --pilot: não exige a duração de 65–75s (pilotos curtos).
+ * Sai com código 1 se houver ERROS; AVISOS não bloqueiam.
+ */
+import { existsSync, readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { Storyboard, type StoryboardSpec } from "../src/schema/storyboard.types";
+
+const ROOT = resolve(import.meta.dirname, "..");
+const file = process.argv[2];
+const pilot = process.argv.includes("--pilot");
+if (!file) {
+  console.error("uso: npx tsx scripts/validate_storyboard.ts episodes/<slug>/storyboard.json [--pilot]");
+  process.exit(2);
+}
+
+const errors: string[] = [];
+const warnings: string[] = [];
+const raw = JSON.parse(readFileSync(resolve(ROOT, file), "utf8"));
+const parsed = Storyboard.safeParse(raw);
+if (!parsed.success) {
+  for (const i of parsed.error.issues) console.error(`✗ schema ${i.path.join(".")}: ${i.message}`);
+  process.exit(1);
+}
+const sb: StoryboardSpec = parsed.data;
+const pub = (p: string) => resolve(ROOT, p);
+const fmt = (ms: number) => `${(ms / 1000).toFixed(2)}s`;
+
+// 1) Arquivos
+for (const p of [sb.audio.narration, sb.audio.captions]) if (!existsSync(pub(p))) errors.push(`arquivo não existe: ${p}`);
+for (const s of sb.scenes) if (s.sceneType !== "three_3d" && !existsSync(pub(s.image))) errors.push(`imagem não existe: ${s.image} (cena ${s.id})`);
+
+// 2) Duração
+if (!pilot && (sb.durationMs < 65000 || sb.durationMs > 75000)) errors.push(`duração ${fmt(sb.durationMs)} fora de 65–75s`);
+
+// 3) Ritmo: mudanças de composição (cortes + keyframes de câmera)
+const changes: number[] = [];
+for (const s of sb.scenes) {
+  changes.push(s.startMs);
+  if (s.sceneType === "three_3d") {
+    // cada keyframe de câmera depois do primeiro = novo enquadramento
+    for (const k of s.camera.slice(1)) changes.push(k.atMs);
+  } else {
+    // no B-roll, cada destaque muda o foco do olhar
+    for (const h of s.highlights) changes.push(h.atMs);
+  }
+}
+changes.push(sb.durationMs);
+const uniq = [...new Set(changes)].sort((a, b) => a - b);
+const gaps = uniq.slice(1).map((t, i) => [uniq[i], t - uniq[i]] as const);
+for (const [at, g] of gaps) if (g > 4000) warnings.push(`composição parada por ${fmt(g)} a partir de ${fmt(at)} (guia: nova composição a cada 1,5–3,5s)`);
+const median = [...gaps.map((g) => g[1])].sort((a, b) => a - b)[Math.floor(gaps.length / 2)] ?? 0;
+
+// 4) B-roll: proporção e créditos
+const brollMs = sb.scenes.filter((s) => s.sceneType !== "three_3d").reduce((a, s) => a + (s.endMs - s.startMs), 0);
+const brollPct = (brollMs / sb.durationMs) * 100;
+if (!pilot && (brollPct < 30 || brollPct > 40)) warnings.push(`B-roll ocupa ${brollPct.toFixed(0)}% (alvo 30–40%)`);
+for (const s of sb.scenes) {
+  if (s.sceneType === "three_3d") continue;
+  const d = s.endMs - s.startMs;
+  if (d < 1500 || d > 3500) warnings.push(`B-roll ${s.id} dura ${fmt(d)} (alvo 1,5–3,5s por foto)`);
+  if (/teste|desconhecido/i.test(s.credit.license + s.credit.author)) warnings.push(`crédito incompleto em ${s.id}`);
+}
+
+// 5) SFX
+const sfxManifest = JSON.parse(readFileSync(pub("assets/sfx/manifest.json"), "utf8")).items as Record<string, { status: string }>;
+const STRONG = new Set(["crash_car", "cannon_boom", "sub_bass_drop", "vine_boom_soft", "wood_splinter", "metal_clang", "record_scratch"]);
+for (const c of sb.sfx) {
+  if (!sfxManifest[c.id]) errors.push(`SFX desconhecido: ${c.id} @ ${fmt(c.atMs)}`);
+  else if (sfxManifest[c.id].status !== "real") warnings.push(`SFX ${c.id} é placeholder`);
+  if (c.atMs > sb.durationMs) errors.push(`SFX ${c.id} depois do fim (${fmt(c.atMs)})`);
+}
+const strong = sb.sfx.filter((c) => STRONG.has(c.id)).sort((a, b) => a.atMs - b.atMs);
+strong.forEach((c, i) => {
+  if (i && c.atMs - strong[i - 1].atMs < 500) warnings.push(`dois SFX fortes em <0,5s: ${strong[i - 1].id} e ${c.id} @ ${fmt(c.atMs)}`);
+});
+
+// 6) Legendas vs storyboard
+if (existsSync(pub(sb.audio.captions))) {
+  const caps = JSON.parse(readFileSync(pub(sb.audio.captions), "utf8")) as { text: string; startMs: number; endMs: number }[];
+  const last = caps[caps.length - 1];
+  if (last && last.endMs > sb.durationMs) errors.push(`narração termina em ${fmt(last.endMs)}, depois do fim do vídeo (${fmt(sb.durationMs)})`);
+  const norm = (w: string) => w.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9-]/g, "");
+  const words = new Set(caps.flatMap((c) => c.text.split(/\s+/).map(norm)));
+  for (const e of sb.emphasis) if (!words.has(norm(e.word))) warnings.push(`palavra de destaque "${e.word}" não aparece na narração`);
+  for (const c of sb.sfx) {
+    if (c.word && !caps.some((k) => Math.abs(k.startMs - c.atMs) < 250 && norm(k.text).includes(norm(c.word!)))) {
+      warnings.push(`SFX ${c.id} @ ${fmt(c.atMs)} não está a <250ms da palavra "${c.word}"`);
+    }
+  }
+}
+
+console.log(`Storyboard ${sb.slug}: ${sb.scenes.length} cenas, ${fmt(sb.durationMs)}, B-roll ${brollPct.toFixed(0)}%, ${sb.sfx.length} SFX, mediana entre composições ${fmt(median)}`);
+for (const w of warnings) console.log(`⚠ ${w}`);
+for (const e of errors) console.log(`✗ ${e}`);
+console.log(errors.length ? `\n✗ ${errors.length} erro(s)` : `\n✔ válido (${warnings.length} aviso(s))`);
+process.exit(errors.length ? 1 : 0);

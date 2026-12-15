@@ -1,0 +1,37 @@
+{
+  "name": "camada-extra-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pipeline de Shorts do Camada Extra: Remotion + React Three Fiber + B-roll histórico",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts CamadaExtraShort --gl=angle",
+    "still": "remotion still src/index.ts CamadaExtraShort --gl=angle",
+    "schema": "tsx scripts/generate_schema.ts",
+    "validate": "tsx scripts/validate_storyboard.ts",
+    "qa:sheet": "tsx scripts/qa_contact_sheet.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/bundler": "4.0.550",
+    "@remotion/captions": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/google-fonts": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "@remotion/three": "4.0.550",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550",
+    "three": "0.186.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "19.3.4",
+    "@types/three": "0.186.0",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3"
+  }
+}

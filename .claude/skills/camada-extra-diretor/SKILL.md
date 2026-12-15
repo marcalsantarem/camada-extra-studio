@@ -1,0 +1,77 @@
+---
+name: camada-extra-diretor
+description: Diretor de cena do Camada Extra. Transforma roteiro.md + audio/captions.json em episodes/<slug>/storyboard.json validado por Zod, alternando cenas 3D/2D (three_3d) e B-roll histórico (archival_broll / hybrid_pip), com nova composição a cada 1,5–3,5s, câmera no estilo Ricks Clips e SFX sincronizados às palavras. Use depois do roteiro e da narração prontos, ou para refazer/ajustar um storyboard.
+---
+
+# Diretor Camada Extra
+
+Combina três fontes:
+- **`shot-director`** (`.claude/skills/shot-director/`): linguagem de câmera, escolha de plano por emoção, checklist de falhas.
+- **`threejs-*`** (`.claude/skills/threejs-react-three-fiber/`, `threejs-lighting/`…): para qualquer componente 3D novo (Three r186, R3F 9, sem APIs obsoletas).
+- **Tokens do canal** (`src/theme/tokens.ts`, `src/theme/safeZones.ts`) e o guia `docs/style-guide-camada-extra.md`.
+
+## Fluxo
+
+1. **Pré-requisitos** em `episodes/<slug>/`: `roteiro.md`, `narration.txt`.
+2. **Narração**: `python3 scripts/audio_pipeline.py <slug>` gera `audio/narration.mp3` (-14 LUFS) e `audio/captions.json` (palavra por palavra). Leia `audio/audio_meta.json`: a duração da fala define `durationMs` (fala + 400–800ms de respiro final).
+3. **B-roll**: `python3 scripts/fetch_broll.py <slug> --from-file`. Abra as imagens (Read) e escolha as melhores. Use os créditos de `broll/manifest.json` **sem alterar**.
+4. **Storyboard**: escreva `episodes/<slug>/storyboard.json` seguindo `src/schema/storyboard.types.ts` (tempos em **ms absolutos** do vídeo, inclusive dentro das cenas).
+5. **Validação**: `npx tsx scripts/validate_storyboard.ts episodes/<slug>/storyboard.json` (use `--pilot` para pilotos curtos). Zero erros; trate os avisos.
+6. **Prévia**: `npx tsx scripts/qa_contact_sheet.ts <slug>` e olhe a folha. Depois passe para `camada-extra-qa`.
+
+## Mapeando o áudio em cenas
+
+- Monte a lista de palavras de `captions.json` com `startMs`. Cada bloco do roteiro começa na **primeira palavra** dele.
+- **Corte sempre no início de uma palavra** (ou no meio de uma pausa), nunca no meio da palavra.
+- Cenas consecutivas: `endMs` de uma = `startMs` da próxima; a primeira começa em 0 e a última termina em `durationMs`.
+- **Ritmo**: nova composição a cada **1,5–3,5s** (mediana-alvo ~1,7s). Dentro de uma cena 3D, cada keyframe de câmera conta como nova composição. Nada parado por mais de 4s.
+
+## Câmera (cenas `three_3d`)
+
+Unidades: 1 unidade ≈ 1 m; o personagem tem ~2 de altura, pés em y=0. Formato vertical 9:16 (`fov` é vertical, então o campo horizontal é estreito). Para enquadrar personagem + placa, afaste-se mais do que no 16:9.
+
+| Intenção (shot-director) | Receita |
+|---|---|
+| Plano de estabelecimento | câmera alta (y 6–10) e longe (z 14–20), `fov` 50 |
+| Plano médio de fala | y 1.4–1.7, distância 5–7, `lookAt` no peito (y 1.3) |
+| Close de reação (a cada 10–15s) | distância 2.2–3, `lookAt` na cabeça (y 1.65), `fov` 35 |
+| Objeto grande / poder | câmera baixa (y 0.4–0.8) olhando para cima |
+| Push-in durante a fala | 2 keyframes, `ease: "inOut"`, aproximação de 15–30% |
+| **Troca de enquadramento sem corte** | segure o keyframe e adicione outro 250–400ms depois com `ease: "whip"` (pull-back / chicote) + SFX `whoosh_fast` |
+| POV / ciência | câmera na altura dos olhos do personagem, olhando o fenômeno |
+
+Atmosfera: use `sky` com 2 keys para marcar a virada (`day` → `sunset` ou `night`/`storm`). A mistura leva 1,2s.
+
+Transições entre cenas (`transitionIn`): `cut` só em impacto, `whip` entre cenas 3D, `layer_wipe` (diagonais do logo) sempre que entrar ou sair de B-roll.
+
+## Personagens, props e gags
+
+- `characters[]`: `expressions` e `actions` por keyframe (ms absolutos). Troque a expressão **na palavra** que a motiva. `facing` aponta o gesto (`point` aponta para onde ele olha).
+- `props[]`:
+  - `sign`: placa-gag com `text`, `backText` + `flipAtMs` (virada = gag), `popInAtMs`.
+  - `face_prop`: objeto com rosto (`box`, `barrel`, `balloon`, `airplane`, `rock`) e `moveTo` para voar ou andar.
+  - `block`: geometria simples para montar cenário.
+- `particles[]`: `impact`, `smoke`, `dust` ou `sparkle` no instante do impacto (junto com o SFX forte; a câmera treme sozinha em `crash_car`, `cannon_boom` etc.).
+
+## B-roll (`archival_broll` / `hybrid_pip`)
+
+- 1,5–3,5s por foto; `kenBurns` sempre em movimento (zoom 1.0 → 1.3–1.8 num detalhe).
+- `highlights[]` em coordenadas normalizadas da imagem `[x, y, w, h]`. O `atMs` é a palavra que cita o detalhe. Use `box` (vermelho) para "olha isto", `marker` (âmbar) para texto de documento e `spotlight` para isolar.
+- `label`: `[ CIDADE · ANO ]`. `credit`: copie do manifest.
+- `hybrid_pip`: personagem no canto, `point` + `chocado`/`desconfiado`.
+
+## SFX (`sfx[]`)
+
+Mapa no guia (seção 5). Regras: SFX no **movimento** (whoosh em todo whip/wipe), `pop_in` em placa/rótulo, `camera_click` em foto entrando, impacto com o SFX forte correspondente. Preencha `word` quando o SFX for motivado por uma palavra (o validador confere a sincronia de <250ms). Média de 1 SFX a cada 2–3s; nunca 2 fortes em <0,5s. `volume` 0.5–0.9 (whoosh 0.5–0.6, impactos 0.8–0.9).
+
+## Legendas e destaques
+
+`emphasis[]`: 6–12 palavras de impacto (nomes, números, a palavra da virada) em `primary` (#EF4444) ou `accent` (#F59E0B). As legendas já respeitam as safe zones (topo 180px, direita 160px, rodapé 340px).
+
+## Antes de entregar
+
+- [ ] `validate_storyboard.ts` sem erros
+- [ ] Mediana entre composições ≤ 2,5s e nenhum trecho parado > 4s
+- [ ] 30–40% B-roll (exceto piloto) com créditos completos
+- [ ] Cada troca de cena tem SFX; cada impacto tem partícula + SFX forte
+- [ ] Folha de contato revisada (personagem no chão com sombra, placa legível, nada importante fora da safe zone)

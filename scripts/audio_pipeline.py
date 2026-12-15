@@ -1,0 +1,382 @@
+#!/usr/bin/env python3
+"""Pipeline de narração do Camada Extra — custo zero por padrão, pronta para escalar.
+
+Entrada : episodes/<slug>/narration.txt  (só o texto falado, pt-BR)
+Saída   : episodes/<slug>/audio/narration.mp3   (-14 LUFS, 44.1 kHz)
+          episodes/<slug>/audio/captions.json   (formato @remotion/captions, palavra por palavra)
+
+Provedor escolhido por TTS_PROVIDER no .env (ou --provider):
+  edge_tts    (padrão, R$ 0, sem chave)     → Microsoft Edge TTS + eventos WordBoundary
+  local_file  (R$ 0)                        → usa audio/narration_manual.(mp3|wav|m4a) + WhisperX local
+  kokoro      (R$ 0, offline, Apache-2.0)   → Kokoro-82M (lang_code='p') + WhisperX local
+  elevenlabs  (pago, futuro)                → /v1/text-to-speech/{voice}/with-timestamps
+  openai      (pago, futuro)                → gpt-4o-mini-tts com instructions + whisper-1 (timestamps por palavra)
+
+Variáveis (.env): TTS_PROVIDER, EDGE_TTS_VOICE, EDGE_TTS_RATE, EDGE_TTS_PITCH, KOKORO_VOICE,
+  WHISPER_MODEL, ELEVENLABS_API_KEY, ELEVENLABS_VOICE_ID, ELEVENLABS_MODEL,
+  OPENAI_API_KEY, OPENAI_TTS_VOICE, OPENAI_TTS_INSTRUCTIONS
+
+Uso:
+  python3 scripts/audio_pipeline.py <slug> [--provider edge_tts] [--lead-in-ms 250]
+"""
+from __future__ import annotations
+
+import argparse
+import asyncio
+import base64
+import difflib
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import unicodedata
+from dataclasses import dataclass
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+TARGET_LUFS = -14.0
+
+
+# ----------------------------------------------------------------------------
+# Utilidades
+# ----------------------------------------------------------------------------
+def load_env() -> dict[str, str]:
+    """Lê .env (UTF-8, UTF-8 BOM ou UTF-16) sem sobrescrever o ambiente real."""
+    env: dict[str, str] = {}
+    path = ROOT / ".env"
+    if path.exists():
+        raw = path.read_bytes()
+        text = raw.decode("utf-16") if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else raw.decode("utf-8-sig")
+        for line in text.splitlines():
+            line = line.strip()
+            if line and not line.startswith("#") and "=" in line:
+                k, v = line.split("=", 1)
+                env[k.strip()] = v.strip().strip('"').strip("'")
+    env.update({k: v for k, v in os.environ.items() if k in env or k.startswith(("TTS_", "EDGE_", "KOKORO_", "WHISPER_", "ELEVENLABS_", "OPENAI_"))})
+    return env
+
+
+def log(msg: str) -> None:
+    print(msg, flush=True)
+
+
+def run(cmd: list[str], **kw) -> subprocess.CompletedProcess:
+    return subprocess.run(cmd, check=True, stdin=subprocess.DEVNULL, **kw)
+
+
+@dataclass
+class Word:
+    text: str
+    start_ms: int
+    end_ms: int
+    confidence: float | None = None
+
+
+def norm(w: str) -> str:
+    w = unicodedata.normalize("NFD", w.lower())
+    return re.sub(r"[^a-z0-9]", "", "".join(c for c in w if unicodedata.category(c) != "Mn"))
+
+
+def to_remotion_captions(words: list[Word]) -> list[dict]:
+    """Formato Caption do @remotion/captions. Espaço à esquerda separa palavras
+    (createTikTokStyleCaptions é sensível a espaços)."""
+    out = []
+    for i, w in enumerate(words):
+        out.append({
+            "text": (" " if i else "") + w.text.strip(),
+            "startMs": int(w.start_ms),
+            "endMs": int(max(w.end_ms, w.start_ms + 60)),
+            "timestampMs": int((w.start_ms + w.end_ms) / 2),
+            "confidence": w.confidence,
+        })
+    return out
+
+
+def realign_to_script(words: list[Word], script: str) -> list[Word]:
+    """Troca o texto reconhecido pelo texto do roteiro (grafia, acentos, pontuação),
+    mantendo os tempos. Útil para WhisperX/faster-whisper."""
+    script_tokens = script.split()
+    a = [norm(w.text) for w in words]
+    b = [norm(t) for t in script_tokens]
+    sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
+    out = list(words)
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == "equal" or (tag == "replace" and (i2 - i1) == (j2 - j1)):
+            for k in range(i2 - i1):
+                out[i1 + k] = Word(script_tokens[j1 + k], words[i1 + k].start_ms, words[i1 + k].end_ms, words[i1 + k].confidence)
+    return out
+
+
+def loudnorm(src: Path, dst: Path, lead_in_ms: int = 0) -> None:
+    """Normalização em 2 passadas para -14 LUFS (TP -1.5 dB), saída mp3 44.1 kHz."""
+    pre = f"adelay={lead_in_ms}:all=1," if lead_in_ms else ""
+    probe = subprocess.run(
+        ["ffmpeg", "-nostdin", "-hide_banner", "-i", str(src), "-af", f"{pre}loudnorm=I={TARGET_LUFS}:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
+        capture_output=True, text=True, check=True,
+    ).stderr
+    m = json.loads(probe[probe.rfind("{"): probe.rfind("}") + 1])
+    af = (
+        f"{pre}loudnorm=I={TARGET_LUFS}:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}"
+        f":measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true"
+    )
+    run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-i", str(src), "-af", af, "-ar", "44100", "-ac", "2", "-b:a", "192k", str(dst)])
+
+
+def measure_lufs(path: Path) -> float:
+    err = subprocess.run(["ffmpeg", "-nostdin", "-i", str(path), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", err)[-1])
+
+
+def duration_ms(path: Path) -> int:
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)], capture_output=True, text=True)
+    return int(float(out.stdout.strip()) * 1000)
+
+
+# ----------------------------------------------------------------------------
+# Alinhamento local (WhisperX → faster-whisper)
+# ----------------------------------------------------------------------------
+def align_local(audio: Path, env: dict[str, str], script: str | None) -> list[Word]:
+    model_name = env.get("WHISPER_MODEL", "small")
+    try:
+        import whisperx  # type: ignore
+
+        device = "cuda" if shutil.which("nvidia-smi") else "cpu"
+        log(f"  · WhisperX ({model_name}, {device}) transcrevendo em pt-BR…")
+        model = whisperx.load_model(model_name, device, compute_type="int8" if device == "cpu" else "float16", language="pt")
+        wav = whisperx.load_audio(str(audio))
+        result = model.transcribe(wav, language="pt")
+        align_model, meta = whisperx.load_align_model(language_code="pt", device=device)
+        aligned = whisperx.align(result["segments"], align_model, meta, wav, device)
+        words = [
+            Word(w["word"], int(w["start"] * 1000), int(w["end"] * 1000), w.get("score"))
+            for w in aligned["word_segments"] if "start" in w
+        ]
+    except ImportError:
+        try:
+            from faster_whisper import WhisperModel  # type: ignore
+        except ImportError:
+            sys.exit(
+                "Nenhum alinhador local instalado. Instale um deles (gratuitos):\n"
+                "  pip install whisperx        # recomendado\n"
+                "  pip install faster-whisper  # alternativa leve\n"
+                "Os modelos são baixados do Hugging Face no primeiro uso."
+            )
+        log(f"  · faster-whisper ({model_name}) transcrevendo em pt-BR…")
+        model = WhisperModel(model_name, device="auto", compute_type="int8")
+        segments, _ = model.transcribe(str(audio), language="pt", word_timestamps=True, vad_filter=True)
+        words = [Word(w.word, int(w.start * 1000), int(w.end * 1000), w.probability) for s in segments for w in (s.words or [])]
+    if script:
+        words = realign_to_script(words, script)
+    return words
+
+
+# ----------------------------------------------------------------------------
+# Provedores
+# ----------------------------------------------------------------------------
+def tts_edge(text: str, raw: Path, env: dict[str, str]) -> list[Word]:
+    import edge_tts  # pip install edge-tts
+    import edge_tts.communicate as ec
+    import ssl
+
+    # Redes com proxy TLS (ex.: ambientes corporativos/nuvem): usar o CA do sistema.
+    if os.environ.get("SSL_CERT_FILE"):
+        ec.SSL_CTX = ssl.create_default_context(cafile=os.environ["SSL_CERT_FILE"])
+
+    voice = env.get("EDGE_TTS_VOICE", "pt-BR-AntonioNeural")
+    rate = env.get("EDGE_TTS_RATE", "+10%")
+    pitch = env.get("EDGE_TTS_PITCH", "+0Hz")
+    log(f"  · edge-tts voz={voice} rate={rate} pitch={pitch}")
+
+    async def go() -> list[Word]:
+        words: list[Word] = []
+        com = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, boundary="WordBoundary")
+        with raw.open("wb") as f:
+            async for ch in com.stream():
+                if ch["type"] == "audio":
+                    f.write(ch["data"])
+                elif ch["type"] == "WordBoundary":
+                    start = ch["offset"] / 10_000  # unidades de 100 ns → ms
+                    words.append(Word(ch["text"], int(start), int(start + ch["duration"] / 10_000)))
+        return words
+
+    words = asyncio.run(go())
+    # O WordBoundary pode juntar "Em 1906" num token só: mantém, a legenda mostra junto.
+    # Reaplica a pontuação do roteiro (o evento vem sem vírgulas/pontos).
+    return attach_punctuation(words, text)
+
+
+def attach_punctuation(words: list[Word], script: str) -> list[Word]:
+    """Copia pontuação do roteiro para os tokens (vírgula, ponto, ?, !)."""
+    tokens = script.split()
+    out, j = [], 0
+    for w in words:
+        n = len(w.text.split())
+        chunk = tokens[j: j + n]
+        if [norm(t) for t in chunk] == [norm(t) for t in w.text.split()]:
+            out.append(Word(" ".join(chunk), w.start_ms, w.end_ms, w.confidence))
+            j += n
+        else:
+            out.append(w)
+            # ressincroniza procurando a próxima ocorrência
+            for k in range(j, min(len(tokens), j + 8)):
+                if norm(tokens[k]) == norm(w.text.split()[-1]):
+                    j = k + 1
+                    break
+    return out
+
+
+def tts_local_file(text: str, raw: Path, env: dict[str, str], audio_dir: Path) -> list[Word]:
+    for ext in ("mp3", "wav", "m4a", "flac"):
+        manual = audio_dir / f"narration_manual.{ext}"
+        if manual.exists():
+            log(f"  · usando gravação manual {manual.relative_to(ROOT)}")
+            run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-i", str(manual), "-ar", "44100", str(raw)])
+            return align_local(raw, env, text)
+    sys.exit(f"TTS_PROVIDER=local_file, mas não achei {audio_dir.relative_to(ROOT)}/narration_manual.(mp3|wav|m4a|flac)")
+
+
+def tts_kokoro(text: str, raw: Path, env: dict[str, str]) -> list[Word]:
+    try:
+        import numpy as np
+        import soundfile as sf  # type: ignore
+        from kokoro import KPipeline  # type: ignore  # pip install kokoro soundfile
+    except ImportError:
+        sys.exit("Kokoro não instalado: pip install kokoro soundfile  (modelo Kokoro-82M, Apache-2.0, baixado do Hugging Face)")
+    voice = env.get("KOKORO_VOICE", "pm_alex")
+    log(f"  · Kokoro-82M lang_code='p' voz={voice}")
+    pipe = KPipeline(lang_code="p")
+    chunks = [audio for _, _, audio in pipe(text, voice=voice, speed=float(env.get("KOKORO_SPEED", "1.1")))]
+    wav = raw.with_suffix(".wav")
+    sf.write(wav, np.concatenate(chunks), 24000)
+    run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-i", str(wav), "-ar", "44100", str(raw)])
+    return align_local(raw, env, text)
+
+
+def tts_elevenlabs(text: str, raw: Path, env: dict[str, str]) -> list[Word]:
+    import requests
+
+    key = env.get("ELEVENLABS_API_KEY") or sys.exit("Defina ELEVENLABS_API_KEY no .env")
+    voice = env.get("ELEVENLABS_VOICE_ID") or sys.exit("Defina ELEVENLABS_VOICE_ID no .env")
+    r = requests.post(
+        f"https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps",
+        headers={"xi-api-key": key, "Content-Type": "application/json"},
+        json={"text": text, "model_id": env.get("ELEVENLABS_MODEL", "eleven_multilingual_v2"), "output_format": "mp3_44100_128"},
+        timeout=180,
+    )
+    r.raise_for_status()
+    data = r.json()
+    raw.write_bytes(base64.b64decode(data["audio_base64"]))
+    al = data["alignment"]
+    words: list[Word] = []
+    cur, start, end = "", None, 0.0
+    for ch, t0, t1 in zip(al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]):
+        if ch.isspace():
+            if cur:
+                words.append(Word(cur, int(start * 1000), int(end * 1000)))
+            cur, start = "", None
+        else:
+            cur += ch
+            start = t0 if start is None else start
+            end = t1
+    if cur:
+        words.append(Word(cur, int(start * 1000), int(end * 1000)))
+    return words
+
+
+def tts_openai(text: str, raw: Path, env: dict[str, str]) -> list[Word]:
+    import requests
+
+    key = env.get("OPENAI_API_KEY") or sys.exit("Defina OPENAI_API_KEY no .env")
+    h = {"Authorization": f"Bearer {key}"}
+    instructions = env.get(
+        "OPENAI_TTS_INSTRUCTIONS",
+        "Narrador brasileiro eletrizante e espirituoso, ritmo rápido de Shorts, como um amigo contando uma história real inacreditável no café. Pausas curtas antes das viradas.",
+    )
+    r = requests.post(
+        "https://api.openai.com/v1/audio/speech",
+        headers=h,
+        json={"model": "gpt-4o-mini-tts", "voice": env.get("OPENAI_TTS_VOICE", "ash"), "input": text, "instructions": instructions, "response_format": "mp3"},
+        timeout=180,
+    )
+    r.raise_for_status()
+    raw.write_bytes(r.content)
+    # Alinhamento: whisper-1 devolve timestamps por palavra
+    with raw.open("rb") as f:
+        t = requests.post(
+            "https://api.openai.com/v1/audio/transcriptions",
+            headers=h,
+            files={"file": ("narration.mp3", f, "audio/mpeg")},
+            data={"model": "whisper-1", "language": "pt", "response_format": "verbose_json", "timestamp_granularities[]": "word"},
+            timeout=180,
+        )
+    t.raise_for_status()
+    words = [Word(w["word"], int(w["start"] * 1000), int(w["end"] * 1000)) for w in t.json().get("words", [])]
+    return realign_to_script(words, text)
+
+
+PROVIDERS = {"edge_tts", "local_file", "kokoro", "elevenlabs", "openai"}
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("slug")
+    ap.add_argument("--provider", choices=sorted(PROVIDERS))
+    ap.add_argument("--lead-in-ms", type=int, default=0, help="silêncio no início (desloca as legendas)")
+    args = ap.parse_args()
+
+    env = load_env()
+    provider = args.provider or env.get("TTS_PROVIDER", "edge_tts")
+    if provider not in PROVIDERS:
+        sys.exit(f"TTS_PROVIDER inválido: {provider}. Opções: {', '.join(sorted(PROVIDERS))}")
+
+    ep = ROOT / "episodes" / args.slug
+    text_path = ep / "narration.txt"
+    if not text_path.exists():
+        sys.exit(f"Não achei {text_path.relative_to(ROOT)} (só o texto falado, sem marcações).")
+    text = " ".join(text_path.read_text(encoding="utf-8").split())
+    audio_dir = ep / "audio"
+    audio_dir.mkdir(parents=True, exist_ok=True)
+
+    log(f"Narração '{args.slug}' via {provider} ({len(text.split())} palavras)")
+    with tempfile.TemporaryDirectory() as td:
+        raw = Path(td) / "raw.mp3"
+        if provider == "edge_tts":
+            words = tts_edge(text, raw, env)
+        elif provider == "local_file":
+            words = tts_local_file(text, raw, env, audio_dir)
+        elif provider == "kokoro":
+            words = tts_kokoro(text, raw, env)
+        elif provider == "elevenlabs":
+            words = tts_elevenlabs(text, raw, env)
+        else:
+            words = tts_openai(text, raw, env)
+
+        out_mp3 = audio_dir / "narration.mp3"
+        loudnorm(raw, out_mp3, args.lead_in_ms)
+        # Ajuste fino: o loudnorm erra ~1 LU em trechos curtos; corrige o ganho com limitador.
+        diff = TARGET_LUFS - measure_lufs(out_mp3)
+        if abs(diff) > 0.3:
+            fixed = Path(td) / "fixed.mp3"
+            run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-i", str(out_mp3), "-af", f"volume={diff:.2f}dB,alimiter=limit=0.84:level=false",
+                 "-ar", "44100", "-ac", "2", "-b:a", "192k", str(fixed)])
+            shutil.move(fixed, out_mp3)
+
+    if args.lead_in_ms:
+        words = [Word(w.text, w.start_ms + args.lead_in_ms, w.end_ms + args.lead_in_ms, w.confidence) for w in words]
+    caps = to_remotion_captions(words)
+    (audio_dir / "captions.json").write_text(json.dumps(caps, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+    dur = duration_ms(out_mp3)
+    lufs = measure_lufs(out_mp3)
+    meta = {"provider": provider, "durationMs": dur, "lufs": lufs, "words": len(caps), "wordsPerSecond": round(len(caps) / (dur / 1000), 2)}
+    (audio_dir / "audio_meta.json").write_text(json.dumps(meta, indent=1) + "\n")
+    log(f"✔ {out_mp3.relative_to(ROOT)}  {dur / 1000:.2f}s  {lufs} LUFS  {len(caps)} palavras ({meta['wordsPerSecond']}/s)")
+    log(f"✔ {(audio_dir / 'captions.json').relative_to(ROOT)}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

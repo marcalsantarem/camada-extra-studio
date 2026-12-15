@@ -1,0 +1,88 @@
+/**
+ * Folha de contato para o Agente Crítico (skill camada-extra-qa).
+ * Renderiza stills do episódio (via Remotion, mesmo motor do `npx remotion still`)
+ * e monta uma grade com timestamp + nome da cena, com ou sem overlay de safe zones.
+ *
+ *   npx tsx scripts/qa_contact_sheet.ts <slug> [--every 1000] [--at 1200,3400] [--safe] [--cols 6]
+ *
+ * Saída: out/qa/<slug>/frames/*.jpg e out/qa/<slug>/contact_sheet[_safe].jpg + index.json
+ */
+import { bundle } from "@remotion/bundler";
+import { renderStill, selectComposition } from "@remotion/renderer";
+import { execFileSync } from "node:child_process";
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { Storyboard } from "../src/schema/storyboard.types";
+
+const ROOT = resolve(import.meta.dirname, "..");
+const args = process.argv.slice(2);
+const slug = args[0];
+if (!slug) {
+  console.error("uso: npx tsx scripts/qa_contact_sheet.ts <slug> [--every 1000] [--at ms,ms] [--safe] [--cols 6]");
+  process.exit(2);
+}
+const opt = (name: string) => {
+  const i = args.indexOf(name);
+  return i >= 0 ? args[i + 1] : undefined;
+};
+const every = Number(opt("--every") ?? 1000);
+const cols = Number(opt("--cols") ?? 6);
+const safe = args.includes("--safe");
+
+const sbPath = `episodes/${slug}/storyboard.json`;
+const raw = JSON.parse(readFileSync(resolve(ROOT, sbPath), "utf8"));
+const sb = Storyboard.parse(raw);
+const fps = sb.fps;
+
+let times: number[];
+if (opt("--at")) times = opt("--at")!.split(",").map(Number);
+else {
+  times = [];
+  for (let t = Math.min(250, sb.durationMs / 2); t < sb.durationMs; t += every) times.push(Math.round(t));
+  // sempre inclui o meio de cada cena e o instante logo após cada transição
+  for (const s of sb.scenes) times.push(Math.round((s.startMs + s.endMs) / 2), s.startMs + 200);
+  times = [...new Set(times)].filter((t) => t < sb.durationMs).sort((a, b) => a - b);
+}
+
+const outDir = resolve(ROOT, "out/qa", slug);
+const framesDir = resolve(outDir, safe ? "frames_safe" : "frames");
+rmSync(framesDir, { recursive: true, force: true });
+mkdirSync(framesDir, { recursive: true });
+
+console.log(`📦 bundle…`);
+const serveUrl = await bundle({ entryPoint: resolve(ROOT, "src/index.ts"), publicDir: resolve(ROOT, "public") });
+const inputProps = { storyboard: { ...raw, debugSafeZones: safe } };
+const chromiumOptions = { gl: "angle" as const };
+const browserExecutable = process.env.REMOTION_BROWSER_EXECUTABLE ?? null;
+const composition = await selectComposition({ serveUrl, id: "CamadaExtraShort", inputProps, chromiumOptions, browserExecutable });
+
+const index: { ms: number; frame: number; scene: string; file: string }[] = [];
+for (const [i, ms] of times.entries()) {
+  const frame = Math.min(composition.durationInFrames - 1, Math.round((ms / 1000) * fps));
+  const scene = sb.scenes.find((s) => ms >= s.startMs && ms < s.endMs);
+  const file = resolve(framesDir, `${String(i).padStart(3, "0")}_${ms}.jpg`);
+  await renderStill({ serveUrl, composition, frame, output: file, inputProps, chromiumOptions, browserExecutable, imageFormat: "jpeg", jpegQuality: 85 });
+  index.push({ ms, frame, scene: `${scene?.sceneType}:${scene?.id}`, file });
+  process.stdout.write(`\r🖼  ${i + 1}/${times.length}`);
+}
+console.log("");
+
+// Grade com rótulo (tempo + cena) desenhado pelo ffmpeg
+const labelled = index.map((f, i) => {
+  const out = resolve(framesDir, `lbl_${String(i).padStart(3, "0")}.jpg`);
+  const text = `${(f.ms / 1000).toFixed(2)}s  ${f.scene}`.replace(/:/g, "\\:");
+  execFileSync("ffmpeg", [
+    "-nostdin", "-v", "error", "-y", "-i", f.file,
+    "-vf", `scale=360:-2,drawtext=text='${text}':x=8:y=8:fontsize=18:fontcolor=white:box=1:boxcolor=black@0.7:boxborderw=6`,
+    out,
+  ]);
+  return out;
+});
+const rows = Math.ceil(labelled.length / cols);
+const sheet = resolve(outDir, safe ? "contact_sheet_safe.jpg" : "contact_sheet.jpg");
+execFileSync("ffmpeg", [
+  "-nostdin", "-v", "error", "-y", "-framerate", "1", "-i", resolve(framesDir, "lbl_%03d.jpg"),
+  "-vf", `tile=${cols}x${rows}:padding=6:color=0x0D1117`, "-frames:v", "1", sheet,
+]);
+writeFileSync(resolve(outDir, safe ? "index_safe.json" : "index.json"), JSON.stringify(index, null, 1));
+console.log(`✔ ${sheet.replace(ROOT + "/", "")} (${index.length} quadros)`);

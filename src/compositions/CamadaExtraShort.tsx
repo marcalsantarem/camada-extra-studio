@@ -1,0 +1,122 @@
+import type { Caption } from "@remotion/captions";
+import { useMemo } from "react";
+import { AbsoluteFill, Audio, type CalculateMetadataFunction, Sequence, staticFile, useVideoConfig } from "remotion";
+import { z } from "zod";
+import { Storyboard, type StoryboardSpec } from "../schema/storyboard.types";
+import { formats } from "../theme/safeZones";
+import { colors, timing } from "../theme/tokens";
+import { msToFrames } from "../lib/time";
+import { ThreeSceneView } from "../components/world/ThreeSceneView";
+import { ArchivalBRollScene } from "../components/broll/ArchivalBRollScene";
+import { LayerWipeTransition, WhipTransition } from "../components/broll/LayerWipeTransition";
+import { DynamicCaptions, useCaptions } from "../components/overlay/DynamicCaptions";
+import { EditorialBadge } from "../components/overlay/EditorialBadge";
+import { SafeZoneDebugOverlay } from "../components/overlay/SafeZoneDebugOverlay";
+
+export const CamadaExtraShortProps = z.object({
+  /** Caminho do storyboard.json relativo a public/ (ex.: episodes/<slug>/storyboard.json). */
+  storyboardPath: z.string().optional(),
+  /** Ou o storyboard inline (preenchido por calculateMetadata a partir do path). */
+  storyboard: z.any().optional(),
+});
+export type CamadaExtraShortProps = z.infer<typeof CamadaExtraShortProps>;
+
+export const calculateShortMetadata: CalculateMetadataFunction<CamadaExtraShortProps> = async ({ props }) => {
+  let raw = props.storyboard;
+  if (!raw && props.storyboardPath) raw = await fetch(staticFile(props.storyboardPath)).then((r) => r.json());
+  if (!raw) throw new Error("Informe storyboardPath ou storyboard.");
+  const sb = Storyboard.parse(raw);
+  const dims = formats[sb.format];
+  return {
+    durationInFrames: msToFrames(sb.durationMs, sb.fps),
+    fps: sb.fps,
+    width: dims.width,
+    height: dims.height,
+    props: { ...props, storyboard: sb },
+  };
+};
+
+/** Intervalos com fala (para abaixar a trilha sob a voz — ducking). */
+function speechIntervals(captions: Caption[], gapMs = 350) {
+  const out: [number, number][] = [];
+  for (const c of captions) {
+    const last = out[out.length - 1];
+    if (last && c.startMs - last[1] <= gapMs) last[1] = Math.max(last[1], c.endMs);
+    else out.push([c.startMs, c.endMs]);
+  }
+  return out;
+}
+
+const Bgm: React.FC<{ sb: StoryboardSpec; captions: Caption[] }> = ({ sb, captions }) => {
+  const { fps } = useVideoConfig();
+  const intervals = useMemo(() => speechIntervals(captions), [captions]);
+  if (!sb.audio.bgm) return null;
+  const base = sb.audio.bgm.volume;
+  return (
+    <Audio
+      src={staticFile(`assets/bgm/${sb.audio.bgm.id}.mp3`)}
+      loop
+      volume={(f) => {
+        const ms = (f / fps) * 1000;
+        // distância até a fala mais próxima → rampa de 250ms
+        let d = Infinity;
+        for (const [a, b] of intervals) {
+          if (ms >= a && ms <= b) {
+            d = 0;
+            break;
+          }
+          d = Math.min(d, Math.abs(ms - a), Math.abs(ms - b));
+        }
+        const duck = 0.35 + 0.65 * Math.min(1, d / 250);
+        const fadeOut = Math.min(1, (sb.durationMs - ms) / 800);
+        const fadeIn = Math.min(1, ms / 300);
+        return base * duck * Math.max(0, fadeOut) * fadeIn;
+      }}
+    />
+  );
+};
+
+export const CamadaExtraShort: React.FC<CamadaExtraShortProps> = ({ storyboard }) => {
+  const sb = storyboard as StoryboardSpec;
+  const { fps } = useVideoConfig();
+  const captions = useCaptions(sb.audio.captions);
+
+  return (
+    <AbsoluteFill style={{ backgroundColor: colors.background }}>
+      {sb.scenes.map((scene) => {
+        const from = msToFrames(scene.startMs, fps);
+        const dur = msToFrames(scene.endMs, fps) - from;
+        return (
+          <Sequence key={scene.id} from={from} durationInFrames={dur} name={`${scene.sceneType}:${scene.id}`}>
+            {scene.sceneType === "three_3d" ? <ThreeSceneView scene={scene} sfx={sb.sfx} /> : <ArchivalBRollScene scene={scene} />}
+          </Sequence>
+        );
+      })}
+
+      {/* transições centradas no ponto de troca */}
+      {sb.scenes.map((scene, i) => {
+        if (i === 0 || scene.transitionIn === "cut") return null;
+        const n = scene.transitionIn === "layer_wipe" ? timing.layerWipeFrames : timing.whipFrames;
+        const at = msToFrames(scene.startMs, fps);
+        return (
+          <Sequence key={`tr-${scene.id}`} from={at - Math.floor(n / 2)} durationInFrames={n} name={`transição:${scene.transitionIn}`}>
+            {scene.transitionIn === "layer_wipe" ? <LayerWipeTransition durationInFrames={n} /> : <WhipTransition durationInFrames={n} />}
+          </Sequence>
+        );
+      })}
+
+      <EditorialBadge badge={sb.badge} />
+      {captions && <DynamicCaptions captions={captions} emphasis={sb.emphasis} />}
+      {sb.debugSafeZones && <SafeZoneDebugOverlay />}
+
+      {/* áudio */}
+      <Audio src={staticFile(sb.audio.narration)} />
+      {captions && <Bgm sb={sb} captions={captions} />}
+      {sb.sfx.map((cue, i) => (
+        <Sequence key={`sfx-${i}`} from={msToFrames(cue.atMs, fps)} name={`sfx:${cue.id}`} layout="none">
+          <Audio src={staticFile(`assets/sfx/${cue.id}.mp3`)} volume={cue.volume} />
+        </Sequence>
+      ))}
+    </AbsoluteFill>
+  );
+};

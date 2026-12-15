@@ -1,0 +1,1380 @@
+{
+  "title": "Storyboard Camada Extra",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "title": {
+      "type": "string"
+    },
+    "format": {
+      "default": "vertical",
+      "type": "string",
+      "enum": [
+        "vertical",
+        "horizontal"
+      ]
+    },
+    "fps": {
+      "default": 30,
+      "type": "number",
+      "const": 30
+    },
+    "badge": {
+      "type": "string",
+      "enum": [
+        "HISTORIA",
+        "CIENCIA",
+        "MISTERIOS"
+      ]
+    },
+    "durationMs": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "audio": {
+      "type": "object",
+      "properties": {
+        "narration": {
+          "type": "string"
+        },
+        "captions": {
+          "type": "string"
+        },
+        "bgm": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "enum": [
+                "bgm_quirky",
+                "bgm_mystery"
+              ]
+            },
+            "volume": {
+              "default": 0.25,
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "id"
+          ]
+        }
+      },
+      "required": [
+        "narration",
+        "captions"
+      ]
+    },
+    "emphasis": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "word": {
+            "type": "string"
+          },
+          "color": {
+            "default": "primary",
+            "type": "string",
+            "enum": [
+              "primary",
+              "accent"
+            ]
+          }
+        },
+        "required": [
+          "word"
+        ]
+      }
+    },
+    "scenes": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "startMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "endMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "transitionIn": {
+                "default": "cut",
+                "type": "string",
+                "enum": [
+                  "cut",
+                  "layer_wipe",
+                  "whip"
+                ]
+              },
+              "note": {
+                "description": "intenção do plano / trecho do roteiro",
+                "type": "string"
+              },
+              "sceneType": {
+                "type": "string",
+                "const": "three_3d"
+              },
+              "setting": {
+                "type": "string",
+                "enum": [
+                  "field",
+                  "road",
+                  "city_street",
+                  "hangar",
+                  "stage"
+                ]
+              },
+              "sky": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "atMs": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 9007199254740991
+                    },
+                    "preset": {
+                      "type": "string",
+                      "enum": [
+                        "day",
+                        "sunset",
+                        "night",
+                        "storm"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "atMs",
+                    "preset"
+                  ]
+                }
+              },
+              "camera": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "atMs": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 9007199254740991
+                    },
+                    "position": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        }
+                      ],
+                      "items": false,
+                      "minItems": 3,
+                      "maxItems": 3
+                    },
+                    "lookAt": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        }
+                      ],
+                      "items": false,
+                      "minItems": 3,
+                      "maxItems": 3
+                    },
+                    "fov": {
+                      "default": 45,
+                      "type": "number",
+                      "minimum": 10,
+                      "maximum": 110
+                    },
+                    "ease": {
+                      "default": "inOut",
+                      "type": "string",
+                      "enum": [
+                        "linear",
+                        "inOut",
+                        "out",
+                        "whip"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "atMs",
+                    "position",
+                    "lookAt"
+                  ]
+                }
+              },
+              "characters": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "name": {
+                      "type": "string"
+                    },
+                    "position": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        }
+                      ],
+                      "items": false,
+                      "minItems": 3,
+                      "maxItems": 3,
+                      "description": "posição no chão (y=0)"
+                    },
+                    "moveTo": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        }
+                      ],
+                      "items": false,
+                      "minItems": 3,
+                      "maxItems": 3
+                    },
+                    "bodyColor": {
+                      "default": "primary",
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "enum": [
+                            "primary",
+                            "accent",
+                            "secondary",
+                            "surface",
+                            "background"
+                          ]
+                        },
+                        {
+                          "type": "string",
+                          "pattern": "^#[0-9a-fA-F]{6}$"
+                        }
+                      ]
+                    },
+                    "accessories": {
+                      "default": [],
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "enum": [
+                          "none",
+                          "bone",
+                          "cartola",
+                          "chapeu_coco",
+                          "quepe",
+                          "boina",
+                          "oculos",
+                          "bigode",
+                          "touca_chef",
+                          "capacete_aviador"
+                        ]
+                      }
+                    },
+                    "scale": {
+                      "default": 1,
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    "facing": {
+                      "default": "camera",
+                      "type": "string",
+                      "enum": [
+                        "left",
+                        "right",
+                        "camera"
+                      ]
+                    },
+                    "expressions": {
+                      "minItems": 1,
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "atMs": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 9007199254740991
+                          },
+                          "expression": {
+                            "type": "string",
+                            "enum": [
+                              "neutro",
+                              "desconfiado",
+                              "furioso",
+                              "chocado",
+                              "sorrindo",
+                              "suando_frio",
+                              "olhar_fixo",
+                              "triste",
+                              "pensativo",
+                              "gritando"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "atMs",
+                          "expression"
+                        ]
+                      }
+                    },
+                    "actions": {
+                      "default": [
+                        {
+                          "atMs": 0,
+                          "action": "idle"
+                        }
+                      ],
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "atMs": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 9007199254740991
+                          },
+                          "action": {
+                            "type": "string",
+                            "enum": [
+                              "idle",
+                              "walk",
+                              "run",
+                              "point",
+                              "hold",
+                              "panic",
+                              "fall",
+                              "wave",
+                              "cheer"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "atMs",
+                          "action"
+                        ]
+                      }
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "position",
+                    "expressions"
+                  ]
+                }
+              },
+              "props": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "oneOf": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "type": {
+                          "type": "string",
+                          "const": "sign"
+                        },
+                        "id": {
+                          "type": "string"
+                        },
+                        "position": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 3,
+                          "maxItems": 3
+                        },
+                        "rotationY": {
+                          "default": 0,
+                          "type": "number"
+                        },
+                        "text": {
+                          "type": "string"
+                        },
+                        "backText": {
+                          "description": "texto que aparece quando a placa vira",
+                          "type": "string"
+                        },
+                        "flipAtMs": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "color": {
+                          "default": "accent",
+                          "anyOf": [
+                            {
+                              "type": "string",
+                              "enum": [
+                                "primary",
+                                "accent",
+                                "secondary",
+                                "surface",
+                                "background"
+                              ]
+                            },
+                            {
+                              "type": "string",
+                              "pattern": "^#[0-9a-fA-F]{6}$"
+                            }
+                          ]
+                        },
+                        "popInAtMs": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "id",
+                        "position",
+                        "text"
+                      ]
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "type": {
+                          "type": "string",
+                          "const": "face_prop"
+                        },
+                        "id": {
+                          "type": "string"
+                        },
+                        "kind": {
+                          "type": "string",
+                          "enum": [
+                            "box",
+                            "barrel",
+                            "balloon",
+                            "airplane",
+                            "rock"
+                          ]
+                        },
+                        "position": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 3,
+                          "maxItems": 3
+                        },
+                        "rotationY": {
+                          "default": 0,
+                          "type": "number"
+                        },
+                        "scale": {
+                          "default": 1,
+                          "type": "number",
+                          "exclusiveMinimum": 0
+                        },
+                        "color": {
+                          "default": "surface",
+                          "anyOf": [
+                            {
+                              "type": "string",
+                              "enum": [
+                                "primary",
+                                "accent",
+                                "secondary",
+                                "surface",
+                                "background"
+                              ]
+                            },
+                            {
+                              "type": "string",
+                              "pattern": "^#[0-9a-fA-F]{6}$"
+                            }
+                          ]
+                        },
+                        "expressions": {
+                          "default": [
+                            {
+                              "atMs": 0,
+                              "expression": "neutro"
+                            }
+                          ],
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "atMs": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 9007199254740991
+                              },
+                              "expression": {
+                                "type": "string",
+                                "enum": [
+                                  "neutro",
+                                  "desconfiado",
+                                  "furioso",
+                                  "chocado",
+                                  "sorrindo",
+                                  "suando_frio",
+                                  "olhar_fixo",
+                                  "triste",
+                                  "pensativo",
+                                  "gritando"
+                                ]
+                              }
+                            },
+                            "required": [
+                              "atMs",
+                              "expression"
+                            ]
+                          }
+                        },
+                        "moveTo": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 3,
+                          "maxItems": 3
+                        },
+                        "moveFromMs": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "moveToMs": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "id",
+                        "kind",
+                        "position"
+                      ]
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "type": {
+                          "type": "string",
+                          "const": "block"
+                        },
+                        "id": {
+                          "type": "string"
+                        },
+                        "shape": {
+                          "type": "string",
+                          "enum": [
+                            "box",
+                            "cylinder",
+                            "cone",
+                            "sphere"
+                          ]
+                        },
+                        "position": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 3,
+                          "maxItems": 3
+                        },
+                        "size": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 3,
+                          "maxItems": 3
+                        },
+                        "rotationY": {
+                          "default": 0,
+                          "type": "number"
+                        },
+                        "color": {
+                          "anyOf": [
+                            {
+                              "type": "string",
+                              "enum": [
+                                "primary",
+                                "accent",
+                                "secondary",
+                                "surface",
+                                "background"
+                              ]
+                            },
+                            {
+                              "type": "string",
+                              "pattern": "^#[0-9a-fA-F]{6}$"
+                            }
+                          ]
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "id",
+                        "shape",
+                        "position",
+                        "size",
+                        "color"
+                      ]
+                    }
+                  ]
+                }
+              },
+              "particles": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "atMs": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 9007199254740991
+                    },
+                    "kind": {
+                      "type": "string",
+                      "enum": [
+                        "smoke",
+                        "impact",
+                        "sparkle",
+                        "dust"
+                      ]
+                    },
+                    "position": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        }
+                      ],
+                      "items": false,
+                      "minItems": 3,
+                      "maxItems": 3
+                    },
+                    "count": {
+                      "default": 24,
+                      "type": "integer",
+                      "minimum": 4,
+                      "maximum": 200
+                    },
+                    "scale": {
+                      "default": 1,
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    }
+                  },
+                  "required": [
+                    "atMs",
+                    "kind",
+                    "position"
+                  ]
+                }
+              }
+            },
+            "required": [
+              "id",
+              "startMs",
+              "endMs",
+              "sceneType",
+              "setting",
+              "sky",
+              "camera"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "startMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "endMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "transitionIn": {
+                "default": "cut",
+                "type": "string",
+                "enum": [
+                  "cut",
+                  "layer_wipe",
+                  "whip"
+                ]
+              },
+              "note": {
+                "description": "intenção do plano / trecho do roteiro",
+                "type": "string"
+              },
+              "sceneType": {
+                "type": "string",
+                "const": "archival_broll"
+              },
+              "image": {
+                "type": "string",
+                "description": "caminho relativo a public/, ex.: episodes/<slug>/broll/foto.jpg"
+              },
+              "credit": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "author": {
+                    "type": "string"
+                  },
+                  "source": {
+                    "type": "string",
+                    "description": "Wikimedia Commons, Internet Archive..."
+                  },
+                  "license": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "year": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title",
+                  "author",
+                  "source",
+                  "license",
+                  "url"
+                ]
+              },
+              "label": {
+                "type": "string",
+                "description": "rótulo técnico, ex.: [ PARIS · 1906 ]"
+              },
+              "kenBurns": {
+                "type": "object",
+                "properties": {
+                  "from": {
+                    "type": "object",
+                    "properties": {
+                      "x": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      },
+                      "y": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      },
+                      "scale": {
+                        "type": "number",
+                        "minimum": 1,
+                        "maximum": 6
+                      }
+                    },
+                    "required": [
+                      "x",
+                      "y",
+                      "scale"
+                    ]
+                  },
+                  "to": {
+                    "type": "object",
+                    "properties": {
+                      "x": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      },
+                      "y": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      },
+                      "scale": {
+                        "type": "number",
+                        "minimum": 1,
+                        "maximum": 6
+                      }
+                    },
+                    "required": [
+                      "x",
+                      "y",
+                      "scale"
+                    ]
+                  }
+                },
+                "required": [
+                  "from",
+                  "to"
+                ]
+              },
+              "highlights": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "atMs": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 9007199254740991
+                    },
+                    "rect": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        }
+                      ],
+                      "items": false,
+                      "minItems": 4,
+                      "maxItems": 4
+                    },
+                    "color": {
+                      "default": "primary",
+                      "type": "string",
+                      "enum": [
+                        "primary",
+                        "accent"
+                      ]
+                    },
+                    "style": {
+                      "default": "box",
+                      "type": "string",
+                      "enum": [
+                        "marker",
+                        "box",
+                        "spotlight"
+                      ]
+                    },
+                    "label": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "atMs",
+                    "rect"
+                  ]
+                }
+              },
+              "grain": {
+                "default": 0.35,
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            },
+            "required": [
+              "id",
+              "startMs",
+              "endMs",
+              "sceneType",
+              "image",
+              "credit",
+              "label",
+              "kenBurns"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "startMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "endMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "transitionIn": {
+                "default": "cut",
+                "type": "string",
+                "enum": [
+                  "cut",
+                  "layer_wipe",
+                  "whip"
+                ]
+              },
+              "note": {
+                "description": "intenção do plano / trecho do roteiro",
+                "type": "string"
+              },
+              "sceneType": {
+                "type": "string",
+                "const": "hybrid_pip"
+              },
+              "image": {
+                "type": "string",
+                "description": "caminho relativo a public/, ex.: episodes/<slug>/broll/foto.jpg"
+              },
+              "credit": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "author": {
+                    "type": "string"
+                  },
+                  "source": {
+                    "type": "string",
+                    "description": "Wikimedia Commons, Internet Archive..."
+                  },
+                  "license": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "year": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title",
+                  "author",
+                  "source",
+                  "license",
+                  "url"
+                ]
+              },
+              "label": {
+                "type": "string",
+                "description": "rótulo técnico, ex.: [ PARIS · 1906 ]"
+              },
+              "kenBurns": {
+                "type": "object",
+                "properties": {
+                  "from": {
+                    "type": "object",
+                    "properties": {
+                      "x": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      },
+                      "y": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      },
+                      "scale": {
+                        "type": "number",
+                        "minimum": 1,
+                        "maximum": 6
+                      }
+                    },
+                    "required": [
+                      "x",
+                      "y",
+                      "scale"
+                    ]
+                  },
+                  "to": {
+                    "type": "object",
+                    "properties": {
+                      "x": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      },
+                      "y": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      },
+                      "scale": {
+                        "type": "number",
+                        "minimum": 1,
+                        "maximum": 6
+                      }
+                    },
+                    "required": [
+                      "x",
+                      "y",
+                      "scale"
+                    ]
+                  }
+                },
+                "required": [
+                  "from",
+                  "to"
+                ]
+              },
+              "highlights": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "atMs": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 9007199254740991
+                    },
+                    "rect": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        }
+                      ],
+                      "items": false,
+                      "minItems": 4,
+                      "maxItems": 4
+                    },
+                    "color": {
+                      "default": "primary",
+                      "type": "string",
+                      "enum": [
+                        "primary",
+                        "accent"
+                      ]
+                    },
+                    "style": {
+                      "default": "box",
+                      "type": "string",
+                      "enum": [
+                        "marker",
+                        "box",
+                        "spotlight"
+                      ]
+                    },
+                    "label": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "atMs",
+                    "rect"
+                  ]
+                }
+              },
+              "grain": {
+                "default": 0.35,
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "pip": {
+                "type": "object",
+                "properties": {
+                  "corner": {
+                    "default": "bottom-left",
+                    "type": "string",
+                    "enum": [
+                      "bottom-left",
+                      "top-left"
+                    ]
+                  },
+                  "bodyColor": {
+                    "default": "primary",
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "enum": [
+                          "primary",
+                          "accent",
+                          "secondary",
+                          "surface",
+                          "background"
+                        ]
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^#[0-9a-fA-F]{6}$"
+                      }
+                    ]
+                  },
+                  "accessories": {
+                    "default": [],
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "enum": [
+                        "none",
+                        "bone",
+                        "cartola",
+                        "chapeu_coco",
+                        "quepe",
+                        "boina",
+                        "oculos",
+                        "bigode",
+                        "touca_chef",
+                        "capacete_aviador"
+                      ]
+                    }
+                  },
+                  "expressions": {
+                    "minItems": 1,
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "atMs": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "expression": {
+                          "type": "string",
+                          "enum": [
+                            "neutro",
+                            "desconfiado",
+                            "furioso",
+                            "chocado",
+                            "sorrindo",
+                            "suando_frio",
+                            "olhar_fixo",
+                            "triste",
+                            "pensativo",
+                            "gritando"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "atMs",
+                        "expression"
+                      ]
+                    }
+                  },
+                  "actions": {
+                    "default": [
+                      {
+                        "atMs": 0,
+                        "action": "point"
+                      }
+                    ],
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "atMs": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "action": {
+                          "type": "string",
+                          "enum": [
+                            "idle",
+                            "walk",
+                            "run",
+                            "point",
+                            "hold",
+                            "panic",
+                            "fall",
+                            "wave",
+                            "cheer"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "atMs",
+                        "action"
+                      ]
+                    }
+                  }
+                },
+                "required": [
+                  "expressions"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "startMs",
+              "endMs",
+              "sceneType",
+              "image",
+              "credit",
+              "label",
+              "kenBurns",
+              "pip"
+            ]
+          }
+        ]
+      }
+    },
+    "sfx": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "ID de assets/sfx/manifest.json"
+          },
+          "atMs": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "volume": {
+            "default": 0.8,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2
+          },
+          "word": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "atMs"
+        ]
+      }
+    },
+    "debugSafeZones": {
+      "default": false,
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "slug",
+    "title",
+    "badge",
+    "durationMs",
+    "audio",
+    "scenes"
+  ]
+}

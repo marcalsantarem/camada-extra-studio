@@ -1,0 +1,228 @@
+import { z } from "zod";
+
+/**
+ * Storyboard do Camada Extra. Fonte da verdade para a composição CamadaExtraShort.
+ * Tempos em milissegundos, relativos ao início do vídeo.
+ * O JSON Schema equivalente fica em src/schema/storyboard.schema.json (npm run schema).
+ */
+
+export const EXPRESSIONS = [
+  "neutro",
+  "desconfiado",
+  "furioso",
+  "chocado",
+  "sorrindo",
+  "suando_frio",
+  "olhar_fixo",
+  "triste",
+  "pensativo",
+  "gritando",
+] as const;
+export const Expression = z.enum(EXPRESSIONS);
+export type Expression = z.infer<typeof Expression>;
+
+export const ACTIONS = ["idle", "walk", "run", "point", "hold", "panic", "fall", "wave", "cheer"] as const;
+export const Action = z.enum(ACTIONS);
+export type Action = z.infer<typeof Action>;
+
+export const PROPS = ["none", "bone", "cartola", "chapeu_coco", "quepe", "boina", "oculos", "bigode", "touca_chef", "capacete_aviador"] as const;
+export const Accessory = z.enum(PROPS);
+
+const Vec3 = z.tuple([z.number(), z.number(), z.number()]);
+const Ms = z.number().int().nonnegative();
+const ColorToken = z.enum(["primary", "accent", "secondary", "surface", "background"]);
+const HexOrToken = z.union([ColorToken, z.string().regex(/^#[0-9a-fA-F]{6}$/)]);
+
+export const Keyframe = <T extends z.ZodTypeAny>(value: T) => z.object({ atMs: Ms, value });
+
+export const Character = z.object({
+  id: z.string(),
+  name: z.string().optional(),
+  position: Vec3.describe("posição no chão (y=0)"),
+  /** Para onde o personagem anda ao longo da cena (opcional). */
+  moveTo: Vec3.optional(),
+  bodyColor: HexOrToken.default("primary"),
+  accessories: z.array(Accessory).default([]),
+  scale: z.number().positive().default(1),
+  facing: z.enum(["left", "right", "camera"]).default("camera"),
+  expressions: z.array(z.object({ atMs: Ms, expression: Expression })).min(1),
+  actions: z.array(z.object({ atMs: Ms, action: Action })).default([{ atMs: 0, action: "idle" }]),
+});
+export type Character = z.infer<typeof Character>;
+
+export const CameraKey = z.object({
+  atMs: Ms,
+  position: Vec3,
+  lookAt: Vec3,
+  fov: z.number().min(10).max(110).default(45),
+  /** Como chegar NESTE keyframe a partir do anterior. */
+  ease: z.enum(["linear", "inOut", "out", "whip"]).default("inOut"),
+});
+export type CameraKey = z.infer<typeof CameraKey>;
+
+export const PropItem = z.discriminatedUnion("type", [
+  z.object({
+    type: z.literal("sign"),
+    id: z.string(),
+    position: Vec3,
+    rotationY: z.number().default(0),
+    text: z.string(),
+    backText: z.string().optional().describe("texto que aparece quando a placa vira"),
+    flipAtMs: Ms.optional(),
+    color: HexOrToken.default("accent"),
+    popInAtMs: Ms.optional(),
+  }),
+  z.object({
+    type: z.literal("face_prop"),
+    id: z.string(),
+    kind: z.enum(["box", "barrel", "balloon", "airplane", "rock"]),
+    position: Vec3,
+    rotationY: z.number().default(0),
+    scale: z.number().positive().default(1),
+    color: HexOrToken.default("surface"),
+    expressions: z.array(z.object({ atMs: Ms, expression: Expression })).default([{ atMs: 0, expression: "neutro" }]),
+    /** Animação de voo/rota (posição final). */
+    moveTo: Vec3.optional(),
+    moveFromMs: Ms.optional(),
+    moveToMs: Ms.optional(),
+  }),
+  z.object({
+    type: z.literal("block"),
+    id: z.string(),
+    shape: z.enum(["box", "cylinder", "cone", "sphere"]),
+    position: Vec3,
+    size: Vec3,
+    rotationY: z.number().default(0),
+    color: HexOrToken,
+  }),
+]);
+export type PropItem = z.infer<typeof PropItem>;
+
+export const ParticleCue = z.object({
+  atMs: Ms,
+  kind: z.enum(["smoke", "impact", "sparkle", "dust"]),
+  position: Vec3,
+  count: z.number().int().min(4).max(200).default(24),
+  scale: z.number().positive().default(1),
+});
+
+export const SkyKey = z.object({ atMs: Ms, preset: z.enum(["day", "sunset", "night", "storm"]) });
+
+const SceneBase = z.object({
+  id: z.string(),
+  startMs: Ms,
+  endMs: Ms,
+  transitionIn: z.enum(["cut", "layer_wipe", "whip"]).default("cut"),
+  note: z.string().optional().describe("intenção do plano / trecho do roteiro"),
+});
+
+export const ThreeScene = SceneBase.extend({
+  sceneType: z.literal("three_3d"),
+  setting: z.enum(["field", "road", "city_street", "hangar", "stage"]),
+  sky: z.array(SkyKey).min(1),
+  camera: z.array(CameraKey).min(1),
+  characters: z.array(Character).default([]),
+  props: z.array(PropItem).default([]),
+  particles: z.array(ParticleCue).default([]),
+});
+export type ThreeSceneSpec = z.infer<typeof ThreeScene>;
+
+export const Credit = z.object({
+  title: z.string(),
+  author: z.string(),
+  source: z.string().describe("Wikimedia Commons, Internet Archive..."),
+  license: z.string(),
+  url: z.string().url(),
+  year: z.string().optional(),
+});
+export type Credit = z.infer<typeof Credit>;
+
+export const KenBurns = z.object({
+  /** Centro do enquadramento (0–1) e zoom. */
+  from: z.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1), scale: z.number().min(1).max(6) }),
+  to: z.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1), scale: z.number().min(1).max(6) }),
+});
+
+export const Highlight = z.object({
+  atMs: Ms,
+  /** Retângulo normalizado na imagem original: [x, y, w, h] em 0–1. */
+  rect: z.tuple([z.number(), z.number(), z.number(), z.number()]),
+  color: z.enum(["primary", "accent"]).default("primary"),
+  style: z.enum(["marker", "box", "spotlight"]).default("box"),
+  label: z.string().optional(),
+});
+
+export const ArchivalScene = SceneBase.extend({
+  sceneType: z.literal("archival_broll"),
+  image: z.string().describe("caminho relativo a public/, ex.: episodes/<slug>/broll/foto.jpg"),
+  credit: Credit,
+  label: z.string().describe("rótulo técnico, ex.: [ PARIS · 1906 ]"),
+  kenBurns: KenBurns,
+  highlights: z.array(Highlight).default([]),
+  grain: z.number().min(0).max(1).default(0.35),
+});
+
+export const PipCharacter = z.object({
+  corner: z.enum(["bottom-left", "top-left"]).default("bottom-left"),
+  bodyColor: HexOrToken.default("primary"),
+  accessories: z.array(Accessory).default([]),
+  expressions: z.array(z.object({ atMs: Ms, expression: Expression })).min(1),
+  actions: z.array(z.object({ atMs: Ms, action: Action })).default([{ atMs: 0, action: "point" }]),
+});
+
+export const HybridPipScene = ArchivalScene.extend({
+  sceneType: z.literal("hybrid_pip"),
+  pip: PipCharacter,
+});
+
+export const Scene = z.discriminatedUnion("sceneType", [ThreeScene, ArchivalScene, HybridPipScene]);
+export type Scene = z.infer<typeof Scene>;
+export type ArchivalSceneSpec = z.infer<typeof ArchivalScene> | z.infer<typeof HybridPipScene>;
+
+export const SfxCue = z.object({
+  id: z.string().describe("ID de assets/sfx/manifest.json"),
+  atMs: Ms,
+  volume: z.number().min(0).max(2).default(0.8),
+  /** Palavra da legenda que motivou o SFX (rastreabilidade). */
+  word: z.string().optional(),
+});
+export type SfxCue = z.infer<typeof SfxCue>;
+
+export const Storyboard = z
+  .object({
+    slug: z.string().regex(/^[a-z0-9-]+$/),
+    title: z.string(),
+    format: z.enum(["vertical", "horizontal"]).default("vertical"),
+    fps: z.literal(30).default(30),
+    badge: z.enum(["HISTORIA", "CIENCIA", "MISTERIOS"]),
+    durationMs: Ms,
+    audio: z.object({
+      narration: z.string(),
+      captions: z.string(),
+      bgm: z.object({ id: z.enum(["bgm_quirky", "bgm_mystery"]), volume: z.number().min(0).max(1).default(0.25) }).optional(),
+    }),
+    /** Palavras (minúsculas, sem pontuação) destacadas nas legendas. */
+    emphasis: z
+      .array(z.object({ word: z.string(), color: z.enum(["primary", "accent"]).default("primary") }))
+      .default([]),
+    scenes: z.array(Scene).min(1),
+    sfx: z.array(SfxCue).default([]),
+    debugSafeZones: z.boolean().default(false),
+  })
+  .superRefine((sb, ctx) => {
+    sb.scenes.forEach((s, i) => {
+      if (s.endMs <= s.startMs) ctx.addIssue({ code: "custom", path: ["scenes", i], message: `cena ${s.id}: endMs <= startMs` });
+      const prev = sb.scenes[i - 1];
+      if (prev && prev.endMs !== s.startMs)
+        ctx.addIssue({ code: "custom", path: ["scenes", i], message: `cena ${s.id} não começa onde ${prev.id} termina (${prev.endMs} ≠ ${s.startMs})` });
+    });
+    const last = sb.scenes[sb.scenes.length - 1];
+    if (sb.scenes[0].startMs !== 0) ctx.addIssue({ code: "custom", path: ["scenes", 0], message: "primeira cena deve começar em 0" });
+    if (last.endMs !== sb.durationMs)
+      ctx.addIssue({ code: "custom", path: ["durationMs"], message: `durationMs (${sb.durationMs}) ≠ fim da última cena (${last.endMs})` });
+  });
+
+export type StoryboardInput = z.input<typeof Storyboard>;
+export type StoryboardSpec = z.output<typeof Storyboard>;
+
+export const parseStoryboard = (data: unknown): StoryboardSpec => Storyboard.parse(data);

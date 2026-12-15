@@ -1,0 +1,235 @@
+import { useEffect, useState } from "react";
+import { AbsoluteFill, continueRender, delayRender, Img, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import type { ArchivalSceneSpec } from "../../schema/storyboard.types";
+import { colors, fonts } from "../../theme/tokens";
+import { getSafeZone } from "../../theme/safeZones";
+import { clamp01, easings, framesToMs, lerp } from "../../lib/time";
+import { activeAt } from "../characters/stickBeanDraw";
+import { StickBean2D } from "../characters/StickBean2D";
+import { resolveColor } from "../../lib/color";
+
+const useImageSize = (src: string) => {
+  const [size, setSize] = useState<{ w: number; h: number } | null>(null);
+  const [handle] = useState(() => delayRender(`carregando ${src}`));
+  useEffect(() => {
+    const img = new Image();
+    img.onload = () => {
+      setSize({ w: img.naturalWidth, h: img.naturalHeight });
+      continueRender(handle);
+    };
+    img.onerror = () => {
+      setSize({ w: 4, h: 3 });
+      continueRender(handle);
+    };
+    img.src = src;
+  }, [src, handle]);
+  return size;
+};
+
+/** Grão de filme animado (SVG turbulence, semente muda por frame). */
+const Grain: React.FC<{ amount: number; frame: number }> = ({ amount, frame }) => (
+  <AbsoluteFill style={{ opacity: amount * 0.55, mixBlendMode: "overlay", pointerEvents: "none" }}>
+    <svg width="100%" height="100%">
+      <filter id={`grain-${frame}`}>
+        <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves={2} seed={frame % 97} stitchTiles="stitch" />
+        <feColorMatrix type="saturate" values="0" />
+      </filter>
+      <rect width="100%" height="100%" filter={`url(#grain-${frame})`} />
+    </svg>
+  </AbsoluteFill>
+);
+
+/**
+ * B-roll histórico real com tratamento unificado do canal:
+ * foto como "cópia de arquivo" com Ken Burns, fundo desfocado, vinheta, grão,
+ * destaque animado (#EF4444/#F59E0B) sincronizado, rótulo técnico e crédito,
+ * e (hybrid_pip) o Stick-Bean comentando no canto.
+ */
+export const ArchivalBRollScene: React.FC<{ scene: ArchivalSceneSpec }> = ({ scene }) => {
+  const frame = useCurrentFrame();
+  const { width, height, fps } = useVideoConfig();
+  const ms = scene.startMs + framesToMs(frame, fps);
+  const src = scene.image.startsWith("http") ? scene.image : staticFile(scene.image);
+  const size = useImageSize(src);
+  const safe = getSafeZone(width, height);
+
+  const dur = scene.endMs - scene.startMs;
+  const p = easings.inOut(clamp01((ms - scene.startMs) / dur));
+  const kb = {
+    x: lerp(scene.kenBurns.from.x, scene.kenBurns.to.x, p),
+    y: lerp(scene.kenBurns.from.y, scene.kenBurns.to.y, p),
+    s: lerp(scene.kenBurns.from.scale, scene.kenBurns.to.scale, p),
+  };
+
+  // Cartão da foto: cabe na largura útil com borda de papel
+  const aspect = size ? size.w / size.h : 4 / 3;
+  const cardW = Math.min(width - 80, (height * 0.62) * aspect);
+  const cardH = cardW / aspect;
+  const cx = width / 2;
+  const cy = height * 0.45;
+  const rot = lerp(-1.2, 0.6, p);
+  const transform = `translate(${cx}px, ${cy}px) rotate(${rot}deg) scale(${kb.s}) translate(${-kb.x * cardW}px, ${-kb.y * cardH}px)`;
+
+  // Entrada: "flash" de câmera nos 4 primeiros frames
+  const flash = 1 - clamp01(frame / 4);
+
+  return (
+    <AbsoluteFill style={{ backgroundColor: colors.background, overflow: "hidden" }}>
+      {/* fundo: mesma foto, desfocada e escura */}
+      <AbsoluteFill style={{ filter: "blur(38px) brightness(0.38) saturate(0.6)", transform: `scale(${1.25 + p * 0.05})` }}>
+        <Img src={src} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+      </AbsoluteFill>
+
+      {/* cartão da foto + destaques no mesmo espaço de coordenadas */}
+      <div style={{ position: "absolute", left: 0, top: 0, width: cardW, height: cardH, transform, transformOrigin: "0 0" }}>
+        <div
+          style={{
+            position: "absolute",
+            inset: -18,
+            background: colors.surface,
+            borderRadius: 6,
+            boxShadow: "0 40px 80px rgba(0,0,0,0.6)",
+          }}
+        />
+        <Img
+          src={src}
+          style={{ position: "absolute", inset: 0, width: cardW, height: cardH, objectFit: "cover", filter: "sepia(0.18) contrast(1.06)" }}
+        />
+        {scene.highlights.map((h, i) => {
+          const t = clamp01((ms - h.atMs) / 450);
+          if (t <= 0) return null;
+          const [x, y, w, hh] = h.rect;
+          const c = resolveColor(h.color);
+          const e = easings.out(t);
+          const common: React.CSSProperties = { position: "absolute", left: x * cardW, top: y * cardH, height: hh * cardH };
+          return (
+            <div key={i}>
+              {h.style === "marker" && (
+                <div style={{ ...common, width: w * cardW * e, background: c, opacity: 0.45, mixBlendMode: "multiply", borderRadius: 4 }} />
+              )}
+              {h.style === "box" && (
+                <svg style={{ ...common, width: w * cardW, overflow: "visible" }}>
+                  <rect
+                    x={0}
+                    y={0}
+                    width={w * cardW}
+                    height={hh * cardH}
+                    fill="none"
+                    stroke={c}
+                    strokeWidth={10 / kb.s}
+                    rx={8}
+                    pathLength={1}
+                    strokeDasharray={1}
+                    strokeDashoffset={1 - e}
+                  />
+                </svg>
+              )}
+              {h.style === "spotlight" && (
+                <div
+                  style={{
+                    ...common,
+                    width: w * cardW,
+                    boxShadow: `0 0 0 4000px rgba(13,17,23,${0.62 * e})`,
+                    outline: `${6 / kb.s}px solid ${c}`,
+                    borderRadius: 6,
+                  }}
+                />
+              )}
+              {h.label && (
+                <div
+                  style={{
+                    position: "absolute",
+                    left: x * cardW,
+                    top: (y + hh) * cardH + 10 / kb.s,
+                    transform: `scale(${1 / kb.s})`,
+                    transformOrigin: "0 0",
+                    background: c,
+                    color: colors.background,
+                    fontFamily: fonts.mono,
+                    fontWeight: 600,
+                    fontSize: 30,
+                    padding: "6px 12px",
+                    opacity: e,
+                    whiteSpace: "nowrap",
+                  }}
+                >
+                  {h.label}
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+
+      {/* vinheta + grão */}
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 45%, rgba(13,17,23,0.78) 100%)" }} />
+      <Grain amount={scene.grain} frame={frame} />
+
+      {/* rótulo técnico + crédito (dentro da safe zone, abaixo do selo editorial) */}
+      <div style={{ position: "absolute", left: safe.left, top: safe.top + 84, display: "flex", flexDirection: "column", gap: 10, maxWidth: safe.rect.width }}>
+        <div
+          style={{
+            alignSelf: "flex-start",
+            fontFamily: fonts.mono,
+            fontWeight: 600,
+            fontSize: 40,
+            color: colors.background,
+            background: colors.accent,
+            padding: "6px 16px",
+            letterSpacing: 2,
+          }}
+        >
+          {scene.label}
+        </div>
+        <div
+          style={{
+            alignSelf: "flex-start",
+            fontFamily: fonts.mono,
+            fontWeight: 600,
+            fontSize: 26,
+            color: colors.surface,
+            background: "rgba(13,17,23,0.78)",
+            padding: "4px 10px",
+          }}
+        >
+          FONTE: {scene.credit.author} · {scene.credit.source} · {scene.credit.license}
+        </div>
+      </div>
+
+      {scene.sceneType === "hybrid_pip" && (
+        <PipCharacter scene={scene} ms={ms} safeLeft={safe.left} height={height} />
+      )}
+
+      {flash > 0 && <AbsoluteFill style={{ background: "#FFFFFF", opacity: flash * 0.7 }} />}
+    </AbsoluteFill>
+  );
+};
+
+const PipCharacter: React.FC<{ scene: Extract<ArchivalSceneSpec, { sceneType: "hybrid_pip" }>; ms: number; safeLeft: number; height: number }> = ({
+  scene,
+  ms,
+  safeLeft,
+  height,
+}) => {
+  const expr = activeAt(scene.pip.expressions, ms);
+  const act = activeAt(scene.pip.actions, ms);
+  // entra pelo canto com "pop"
+  const t = clamp01((ms - scene.startMs - 150) / 300);
+  const y = lerp(260, 0, easings.out(t));
+  const pipH = 430;
+  const bottom = scene.pip.corner === "bottom-left" ? height * 0.66 : height * 0.36;
+  return (
+    <div style={{ position: "absolute", left: safeLeft - 30, top: bottom - pipH, transform: `translateY(${y}px)` }}>
+      <StickBean2D
+        expression={expr.expression}
+        action={act.action}
+        actionSinceMs={ms - act.atMs}
+        ms={ms}
+        bodyColor={resolveColor(scene.pip.bodyColor)}
+        accessories={scene.pip.accessories}
+        facing={1}
+        height={pipH}
+      />
+    </div>
+  );
+};
