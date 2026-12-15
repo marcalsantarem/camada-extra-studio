@@ -2,34 +2,70 @@
   "slug": "guerra-dos-emus",
   "title": "A Guerra dos Emus (piloto 15s)",
   "badge": "HISTORIA",
-  "durationMs": 15000,
+  "estrutura": "transmissao",
+  "durationMs": 15400,
+  "scoreboard": {
+    "left": "EXÉRCITO",
+    "right": "EMUS",
+    "leftColor": "#9A8B55",
+    "rightColor": "#7C93A6",
+    "fromMs": 5900,
+    "live": true,
+    "keys": [
+      {
+        "atMs": 5900,
+        "left": 0,
+        "right": 0,
+        "caption": "PRÉ-JOGO"
+      },
+      {
+        "atMs": 6791,
+        "left": 0,
+        "right": 0,
+        "caption": "1º ROUND"
+      },
+      {
+        "atMs": 8232,
+        "left": 0,
+        "right": 1,
+        "caption": "1º ROUND"
+      },
+      {
+        "atMs": 9376,
+        "left": 0,
+        "right": 1,
+        "caption": "2º ROUND"
+      },
+      {
+        "atMs": 11082,
+        "left": 0,
+        "right": 2,
+        "caption": "2º ROUND"
+      },
+      {
+        "atMs": 14175,
+        "left": 0,
+        "right": 2,
+        "caption": "FIM DE JOGO · W.O.",
+        "final": true
+      }
+    ]
+  },
   "audio": {
     "narration": "episodes/guerra-dos-emus/audio/narration.mp3",
     "captions": "episodes/guerra-dos-emus/audio/captions.json",
     "bgm": {
       "id": "bgm_quirky",
-      "volume": 0.22
+      "volume": 0.2
     }
   },
   "emphasis": [
     {
-      "word": "1932",
-      "color": "accent"
-    },
-    {
-      "word": "guerra",
+      "word": "treino",
       "color": "primary"
     },
     {
-      "word": "emus",
-      "color": "accent"
-    },
-    {
-      "word": "mil",
-      "color": "accent"
-    },
-    {
-      "word": "trigo",
+      "word": "1932",
       "color": "accent"
     },
     {
@@ -37,550 +73,130 @@
       "color": "primary"
     },
     {
-      "word": "espalharam",
+      "word": "emus",
       "color": "accent"
     },
     {
-      "word": "recuaram",
+      "word": "espalham",
+      "color": "accent"
+    },
+    {
+      "word": "metralhadora",
       "color": "primary"
     },
     {
-      "word": "venceram",
+      "word": "trava",
+      "color": "primary"
+    },
+    {
+      "word": "resultado",
       "color": "accent"
+    },
+    {
+      "word": "desiste",
+      "color": "primary"
     }
   ],
   "sfx": [
     {
-      "id": "pop_in",
-      "atMs": 300,
-      "volume": 0.6
-    },
-    {
-      "id": "whoosh_fast",
-      "atMs": 1600,
-      "volume": 0.5
-    },
-    {
-      "id": "vine_boom_soft",
-      "atMs": 2784,
-      "volume": 0.7,
-      "word": "guerra"
-    },
-    {
-      "id": "whoosh_fast",
-      "atMs": 3250,
-      "volume": 0.55
-    },
-    {
-      "id": "record_scratch",
-      "atMs": 3642,
-      "volume": 0.6,
-      "word": "emus"
-    },
-    {
-      "id": "whoosh_heavy",
-      "atMs": 4620,
-      "volume": 0.55
-    },
-    {
-      "id": "pop_in",
-      "atMs": 4747,
-      "volume": 0.7,
-      "word": "Vinte"
-    },
-    {
-      "id": "whoosh_fast",
-      "atMs": 6150,
-      "volume": 0.5
-    },
-    {
-      "id": "whoosh_heavy",
-      "atMs": 7620,
-      "volume": 0.6
-    },
-    {
       "id": "camera_click",
-      "atMs": 7700,
+      "atMs": 80,
       "volume": 0.8
     },
     {
       "id": "pop_in",
-      "atMs": 8878,
+      "atMs": 539,
       "volume": 0.7,
+      "word": "não"
+    },
+    {
+      "id": "pop_in",
+      "atMs": 1919,
+      "volume": 0.55,
+      "word": "1932"
+    },
+    {
+      "id": "whoosh_heavy",
+      "atMs": 3220,
+      "volume": 0.6
+    },
+    {
+      "id": "metal_clang",
+      "atMs": 4429,
+      "volume": 0.75,
       "word": "metralhadoras"
     },
     {
       "id": "whoosh_fast",
-      "atMs": 10150,
+      "atMs": 5250,
       "volume": 0.55
     },
     {
-      "id": "slide_whistle_up",
-      "atMs": 10849,
-      "volume": 0.55,
-      "word": "espalharam"
-    },
-    {
-      "id": "whoosh_fast",
-      "atMs": 11600,
-      "volume": 0.5
-    },
-    {
-      "id": "sweat_drop",
-      "atMs": 12215,
+      "id": "vine_boom_soft",
+      "atMs": 5669,
       "volume": 0.7,
-      "word": "recuaram"
+      "word": "emus"
     },
     {
       "id": "whoosh_fast",
-      "atMs": 13250,
+      "atMs": 6700,
       "volume": 0.5
+    },
+    {
+      "id": "ding_idea",
+      "atMs": 6791,
+      "volume": 0.7,
+      "word": "Primeiro"
+    },
+    {
+      "id": "slide_whistle_up",
+      "atMs": 8232,
+      "volume": 0.55,
+      "word": "espalham"
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 9250,
+      "volume": 0.5
+    },
+    {
+      "id": "ding_idea",
+      "atMs": 9376,
+      "volume": 0.7,
+      "word": "Segundo"
+    },
+    {
+      "id": "record_scratch",
+      "atMs": 11082,
+      "volume": 0.65,
+      "word": "trava"
+    },
+    {
+      "id": "sub_bass_drop",
+      "atMs": 12173,
+      "volume": 0.7,
+      "word": "Resultado"
+    },
+    {
+      "id": "pop_in",
+      "atMs": 13656,
+      "volume": 0.6,
+      "word": "exército"
     },
     {
       "id": "vine_boom_soft",
-      "atMs": 13868,
+      "atMs": 14175,
       "volume": 0.75,
-      "word": "venceram"
+      "word": "desiste"
     }
   ],
   "scenes": [
     {
-      "id": "declaracao",
-      "sceneType": "three_3d",
+      "id": "nao-e-treino",
+      "sceneType": "archival_broll",
       "startMs": 0,
       "endMs": 3300,
-      "setting": "field",
-      "note": "Em 1932, a Austrália declarou guerra...",
-      "sky": [
-        {
-          "atMs": 0,
-          "preset": "day"
-        }
-      ],
-      "camera": [
-        {
-          "atMs": 0,
-          "position": [
-            0.05,
-            1.4,
-            10.2
-          ],
-          "lookAt": [
-            0.05,
-            1.7,
-            0
-          ],
-          "fov": 50
-        },
-        {
-          "atMs": 1650,
-          "position": [
-            0.05,
-            1.6,
-            9.0
-          ],
-          "lookAt": [
-            0.05,
-            1.8,
-            0
-          ],
-          "fov": 48,
-          "ease": "whip"
-        },
-        {
-          "atMs": 3300,
-          "position": [
-            0.0,
-            1.6,
-            9.2
-          ],
-          "lookAt": [
-            0.0,
-            1.85,
-            0
-          ],
-          "fov": 48,
-          "ease": "inOut"
-        }
-      ],
-      "characters": [
-        {
-          "id": "major",
-          "position": [
-            -0.9,
-            0,
-            0.4
-          ],
-          "bodyColor": "#9A8B55",
-          "accessories": [
-            "quepe",
-            "bigode"
-          ],
-          "facing": "right",
-          "expressions": [
-            {
-              "atMs": 0,
-              "expression": "desconfiado"
-            },
-            {
-              "atMs": 1650,
-              "expression": "olhar_fixo"
-            },
-            {
-              "atMs": 2784,
-              "expression": "gritando"
-            }
-          ],
-          "actions": [
-            {
-              "atMs": 0,
-              "action": "idle"
-            },
-            {
-              "atMs": 1650,
-              "action": "point"
-            }
-          ]
-        }
-      ],
-      "props": [
-        {
-          "type": "sign",
-          "id": "guerra",
-          "position": [
-            0.85,
-            0,
-            -0.6
-          ],
-          "rotationY": -0.25,
-          "text": "1932",
-          "backText": "GUERRA!",
-          "flipAtMs": 2784,
-          "popInAtMs": 300,
-          "color": "accent"
-        }
-      ],
-      "particles": [
-        {
-          "atMs": 2800,
-          "kind": "impact",
-          "position": [
-            0.85,
-            2.4,
-            -0.6
-          ],
-          "count": 12,
-          "scale": 0.5
-        }
-      ]
-    },
-    {
-      "id": "contra-emus",
-      "sceneType": "three_3d",
-      "startMs": 3300,
-      "endMs": 4700,
-      "transitionIn": "whip",
-      "setting": "field",
-      "note": "contra emus.",
-      "sky": [
-        {
-          "atMs": 3300,
-          "preset": "day"
-        }
-      ],
-      "camera": [
-        {
-          "atMs": 3300,
-          "position": [
-            0.0,
-            1.5,
-            5.0
-          ],
-          "lookAt": [
-            0.0,
-            1.45,
-            0
-          ],
-          "fov": 42
-        },
-        {
-          "atMs": 4700,
-          "position": [
-            0.05,
-            1.55,
-            4.4
-          ],
-          "lookAt": [
-            0.05,
-            1.5,
-            0
-          ],
-          "fov": 40,
-          "ease": "inOut"
-        }
-      ],
-      "characters": [
-        {
-          "id": "emu-chefe",
-          "species": "emu",
-          "position": [
-            0,
-            0,
-            0
-          ],
-          "bodyColor": "#5A4636",
-          "facing": "right",
-          "scale": 1.0,
-          "expressions": [
-            {
-              "atMs": 3300,
-              "expression": "desconfiado"
-            },
-            {
-              "atMs": 3642,
-              "expression": "furioso"
-            }
-          ],
-          "actions": [
-            {
-              "atMs": 3300,
-              "action": "idle"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "invasao",
-      "sceneType": "three_3d",
-      "startMs": 4700,
-      "endMs": 7700,
-      "transitionIn": "whip",
-      "setting": "field",
-      "note": "Vinte mil aves invadiam as plantações de trigo.",
-      "sky": [
-        {
-          "atMs": 4700,
-          "preset": "day"
-        }
-      ],
-      "camera": [
-        {
-          "atMs": 4700,
-          "position": [
-            0,
-            2.6,
-            10.5
-          ],
-          "lookAt": [
-            0,
-            1.2,
-            -1
-          ],
-          "fov": 52
-        },
-        {
-          "atMs": 6188,
-          "position": [
-            -0.9,
-            1.4,
-            8.6
-          ],
-          "lookAt": [
-            -0.5,
-            1.4,
-            -1
-          ],
-          "fov": 50,
-          "ease": "whip"
-        },
-        {
-          "atMs": 7700,
-          "position": [
-            -1.1,
-            1.4,
-            8.2
-          ],
-          "lookAt": [
-            -0.7,
-            1.4,
-            -1
-          ],
-          "fov": 50,
-          "ease": "inOut"
-        }
-      ],
-      "characters": [
-        {
-          "id": "e1",
-          "species": "emu",
-          "position": [
-            3.5,
-            0,
-            0.8
-          ],
-          "bodyColor": "#5A4636",
-          "facing": "left",
-          "scale": 1.0,
-          "expressions": [
-            {
-              "atMs": 4700,
-              "expression": "gritando"
-            }
-          ],
-          "actions": [
-            {
-              "atMs": 4700,
-              "action": "run"
-            }
-          ],
-          "moveTo": [
-            -3.2,
-            0,
-            0.8
-          ]
-        },
-        {
-          "id": "e2",
-          "species": "emu",
-          "position": [
-            5.0,
-            0,
-            -1.0
-          ],
-          "bodyColor": "#5A4636",
-          "facing": "left",
-          "scale": 1.0,
-          "expressions": [
-            {
-              "atMs": 4700,
-              "expression": "furioso"
-            }
-          ],
-          "actions": [
-            {
-              "atMs": 4700,
-              "action": "run"
-            }
-          ],
-          "moveTo": [
-            -2.0,
-            0,
-            -1.0
-          ]
-        },
-        {
-          "id": "e3",
-          "species": "emu",
-          "position": [
-            2.2,
-            0,
-            -2.6
-          ],
-          "bodyColor": "#5A4636",
-          "facing": "left",
-          "scale": 1.0,
-          "expressions": [
-            {
-              "atMs": 4700,
-              "expression": "gritando"
-            }
-          ],
-          "actions": [
-            {
-              "atMs": 4700,
-              "action": "run"
-            }
-          ],
-          "moveTo": [
-            -4.4,
-            0,
-            -2.6
-          ]
-        },
-        {
-          "id": "e4",
-          "species": "emu",
-          "position": [
-            6.5,
-            0,
-            -3.8
-          ],
-          "bodyColor": "#5A4636",
-          "facing": "left",
-          "scale": 1.0,
-          "expressions": [
-            {
-              "atMs": 4700,
-              "expression": "furioso"
-            }
-          ],
-          "actions": [
-            {
-              "atMs": 4700,
-              "action": "run"
-            }
-          ],
-          "moveTo": [
-            -1.0,
-            0,
-            -3.8
-          ]
-        },
-        {
-          "id": "e5",
-          "species": "emu",
-          "position": [
-            4.2,
-            0,
-            -5.4
-          ],
-          "bodyColor": "#5A4636",
-          "facing": "left",
-          "scale": 1.0,
-          "expressions": [
-            {
-              "atMs": 4700,
-              "expression": "gritando"
-            }
-          ],
-          "actions": [
-            {
-              "atMs": 4700,
-              "action": "run"
-            }
-          ],
-          "moveTo": [
-            -3.6,
-            0,
-            -5.4
-          ]
-        }
-      ],
-      "props": [
-        {
-          "type": "sign",
-          "id": "vinte-mil",
-          "position": [
-            -1.1,
-            0,
-            -1.6
-          ],
-          "rotationY": 0.2,
-          "text": "20.000\nEMUS",
-          "popInAtMs": 4747,
-          "color": "accent"
-        }
-      ],
-      "particles": []
-    },
-    {
-      "id": "foto-lewis",
-      "sceneType": "hybrid_pip",
-      "startMs": 7700,
-      "endMs": 10200,
-      "transitionIn": "layer_wipe",
-      "note": "O exército chegou com metralhadoras.",
+      "note": "Isso não é treino. Em 1932,",
       "image": "episodes/guerra-dos-emus/broll/lewis_1.jpg",
       "credit": {
         "title": "Lewis Gun during Emu War",
@@ -599,13 +215,13 @@
         },
         "to": {
           "x": 0.52,
-          "y": 0.42,
-          "scale": 1.12
+          "y": 0.4,
+          "scale": 1.18
         }
       },
       "highlights": [
         {
-          "atMs": 8878,
+          "atMs": 539,
           "rect": [
             0.3,
             0.24,
@@ -614,142 +230,461 @@
           ],
           "color": "primary",
           "style": "box",
-          "label": "METRALHADORA LEWIS"
+          "label": "NÃO É TREINO"
+        },
+        {
+          "atMs": 1919,
+          "rect": [
+            0.12,
+            0.1,
+            0.6,
+            0.6
+          ],
+          "color": "accent",
+          "style": "spotlight",
+          "label": "NOV. 1932"
         }
-      ],
-      "pip": {
-        "bodyColor": "#9A8B55",
-        "accessories": [
-          "quepe",
-          "bigode"
-        ],
-        "expressions": [
-          {
-            "atMs": 7700,
-            "expression": "desconfiado"
-          },
-          {
-            "atMs": 8878,
-            "expression": "sorrindo"
-          }
-        ],
-        "actions": [
-          {
-            "atMs": 7700,
-            "action": "point"
-          }
-        ]
-      }
+      ]
     },
     {
-      "id": "debandada",
+      "id": "marcha",
       "sceneType": "three_3d",
-      "startMs": 10200,
-      "endMs": 11650,
-      "transitionIn": "whip",
-      "setting": "field",
-      "note": "Os emus se espalharam,",
+      "startMs": 3300,
+      "endMs": 5300,
+      "transitionIn": "layer_wipe",
+      "setting": "road",
+      "note": "a Austrália mandou metralhadoras...",
       "sky": [
         {
-          "atMs": 10200,
+          "atMs": 3300,
           "preset": "day"
         }
       ],
       "camera": [
         {
-          "atMs": 10200,
+          "atMs": 3300,
           "position": [
             0,
-            1.8,
+            1.7,
             8.6
           ],
           "lookAt": [
             0,
-            1.3,
-            -1
+            1.2,
+            -2
           ],
-          "fov": 54
+          "fov": 50
         },
         {
-          "atMs": 11650,
+          "atMs": 4429,
           "position": [
             0,
-            2.2,
-            9.6
+            0.55,
+            5.8
           ],
           "lookAt": [
             0,
-            1.3,
-            -1
+            1.7,
+            0
           ],
-          "fov": 56,
-          "ease": "out"
+          "fov": 48,
+          "ease": "whip"
+        },
+        {
+          "atMs": 5300,
+          "position": [
+            0,
+            0.55,
+            5.3
+          ],
+          "lookAt": [
+            0,
+            1.75,
+            0
+          ],
+          "fov": 48,
+          "ease": "inOut"
         }
       ],
       "characters": [
         {
-          "id": "d1",
-          "species": "emu",
+          "id": "sargento",
+          "position": [
+            -0.6,
+            0,
+            -6.0
+          ],
+          "bodyColor": "#9A8B55",
+          "facing": "camera",
+          "scale": 1.0,
+          "expressions": [
+            {
+              "atMs": 3300,
+              "expression": "olhar_fixo"
+            },
+            {
+              "atMs": 4429,
+              "expression": "furioso"
+            }
+          ],
+          "actions": [
+            {
+              "atMs": 3300,
+              "action": "walk"
+            }
+          ],
+          "accessories": [
+            "quepe",
+            "bigode"
+          ],
+          "moveTo": [
+            -0.6,
+            0,
+            0.6
+          ]
+        },
+        {
+          "id": "artilheiro",
+          "position": [
+            0.6,
+            0,
+            -7.0
+          ],
+          "bodyColor": "#7C6F44",
+          "facing": "camera",
+          "scale": 1.0,
+          "expressions": [
+            {
+              "atMs": 3300,
+              "expression": "desconfiado"
+            },
+            {
+              "atMs": 4429,
+              "expression": "gritando"
+            }
+          ],
+          "actions": [
+            {
+              "atMs": 3300,
+              "action": "walk"
+            }
+          ],
+          "accessories": [
+            "quepe"
+          ],
+          "moveTo": [
+            0.6,
+            0,
+            -0.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "os-emus",
+      "sceneType": "three_3d",
+      "startMs": 5300,
+      "endMs": 6750,
+      "transitionIn": "whip",
+      "setting": "field",
+      "note": "contra emus.",
+      "sky": [
+        {
+          "atMs": 5300,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 5300,
+          "position": [
+            0,
+            0.35,
+            5.6
+          ],
+          "lookAt": [
+            0,
+            1.9,
+            0
+          ],
+          "fov": 46
+        },
+        {
+          "atMs": 6750,
+          "position": [
+            0,
+            0.4,
+            4.8
+          ],
+          "lookAt": [
+            0,
+            1.95,
+            0
+          ],
+          "fov": 46,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "lider",
           "position": [
             0,
             0,
+            -1.2
+          ],
+          "bodyColor": "#5A4636",
+          "facing": "camera",
+          "scale": 1.05,
+          "expressions": [
+            {
+              "atMs": 5300,
+              "expression": "olhar_fixo"
+            },
+            {
+              "atMs": 5669,
+              "expression": "desconfiado"
+            }
+          ],
+          "actions": [
+            {
+              "atMs": 5300,
+              "action": "walk"
+            }
+          ],
+          "species": "emu",
+          "moveTo": [
+            0,
+            0,
+            0.6
+          ]
+        },
+        {
+          "id": "ala-esq",
+          "position": [
+            -1.5,
+            0,
+            -3.2
+          ],
+          "bodyColor": "#5A4636",
+          "facing": "camera",
+          "scale": 1.0,
+          "expressions": [
+            {
+              "atMs": 5300,
+              "expression": "furioso"
+            }
+          ],
+          "actions": [
+            {
+              "atMs": 5300,
+              "action": "walk"
+            }
+          ],
+          "species": "emu",
+          "moveTo": [
+            -1.4,
+            0,
+            -1.6
+          ]
+        },
+        {
+          "id": "ala-dir",
+          "position": [
+            1.6,
+            0,
+            -3.6
+          ],
+          "bodyColor": "#5A4636",
+          "facing": "camera",
+          "scale": 1.0,
+          "expressions": [
+            {
+              "atMs": 5300,
+              "expression": "desconfiado"
+            }
+          ],
+          "actions": [
+            {
+              "atMs": 5300,
+              "action": "walk"
+            }
+          ],
+          "species": "emu",
+          "moveTo": [
+            1.5,
+            0,
+            -2.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "round-1",
+      "sceneType": "three_3d",
+      "startMs": 6750,
+      "endMs": 9300,
+      "transitionIn": "whip",
+      "setting": "field",
+      "note": "Primeiro round: os emus se espalham.",
+      "sky": [
+        {
+          "atMs": 6750,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 6750,
+          "position": [
+            0,
+            5.2,
+            8.4
+          ],
+          "lookAt": [
+            0,
+            0.6,
             0
+          ],
+          "fov": 50
+        },
+        {
+          "atMs": 8232,
+          "position": [
+            0,
+            7.4,
+            10.2
+          ],
+          "lookAt": [
+            0,
+            0.4,
+            -0.5
+          ],
+          "fov": 54,
+          "ease": "whip"
+        },
+        {
+          "atMs": 9300,
+          "position": [
+            0,
+            7.6,
+            10.4
+          ],
+          "lookAt": [
+            0,
+            0.4,
+            -0.5
+          ],
+          "fov": 54,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "sargento",
+          "position": [
+            0,
+            0,
+            0.8
+          ],
+          "bodyColor": "#9A8B55",
+          "facing": "camera",
+          "scale": 1.0,
+          "expressions": [
+            {
+              "atMs": 6750,
+              "expression": "olhar_fixo"
+            },
+            {
+              "atMs": 8232,
+              "expression": "chocado"
+            }
+          ],
+          "actions": [
+            {
+              "atMs": 6750,
+              "action": "point"
+            },
+            {
+              "atMs": 8232,
+              "action": "panic"
+            }
+          ],
+          "accessories": [
+            "quepe",
+            "bigode"
+          ]
+        },
+        {
+          "id": "e1",
+          "position": [
+            -0.8,
+            0,
+            -0.4
           ],
           "bodyColor": "#5A4636",
           "facing": "left",
           "scale": 1.0,
           "expressions": [
             {
-              "atMs": 10200,
+              "atMs": 6750,
+              "expression": "desconfiado"
+            },
+            {
+              "atMs": 8232,
               "expression": "sorrindo"
             }
           ],
           "actions": [
             {
-              "atMs": 10200,
+              "atMs": 6750,
               "action": "run"
             }
           ],
+          "species": "emu",
           "moveTo": [
-            -3.4,
+            -4.2,
             0,
-            1.2
+            -1.0
           ]
         },
         {
-          "id": "d2",
-          "species": "emu",
+          "id": "e2",
           "position": [
-            0.4,
+            0.8,
             0,
-            -0.6
+            -0.5
           ],
           "bodyColor": "#5A4636",
           "facing": "right",
           "scale": 1.0,
           "expressions": [
             {
-              "atMs": 10200,
+              "atMs": 6750,
+              "expression": "desconfiado"
+            },
+            {
+              "atMs": 8232,
               "expression": "sorrindo"
             }
           ],
           "actions": [
             {
-              "atMs": 10200,
+              "atMs": 6750,
               "action": "run"
             }
           ],
+          "species": "emu",
           "moveTo": [
-            3.6,
+            4.2,
             0,
-            0.4
+            -0.8
           ]
         },
         {
-          "id": "d3",
-          "species": "emu",
+          "id": "e3",
           "position": [
-            0.2,
+            -0.4,
             0,
             -1.4
           ],
@@ -758,288 +693,277 @@
           "scale": 1.0,
           "expressions": [
             {
-              "atMs": 10200,
-              "expression": "gritando"
+              "atMs": 6750,
+              "expression": "furioso"
+            },
+            {
+              "atMs": 8232,
+              "expression": "sorrindo"
             }
           ],
           "actions": [
             {
-              "atMs": 10200,
+              "atMs": 6750,
               "action": "run"
             }
           ],
+          "species": "emu",
           "moveTo": [
-            -2.6,
+            -2.8,
             0,
-            -4.0
+            -5.2
           ]
         },
         {
-          "id": "d4",
-          "species": "emu",
+          "id": "e4",
           "position": [
-            -0.2,
+            0.5,
             0,
-            -1.0
+            -1.6
           ],
           "bodyColor": "#5A4636",
           "facing": "right",
           "scale": 1.0,
           "expressions": [
             {
-              "atMs": 10200,
+              "atMs": 6750,
+              "expression": "desconfiado"
+            },
+            {
+              "atMs": 8232,
               "expression": "sorrindo"
             }
           ],
           "actions": [
             {
-              "atMs": 10200,
+              "atMs": 6750,
               "action": "run"
             }
           ],
+          "species": "emu",
           "moveTo": [
-            2.8,
+            3.0,
             0,
-            -3.6
+            -5.0
           ]
-        }
-      ],
-      "particles": []
-    },
-    {
-      "id": "recuo",
-      "sceneType": "three_3d",
-      "startMs": 11650,
-      "endMs": 13300,
-      "transitionIn": "whip",
-      "setting": "field",
-      "note": "e os soldados recuaram.",
-      "sky": [
-        {
-          "atMs": 11650,
-          "preset": "day"
-        }
-      ],
-      "camera": [
-        {
-          "atMs": 11650,
-          "position": [
-            1.8,
-            1.6,
-            8.4
-          ],
-          "lookAt": [
-            1.8,
-            1.5,
-            0
-          ],
-          "fov": 50
         },
         {
-          "atMs": 13300,
+          "id": "e5",
           "position": [
-            -0.6,
-            1.6,
-            8.4
-          ],
-          "lookAt": [
-            -0.6,
-            1.5,
-            0
-          ],
-          "fov": 50,
-          "ease": "linear"
-        }
-      ],
-      "characters": [
-        {
-          "id": "major",
-          "position": [
-            1.6,
             0,
-            0.4
+            0,
+            -2.2
           ],
-          "bodyColor": "#9A8B55",
-          "accessories": [
-            "quepe",
-            "bigode"
-          ],
+          "bodyColor": "#5A4636",
           "facing": "left",
+          "scale": 1.0,
           "expressions": [
             {
-              "atMs": 11650,
-              "expression": "suando_frio"
+              "atMs": 6750,
+              "expression": "furioso"
             },
             {
-              "atMs": 12215,
-              "expression": "chocado"
+              "atMs": 8232,
+              "expression": "sorrindo"
             }
           ],
           "actions": [
             {
-              "atMs": 11650,
+              "atMs": 6750,
               "action": "run"
             }
           ],
+          "species": "emu",
           "moveTo": [
-            -1.4,
-            0,
-            0.4
-          ]
-        },
-        {
-          "id": "recruta",
-          "position": [
-            2.8,
-            0,
-            -0.4
-          ],
-          "bodyColor": "#7C6F44",
-          "accessories": [
-            "quepe"
-          ],
-          "facing": "left",
-          "expressions": [
-            {
-              "atMs": 11650,
-              "expression": "suando_frio"
-            }
-          ],
-          "actions": [
-            {
-              "atMs": 11650,
-              "action": "panic"
-            },
-            {
-              "atMs": 12215,
-              "action": "run"
-            }
-          ],
-          "moveTo": [
-            -0.2,
-            0,
-            -0.4
-          ]
-        }
-      ],
-      "props": [
-        {
-          "type": "sign",
-          "id": "recuar",
-          "position": [
             -0.6,
             0,
-            -1.6
-          ],
-          "rotationY": 0.25,
-          "text": "RECUAR!",
-          "popInAtMs": 12215,
-          "color": "primary"
+            -7.0
+          ]
         }
       ]
     },
     {
-      "id": "placar",
+      "id": "round-2",
       "sceneType": "three_3d",
-      "startMs": 13300,
-      "endMs": 15000,
+      "startMs": 9300,
+      "endMs": 12100,
       "transitionIn": "whip",
       "setting": "field",
-      "note": "Os emus venceram.",
+      "note": "Segundo round: a metralhadora trava.",
       "sky": [
         {
-          "atMs": 13300,
-          "preset": "day"
-        },
-        {
-          "atMs": 13700,
-          "preset": "sunset"
+          "atMs": 9300,
+          "preset": "storm"
         }
       ],
       "camera": [
         {
-          "atMs": 13300,
+          "atMs": 9300,
           "position": [
-            -0.1,
-            1.7,
-            10.0
+            -0.6,
+            1.5,
+            6.4
           ],
           "lookAt": [
-            -0.1,
-            1.7,
-            -1
+            0.2,
+            1.4,
+            0
           ],
-          "fov": 52
+          "fov": 46
         },
         {
-          "atMs": 15000,
+          "atMs": 11082,
           "position": [
-            -0.05,
-            1.75,
-            9.4
+            -0.3,
+            1.7,
+            4.8
           ],
           "lookAt": [
-            -0.05,
-            1.8,
-            -1
+            -0.1,
+            1.6,
+            0
           ],
-          "fov": 50,
+          "fov": 44,
+          "ease": "whip"
+        },
+        {
+          "atMs": 12100,
+          "position": [
+            -0.3,
+            1.7,
+            4.5
+          ],
+          "lookAt": [
+            -0.1,
+            1.6,
+            0
+          ],
+          "fov": 44,
           "ease": "inOut"
         }
       ],
       "characters": [
         {
-          "id": "campeao",
-          "species": "emu",
+          "id": "artilheiro",
           "position": [
-            -0.7,
+            -0.4,
             0,
-            0.8
+            0
           ],
-          "bodyColor": "#5A4636",
+          "bodyColor": "#7C6F44",
           "facing": "right",
-          "scale": 1.15,
+          "scale": 1.0,
           "expressions": [
             {
-              "atMs": 13300,
+              "atMs": 9300,
+              "expression": "furioso"
+            },
+            {
+              "atMs": 11082,
+              "expression": "suando_frio"
+            }
+          ],
+          "actions": [
+            {
+              "atMs": 9300,
+              "action": "hold"
+            }
+          ],
+          "accessories": [
+            "quepe"
+          ]
+        },
+        {
+          "id": "plateia",
+          "position": [
+            2.0,
+            0,
+            -2.4
+          ],
+          "bodyColor": "#5A4636",
+          "facing": "left",
+          "scale": 1.0,
+          "expressions": [
+            {
+              "atMs": 9300,
+              "expression": "desconfiado"
+            },
+            {
+              "atMs": 11082,
               "expression": "sorrindo"
             }
           ],
           "actions": [
             {
-              "atMs": 13300,
+              "atMs": 9300,
+              "action": "idle"
+            },
+            {
+              "atMs": 11082,
               "action": "cheer"
             }
-          ]
-        }
-      ],
-      "props": [
-        {
-          "type": "sign",
-          "id": "placar",
-          "position": [
-            0.9,
-            0,
-            -0.6
           ],
-          "rotationY": -0.25,
-          "text": "EMUS 1 × 0\nEXÉRCITO",
-          "popInAtMs": 13868,
-          "color": "accent"
+          "species": "emu"
         }
       ],
       "particles": [
         {
-          "atMs": 13900,
-          "kind": "sparkle",
+          "atMs": 11082,
+          "kind": "smoke",
           "position": [
-            1.1,
-            3.0,
-            -0.8
+            0.45,
+            1.3,
+            0.3
           ],
-          "count": 30
+          "count": 16,
+          "scale": 0.6
         }
       ]
+    },
+    {
+      "id": "resultado",
+      "sceneType": "archival_broll",
+      "startMs": 12100,
+      "endMs": 15400,
+      "transitionIn": "cut",
+      "note": "Resultado? O exército desiste.",
+      "image": "episodes/guerra-dos-emus/broll/descanso_1.jpg",
+      "credit": {
+        "title": "Australian soldiers resting during Emu War",
+        "author": "Autor não identificado (Commonwealth da Austrália) · Pickering Brook Heritage",
+        "source": "Wikimedia Commons",
+        "license": "Domínio público (Crown Copyright expirado)",
+        "url": "https://commons.wikimedia.org/wiki/File:Australian_soldiers_resting_during_Emu_War.jpg",
+        "year": "1932"
+      },
+      "label": "[ ACAMPAMENTO · 1932 ]",
+      "kenBurns": {
+        "from": {
+          "x": 0.5,
+          "y": 0.5,
+          "scale": 1.05
+        },
+        "to": {
+          "x": 0.62,
+          "y": 0.58,
+          "scale": 1.3
+        }
+      },
+      "highlights": [
+        {
+          "atMs": 13656,
+          "rect": [
+            0.55,
+            0.42,
+            0.26,
+            0.36
+          ],
+          "color": "accent",
+          "style": "spotlight",
+          "label": "PAUSA ETERNA"
+        }
+      ],
+      "grain": 0.4
     }
   ]
 }

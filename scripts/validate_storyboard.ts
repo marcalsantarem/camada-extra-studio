@@ -4,7 +4,7 @@
  * --pilot: não exige a duração de 65–75s (pilotos curtos).
  * Sai com código 1 se houver ERROS; AVISOS não bloqueiam.
  */
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { resolve } from "node:path";
 import { Storyboard, type StoryboardSpec } from "../src/schema/storyboard.types";
 
@@ -90,6 +90,49 @@ if (existsSync(pub(sb.audio.captions))) {
       warnings.push(`SFX ${c.id} @ ${fmt(c.atMs)} não está a <250ms da palavra "${c.word}"`);
     }
   }
+}
+
+// 6) Variedade: mesmo estilo, estruturas diferentes. Compara com os 3 episódios mais recentes.
+const TYPE = { three_3d: "3D", archival_broll: "FOTO", hybrid_pip: "PIP" } as const;
+const sceneSig = (s: StoryboardSpec["scenes"][number]) => {
+  if (s.sceneType !== "three_3d") return TYPE[s.sceneType];
+  const sign = s.props.some((p) => p.type === "sign") ? "placa" : "";
+  const parts = [...new Set(s.particles.map((x) => x.kind))].sort();
+  return ["3D", s.sky[s.sky.length - 1].preset, sign, ...parts].filter(Boolean).join("+");
+};
+const fingerprint = (b: StoryboardSpec) => {
+  // runs consecutivos do mesmo tipo contam uma vez: "3D 3D PIP 3D 3D" → "3D PIP 3D"
+  const types = b.scenes.map((s) => TYPE[s.sceneType]).filter((x, i, a) => x !== a[i - 1]);
+  const firstReal = b.scenes.find((s) => s.sceneType !== "three_3d");
+  return {
+    estrutura: b.estrutura,
+    sequencia: types.join(" "),
+    abertura: sceneSig(b.scenes[0]).split("+").slice(0, 1).join("") + (b.scenes[0].sceneType === "three_3d" && b.scenes[0].props.some((p) => p.type === "sign") ? "+placa" : ""),
+    final: sceneSig(b.scenes[b.scenes.length - 1]),
+    primeiraFoto: firstReal ? Math.floor((firstReal.startMs / b.durationMs) * 4) : -1,
+    placaQueVira: b.scenes.some((s) => s.sceneType === "three_3d" && s.props.some((p) => p.type === "sign" && p.flipAtMs !== undefined)),
+  };
+};
+if (!sb.estrutura) warnings.push(`defina "estrutura" (${"classica, prova_primeiro, transmissao, contagem, antes_depois, fim_primeiro, dialogo, dossie"})`);
+const mine = fingerprint(sb);
+const epDir = resolve(ROOT, "episodes");
+const others = readdirSync(epDir)
+  .filter((d) => d !== sb.slug && d !== "smoke-test" && existsSync(resolve(epDir, d, "storyboard.json")))
+  .map((d) => ({ d, f: resolve(epDir, d, "storyboard.json") }))
+  .sort((a, b) => statSync(b.f).mtimeMs - statSync(a.f).mtimeMs)
+  .slice(0, 3);
+for (const { d, f } of others) {
+  const o = Storyboard.safeParse(JSON.parse(readFileSync(f, "utf8")));
+  if (!o.success) continue;
+  const fp = fingerprint(o.data);
+  const same: string[] = [];
+  if (mine.estrutura && mine.estrutura === fp.estrutura) same.push(`estrutura "${fp.estrutura}"`);
+  if (mine.sequencia === fp.sequencia) same.push(`sequência de cenas (${fp.sequencia})`);
+  if (mine.abertura === fp.abertura) same.push(`abertura (${fp.abertura})`);
+  if (mine.final === fp.final) same.push(`final (${fp.final})`);
+  if (mine.primeiraFoto === fp.primeiraFoto) same.push("primeira foto real no mesmo quarto do vídeo");
+  if (mine.placaQueVira && fp.placaQueVira) same.push("gag de placa que vira");
+  if (same.length >= 3) warnings.push(`estrutura parecida demais com "${d}": ${same.join(", ")}. Mude a montagem (ver skill camada-extra-roteiro → Estruturas)`);
 }
 
 console.log(`Storyboard ${sb.slug}: ${sb.scenes.length} cenas, ${fmt(sb.durationMs)}, B-roll ${brollPct.toFixed(0)}%, ${sb.sfx.length} SFX, mediana entre composições ${fmt(median)}`);

@@ -190,6 +190,32 @@ export const SfxCue = z.object({
 });
 export type SfxCue = z.infer<typeof SfxCue>;
 
+/** Estruturas narrativas/visuais do canal. Mesmo estilo, montagens diferentes: ver skill camada-extra-roteiro. */
+export const ESTRUTURAS = ["classica", "prova_primeiro", "transmissao", "contagem", "antes_depois", "fim_primeiro", "dialogo", "dossie"] as const;
+
+/** Placar ao vivo (lower third de transmissão esportiva) sobreposto ao vídeo. */
+export const Scoreboard = z.object({
+  left: z.string(),
+  right: z.string(),
+  leftColor: HexOrToken.default("secondary"),
+  rightColor: HexOrToken.default("accent"),
+  fromMs: Ms,
+  toMs: Ms.optional(),
+  live: z.boolean().default(true).describe("mostra o selo ● AO VIVO"),
+  keys: z
+    .array(
+      z.object({
+        atMs: Ms,
+        left: z.number().int().min(0),
+        right: z.number().int().min(0),
+        caption: z.string().optional().describe("ex.: 1º ROUND, FIM DE JOGO"),
+        final: z.boolean().default(false),
+      }),
+    )
+    .min(1),
+});
+export type ScoreboardSpec = z.infer<typeof Scoreboard>;
+
 export const Storyboard = z
   .object({
     slug: z.string().regex(/^[a-z0-9-]+$/),
@@ -197,6 +223,8 @@ export const Storyboard = z
     format: z.enum(["vertical", "horizontal"]).default("vertical"),
     fps: z.literal(30).default(30),
     badge: z.enum(["HISTORIA", "CIENCIA", "MISTERIOS"]),
+    estrutura: z.enum(ESTRUTURAS).optional().describe("estrutura do episódio; o validador avisa se repetir os últimos episódios"),
+    scoreboard: Scoreboard.optional(),
     durationMs: Ms,
     audio: z.object({
       narration: z.string(),

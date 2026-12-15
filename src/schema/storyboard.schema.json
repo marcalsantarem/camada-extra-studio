@@ -31,6 +31,127 @@
         "MISTERIOS"
       ]
     },
+    "estrutura": {
+      "description": "estrutura do episódio; o validador avisa se repetir os últimos episódios",
+      "type": "string",
+      "enum": [
+        "classica",
+        "prova_primeiro",
+        "transmissao",
+        "contagem",
+        "antes_depois",
+        "fim_primeiro",
+        "dialogo",
+        "dossie"
+      ]
+    },
+    "scoreboard": {
+      "type": "object",
+      "properties": {
+        "left": {
+          "type": "string"
+        },
+        "right": {
+          "type": "string"
+        },
+        "leftColor": {
+          "default": "secondary",
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "primary",
+                "accent",
+                "secondary",
+                "surface",
+                "background"
+              ]
+            },
+            {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            }
+          ]
+        },
+        "rightColor": {
+          "default": "accent",
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "primary",
+                "accent",
+                "secondary",
+                "surface",
+                "background"
+              ]
+            },
+            {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            }
+          ]
+        },
+        "fromMs": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "toMs": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "live": {
+          "default": true,
+          "description": "mostra o selo ● AO VIVO",
+          "type": "boolean"
+        },
+        "keys": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "atMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "left": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "right": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "caption": {
+                "description": "ex.: 1º ROUND, FIM DE JOGO",
+                "type": "string"
+              },
+              "final": {
+                "default": false,
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "atMs",
+              "left",
+              "right"
+            ]
+          }
+        }
+      },
+      "required": [
+        "left",
+        "right",
+        "fromMs",
+        "keys"
+      ]
+    },
     "durationMs": {
       "type": "integer",
       "minimum": 0,

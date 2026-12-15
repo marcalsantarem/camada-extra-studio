@@ -4,8 +4,9 @@ import { random } from "remotion";
 import { clamp01, easings } from "../../lib/time";
 
 const PRESETS = {
-  smoke: { color: "#E9E4DA", speed: 1.6, up: 1.4, life: 1400, size: 0.45, grow: 2.2 },
-  dust: { color: "#C8A97E", speed: 2.2, up: 0.6, life: 900, size: 0.3, grow: 1.8 },
+  // fumaça/poeira: puffs pequenos que se separam e desbotam (antes: esferas opacas grandes que viravam "pedra")
+  smoke: { color: "#E9E4DA", speed: 2.4, up: 1.8, life: 1200, size: 0.2, grow: 0.9 },
+  dust: { color: "#D9BE94", speed: 2.8, up: 0.7, life: 800, size: 0.14, grow: 0.7 },
   impact: { color: "#F59E0B", speed: 4.5, up: 2.2, life: 600, size: 0.18, grow: 0.4 },
   sparkle: { color: "#FFF7D6", speed: 2.8, up: 2.8, life: 800, size: 0.1, grow: 0.2 },
 } as const;
@@ -58,7 +59,10 @@ export const ParticleBurst: React.FC<{
         // brilho e faíscas não recebem luz: ficam vivos em qualquer atmosfera
         <meshBasicMaterial color={new Color(p.color)} toneMapped={false} />
       ) : (
-        <meshToonMaterial color={new Color(p.color)} />
+        <>
+          {/* desbota ao longo da vida; transparente para não esconder o que está atrás */}
+          <meshToonMaterial color={new Color(p.color)} transparent opacity={0.85 * (1 - clamp01((t - 0.35) / 0.65))} depthWrite={false} />
+        </>
       )}
     </instancedMesh>
   );

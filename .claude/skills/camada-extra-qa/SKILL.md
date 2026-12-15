@@ -43,6 +43,7 @@ ffmpeg -i out/<slug>.mp4 -af silencedetect=n=-40dB:d=0.6 -f null - 2>&1 | grep s
 | **Áudio** | LUFS fora de -14±1, SFX antes da imagem, SFX mascarando palavra, trilha alta sob a voz, silêncio > 0,6s | mover `sfx[].atMs`, reduzir `volume`, `audio.bgm.volume` 0.15–0.3 |
 | **Ritmo** | composição parada > 4s, mediana > 2,5s, troca sem SFX | adicionar keyframe `whip` + `whoosh_fast`, dividir cena |
 | **Narrativa** | gancho sem imagem literal nos 2 primeiros segundos, virada sem mudança visual, punchline sem loop | reordenar cenas / trocar visual |
+| **Variedade** | montagem igual à de um episódio recente (mesma sequência de cenas, mesma abertura, mesmo final, mesma gag principal); aviso "estrutura parecida demais" do validador | trocar a `estrutura` (ver `camada-extra-roteiro`), mudar onde entra a foto real, o tipo de final, o céu e o cenário |
 
 ## 3. Saída obrigatória
 

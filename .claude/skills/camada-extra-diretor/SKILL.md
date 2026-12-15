@@ -19,6 +19,16 @@ Combina três fontes:
 5. **Validação**: `npx tsx scripts/validate_storyboard.ts episodes/<slug>/storyboard.json` (use `--pilot` para pilotos curtos). Zero erros; trate os avisos.
 6. **Prévia**: `npx tsx scripts/qa_contact_sheet.ts <slug>` e olhe a folha. Depois passe para `camada-extra-qa`.
 
+## Não copie a montagem
+
+Nunca parta do storyboard de outro episódio. Comece da `estrutura` do roteiro (tabela em `camada-extra-roteiro`) e declare-a no campo `estrutura`. Antes de escrever, liste o que os 3 últimos episódios usaram (sequência de cenas, abertura, final, gag principal, céu) e escolha diferente. Recursos de montagem disponíveis:
+- `three_3d`, `archival_broll` (foto em tela cheia, sem personagem), `hybrid_pip` (foto + personagem no canto);
+- `scoreboard` (placar ao vivo de transmissão, com rounds e FIM DE JOGO);
+- placas (`sign`, com ou sem `flipAtMs`), objetos com rosto (`face_prop`), personagens `species: "emu"` ou Stick-Bean;
+- transições `cut`, `whip`, `layer_wipe`; céus `day`, `sunset`, `night`, `storm`; 5 cenários.
+
+Se precisar de um recurso que não existe (split-screen, contagem, carimbo…), crie o componente em vez de forçar o episódio no molde antigo.
+
 ## Mapeando o áudio em cenas
 
 - Monte a lista de palavras de `captions.json` com `startMs`. Cada bloco do roteiro começa na **primeira palavra** dele.
@@ -40,7 +50,7 @@ Unidades: 1 unidade ≈ 1 m; o personagem tem ~2 de altura, pés em y=0. Formato
 | **Troca de enquadramento sem corte** | segure o keyframe e adicione outro 250–400ms depois com `ease: "whip"` (pull-back / chicote) + SFX `whoosh_fast` |
 | POV / ciência | câmera na altura dos olhos do personagem, olhando o fenômeno |
 
-Atmosfera: use `sky` com 2 keys para marcar a virada (`day` → `sunset` ou `night`/`storm`). A mistura leva 1,2s.
+Atmosfera: `sky` com 2 keys pode marcar a virada (`day` → `sunset`, `night` ou `storm`; a mistura leva 1,2s). Varie de episódio para episódio: não termine sempre no pôr do sol.
 
 Transições entre cenas (`transitionIn`): `cut` só em impacto, `whip` entre cenas 3D, `layer_wipe` (diagonais do logo) sempre que entrar ou sair de B-roll.
 
@@ -70,7 +80,7 @@ Mapa no guia (seção 5). Regras: SFX no **movimento** (whoosh em todo whip/wipe
 
 ## Antes de entregar
 
-- [ ] `validate_storyboard.ts` sem erros
+- [ ] `validate_storyboard.ts` sem erros e sem aviso de "estrutura parecida demais"
 - [ ] Mediana entre composições ≤ 2,5s e nenhum trecho parado > 4s
 - [ ] 30–40% B-roll (exceto piloto) com créditos completos
 - [ ] Cada troca de cena tem SFX; cada impacto tem partícula + SFX forte

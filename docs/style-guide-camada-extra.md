@@ -46,6 +46,9 @@ Mapeada nos 5 roteiros (reconstruídos das legendas):
 
 ---
 
+
+> **Curva ≠ molde.** A curva acima é a lógica de atenção, não uma ordem fixa de cenas. Cada episódio declara uma `estrutura` (clássica, prova primeiro, transmissão, contagem, antes/depois, fim primeiro, diálogo, dossiê; ver skill `camada-extra-roteiro`) e não repete a dos 3 episódios anteriores. O que se mantém é o **estilo**: personagens Stick-Bean em 3D estilizado, foto real como prova, legendas 1–2 palavras, paleta, SFX e ritmo.
+
 ## 3. Linguagem visual
 
 ### Personagens (Stick-Bean)

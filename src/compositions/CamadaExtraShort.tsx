@@ -11,6 +11,7 @@ import { ArchivalBRollScene } from "../components/broll/ArchivalBRollScene";
 import { LayerWipeTransition, WhipTransition } from "../components/broll/LayerWipeTransition";
 import { DynamicCaptions, useCaptions } from "../components/overlay/DynamicCaptions";
 import { EditorialBadge } from "../components/overlay/EditorialBadge";
+import { ScoreboardHUD } from "../components/overlay/ScoreboardHUD";
 import { SafeZoneDebugOverlay } from "../components/overlay/SafeZoneDebugOverlay";
 
 export const CamadaExtraShortProps = z.object({
@@ -106,6 +107,7 @@ export const CamadaExtraShort: React.FC<CamadaExtraShortProps> = ({ storyboard }
       })}
 
       <EditorialBadge badge={sb.badge} />
+      {sb.scoreboard && <ScoreboardHUD spec={sb.scoreboard} />}
       {captions && <DynamicCaptions captions={captions} emphasis={sb.emphasis} />}
       {sb.debugSafeZones && <SafeZoneDebugOverlay />}
 

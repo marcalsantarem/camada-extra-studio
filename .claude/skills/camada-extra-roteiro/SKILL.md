@@ -33,6 +33,29 @@ Regras de escrita:
 - Evite palavras com pronúncia ruim no TTS (siglas estrangeiras, nomes franceses): escreva foneticamente na `narration.txt` se precisar ("Santos Dumont", "Bagatéle").
 - Selo do episódio: `HISTORIA`, `CIENCIA` ou `MISTERIOS`.
 
+## Estruturas: mesmo estilo, montagens diferentes
+
+A curva acima é a **lógica** (prender → contar → surpreender → fechar). Ela **não** é uma ordem fixa de cenas. Todo episódio escolhe uma `estrutura` e a declara no storyboard. **Não repita a estrutura de nenhum dos 3 episódios mais recentes**, e nunca use o storyboard de outro episódio como molde.
+
+| `estrutura` | Como funciona | Abre com | Fecha com |
+|---|---|---|---|
+| `classica` | gancho 3D → história com gags → foto como prova → virada → punchline | cena 3D literal do gancho | personagem + gag final |
+| `prova_primeiro` | abre direto na foto/documento real ("isso aconteceu"), depois reconstrói em 3D | `archival_broll` em tela cheia | volta à foto, agora entendida |
+| `transmissao` | narrado como jogo, telejornal ou corrida: placar ao vivo (`scoreboard`), rounds, replay | foto ou 3D com o placar entrando | placar final / FIM DE JOGO |
+| `contagem` | lista ou contagem regressiva ("3 erros que…"), números grandes em tela | o número 1 (ou o maior) | o item mais absurdo |
+| `antes_depois` | dois momentos lado a lado (foto antiga × cena 3D atual, ou 2 cenários) | o "antes" | o contraste revelado |
+| `fim_primeiro` | começa pelo resultado absurdo, "como chegamos aqui?", e volta no tempo | o desfecho | o momento que explica o início |
+| `dialogo` | dois personagens discutindo o fato; a narração vira as falas | personagem fazendo a pergunta | réplica seca do outro |
+| `dossie` | investigação: sequência de fotos/documentos com carimbos, destaques e pistas | documento com carimbo | a peça que faltava |
+
+Varie também, de um episódio para o outro:
+- **onde entra a primeira foto real** (início, meio, fim);
+- **a gag principal** (placa que vira, placar, objeto com rosto, reação, contagem, split…);
+- **o final** (pôr do sol + placa + brilho é UMA opção, não o padrão);
+- **atmosfera** (`day`, `sunset`, `night`, `storm`) e **cenário** (`field`, `road`, `city_street`, `hangar`, `stage`).
+
+O validador compara com os episódios recentes e avisa quando a montagem fica parecida demais.
+
 ## Divisão visual: 60–70% cena 3D/2D, 30–40% B-roll
 
 - **3D/2D** (`three_3d`): ação, humor, dramatização, física. Personagens Stick-Bean com expressão (neutro, desconfiado, furioso, chocado, sorrindo, suando_frio, olhar_fixo, triste, pensativo, gritando) e ação (idle, walk, run, point, hold, panic, fall, wave, cheer).
@@ -65,6 +88,7 @@ slug: <slug> · duração alvo: 70s · palavras: 178
 ## Checklist antes de entregar
 
 - [ ] 165–190 palavras na `narration.txt` (conte!) e duração estimada de 65–75s
+- [ ] `estrutura` escolhida e diferente dos 3 episódios mais recentes
 - [ ] Gancho em 1 frase, com imagem literal
 - [ ] 2–3 gags visuais com texto em prop
 - [ ] Pergunta de virada + nome do fenômeno + explicação com fato verificável
