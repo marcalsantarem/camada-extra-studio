@@ -38,6 +38,8 @@ export const Keyframe = <T extends z.ZodTypeAny>(value: T) => z.object({ atMs: M
 export const Character = z.object({
   id: z.string(),
   name: z.string().optional(),
+  /** Arte do personagem: Stick-Bean (padrão) ou emu (mesmas expressões/ações; acessórios ignorados). */
+  species: z.enum(["stickbean", "emu"]).default("stickbean"),
   position: Vec3.describe("posição no chão (y=0)"),
   /** Para onde o personagem anda ao longo da cena (opcional). */
   moveTo: Vec3.optional(),

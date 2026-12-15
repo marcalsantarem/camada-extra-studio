@@ -251,6 +251,14 @@
                     "name": {
                       "type": "string"
                     },
+                    "species": {
+                      "default": "stickbean",
+                      "type": "string",
+                      "enum": [
+                        "stickbean",
+                        "emu"
+                      ]
+                    },
                     "position": {
                       "type": "array",
                       "prefixItems": [
