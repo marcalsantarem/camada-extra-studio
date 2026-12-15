@@ -24,7 +24,7 @@ Evidência: `contact_sheet_r2.jpg`. Todos os itens da rodada 1 resolvidos, excet
 | 09.35 | three_3d:sem-catapulta | placa ainda encostava na borda direita; no push-in o Santos passou a cortar à esquerda | camera[0] [0.4,1.8,8]→[0,1.8,9.8]; camera[1] →[0,1.85,9.1], lookAt x 0, fov 50 |
 | final | áudio | true peak +0,2 dBFS (risco de distorção) | limitador `alimiter` em -1,5 dBFS no pós (vídeo copiado, sem re-encode) |
 
-## Final — APROVADO (com pendência de B-roll)
+## Final — APROVADO
 Evidência: `contact_sheet_final_catapulta.jpg`, `out/santos-dumont-14bis_final.mp4`.
 1080x1920 · h264 + aac · 15,02s · -13,8 LUFS · pico -1,3 dBFS · nenhum silêncio > 0,5s.
 
@@ -36,5 +36,11 @@ Evidência: `contact_sheet_final_catapulta.jpg`, `out/santos-dumont-14bis_final.
 - Áudio: -13,7 LUFS e pico +0,2 dBFS → -13,8 LUFS e pico -1,3 dBFS.
 
 ### Pendente
-- Foto histórica real em `foto-14bis` (hoje: `broll/PENDENTE_voo14bis.jpg`). Download bloqueado pela rede (`thumb.wikimedia.org`); combinar depois.
 - Avião é geometria simples; trocar por um modelo .glb CC0 numa próxima rodada.
+
+## B-roll real (rodada 3)
+Placeholder trocado pela foto do 14-bis em voo em Bagatelle (23/10/1906), domínio público, acervo Museu Paulista da USP via Wikimedia Commons (`broll/voo14bis_1.jpg`, crédito em `broll/manifest.json` e `assets/CREDITS.md`). Evidência: `contact_sheet_final_broll.jpg`.
+- Rótulos dos destaques agora alinham à direita do destaque (componente), para nunca ficarem atrás do PiP.
+- Ken Burns reduzido (1.35 → 1.12) e centrado no avião.
+- Validador: 0 avisos. Áudio final: -13,8 LUFS, pico -1,3 dBFS.
+- Obs.: a foto é do voo de 23/10 (60 m); o de 220 m foi em 12/11/1906. O destaque "220 METROS" acompanha a narração, não a foto específica.

@@ -139,9 +139,10 @@ export const ArchivalBRollScene: React.FC<{ scene: ArchivalSceneSpec }> = ({ sce
                 <div
                   style={{
                     position: "absolute",
-                    left: x * cardW,
+                    // alinhado à direita do destaque: o PiP fica sempre no canto inferior esquerdo
+                    left: (x + w) * cardW,
                     top: (y + hh) * cardH + 10 / kb.s,
-                    transform: `scale(${1 / kb.s})`,
+                    transform: `scale(${1 / kb.s}) translateX(-100%)`,
                     transformOrigin: "0 0",
                     background: c,
                     color: colors.background,
