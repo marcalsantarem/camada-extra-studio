@@ -132,6 +132,85 @@ export const StylizedSet: React.FC<{ setting: ThreeSceneSpec["setting"]; seed: s
           ))}
         </>
       );
+    case "workshop":
+      // interior de oficina/gráfica: assoalho, paredes, janelas com o céu, lâmpadas e máquina ao fundo
+      return (
+        <>
+          <Ground color="#9C7650" />
+          {Array.from({ length: 14 }, (_, i) => (
+            <mesh key={`tabua${i}`} rotation={[-Math.PI / 2, 0, 0]} position={[-13 + i * 2, 0.004, -2]}>
+              <planeGeometry args={[0.06, 30]} />
+              <meshBasicMaterial color="#6E4F33" toneMapped={false} />
+            </mesh>
+          ))}
+          {/* parede do fundo com duas janelas (vãos mostram o céu) */}
+          {[
+            [-7.5, 5],
+            [7.5, 5],
+            [0, 2.6],
+          ].map(([x, w], i) => (
+            <mesh key={`parede${i}`} position={[x, i === 2 ? 0.9 : 3.5, -5]} receiveShadow>
+              <boxGeometry args={[w, i === 2 ? 1.8 : 7, 0.3]} />
+              <meshToonMaterial color="#E4D5B7" />
+            </mesh>
+          ))}
+          {[-4, 4].map((x) => (
+            <mesh key={`pil${x}`} position={[x, 3.5, -5]} receiveShadow>
+              <boxGeometry args={[2.2, 7, 0.3]} />
+              <meshToonMaterial color="#E4D5B7" />
+            </mesh>
+          ))}
+          <mesh position={[0, 5.3, -5]}>
+            <boxGeometry args={[30, 3.4, 0.3]} />
+            <meshToonMaterial color="#E4D5B7" />
+          </mesh>
+          {/* rodapé e paredes laterais */}
+          <mesh position={[0, 0.25, -4.8]}>
+            <boxGeometry args={[30, 0.5, 0.1]} />
+            <meshToonMaterial color="#7A3B2E" />
+          </mesh>
+          {[-1, 1].map((sgn) => (
+            <mesh key={`lat${sgn}`} position={[sgn * 9, 3.5, 3]} rotation={[0, Math.PI / 2, 0]} receiveShadow>
+              <boxGeometry args={[16, 7, 0.3]} />
+              <meshToonMaterial color="#D8C7A5" />
+            </mesh>
+          ))}
+          {/* lâmpadas penduradas */}
+          {[-2.5, 2.5].map((x) => (
+            <group key={`lamp${x}`} position={[x, 4.6, -1.5]}>
+              <mesh position={[0, 0.6, 0]}>
+                <cylinderGeometry args={[0.02, 0.02, 1.2, 6]} />
+                <meshBasicMaterial color="#0D1117" />
+              </mesh>
+              <mesh>
+                <coneGeometry args={[0.45, 0.4, 16, 1, true]} />
+                <meshToonMaterial color="#1F2937" side={2} />
+              </mesh>
+              <mesh position={[0, -0.15, 0]}>
+                <sphereGeometry args={[0.14, 12, 8]} />
+                <meshBasicMaterial color="#FFE7A3" toneMapped={false} />
+              </mesh>
+            </group>
+          ))}
+          {/* prensa ao fundo: corpo, rolos e volante */}
+          <group position={[-3.6, 0, -3.6]}>
+            <mesh position={[0, 0.8, 0]} castShadow>
+              <boxGeometry args={[2.2, 1.6, 1.2]} />
+              <meshToonMaterial color="#374151" />
+            </mesh>
+            {[0.45, 1.25].map((y) => (
+              <mesh key={y} position={[0, 1.65 + y * 0.2, 0]} rotation={[0, 0, Math.PI / 2]} castShadow>
+                <cylinderGeometry args={[0.22, 0.22, 2.4, 16]} />
+                <meshToonMaterial color="#9CA3AF" />
+              </mesh>
+            ))}
+            <mesh position={[1.25, 1.1, 0.2]} rotation={[0, Math.PI / 2, 0]}>
+              <torusGeometry args={[0.55, 0.07, 8, 24]} />
+              <meshToonMaterial color="#EF4444" />
+            </mesh>
+          </group>
+        </>
+      );
     case "stage":
       return (
         <>

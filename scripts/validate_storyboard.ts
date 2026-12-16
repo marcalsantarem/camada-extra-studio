@@ -47,7 +47,11 @@ for (const s of sb.scenes) {
     for (const h of s.highlights) changes.push(h.atMs);
   }
 }
+for (const st of sb.stamps) changes.push(st.atMs); // carimbo batendo muda o quadro
 changes.push(sb.durationMs);
+for (const st of sb.stamps)
+  if (st.x < 0.2 || st.x > 0.75 || st.y < 0.12 || st.y > 0.62)
+    warnings.push(`carimbo "${st.text}" @ ${fmt(st.atMs)} perto da borda/legenda (x 0.2–0.75, y 0.12–0.62)`);
 const uniq = [...new Set(changes)].sort((a, b) => a - b);
 const gaps = uniq.slice(1).map((t, i) => [uniq[i], t - uniq[i]] as const);
 for (const [at, g] of gaps) if (g > 4000) warnings.push(`composição parada por ${fmt(g)} a partir de ${fmt(at)} (guia: nova composição a cada 1,5–3,5s)`);

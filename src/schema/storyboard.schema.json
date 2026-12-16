@@ -152,6 +152,67 @@
         "keys"
       ]
     },
+    "stamps": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "atMs": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "toMs": {
+            "description": "some depois disso; sem toMs fica até o fim da cena em que entrou",
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "text": {
+            "type": "string"
+          },
+          "color": {
+            "default": "primary",
+            "type": "string",
+            "enum": [
+              "primary",
+              "accent",
+              "secondary"
+            ]
+          },
+          "x": {
+            "default": 0.5,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "y": {
+            "default": 0.35,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "rotation": {
+            "default": -8,
+            "type": "number",
+            "minimum": -30,
+            "maximum": 30
+          },
+          "size": {
+            "default": 84,
+            "description": "px da fonte no 1080x1920",
+            "type": "number",
+            "minimum": 40,
+            "maximum": 160
+          }
+        },
+        "required": [
+          "atMs",
+          "text"
+        ]
+      }
+    },
     "durationMs": {
       "type": "integer",
       "minimum": 0,
@@ -261,7 +322,8 @@
                   "road",
                   "city_street",
                   "hangar",
-                  "stage"
+                  "stage",
+                  "workshop"
                 ]
               },
               "sky": {

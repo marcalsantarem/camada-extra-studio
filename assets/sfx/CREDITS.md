@@ -1,6 +1,6 @@
 # Créditos de SFX e trilhas — Camada Extra
 
-Gerado por `scripts/fetch_sfx.py` em 2026-12-15.
+Gerado por `scripts/fetch_sfx.py` em 2026-12-16.
 CC0 não exige atribuição, mas registramos a origem de cada arquivo.
 
 | ID | Status | Fonte | Título | Autor | Licença | Link |
@@ -22,6 +22,7 @@ CC0 não exige atribuição, mas registramos a origem de cada arquivo.
 | `cannon_boom` | real | freesound | Explosion.mp3 | florianreichelt | CC0 1.0 | [link](https://freesound.org/people/florianreichelt/sounds/563010/) |
 | `fire_ignite` | real | freesound | Match Ignite (No Strike) | brachern | CC0 1.0 | [link](https://freesound.org/people/brachern/sounds/398448/) |
 | `metal_clang` | real | freesound | HeavyRingingClang.mp3 | wilhellboy | CC0 1.0 | [link](https://freesound.org/people/wilhellboy/sounds/351370/) |
+| `stamp_hit` | real | freesound | traditional stamp.wav | I.fekry | CC0 1.0 | [link](https://freesound.org/people/I.fekry/sounds/470710/) |
 | `camera_click` | real | freesound | Pentax K1000 Camera Shutter.wav | yfjesse | CC0 1.0 | [link](https://freesound.org/people/yfjesse/sounds/579883/) |
 | `sub_bass_drop` | real | freesound | SUB OCEANO C.wav | uzerx | CC0 1.0 | [link](https://freesound.org/people/uzerx/sounds/81147/) |
 | `tension_riser` | real | freesound | Simple Riser | SoundEffectsForAll | CC0 1.0 | [link](https://freesound.org/people/SoundEffectsForAll/sounds/840719/) |

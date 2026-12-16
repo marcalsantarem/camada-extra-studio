@@ -120,7 +120,7 @@ const SceneBase = z.object({
 
 export const ThreeScene = SceneBase.extend({
   sceneType: z.literal("three_3d"),
-  setting: z.enum(["field", "road", "city_street", "hangar", "stage"]),
+  setting: z.enum(["field", "road", "city_street", "hangar", "stage", "workshop"]),
   sky: z.array(SkyKey).min(1),
   camera: z.array(CameraKey).min(1),
   characters: z.array(Character).default([]),
@@ -216,6 +216,19 @@ export const Scoreboard = z.object({
 });
 export type ScoreboardSpec = z.infer<typeof Scoreboard>;
 
+/** Carimbo que "bate" na tela (estrutura dossiê, documentos, vereditos). Posição normalizada no quadro. */
+export const Stamp = z.object({
+  atMs: Ms,
+  toMs: Ms.optional().describe("some depois disso; sem toMs fica até o fim da cena em que entrou"),
+  text: z.string(),
+  color: z.enum(["primary", "accent", "secondary"]).default("primary"),
+  x: z.number().min(0).max(1).default(0.5),
+  y: z.number().min(0).max(1).default(0.35),
+  rotation: z.number().min(-30).max(30).default(-8),
+  size: z.number().min(40).max(160).default(84).describe("px da fonte no 1080x1920"),
+});
+export type StampSpec = z.infer<typeof Stamp>;
+
 export const Storyboard = z
   .object({
     slug: z.string().regex(/^[a-z0-9-]+$/),
@@ -225,6 +238,7 @@ export const Storyboard = z
     badge: z.enum(["HISTORIA", "CIENCIA", "MISTERIOS"]),
     estrutura: z.enum(ESTRUTURAS).optional().describe("estrutura do episódio; o validador avisa se repetir os últimos episódios"),
     scoreboard: Scoreboard.optional(),
+    stamps: z.array(Stamp).default([]),
     durationMs: Ms,
     audio: z.object({
       narration: z.string(),
