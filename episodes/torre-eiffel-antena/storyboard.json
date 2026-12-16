@@ -1,0 +1,1672 @@
+{
+ "slug": "torre-eiffel-antena",
+ "title": "A Torre Eiffel ia virar sucata (piloto)",
+ "badge": "HISTORIA",
+ "estrutura": "fim_primeiro",
+ "hostVariant": "cientista",
+ "brandWatermark": true,
+ "brandOutro": {
+  "durationMs": 1200,
+  "tagline": "@camadaextratv"
+ },
+ "durationMs": 26900,
+ "audio": {
+  "narration": "episodes/torre-eiffel-antena/audio/narration.mp3",
+  "captions": "episodes/torre-eiffel-antena/audio/captions.json",
+  "bgm": {
+   "id": "bgm_quirky",
+   "volume": 0.18
+  }
+ },
+ "emphasis": [
+  {
+   "word": "desmontada",
+   "color": "primary"
+  },
+  {
+   "word": "eiffel",
+   "color": "accent"
+  },
+  {
+   "word": "1889",
+   "color": "accent"
+  },
+  {
+   "word": "validade",
+   "color": "primary"
+  },
+  {
+   "word": "vinte",
+   "color": "accent"
+  },
+  {
+   "word": "1909",
+   "color": "primary"
+  },
+  {
+   "word": "sucata",
+   "color": "primary"
+  },
+  {
+   "word": "antena",
+   "color": "primary"
+  },
+  {
+   "word": "rádio",
+   "color": "accent"
+  },
+  {
+   "word": "exército",
+   "color": "accent"
+  },
+  {
+   "word": "setenta",
+   "color": "primary"
+  },
+  {
+   "word": "paris",
+   "color": "accent"
+  }
+ ],
+ "stamps": [
+  {
+   "atMs": 1617,
+   "toMs": 2980,
+   "text": "DESMONTAR",
+   "color": "primary",
+   "x": 0.5,
+   "y": 0.56,
+   "rotation": -8,
+   "size": 88
+  },
+  {
+   "atMs": 10328,
+   "toMs": 11380,
+   "text": "SUCATA?",
+   "color": "primary",
+   "x": 0.5,
+   "y": 0.4,
+   "rotation": 6,
+   "size": 96
+  },
+  {
+   "atMs": 17225,
+   "toMs": 18280,
+   "text": "APROVADO",
+   "color": "accent",
+   "x": 0.5,
+   "y": 0.3,
+   "rotation": -6,
+   "size": 88
+  }
+ ],
+ "graphics": [
+  {
+   "kind": "title_card",
+   "startMs": 4100,
+   "endMs": 5350,
+   "title": "1889",
+   "subtitle": "EXPOSIÇÃO UNIVERSAL",
+   "y": 0.2,
+   "color": "secondary"
+  },
+  {
+   "kind": "stat",
+   "startMs": 6846,
+   "endMs": 8150,
+   "value": 20,
+   "suffix": " ANOS",
+   "label": "PRAZO DA CONCESSÃO",
+   "countMs": 400,
+   "y": 0.25,
+   "color": "accent"
+  },
+  {
+   "kind": "title_card",
+   "startMs": 8319,
+   "endMs": 11350,
+   "title": "1909",
+   "subtitle": "FIM DO PRAZO",
+   "y": 0.2,
+   "color": "primary"
+  },
+  {
+   "kind": "flow_nodes",
+   "startMs": 13386,
+   "endMs": 16350,
+   "y": 0.2,
+   "title": "O PLANO DE EIFFEL",
+   "accentColor": "secondary",
+   "nodes": [
+    {
+     "label": "TORRE",
+     "atMs": 13386
+    },
+    {
+     "label": "ANTENA",
+     "atMs": 14513
+    },
+    {
+     "label": "RÁDIO",
+     "atMs": 15417
+    }
+   ]
+  },
+  {
+   "kind": "before_after",
+   "startMs": 18364,
+   "endMs": 21250,
+   "y": 0.2,
+   "title": "CONCESSÃO",
+   "switchAtMs": 19435,
+   "before": {
+    "label": "1909",
+    "value": "DESMONTAR",
+    "color": "#EF4444"
+   },
+   "after": {
+    "label": "1910",
+    "value": "+70 ANOS",
+    "color": "#22C55E"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "id": "abre",
+   "sceneType": "archival_broll",
+   "startMs": 0,
+   "endMs": 3000,
+   "note": "Essa torre era pra ter sido desmontada.",
+   "image": "episodes/torre-eiffel-antena/broll/torre_sobe.jpg",
+   "credit": {
+    "title": "Panorama of Eiffel Tower",
+    "author": "James H. White / Edison Manufacturing Co.",
+    "source": "Internet Archive",
+    "license": "Domínio público",
+    "url": "https://archive.org/details/silent-panorama-of-eiffel-tower",
+    "year": "1900"
+   },
+   "label": "[ PARIS · 1900 ]",
+   "kenBurns": {
+    "from": {
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 1.1
+    },
+    "to": {
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 1.35
+    }
+   },
+   "highlights": [
+    {
+     "atMs": 600,
+     "rect": [
+      0.22,
+      0.05,
+      0.56,
+      0.9
+     ],
+     "color": "primary",
+     "style": "circle"
+    }
+   ],
+   "hostOverlay": {
+    "corner": "bottom-left",
+    "hostVariant": "cientista",
+    "movement": "apontando",
+    "expression": "chocado",
+    "display": "sprite",
+    "scale": 0.85
+   },
+   "video": {
+    "src": "episodes/torre-eiffel-antena/broll/torre_sobe.mp4",
+    "fromSec": 0
+   }
+  },
+  {
+   "id": "nasce",
+   "sceneType": "three_3d",
+   "startMs": 3000,
+   "endMs": 5400,
+   "setting": "field",
+   "note": "A Torre Eiffel nasceu em 1889 com prazo de validade:",
+   "sky": [
+    {
+     "atMs": 3000,
+     "preset": "day"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 3000,
+     "position": [
+      0,
+      1.8,
+      7.5
+     ],
+     "lookAt": [
+      0,
+      2.0,
+      -2.5
+     ],
+     "fov": 50,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 4100,
+     "position": [
+      0.6,
+      1.6,
+      6.4
+     ],
+     "lookAt": [
+      0,
+      1.8,
+      -2.5
+     ],
+     "fov": 48,
+     "ease": "whip"
+    },
+    {
+     "atMs": 5400,
+     "position": [
+      0.6,
+      1.6,
+      6.1
+     ],
+     "lookAt": [
+      0,
+      1.8,
+      -2.5
+     ],
+     "fov": 48,
+     "ease": "linear"
+    }
+   ],
+   "transitionIn": "whip",
+   "props": [
+    {
+     "type": "block",
+     "id": "t_base",
+     "shape": "cone",
+     "position": [
+      0.0,
+      1.0,
+      -3.0
+     ],
+     "size": [
+      2.6,
+      2.0,
+      2.6
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_and1",
+     "shape": "box",
+     "position": [
+      0.0,
+      2.05,
+      -3.0
+     ],
+     "size": [
+      1.5,
+      0.14,
+      1.5
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_corpo",
+     "shape": "cone",
+     "position": [
+      0.0,
+      3.3,
+      -3.0
+     ],
+     "size": [
+      1.1,
+      2.6,
+      1.1
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_and2",
+     "shape": "box",
+     "position": [
+      0.0,
+      3.1,
+      -3.0
+     ],
+     "size": [
+      0.75,
+      0.1,
+      0.75
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_topo",
+     "shape": "box",
+     "position": [
+      0.0,
+      4.62,
+      -3.0
+     ],
+     "size": [
+      0.26,
+      0.22,
+      0.26
+     ],
+     "color": "#7A4E2D"
+    }
+   ],
+   "particles": [
+    {
+     "atMs": 4100,
+     "kind": "sparkle",
+     "position": [
+      0,
+      3.5,
+      -3
+     ],
+     "count": 30
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "species": "host",
+     "hostVariant": "cientista",
+     "position": [
+      1.0,
+      0,
+      0.6
+     ],
+     "facing": "left",
+     "scale": 1.0,
+     "expressions": [
+      {
+       "atMs": 3000,
+       "expression": "curioso"
+      }
+     ],
+     "movements": [
+      {
+       "atMs": 3000,
+       "movement": "andando"
+      },
+      {
+       "atMs": 4100,
+       "movement": "apontando"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prazo",
+   "sceneType": "three_3d",
+   "startMs": 5400,
+   "endMs": 8200,
+   "setting": "stage",
+   "note": "prazo de validade: vinte anos.",
+   "sky": [
+    {
+     "atMs": 5400,
+     "preset": "day"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 5400,
+     "position": [
+      0,
+      2.0,
+      5.8
+     ],
+     "lookAt": [
+      0,
+      1.95,
+      0
+     ],
+     "fov": 45,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 6846,
+     "position": [
+      0.2,
+      2.0,
+      5.0
+     ],
+     "lookAt": [
+      0,
+      1.95,
+      0
+     ],
+     "fov": 44,
+     "ease": "whip"
+    },
+    {
+     "atMs": 8200,
+     "position": [
+      0.2,
+      2.0,
+      4.8
+     ],
+     "lookAt": [
+      0,
+      1.95,
+      0
+     ],
+     "fov": 44,
+     "ease": "linear"
+    }
+   ],
+   "transitionIn": "cut",
+   "props": [
+    {
+     "type": "face_prop",
+     "id": "contrato",
+     "kind": "paper",
+     "position": [
+      0.6,
+      0.5,
+      -0.2
+     ],
+     "color": "#F4EFE6",
+     "expressions": [
+      {
+       "atMs": 5400,
+       "expression": "neutro"
+      },
+      {
+       "atMs": 6846,
+       "expression": "suando_frio"
+      }
+     ],
+     "scale": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "species": "host",
+     "hostVariant": "cientista",
+     "position": [
+      -0.2,
+      0.5,
+      0.2
+     ],
+     "facing": "right",
+     "scale": 1.0,
+     "expressions": [
+      {
+       "atMs": 5400,
+       "expression": "desconfiado"
+      },
+      {
+       "atMs": 6846,
+       "expression": "suando_frio"
+      }
+     ],
+     "movements": [
+      {
+       "atMs": 5400,
+       "movement": "segurando"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sucata",
+   "sceneType": "three_3d",
+   "startMs": 8200,
+   "endMs": 11400,
+   "setting": "field",
+   "note": "Em 1909, podia virar sucata.",
+   "sky": [
+    {
+     "atMs": 8200,
+     "preset": "storm"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 8200,
+     "position": [
+      0,
+      1.6,
+      7.0
+     ],
+     "lookAt": [
+      0,
+      1.9,
+      -2.5
+     ],
+     "fov": 50,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 10328,
+     "position": [
+      0.4,
+      1.3,
+      5.6
+     ],
+     "lookAt": [
+      0,
+      1.4,
+      -1.0
+     ],
+     "fov": 48,
+     "ease": "whip"
+    },
+    {
+     "atMs": 11400,
+     "position": [
+      0.4,
+      1.3,
+      5.3
+     ],
+     "lookAt": [
+      0,
+      1.4,
+      -1.0
+     ],
+     "fov": 48,
+     "ease": "linear"
+    }
+   ],
+   "transitionIn": "whip",
+   "props": [
+    {
+     "type": "block",
+     "id": "t_base",
+     "shape": "cone",
+     "position": [
+      0.0,
+      1.0,
+      -3.0
+     ],
+     "size": [
+      2.6,
+      2.0,
+      2.6
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_and1",
+     "shape": "box",
+     "position": [
+      0.0,
+      2.05,
+      -3.0
+     ],
+     "size": [
+      1.5,
+      0.14,
+      1.5
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_corpo",
+     "shape": "cone",
+     "position": [
+      0.0,
+      3.3,
+      -3.0
+     ],
+     "size": [
+      1.1,
+      2.6,
+      1.1
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_and2",
+     "shape": "box",
+     "position": [
+      0.0,
+      3.1,
+      -3.0
+     ],
+     "size": [
+      0.75,
+      0.1,
+      0.75
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_topo",
+     "shape": "box",
+     "position": [
+      0.0,
+      4.62,
+      -3.0
+     ],
+     "size": [
+      0.26,
+      0.22,
+      0.26
+     ],
+     "color": "#7A4E2D"
+    }
+   ],
+   "particles": [
+    {
+     "atMs": 10328,
+     "kind": "dust",
+     "position": [
+      0,
+      0.3,
+      -2.4
+     ],
+     "count": 40
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "species": "host",
+     "hostVariant": "cientista",
+     "position": [
+      0.9,
+      0,
+      0.4
+     ],
+     "facing": "camera",
+     "scale": 1.0,
+     "expressions": [
+      {
+       "atMs": 8200,
+       "expression": "suando_frio"
+      },
+      {
+       "atMs": 10328,
+       "expression": "chocado"
+      }
+     ],
+     "movements": [
+      {
+       "atMs": 8200,
+       "movement": "parado"
+      },
+      {
+       "atMs": 10328,
+       "movement": "em_panico"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saida",
+   "sceneType": "archival_broll",
+   "startMs": 11400,
+   "endMs": 13300,
+   "note": "Gustave Eiffel achou a saída:",
+   "image": "episodes/torre-eiffel-antena/broll/trocadero.jpg",
+   "credit": {
+    "title": "Eiffel Tower from Trocadero Palace",
+    "author": "James H. White / Edison Manufacturing Co.",
+    "source": "Internet Archive",
+    "license": "Domínio público",
+    "url": "https://archive.org/details/silent-eiffel-tower-from-trocadero-palace",
+    "year": "1900"
+   },
+   "label": "[ VISTA DO TROCADÉRO · 1900 ]",
+   "kenBurns": {
+    "from": {
+     "x": 0.4,
+     "y": 0.3,
+     "scale": 1.2
+    },
+    "to": {
+     "x": 0.4,
+     "y": 0.3,
+     "scale": 1.45
+    }
+   },
+   "highlights": [
+    {
+     "atMs": 12672,
+     "rect": [
+      0.22,
+      0.0,
+      0.4,
+      0.45
+     ],
+     "color": "accent",
+     "style": "lens"
+    }
+   ],
+   "video": {
+    "src": "episodes/torre-eiffel-antena/broll/trocadero.mp4",
+    "fromSec": 0
+   }
+  },
+  {
+   "id": "antena",
+   "sceneType": "three_3d",
+   "startMs": 13300,
+   "endMs": 16400,
+   "setting": "field",
+   "note": "transformou a torre numa antena gigante de rádio.",
+   "sky": [
+    {
+     "atMs": 13300,
+     "preset": "sunset"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 13300,
+     "position": [
+      0,
+      2.2,
+      8.0
+     ],
+     "lookAt": [
+      0,
+      2.6,
+      -2.5
+     ],
+     "fov": 52,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 14513,
+     "position": [
+      0.3,
+      4.6,
+      3.6
+     ],
+     "lookAt": [
+      0,
+      4.9,
+      -3.0
+     ],
+     "fov": 44,
+     "ease": "whip"
+    },
+    {
+     "atMs": 16400,
+     "position": [
+      0.3,
+      4.6,
+      3.3
+     ],
+     "lookAt": [
+      0,
+      4.9,
+      -3.0
+     ],
+     "fov": 44,
+     "ease": "linear"
+    }
+   ],
+   "transitionIn": "flash",
+   "props": [
+    {
+     "type": "block",
+     "id": "t_base",
+     "shape": "cone",
+     "position": [
+      0.0,
+      1.0,
+      -3.0
+     ],
+     "size": [
+      2.6,
+      2.0,
+      2.6
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_and1",
+     "shape": "box",
+     "position": [
+      0.0,
+      2.05,
+      -3.0
+     ],
+     "size": [
+      1.5,
+      0.14,
+      1.5
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_corpo",
+     "shape": "cone",
+     "position": [
+      0.0,
+      3.3,
+      -3.0
+     ],
+     "size": [
+      1.1,
+      2.6,
+      1.1
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_and2",
+     "shape": "box",
+     "position": [
+      0.0,
+      3.1,
+      -3.0
+     ],
+     "size": [
+      0.75,
+      0.1,
+      0.75
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_topo",
+     "shape": "box",
+     "position": [
+      0.0,
+      4.62,
+      -3.0
+     ],
+     "size": [
+      0.26,
+      0.22,
+      0.26
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_antena",
+     "shape": "cylinder",
+     "position": [
+      0.0,
+      5.15,
+      -3.0
+     ],
+     "size": [
+      0.05,
+      0.9,
+      0.05
+     ],
+     "color": "#D1D5DB"
+    },
+    {
+     "type": "block",
+     "id": "t_luz",
+     "shape": "sphere",
+     "position": [
+      0.0,
+      5.62,
+      -3.0
+     ],
+     "size": [
+      0.16,
+      0.16,
+      0.16
+     ],
+     "color": "#EF4444"
+    }
+   ],
+   "particles": [
+    {
+     "atMs": 14513,
+     "kind": "sparkle",
+     "position": [
+      0,
+      5.6,
+      -3
+     ],
+     "count": 50,
+     "scale": 0.7
+    },
+    {
+     "atMs": 15417,
+     "kind": "sparkle",
+     "position": [
+      0,
+      5.6,
+      -3
+     ],
+     "count": 40,
+     "scale": 0.8
+    }
+   ]
+  },
+  {
+   "id": "exercito",
+   "sceneType": "three_3d",
+   "startMs": 16400,
+   "endMs": 18300,
+   "setting": "field",
+   "note": "O exército adorou.",
+   "sky": [
+    {
+     "atMs": 16400,
+     "preset": "sunset"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 16400,
+     "position": [
+      0,
+      1.5,
+      5.6
+     ],
+     "lookAt": [
+      0,
+      1.25,
+      0
+     ],
+     "fov": 46,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 18300,
+     "position": [
+      0,
+      1.45,
+      5.0
+     ],
+     "lookAt": [
+      0,
+      1.25,
+      0
+     ],
+     "fov": 46,
+     "ease": "linear"
+    }
+   ],
+   "transitionIn": "whip",
+   "props": [
+    {
+     "type": "block",
+     "id": "t_base",
+     "shape": "cone",
+     "position": [
+      0.0,
+      1.0,
+      -5.0
+     ],
+     "size": [
+      2.6,
+      2.0,
+      2.6
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_and1",
+     "shape": "box",
+     "position": [
+      0.0,
+      2.05,
+      -5.0
+     ],
+     "size": [
+      1.5,
+      0.14,
+      1.5
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_corpo",
+     "shape": "cone",
+     "position": [
+      0.0,
+      3.3,
+      -5.0
+     ],
+     "size": [
+      1.1,
+      2.6,
+      1.1
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_and2",
+     "shape": "box",
+     "position": [
+      0.0,
+      3.1,
+      -5.0
+     ],
+     "size": [
+      0.75,
+      0.1,
+      0.75
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_topo",
+     "shape": "box",
+     "position": [
+      0.0,
+      4.62,
+      -5.0
+     ],
+     "size": [
+      0.26,
+      0.22,
+      0.26
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_antena",
+     "shape": "cylinder",
+     "position": [
+      0.0,
+      5.15,
+      -5.0
+     ],
+     "size": [
+      0.05,
+      0.9,
+      0.05
+     ],
+     "color": "#D1D5DB"
+    },
+    {
+     "type": "block",
+     "id": "t_luz",
+     "shape": "sphere",
+     "position": [
+      0.0,
+      5.62,
+      -5.0
+     ],
+     "size": [
+      0.16,
+      0.16,
+      0.16
+     ],
+     "color": "#EF4444"
+    }
+   ],
+   "characters": [
+    {
+     "id": "s1",
+     "species": "stickbean",
+     "position": [
+      -0.6,
+      0,
+      0
+     ],
+     "bodyColor": "#E5E7EB",
+     "facing": "camera",
+     "expressions": [
+      {
+       "atMs": 16400,
+       "expression": "olhar_fixo"
+      },
+      {
+       "atMs": 17225,
+       "expression": "sorrindo"
+      }
+     ],
+     "actions": [
+      {
+       "atMs": 16400,
+       "action": "idle"
+      },
+      {
+       "atMs": 17225,
+       "action": "cheer"
+      }
+     ],
+     "accessories": [
+      "quepe"
+     ],
+     "outfit": "uniforme",
+     "outfitColor": "#4B5320",
+     "scale": 0.85
+    },
+    {
+     "id": "s2",
+     "species": "stickbean",
+     "position": [
+      0.6,
+      0,
+      0
+     ],
+     "bodyColor": "#E5E7EB",
+     "facing": "camera",
+     "expressions": [
+      {
+       "atMs": 16400,
+       "expression": "olhar_fixo"
+      },
+      {
+       "atMs": 17225,
+       "expression": "sorrindo"
+      }
+     ],
+     "actions": [
+      {
+       "atMs": 16400,
+       "action": "idle"
+      },
+      {
+       "atMs": 17225,
+       "action": "cheer"
+      }
+     ],
+     "accessories": [
+      "quepe"
+     ],
+     "outfit": "uniforme",
+     "outfitColor": "#4B5320",
+     "scale": 0.85
+    }
+   ]
+  },
+  {
+   "id": "setenta",
+   "sceneType": "three_3d",
+   "startMs": 18300,
+   "endMs": 21300,
+   "setting": "stage",
+   "note": "Resultado: mais setenta anos de vida.",
+   "sky": [
+    {
+     "atMs": 18300,
+     "preset": "day"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 18300,
+     "position": [
+      0,
+      1.95,
+      5.0
+     ],
+     "lookAt": [
+      0,
+      1.85,
+      0
+     ],
+     "fov": 45,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 21300,
+     "position": [
+      0,
+      1.95,
+      4.4
+     ],
+     "lookAt": [
+      0,
+      1.85,
+      0
+     ],
+     "fov": 44,
+     "ease": "linear"
+    }
+   ],
+   "transitionIn": "zoom",
+   "characters": [
+    {
+     "id": "host",
+     "species": "host",
+     "hostVariant": "cientista",
+     "position": [
+      0,
+      0.5,
+      0
+     ],
+     "facing": "camera",
+     "scale": 1.0,
+     "expressions": [
+      {
+       "atMs": 18300,
+       "expression": "curioso"
+      },
+      {
+       "atMs": 19435,
+       "expression": "chocado"
+      }
+     ],
+     "movements": [
+      {
+       "atMs": 18300,
+       "movement": "parado"
+      },
+      {
+       "atMs": 19435,
+       "movement": "pulando"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "simbolo",
+   "sceneType": "archival_broll",
+   "startMs": 21300,
+   "endMs": 24100,
+   "note": "Quem salvou o maior símbolo de Paris?",
+   "image": "episodes/torre-eiffel-antena/broll/multidao.jpg",
+   "credit": {
+    "title": "Panorama of Eiffel Tower",
+    "author": "James H. White / Edison Manufacturing Co.",
+    "source": "Internet Archive",
+    "license": "Domínio público",
+    "url": "https://archive.org/details/silent-panorama-of-eiffel-tower",
+    "year": "1900"
+   },
+   "label": "[ EXPOSIÇÃO DE PARIS · 1900 ]",
+   "kenBurns": {
+    "from": {
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 1.1
+    },
+    "to": {
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 1.3
+    }
+   },
+   "highlights": [],
+   "hostOverlay": {
+    "corner": "bottom-left",
+    "hostVariant": "cientista",
+    "movement": "parado",
+    "expression": "desconfiado",
+    "display": "sprite",
+    "scale": 0.85
+   },
+   "video": {
+    "src": "episodes/torre-eiffel-antena/broll/multidao.mp4",
+    "fromSec": 0
+   }
+  },
+  {
+   "id": "fim",
+   "sceneType": "three_3d",
+   "startMs": 24100,
+   "endMs": 26900,
+   "setting": "field",
+   "note": "Uma antena.",
+   "sky": [
+    {
+     "atMs": 24100,
+     "preset": "sunset"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 24100,
+     "position": [
+      0,
+      2.6,
+      9.0
+     ],
+     "lookAt": [
+      0,
+      3.1,
+      -2.5
+     ],
+     "fov": 52,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 26900,
+     "position": [
+      0,
+      2.6,
+      8.4
+     ],
+     "lookAt": [
+      0,
+      3.1,
+      -2.5
+     ],
+     "fov": 52,
+     "ease": "linear"
+    }
+   ],
+   "transitionIn": "flash",
+   "props": [
+    {
+     "type": "block",
+     "id": "t_base",
+     "shape": "cone",
+     "position": [
+      0.0,
+      1.0,
+      -3.0
+     ],
+     "size": [
+      2.6,
+      2.0,
+      2.6
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_and1",
+     "shape": "box",
+     "position": [
+      0.0,
+      2.05,
+      -3.0
+     ],
+     "size": [
+      1.5,
+      0.14,
+      1.5
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_corpo",
+     "shape": "cone",
+     "position": [
+      0.0,
+      3.3,
+      -3.0
+     ],
+     "size": [
+      1.1,
+      2.6,
+      1.1
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_and2",
+     "shape": "box",
+     "position": [
+      0.0,
+      3.1,
+      -3.0
+     ],
+     "size": [
+      0.75,
+      0.1,
+      0.75
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_topo",
+     "shape": "box",
+     "position": [
+      0.0,
+      4.62,
+      -3.0
+     ],
+     "size": [
+      0.26,
+      0.22,
+      0.26
+     ],
+     "color": "#7A4E2D"
+    },
+    {
+     "type": "block",
+     "id": "t_antena",
+     "shape": "cylinder",
+     "position": [
+      0.0,
+      5.15,
+      -3.0
+     ],
+     "size": [
+      0.05,
+      0.9,
+      0.05
+     ],
+     "color": "#D1D5DB"
+    },
+    {
+     "type": "block",
+     "id": "t_luz",
+     "shape": "sphere",
+     "position": [
+      0.0,
+      5.62,
+      -3.0
+     ],
+     "size": [
+      0.16,
+      0.16,
+      0.16
+     ],
+     "color": "#EF4444"
+    }
+   ],
+   "particles": [
+    {
+     "atMs": 24379,
+     "kind": "sparkle",
+     "position": [
+      0,
+      5.6,
+      -3
+     ],
+     "count": 40,
+     "scale": 0.7
+    }
+   ],
+   "labels": [
+    {
+     "text": "UMA ANTENA",
+     "position": [
+      1.3,
+      5.6,
+      -3.0
+     ],
+     "size": [
+      1.6,
+      0.34
+     ],
+     "bg": "#0D1117",
+     "fg": "#EF4444",
+     "border": "#EF4444",
+     "glow": true,
+     "font": "mono"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "species": "host",
+     "hostVariant": "cientista",
+     "position": [
+      1.1,
+      0,
+      1.6
+     ],
+     "facing": "left",
+     "scale": 1.0,
+     "expressions": [
+      {
+       "atMs": 24100,
+       "expression": "curioso"
+      }
+     ],
+     "movements": [
+      {
+       "atMs": 24100,
+       "movement": "apontando"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "id": "camera_click",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "id": "stamp_hit",
+   "atMs": 1617,
+   "volume": 0.85,
+   "word": "desmontada"
+  },
+  {
+   "id": "whoosh_fast",
+   "atMs": 2960,
+   "volume": 0.5
+  },
+  {
+   "id": "ding_idea",
+   "atMs": 4100,
+   "volume": 0.45,
+   "word": "1889"
+  },
+  {
+   "id": "pop_in",
+   "atMs": 5641,
+   "volume": 0.5,
+   "word": "prazo"
+  },
+  {
+   "id": "sweat_drop",
+   "atMs": 6846,
+   "volume": 0.6,
+   "word": "vinte"
+  },
+  {
+   "id": "whoosh_heavy",
+   "atMs": 8160,
+   "volume": 0.5
+  },
+  {
+   "id": "sub_bass_drop",
+   "atMs": 8319,
+   "volume": 0.5,
+   "word": "1909"
+  },
+  {
+   "id": "metal_clang",
+   "atMs": 10328,
+   "volume": 0.6,
+   "word": "sucata"
+  },
+  {
+   "id": "camera_click",
+   "atMs": 11380,
+   "volume": 0.6
+  },
+  {
+   "id": "ding_idea",
+   "atMs": 12728,
+   "volume": 0.45,
+   "word": "saída"
+  },
+  {
+   "id": "whoosh_fast",
+   "atMs": 13280,
+   "volume": 0.5
+  },
+  {
+   "id": "tension_riser",
+   "atMs": 13400,
+   "volume": 0.35
+  },
+  {
+   "id": "pop_in",
+   "atMs": 14513,
+   "volume": 0.55,
+   "word": "antena"
+  },
+  {
+   "id": "pop_in",
+   "atMs": 15417,
+   "volume": 0.5,
+   "word": "rádio"
+  },
+  {
+   "id": "whoosh_fast",
+   "atMs": 16380,
+   "volume": 0.45
+  },
+  {
+   "id": "stamp_hit",
+   "atMs": 17225,
+   "volume": 0.8,
+   "word": "adorou"
+  },
+  {
+   "id": "cash_register",
+   "atMs": 19435,
+   "volume": 0.55,
+   "word": "setenta"
+  },
+  {
+   "id": "camera_click",
+   "atMs": 21280,
+   "volume": 0.6
+  },
+  {
+   "id": "record_scratch",
+   "atMs": 21645,
+   "volume": 0.45,
+   "word": "salvou"
+  },
+  {
+   "id": "whoosh_heavy",
+   "atMs": 24080,
+   "volume": 0.5
+  },
+  {
+   "id": "vine_boom_soft",
+   "atMs": 24379,
+   "volume": 0.6,
+   "word": "antena"
+  }
+ ]
+}
