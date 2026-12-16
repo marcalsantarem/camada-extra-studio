@@ -1,0 +1,156 @@
+{
+  "channel": "Camada Extra",
+  "handle": "@camadaextratv",
+  "character_role": "Personagem principal do canal — o apresentador/explicador dos casos (host recorrente que conduz a narração, reage aos eventos em 3D e comenta os B-rolls históricos vestindo o figurino compatível com cada tema).",
+  "brand_tokens": {
+    "background": "#0D1117",
+    "primary": "#EF4444",
+    "surface": "#F4EFE6",
+    "secondary": "#06B6D4",
+    "accent": "#F59E0B"
+  },
+  "expressions": [
+    "neutro",
+    "curioso",
+    "chocado",
+    "furioso",
+    "desconfiado",
+    "suando_frio"
+  ],
+  "movements": [
+    "parado",
+    "andando",
+    "correndo",
+    "pulando",
+    "apontando",
+    "segurando",
+    "em_panico",
+    "caindo"
+  ],
+  "variants": [
+    {
+      "id": "padrao",
+      "label": "Personagem Padrão (Explicador Principal)",
+      "default": true,
+      "editorial_use": [
+        "curiosidades_gerais",
+        "gancho",
+        "virada_camada_extra",
+        "outro"
+      ],
+      "sheets": {
+        "expressions": "characters/padrao/expressoes.jpg",
+        "movements": "characters/padrao/movimentos.jpg"
+      }
+    },
+    {
+      "id": "explorador",
+      "label": "Explorador",
+      "editorial_use": [
+        "historia",
+        "geografia",
+        "expedicoes",
+        "arqueologia"
+      ],
+      "sheets": {
+        "expressions_and_movements": "characters/explorador/expressoes-e-movimentos.jpg",
+        "movements": "characters/explorador/movimentos.jpg"
+      }
+    },
+    {
+      "id": "cientista",
+      "label": "Cientista",
+      "editorial_use": [
+        "ciencia",
+        "fisica",
+        "quimica",
+        "biologia",
+        "experimentos"
+      ],
+      "sheets": {
+        "expressions_and_movements": "characters/cientista/expressoes-e-movimentos.jpg",
+        "movements": "characters/cientista/movimentos.jpg"
+      }
+    },
+    {
+      "id": "pirata",
+      "label": "Pirata",
+      "editorial_use": [
+        "historia_maritima",
+        "navegacao",
+        "pirataria"
+      ],
+      "sheets": {
+        "expressions_and_movements": "characters/pirata/expressoes-e-movimentos.jpg",
+        "movements": "characters/pirata/movimentos.jpg"
+      }
+    },
+    {
+      "id": "jornalista",
+      "label": "Jornalista",
+      "editorial_use": [
+        "historia_contemporanea",
+        "investigacao",
+        "arquivos_de_jornal",
+        "historia_do_brasil"
+      ],
+      "sheets": {
+        "expressions_and_movements": "characters/jornalista/expressoes-e-movimentos.jpg",
+        "movements": "characters/jornalista/movimentos.jpg"
+      }
+    },
+    {
+      "id": "aviador",
+      "label": "Aviador (Santos-Dumont)",
+      "editorial_use": [
+        "historia_do_brasil",
+        "aviacao",
+        "invencoes"
+      ],
+      "sheets": {
+        "expressions_and_movements": "characters/aviador/expressoes-e-movimentos.jpg",
+        "movements": "characters/aviador/movimentos.jpg"
+      }
+    },
+    {
+      "id": "astronauta",
+      "label": "Astronauta",
+      "editorial_use": [
+        "espaco",
+        "astronomia",
+        "sci_fi",
+        "ciencia"
+      ],
+      "sheets": {
+        "expressions_and_movements": "characters/astronauta/expressoes-e-movimentos.jpg",
+        "movements": "characters/astronauta/movimentos.jpg"
+      }
+    },
+    {
+      "id": "soldado_romano",
+      "label": "Soldado Romano",
+      "editorial_use": [
+        "historia_antiga",
+        "roma",
+        "guerras_antigas"
+      ],
+      "sheets": {
+        "expressions_and_movements": "characters/soldado-romano/expressoes-e-movimentos.jpg",
+        "movements": "characters/soldado-romano/movimentos.jpg"
+      }
+    },
+    {
+      "id": "detetive",
+      "label": "Detetive",
+      "editorial_use": [
+        "misterios",
+        "casos_nao_resolvidos",
+        "true_crime_historico"
+      ],
+      "sheets": {
+        "expressions_and_movements": "characters/detetive/expressoes-e-movimentos.jpg",
+        "movements": "characters/detetive/movimentos.jpg"
+      }
+    }
+  ]
+}
