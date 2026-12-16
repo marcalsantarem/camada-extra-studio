@@ -79,6 +79,9 @@ CATALOG: list[Item] = [
     Item("fire_ignite", "sfx", ["fire ignite", "fire whoosh ignite", "match strike"], 0.3, 4.0, 2.5, ["fire", "ignite", "match"]),
     Item("metal_clang", "sfx", ["metal clang", "metal hit", "anvil hit"], 0.2, 4.0, 2.0, ["metal", "clang"]),
     Item("stamp_hit", "sfx", ["rubber stamp", "stamp paper hit", "office stamp"], 0.08, 2.0, 0.8, ["stamp"]),
+    Item("tape_rewind", "sfx", ["vhs rewind", "tape rewind", "cassette rewind"], 0.6, 5.0, 1.6, ["rewind", "tape", "vhs", "cassette"]),
+    Item("fuel_pour", "sfx", ["fuel pump nozzle", "liquid pouring glug", "pouring liquid"], 0.5, 6.0, 1.8, ["pour", "fuel", "liquid", "glug"]),
+    Item("cash_tick", "sfx", ["counter tick fast", "mechanical counter", "odometer ticking"], 0.4, 4.0, 1.2, ["counter", "tick", "odometer"]),
     Item("camera_click", "sfx", ["camera shutter", "camera shutter click", "shutter"], 0.05, 1.5, 0.8, ["camera", "shutter", "click"]),
     # Virada / clima
     Item("sub_bass_drop", "sfx", ["sub drop", "bass drop sub", "sub boom"], 0.5, 6.0, 3.5, ["sub", "bass"]),

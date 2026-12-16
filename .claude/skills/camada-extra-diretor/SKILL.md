@@ -25,7 +25,7 @@ Nunca parta do storyboard de outro episódio. Comece da `estrutura` do roteiro (
 - `three_3d`, `archival_broll` (foto em tela cheia, sem personagem), `hybrid_pip` (foto + personagem no canto);
 - `scoreboard` (placar ao vivo de transmissão, com rounds e FIM DE JOGO);
 - placas (`sign`, com ou sem `flipAtMs`), objetos com rosto (`face_prop`), personagens `species: "emu"` ou Stick-Bean;
-- transições `cut`, `whip`, `layer_wipe`; céus `day`, `sunset`, `night`, `storm`; 5 cenários.
+- transições `cut`, `whip`, `layer_wipe`, `rewind`, `zoom`, `flash`; céus `day`, `sunset`, `night`, `storm`; 7 cenários.
 
 Se precisar de um recurso que não existe (split-screen, contagem, carimbo…), crie o componente em vez de forçar o episódio no molde antigo.
 
@@ -52,7 +52,29 @@ Unidades: 1 unidade ≈ 1 m; o personagem tem ~2 de altura, pés em y=0. Formato
 
 Atmosfera: `sky` com 2 keys pode marcar a virada (`day` → `sunset`, `night` ou `storm`; a mistura leva 1,2s). Varie de episódio para episódio: não termine sempre no pôr do sol.
 
-Transições entre cenas (`transitionIn`): `cut` só em impacto, `whip` entre cenas 3D, `layer_wipe` (diagonais do logo) sempre que entrar ou sair de B-roll.
+Transições entre cenas (`transitionIn`): `cut` só em impacto, `whip` entre cenas 3D, `layer_wipe` (diagonais do logo) ao entrar ou sair de B-roll.
+Novas: `rewind` (fita VHS voltando, OSD "◀◀ `transitionLabel`"; use para viagem no tempo, SFX `tape_rewind` ~200ms antes), `zoom` (a imagem mergulha na próxima, raios radiais; ênfase/revelação, SFX `whoosh_heavy`), `flash` (estalo de foto; entrar em foto real, SFX `camera_click`). Não repita a mesma transição mais de 3× seguidas.
+
+## Biblioteca 3D (`models[]`, `labels[]`, `look`, `hdri`)
+
+- Catálogo: `assets/models/catalog.json` (261 modelos CC0 Kenney/Quaternius, ids `lp.*` e `furn.*`; `size` em metros do arquivo). Recrie com `npx tsx scripts/build_model_library.ts`. Créditos em `assets/models/CREDITS.md`.
+- `models[]`: `{id, model, position, rotationY, height}` — prefira `height` em metros (carro 1,3–1,5; árvore 3–6; prédio 8–13). Carros: `rotationY` 0 = frente para a câmera (+z), 1.5708 = frente para +x. Movimento: `moveTo` + `moveFromMs/moveToMs`.
+- `dressing` (padrão `true`): cada cenário já vem montado com árvores, cercas, prédios, móveis. `gas_station` traz cobertura, bombas ÁLCOOL/GASOLINA e totem.
+- `labels[]`: texto dentro do mundo (letreiros, faixas, placas de bomba). `glow: true` para neon/LED. Texto com `\n` quebra linha. Deixe 10 cm à frente da superfície para não afundar no modelo.
+- `look`: `{bloom, ao, saturation, contrast, vignette}`. Flashback/passado: `saturation -0.25`, `vignette 0.6`. `hdri`: um de `assets/hdri` (padrão pelo céu/cenário).
+- Enquadramento vertical é estreito (fov 40–50 ≈ 22–28° na horizontal): personagens a mais de ~1,2 m do eixo da câmera saem do quadro.
+- Personagens: `outfit` (`liso`, `listras`, `colete`, `gravata`, `macacao`, `uniforme`) + `outfitColor`. Dê roupas diferentes a cada papel.
+
+## Motion graphics (`graphics[]`)
+
+Camada 2D por cima da cena, com pop de entrada/saída. `y` = centro vertical (0,08–0,66; fique acima da legenda).
+- `year_counter` `{from, to, countMs, label}` — dígitos rolando até o ano (junto de `rewind`).
+- `title_card` `{title, subtitle, color}` — cartela de data/nome ("MARÇO\n2003").
+- `mix_bar` `{left, right, keys[{atMs, value}], title}` — barra de proporção que desliza (misturas, divisões, votos).
+- `stat` `{value, prefix, suffix, label, countMs}` — número grande contando.
+- `bars` `{title, items[{label, value, atMs}], max, suffix}` — até 5 barras crescendo; dados com fonte no roteiro.
+- `callout` `{text, x, targetY, side}` — seta apontando um ponto da tela.
+Use 1 gráfico por ideia numérica; nunca dois na mesma faixa de `y` ao mesmo tempo (o validador avisa). SFX `pop_in` na entrada, `cash_tick` em contagens.
 
 ## Personagens, props e gags
 

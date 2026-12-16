@@ -17,7 +17,7 @@ export const StampOverlay: React.FC<{ stamps: StampSpec[]; sceneEnds: number[] }
       <svg width={0} height={0} style={{ position: "absolute" }}>
         <filter id="stamp-ink">
           <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={7} result="n" />
-          <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.6 1.25" result="mask" />
+          <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.85 1.45" result="mask" />
           <feComposite in="SourceGraphic" in2="mask" operator="in" result="ink" />
           <feTurbulence type="turbulence" baseFrequency="0.035" numOctaves={1} seed={3} result="w" />
           <feDisplacementMap in="ink" in2="w" scale={5} />
@@ -38,10 +38,11 @@ export const StampOverlay: React.FC<{ stamps: StampSpec[]; sceneEnds: number[] }
               left: s.x * width,
               top: s.y * height,
               transform: `translate(-50%, -50%) translate(${shake}px, 0) rotate(${s.rotation}deg) scale(${scale})`,
-              opacity: Math.min(1, t * 2.5) * 0.92,
-              filter: "url(#stamp-ink)",
+              opacity: Math.min(1, t * 2.5),
+              filter: `drop-shadow(0 ${6 * sx}px ${10 * sx}px rgba(13,17,23,0.55))`,
             }}
           >
+            <div style={{ filter: "url(#stamp-ink)" }}>
             <div
               style={{
                 fontFamily: fonts.heading,
@@ -57,10 +58,11 @@ export const StampOverlay: React.FC<{ stamps: StampSpec[]; sceneEnds: number[] }
                 whiteSpace: "pre",
                 textAlign: "center",
                 textTransform: "uppercase",
-                background: "rgba(244,239,230,0.12)",
+                background: "rgba(244,239,230,0.82)",
               }}
             >
               {s.text}
+            </div>
             </div>
           </div>
         );

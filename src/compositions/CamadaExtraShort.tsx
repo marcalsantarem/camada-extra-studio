@@ -4,11 +4,13 @@ import { AbsoluteFill, Audio, type CalculateMetadataFunction, Sequence, staticFi
 import { z } from "zod";
 import { Storyboard, type StoryboardSpec } from "../schema/storyboard.types";
 import { formats } from "../theme/safeZones";
-import { colors, timing } from "../theme/tokens";
+import { colors } from "../theme/tokens";
 import { msToFrames } from "../lib/time";
 import { ThreeSceneView } from "../components/world/ThreeSceneView";
 import { ArchivalBRollScene } from "../components/broll/ArchivalBRollScene";
 import { LayerWipeTransition, WhipTransition } from "../components/broll/LayerWipeTransition";
+import { FlashTransition, RewindTransition, SceneEdge, ZoomTransition, transitionFrames } from "../components/broll/EdgeTransitions";
+import { MotionGraphics } from "../components/overlay/MotionGraphics";
 import { DynamicCaptions, useCaptions } from "../components/overlay/DynamicCaptions";
 import { EditorialBadge } from "../components/overlay/EditorialBadge";
 import { ScoreboardHUD } from "../components/overlay/ScoreboardHUD";
@@ -85,12 +87,15 @@ export const CamadaExtraShort: React.FC<CamadaExtraShortProps> = ({ storyboard }
 
   return (
     <AbsoluteFill style={{ backgroundColor: colors.background }}>
-      {sb.scenes.map((scene) => {
+      {sb.scenes.map((scene, i) => {
         const from = msToFrames(scene.startMs, fps);
         const dur = msToFrames(scene.endMs, fps) - from;
+        const next = sb.scenes[i + 1];
         return (
           <Sequence key={scene.id} from={from} durationInFrames={dur} name={`${scene.sceneType}:${scene.id}`}>
-            {scene.sceneType === "three_3d" ? <ThreeSceneView scene={scene} sfx={sb.sfx} /> : <ArchivalBRollScene scene={scene} />}
+            <SceneEdge inKind={i > 0 ? scene.transitionIn : undefined} outKind={next?.transitionIn} durationInFrames={dur}>
+              {scene.sceneType === "three_3d" ? <ThreeSceneView scene={scene} sfx={sb.sfx} /> : <ArchivalBRollScene scene={scene} />}
+            </SceneEdge>
           </Sequence>
         );
       })}
@@ -98,11 +103,22 @@ export const CamadaExtraShort: React.FC<CamadaExtraShortProps> = ({ storyboard }
       {/* transições centradas no ponto de troca */}
       {sb.scenes.map((scene, i) => {
         if (i === 0 || scene.transitionIn === "cut") return null;
-        const n = scene.transitionIn === "layer_wipe" ? timing.layerWipeFrames : timing.whipFrames;
+        const kind = scene.transitionIn;
+        const n = transitionFrames[kind];
         const at = msToFrames(scene.startMs, fps);
         return (
-          <Sequence key={`tr-${scene.id}`} from={at - Math.floor(n / 2)} durationInFrames={n} name={`transição:${scene.transitionIn}`}>
-            {scene.transitionIn === "layer_wipe" ? <LayerWipeTransition durationInFrames={n} /> : <WhipTransition durationInFrames={n} />}
+          <Sequence key={`tr-${scene.id}`} from={at - Math.floor(n / 2)} durationInFrames={n} name={`transição:${kind}`}>
+            {kind === "layer_wipe" ? (
+              <LayerWipeTransition durationInFrames={n} />
+            ) : kind === "rewind" ? (
+              <RewindTransition durationInFrames={n} label={scene.transitionLabel} />
+            ) : kind === "zoom" ? (
+              <ZoomTransition durationInFrames={n} />
+            ) : kind === "flash" ? (
+              <FlashTransition durationInFrames={n} />
+            ) : (
+              <WhipTransition durationInFrames={n} />
+            )}
           </Sequence>
         );
       })}
@@ -110,6 +126,7 @@ export const CamadaExtraShort: React.FC<CamadaExtraShortProps> = ({ storyboard }
       <EditorialBadge badge={sb.badge} />
       {sb.stamps.length > 0 && <StampOverlay stamps={sb.stamps} sceneEnds={sb.scenes.map((s) => s.endMs)} />}
       {sb.scoreboard && <ScoreboardHUD spec={sb.scoreboard} />}
+      {sb.graphics.length > 0 && <MotionGraphics graphics={sb.graphics} />}
       {captions && <DynamicCaptions captions={captions} emphasis={sb.emphasis} />}
       {sb.debugSafeZones && <SafeZoneDebugOverlay />}
 

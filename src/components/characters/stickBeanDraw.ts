@@ -288,6 +288,82 @@ export function poseFor(action: Action, t: number, sinceMs = 1e9): Pose {
 // ---------------------------------------------------------------------------
 // Corpo completo
 // ---------------------------------------------------------------------------
+export const OUTFITS = ["liso", "listras", "colete", "gravata", "macacao", "uniforme"] as const;
+export type Outfit = (typeof OUTFITS)[number];
+
+/** Sombreado + roupa, desenhados recortados no corpo (path atual do contexto). */
+function dressBody(ctx: CanvasRenderingContext2D, o: StickBeanDrawOptions, r: number, top: number, bottom: number) {
+  ctx.save();
+  ctx.clip();
+  const w = r * 2;
+  const oc = o.outfitColor ?? "#F4EFE6";
+  switch (o.outfit ?? "liso") {
+    case "listras":
+      ctx.fillStyle = oc;
+      for (let y = top + r * 0.9; y < bottom; y += r * 0.42) ctx.fillRect(-r, y, w, r * 0.2);
+      break;
+    case "colete":
+      ctx.fillStyle = oc;
+      ctx.beginPath();
+      ctx.moveTo(-r, top);
+      ctx.lineTo(-r * 0.15, top + r * 1.6);
+      ctx.lineTo(-r * 0.15, bottom);
+      ctx.lineTo(-r, bottom);
+      ctx.closePath();
+      ctx.moveTo(r, top);
+      ctx.lineTo(r * 0.15, top + r * 1.6);
+      ctx.lineTo(r * 0.15, bottom);
+      ctx.lineTo(r, bottom);
+      ctx.closePath();
+      ctx.fill();
+      break;
+    case "gravata":
+      ctx.fillStyle = "#F4EFE6";
+      ctx.beginPath();
+      ctx.moveTo(-r * 0.5, top + r * 0.35);
+      ctx.lineTo(0, top + r * 0.95);
+      ctx.lineTo(r * 0.5, top + r * 0.35);
+      ctx.closePath();
+      ctx.fill();
+      ctx.fillStyle = oc;
+      ctx.beginPath();
+      ctx.moveTo(-r * 0.12, top + r * 0.55);
+      ctx.lineTo(r * 0.12, top + r * 0.55);
+      ctx.lineTo(r * 0.18, top + r * 2.1);
+      ctx.lineTo(0, top + r * 2.4);
+      ctx.lineTo(-r * 0.18, top + r * 2.1);
+      ctx.closePath();
+      ctx.fill();
+      break;
+    case "macacao":
+      ctx.fillStyle = oc;
+      ctx.fillRect(-r, top + r * 1.35, w, bottom - top);
+      ctx.fillRect(-r * 0.62, top + r * 0.2, r * 0.22, r * 1.3);
+      ctx.fillRect(r * 0.4, top + r * 0.2, r * 0.22, r * 1.3);
+      break;
+    case "uniforme":
+      // frentista/operário: faixa refletiva + bolso com crachá
+      ctx.fillStyle = oc;
+      ctx.fillRect(-r, top + r * 1.55, w, r * 0.22);
+      ctx.fillStyle = "rgba(255,255,255,0.85)";
+      ctx.fillRect(r * 0.2, top + r * 0.75, r * 0.45, r * 0.32);
+      break;
+  }
+  // sombreado: lado direito e base mais escuros, brilho de borda à esquerda
+  const g = ctx.createLinearGradient(-r, 0, r, 0);
+  g.addColorStop(0, "rgba(255,255,255,0.10)");
+  g.addColorStop(0.45, "rgba(0,0,0,0)");
+  g.addColorStop(1, "rgba(13,17,23,0.24)");
+  ctx.fillStyle = g;
+  ctx.fillRect(-r, top, w, bottom - top);
+  const gb = ctx.createLinearGradient(0, bottom - r * 1.2, 0, bottom);
+  gb.addColorStop(0, "rgba(0,0,0,0)");
+  gb.addColorStop(1, "rgba(13,17,23,0.18)");
+  ctx.fillStyle = gb;
+  ctx.fillRect(-r, bottom - r * 1.2, w, r * 1.2);
+  ctx.restore();
+}
+
 export interface StickBeanDrawOptions {
   face: FaceSpec;
   pose: Pose;
@@ -295,6 +371,10 @@ export interface StickBeanDrawOptions {
   accessories: string[];
   /** -1 olhando para a esquerda, 1 direita, 0 câmera */
   facing: -1 | 0 | 1;
+  /** roupa desenhada sobre o corpo (sombreado sempre aplicado) */
+  outfit?: Outfit;
+  /** cor secundária da roupa (listras, colete, macacão) */
+  outfitColor?: string;
   blink?: boolean;
 }
 
@@ -358,6 +438,7 @@ export function drawStickBean(ctx: CanvasRenderingContext2D, o: StickBeanDrawOpt
   ctx.closePath();
   ctx.fillStyle = o.bodyColor;
   ctx.fill();
+  dressBody(ctx, o, r, top, bottom);
   ctx.lineWidth = LINE;
   ctx.stroke();
   // brilho

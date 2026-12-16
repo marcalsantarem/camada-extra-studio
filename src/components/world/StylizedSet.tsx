@@ -1,5 +1,6 @@
 import { useMemo } from "react";
 import { random } from "remotion";
+import { CanvasTexture, RepeatWrapping, SRGBColorSpace } from "three";
 import type { ThreeSceneSpec } from "../../schema/storyboard.types";
 
 /**
@@ -53,12 +54,37 @@ const Building: React.FC<{ position: [number, number, number]; size: [number, nu
   </group>
 );
 
-const Ground: React.FC<{ color: string }> = ({ color }) => (
-  <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
-    <planeGeometry args={[400, 400]} />
-    <meshToonMaterial color={color} />
-  </mesh>
-);
+/** Textura de manchas (grama, terra, concreto): quebra o chão liso sem custo de asset. */
+const speckle = (color: string, seed: string) => {
+  const c = document.createElement("canvas");
+  c.width = c.height = 256;
+  const ctx = c.getContext("2d")!;
+  ctx.fillStyle = color;
+  ctx.fillRect(0, 0, 256, 256);
+  for (let i = 0; i < 900; i++) {
+    const v = random(`${seed}${i}`);
+    ctx.fillStyle = v > 0.5 ? "rgba(255,255,240,0.07)" : "rgba(20,30,10,0.09)";
+    const x = random(`${seed}x${i}`) * 256;
+    const y = random(`${seed}y${i}`) * 256;
+    ctx.fillRect(x, y, 2 + v * 5, 1 + v * 3);
+  }
+  const t = new CanvasTexture(c);
+  t.colorSpace = SRGBColorSpace;
+  t.wrapS = t.wrapT = RepeatWrapping;
+  t.repeat.set(90, 90);
+  t.anisotropy = 8;
+  return t;
+};
+
+const Ground: React.FC<{ color: string }> = ({ color }) => {
+  const map = useMemo(() => speckle(color, color), [color]);
+  return (
+    <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
+      <planeGeometry args={[400, 400]} />
+      <meshStandardMaterial map={map} roughness={0.95} />
+    </mesh>
+  );
+};
 
 const Road: React.FC<{ width?: number; length?: number }> = ({ width = 6, length = 400 }) => (
   <group>
@@ -89,11 +115,8 @@ export const StylizedSet: React.FC<{ setting: ThreeSceneSpec["setting"]; seed: s
     case "road":
       return (
         <>
-          <Ground color="#7CB342" />
+          <Ground color="#6E9E45" />
           <Road />
-          {scatter.slice(0, 10).map((p, i) => (
-            <Tree key={i} position={p} s={1.2} seed={`${seed}${i}`} />
-          ))}
         </>
       );
     case "city_street":
@@ -101,20 +124,13 @@ export const StylizedSet: React.FC<{ setting: ThreeSceneSpec["setting"]; seed: s
         <>
           <Ground color="#9AA0A6" />
           <Road width={8} />
-          {Array.from({ length: 10 }, (_, i) => {
-            const side = i % 2 ? 1 : -1;
-            const h = 3.5 + random(`${seed}h${i}`) * 4;
-            const palette = ["#E8D5B5", "#D98C6A", "#B7C9D6", "#F0E3C8", "#C7A27C"];
-            return (
-              <Building
-                key={i}
-                position={[side * 10, 0, -6 - Math.floor(i / 2) * 8]}
-                size={[6, h, 5]}
-                color={palette[i % palette.length]}
-                roof={i % 3 ? "#7A3B2E" : "#4B5563"}
-              />
-            );
-          })}
+          {/* calçadas */}
+          {[-1, 1].map((sgn) => (
+            <mesh key={sgn} position={[sgn * 5.5, 0.08, -40]} receiveShadow>
+              <boxGeometry args={[3, 0.16, 120]} />
+              <meshStandardMaterial color="#C9C4BA" roughness={0.9} />
+            </mesh>
+          ))}
         </>
       );
     case "hangar":
@@ -127,9 +143,16 @@ export const StylizedSet: React.FC<{ setting: ThreeSceneSpec["setting"]; seed: s
               <meshToonMaterial color="#B7A589" side={2} />
             </mesh>
           </group>
-          {scatter.slice(0, 8).map((p, i) => (
-            <Tree key={i} position={[p[0] * 1.3, 0, p[2] - 20]} seed={`${seed}${i}`} />
-          ))}
+
+        </>
+      );
+    case "gas_station":
+      return (
+        <>
+          <Ground color="#6E9E45" />
+          <group position={[0, 0, 5.5]} rotation={[0, Math.PI / 2, 0]}>
+            <Road width={7} />
+          </group>
         </>
       );
     case "workshop":
@@ -225,7 +248,7 @@ export const StylizedSet: React.FC<{ setting: ThreeSceneSpec["setting"]; seed: s
     default:
       return (
         <>
-          <Ground color="#86B94A" />
+          <Ground color="#6E9E45" />
           {/* faixas de grama mais escura */}
           {Array.from({ length: 8 }, (_, i) => (
             <mesh key={i} rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.005, -20 - i * 14]}>
@@ -233,9 +256,7 @@ export const StylizedSet: React.FC<{ setting: ThreeSceneSpec["setting"]; seed: s
               <meshToonMaterial color="#79AD3F" />
             </mesh>
           ))}
-          {scatter.map((p, i) => (
-            <Tree key={i} position={[p[0] * 1.4, 0, p[2] - 25]} s={1 + random(`${seed}s${i}`) * 0.6} seed={`${seed}${i}`} />
-          ))}
+
         </>
       );
   }

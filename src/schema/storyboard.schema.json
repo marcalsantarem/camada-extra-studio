@@ -213,6 +213,396 @@
         ]
       }
     },
+    "graphics": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "startMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "endMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "y": {
+                "default": 0.3,
+                "type": "number",
+                "minimum": 0.08,
+                "maximum": 0.66
+              },
+              "kind": {
+                "type": "string",
+                "const": "year_counter"
+              },
+              "from": {
+                "type": "integer",
+                "minimum": -9007199254740991,
+                "maximum": 9007199254740991
+              },
+              "to": {
+                "type": "integer",
+                "minimum": -9007199254740991,
+                "maximum": 9007199254740991
+              },
+              "countMs": {
+                "default": 900,
+                "description": "tempo da contagem a partir de startMs",
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "label": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "startMs",
+              "endMs",
+              "kind",
+              "from",
+              "to"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "startMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "endMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "y": {
+                "default": 0.3,
+                "type": "number",
+                "minimum": 0.08,
+                "maximum": 0.66
+              },
+              "kind": {
+                "type": "string",
+                "const": "title_card"
+              },
+              "title": {
+                "type": "string"
+              },
+              "subtitle": {
+                "type": "string"
+              },
+              "color": {
+                "default": "primary",
+                "type": "string",
+                "enum": [
+                  "primary",
+                  "accent",
+                  "secondary",
+                  "surface"
+                ]
+              }
+            },
+            "required": [
+              "startMs",
+              "endMs",
+              "kind",
+              "title"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "startMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "endMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "y": {
+                "default": 0.3,
+                "type": "number",
+                "minimum": 0.08,
+                "maximum": 0.66
+              },
+              "kind": {
+                "type": "string",
+                "const": "mix_bar"
+              },
+              "left": {
+                "type": "object",
+                "properties": {
+                  "label": {
+                    "type": "string"
+                  },
+                  "color": {
+                    "default": "#22C55E",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "label"
+                ]
+              },
+              "right": {
+                "type": "object",
+                "properties": {
+                  "label": {
+                    "type": "string"
+                  },
+                  "color": {
+                    "default": "#F59E0B",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "label"
+                ]
+              },
+              "keys": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "atMs": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 9007199254740991
+                    },
+                    "value": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    }
+                  },
+                  "required": [
+                    "atMs",
+                    "value"
+                  ]
+                }
+              },
+              "title": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "startMs",
+              "endMs",
+              "kind",
+              "left",
+              "right",
+              "keys"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "startMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "endMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "y": {
+                "default": 0.3,
+                "type": "number",
+                "minimum": 0.08,
+                "maximum": 0.66
+              },
+              "kind": {
+                "type": "string",
+                "const": "stat"
+              },
+              "value": {
+                "type": "number"
+              },
+              "decimals": {
+                "default": 0,
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 2
+              },
+              "prefix": {
+                "default": "",
+                "type": "string"
+              },
+              "suffix": {
+                "default": "",
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              },
+              "countMs": {
+                "default": 1000,
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "color": {
+                "default": "accent",
+                "type": "string",
+                "enum": [
+                  "primary",
+                  "accent",
+                  "secondary",
+                  "surface"
+                ]
+              }
+            },
+            "required": [
+              "startMs",
+              "endMs",
+              "kind",
+              "value",
+              "label"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "startMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "endMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "y": {
+                "default": 0.3,
+                "type": "number",
+                "minimum": 0.08,
+                "maximum": 0.66
+              },
+              "kind": {
+                "type": "string",
+                "const": "bars"
+              },
+              "title": {
+                "type": "string"
+              },
+              "max": {
+                "default": 100,
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "suffix": {
+                "default": "%",
+                "type": "string"
+              },
+              "items": {
+                "minItems": 1,
+                "maxItems": 5,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "label": {
+                      "type": "string"
+                    },
+                    "value": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "color": {
+                      "type": "string"
+                    },
+                    "atMs": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 9007199254740991
+                    }
+                  },
+                  "required": [
+                    "label",
+                    "value"
+                  ]
+                }
+              }
+            },
+            "required": [
+              "startMs",
+              "endMs",
+              "kind",
+              "items"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "startMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "endMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "y": {
+                "default": 0.3,
+                "type": "number",
+                "minimum": 0.08,
+                "maximum": 0.66
+              },
+              "kind": {
+                "type": "string",
+                "const": "callout"
+              },
+              "text": {
+                "type": "string"
+              },
+              "x": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "targetY": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "side": {
+                "default": "right",
+                "type": "string",
+                "enum": [
+                  "left",
+                  "right"
+                ]
+              }
+            },
+            "required": [
+              "startMs",
+              "endMs",
+              "kind",
+              "text",
+              "x",
+              "targetY"
+            ]
+          }
+        ]
+      }
+    },
     "durationMs": {
       "type": "integer",
       "minimum": 0,
@@ -304,8 +694,15 @@
                 "enum": [
                   "cut",
                   "layer_wipe",
-                  "whip"
+                  "whip",
+                  "rewind",
+                  "zoom",
+                  "flash"
                 ]
+              },
+              "transitionLabel": {
+                "description": "texto do OSD na transição rewind (ex.: ◀◀ 2003)",
+                "type": "string"
               },
               "note": {
                 "description": "intenção do plano / trecho do roteiro",
@@ -323,8 +720,205 @@
                   "city_street",
                   "hangar",
                   "stage",
-                  "workshop"
+                  "workshop",
+                  "gas_station"
                 ]
+              },
+              "dressing": {
+                "default": true,
+                "type": "boolean"
+              },
+              "hdri": {
+                "type": "string"
+              },
+              "look": {
+                "default": {},
+                "type": "object",
+                "properties": {
+                  "bloom": {
+                    "default": 0.6,
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 3
+                  },
+                  "ao": {
+                    "default": true,
+                    "type": "boolean"
+                  },
+                  "saturation": {
+                    "default": 0.04,
+                    "type": "number",
+                    "minimum": -1,
+                    "maximum": 1
+                  },
+                  "contrast": {
+                    "default": 0.08,
+                    "type": "number",
+                    "minimum": -1,
+                    "maximum": 1
+                  },
+                  "vignette": {
+                    "default": 0.45,
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  }
+                }
+              },
+              "models": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "model": {
+                      "type": "string",
+                      "description": "id do catálogo, ex.: lp.taxi, furn.desk"
+                    },
+                    "position": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        }
+                      ],
+                      "items": false,
+                      "minItems": 3,
+                      "maxItems": 3
+                    },
+                    "rotationY": {
+                      "default": 0,
+                      "type": "number"
+                    },
+                    "scale": {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    "height": {
+                      "description": "altura final em metros",
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    "moveTo": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        }
+                      ],
+                      "items": false,
+                      "minItems": 3,
+                      "maxItems": 3
+                    },
+                    "moveFromMs": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 9007199254740991
+                    },
+                    "moveToMs": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 9007199254740991
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "model",
+                    "position"
+                  ]
+                }
+              },
+              "labels": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "text": {
+                      "type": "string"
+                    },
+                    "position": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        }
+                      ],
+                      "items": false,
+                      "minItems": 3,
+                      "maxItems": 3
+                    },
+                    "rotationY": {
+                      "default": 0,
+                      "type": "number"
+                    },
+                    "size": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "number",
+                          "exclusiveMinimum": 0
+                        },
+                        {
+                          "type": "number",
+                          "exclusiveMinimum": 0
+                        }
+                      ],
+                      "items": false,
+                      "minItems": 2,
+                      "maxItems": 2
+                    },
+                    "bg": {
+                      "default": "#F4EFE6",
+                      "type": "string"
+                    },
+                    "fg": {
+                      "default": "#0D1117",
+                      "type": "string"
+                    },
+                    "border": {
+                      "type": "string"
+                    },
+                    "glow": {
+                      "default": false,
+                      "type": "boolean"
+                    },
+                    "font": {
+                      "default": "heading",
+                      "type": "string",
+                      "enum": [
+                        "heading",
+                        "mono"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "text",
+                    "position",
+                    "size"
+                  ]
+                }
               },
               "sky": {
                 "minItems": 1,
@@ -514,6 +1108,22 @@
                           "capacete_aviador"
                         ]
                       }
+                    },
+                    "outfit": {
+                      "default": "liso",
+                      "type": "string",
+                      "enum": [
+                        "liso",
+                        "listras",
+                        "colete",
+                        "gravata",
+                        "macacao",
+                        "uniforme"
+                      ]
+                    },
+                    "outfitColor": {
+                      "description": "cor da roupa (listras, colete, gravata, macacão, faixa)",
+                      "type": "string"
                     },
                     "scale": {
                       "default": 1,
@@ -1002,8 +1612,15 @@
                 "enum": [
                   "cut",
                   "layer_wipe",
-                  "whip"
+                  "whip",
+                  "rewind",
+                  "zoom",
+                  "flash"
                 ]
+              },
+              "transitionLabel": {
+                "description": "texto do OSD na transição rewind (ex.: ◀◀ 2003)",
+                "type": "string"
               },
               "note": {
                 "description": "intenção do plano / trecho do roteiro",
@@ -1210,8 +1827,15 @@
                 "enum": [
                   "cut",
                   "layer_wipe",
-                  "whip"
+                  "whip",
+                  "rewind",
+                  "zoom",
+                  "flash"
                 ]
+              },
+              "transitionLabel": {
+                "description": "texto do OSD na transição rewind (ex.: ◀◀ 2003)",
+                "type": "string"
               },
               "note": {
                 "description": "intenção do plano / trecho do roteiro",

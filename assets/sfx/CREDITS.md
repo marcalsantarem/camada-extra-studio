@@ -23,6 +23,9 @@ CC0 não exige atribuição, mas registramos a origem de cada arquivo.
 | `fire_ignite` | real | freesound | Match Ignite (No Strike) | brachern | CC0 1.0 | [link](https://freesound.org/people/brachern/sounds/398448/) |
 | `metal_clang` | real | freesound | HeavyRingingClang.mp3 | wilhellboy | CC0 1.0 | [link](https://freesound.org/people/wilhellboy/sounds/351370/) |
 | `stamp_hit` | real | freesound | traditional stamp.wav | I.fekry | CC0 1.0 | [link](https://freesound.org/people/I.fekry/sounds/470710/) |
+| `tape_rewind` | real | freesound | 17_REWIND STOP.wav | gear_clinkz | CC0 1.0 | [link](https://freesound.org/people/gear_clinkz/sounds/613352/) |
+| `fuel_pour` | real | freesound | Pouring From Bottle 2 | AardsReal | CC0 1.0 | [link](https://freesound.org/people/AardsReal/sounds/845134/) |
+| `cash_tick` | real | freesound | assymetric_tick.wav | Diboz | CC0 1.0 | [link](https://freesound.org/people/Diboz/sounds/211203/) |
 | `camera_click` | real | freesound | Pentax K1000 Camera Shutter.wav | yfjesse | CC0 1.0 | [link](https://freesound.org/people/yfjesse/sounds/579883/) |
 | `sub_bass_drop` | real | freesound | SUB OCEANO C.wav | uzerx | CC0 1.0 | [link](https://freesound.org/people/uzerx/sounds/81147/) |
 | `tension_riser` | real | freesound | Simple Riser | SoundEffectsForAll | CC0 1.0 | [link](https://freesound.org/people/SoundEffectsForAll/sounds/840719/) |

@@ -45,6 +45,8 @@ export const Character = z.object({
   moveTo: Vec3.optional(),
   bodyColor: HexOrToken.default("primary"),
   accessories: z.array(Accessory).default([]),
+  outfit: z.enum(["liso", "listras", "colete", "gravata", "macacao", "uniforme"]).default("liso"),
+  outfitColor: z.string().optional().describe("cor da roupa (listras, colete, gravata, macacão, faixa)"),
   scale: z.number().positive().default(1),
   facing: z.enum(["left", "right", "camera"]).default("camera"),
   expressions: z.array(z.object({ atMs: Ms, expression: Expression })).min(1),
@@ -100,6 +102,8 @@ export const PropItem = z.discriminatedUnion("type", [
 ]);
 export type PropItem = z.infer<typeof PropItem>;
 
+export const TRANSITIONS = ["cut", "layer_wipe", "whip", "rewind", "zoom", "flash"] as const;
+
 export const ParticleCue = z.object({
   atMs: Ms,
   kind: z.enum(["smoke", "impact", "sparkle", "dust"]),
@@ -114,13 +118,59 @@ const SceneBase = z.object({
   id: z.string(),
   startMs: Ms,
   endMs: Ms,
-  transitionIn: z.enum(["cut", "layer_wipe", "whip"]).default("cut"),
+  transitionIn: z.enum(TRANSITIONS).default("cut"),
+  transitionLabel: z.string().optional().describe("texto do OSD na transição rewind (ex.: ◀◀ 2003)"),
   note: z.string().optional().describe("intenção do plano / trecho do roteiro"),
 });
 
 export const ThreeScene = SceneBase.extend({
   sceneType: z.literal("three_3d"),
-  setting: z.enum(["field", "road", "city_street", "hangar", "stage", "workshop"]),
+  setting: z.enum(["field", "road", "city_street", "hangar", "stage", "workshop", "gas_station"]),
+  /** monta o cenário com modelos da biblioteca (árvores, prédios, carros, móveis). */
+  dressing: z.boolean().default(true),
+  /** HDRI de assets/hdri para a luz ambiente (padrão: escolhido pela atmosfera/cenário). */
+  hdri: z.string().optional(),
+  look: z
+    .object({
+      bloom: z.number().min(0).max(3).default(0.6),
+      ao: z.boolean().default(true),
+      saturation: z.number().min(-1).max(1).default(0.04),
+      contrast: z.number().min(-1).max(1).default(0.08),
+      vignette: z.number().min(0).max(1).default(0.45),
+    })
+    .prefault({}),
+  /** modelos da biblioteca CC0 (assets/models/catalog.json) colocados nesta cena */
+  models: z
+    .array(
+      z.object({
+        id: z.string(),
+        model: z.string().describe("id do catálogo, ex.: lp.taxi, furn.desk"),
+        position: Vec3,
+        rotationY: z.number().default(0),
+        scale: z.number().positive().optional(),
+        height: z.number().positive().optional().describe("altura final em metros"),
+        moveTo: Vec3.optional(),
+        moveFromMs: Ms.optional(),
+        moveToMs: Ms.optional(),
+      }),
+    )
+    .default([]),
+  /** textos dentro do mundo (letreiros, cartazes, faixas) */
+  labels: z
+    .array(
+      z.object({
+        text: z.string(),
+        position: Vec3,
+        rotationY: z.number().default(0),
+        size: z.tuple([z.number().positive(), z.number().positive()]),
+        bg: z.string().default("#F4EFE6"),
+        fg: z.string().default("#0D1117"),
+        border: z.string().optional(),
+        glow: z.boolean().default(false),
+        font: z.enum(["heading", "mono"]).default("heading"),
+      }),
+    )
+    .default([]),
   sky: z.array(SkyKey).min(1),
   camera: z.array(CameraKey).min(1),
   characters: z.array(Character).default([]),
@@ -229,6 +279,66 @@ export const Stamp = z.object({
 });
 export type StampSpec = z.infer<typeof Stamp>;
 
+/** Motion graphics 2D por cima da cena. y é o centro vertical normalizado (0–1). */
+const GraphicBase = z.object({
+  startMs: Ms,
+  endMs: Ms,
+  y: z.number().min(0.08).max(0.66).default(0.3),
+});
+const GColor = z.enum(["primary", "accent", "secondary", "surface"]);
+export const Graphic = z.discriminatedUnion("kind", [
+  GraphicBase.extend({
+    kind: z.literal("year_counter"),
+    from: z.number().int(),
+    to: z.number().int(),
+    countMs: Ms.default(900).describe("tempo da contagem a partir de startMs"),
+    label: z.string().optional(),
+  }),
+  GraphicBase.extend({
+    kind: z.literal("title_card"),
+    title: z.string(),
+    subtitle: z.string().optional(),
+    color: GColor.default("primary"),
+  }),
+  GraphicBase.extend({
+    kind: z.literal("mix_bar"),
+    left: z.object({ label: z.string(), color: z.string().default("#22C55E") }),
+    right: z.object({ label: z.string(), color: z.string().default("#F59E0B") }),
+    /** fração do lado esquerdo (0–1) ao longo do tempo */
+    keys: z.array(z.object({ atMs: Ms, value: z.number().min(0).max(1) })).min(1),
+    title: z.string().optional(),
+  }),
+  GraphicBase.extend({
+    kind: z.literal("stat"),
+    value: z.number(),
+    decimals: z.number().int().min(0).max(2).default(0),
+    prefix: z.string().default(""),
+    suffix: z.string().default(""),
+    label: z.string(),
+    countMs: Ms.default(1000),
+    color: GColor.default("accent"),
+  }),
+  GraphicBase.extend({
+    kind: z.literal("bars"),
+    title: z.string().optional(),
+    max: z.number().positive().default(100),
+    suffix: z.string().default("%"),
+    items: z
+      .array(z.object({ label: z.string(), value: z.number().min(0), color: z.string().optional(), atMs: Ms.optional() }))
+      .min(1)
+      .max(5),
+  }),
+  GraphicBase.extend({
+    kind: z.literal("callout"),
+    text: z.string(),
+    /** ponto apontado (normalizado) */
+    x: z.number().min(0).max(1),
+    targetY: z.number().min(0).max(1),
+    side: z.enum(["left", "right"]).default("right"),
+  }),
+]);
+export type GraphicSpec = z.infer<typeof Graphic>;
+
 export const Storyboard = z
   .object({
     slug: z.string().regex(/^[a-z0-9-]+$/),
@@ -239,6 +349,7 @@ export const Storyboard = z
     estrutura: z.enum(ESTRUTURAS).optional().describe("estrutura do episódio; o validador avisa se repetir os últimos episódios"),
     scoreboard: Scoreboard.optional(),
     stamps: z.array(Stamp).default([]),
+    graphics: z.array(Graphic).default([]),
     durationMs: Ms,
     audio: z.object({
       narration: z.string(),

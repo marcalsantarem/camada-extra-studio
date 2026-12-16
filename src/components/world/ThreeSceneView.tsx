@@ -1,6 +1,6 @@
 import { ThreeCanvas } from "@remotion/three";
 import { useCurrentFrame, useVideoConfig } from "remotion";
-import { ACESFilmicToneMapping, PCFSoftShadowMap } from "three";
+import { NoToneMapping, PCFShadowMap } from "three";
 import type { SfxCue, ThreeSceneSpec } from "../../schema/storyboard.types";
 import { framesToMs } from "../../lib/time";
 import { resolveColor } from "../../lib/color";
@@ -11,6 +11,11 @@ import { GagSign } from "./GagSign";
 import { ParticleBurst } from "./ParticleBurst";
 import { skyAt, StylizedSky } from "./StylizedSky";
 import { StylizedSet } from "./StylizedSet";
+import { SetDressing } from "./SetDressing";
+import { LibraryModel } from "./LibraryModel";
+import { TextPanel } from "./TextPanel";
+import { SceneEnvironment, defaultHdri } from "./SceneEnvironment";
+import { PostFX } from "./PostFX";
 
 const IMPACT_SFX = new Set(["crash_car", "wood_splinter", "cannon_boom", "metal_clang", "vine_boom_soft", "sub_bass_drop"]);
 
@@ -30,13 +35,21 @@ export const ThreeSceneView: React.FC<{ scene: ThreeSceneSpec; sfx: SfxCue[] }> 
     <ThreeCanvas
       width={width}
       height={height}
-      shadows={{ type: PCFSoftShadowMap }}
-      gl={{ antialias: true, toneMapping: ACESFilmicToneMapping, toneMappingExposure: 1.0, preserveDrawingBuffer: true }}
+      shadows={{ type: PCFShadowMap }}
+      gl={{ antialias: false, toneMapping: NoToneMapping, preserveDrawingBuffer: true }}
       camera={{ fov: cam.fov, position: cam.position, near: 0.1, far: 400 }}
     >
       <CameraRig keys={scene.camera} ms={ms} impactsMs={impacts} />
       <StylizedSky state={sky} ms={ms} />
+      <SceneEnvironment hdri={scene.hdri ?? defaultHdri(scene.sky[scene.sky.length - 1].preset, scene.setting)} />
       <StylizedSet setting={scene.setting} seed={scene.id} />
+      {scene.dressing && <SetDressing setting={scene.setting} seed={scene.id} ms={ms} />}
+      {scene.models.map((m) => (
+        <LibraryModel key={m.id} model={m.model} position={m.position} rotationY={m.rotationY} scale={m.scale} height={m.height} moveTo={m.moveTo} moveFromMs={m.moveFromMs} moveToMs={m.moveToMs} ms={ms} />
+      ))}
+      {scene.labels.map((l, i) => (
+        <TextPanel key={`label${i}`} {...l} />
+      ))}
       {scene.props.map((p) => {
         if (p.type === "sign") return <GagSign key={p.id} spec={p} ms={ms} />;
         if (p.type === "face_prop") return <PropWithFace key={p.id} spec={p} ms={ms} />;
@@ -56,6 +69,7 @@ export const ThreeSceneView: React.FC<{ scene: ThreeSceneSpec; sfx: SfxCue[] }> 
       {scene.particles.map((p, i) => (
         <ParticleBurst key={i} kind={p.kind} atMs={p.atMs} ms={ms} position={p.position} count={p.count} scale={p.scale} seed={`${scene.id}-${i}`} />
       ))}
+      <PostFX look={scene.look} />
     </ThreeCanvas>
   );
 };

@@ -53,6 +53,8 @@ export const StickBeanCharacter: React.FC<{
       pose,
       bodyColor: resolveColor(spec.bodyColor),
       accessories: spec.accessories,
+      outfit: spec.outfit,
+      outfitColor: spec.outfitColor,
       facing: facing as -1 | 0 | 1,
       blink: isBlinking(ms, spec.id.length),
     });

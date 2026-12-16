@@ -48,7 +48,17 @@ for (const s of sb.scenes) {
   }
 }
 for (const st of sb.stamps) changes.push(st.atMs); // carimbo batendo muda o quadro
+for (const g of sb.graphics) changes.push(g.startMs); // motion graphic entrando muda o quadro
 changes.push(sb.durationMs);
+// motion graphics: dentro do vídeo, sem dois ao mesmo tempo na mesma faixa vertical
+for (const g of sb.graphics) {
+  if (g.endMs <= g.startMs || g.endMs > sb.durationMs) errors.push(`graphic ${g.kind} @ ${fmt(g.startMs)} com tempos inválidos`);
+  for (const h of sb.graphics)
+    if (h !== g && h.startMs > g.startMs && h.startMs < g.endMs && Math.abs(h.y - g.y) < 0.12)
+      warnings.push(`graphics ${g.kind} e ${h.kind} se sobrepõem em ${fmt(h.startMs)}`);
+}
+// rewind pede rótulo (o ano para onde volta)
+for (const s of sb.scenes) if (s.transitionIn === "rewind" && !s.transitionLabel) warnings.push(`rewind em ${s.id} sem transitionLabel (ex.: "1994")`);
 for (const st of sb.stamps)
   if (st.x < 0.2 || st.x > 0.75 || st.y < 0.12 || st.y > 0.62)
     warnings.push(`carimbo "${st.text}" @ ${fmt(st.atMs)} perto da borda/legenda (x 0.2–0.75, y 0.12–0.62)`);
