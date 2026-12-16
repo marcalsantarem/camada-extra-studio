@@ -873,6 +873,11 @@
                       "default": 0,
                       "type": "number"
                     },
+                    "rotationX": {
+                      "default": 0,
+                      "description": "-1.5708 deita o texto (sobre mesa/chão)",
+                      "type": "number"
+                    },
                     "size": {
                       "type": "array",
                       "prefixItems": [
@@ -891,6 +896,7 @@
                     },
                     "bg": {
                       "default": "#F4EFE6",
+                      "description": "\"transparent\" = só as letras",
                       "type": "string"
                     },
                     "fg": {
@@ -1314,7 +1320,9 @@
                             "barrel",
                             "balloon",
                             "airplane",
-                            "rock"
+                            "rock",
+                            "paper",
+                            "ac_unit"
                           ]
                         },
                         "position": {

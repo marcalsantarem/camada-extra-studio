@@ -14,10 +14,13 @@ export interface TextPanelProps {
   /** luz própria (letreiro iluminado) */
   glow?: boolean;
   font?: "heading" | "mono";
+  /** inclinação (rad): -π/2 deita o texto no chão/mesa */
+  rotationX?: number;
 }
 
 /** Texto dentro do mundo: letreiro de posto, cartaz, faixa, etiqueta de bomba. Canvas → textura. */
-export const TextPanel: React.FC<TextPanelProps> = ({ text, position, rotationY = 0, size, bg = "#F4EFE6", fg = "#0D1117", border, glow = false, font = "heading" }) => {
+export const TextPanel: React.FC<TextPanelProps> = ({ text, position, rotationY = 0, size, bg = "#F4EFE6", fg = "#0D1117", border, glow = false, font = "heading", rotationX = 0 }) => {
+  const clear = bg === "transparent";
   const tex = useMemo(() => {
     const pxPerM = 256;
     const w = Math.round(size[0] * pxPerM);
@@ -26,8 +29,10 @@ export const TextPanel: React.FC<TextPanelProps> = ({ text, position, rotationY 
     c.width = w;
     c.height = h;
     const ctx = c.getContext("2d")!;
-    ctx.fillStyle = bg;
-    ctx.fillRect(0, 0, w, h);
+    if (!clear) {
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, w, h);
+    }
     if (border) {
       ctx.strokeStyle = border;
       ctx.lineWidth = Math.max(6, h * 0.06);
@@ -50,9 +55,13 @@ export const TextPanel: React.FC<TextPanelProps> = ({ text, position, rotationY 
     return t;
   }, [text, size, bg, fg, border, font]);
   return (
-    <mesh position={position} rotation={[0, rotationY, 0]} castShadow>
+    <mesh position={position} rotation={[rotationX, rotationY, 0, "YXZ"]} castShadow={!clear}>
       <planeGeometry args={size} />
-      {glow ? <meshBasicMaterial map={tex} toneMapped={false} /> : <meshStandardMaterial map={tex} roughness={0.7} />}
+      {glow ? (
+        <meshBasicMaterial map={tex} toneMapped={false} transparent={clear} depthWrite={!clear} />
+      ) : (
+        <meshStandardMaterial map={tex} roughness={0.7} transparent={clear} depthWrite={!clear} />
+      )}
     </mesh>
   );
 };

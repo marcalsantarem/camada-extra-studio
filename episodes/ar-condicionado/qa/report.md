@@ -1,3 +1,4 @@
-## QA — ar-condicionado (EM PAUSA, rodada 1)
-Estrutura `dossie`. Pausado para comparar com a nova referência enviada antes de seguir.
-Pendências vistas em `contact_sheet_r1_wip.jpg`: carimbos claros demais (opacidade/textura), caixa do ar-condicionado azulada de noite e sem cara de aparelho, pilha de papel genérica, cenas 3D ainda simples demais perto da referência.
+# QA — ar-condicionado (refeito com o estúdio novo)
+- Estrutura `dossie`; validador com 0 avisos.
+- R1 (estúdio novo): pasta ilegível no escuro, coroa flutuando, barra de umidade sobre o letreiro da máquina, carimbo final sobre o letreiro VIP, detetive cortado → corrigidos na R2.
+- Pendências antigas resolvidas: carimbos agora sólidos; split com cara de aparelho (novo `face_prop` `ac_unit`); resma de papel em folhas (novo `paper`).

@@ -1,815 +1,1631 @@
 {
-  "slug": "ar-condicionado",
-  "title": "O cliente do primeiro ar-condicionado (piloto 14s)",
-  "badge": "CIENCIA",
-  "estrutura": "dossie",
-  "durationMs": 14100,
-  "audio": {
-    "narration": "episodes/ar-condicionado/audio/narration.mp3",
-    "captions": "episodes/ar-condicionado/audio/captions.json",
-    "bgm": {
-      "id": "bgm_mystery",
-      "volume": 0.28
-    }
+ "slug": "ar-condicionado",
+ "title": "O cliente do primeiro ar-condicionado (piloto)",
+ "badge": "CIENCIA",
+ "estrutura": "dossie",
+ "durationMs": 16800,
+ "audio": {
+  "narration": "episodes/ar-condicionado/audio/narration.mp3",
+  "captions": "episodes/ar-condicionado/audio/captions.json",
+  "bgm": {
+   "id": "bgm_mystery",
+   "volume": 0.26
+  }
+ },
+ "emphasis": [
+  {
+   "word": "secreto",
+   "color": "primary"
   },
-  "emphasis": [
+  {
+   "word": "ar-condicionado",
+   "color": "accent"
+  },
+  {
+   "word": "1902",
+   "color": "accent"
+  },
+  {
+   "word": "gráfica",
+   "color": "primary"
+  },
+  {
+   "word": "umidade",
+   "color": "accent"
+  },
+  {
+   "word": "inchava",
+   "color": "primary"
+  },
+  {
+   "word": "cores",
+   "color": "accent"
+  },
+  {
+   "word": "carrier",
+   "color": "primary"
+  },
+  {
+   "word": "25",
+   "color": "accent"
+  },
+  {
+   "word": "máquina",
+   "color": "accent"
+  },
+  {
+   "word": "secava",
+   "color": "primary"
+  },
+  {
+   "word": "cliente",
+   "color": "accent"
+  },
+  {
+   "word": "papel",
+   "color": "primary"
+  }
+ ],
+ "stamps": [
+  {
+   "atMs": 242,
+   "toMs": 1700,
+   "text": "ARQUIVO\nSECRETO",
+   "color": "primary",
+   "x": 0.55,
+   "y": 0.2,
+   "rotation": -8
+  },
+  {
+   "atMs": 3730,
+   "toMs": 5550,
+   "text": "BROOKLYN\n1902",
+   "color": "accent",
+   "x": 0.5,
+   "y": 0.27,
+   "rotation": 6,
+   "size": 80
+  },
+  {
+   "atMs": 15245,
+   "text": "CASO\nENCERRADO",
+   "color": "primary",
+   "x": 0.52,
+   "y": 0.2,
+   "rotation": -7
+  }
+ ],
+ "graphics": [
+  {
+   "kind": "callout",
+   "startMs": 2400,
+   "endMs": 3600,
+   "text": "SUSPEITO",
+   "x": 0.56,
+   "targetY": 0.33,
+   "y": 0.5,
+   "side": "left"
+  },
+  {
+   "kind": "callout",
+   "startMs": 7554,
+   "endMs": 8200,
+   "text": "INCHOU!",
+   "x": 0.55,
+   "targetY": 0.45,
+   "y": 0.3,
+   "side": "right"
+  },
+  {
+   "kind": "mix_bar",
+   "startMs": 12100,
+   "endMs": 14100,
+   "y": 0.2,
+   "title": "UMIDADE DO AR",
+   "left": {
+    "label": "ÚMIDO",
+    "color": "#3B82F6"
+   },
+   "right": {
+    "label": "SECO",
+    "color": "#F59E0B"
+   },
+   "keys": [
     {
-      "word": "secreto",
-      "color": "primary"
+     "atMs": 12100,
+     "value": 0.85
     },
     {
-      "word": "ar-condicionado",
-      "color": "accent"
+     "atMs": 12914,
+     "value": 0.85
     },
     {
-      "word": "1902",
-      "color": "accent"
-    },
-    {
-      "word": "gráfica",
-      "color": "primary"
-    },
-    {
-      "word": "umidade",
-      "color": "accent"
-    },
-    {
-      "word": "inchava",
-      "color": "primary"
-    },
-    {
-      "word": "cores",
-      "color": "accent"
-    },
-    {
-      "word": "carrier",
-      "color": "primary"
-    },
-    {
-      "word": "cliente",
-      "color": "accent"
-    },
-    {
-      "word": "papel",
-      "color": "primary"
+     "atMs": 13700,
+     "value": 0.4
     }
-  ],
-  "stamps": [
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "dossie",
+   "sceneType": "three_3d",
+   "startMs": 0,
+   "endMs": 2250,
+   "setting": "workshop",
+   "note": "Arquivo secreto: pra quem inventaram",
+   "sky": [
     {
-      "atMs": 242,
-      "toMs": 2280,
-      "text": "ARQUIVO\nSECRETO",
-      "color": "primary",
-      "x": 0.5,
-      "y": 0.3,
-      "rotation": -8
-    },
-    {
-      "atMs": 3730,
-      "toMs": 5600,
-      "text": "BROOKLYN\n1902",
-      "color": "accent",
-      "x": 0.5,
-      "y": 0.28,
-      "rotation": 6,
-      "size": 80
-    },
-    {
-      "atMs": 10753,
-      "text": "RESOLVIDO",
-      "color": "primary",
-      "x": 0.55,
-      "y": 0.55,
-      "rotation": -10,
-      "size": 76
-    },
-    {
-      "atMs": 12989,
-      "text": "CASO\nENCERRADO",
-      "color": "primary",
-      "x": 0.5,
-      "y": 0.3,
-      "rotation": -7
+     "atMs": 0,
+     "preset": "night"
     }
-  ],
-  "sfx": [
+   ],
+   "look": {
+    "saturation": -0.15,
+    "contrast": 0.14,
+    "vignette": 0.7,
+    "bloom": 0.9
+   },
+   "camera": [
     {
-      "id": "stamp_hit",
-      "atMs": 242,
-      "volume": 0.9,
-      "word": "Arquivo"
+     "atMs": 0,
+     "position": [
+      -0.05,
+      1.95,
+      0.25
+     ],
+     "lookAt": [
+      -0.05,
+      0.9,
+      -0.42
+     ],
+     "fov": 40
     },
     {
-      "id": "whoosh_fast",
-      "atMs": 2280,
-      "volume": 0.55
+     "atMs": 1500,
+     "position": [
+      -0.05,
+      1.85,
+      0.4
+     ],
+     "lookAt": [
+      -0.05,
+      0.9,
+      -0.42
+     ],
+     "fov": 40,
+     "ease": "linear"
     },
     {
-      "id": "sweat_drop",
-      "atMs": 2600,
-      "volume": 0.6
+     "atMs": 1746,
+     "position": [
+      0.5,
+      1.75,
+      4.6
+     ],
+     "lookAt": [
+      0,
+      1.2,
+      -0.8
+     ],
+     "fov": 46,
+     "ease": "whip"
     },
     {
-      "id": "whoosh_heavy",
-      "atMs": 3600,
-      "volume": 0.55
-    },
-    {
-      "id": "stamp_hit",
-      "atMs": 3730,
-      "volume": 0.9,
-      "word": "Brooklyn"
-    },
-    {
-      "id": "whoosh_fast",
-      "atMs": 5580,
-      "volume": 0.5
-    },
-    {
-      "id": "whoosh_fast",
-      "atMs": 6900,
-      "volume": 0.5
-    },
-    {
-      "id": "boing",
-      "atMs": 7554,
-      "volume": 0.6,
-      "word": "inchava"
-    },
-    {
-      "id": "record_scratch",
-      "atMs": 8285,
-      "volume": 0.55,
-      "word": "entortava"
-    },
-    {
-      "id": "camera_click",
-      "atMs": 9950,
-      "volume": 0.8
-    },
-    {
-      "id": "pop_in",
-      "atMs": 10351,
-      "volume": 0.6,
-      "word": "Carrier"
-    },
-    {
-      "id": "stamp_hit",
-      "atMs": 10753,
-      "volume": 0.9,
-      "word": "resolveu"
-    },
-    {
-      "id": "whoosh_fast",
-      "atMs": 11900,
-      "volume": 0.5
-    },
-    {
-      "id": "stamp_hit",
-      "atMs": 12989,
-      "volume": 0.95,
-      "word": "papel"
+     "atMs": 2250,
+     "position": [
+      0.5,
+      1.7,
+      4.3
+     ],
+     "lookAt": [
+      0,
+      1.2,
+      -0.8
+     ],
+     "fov": 46,
+     "ease": "linear"
     }
-  ],
-  "scenes": [
+   ],
+   "models": [
     {
-      "id": "arquivo",
-      "sceneType": "three_3d",
-      "startMs": 0,
-      "endMs": 3650,
-      "setting": "city_street",
-      "note": "Arquivo secreto: pra quem inventaram o ar-condicionado?",
-      "sky": [
-        {
-          "atMs": 0,
-          "preset": "night"
-        }
-      ],
-      "camera": [
-        {
-          "atMs": 0,
-          "position": [
-            0,
-            1.6,
-            9.0
-          ],
-          "lookAt": [
-            0,
-            1.3,
-            0
-          ],
-          "fov": 48
-        },
-        {
-          "atMs": 1746,
-          "position": [
-            -0.2,
-            1.5,
-            7.8
-          ],
-          "lookAt": [
-            0,
-            1.3,
-            0
-          ],
-          "fov": 46,
-          "ease": "inOut"
-        },
-        {
-          "atMs": 2329,
-          "position": [
-            0.9,
-            1.1,
-            4.2
-          ],
-          "lookAt": [
-            0.9,
-            0.75,
-            0
-          ],
-          "fov": 44,
-          "ease": "whip"
-        },
-        {
-          "atMs": 3650,
-          "position": [
-            0.9,
-            1.05,
-            3.8
-          ],
-          "lookAt": [
-            0.9,
-            0.75,
-            0
-          ],
-          "fov": 44,
-          "ease": "inOut"
-        }
-      ],
-      "characters": [
-        {
-          "id": "detetive",
-          "position": [
-            -0.8,
-            0,
-            0.3
-          ],
-          "bodyColor": "#374151",
-          "accessories": [
-            "chapeu_coco",
-            "oculos"
-          ],
-          "facing": "right",
-          "scale": 1.0,
-          "expressions": [
-            {
-              "atMs": 0,
-              "expression": "desconfiado"
-            },
-            {
-              "atMs": 1746,
-              "expression": "olhar_fixo"
-            }
-          ],
-          "actions": [
-            {
-              "atMs": 0,
-              "action": "idle"
-            },
-            {
-              "atMs": 1746,
-              "action": "point"
-            }
-          ]
-        }
-      ],
-      "props": [
-        {
-          "type": "face_prop",
-          "id": "ar",
-          "kind": "box",
-          "position": [
-            0.9,
-            0,
-            0
-          ],
-          "rotationY": 0,
-          "scale": 0.8,
-          "color": "#DCE3EA",
-          "expressions": [
-            {
-              "atMs": 0,
-              "expression": "neutro"
-            },
-            {
-              "atMs": 2329,
-              "expression": "suando_frio"
-            }
-          ]
-        }
-      ]
+     "id": "mesa",
+     "model": "furn.desk",
+     "position": [
+      0,
+      0,
+      -0.5
+     ],
+     "scale": 2.4
     },
     {
-      "id": "brooklyn",
-      "sceneType": "three_3d",
-      "startMs": 3650,
-      "endMs": 6950,
-      "transitionIn": "whip",
-      "setting": "workshop",
-      "note": "Brooklyn, 1902: uma gráfica.",
-      "sky": [
-        {
-          "atMs": 3650,
-          "preset": "day"
-        }
-      ],
-      "camera": [
-        {
-          "atMs": 3650,
-          "position": [
-            0,
-            2.6,
-            9.5
-          ],
-          "lookAt": [
-            0,
-            1.4,
-            -2
-          ],
-          "fov": 52
-        },
-        {
-          "atMs": 5626,
-          "position": [
-            0.2,
-            1.7,
-            7.0
-          ],
-          "lookAt": [
-            0.2,
-            1.3,
-            -1
-          ],
-          "fov": 48,
-          "ease": "whip"
-        },
-        {
-          "atMs": 6950,
-          "position": [
-            0.2,
-            1.7,
-            6.6
-          ],
-          "lookAt": [
-            0.2,
-            1.3,
-            -1
-          ],
-          "fov": 48,
-          "ease": "inOut"
-        }
-      ],
-      "characters": [
-        {
-          "id": "grafico",
-          "position": [
-            -0.9,
-            0,
-            0
-          ],
-          "bodyColor": "accent",
-          "accessories": [
-            "boina"
-          ],
-          "facing": "camera",
-          "scale": 1.0,
-          "expressions": [
-            {
-              "atMs": 3650,
-              "expression": "sorrindo"
-            }
-          ],
-          "actions": [
-            {
-              "atMs": 3650,
-              "action": "idle"
-            },
-            {
-              "atMs": 5626,
-              "action": "wave"
-            }
-          ]
-        }
-      ],
-      "props": [
-        {
-          "type": "face_prop",
-          "id": "papel",
-          "kind": "box",
-          "position": [
-            1.0,
-            0,
-            -0.2
-          ],
-          "rotationY": 0,
-          "scale": 0.9,
-          "color": "#F4EFE6",
-          "expressions": [
-            {
-              "atMs": 3650,
-              "expression": "sorrindo"
-            }
-          ]
-        },
-        {
-          "type": "face_prop",
-          "id": "papel2",
-          "kind": "box",
-          "position": [
-            1.0,
-            0.99,
-            -0.2
-          ],
-          "rotationY": 0,
-          "scale": 0.9,
-          "color": "#F4EFE6",
-          "expressions": [
-            {
-              "atMs": 3650,
-              "expression": "neutro"
-            }
-          ]
-        }
-      ]
+     "id": "abajur",
+     "model": "furn.lampRoundTable",
+     "position": [
+      0.6,
+      0.91,
+      -0.75
+     ],
+     "scale": 2.4
     },
     {
-      "id": "umidade",
-      "sceneType": "three_3d",
-      "startMs": 6950,
-      "endMs": 9950,
-      "transitionIn": "whip",
-      "setting": "workshop",
-      "note": "A umidade inchava o papel e entortava as cores.",
-      "sky": [
-        {
-          "atMs": 6950,
-          "preset": "storm"
-        }
-      ],
-      "camera": [
-        {
-          "atMs": 6950,
-          "position": [
-            0.9,
-            1.1,
-            3.8
-          ],
-          "lookAt": [
-            0.9,
-            0.7,
-            0
-          ],
-          "fov": 44
-        },
-        {
-          "atMs": 8285,
-          "position": [
-            0.6,
-            1.6,
-            6.6
-          ],
-          "lookAt": [
-            0.6,
-            1.2,
-            -0.6
-          ],
-          "fov": 48,
-          "ease": "whip"
-        },
-        {
-          "atMs": 9950,
-          "position": [
-            0.7,
-            1.6,
-            6.2
-          ],
-          "lookAt": [
-            0.7,
-            1.2,
-            -0.6
-          ],
-          "fov": 48,
-          "ease": "inOut"
-        }
-      ],
-      "characters": [
-        {
-          "id": "grafico",
-          "position": [
-            -0.9,
-            0,
-            0.2
-          ],
-          "bodyColor": "accent",
-          "accessories": [
-            "boina"
-          ],
-          "facing": "camera",
-          "scale": 1.0,
-          "expressions": [
-            {
-              "atMs": 6950,
-              "expression": "neutro"
-            },
-            {
-              "atMs": 8285,
-              "expression": "furioso"
-            }
-          ],
-          "actions": [
-            {
-              "atMs": 6950,
-              "action": "idle"
-            },
-            {
-              "atMs": 8285,
-              "action": "panic"
-            }
-          ]
-        }
-      ],
-      "props": [
-        {
-          "type": "face_prop",
-          "id": "papel",
-          "kind": "box",
-          "position": [
-            0.9,
-            0,
-            0
-          ],
-          "rotationY": 0,
-          "scale": 0.9,
-          "color": "#F4EFE6",
-          "expressions": [
-            {
-              "atMs": 6950,
-              "expression": "neutro"
-            },
-            {
-              "atMs": 7554,
-              "expression": "triste"
-            },
-            {
-              "atMs": 8285,
-              "expression": "suando_frio"
-            }
-          ]
-        },
-        {
-          "type": "block",
-          "id": "folha",
-          "shape": "box",
-          "position": [
-            1.9,
-            1.2,
-            -1.6
-          ],
-          "size": [
-            1.5,
-            1.15,
-            0.06
-          ],
-          "rotationY": -0.25,
-          "color": "#FBF7EE"
-        },
-        {
-          "type": "block",
-          "id": "ciano",
-          "shape": "box",
-          "position": [
-            1.72,
-            1.32,
-            -1.55
-          ],
-          "size": [
-            0.5,
-            0.5,
-            0.03
-          ],
-          "rotationY": -0.25,
-          "color": "#06B6D4"
-        },
-        {
-          "type": "block",
-          "id": "magenta",
-          "shape": "box",
-          "position": [
-            1.88,
-            1.2,
-            -1.53
-          ],
-          "size": [
-            0.5,
-            0.5,
-            0.03
-          ],
-          "rotationY": -0.25,
-          "color": "#EF4444"
-        },
-        {
-          "type": "block",
-          "id": "amarelo",
-          "shape": "box",
-          "position": [
-            2.04,
-            1.08,
-            -1.51
-          ],
-          "size": [
-            0.5,
-            0.5,
-            0.03
-          ],
-          "rotationY": -0.25,
-          "color": "#F59E0B"
-        }
-      ],
-      "particles": [
-        {
-          "atMs": 7141,
-          "kind": "smoke",
-          "position": [
-            0.9,
-            1.3,
-            0.2
-          ],
-          "count": 14,
-          "scale": 0.5
-        }
-      ]
-    },
+     "id": "livros",
+     "model": "furn.books",
+     "position": [
+      -0.65,
+      0.91,
+      -0.75
+     ],
+     "scale": 2.6
+    }
+   ],
+   "props": [
     {
-      "id": "carrier",
-      "sceneType": "archival_broll",
-      "startMs": 9950,
-      "endMs": 11950,
-      "transitionIn": "cut",
-      "note": "Willis Carrier resolveu.",
-      "image": "episodes/ar-condicionado/broll/carrier_1.jpg",
-      "credit": {
-        "title": "Willis Carrier 1915",
-        "author": "Carrier Corporation (100th Anniversary Press Kit)",
-        "source": "Wikimedia Commons",
-        "license": "Domínio público (EUA)",
-        "url": "https://commons.wikimedia.org/wiki/File:Willis_Carrier_1915.jpg",
-        "year": "1915"
+     "type": "block",
+     "id": "pasta",
+     "shape": "box",
+     "position": [
+      -0.05,
+      0.925,
+      -0.42
+     ],
+     "size": [
+      0.62,
+      0.03,
+      0.46
+     ],
+     "color": "#F2CF86"
+    }
+   ],
+   "labels": [
+    {
+     "text": "CASO Nº 1902\nAR-CONDICIONADO",
+     "position": [
+      -0.05,
+      0.943,
+      -0.42
+     ],
+     "rotationX": -1.5708,
+     "size": [
+      0.5,
+      0.32
+     ],
+     "bg": "transparent",
+     "fg": "#3A1208",
+     "font": "heading"
+    }
+   ],
+   "characters": [
+    {
+     "id": "detetive",
+     "position": [
+      0.25,
+      0,
+      -1.6
+     ],
+     "bodyColor": "#374151",
+     "facing": "camera",
+     "expressions": [
+      {
+       "atMs": 0,
+       "expression": "desconfiado"
       },
-      "label": "[ WILLIS CARRIER · 1915 ]",
-      "kenBurns": {
-        "from": {
-          "x": 0.5,
-          "y": 0.45,
-          "scale": 1.0
-        },
-        "to": {
-          "x": 0.46,
-          "y": 0.36,
-          "scale": 1.15
-        }
-      },
-      "highlights": [
-        {
-          "atMs": 10351,
-          "rect": [
-            0.18,
-            0.06,
-            0.56,
-            0.56
-          ],
-          "color": "accent",
-          "style": "spotlight",
-          "label": "25 ANOS EM 1902"
-        }
-      ]
+      {
+       "atMs": 1746,
+       "expression": "olhar_fixo"
+      }
+     ],
+     "actions": [
+      {
+       "atMs": 0,
+       "action": "idle"
+      }
+     ],
+     "accessories": [
+      "chapeu_coco"
+     ],
+     "outfit": "gravata",
+     "outfitColor": "#EF4444"
+    }
+   ]
+  },
+  {
+   "id": "suspeito",
+   "sceneType": "three_3d",
+   "startMs": 2250,
+   "endMs": 3650,
+   "transitionIn": "whip",
+   "setting": "workshop",
+   "note": "o ar-condicionado?",
+   "sky": [
+    {
+     "atMs": 2250,
+     "preset": "night"
+    }
+   ],
+   "look": {
+    "saturation": -0.15,
+    "contrast": 0.14,
+    "vignette": 0.7,
+    "bloom": 0.9
+   },
+   "camera": [
+    {
+     "atMs": 2250,
+     "position": [
+      0.9,
+      1.3,
+      1.4
+     ],
+     "lookAt": [
+      0,
+      3.6,
+      -4.8
+     ],
+     "fov": 48
     },
     {
-      "id": "cliente",
-      "sceneType": "three_3d",
-      "startMs": 11950,
-      "endMs": 14100,
-      "transitionIn": "whip",
-      "setting": "workshop",
-      "note": "O cliente... era o papel.",
-      "sky": [
-        {
-          "atMs": 11950,
-          "preset": "day"
-        }
-      ],
-      "camera": [
-        {
-          "atMs": 11950,
-          "position": [
-            0.3,
-            1.4,
-            6.4
-          ],
-          "lookAt": [
-            0.3,
-            0.9,
-            0
-          ],
-          "fov": 46
-        },
-        {
-          "atMs": 12989,
-          "position": [
-            -0.45,
-            1.0,
-            3.4
-          ],
-          "lookAt": [
-            -0.45,
-            0.75,
-            0
-          ],
-          "fov": 42,
-          "ease": "whip"
-        },
-        {
-          "atMs": 14100,
-          "position": [
-            -0.45,
-            1.0,
-            3.2
-          ],
-          "lookAt": [
-            -0.45,
-            0.75,
-            0
-          ],
-          "fov": 42,
-          "ease": "inOut"
-        }
-      ],
-      "props": [
-        {
-          "type": "face_prop",
-          "id": "papel",
-          "kind": "box",
-          "position": [
-            -0.45,
-            0,
-            0
-          ],
-          "rotationY": 0,
-          "scale": 0.9,
-          "color": "#F4EFE6",
-          "expressions": [
-            {
-              "atMs": 11950,
-              "expression": "pensativo"
-            },
-            {
-              "atMs": 12989,
-              "expression": "sorrindo"
-            }
-          ]
-        },
-        {
-          "type": "face_prop",
-          "id": "ar",
-          "kind": "box",
-          "position": [
-            1.3,
-            0,
-            -0.4
-          ],
-          "rotationY": -0.5,
-          "scale": 0.8,
-          "color": "#DCE3EA",
-          "expressions": [
-            {
-              "atMs": 11950,
-              "expression": "sorrindo"
-            }
-          ]
-        }
-      ],
-      "particles": [
-        {
-          "atMs": 12077,
-          "kind": "smoke",
-          "position": [
-            0.85,
-            0.6,
-            0.0
-          ],
-          "count": 12,
-          "scale": 0.4
-        }
-      ]
+     "atMs": 3650,
+     "position": [
+      0.7,
+      1.4,
+      0.6
+     ],
+     "lookAt": [
+      0,
+      3.8,
+      -4.8
+     ],
+     "fov": 46,
+     "ease": "linear"
     }
-  ]
+   ],
+   "props": [
+    {
+     "type": "face_prop",
+     "id": "ar",
+     "kind": "ac_unit",
+     "position": [
+      0,
+      4.1,
+      -4.6
+     ],
+     "scale": 1.6,
+     "color": "#EEF1F5",
+     "expressions": [
+      {
+       "atMs": 2250,
+       "expression": "neutro"
+      },
+      {
+       "atMs": 2600,
+       "expression": "suando_frio"
+      }
+     ]
+    }
+   ],
+   "characters": [
+    {
+     "id": "detetive",
+     "position": [
+      0.9,
+      0,
+      -2.6
+     ],
+     "bodyColor": "#374151",
+     "facing": "camera",
+     "expressions": [
+      {
+       "atMs": 2250,
+       "expression": "desconfiado"
+      }
+     ],
+     "actions": [
+      {
+       "atMs": 2250,
+       "action": "point"
+      }
+     ],
+     "accessories": [
+      "chapeu_coco"
+     ],
+     "outfit": "gravata",
+     "outfitColor": "#EF4444"
+    }
+   ],
+   "particles": [
+    {
+     "atMs": 2329,
+     "kind": "sparkle",
+     "position": [
+      0,
+      3.6,
+      -4.2
+     ],
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "brooklyn",
+   "sceneType": "three_3d",
+   "startMs": 3650,
+   "endMs": 5600,
+   "transitionIn": "zoom",
+   "setting": "workshop",
+   "note": "Brooklyn, 1902:",
+   "sky": [
+    {
+     "atMs": 3650,
+     "preset": "day"
+    }
+   ],
+   "look": {
+    "saturation": -0.35,
+    "contrast": 0.1,
+    "vignette": 0.55,
+    "bloom": 0.5
+   },
+   "camera": [
+    {
+     "atMs": 3650,
+     "position": [
+      0.6,
+      2.8,
+      9.0
+     ],
+     "lookAt": [
+      -0.6,
+      1.6,
+      -2.5
+     ],
+     "fov": 50
+    },
+    {
+     "atMs": 5600,
+     "position": [
+      0.4,
+      2.3,
+      7.4
+     ],
+     "lookAt": [
+      -0.6,
+      1.4,
+      -2.5
+     ],
+     "fov": 48,
+     "ease": "out"
+    }
+   ],
+   "labels": [
+    {
+     "text": "GRÁFICA · BROOKLYN",
+     "position": [
+      0,
+      4.2,
+      -4.8
+     ],
+     "size": [
+      4.4,
+      0.7
+     ],
+     "bg": "#7A2E1F",
+     "fg": "#F4EFE6",
+     "border": "#F59E0B"
+    },
+    {
+     "text": "CORES",
+     "position": [
+      0.9,
+      1.62,
+      -2.36
+     ],
+     "size": [
+      1.2,
+      0.5
+     ],
+     "bg": "transparent",
+     "fg": "#06B6D4"
+    },
+    {
+     "text": "CORES",
+     "position": [
+      0.9,
+      1.62,
+      -2.355
+     ],
+     "size": [
+      1.2,
+      0.5
+     ],
+     "bg": "transparent",
+     "fg": "#EF4444"
+    },
+    {
+     "text": "CORES",
+     "position": [
+      0.9,
+      1.62,
+      -2.35
+     ],
+     "size": [
+      1.2,
+      0.5
+     ],
+     "bg": "transparent",
+     "fg": "#F59E0B"
+    },
+    {
+     "text": "BROOKLYN · 1902",
+     "position": [
+      0.9,
+      1.28,
+      -2.35
+     ],
+     "size": [
+      1.0,
+      0.16
+     ],
+     "bg": "transparent",
+     "fg": "#0D1117",
+     "font": "mono"
+    }
+   ],
+   "props": [
+    {
+     "type": "block",
+     "id": "folha",
+     "shape": "box",
+     "position": [
+      0.9,
+      1.55,
+      -2.4
+     ],
+     "size": [
+      1.4,
+      1.0,
+      0.02
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "block",
+     "id": "varal",
+     "shape": "cylinder",
+     "position": [
+      0.9,
+      2.08,
+      -2.4
+     ],
+     "size": [
+      0.02,
+      4.0,
+      0.02
+     ],
+     "color": "#0D1117"
+    },
+    {
+     "type": "face_prop",
+     "id": "papel",
+     "kind": "paper",
+     "position": [
+      1.0,
+      0,
+      -0.9
+     ],
+     "scale": 0.9,
+     "color": "#F4EFE6",
+     "expressions": [
+      {
+       "atMs": 3650,
+       "expression": "sorrindo"
+      }
+     ]
+    }
+   ],
+   "characters": [
+    {
+     "id": "grafico",
+     "position": [
+      -1.3,
+      0,
+      -2.2
+     ],
+     "bodyColor": "accent",
+     "facing": "camera",
+     "expressions": [
+      {
+       "atMs": 3650,
+       "expression": "sorrindo"
+      }
+     ],
+     "actions": [
+      {
+       "atMs": 3650,
+       "action": "idle"
+      }
+     ],
+     "accessories": [
+      "boina"
+     ],
+     "outfit": "macacao",
+     "outfitColor": "#1E3A8A"
+    }
+   ]
+  },
+  {
+   "id": "grafica",
+   "sceneType": "three_3d",
+   "startMs": 5600,
+   "endMs": 7000,
+   "transitionIn": "whip",
+   "setting": "workshop",
+   "note": "uma gráfica.",
+   "sky": [
+    {
+     "atMs": 5600,
+     "preset": "day"
+    }
+   ],
+   "look": {
+    "saturation": -0.35,
+    "contrast": 0.1,
+    "vignette": 0.55,
+    "bloom": 0.5
+   },
+   "camera": [
+    {
+     "atMs": 5600,
+     "position": [
+      0.2,
+      1.6,
+      3.0
+     ],
+     "lookAt": [
+      0.2,
+      1.3,
+      -2.0
+     ],
+     "fov": 44
+    },
+    {
+     "atMs": 7000,
+     "position": [
+      0.3,
+      1.55,
+      2.6
+     ],
+     "lookAt": [
+      0.3,
+      1.3,
+      -2.0
+     ],
+     "fov": 44,
+     "ease": "linear"
+    }
+   ],
+   "labels": [
+    {
+     "text": "CORES",
+     "position": [
+      0.9,
+      1.62,
+      -2.36
+     ],
+     "size": [
+      1.2,
+      0.5
+     ],
+     "bg": "transparent",
+     "fg": "#06B6D4"
+    },
+    {
+     "text": "CORES",
+     "position": [
+      0.9,
+      1.62,
+      -2.355
+     ],
+     "size": [
+      1.2,
+      0.5
+     ],
+     "bg": "transparent",
+     "fg": "#EF4444"
+    },
+    {
+     "text": "CORES",
+     "position": [
+      0.9,
+      1.62,
+      -2.35
+     ],
+     "size": [
+      1.2,
+      0.5
+     ],
+     "bg": "transparent",
+     "fg": "#F59E0B"
+    },
+    {
+     "text": "BROOKLYN · 1902",
+     "position": [
+      0.9,
+      1.28,
+      -2.35
+     ],
+     "size": [
+      1.0,
+      0.16
+     ],
+     "bg": "transparent",
+     "fg": "#0D1117",
+     "font": "mono"
+    }
+   ],
+   "props": [
+    {
+     "type": "block",
+     "id": "folha",
+     "shape": "box",
+     "position": [
+      0.9,
+      1.55,
+      -2.4
+     ],
+     "size": [
+      1.4,
+      1.0,
+      0.02
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "block",
+     "id": "varal",
+     "shape": "cylinder",
+     "position": [
+      0.9,
+      2.08,
+      -2.4
+     ],
+     "size": [
+      0.02,
+      4.0,
+      0.02
+     ],
+     "color": "#0D1117"
+    },
+    {
+     "type": "face_prop",
+     "id": "papel",
+     "kind": "paper",
+     "position": [
+      0.95,
+      0,
+      -0.9
+     ],
+     "scale": 0.9,
+     "color": "#F4EFE6",
+     "expressions": [
+      {
+       "atMs": 5600,
+       "expression": "sorrindo"
+      }
+     ]
+    }
+   ],
+   "characters": [
+    {
+     "id": "grafico",
+     "position": [
+      -0.75,
+      0,
+      -1.4
+     ],
+     "bodyColor": "accent",
+     "facing": "camera",
+     "expressions": [
+      {
+       "atMs": 5600,
+       "expression": "sorrindo"
+      }
+     ],
+     "actions": [
+      {
+       "atMs": 5600,
+       "action": "wave"
+      }
+     ],
+     "accessories": [
+      "boina"
+     ],
+     "outfit": "macacao",
+     "outfitColor": "#1E3A8A"
+    }
+   ]
+  },
+  {
+   "id": "umidade",
+   "sceneType": "three_3d",
+   "startMs": 7000,
+   "endMs": 8250,
+   "transitionIn": "whip",
+   "setting": "workshop",
+   "note": "A umidade inchava o papel",
+   "sky": [
+    {
+     "atMs": 7000,
+     "preset": "storm"
+    }
+   ],
+   "look": {
+    "saturation": -0.45,
+    "contrast": 0.1,
+    "vignette": 0.55,
+    "bloom": 0.5
+   },
+   "camera": [
+    {
+     "atMs": 7000,
+     "position": [
+      0.95,
+      0.95,
+      1.6
+     ],
+     "lookAt": [
+      0.95,
+      0.5,
+      -0.9
+     ],
+     "fov": 42
+    },
+    {
+     "atMs": 7554,
+     "position": [
+      0.95,
+      0.85,
+      1.15
+     ],
+     "lookAt": [
+      0.95,
+      0.5,
+      -0.9
+     ],
+     "fov": 42,
+     "ease": "whip"
+    },
+    {
+     "atMs": 8250,
+     "position": [
+      0.95,
+      0.85,
+      1.05
+     ],
+     "lookAt": [
+      0.95,
+      0.5,
+      -0.9
+     ],
+     "fov": 42,
+     "ease": "linear"
+    }
+   ],
+   "props": [
+    {
+     "type": "face_prop",
+     "id": "papel",
+     "kind": "paper",
+     "position": [
+      0.95,
+      0,
+      -0.9
+     ],
+     "scale": 1.05,
+     "color": "#F4EFE6",
+     "expressions": [
+      {
+       "atMs": 7000,
+       "expression": "suando_frio"
+      },
+      {
+       "atMs": 7554,
+       "expression": "chocado"
+      }
+     ]
+    }
+   ],
+   "particles": [
+    {
+     "atMs": 7554,
+     "kind": "dust",
+     "position": [
+      0.95,
+      0.3,
+      -0.6
+     ],
+     "count": 20
+    }
+   ]
+  },
+  {
+   "id": "cores",
+   "sceneType": "three_3d",
+   "startMs": 8250,
+   "endMs": 10000,
+   "setting": "workshop",
+   "note": "e entortava as cores.",
+   "sky": [
+    {
+     "atMs": 8250,
+     "preset": "storm"
+    }
+   ],
+   "look": {
+    "saturation": -0.2,
+    "contrast": 0.1,
+    "vignette": 0.55,
+    "bloom": 0.5
+   },
+   "camera": [
+    {
+     "atMs": 8250,
+     "position": [
+      0.9,
+      1.6,
+      0.5
+     ],
+     "lookAt": [
+      0.9,
+      1.55,
+      -2.4
+     ],
+     "fov": 40
+    },
+    {
+     "atMs": 10000,
+     "position": [
+      0.7,
+      1.6,
+      0.9
+     ],
+     "lookAt": [
+      0.8,
+      1.5,
+      -2.4
+     ],
+     "fov": 42,
+     "ease": "linear"
+    }
+   ],
+   "labels": [
+    {
+     "text": "CORES",
+     "position": [
+      0.8400000000000001,
+      1.6560000000000001,
+      -2.36
+     ],
+     "size": [
+      1.2,
+      0.5
+     ],
+     "bg": "transparent",
+     "fg": "#06B6D4"
+    },
+    {
+     "text": "CORES",
+     "position": [
+      0.96,
+      1.62,
+      -2.355
+     ],
+     "size": [
+      1.2,
+      0.5
+     ],
+     "bg": "transparent",
+     "fg": "#EF4444"
+    },
+    {
+     "text": "CORES",
+     "position": [
+      0.9,
+      1.578,
+      -2.35
+     ],
+     "size": [
+      1.2,
+      0.5
+     ],
+     "bg": "transparent",
+     "fg": "#F59E0B"
+    },
+    {
+     "text": "BROOKLYN · 1902",
+     "position": [
+      0.9,
+      1.28,
+      -2.35
+     ],
+     "size": [
+      1.0,
+      0.16
+     ],
+     "bg": "transparent",
+     "fg": "#0D1117",
+     "font": "mono"
+    }
+   ],
+   "props": [
+    {
+     "type": "block",
+     "id": "folha",
+     "shape": "box",
+     "position": [
+      0.9,
+      1.55,
+      -2.4
+     ],
+     "size": [
+      1.4,
+      1.0,
+      0.02
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "block",
+     "id": "varal",
+     "shape": "cylinder",
+     "position": [
+      0.9,
+      2.08,
+      -2.4
+     ],
+     "size": [
+      0.02,
+      4.0,
+      0.02
+     ],
+     "color": "#0D1117"
+    }
+   ],
+   "characters": [
+    {
+     "id": "grafico",
+     "position": [
+      -0.45,
+      0,
+      -3.3
+     ],
+     "bodyColor": "accent",
+     "facing": "camera",
+     "expressions": [
+      {
+       "atMs": 8250,
+       "expression": "chocado"
+      },
+      {
+       "atMs": 8878,
+       "expression": "furioso"
+      }
+     ],
+     "actions": [
+      {
+       "atMs": 8250,
+       "action": "panic"
+      }
+     ],
+     "accessories": [
+      "boina"
+     ],
+     "outfit": "macacao",
+     "outfitColor": "#1E3A8A"
+    }
+   ]
+  },
+  {
+   "id": "carrier",
+   "sceneType": "archival_broll",
+   "startMs": 10000,
+   "endMs": 12000,
+   "transitionIn": "flash",
+   "note": "Willis Carrier, de 25 anos,",
+   "image": "episodes/ar-condicionado/broll/carrier_1.jpg",
+   "credit": {
+    "title": "Willis Carrier 1915",
+    "author": "Carrier Corporation (100th Anniversary Press Kit)",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público (EUA)",
+    "url": "https://commons.wikimedia.org/wiki/File:Willis_Carrier_1915.jpg",
+    "year": "1915"
+   },
+   "label": "[ WILLIS CARRIER · 1915 ]",
+   "kenBurns": {
+    "from": {
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 1.0
+    },
+    "to": {
+     "x": 0.46,
+     "y": 0.36,
+     "scale": 1.15
+    }
+   },
+   "highlights": [
+    {
+     "atMs": 11092,
+     "rect": [
+      0.18,
+      0.06,
+      0.56,
+      0.56
+     ],
+     "color": "accent",
+     "style": "spotlight",
+     "label": "25 ANOS EM 1902"
+    }
+   ]
+  },
+  {
+   "id": "maquina",
+   "sceneType": "three_3d",
+   "startMs": 12000,
+   "endMs": 14150,
+   "transitionIn": "layer_wipe",
+   "setting": "workshop",
+   "note": "criou uma máquina que secava o ar.",
+   "sky": [
+    {
+     "atMs": 12000,
+     "preset": "day"
+    }
+   ],
+   "look": {
+    "saturation": -0.35,
+    "contrast": 0.1,
+    "vignette": 0.55,
+    "bloom": 0.5
+   },
+   "camera": [
+    {
+     "atMs": 12000,
+     "position": [
+      2.2,
+      1.3,
+      5.8
+     ],
+     "lookAt": [
+      0.2,
+      1.3,
+      -1.8
+     ],
+     "fov": 48
+    },
+    {
+     "atMs": 14150,
+     "position": [
+      -1.2,
+      1.4,
+      5.6
+     ],
+     "lookAt": [
+      0.2,
+      1.3,
+      -1.8
+     ],
+     "fov": 48,
+     "ease": "inOut"
+    }
+   ],
+   "models": [
+    {
+     "id": "maquina",
+     "model": "lp.generator_large",
+     "position": [
+      -0.3,
+      0,
+      -2.2
+     ],
+     "height": 1.6
+    }
+   ],
+   "labels": [
+    {
+     "text": "MÁQUINA DE\nSECAR O AR",
+     "position": [
+      -0.3,
+      2.35,
+      -2.2
+     ],
+     "size": [
+      1.7,
+      0.7
+     ],
+     "bg": "#0D1117",
+     "fg": "#F59E0B",
+     "glow": true,
+     "font": "mono"
+    }
+   ],
+   "characters": [
+    {
+     "id": "carrier",
+     "position": [
+      1.05,
+      0,
+      -0.6
+     ],
+     "bodyColor": "#6B7280",
+     "facing": "camera",
+     "expressions": [
+      {
+       "atMs": 12000,
+       "expression": "pensativo"
+      },
+      {
+       "atMs": 12914,
+       "expression": "sorrindo"
+      }
+     ],
+     "actions": [
+      {
+       "atMs": 12000,
+       "action": "point"
+      },
+      {
+       "atMs": 12914,
+       "action": "cheer"
+      }
+     ],
+     "accessories": [
+      "oculos"
+     ],
+     "outfit": "gravata",
+     "outfitColor": "#1E3A8A"
+    }
+   ],
+   "particles": [
+    {
+     "atMs": 12448,
+     "kind": "smoke",
+     "position": [
+      -0.3,
+      1.8,
+      -2.2
+     ],
+     "count": 18
+    }
+   ]
+  },
+  {
+   "id": "cliente",
+   "sceneType": "three_3d",
+   "startMs": 14150,
+   "endMs": 16800,
+   "transitionIn": "whip",
+   "setting": "workshop",
+   "note": "O cliente... era o papel.",
+   "sky": [
+    {
+     "atMs": 14150,
+     "preset": "day"
+    }
+   ],
+   "look": {
+    "saturation": -0.1,
+    "contrast": 0.1,
+    "vignette": 0.55,
+    "bloom": 0.9
+   },
+   "camera": [
+    {
+     "atMs": 14150,
+     "position": [
+      0.0,
+      1.3,
+      4.2
+     ],
+     "lookAt": [
+      0,
+      0.8,
+      -0.6
+     ],
+     "fov": 46
+    },
+    {
+     "atMs": 15012,
+     "position": [
+      0.0,
+      0.7,
+      1.9
+     ],
+     "lookAt": [
+      0,
+      0.45,
+      -0.6
+     ],
+     "fov": 44,
+     "ease": "whip"
+    },
+    {
+     "atMs": 16800,
+     "position": [
+      0.0,
+      0.7,
+      1.75
+     ],
+     "lookAt": [
+      0,
+      0.45,
+      -0.6
+     ],
+     "fov": 44,
+     "ease": "linear"
+    }
+   ],
+   "props": [
+    {
+     "type": "face_prop",
+     "id": "papel",
+     "kind": "paper",
+     "position": [
+      0,
+      0,
+      -0.6
+     ],
+     "scale": 0.95,
+     "color": "#F4EFE6",
+     "expressions": [
+      {
+       "atMs": 14150,
+       "expression": "pensativo"
+      },
+      {
+       "atMs": 15245,
+       "expression": "sorrindo"
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "id": "coroa",
+     "shape": "cylinder",
+     "position": [
+      0,
+      0.9,
+      -0.6
+     ],
+     "size": [
+      0.36,
+      0.1,
+      0.36
+     ],
+     "color": "accent"
+    },
+    {
+     "type": "block",
+     "id": "ponta0",
+     "shape": "cone",
+     "position": [
+      -0.13,
+      1.0,
+      -0.5499999999999999
+     ],
+     "size": [
+      0.1,
+      0.13,
+      0.1
+     ],
+     "color": "accent"
+    },
+    {
+     "type": "block",
+     "id": "ponta1",
+     "shape": "cone",
+     "position": [
+      0,
+      1.0,
+      -0.47
+     ],
+     "size": [
+      0.1,
+      0.13,
+      0.1
+     ],
+     "color": "accent"
+    },
+    {
+     "type": "block",
+     "id": "ponta2",
+     "shape": "cone",
+     "position": [
+      0.13,
+      1.0,
+      -0.5499999999999999
+     ],
+     "size": [
+      0.1,
+      0.13,
+      0.1
+     ],
+     "color": "accent"
+    }
+   ],
+   "labels": [
+    {
+     "text": "CLIENTE VIP",
+     "position": [
+      0,
+      1.42,
+      -1.4
+     ],
+     "size": [
+      1.1,
+      0.28
+     ],
+     "bg": "#EF4444",
+     "fg": "#F4EFE6",
+     "glow": true
+    }
+   ],
+   "characters": [
+    {
+     "id": "detetive",
+     "position": [
+      -0.8,
+      0,
+      -1.5
+     ],
+     "bodyColor": "#374151",
+     "facing": "camera",
+     "expressions": [
+      {
+       "atMs": 14150,
+       "expression": "desconfiado"
+      },
+      {
+       "atMs": 15245,
+       "expression": "chocado"
+      }
+     ],
+     "actions": [
+      {
+       "atMs": 14150,
+       "action": "idle"
+      },
+      {
+       "atMs": 15245,
+       "action": "panic"
+      }
+     ],
+     "accessories": [
+      "chapeu_coco"
+     ],
+     "outfit": "gravata",
+     "outfitColor": "#EF4444"
+    }
+   ],
+   "particles": [
+    {
+     "atMs": 15245,
+     "kind": "sparkle",
+     "position": [
+      0,
+      1.2,
+      -0.5
+     ],
+     "count": 44,
+     "scale": 1.2
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "id": "stamp_hit",
+   "atMs": 242,
+   "volume": 0.9,
+   "word": "Arquivo"
+  },
+  {
+   "id": "whoosh_fast",
+   "atMs": 1700,
+   "volume": 0.5
+  },
+  {
+   "id": "whoosh_fast",
+   "atMs": 2200,
+   "volume": 0.55
+  },
+  {
+   "id": "pop_in",
+   "atMs": 2400,
+   "volume": 0.55
+  },
+  {
+   "id": "sweat_drop",
+   "atMs": 2650,
+   "volume": 0.6
+  },
+  {
+   "id": "whoosh_heavy",
+   "atMs": 3580,
+   "volume": 0.55
+  },
+  {
+   "id": "stamp_hit",
+   "atMs": 3730,
+   "volume": 0.9,
+   "word": "Brooklyn"
+  },
+  {
+   "id": "whoosh_fast",
+   "atMs": 5550,
+   "volume": 0.5
+  },
+  {
+   "id": "whoosh_fast",
+   "atMs": 6950,
+   "volume": 0.5
+  },
+  {
+   "id": "boing",
+   "atMs": 7554,
+   "volume": 0.6,
+   "word": "inchava"
+  },
+  {
+   "id": "record_scratch",
+   "atMs": 8285,
+   "volume": 0.55,
+   "word": "entortava"
+  },
+  {
+   "id": "camera_click",
+   "atMs": 9950,
+   "volume": 0.8
+  },
+  {
+   "id": "pop_in",
+   "atMs": 11092,
+   "volume": 0.6,
+   "word": "25"
+  },
+  {
+   "id": "whoosh_heavy",
+   "atMs": 11930,
+   "volume": 0.55
+  },
+  {
+   "id": "metal_clang",
+   "atMs": 12448,
+   "volume": 0.6,
+   "word": "máquina"
+  },
+  {
+   "id": "slide_whistle_up",
+   "atMs": 12914,
+   "volume": 0.4,
+   "word": "secava"
+  },
+  {
+   "id": "whoosh_fast",
+   "atMs": 14100,
+   "volume": 0.5
+  },
+  {
+   "id": "whoosh_fast",
+   "atMs": 14960,
+   "volume": 0.5
+  },
+  {
+   "id": "stamp_hit",
+   "atMs": 15245,
+   "volume": 0.95,
+   "word": "papel"
+  }
+ ]
 }
