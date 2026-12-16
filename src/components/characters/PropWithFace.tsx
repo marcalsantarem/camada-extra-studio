@@ -179,10 +179,31 @@ export const PropWithFace: React.FC<{ spec: FaceProp; ms: number }> = ({ spec, m
         </group>
       )}
       {spec.kind === "airplane" && (
-        <mesh position={[0.2, 0.8, 0]}>
-          <boxGeometry args={[0.5, 0.06, 3.2]} />
-          <meshToonMaterial color={color} />
-        </mesh>
+        <group>
+          {/* biplano: asa de cima e de baixo, montantes, rodas e hélice na cauda */}
+          {[0.98, 0.3].map((wy) => (
+            <mesh key={wy} position={[-0.1, wy, 0]} castShadow>
+              <boxGeometry args={[0.55, 0.06, 3.2]} />
+              <meshToonMaterial color={color} />
+            </mesh>
+          ))}
+          {[-1.4, -0.5, 0.5, 1.4].map((wz) => (
+            <mesh key={wz} position={[-0.1, 0.64, wz]}>
+              <boxGeometry args={[0.04, 0.68, 0.04]} />
+              <meshToonMaterial color="#5B4636" />
+            </mesh>
+          ))}
+          {[-0.45, 0.45].map((wz) => (
+            <mesh key={wz} position={[-0.1, 0.13, wz]} rotation={[Math.PI / 2, 0, 0]}>
+              <cylinderGeometry args={[0.13, 0.13, 0.06, 16]} />
+              <meshToonMaterial color="#1F2937" />
+            </mesh>
+          ))}
+          <mesh position={[-1.33, 0.6, 0]} rotation={[0, 0, Math.PI / 2]}>
+            <boxGeometry args={[0.7, 0.05, 0.1]} />
+            <meshToonMaterial color="#5B4636" />
+          </mesh>
+        </group>
       )}
       <mesh position={body.face as unknown as [number, number, number]} rotation={[0, spec.kind === "airplane" ? Math.PI / 2 : 0, 0]}>
         <planeGeometry args={[body.faceSize, body.faceSize]} />

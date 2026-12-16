@@ -1,14 +1,20 @@
-# Santos-Dumont e o 14-bis — [ + HISTÓRIA ] (piloto de 15s)
-slug: santos-dumont-14bis · duração: 15s · palavras: 33 · voz: edge-tts pt-BR-AntonioNeural +18%
+# Quem inventou o avião? — Wright × Santos Dumont (piloto v2)
 
-> Piloto curto para validar o pipeline. A versão completa (65–75s) segue a curva inteira do guia.
+Estrutura: `transmissao` (disputa narrada como jogo, com placar) · Explicador: `aviador` · ~36,7 s
+Versão 1 (estrutura `classica`) arquivada em `old/`.
 
-| # | Bloco | Texto falado | Tipo | Visual | SFX | B-roll (query) |
-|---|---|---|---|---|---|---|
-| 1 | GANCHO | Em 1906, um brasileiro voou em Paris | 3D | Câmera baixa no campo de Bagatelle; 14-bis com rosto sorrindo cruzando o céu; Santos comemorando | whoosh_fast | — |
-| 2 | HISTÓRIA | na frente de uma multidão. | 3D | Três parisienses de 1906 (cartola, chapéu-coco, boina) chocados olhando para cima; push-in | crowd_gasp | — |
-| 3 | HISTÓRIA | Santos Dumont levou o 14-bis por 220 metros. | PIP | Foto real do 14-bis voando em Bagatelle (1906) com Ken Burns; caixa vermelha no avião; rótulo 220 m; personagem apontando | camera_click, pop_in | `Santos Dumont 1906 Bagatelle` |
-| 4 | VIRADA | Sem catapulta: decolou sozinho. | 3D | Placa "CATAPULTA?" vira para "NÃO PRECISA!"; 14-bis decola do chão levantando poeira; câmera acompanha subindo | pop_in, record_scratch, boing, whoosh_heavy | — |
-| 5 | PUNCHLINE | Por isso, pra muita gente, o pai da aviação é brasileiro. | 3D | Close do narrador pensativo → sorrindo; pull-back revela placa "PAI DA AVIAÇÃO" e o 14-bis no céu ao pôr do sol | whoosh_fast, ding_idea, pop_in | — |
+## Narração
+Quem inventou o avião? Essa disputa tem placar. Primeiro tempo: Estados Unidos, 1903. Os irmãos Wright voam primeiro. Ponto pra eles. Mas quase sem testemunhas, e decolando de um trilho. Depois, usavam até uma torre com peso pra lançar o avião. Segundo tempo: Paris, 1906. Santos Dumont decola sozinho, sobre rodas, na frente de uma multidão e de juízes. Duzentos e vinte metros: o primeiro recorde oficial da aviação. Empate? Depende de onde você assiste. Aqui, o pai da aviação é brasileiro.
 
-Fatos: 12/11/1906, campo de Bagatelle (Paris), 14-bis voa ~220 m em ~21,5 s, primeiro voo homologado (Aéro-Club de France) de um aparelho mais pesado que o ar decolando por meios próprios.
+## Fatos
+- 17/12/1903, Kitty Hawk (EUA): primeiro voo dos irmãos Wright, com apenas 5 testemunhas, decolando de um trilho de madeira.
+- A partir de 1904 os Wright usaram uma torre com contrapeso (catapulta) para lançar o avião; o filme do Exército dos EUA de 1909 (Fort Myer) mostra a torre e a cartela explicando o contrapeso.
+- 12/11/1906, Campo de Bagatelle (Paris): Santos Dumont voa 220 m em 21,5 s com o 14-bis, decolando por meios próprios, sobre rodas, diante de público e de comissários do Aéro-Club de France — o primeiro recorde de aviação homologado oficialmente.
+- 23/10/1906: voo anterior de ~60 m, que deu a Santos Dumont o Prêmio Archdeacon.
+- No Brasil, Santos Dumont é chamado de "pai da aviação"; nos EUA, o crédito vai aos Wright.
+
+## Números na tela
+1º TEMPO / EUA · 1903 · 5 TESTEMUNHAS · 2º TEMPO / PARIS · 1906 · 220 m (12/11/1906) · placar 1×0 → 1×1.
+
+## B-roll
+Ver `broll/manifest.json` (filme Wright 1909 — National Archives; filme Santos Dumont 1901 — Museu Paulista/USP; foto do 14-bis em Bagatelle 1906 — Museu Paulista/USP). Todos em domínio público.
