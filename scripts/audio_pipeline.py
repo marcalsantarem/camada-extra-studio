@@ -44,17 +44,18 @@ TARGET_LUFS = -14.0
 # Utilidades
 # ----------------------------------------------------------------------------
 def load_env() -> dict[str, str]:
-    """Lê .env (UTF-8, UTF-8 BOM ou UTF-16) sem sobrescrever o ambiente real."""
+    """Lê .env e .env.local (UTF-8, UTF-8 BOM ou UTF-16) sem sobrescrever o ambiente real."""
     env: dict[str, str] = {}
-    path = ROOT / ".env"
-    if path.exists():
-        raw = path.read_bytes()
-        text = raw.decode("utf-16") if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else raw.decode("utf-8-sig")
-        for line in text.splitlines():
-            line = line.strip()
-            if line and not line.startswith("#") and "=" in line:
-                k, v = line.split("=", 1)
-                env[k.strip()] = v.strip().strip('"').strip("'")
+    for name in (".env", ".env.local"):
+        path = ROOT / name
+        if path.exists():
+            raw = path.read_bytes()
+            text = raw.decode("utf-16") if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else raw.decode("utf-8-sig")
+            for line in text.splitlines():
+                line = line.strip()
+                if line and not line.startswith("#") and "=" in line:
+                    k, v = line.split("=", 1)
+                    env[k.strip()] = v.strip().strip('"').strip("'")
     env.update({k: v for k, v in os.environ.items() if k in env or k.startswith(("TTS_", "EDGE_", "KOKORO_", "WHISPER_", "ELEVENLABS_", "OPENAI_"))})
     return env
 

@@ -6,8 +6,8 @@
   "type": "module",
   "scripts": {
     "studio": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts CamadaExtraShort --gl=angle",
-    "still": "remotion still src/index.ts CamadaExtraShort --gl=angle",
+    "render": "remotion render src/index.ts CamadaExtraShort",
+    "still": "remotion still src/index.ts CamadaExtraShort",
     "schema": "tsx scripts/generate_schema.ts",
     "validate": "tsx scripts/validate_storyboard.ts",
     "qa:sheet": "tsx scripts/qa_contact_sheet.ts",

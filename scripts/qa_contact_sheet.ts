@@ -10,7 +10,7 @@
 import { bundle } from "@remotion/bundler";
 import { renderStill, selectComposition } from "@remotion/renderer";
 import { execFileSync } from "node:child_process";
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { Storyboard } from "../src/schema/storyboard.types";
 
@@ -52,7 +52,8 @@ mkdirSync(framesDir, { recursive: true });
 console.log(`📦 bundle…`);
 const serveUrl = await bundle({ entryPoint: resolve(ROOT, "src/index.ts"), publicDir: resolve(ROOT, "public") });
 const inputProps = { storyboard: { ...raw, debugSafeZones: safe } };
-const chromiumOptions = { gl: "angle" as const };
+const gl = process.platform === "linux" && !existsSync("/dev/dri") ? ("swangle" as const) : ("angle" as const);
+const chromiumOptions = { gl };
 const browserExecutable = process.env.REMOTION_BROWSER_EXECUTABLE ?? null;
 const composition = await selectComposition({ serveUrl, id: "CamadaExtraShort", inputProps, chromiumOptions, browserExecutable });
 

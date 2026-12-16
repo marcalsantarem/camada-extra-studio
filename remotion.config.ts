@@ -1,7 +1,9 @@
+import { existsSync } from "node:fs";
 import { Config } from "@remotion/cli/config";
 
-// WebGL headless: ANGLE (SwiftShader na CPU quando não há GPU). Testado na Fase 1.
-Config.setChromiumOpenGlRenderer("angle");
+// WebGL headless: ANGLE com GPU/WARP (Windows/macOS/Linux com /dev/dri) ou swangle (ANGLE+SwiftShader em VMs Linux sem GPU).
+const defaultGl = process.platform === "linux" && !existsSync("/dev/dri") ? "swangle" : "angle";
+Config.setChromiumOpenGlRenderer(defaultGl);
 Config.setVideoImageFormat("jpeg");
 Config.setJpegQuality(92);
 Config.setOverwriteOutput(true);

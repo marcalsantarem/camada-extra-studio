@@ -46,7 +46,7 @@ docs/               style-guide-camada-extra.md + análise das referências
 
 ## Narração: custo zero agora, escala depois
 
-`TTS_PROVIDER` no `.env`: `edge_tts` (padrão, grátis), `local_file` (sua gravação em `audio/narration_manual.mp3` + WhisperX), `kokoro` (offline, Apache-2.0), `elevenlabs` e `openai` (pagos, prontos para quando monetizar).
+`TTS_PROVIDER` no `.env.local`: `edge_tts` (padrão, grátis), `local_file` (sua gravação em `audio/narration_manual.mp3` + WhisperX), `kokoro` (offline, Apache-2.0), `elevenlabs` e `openai` (pagos, prontos para quando monetizar).
 
 ## Episódio de teste
 

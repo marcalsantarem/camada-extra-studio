@@ -96,22 +96,20 @@ CATALOG: list[Item] = [
 # Utilidades
 # ----------------------------------------------------------------------------
 def load_env() -> dict[str, str]:
-    """Lê .env tolerando UTF-8, UTF-8 com BOM e UTF-16."""
-    path = ROOT / ".env"
-    if not path.exists():
-        return {}
-    raw = path.read_bytes()
-    if raw[:2] in (b"\xff\xfe", b"\xfe\xff"):
-        text = raw.decode("utf-16")
-    else:
-        text = raw.decode("utf-8-sig")
-    env = {}
-    for line in text.splitlines():
-        line = line.strip()
-        if not line or line.startswith("#") or "=" not in line:
+    """Lê .env e .env.local (com precedência para .env.local) tolerando UTF-8, UTF-8 com BOM e UTF-16."""
+    env: dict[str, str] = {}
+    for name in (".env", ".env.local"):
+        path = ROOT / name
+        if not path.exists():
             continue
-        k, v = line.split("=", 1)
-        env[k.strip()] = v.strip().strip('"').strip("'")
+        raw = path.read_bytes()
+        text = raw.decode("utf-16") if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else raw.decode("utf-8-sig")
+        for line in text.splitlines():
+            line = line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            k, v = line.split("=", 1)
+            env[k.strip()] = v.strip().strip('"').strip("'")
     return env
 
 
