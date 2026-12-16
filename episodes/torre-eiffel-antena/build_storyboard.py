@@ -43,15 +43,11 @@ def br(id, t0, t1, clip, credit, label, note, kb, hl=(), video=True, **kw):
 KB = lambda x=0.5, y=0.5, s0=1.15, s1=1.35: {"from": {"x": x, "y": y, "scale": s0}, "to": {"x": x, "y": y, "scale": s1}}
 
 FERRO = "#7A4E2D"
-def torre(x=0.0, z=-3.0, s=1.0, antena=False):
-    """Torre Eiffel estilizada em blocos (base larga, 1º andar, corpo afunilado, agulha)."""
-    p = lambda id, shape, y, size, c=FERRO: {"type": "block", "id": f"{id}", "shape": shape, "position": [x, y * s, z], "size": [v * s for v in size], "color": c}
-    out = [p("t_base", "cone", 1.0, [2.6, 2.0, 2.6]), p("t_and1", "box", 2.05, [1.5, 0.14, 1.5]),
-           p("t_corpo", "cone", 3.3, [1.1, 2.6, 1.1]), p("t_and2", "box", 3.1, [0.75, 0.1, 0.75]),
-           p("t_topo", "box", 4.62, [0.26, 0.22, 0.26])]
-    if antena:
-        out += [p("t_antena", "cylinder", 5.15, [0.05, 0.9, 0.05], "#D1D5DB"), p("t_luz", "sphere", 5.62, [0.16, 0.16, 0.16], "#EF4444")]
-    return out
+def torre(x=0.0, z=-3.0, s=0.8, antena=False):
+    """Torre Eiffel da biblioteca do kit de formas (landmark), com antena opcional no topo."""
+    extra = [{"kind": "cylinder", "radiusTop": 0.02, "radiusBottom": 0.035, "height": 0.9, "offset": [0, 6.6, 0], "color": "#D1D5DB"},
+             {"kind": "sphere", "radius": 0.1, "offset": [0, 7.05, 0], "color": "#EF4444"}] if antena else []
+    return [{"type": "landmark", "id": "torre", "kind": "torre_eiffel", "position": [x, 0, z], "scale": s, "rotationY": -0.35, "addParts": extra}]
 SOLDADO = lambda id, pos, ex, ac: npc(id, pos, "#E5E7EB", ex, ac, accessories=["quepe"], outfit="uniforme", outfitColor="#4B5320", scale=0.85)
 
 sc = []

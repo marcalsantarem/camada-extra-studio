@@ -324,6 +324,142 @@
               },
               "kind": {
                 "type": "string",
+                "const": "line_draw"
+              },
+              "title": {
+                "type": "string"
+              },
+              "viewBox": {
+                "default": [
+                  100,
+                  100
+                ],
+                "description": "[largura, altura] do sistema de coordenadas dos paths",
+                "type": "array",
+                "prefixItems": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "number"
+                  }
+                ],
+                "items": false,
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "width": {
+                "default": 0.7,
+                "description": "largura do quadro (fração da tela)",
+                "type": "number",
+                "minimum": 0.3,
+                "maximum": 0.95
+              },
+              "paths": {
+                "minItems": 1,
+                "maxItems": 24,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "d": {
+                      "type": "string",
+                      "description": "path SVG (M/L/C/Q/A/Z) nas coordenadas do viewBox"
+                    },
+                    "color": {
+                      "default": "#F4EFE6",
+                      "type": "string"
+                    },
+                    "strokeWidth": {
+                      "default": 2.5,
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    "fill": {
+                      "description": "preenchimento que aparece depois do traço",
+                      "type": "string"
+                    },
+                    "atMs": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 9007199254740991
+                    },
+                    "drawMs": {
+                      "default": 600,
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 9007199254740991
+                    }
+                  },
+                  "required": [
+                    "d"
+                  ]
+                }
+              },
+              "labels": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "text": {
+                      "type": "string"
+                    },
+                    "x": {
+                      "type": "number"
+                    },
+                    "y": {
+                      "type": "number"
+                    },
+                    "atMs": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 9007199254740991
+                    },
+                    "color": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "text",
+                    "x",
+                    "y"
+                  ]
+                }
+              },
+              "dark": {
+                "default": true,
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "startMs",
+              "endMs",
+              "kind",
+              "paths"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "startMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "endMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "y": {
+                "default": 0.3,
+                "type": "number",
+                "minimum": 0.08,
+                "maximum": 0.66
+              },
+              "kind": {
+                "type": "string",
                 "const": "title_card"
               },
               "title": {
@@ -1925,6 +2061,3456 @@
                           "type": "integer",
                           "minimum": 0,
                           "maximum": 9007199254740991
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "id",
+                        "kind",
+                        "position"
+                      ]
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "type": {
+                          "type": "string",
+                          "const": "shape",
+                          "description": "objeto montado com o kit de formas"
+                        },
+                        "id": {
+                          "type": "string"
+                        },
+                        "position": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 3,
+                          "maxItems": 3
+                        },
+                        "color": {
+                          "default": "surface",
+                          "anyOf": [
+                            {
+                              "type": "string",
+                              "enum": [
+                                "primary",
+                                "accent",
+                                "secondary",
+                                "surface",
+                                "background"
+                              ]
+                            },
+                            {
+                              "type": "string",
+                              "pattern": "^#[0-9a-fA-F]{6}$"
+                            }
+                          ]
+                        },
+                        "parts": {
+                          "minItems": 1,
+                          "maxItems": 80,
+                          "type": "array",
+                          "items": {
+                            "oneOf": [
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "offset": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "rotation": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "color": {
+                                    "description": "sem cor usa a cor do objeto",
+                                    "anyOf": [
+                                      {
+                                        "type": "string",
+                                        "enum": [
+                                          "primary",
+                                          "accent",
+                                          "secondary",
+                                          "surface",
+                                          "background"
+                                        ]
+                                      },
+                                      {
+                                        "type": "string",
+                                        "pattern": "^#[0-9a-fA-F]{6}$"
+                                      }
+                                    ]
+                                  },
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "box"
+                                  },
+                                  "size": {
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "size"
+                                ]
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "offset": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "rotation": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "color": {
+                                    "description": "sem cor usa a cor do objeto",
+                                    "anyOf": [
+                                      {
+                                        "type": "string",
+                                        "enum": [
+                                          "primary",
+                                          "accent",
+                                          "secondary",
+                                          "surface",
+                                          "background"
+                                        ]
+                                      },
+                                      {
+                                        "type": "string",
+                                        "pattern": "^#[0-9a-fA-F]{6}$"
+                                      }
+                                    ]
+                                  },
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "cylinder"
+                                  },
+                                  "radiusTop": {
+                                    "type": "number",
+                                    "minimum": 0
+                                  },
+                                  "radiusBottom": {
+                                    "type": "number",
+                                    "minimum": 0
+                                  },
+                                  "height": {
+                                    "type": "number",
+                                    "exclusiveMinimum": 0
+                                  },
+                                  "sides": {
+                                    "default": 24,
+                                    "type": "integer",
+                                    "minimum": 3,
+                                    "maximum": 64
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "radiusTop",
+                                  "radiusBottom",
+                                  "height"
+                                ]
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "offset": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "rotation": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "color": {
+                                    "description": "sem cor usa a cor do objeto",
+                                    "anyOf": [
+                                      {
+                                        "type": "string",
+                                        "enum": [
+                                          "primary",
+                                          "accent",
+                                          "secondary",
+                                          "surface",
+                                          "background"
+                                        ]
+                                      },
+                                      {
+                                        "type": "string",
+                                        "pattern": "^#[0-9a-fA-F]{6}$"
+                                      }
+                                    ]
+                                  },
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "sphere"
+                                  },
+                                  "radius": {
+                                    "type": "number",
+                                    "exclusiveMinimum": 0
+                                  },
+                                  "scaleY": {
+                                    "default": 1,
+                                    "type": "number",
+                                    "exclusiveMinimum": 0
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "radius"
+                                ]
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "offset": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "rotation": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "color": {
+                                    "description": "sem cor usa a cor do objeto",
+                                    "anyOf": [
+                                      {
+                                        "type": "string",
+                                        "enum": [
+                                          "primary",
+                                          "accent",
+                                          "secondary",
+                                          "surface",
+                                          "background"
+                                        ]
+                                      },
+                                      {
+                                        "type": "string",
+                                        "pattern": "^#[0-9a-fA-F]{6}$"
+                                      }
+                                    ]
+                                  },
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "lathe",
+                                    "description": "perfil girado: [raio, altura] de baixo pra cima; sides 4 = seção quadrada"
+                                  },
+                                  "profile": {
+                                    "minItems": 2,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "number"
+                                        },
+                                        {
+                                          "type": "number"
+                                        }
+                                      ],
+                                      "items": false,
+                                      "minItems": 2,
+                                      "maxItems": 2
+                                    }
+                                  },
+                                  "sides": {
+                                    "default": 24,
+                                    "type": "integer",
+                                    "minimum": 3,
+                                    "maximum": 64
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "profile"
+                                ]
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "offset": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "rotation": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "color": {
+                                    "description": "sem cor usa a cor do objeto",
+                                    "anyOf": [
+                                      {
+                                        "type": "string",
+                                        "enum": [
+                                          "primary",
+                                          "accent",
+                                          "secondary",
+                                          "surface",
+                                          "background"
+                                        ]
+                                      },
+                                      {
+                                        "type": "string",
+                                        "pattern": "^#[0-9a-fA-F]{6}$"
+                                      }
+                                    ]
+                                  },
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "extrude",
+                                    "description": "silhueta 2D (x, y) com espessura no eixo z, centrada em z"
+                                  },
+                                  "outline": {
+                                    "minItems": 3,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "number"
+                                        },
+                                        {
+                                          "type": "number"
+                                        }
+                                      ],
+                                      "items": false,
+                                      "minItems": 2,
+                                      "maxItems": 2
+                                    }
+                                  },
+                                  "holes": {
+                                    "default": [],
+                                    "type": "array",
+                                    "items": {
+                                      "minItems": 3,
+                                      "type": "array",
+                                      "items": {
+                                        "type": "array",
+                                        "prefixItems": [
+                                          {
+                                            "type": "number"
+                                          },
+                                          {
+                                            "type": "number"
+                                          }
+                                        ],
+                                        "items": false,
+                                        "minItems": 2,
+                                        "maxItems": 2
+                                      }
+                                    }
+                                  },
+                                  "depth": {
+                                    "type": "number",
+                                    "exclusiveMinimum": 0
+                                  },
+                                  "bevel": {
+                                    "default": 0.02,
+                                    "type": "number",
+                                    "minimum": 0
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "outline",
+                                  "depth"
+                                ]
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "offset": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "rotation": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "color": {
+                                    "description": "sem cor usa a cor do objeto",
+                                    "anyOf": [
+                                      {
+                                        "type": "string",
+                                        "enum": [
+                                          "primary",
+                                          "accent",
+                                          "secondary",
+                                          "surface",
+                                          "background"
+                                        ]
+                                      },
+                                      {
+                                        "type": "string",
+                                        "pattern": "^#[0-9a-fA-F]{6}$"
+                                      }
+                                    ]
+                                  },
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "lattice",
+                                    "description": "treliça em tronco de pirâmide (torres, pernas, guindastes, antenas)"
+                                  },
+                                  "bottom": {
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 2,
+                                    "maxItems": 2,
+                                    "description": "[largura, profundidade] na base"
+                                  },
+                                  "top": {
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 2,
+                                    "maxItems": 2
+                                  },
+                                  "height": {
+                                    "type": "number",
+                                    "exclusiveMinimum": 0
+                                  },
+                                  "levels": {
+                                    "default": 6,
+                                    "type": "integer",
+                                    "minimum": 1,
+                                    "maximum": 40
+                                  },
+                                  "bar": {
+                                    "default": 0.04,
+                                    "description": "espessura das barras",
+                                    "type": "number",
+                                    "exclusiveMinimum": 0
+                                  },
+                                  "curve": {
+                                    "default": 0,
+                                    "description": "0 = pernas retas; >0 = pernas côncavas (Torre Eiffel)",
+                                    "type": "number",
+                                    "minimum": 0,
+                                    "maximum": 4
+                                  },
+                                  "braces": {
+                                    "default": "x",
+                                    "type": "string",
+                                    "enum": [
+                                      "x",
+                                      "z",
+                                      "none"
+                                    ]
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "bottom",
+                                  "top",
+                                  "height"
+                                ]
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "offset": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "rotation": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "color": {
+                                    "description": "sem cor usa a cor do objeto",
+                                    "anyOf": [
+                                      {
+                                        "type": "string",
+                                        "enum": [
+                                          "primary",
+                                          "accent",
+                                          "secondary",
+                                          "surface",
+                                          "background"
+                                        ]
+                                      },
+                                      {
+                                        "type": "string",
+                                        "pattern": "^#[0-9a-fA-F]{6}$"
+                                      }
+                                    ]
+                                  },
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "tube",
+                                    "description": "curva suave por pontos (cabos, canos, trilhos, órgãos)"
+                                  },
+                                  "points": {
+                                    "minItems": 2,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "number"
+                                        },
+                                        {
+                                          "type": "number"
+                                        },
+                                        {
+                                          "type": "number"
+                                        }
+                                      ],
+                                      "items": false,
+                                      "minItems": 3,
+                                      "maxItems": 3
+                                    }
+                                  },
+                                  "radius": {
+                                    "type": "number",
+                                    "exclusiveMinimum": 0
+                                  },
+                                  "closed": {
+                                    "default": false,
+                                    "type": "boolean"
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "points",
+                                  "radius"
+                                ]
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "offset": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "rotation": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "color": {
+                                    "description": "sem cor usa a cor do objeto",
+                                    "anyOf": [
+                                      {
+                                        "type": "string",
+                                        "enum": [
+                                          "primary",
+                                          "accent",
+                                          "secondary",
+                                          "surface",
+                                          "background"
+                                        ]
+                                      },
+                                      {
+                                        "type": "string",
+                                        "pattern": "^#[0-9a-fA-F]{6}$"
+                                      }
+                                    ]
+                                  },
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "array",
+                                    "description": "repete uma peça em linha (step) ou em círculo (radial = raio)"
+                                  },
+                                  "of": {
+                                    "oneOf": [
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "offset": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "rotation": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "color": {
+                                            "description": "sem cor usa a cor do objeto",
+                                            "anyOf": [
+                                              {
+                                                "type": "string",
+                                                "enum": [
+                                                  "primary",
+                                                  "accent",
+                                                  "secondary",
+                                                  "surface",
+                                                  "background"
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^#[0-9a-fA-F]{6}$"
+                                              }
+                                            ]
+                                          },
+                                          "kind": {
+                                            "type": "string",
+                                            "const": "box"
+                                          },
+                                          "size": {
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          }
+                                        },
+                                        "required": [
+                                          "kind",
+                                          "size"
+                                        ]
+                                      },
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "offset": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "rotation": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "color": {
+                                            "description": "sem cor usa a cor do objeto",
+                                            "anyOf": [
+                                              {
+                                                "type": "string",
+                                                "enum": [
+                                                  "primary",
+                                                  "accent",
+                                                  "secondary",
+                                                  "surface",
+                                                  "background"
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^#[0-9a-fA-F]{6}$"
+                                              }
+                                            ]
+                                          },
+                                          "kind": {
+                                            "type": "string",
+                                            "const": "cylinder"
+                                          },
+                                          "radiusTop": {
+                                            "type": "number",
+                                            "minimum": 0
+                                          },
+                                          "radiusBottom": {
+                                            "type": "number",
+                                            "minimum": 0
+                                          },
+                                          "height": {
+                                            "type": "number",
+                                            "exclusiveMinimum": 0
+                                          },
+                                          "sides": {
+                                            "default": 24,
+                                            "type": "integer",
+                                            "minimum": 3,
+                                            "maximum": 64
+                                          }
+                                        },
+                                        "required": [
+                                          "kind",
+                                          "radiusTop",
+                                          "radiusBottom",
+                                          "height"
+                                        ]
+                                      },
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "offset": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "rotation": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "color": {
+                                            "description": "sem cor usa a cor do objeto",
+                                            "anyOf": [
+                                              {
+                                                "type": "string",
+                                                "enum": [
+                                                  "primary",
+                                                  "accent",
+                                                  "secondary",
+                                                  "surface",
+                                                  "background"
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^#[0-9a-fA-F]{6}$"
+                                              }
+                                            ]
+                                          },
+                                          "kind": {
+                                            "type": "string",
+                                            "const": "sphere"
+                                          },
+                                          "radius": {
+                                            "type": "number",
+                                            "exclusiveMinimum": 0
+                                          },
+                                          "scaleY": {
+                                            "default": 1,
+                                            "type": "number",
+                                            "exclusiveMinimum": 0
+                                          }
+                                        },
+                                        "required": [
+                                          "kind",
+                                          "radius"
+                                        ]
+                                      },
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "offset": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "rotation": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "color": {
+                                            "description": "sem cor usa a cor do objeto",
+                                            "anyOf": [
+                                              {
+                                                "type": "string",
+                                                "enum": [
+                                                  "primary",
+                                                  "accent",
+                                                  "secondary",
+                                                  "surface",
+                                                  "background"
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^#[0-9a-fA-F]{6}$"
+                                              }
+                                            ]
+                                          },
+                                          "kind": {
+                                            "type": "string",
+                                            "const": "lathe",
+                                            "description": "perfil girado: [raio, altura] de baixo pra cima; sides 4 = seção quadrada"
+                                          },
+                                          "profile": {
+                                            "minItems": 2,
+                                            "type": "array",
+                                            "items": {
+                                              "type": "array",
+                                              "prefixItems": [
+                                                {
+                                                  "type": "number"
+                                                },
+                                                {
+                                                  "type": "number"
+                                                }
+                                              ],
+                                              "items": false,
+                                              "minItems": 2,
+                                              "maxItems": 2
+                                            }
+                                          },
+                                          "sides": {
+                                            "default": 24,
+                                            "type": "integer",
+                                            "minimum": 3,
+                                            "maximum": 64
+                                          }
+                                        },
+                                        "required": [
+                                          "kind",
+                                          "profile"
+                                        ]
+                                      },
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "offset": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "rotation": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "color": {
+                                            "description": "sem cor usa a cor do objeto",
+                                            "anyOf": [
+                                              {
+                                                "type": "string",
+                                                "enum": [
+                                                  "primary",
+                                                  "accent",
+                                                  "secondary",
+                                                  "surface",
+                                                  "background"
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^#[0-9a-fA-F]{6}$"
+                                              }
+                                            ]
+                                          },
+                                          "kind": {
+                                            "type": "string",
+                                            "const": "extrude",
+                                            "description": "silhueta 2D (x, y) com espessura no eixo z, centrada em z"
+                                          },
+                                          "outline": {
+                                            "minItems": 3,
+                                            "type": "array",
+                                            "items": {
+                                              "type": "array",
+                                              "prefixItems": [
+                                                {
+                                                  "type": "number"
+                                                },
+                                                {
+                                                  "type": "number"
+                                                }
+                                              ],
+                                              "items": false,
+                                              "minItems": 2,
+                                              "maxItems": 2
+                                            }
+                                          },
+                                          "holes": {
+                                            "default": [],
+                                            "type": "array",
+                                            "items": {
+                                              "minItems": 3,
+                                              "type": "array",
+                                              "items": {
+                                                "type": "array",
+                                                "prefixItems": [
+                                                  {
+                                                    "type": "number"
+                                                  },
+                                                  {
+                                                    "type": "number"
+                                                  }
+                                                ],
+                                                "items": false,
+                                                "minItems": 2,
+                                                "maxItems": 2
+                                              }
+                                            }
+                                          },
+                                          "depth": {
+                                            "type": "number",
+                                            "exclusiveMinimum": 0
+                                          },
+                                          "bevel": {
+                                            "default": 0.02,
+                                            "type": "number",
+                                            "minimum": 0
+                                          }
+                                        },
+                                        "required": [
+                                          "kind",
+                                          "outline",
+                                          "depth"
+                                        ]
+                                      },
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "offset": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "rotation": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "color": {
+                                            "description": "sem cor usa a cor do objeto",
+                                            "anyOf": [
+                                              {
+                                                "type": "string",
+                                                "enum": [
+                                                  "primary",
+                                                  "accent",
+                                                  "secondary",
+                                                  "surface",
+                                                  "background"
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^#[0-9a-fA-F]{6}$"
+                                              }
+                                            ]
+                                          },
+                                          "kind": {
+                                            "type": "string",
+                                            "const": "lattice",
+                                            "description": "treliça em tronco de pirâmide (torres, pernas, guindastes, antenas)"
+                                          },
+                                          "bottom": {
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 2,
+                                            "maxItems": 2,
+                                            "description": "[largura, profundidade] na base"
+                                          },
+                                          "top": {
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 2,
+                                            "maxItems": 2
+                                          },
+                                          "height": {
+                                            "type": "number",
+                                            "exclusiveMinimum": 0
+                                          },
+                                          "levels": {
+                                            "default": 6,
+                                            "type": "integer",
+                                            "minimum": 1,
+                                            "maximum": 40
+                                          },
+                                          "bar": {
+                                            "default": 0.04,
+                                            "description": "espessura das barras",
+                                            "type": "number",
+                                            "exclusiveMinimum": 0
+                                          },
+                                          "curve": {
+                                            "default": 0,
+                                            "description": "0 = pernas retas; >0 = pernas côncavas (Torre Eiffel)",
+                                            "type": "number",
+                                            "minimum": 0,
+                                            "maximum": 4
+                                          },
+                                          "braces": {
+                                            "default": "x",
+                                            "type": "string",
+                                            "enum": [
+                                              "x",
+                                              "z",
+                                              "none"
+                                            ]
+                                          }
+                                        },
+                                        "required": [
+                                          "kind",
+                                          "bottom",
+                                          "top",
+                                          "height"
+                                        ]
+                                      },
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "offset": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "rotation": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "color": {
+                                            "description": "sem cor usa a cor do objeto",
+                                            "anyOf": [
+                                              {
+                                                "type": "string",
+                                                "enum": [
+                                                  "primary",
+                                                  "accent",
+                                                  "secondary",
+                                                  "surface",
+                                                  "background"
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^#[0-9a-fA-F]{6}$"
+                                              }
+                                            ]
+                                          },
+                                          "kind": {
+                                            "type": "string",
+                                            "const": "tube",
+                                            "description": "curva suave por pontos (cabos, canos, trilhos, órgãos)"
+                                          },
+                                          "points": {
+                                            "minItems": 2,
+                                            "type": "array",
+                                            "items": {
+                                              "type": "array",
+                                              "prefixItems": [
+                                                {
+                                                  "type": "number"
+                                                },
+                                                {
+                                                  "type": "number"
+                                                },
+                                                {
+                                                  "type": "number"
+                                                }
+                                              ],
+                                              "items": false,
+                                              "minItems": 3,
+                                              "maxItems": 3
+                                            }
+                                          },
+                                          "radius": {
+                                            "type": "number",
+                                            "exclusiveMinimum": 0
+                                          },
+                                          "closed": {
+                                            "default": false,
+                                            "type": "boolean"
+                                          }
+                                        },
+                                        "required": [
+                                          "kind",
+                                          "points",
+                                          "radius"
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  "count": {
+                                    "type": "integer",
+                                    "minimum": 2,
+                                    "maximum": 64
+                                  },
+                                  "step": {
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "radial": {
+                                    "type": "number",
+                                    "minimum": 0
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "of",
+                                  "count"
+                                ]
+                              }
+                            ]
+                          }
+                        },
+                        "rotationY": {
+                          "default": 0,
+                          "type": "number"
+                        },
+                        "scale": {
+                          "default": 1,
+                          "type": "number",
+                          "exclusiveMinimum": 0
+                        },
+                        "popInAtMs": {
+                          "description": "surge com pop (escala com overshoot)",
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "moveTo": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 3,
+                          "maxItems": 3
+                        },
+                        "moveFromMs": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "moveToMs": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "spin": {
+                          "default": 0,
+                          "description": "rotação contínua em Y (voltas por segundo)",
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "id",
+                        "position",
+                        "parts"
+                      ]
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "type": {
+                          "type": "string",
+                          "const": "landmark",
+                          "description": "monumento/objeto pronto da biblioteca (feito com o kit)"
+                        },
+                        "id": {
+                          "type": "string"
+                        },
+                        "kind": {
+                          "type": "string",
+                          "enum": [
+                            "torre_eiffel",
+                            "piramide",
+                            "cristo_redentor",
+                            "big_ben",
+                            "farol",
+                            "foguete",
+                            "navio_vapor",
+                            "ponte_suspensa",
+                            "predio",
+                            "moinho"
+                          ]
+                        },
+                        "position": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 3,
+                          "maxItems": 3
+                        },
+                        "color": {
+                          "description": "troca a cor principal",
+                          "anyOf": [
+                            {
+                              "type": "string",
+                              "enum": [
+                                "primary",
+                                "accent",
+                                "secondary",
+                                "surface",
+                                "background"
+                              ]
+                            },
+                            {
+                              "type": "string",
+                              "pattern": "^#[0-9a-fA-F]{6}$"
+                            }
+                          ]
+                        },
+                        "addParts": {
+                          "default": [],
+                          "description": "peças extras (ex.: antena no topo)",
+                          "maxItems": 40,
+                          "type": "array",
+                          "items": {
+                            "oneOf": [
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "offset": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "rotation": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "color": {
+                                    "description": "sem cor usa a cor do objeto",
+                                    "anyOf": [
+                                      {
+                                        "type": "string",
+                                        "enum": [
+                                          "primary",
+                                          "accent",
+                                          "secondary",
+                                          "surface",
+                                          "background"
+                                        ]
+                                      },
+                                      {
+                                        "type": "string",
+                                        "pattern": "^#[0-9a-fA-F]{6}$"
+                                      }
+                                    ]
+                                  },
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "box"
+                                  },
+                                  "size": {
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "size"
+                                ]
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "offset": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "rotation": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "color": {
+                                    "description": "sem cor usa a cor do objeto",
+                                    "anyOf": [
+                                      {
+                                        "type": "string",
+                                        "enum": [
+                                          "primary",
+                                          "accent",
+                                          "secondary",
+                                          "surface",
+                                          "background"
+                                        ]
+                                      },
+                                      {
+                                        "type": "string",
+                                        "pattern": "^#[0-9a-fA-F]{6}$"
+                                      }
+                                    ]
+                                  },
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "cylinder"
+                                  },
+                                  "radiusTop": {
+                                    "type": "number",
+                                    "minimum": 0
+                                  },
+                                  "radiusBottom": {
+                                    "type": "number",
+                                    "minimum": 0
+                                  },
+                                  "height": {
+                                    "type": "number",
+                                    "exclusiveMinimum": 0
+                                  },
+                                  "sides": {
+                                    "default": 24,
+                                    "type": "integer",
+                                    "minimum": 3,
+                                    "maximum": 64
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "radiusTop",
+                                  "radiusBottom",
+                                  "height"
+                                ]
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "offset": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "rotation": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "color": {
+                                    "description": "sem cor usa a cor do objeto",
+                                    "anyOf": [
+                                      {
+                                        "type": "string",
+                                        "enum": [
+                                          "primary",
+                                          "accent",
+                                          "secondary",
+                                          "surface",
+                                          "background"
+                                        ]
+                                      },
+                                      {
+                                        "type": "string",
+                                        "pattern": "^#[0-9a-fA-F]{6}$"
+                                      }
+                                    ]
+                                  },
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "sphere"
+                                  },
+                                  "radius": {
+                                    "type": "number",
+                                    "exclusiveMinimum": 0
+                                  },
+                                  "scaleY": {
+                                    "default": 1,
+                                    "type": "number",
+                                    "exclusiveMinimum": 0
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "radius"
+                                ]
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "offset": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "rotation": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "color": {
+                                    "description": "sem cor usa a cor do objeto",
+                                    "anyOf": [
+                                      {
+                                        "type": "string",
+                                        "enum": [
+                                          "primary",
+                                          "accent",
+                                          "secondary",
+                                          "surface",
+                                          "background"
+                                        ]
+                                      },
+                                      {
+                                        "type": "string",
+                                        "pattern": "^#[0-9a-fA-F]{6}$"
+                                      }
+                                    ]
+                                  },
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "lathe",
+                                    "description": "perfil girado: [raio, altura] de baixo pra cima; sides 4 = seção quadrada"
+                                  },
+                                  "profile": {
+                                    "minItems": 2,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "number"
+                                        },
+                                        {
+                                          "type": "number"
+                                        }
+                                      ],
+                                      "items": false,
+                                      "minItems": 2,
+                                      "maxItems": 2
+                                    }
+                                  },
+                                  "sides": {
+                                    "default": 24,
+                                    "type": "integer",
+                                    "minimum": 3,
+                                    "maximum": 64
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "profile"
+                                ]
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "offset": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "rotation": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "color": {
+                                    "description": "sem cor usa a cor do objeto",
+                                    "anyOf": [
+                                      {
+                                        "type": "string",
+                                        "enum": [
+                                          "primary",
+                                          "accent",
+                                          "secondary",
+                                          "surface",
+                                          "background"
+                                        ]
+                                      },
+                                      {
+                                        "type": "string",
+                                        "pattern": "^#[0-9a-fA-F]{6}$"
+                                      }
+                                    ]
+                                  },
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "extrude",
+                                    "description": "silhueta 2D (x, y) com espessura no eixo z, centrada em z"
+                                  },
+                                  "outline": {
+                                    "minItems": 3,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "number"
+                                        },
+                                        {
+                                          "type": "number"
+                                        }
+                                      ],
+                                      "items": false,
+                                      "minItems": 2,
+                                      "maxItems": 2
+                                    }
+                                  },
+                                  "holes": {
+                                    "default": [],
+                                    "type": "array",
+                                    "items": {
+                                      "minItems": 3,
+                                      "type": "array",
+                                      "items": {
+                                        "type": "array",
+                                        "prefixItems": [
+                                          {
+                                            "type": "number"
+                                          },
+                                          {
+                                            "type": "number"
+                                          }
+                                        ],
+                                        "items": false,
+                                        "minItems": 2,
+                                        "maxItems": 2
+                                      }
+                                    }
+                                  },
+                                  "depth": {
+                                    "type": "number",
+                                    "exclusiveMinimum": 0
+                                  },
+                                  "bevel": {
+                                    "default": 0.02,
+                                    "type": "number",
+                                    "minimum": 0
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "outline",
+                                  "depth"
+                                ]
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "offset": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "rotation": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "color": {
+                                    "description": "sem cor usa a cor do objeto",
+                                    "anyOf": [
+                                      {
+                                        "type": "string",
+                                        "enum": [
+                                          "primary",
+                                          "accent",
+                                          "secondary",
+                                          "surface",
+                                          "background"
+                                        ]
+                                      },
+                                      {
+                                        "type": "string",
+                                        "pattern": "^#[0-9a-fA-F]{6}$"
+                                      }
+                                    ]
+                                  },
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "lattice",
+                                    "description": "treliça em tronco de pirâmide (torres, pernas, guindastes, antenas)"
+                                  },
+                                  "bottom": {
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 2,
+                                    "maxItems": 2,
+                                    "description": "[largura, profundidade] na base"
+                                  },
+                                  "top": {
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 2,
+                                    "maxItems": 2
+                                  },
+                                  "height": {
+                                    "type": "number",
+                                    "exclusiveMinimum": 0
+                                  },
+                                  "levels": {
+                                    "default": 6,
+                                    "type": "integer",
+                                    "minimum": 1,
+                                    "maximum": 40
+                                  },
+                                  "bar": {
+                                    "default": 0.04,
+                                    "description": "espessura das barras",
+                                    "type": "number",
+                                    "exclusiveMinimum": 0
+                                  },
+                                  "curve": {
+                                    "default": 0,
+                                    "description": "0 = pernas retas; >0 = pernas côncavas (Torre Eiffel)",
+                                    "type": "number",
+                                    "minimum": 0,
+                                    "maximum": 4
+                                  },
+                                  "braces": {
+                                    "default": "x",
+                                    "type": "string",
+                                    "enum": [
+                                      "x",
+                                      "z",
+                                      "none"
+                                    ]
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "bottom",
+                                  "top",
+                                  "height"
+                                ]
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "offset": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "rotation": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "color": {
+                                    "description": "sem cor usa a cor do objeto",
+                                    "anyOf": [
+                                      {
+                                        "type": "string",
+                                        "enum": [
+                                          "primary",
+                                          "accent",
+                                          "secondary",
+                                          "surface",
+                                          "background"
+                                        ]
+                                      },
+                                      {
+                                        "type": "string",
+                                        "pattern": "^#[0-9a-fA-F]{6}$"
+                                      }
+                                    ]
+                                  },
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "tube",
+                                    "description": "curva suave por pontos (cabos, canos, trilhos, órgãos)"
+                                  },
+                                  "points": {
+                                    "minItems": 2,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "number"
+                                        },
+                                        {
+                                          "type": "number"
+                                        },
+                                        {
+                                          "type": "number"
+                                        }
+                                      ],
+                                      "items": false,
+                                      "minItems": 3,
+                                      "maxItems": 3
+                                    }
+                                  },
+                                  "radius": {
+                                    "type": "number",
+                                    "exclusiveMinimum": 0
+                                  },
+                                  "closed": {
+                                    "default": false,
+                                    "type": "boolean"
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "points",
+                                  "radius"
+                                ]
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "offset": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "rotation": {
+                                    "default": [
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "color": {
+                                    "description": "sem cor usa a cor do objeto",
+                                    "anyOf": [
+                                      {
+                                        "type": "string",
+                                        "enum": [
+                                          "primary",
+                                          "accent",
+                                          "secondary",
+                                          "surface",
+                                          "background"
+                                        ]
+                                      },
+                                      {
+                                        "type": "string",
+                                        "pattern": "^#[0-9a-fA-F]{6}$"
+                                      }
+                                    ]
+                                  },
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "array",
+                                    "description": "repete uma peça em linha (step) ou em círculo (radial = raio)"
+                                  },
+                                  "of": {
+                                    "oneOf": [
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "offset": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "rotation": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "color": {
+                                            "description": "sem cor usa a cor do objeto",
+                                            "anyOf": [
+                                              {
+                                                "type": "string",
+                                                "enum": [
+                                                  "primary",
+                                                  "accent",
+                                                  "secondary",
+                                                  "surface",
+                                                  "background"
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^#[0-9a-fA-F]{6}$"
+                                              }
+                                            ]
+                                          },
+                                          "kind": {
+                                            "type": "string",
+                                            "const": "box"
+                                          },
+                                          "size": {
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          }
+                                        },
+                                        "required": [
+                                          "kind",
+                                          "size"
+                                        ]
+                                      },
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "offset": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "rotation": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "color": {
+                                            "description": "sem cor usa a cor do objeto",
+                                            "anyOf": [
+                                              {
+                                                "type": "string",
+                                                "enum": [
+                                                  "primary",
+                                                  "accent",
+                                                  "secondary",
+                                                  "surface",
+                                                  "background"
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^#[0-9a-fA-F]{6}$"
+                                              }
+                                            ]
+                                          },
+                                          "kind": {
+                                            "type": "string",
+                                            "const": "cylinder"
+                                          },
+                                          "radiusTop": {
+                                            "type": "number",
+                                            "minimum": 0
+                                          },
+                                          "radiusBottom": {
+                                            "type": "number",
+                                            "minimum": 0
+                                          },
+                                          "height": {
+                                            "type": "number",
+                                            "exclusiveMinimum": 0
+                                          },
+                                          "sides": {
+                                            "default": 24,
+                                            "type": "integer",
+                                            "minimum": 3,
+                                            "maximum": 64
+                                          }
+                                        },
+                                        "required": [
+                                          "kind",
+                                          "radiusTop",
+                                          "radiusBottom",
+                                          "height"
+                                        ]
+                                      },
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "offset": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "rotation": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "color": {
+                                            "description": "sem cor usa a cor do objeto",
+                                            "anyOf": [
+                                              {
+                                                "type": "string",
+                                                "enum": [
+                                                  "primary",
+                                                  "accent",
+                                                  "secondary",
+                                                  "surface",
+                                                  "background"
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^#[0-9a-fA-F]{6}$"
+                                              }
+                                            ]
+                                          },
+                                          "kind": {
+                                            "type": "string",
+                                            "const": "sphere"
+                                          },
+                                          "radius": {
+                                            "type": "number",
+                                            "exclusiveMinimum": 0
+                                          },
+                                          "scaleY": {
+                                            "default": 1,
+                                            "type": "number",
+                                            "exclusiveMinimum": 0
+                                          }
+                                        },
+                                        "required": [
+                                          "kind",
+                                          "radius"
+                                        ]
+                                      },
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "offset": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "rotation": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "color": {
+                                            "description": "sem cor usa a cor do objeto",
+                                            "anyOf": [
+                                              {
+                                                "type": "string",
+                                                "enum": [
+                                                  "primary",
+                                                  "accent",
+                                                  "secondary",
+                                                  "surface",
+                                                  "background"
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^#[0-9a-fA-F]{6}$"
+                                              }
+                                            ]
+                                          },
+                                          "kind": {
+                                            "type": "string",
+                                            "const": "lathe",
+                                            "description": "perfil girado: [raio, altura] de baixo pra cima; sides 4 = seção quadrada"
+                                          },
+                                          "profile": {
+                                            "minItems": 2,
+                                            "type": "array",
+                                            "items": {
+                                              "type": "array",
+                                              "prefixItems": [
+                                                {
+                                                  "type": "number"
+                                                },
+                                                {
+                                                  "type": "number"
+                                                }
+                                              ],
+                                              "items": false,
+                                              "minItems": 2,
+                                              "maxItems": 2
+                                            }
+                                          },
+                                          "sides": {
+                                            "default": 24,
+                                            "type": "integer",
+                                            "minimum": 3,
+                                            "maximum": 64
+                                          }
+                                        },
+                                        "required": [
+                                          "kind",
+                                          "profile"
+                                        ]
+                                      },
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "offset": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "rotation": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "color": {
+                                            "description": "sem cor usa a cor do objeto",
+                                            "anyOf": [
+                                              {
+                                                "type": "string",
+                                                "enum": [
+                                                  "primary",
+                                                  "accent",
+                                                  "secondary",
+                                                  "surface",
+                                                  "background"
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^#[0-9a-fA-F]{6}$"
+                                              }
+                                            ]
+                                          },
+                                          "kind": {
+                                            "type": "string",
+                                            "const": "extrude",
+                                            "description": "silhueta 2D (x, y) com espessura no eixo z, centrada em z"
+                                          },
+                                          "outline": {
+                                            "minItems": 3,
+                                            "type": "array",
+                                            "items": {
+                                              "type": "array",
+                                              "prefixItems": [
+                                                {
+                                                  "type": "number"
+                                                },
+                                                {
+                                                  "type": "number"
+                                                }
+                                              ],
+                                              "items": false,
+                                              "minItems": 2,
+                                              "maxItems": 2
+                                            }
+                                          },
+                                          "holes": {
+                                            "default": [],
+                                            "type": "array",
+                                            "items": {
+                                              "minItems": 3,
+                                              "type": "array",
+                                              "items": {
+                                                "type": "array",
+                                                "prefixItems": [
+                                                  {
+                                                    "type": "number"
+                                                  },
+                                                  {
+                                                    "type": "number"
+                                                  }
+                                                ],
+                                                "items": false,
+                                                "minItems": 2,
+                                                "maxItems": 2
+                                              }
+                                            }
+                                          },
+                                          "depth": {
+                                            "type": "number",
+                                            "exclusiveMinimum": 0
+                                          },
+                                          "bevel": {
+                                            "default": 0.02,
+                                            "type": "number",
+                                            "minimum": 0
+                                          }
+                                        },
+                                        "required": [
+                                          "kind",
+                                          "outline",
+                                          "depth"
+                                        ]
+                                      },
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "offset": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "rotation": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "color": {
+                                            "description": "sem cor usa a cor do objeto",
+                                            "anyOf": [
+                                              {
+                                                "type": "string",
+                                                "enum": [
+                                                  "primary",
+                                                  "accent",
+                                                  "secondary",
+                                                  "surface",
+                                                  "background"
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^#[0-9a-fA-F]{6}$"
+                                              }
+                                            ]
+                                          },
+                                          "kind": {
+                                            "type": "string",
+                                            "const": "lattice",
+                                            "description": "treliça em tronco de pirâmide (torres, pernas, guindastes, antenas)"
+                                          },
+                                          "bottom": {
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 2,
+                                            "maxItems": 2,
+                                            "description": "[largura, profundidade] na base"
+                                          },
+                                          "top": {
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 2,
+                                            "maxItems": 2
+                                          },
+                                          "height": {
+                                            "type": "number",
+                                            "exclusiveMinimum": 0
+                                          },
+                                          "levels": {
+                                            "default": 6,
+                                            "type": "integer",
+                                            "minimum": 1,
+                                            "maximum": 40
+                                          },
+                                          "bar": {
+                                            "default": 0.04,
+                                            "description": "espessura das barras",
+                                            "type": "number",
+                                            "exclusiveMinimum": 0
+                                          },
+                                          "curve": {
+                                            "default": 0,
+                                            "description": "0 = pernas retas; >0 = pernas côncavas (Torre Eiffel)",
+                                            "type": "number",
+                                            "minimum": 0,
+                                            "maximum": 4
+                                          },
+                                          "braces": {
+                                            "default": "x",
+                                            "type": "string",
+                                            "enum": [
+                                              "x",
+                                              "z",
+                                              "none"
+                                            ]
+                                          }
+                                        },
+                                        "required": [
+                                          "kind",
+                                          "bottom",
+                                          "top",
+                                          "height"
+                                        ]
+                                      },
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "offset": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "rotation": {
+                                            "default": [
+                                              0,
+                                              0,
+                                              0
+                                            ],
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "items": false,
+                                            "minItems": 3,
+                                            "maxItems": 3
+                                          },
+                                          "color": {
+                                            "description": "sem cor usa a cor do objeto",
+                                            "anyOf": [
+                                              {
+                                                "type": "string",
+                                                "enum": [
+                                                  "primary",
+                                                  "accent",
+                                                  "secondary",
+                                                  "surface",
+                                                  "background"
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^#[0-9a-fA-F]{6}$"
+                                              }
+                                            ]
+                                          },
+                                          "kind": {
+                                            "type": "string",
+                                            "const": "tube",
+                                            "description": "curva suave por pontos (cabos, canos, trilhos, órgãos)"
+                                          },
+                                          "points": {
+                                            "minItems": 2,
+                                            "type": "array",
+                                            "items": {
+                                              "type": "array",
+                                              "prefixItems": [
+                                                {
+                                                  "type": "number"
+                                                },
+                                                {
+                                                  "type": "number"
+                                                },
+                                                {
+                                                  "type": "number"
+                                                }
+                                              ],
+                                              "items": false,
+                                              "minItems": 3,
+                                              "maxItems": 3
+                                            }
+                                          },
+                                          "radius": {
+                                            "type": "number",
+                                            "exclusiveMinimum": 0
+                                          },
+                                          "closed": {
+                                            "default": false,
+                                            "type": "boolean"
+                                          }
+                                        },
+                                        "required": [
+                                          "kind",
+                                          "points",
+                                          "radius"
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  "count": {
+                                    "type": "integer",
+                                    "minimum": 2,
+                                    "maximum": 64
+                                  },
+                                  "step": {
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "items": false,
+                                    "minItems": 3,
+                                    "maxItems": 3
+                                  },
+                                  "radial": {
+                                    "type": "number",
+                                    "minimum": 0
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "of",
+                                  "count"
+                                ]
+                              }
+                            ]
+                          }
+                        },
+                        "rotationY": {
+                          "default": 0,
+                          "type": "number"
+                        },
+                        "scale": {
+                          "default": 1,
+                          "type": "number",
+                          "exclusiveMinimum": 0
+                        },
+                        "popInAtMs": {
+                          "description": "surge com pop (escala com overshoot)",
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "moveTo": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 3,
+                          "maxItems": 3
+                        },
+                        "moveFromMs": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "moveToMs": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "spin": {
+                          "default": 0,
+                          "description": "rotação contínua em Y (voltas por segundo)",
+                          "type": "number"
                         }
                       },
                       "required": [

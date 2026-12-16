@@ -37,6 +37,9 @@ Escolha o gráfico que **mostra o mecanismo ou contraste** — nunca use `title_
 - `lens` (*Glass focus #14*): desliza uma lente nítida com ampliação `1.12×`, borda dupla e leve desfoque ao redor — ideal para linhas de jornal, patente ou documento histórico.
 - `circle` (*Vox Label call-out*): traço circular orgânico desenhado em torno de um rosto, objeto ou assinatura na foto histórica.
 
+### `line_draw` (desenho traço a traço)
+Paths SVG desenhados em sequência (`atMs`, `drawMs`), com `fill` opcional depois do traço e `labels` que aparecem no tempo certo. Use para esquemas ("como funciona"), mapas simples, silhuetas de monumentos, trajetos e setas desenhadas à mão. Coordenadas no `viewBox` (padrão 100×100); `width` é a fração da tela (0,3–0,95). Mantenha 1–6 paths, traço 1,5–3, e no máximo 3 rótulos curtos. Exemplo em `docs/shape-kit.md`.
+
 ---
 
 ## 2. Mapeamento por `estrutura` do Episódio

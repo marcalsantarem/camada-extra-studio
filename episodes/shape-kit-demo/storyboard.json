@@ -1,0 +1,808 @@
+{
+ "slug": "shape-kit-demo",
+ "title": "Vitrine do kit de formas",
+ "badge": "HISTORIA",
+ "durationMs": 12000,
+ "audio": {
+  "narration": "episodes/torre-eiffel-antena/audio/narration.mp3",
+  "captions": "episodes/torre-eiffel-antena/audio/captions.json"
+ },
+ "graphics": [
+  {
+   "kind": "line_draw",
+   "startMs": 10000,
+   "endMs": 12000,
+   "y": 0.24,
+   "title": "LINE_DRAW",
+   "viewBox": [
+    100,
+    60
+   ],
+   "width": 0.62,
+   "paths": [
+    {
+     "d": "M10 55 Q30 50 40 30 L50 5 L60 30 Q70 50 90 55",
+     "color": "accent",
+     "strokeWidth": 2.2
+    },
+    {
+     "d": "M36 38 L64 38 M42 22 L58 22",
+     "color": "accent",
+     "strokeWidth": 1.6
+    },
+    {
+     "d": "M20 55 A30 22 0 0 1 80 55",
+     "color": "primary",
+     "strokeWidth": 1.4
+    }
+   ],
+   "labels": [
+    {
+     "text": "1889",
+     "x": 82,
+     "y": 14,
+     "color": "primary"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "torre_eiffel",
+   "sceneType": "three_3d",
+   "startMs": 0,
+   "endMs": 1000,
+   "setting": "field",
+   "note": "torre_eiffel",
+   "sky": [
+    {
+     "atMs": 0,
+     "preset": "day"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 0,
+     "position": [
+      5.1555,
+      4.065,
+      14.73
+     ],
+     "lookAt": [
+      0,
+      3.15,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    },
+    {
+     "atMs": 1000,
+     "position": [
+      3.6825,
+      4.065,
+      13.9935
+     ],
+     "lookAt": [
+      0,
+      3.15,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "props": [
+    {
+     "type": "landmark",
+     "id": "torre_eiffel",
+     "kind": "torre_eiffel",
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "rotationY": -0.35,
+     "addParts": [
+      {
+       "kind": "cylinder",
+       "radiusTop": 0.02,
+       "radiusBottom": 0.03,
+       "height": 0.9,
+       "offset": [
+        0,
+        6.6,
+        0
+       ],
+       "color": "#D1D5DB"
+      },
+      {
+       "kind": "sphere",
+       "radius": 0.09,
+       "offset": [
+        0,
+        7.05,
+        0
+       ],
+       "color": "#EF4444"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "piramide",
+   "sceneType": "three_3d",
+   "startMs": 1000,
+   "endMs": 2000,
+   "setting": "field",
+   "note": "piramide",
+   "sky": [
+    {
+     "atMs": 1000,
+     "preset": "day"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 1000,
+     "position": [
+      2.6565,
+      2.195,
+      7.59
+     ],
+     "lookAt": [
+      0,
+      1.45,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    },
+    {
+     "atMs": 2000,
+     "position": [
+      1.8975,
+      2.195,
+      7.2105
+     ],
+     "lookAt": [
+      0,
+      1.45,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "props": [
+    {
+     "type": "landmark",
+     "id": "piramide",
+     "kind": "piramide",
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "rotationY": -0.35
+    }
+   ]
+  },
+  {
+   "id": "cristo_redentor",
+   "sceneType": "three_3d",
+   "startMs": 2000,
+   "endMs": 3000,
+   "setting": "field",
+   "note": "cristo_redentor",
+   "sky": [
+    {
+     "atMs": 2000,
+     "preset": "day"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 2000,
+     "position": [
+      3.5384999999999995,
+      2.855,
+      10.11
+     ],
+     "lookAt": [
+      0,
+      2.05,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    },
+    {
+     "atMs": 3000,
+     "position": [
+      2.5275,
+      2.855,
+      9.6045
+     ],
+     "lookAt": [
+      0,
+      2.05,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "props": [
+    {
+     "type": "landmark",
+     "id": "cristo_redentor",
+     "kind": "cristo_redentor",
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "rotationY": -0.35
+    }
+   ]
+  },
+  {
+   "id": "big_ben",
+   "sceneType": "three_3d",
+   "startMs": 3000,
+   "endMs": 4000,
+   "setting": "field",
+   "note": "big_ben",
+   "sky": [
+    {
+     "atMs": 3000,
+     "preset": "day"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 3000,
+     "position": [
+      4.494000000000001,
+      3.5700000000000007,
+      12.840000000000002
+     ],
+     "lookAt": [
+      0,
+      2.7,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    },
+    {
+     "atMs": 4000,
+     "position": [
+      3.2100000000000004,
+      3.5700000000000007,
+      12.198
+     ],
+     "lookAt": [
+      0,
+      2.7,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "props": [
+    {
+     "type": "landmark",
+     "id": "big_ben",
+     "kind": "big_ben",
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "rotationY": -0.35
+    }
+   ]
+  },
+  {
+   "id": "farol",
+   "sceneType": "three_3d",
+   "startMs": 4000,
+   "endMs": 5000,
+   "setting": "field",
+   "note": "farol",
+   "sky": [
+    {
+     "atMs": 4000,
+     "preset": "day"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 4000,
+     "position": [
+      3.6854999999999993,
+      2.9650000000000003,
+      10.53
+     ],
+     "lookAt": [
+      0,
+      2.15,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    },
+    {
+     "atMs": 5000,
+     "position": [
+      2.6325,
+      2.9650000000000003,
+      10.003499999999999
+     ],
+     "lookAt": [
+      0,
+      2.15,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "props": [
+    {
+     "type": "landmark",
+     "id": "farol",
+     "kind": "farol",
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "rotationY": -0.35
+    }
+   ]
+  },
+  {
+   "id": "foguete",
+   "sceneType": "three_3d",
+   "startMs": 5000,
+   "endMs": 6000,
+   "setting": "field",
+   "note": "foguete",
+   "sky": [
+    {
+     "atMs": 5000,
+     "preset": "day"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 5000,
+     "position": [
+      3.171,
+      2.58,
+      9.06
+     ],
+     "lookAt": [
+      0,
+      1.8,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    },
+    {
+     "atMs": 6000,
+     "position": [
+      2.265,
+      2.58,
+      8.607
+     ],
+     "lookAt": [
+      0,
+      1.8,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "props": [
+    {
+     "type": "landmark",
+     "id": "foguete",
+     "kind": "foguete",
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "rotationY": -0.35
+    }
+   ]
+  },
+  {
+   "id": "navio_vapor",
+   "sceneType": "three_3d",
+   "startMs": 6000,
+   "endMs": 7000,
+   "setting": "field",
+   "note": "navio_vapor",
+   "sky": [
+    {
+     "atMs": 6000,
+     "preset": "day"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 6000,
+     "position": [
+      3.8499999999999996,
+      1.92,
+      11.0
+     ],
+     "lookAt": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    },
+    {
+     "atMs": 7000,
+     "position": [
+      2.75,
+      1.92,
+      10.45
+     ],
+     "lookAt": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "props": [
+    {
+     "type": "landmark",
+     "id": "navio_vapor",
+     "kind": "navio_vapor",
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "rotationY": -0.35
+    }
+   ]
+  },
+  {
+   "id": "ponte_suspensa",
+   "sceneType": "three_3d",
+   "startMs": 7000,
+   "endMs": 8000,
+   "setting": "field",
+   "note": "ponte_suspensa",
+   "sky": [
+    {
+     "atMs": 7000,
+     "preset": "day"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 7000,
+     "position": [
+      3.8499999999999996,
+      2.3600000000000003,
+      11.0
+     ],
+     "lookAt": [
+      0,
+      1.6,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    },
+    {
+     "atMs": 8000,
+     "position": [
+      2.75,
+      2.3600000000000003,
+      10.45
+     ],
+     "lookAt": [
+      0,
+      1.6,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "props": [
+    {
+     "type": "landmark",
+     "id": "ponte_suspensa",
+     "kind": "ponte_suspensa",
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "rotationY": -0.35
+    }
+   ]
+  },
+  {
+   "id": "predio",
+   "sceneType": "three_3d",
+   "startMs": 8000,
+   "endMs": 9000,
+   "setting": "field",
+   "note": "predio",
+   "sky": [
+    {
+     "atMs": 8000,
+     "preset": "day"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 8000,
+     "position": [
+      3.465,
+      2.8000000000000003,
+      9.9
+     ],
+     "lookAt": [
+      0,
+      2.0,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    },
+    {
+     "atMs": 9000,
+     "position": [
+      2.475,
+      2.8000000000000003,
+      9.405
+     ],
+     "lookAt": [
+      0,
+      2.0,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "props": [
+    {
+     "type": "landmark",
+     "id": "predio",
+     "kind": "predio",
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "rotationY": -0.35
+    }
+   ]
+  },
+  {
+   "id": "moinho",
+   "sceneType": "three_3d",
+   "startMs": 9000,
+   "endMs": 10000,
+   "setting": "field",
+   "note": "moinho",
+   "sky": [
+    {
+     "atMs": 9000,
+     "preset": "day"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 9000,
+     "position": [
+      3.3914999999999997,
+      2.745,
+      9.69
+     ],
+     "lookAt": [
+      0,
+      1.95,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    },
+    {
+     "atMs": 10000,
+     "position": [
+      2.4225,
+      2.745,
+      9.205499999999999
+     ],
+     "lookAt": [
+      0,
+      1.95,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "props": [
+    {
+     "type": "landmark",
+     "id": "moinho",
+     "kind": "moinho",
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "rotationY": -0.35
+    }
+   ]
+  },
+  {
+   "id": "radio",
+   "sceneType": "three_3d",
+   "startMs": 10000,
+   "endMs": 12000,
+   "setting": "stage",
+   "note": "shape manual",
+   "sky": [
+    {
+     "atMs": 10000,
+     "preset": "day"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 10000,
+     "position": [
+      0.8,
+      1.7,
+      4.2
+     ],
+     "lookAt": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    },
+    {
+     "atMs": 12000,
+     "position": [
+      0.5,
+      1.7,
+      3.9
+     ],
+     "lookAt": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "props": [
+    {
+     "type": "shape",
+     "id": "radio",
+     "position": [
+      0,
+      0.5,
+      0
+     ],
+     "color": "#8A5A30",
+     "popInAtMs": 10100,
+     "parts": [
+      {
+       "kind": "box",
+       "size": [
+        1.4,
+        0.9,
+        0.6
+       ],
+       "offset": [
+        0,
+        0.45,
+        0
+       ]
+      },
+      {
+       "kind": "cylinder",
+       "radiusTop": 0.28,
+       "radiusBottom": 0.28,
+       "height": 0.04,
+       "rotation": [
+        1.5708,
+        0,
+        0
+       ],
+       "offset": [
+        -0.3,
+        0.48,
+        0.31
+       ],
+       "color": "#E7D8B9"
+      },
+      {
+       "kind": "array",
+       "count": 3,
+       "step": [
+        0.18,
+        0,
+        0
+       ],
+       "offset": [
+        0.2,
+        0.3,
+        0.32
+       ],
+       "of": {
+        "kind": "sphere",
+        "radius": 0.06,
+        "color": "#1F2937"
+       }
+      },
+      {
+       "kind": "tube",
+       "radius": 0.02,
+       "points": [
+        [
+         0.5,
+         0.9,
+         0
+        ],
+        [
+         0.55,
+         1.3,
+         0
+        ],
+        [
+         0.7,
+         1.7,
+         -0.1
+        ]
+       ],
+       "color": "#D1D5DB"
+      },
+      {
+       "kind": "sphere",
+       "radius": 0.05,
+       "offset": [
+        0.7,
+        1.72,
+        -0.1
+       ],
+       "color": "#EF4444"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sfx": []
+}

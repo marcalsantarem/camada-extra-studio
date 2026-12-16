@@ -109,6 +109,79 @@ export const CameraKey = z.object({
 });
 export type CameraKey = z.infer<typeof CameraKey>;
 
+/* ───────────── Kit de formas (props "shape" e "landmark") ─────────────
+ * Peças paramétricas que o storyboard combina para montar qualquer objeto (torres, monumentos,
+ * veículos, máquinas) no mesmo estilo toon. Medidas em metros; offset/rotation relativos ao objeto
+ * (rotation em radianos, ordem XYZ). Ver docs/shape-kit.md. */
+const V2 = z.tuple([z.number(), z.number()]);
+const PartBase = z.object({
+  offset: Vec3.default([0, 0, 0]),
+  rotation: Vec3.default([0, 0, 0]),
+  color: HexOrToken.optional().describe("sem cor usa a cor do objeto"),
+});
+const PRIMITIVE_PARTS = [
+  PartBase.extend({ kind: z.literal("box"), size: Vec3 }),
+  PartBase.extend({
+    kind: z.literal("cylinder"),
+    radiusTop: z.number().nonnegative(),
+    radiusBottom: z.number().nonnegative(),
+    height: z.number().positive(),
+    sides: z.number().int().min(3).max(64).default(24),
+  }),
+  PartBase.extend({ kind: z.literal("sphere"), radius: z.number().positive(), scaleY: z.number().positive().default(1) }),
+  PartBase.extend({
+    kind: z.literal("lathe").describe("perfil girado: [raio, altura] de baixo pra cima; sides 4 = seção quadrada"),
+    profile: z.array(V2).min(2),
+    sides: z.number().int().min(3).max(64).default(24),
+  }),
+  PartBase.extend({
+    kind: z.literal("extrude").describe("silhueta 2D (x, y) com espessura no eixo z, centrada em z"),
+    outline: z.array(V2).min(3),
+    holes: z.array(z.array(V2).min(3)).default([]),
+    depth: z.number().positive(),
+    bevel: z.number().nonnegative().default(0.02),
+  }),
+  PartBase.extend({
+    kind: z.literal("lattice").describe("treliça em tronco de pirâmide (torres, pernas, guindastes, antenas)"),
+    bottom: V2.describe("[largura, profundidade] na base"),
+    top: V2,
+    height: z.number().positive(),
+    levels: z.number().int().min(1).max(40).default(6),
+    bar: z.number().positive().default(0.04).describe("espessura das barras"),
+    curve: z.number().min(0).max(4).default(0).describe("0 = pernas retas; >0 = pernas côncavas (Torre Eiffel)"),
+    braces: z.enum(["x", "z", "none"]).default("x"),
+  }),
+  PartBase.extend({
+    kind: z.literal("tube").describe("curva suave por pontos (cabos, canos, trilhos, órgãos)"),
+    points: z.array(Vec3).min(2),
+    radius: z.number().positive(),
+    closed: z.boolean().default(false),
+  }),
+] as const;
+export const PrimitivePart = z.discriminatedUnion("kind", [...PRIMITIVE_PARTS]);
+const ArrayPart = PartBase.extend({
+  kind: z.literal("array").describe("repete uma peça em linha (step) ou em círculo (radial = raio)"),
+  of: PrimitivePart,
+  count: z.number().int().min(2).max(64),
+  step: Vec3.optional(),
+  radial: z.number().nonnegative().optional(),
+});
+export const ShapePart = z.discriminatedUnion("kind", [...PRIMITIVE_PARTS, ArrayPart]);
+export type ShapePart = z.infer<typeof ShapePart>;
+export type PrimitivePart = z.infer<typeof PrimitivePart>;
+export const LANDMARKS = [
+  "torre_eiffel", "piramide", "cristo_redentor", "big_ben", "farol", "foguete", "navio_vapor", "ponte_suspensa", "predio", "moinho",
+] as const;
+const ShapeMotion = {
+  rotationY: z.number().default(0),
+  scale: z.number().positive().default(1),
+  popInAtMs: Ms.optional().describe("surge com pop (escala com overshoot)"),
+  moveTo: Vec3.optional(),
+  moveFromMs: Ms.optional(),
+  moveToMs: Ms.optional(),
+  spin: z.number().default(0).describe("rotação contínua em Y (voltas por segundo)"),
+};
+
 export const PropItem = z.discriminatedUnion("type", [
   z.object({
     type: z.literal("sign"),
@@ -134,6 +207,23 @@ export const PropItem = z.discriminatedUnion("type", [
     moveTo: Vec3.optional(),
     moveFromMs: Ms.optional(),
     moveToMs: Ms.optional(),
+  }),
+  z.object({
+    type: z.literal("shape").describe("objeto montado com o kit de formas"),
+    id: z.string(),
+    position: Vec3,
+    color: HexOrToken.default("surface"),
+    parts: z.array(ShapePart).min(1).max(80),
+    ...ShapeMotion,
+  }),
+  z.object({
+    type: z.literal("landmark").describe("monumento/objeto pronto da biblioteca (feito com o kit)"),
+    id: z.string(),
+    kind: z.enum(LANDMARKS),
+    position: Vec3,
+    color: HexOrToken.optional().describe("troca a cor principal"),
+    addParts: z.array(ShapePart).max(40).default([]).describe("peças extras (ex.: antena no topo)"),
+    ...ShapeMotion,
   }),
   z.object({
     type: z.literal("block"),
@@ -364,6 +454,30 @@ export const Graphic = z.discriminatedUnion("kind", [
     to: z.number().int(),
     countMs: Ms.default(900).describe("tempo da contagem a partir de startMs"),
     label: z.string().optional(),
+  }),
+  GraphicBase.extend({
+    /** desenho de linhas traço a traço (diagramas, mapas, silhuetas, esquemas) */
+    kind: z.literal("line_draw"),
+    title: z.string().optional(),
+    viewBox: V2.default([100, 100]).describe("[largura, altura] do sistema de coordenadas dos paths"),
+    width: z.number().min(0.3).max(0.95).default(0.7).describe("largura do quadro (fração da tela)"),
+    paths: z
+      .array(
+        z.object({
+          d: z.string().describe("path SVG (M/L/C/Q/A/Z) nas coordenadas do viewBox"),
+          color: z.string().default("#F4EFE6"),
+          strokeWidth: z.number().positive().default(2.5),
+          fill: z.string().optional().describe("preenchimento que aparece depois do traço"),
+          atMs: Ms.optional(),
+          drawMs: Ms.default(600),
+        }),
+      )
+      .min(1)
+      .max(24),
+    labels: z
+      .array(z.object({ text: z.string(), x: z.number(), y: z.number(), atMs: Ms.optional(), color: z.string().optional() }))
+      .default([]),
+    dark: z.boolean().default(true),
   }),
   GraphicBase.extend({
     kind: z.literal("title_card"),

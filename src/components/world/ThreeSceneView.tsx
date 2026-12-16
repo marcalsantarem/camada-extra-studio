@@ -7,6 +7,7 @@ import { resolveColor } from "../../lib/color";
 import { HostCharacter3D } from "../characters/HostSprite";
 import { StickBeanCharacter } from "../characters/StickBeanCharacter";
 import { PropWithFace } from "../characters/PropWithFace";
+import { LandmarkObject, ShapeObject } from "./ShapeKit";
 import { CameraRig, cameraAt, shakeAt } from "./CameraRig";
 import { GagSign } from "./GagSign";
 import { ParticleBurst } from "./ParticleBurst";
@@ -58,6 +59,8 @@ export const ThreeSceneView: React.FC<{ scene: ThreeSceneSpec; sfx: SfxCue[]; de
       {scene.props.map((p) => {
         if (p.type === "sign") return <GagSign key={p.id} spec={p} ms={ms} />;
         if (p.type === "face_prop") return <PropWithFace key={p.id} spec={p} ms={ms} />;
+        if (p.type === "shape") return <ShapeObject key={p.id} spec={p} ms={ms} />;
+        if (p.type === "landmark") return <LandmarkObject key={p.id} spec={p} ms={ms} />;
         return (
           <mesh key={p.id} position={p.position} rotation={[0, p.rotationY, 0]} castShadow receiveShadow>
             {p.shape === "box" && <boxGeometry args={p.size} />}

@@ -143,6 +143,68 @@ export const MotionGraphics: React.FC<{ graphics: GraphicSpec[] }> = ({ graphics
               </div>,
             );
           }
+          case "line_draw": {
+            // desenho traço a traço: cada path aparece em drawMs (pathLength normalizado), depois o preenchimento
+            const W = g.width * width;
+            const [vw, vh] = g.viewBox;
+            const H = (W * vh) / vw;
+            const step = 380;
+            return wrap(
+              <div style={box({ padding: `${20 * sx}px ${24 * sx}px`, background: g.dark ? "rgba(13,17,23,0.92)" : colors.surface })}>
+                {g.title && (
+                  <div style={{ fontFamily: fonts.mono, fontWeight: 600, fontSize: 32 * sx, color: g.dark ? colors.accent : INK, letterSpacing: 2 * sx, marginBottom: 12 * sx, textAlign: "center" }}>
+                    {g.title}
+                  </div>
+                )}
+                <svg width={W} height={H} viewBox={`0 0 ${vw} ${vh}`} style={{ display: "block", overflow: "visible" }}>
+                  {g.paths.map((pth, k) => {
+                    const t0 = pth.atMs ?? g.startMs + 120 + k * step;
+                    const t = easings.inOut(clamp01((ms - t0) / Math.max(1, pth.drawMs)));
+                    const f = pth.fill ? clamp01((ms - t0 - pth.drawMs) / 220) : 0;
+                    if (t <= 0) return null;
+                    return (
+                      <path
+                        key={k}
+                        d={pth.d}
+                        pathLength={1}
+                        fill={pth.fill ?? "none"}
+                        fillOpacity={f}
+                        stroke={tok(pth.color)}
+                        strokeWidth={pth.strokeWidth}
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeDasharray="1 1"
+                        strokeDashoffset={1 - t}
+                        style={{ filter: g.dark ? `drop-shadow(0 0 ${3 * sx}px ${tok(pth.color)})` : undefined }}
+                      />
+                    );
+                  })}
+                  {g.labels.map((l, k) => {
+                    const t0 = l.atMs ?? g.startMs + 300 + k * 200;
+                    const lt = easings.out(clamp01((ms - t0) / 200));
+                    if (lt <= 0) return null;
+                    return (
+                      <text
+                        key={`l${k}`}
+                        x={l.x}
+                        y={l.y}
+                        textAnchor="middle"
+                        dominantBaseline="middle"
+                        fontFamily={fonts.heading}
+                        fontWeight={700}
+                        fontSize={vw * 0.07}
+                        fill={l.color ? tok(l.color) : g.dark ? colors.surface : INK}
+                        opacity={lt}
+                        style={{ paintOrder: "stroke", stroke: g.dark ? "#0D1117" : colors.surface, strokeWidth: vw * 0.012 }}
+                      >
+                        {l.text}
+                      </text>
+                    );
+                  })}
+                </svg>
+              </div>,
+            );
+          }
           case "volume": {
             // OSD de TV: rótulo + 10 tracinhos verdes; o nível anda entre as keys
             const { a, b, t } = segmentAt(g.keys, ms, () => easings.inOut);

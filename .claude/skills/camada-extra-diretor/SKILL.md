@@ -70,6 +70,12 @@ Novas: `rewind` (fita VHS voltando, OSD "◀◀ `transitionLabel`"; use para via
 - `face_prop` com rosto: `box`, `barrel`, `balloon`, `rock`, `airplane`, `paper` (resma de papel), `ac_unit` (split de parede), `pen` (caneta injetora, ~2,5 m em scale 1: use 0,4–0,7), e órgãos para explicar o corpo: `brain`, `stomach`, `pancreas` (cores rosa/vermelho/amarelo; ficam escuros em céu `night`, prefira `day`).
 - `labels[]`: `bg: "transparent"` deixa só as letras (camadas de cor desalinhadas, texto sobre vidro); `rotationX: -1.5708` deita o texto sobre uma mesa.
 
+## Formas complexas: kit de formas (`landmark` e `shape` em `props[]`, ver `docs/shape-kit.md`)
+- Monumento ou objeto reconhecível? Use primeiro `{"type": "landmark", "kind": ...}`: `torre_eiffel`, `piramide`, `cristo_redentor`, `big_ben`, `farol`, `foguete`, `navio_vapor`, `ponte_suspensa`, `predio`, `moinho`. `addParts` acrescenta detalhes (ex.: antena no topo).
+- Não existe? Monte um `{"type": "shape", "parts": [...]}` com `box`, `cylinder`, `sphere`, `lathe` (perfil girado), `extrude` (silhueta com espessura), `lattice` (treliça), `tube` (curva) e `array` (repetição). Nunca resolva um monumento com 2–3 `block`s: fica parecendo pirâmide genérica.
+- Toda forma nova passa por prévia (`episodes/shape-kit-demo` + `qa_contact_sheet`) antes de entrar no episódio. Se ficou boa e serve para outros temas, promova para `src/components/world/landmarks.ts`.
+- Animação: `popInAtMs` (surge com pop na palavra), `moveTo` (voo/deslocamento), `spin` (giro contínuo).
+
 ## Filme real no B-roll (`video`)
 
 `archival_broll`/`hybrid_pip` aceitam `video: {src, fromSec, playbackRate}` (mp4 sem áudio em `broll/`) no lugar da foto; `image` vira o pôster e define a proporção — extraia um quadro do próprio clipe. Corte o trecho com ffmpeg (`-an`, 5–8 s). Filme em movimento vale mais que foto: prefira quando houver material de domínio público (ex.: filmes do governo dos EUA no Internet Archive). Em `kenBurns` use escala 1,15–1,5 com centro 0,5: o clipe é horizontal e o quadro vertical.

@@ -155,7 +155,7 @@ if (!sb.estrutura) warnings.push(`defina "estrutura" (${"classica, prova_primeir
 const mine = fingerprint(sb);
 const epDir = resolve(ROOT, "episodes");
 const others = readdirSync(epDir)
-  .filter((d) => d !== sb.slug && d !== "smoke-test" && existsSync(resolve(epDir, d, "storyboard.json")))
+  .filter((d) => d !== sb.slug && d !== "smoke-test" && d !== "shape-kit-demo" && existsSync(resolve(epDir, d, "storyboard.json")))
   .map((d) => ({ d, f: resolve(epDir, d, "storyboard.json") }))
   .sort((a, b) => statSync(b.f).mtimeMs - statSync(a.f).mtimeMs)
   .slice(0, 3);
