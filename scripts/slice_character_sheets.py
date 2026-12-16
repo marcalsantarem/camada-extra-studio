@@ -142,14 +142,21 @@ def remove_background(cell_bgr: np.ndarray, is_movement: bool) -> np.ndarray:
     """Remove o fundo escuro da célula preservando o contorno preto (#0D1117) e detalhes."""
     h, w = cell_bgr.shape[:2]
 
-    # Se houver tarja escura de rótulo no quarto inferior (ex.: padrao/movimentos.jpg), corta acima dela
+    # Se houver tarja escura de rótulo no quarto inferior (ex.: padrao/movimentos.jpg), corta acima dela.
+    # A tarja é uma faixa QUASE TOTALMENTE escura e contínua (≥ 8 linhas seguidas com ≥ 97% de pixels escuros).
+    # (Antes bastava 72% numa linha: em folhas de fundo escuro, linhas que cruzam só as canelas/lança
+    #  passavam do limite e o sprite saía com as pernas cortadas — ex.: soldado_romano/parado.)
     if is_movement:
         gray = cv2.cvtColor(cell_bgr, cv2.COLOR_BGR2GRAY)
-        row_dark = (gray < 28).mean(axis=1)
+        # ignora a moldura/cantoneiras nas laterais
+        inner = gray[:, 18 : w - 18]
+        row_dark = (inner < 28).mean(axis=1)
         band_start = None
+        run = 0
         for y in range(int(h * 0.72), h):
-            if row_dark[y] > 0.72:
-                band_start = y
+            run = run + 1 if row_dark[y] > 0.97 else 0
+            if run >= 8:
+                band_start = y - run + 1
                 break
         if band_start is not None:
             cell_bgr = cell_bgr[: max(10, band_start - 6), :]
@@ -226,7 +233,9 @@ def remove_background(cell_bgr: np.ndarray, is_movement: bool) -> np.ndarray:
             x, y, cw, ch, area = stats[i]
             near_border = (x < 8 or y < 8 or x + cw > w - 8 or y + ch > h - 8)
             outside_roi = (x + cw < mx - pad or x > mx + mw + pad or y + ch < my - pad or y > my + mh + pad)
-            if area < 35 or (near_border and area < 1200) or outside_roi:
+            line_like = area / max(1, cw + ch) < 7  # cantoneira/moldura: traço fino em L
+            near_border20 = (x < 20 or y < 20 or x + cw > w - 20 or y + ch > h - 20)
+            if area < 35 or (near_border and area < 1200) or (near_border20 and line_like) or outside_roi:
                 fg_mask[labels == i] = 0
 
     alpha = cv2.GaussianBlur(fg_mask, (3, 3), 0.6)
@@ -279,6 +288,40 @@ def trim_and_place(rgba: np.ndarray, out_w: int, out_h: int, mode: str, movement
         return canvas, {"w": out_w, "h": out_h, "bbox": [ox, oy, nw, nh]}
 
 
+CUT_WARNINGS: list[str] = []
+
+
+def check_edges(rgba: np.ndarray, label: str, sides: str = "tblr") -> None:
+    """Avisa se o personagem encosta na borda do recorte (sinal de membro/objeto cortado)."""
+    a0 = (rgba[:, :, 3] > 60).astype(np.uint8)
+    num, labels, stats, _ = cv2.connectedComponentsWithStats(a0)
+    if num <= 1:
+        return
+    main = 1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA]))
+    a = labels == main  # só o corpo principal do personagem
+    band = 2
+    touches = {
+        "t": int(a[:band, :].sum()),
+        "b": int(a[-band:, :].sum()),
+        "l": int(a[:, :band].sum()),
+        "r": int(a[:, -band:].sum()),
+    }
+    names = {"t": "topo", "b": "base", "l": "esquerda", "r": "direita"}
+    hit = [names[k] for k in sides if touches[k] > 40]
+    if hit:
+        CUT_WARNINGS.append(f"{label}: encosta na borda do recorte ({', '.join(hit)}) — possível corte")
+
+
+def grow_cell(img: np.ndarray, box: tuple[int, int, int, int], grow: int) -> np.ndarray:
+    """Recorta a célula com margem `grow` (negativa = para dentro da moldura). Restos de
+    cantoneira que entrarem no recorte são descartados em remove_background (traço fino em L)."""
+    H, W = img.shape[:2]
+    x0, y0, x1, y1 = box
+    x0, y0, x1, y1 = max(0, x0 - grow), max(0, y0 - grow), min(W, x1 + grow), min(H, y1 + grow)
+    cell = img[y0:y1, x0:x1].copy()
+    return cell
+
+
 def process_variant(variant: dict) -> dict:
     vid = variant["id"]
     vdir = OUT_DIR / vid
@@ -290,10 +333,10 @@ def process_variant(variant: dict) -> dict:
     mov_img = cv2.imread(str(mov_path))
     cells = detect_movement_cells(mov_img)
     for name, (x0, y0, x1, y1) in zip(MOVEMENTS, cells):
-        # Encolhe 22px nas bordas para eliminar as cantoneiras ciano/âmbar
-        pad_x, pad_t, pad_b = 20, 20, 14
-        cell = mov_img[y0 + pad_t:y1 - pad_b, x0 + pad_x:x1 - pad_x]
+        # Folga de 26px em volta da moldura detectada (cantoneiras são apagadas em grow_cell)
+        cell = grow_cell(mov_img, (x0, y0, x1, y1), -12)
         rgba = remove_background(cell, is_movement=True)
+        check_edges(rgba, f"{vid}/{name}")
         canvas, meta = trim_and_place(rgba, 512, 640, "movement", name)
         out_file = vdir / f"{name}.png"
         Image.fromarray(canvas, "RGBA").save(out_file, optimize=True)
@@ -304,9 +347,10 @@ def process_variant(variant: dict) -> dict:
     expr_img = cv2.imread(str(ROOT / "assets" / expr_rel))
     ecells = detect_expression_cells(expr_img)
     for name, (x0, y0, x1, y1) in zip(EXPRESSIONS, ecells):
-        pad = 22
-        cell = expr_img[y0 + pad:y1 - pad, x0 + pad:x1 - pad]
+        cell = grow_cell(expr_img, (x0, y0, x1, y1), -14)
         rgba = remove_background(cell, is_movement=False)
+        # cabeças em busto (ombros) podem tocar a base de propósito; checa topo e laterais
+        check_edges(rgba, f"{vid}/expr_{name}", "tlr")
         canvas, meta = trim_and_place(rgba, 512, 512, "expression")
         out_file = vdir / f"expr_{name}.png"
         Image.fromarray(canvas, "RGBA").save(out_file, optimize=True)
@@ -364,6 +408,12 @@ def main() -> int:
     audit = build_audit_sheet(index, [v["id"] for v in selected])
     print(f"✔ {len(selected)} variante(s) recortadas → {OUT_DIR.relative_to(ROOT)}/ ({len(selected) * 14} PNGs)")
     print(f"✔ folha de auditoria: {audit.relative_to(ROOT)}")
+    if CUT_WARNINGS:
+        print(f"⚠ {len(CUT_WARNINGS)} sprite(s) encostam na borda do recorte — confira em {audit.relative_to(ROOT)}:")
+        for w in CUT_WARNINGS:
+            print(f"  - {w}")
+        return 1
+    print("✔ nenhum sprite encosta na borda do recorte")
     return 0
 
 

@@ -7,6 +7,9 @@ O script:
      de episodes/<slug>/storyboard.json (quando existir), permitindo sobrescrever via CLI.
   3. Consulta a fila do canal (youtube.readonly) e calcula o próximo horário livre (7h ou 18h).
   4. Envia como privado agendado (publishAt) em blocos de 4 MB e registra em publish.json.
+  5. Aplica a capa (thumbnails.set) de out/thumbs/<slug>/ quando existir — 9:16 para Shorts,
+     16:9 para vídeo longo (gerada por scripts/render_thumbnail.ts). Falha na capa não
+     desfaz o envio: só avisa (capa em Shorts depende da elegibilidade do canal).
 
 Dependências (uma vez):
   pip install google-api-python-client google-auth-oauthlib tzdata
@@ -17,6 +20,7 @@ Credenciais (nunca versionar no Git):
 Uso:
   python3 scripts/publish_youtube.py <slug_ou_video.mp4> --dry-run
   python3 scripts/publish_youtube.py <slug_ou_video.mp4> [--title "Título"] [--force]
+  python3 scripts/publish_youtube.py <slug> --only-thumbnail     # aplica a capa num vídeo já enviado
 """
 from __future__ import annotations
 
@@ -214,6 +218,50 @@ def proximo_horario(depois_de: datetime) -> datetime:
     raise RuntimeError("Não achei horário livre.")
 
 
+def resolve_thumbnail(slug: str | None, escolha: str | None) -> Path | None:
+    """auto → out/thumbs/<slug>/<variante escolhida>_<9x16|16x9>.jpg; none → sem capa; senão, caminho."""
+    if escolha == "none":
+        return None
+    if escolha and escolha != "auto":
+        p = Path(escolha)
+        if not p.is_absolute():
+            p = ROOT / p
+        if not p.exists():
+            raise SystemExit(f"Capa não encontrada: {p}")
+        return p
+    if not slug:
+        return None
+    spec_path = ROOT / "episodes" / slug / "thumbnail.json"
+    if not spec_path.exists():
+        return None
+    spec = json.loads(spec_path.read_text(encoding="utf-8"))
+    variante = spec.get("chosen") or spec["variants"][0]["id"]
+    sb_path = ROOT / "episodes" / slug / "storyboard.json"
+    vertical = True
+    if sb_path.exists():
+        vertical = json.loads(sb_path.read_text(encoding="utf-8")).get("format", "vertical") == "vertical"
+    ordem = ["9x16", "16x9"] if vertical else ["16x9"]
+    for fmt in ordem:
+        p = ROOT / "out" / "thumbs" / slug / f"{variante}_{fmt}.jpg"
+        if p.exists():
+            return p
+    return None
+
+
+def aplicar_capa(youtube, video_id: str, capa: Path) -> bool:
+    tamanho = capa.stat().st_size
+    if tamanho > 2 * 1024 * 1024:
+        print(f"⚠ Capa com {tamanho // 1024} KB (> 2 MB): reexporte em JPG menor.")
+        return False
+    try:
+        youtube.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(capa), mimetype="image/jpeg")).execute()
+    except Exception as e:  # noqa: BLE001 — capa é opcional, não derruba a publicação
+        print(f"⚠ Capa não aplicada ({capa.name}): {e}")
+        return False
+    print(f"✔ Capa aplicada: {capa.relative_to(ROOT) if capa.is_relative_to(ROOT) else capa}")
+    return True
+
+
 def enviar(youtube, caminho: Path, meta: dict, quando: datetime) -> dict:
     corpo = {
         "snippet": {
@@ -261,7 +309,28 @@ def main() -> int:
     ap.add_argument("--description", help="sobrescreve a descrição completa")
     ap.add_argument("--dry-run", action="store_true", help="simula metadados e próximo horário sem enviar o vídeo")
     ap.add_argument("--force", action="store_true", help="permite reenviar mesmo se episodes/<slug>/publish.json já existir")
+    ap.add_argument("--thumbnail", default="auto", help="auto (padrão: out/thumbs/<slug>/), none, ou caminho de um .jpg")
+    ap.add_argument("--only-thumbnail", action="store_true", help="só aplica a capa ao vídeo já registrado em publish.json")
     args = ap.parse_args()
+
+    if args.only_thumbnail:
+        slug = args.target
+        pub_record = ROOT / "episodes" / slug / "publish.json"
+        if not pub_record.exists():
+            raise SystemExit(f"Sem publish.json para '{slug}': envie o vídeo primeiro.")
+        registro = json.loads(pub_record.read_text(encoding="utf-8"))
+        capa = resolve_thumbnail(slug, args.thumbnail)
+        if not capa:
+            raise SystemExit(f"Nenhuma capa em out/thumbs/{slug}/ — rode: npx tsx scripts/render_thumbnail.ts {slug}")
+        print(f"Vídeo : {registro['url']}\nCapa  : {capa.relative_to(ROOT) if capa.is_relative_to(ROOT) else capa}")
+        if args.dry_run:
+            print("[DRY-RUN] Nenhuma capa foi enviada.")
+            return 0
+        youtube = build("youtube", "v3", credentials=autenticar())
+        if aplicar_capa(youtube, registro["videoId"], capa):
+            registro["thumbnail"] = str(capa.relative_to(ROOT)) if capa.is_relative_to(ROOT) else str(capa)
+            pub_record.write_text(json.dumps(registro, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        return 0
 
     video_path, slug = resolve_video_and_slug(args.target)
     pub_record = (ROOT / "episodes" / slug / "publish.json") if slug else None
@@ -284,6 +353,8 @@ def main() -> int:
     print(f"Título    : {meta['title']} ({len(meta['title'])}/100)")
     print(f"Categoria : {meta['categoryId']} | Tags: {', '.join(meta['tags'])}")
     print(f"Horário   : {quando:%d/%m/%Y às %H:%M} (Brasília)")
+    capa = resolve_thumbnail(slug, args.thumbnail)
+    print(f"Capa      : {capa.relative_to(ROOT) if capa and capa.is_relative_to(ROOT) else (capa or '— (frame automático do YouTube)')}")
 
     if args.dry_run:
         print("\n[DRY-RUN] Nenhum vídeo foi enviado. Descrição gerada:")
@@ -293,6 +364,8 @@ def main() -> int:
         return 0
 
     result = enviar(youtube, video_path, meta, quando)
+    if capa and aplicar_capa(youtube, result["videoId"], capa):
+        result["thumbnail"] = str(capa.relative_to(ROOT)) if capa.is_relative_to(ROOT) else str(capa)
     if pub_record:
         pub_record.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"✔ Registro salvo em {pub_record.relative_to(ROOT)}")

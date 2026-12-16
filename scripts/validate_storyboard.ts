@@ -7,6 +7,9 @@
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { resolve } from "node:path";
 import { Storyboard, type StoryboardSpec } from "../src/schema/storyboard.types";
+import { PerspectiveCamera, Vector3 } from "three";
+import { cameraAt } from "../src/components/world/CameraRig";
+import { floorHeightAt } from "../src/components/world/floor";
 
 const ROOT = resolve(import.meta.dirname, "..");
 const file = process.argv[2];
@@ -82,6 +85,58 @@ for (const g of sb.graphics) {
       warnings.push(`graphics ${g.kind} e ${h.kind} se sobrepõem em ${fmt(h.startMs)}`);
 }
 // rewind pede rótulo (o ano para onde volta)
+// ── Enquadramento dos personagens 3D: pés dentro do piso (palco), pés/cabeça fora do quadro ou atrás da UI do Shorts.
+{
+  const W = sb.format === "vertical" ? 1080 : 1920;
+  const H = sb.format === "vertical" ? 1920 : 1080;
+  // UI do Shorts/Reels cobre ~18% de baixo (nome do canal, descrição); legenda fica em ~70%.
+  const bottomUi = sb.format === "vertical" ? 1 - 340 / 1920 : 1 - 140 / 1080;
+  const cam = new PerspectiveCamera(45, W / H, 0.1, 400);
+  const seen = new Set<string>();
+  for (const sc of sb.scenes) {
+    if (sc.sceneType !== "three_3d") continue;
+    for (const c of sc.characters) {
+      const host = c.species === "host" || c.hostVariant !== undefined;
+      if (c.closeUpExpression) continue;
+      const floor = floorHeightAt(sc.setting, c.position[0], c.position[2]);
+      if (c.position[1] < floor - 0.02 && !seen.has(`${sc.id}:${c.id}:piso`)) {
+        seen.add(`${sc.id}:${c.id}:piso`);
+        warnings.push(`${sc.id}: "${c.id}" em y=${c.position[1]} abaixo do piso do cenário ${sc.setting} (${floor} m) — o motor sobe para o piso, ajuste o y e a câmera`);
+      }
+      const h = (host ? 2.15 * (1 - 24 / 640) : 1.7) * c.scale;
+      for (const f of [0.15, 0.5, 0.85]) {
+        const ms = Math.round(sc.startMs + (sc.endMs - sc.startMs) * f);
+        const st = cameraAt(sc.camera, ms);
+        cam.fov = st.fov;
+        cam.position.set(...st.position);
+        cam.lookAt(new Vector3(...st.lookAt));
+        cam.updateProjectionMatrix();
+        cam.updateMatrixWorld();
+        const k = c.moveTo ? Math.min(1, Math.max(0, (ms - sc.startMs) / Math.max(1, sc.endMs - sc.startMs))) : 0;
+        const p = c.moveTo ? c.position.map((v, i) => v + (c.moveTo![i] - v) * k) : [...c.position];
+        p[1] = Math.max(p[1], floorHeightAt(sc.setting, p[0], p[2]));
+        const feet = new Vector3(p[0], p[1], p[2]).project(cam);
+        const head = new Vector3(p[0], p[1] + h, p[2]).project(cam);
+        if (feet.z > 1 || head.z > 1 || Math.abs(feet.x) > 1) continue; // atrás da câmera ou fora de quadro de propósito
+        const fy = (1 - feet.y) / 2;
+        const hy = (1 - head.y) / 2;
+        const key = `${sc.id}:${c.id}`;
+        if (seen.has(key)) continue;
+        if (fy > 1.0 && hy < 0.95) {
+          seen.add(key);
+          warnings.push(`${sc.id} @ ${fmt(ms)}: "${c.id}" com o corpo cortado na borda de baixo do quadro (pés em ${(fy * 100).toFixed(0)}% da altura) — suba o lookAt/câmera ou afaste`);
+        } else if (fy > bottomUi && fy <= 1.0) {
+          seen.add(key);
+          warnings.push(`${sc.id} @ ${fmt(ms)}: pés de "${c.id}" atrás da UI do Shorts (${(fy * 100).toFixed(0)}% da altura; manter ≤ ${(bottomUi * 100).toFixed(0)}%)`);
+        } else if (hy < 0.0 && fy > 0.0) {
+          seen.add(key);
+          warnings.push(`${sc.id} @ ${fmt(ms)}: cabeça de "${c.id}" cortada no topo do quadro`);
+        }
+      }
+    }
+  }
+}
+
 for (const s of sb.scenes) if (s.transitionIn === "rewind" && !s.transitionLabel) warnings.push(`rewind em ${s.id} sem transitionLabel (ex.: "1994")`);
 for (const st of sb.stamps)
   if (st.x < 0.2 || st.x > 0.75 || st.y < 0.12 || st.y > 0.62)

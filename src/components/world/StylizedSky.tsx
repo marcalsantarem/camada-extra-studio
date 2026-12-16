@@ -76,12 +76,20 @@ const Cloud: React.FC<{ seed: number; color: string; ms: number }> = ({ seed, co
 };
 
 /** Céu em gradiente + nuvens volumosas toon + sol/lua + luzes coerentes com a atmosfera. */
-export const StylizedSky: React.FC<{ state: SkyState; ms: number; clouds?: number }> = ({ state, ms, clouds = 9 }) => {
+export const StylizedSky: React.FC<{ state: SkyState; ms: number; clouds?: number; lightsOnly?: boolean }> = ({ state, ms, clouds = 9, lightsOnly = false }) => {
   const uniforms = useMemo(() => ({ top: { value: new Color() }, bottom: { value: new Color() } }), []);
   uniforms.top.value.set(state.top);
   uniforms.bottom.value.set(state.bottom);
   const cloudColor = interpolateColors(state.night + state.storm * 0.7, [0, 1], ["#FFFFFF", "#5B6478"]);
 
+  if (lightsOnly)
+    return (
+      <>
+        <hemisphereLight args={[state.top, "#6B8F4E", state.ambient]} />
+        <ambientLight intensity={state.ambient * 0.35} />
+        <directionalLight position={[-18, 30, 14]} color={state.sun} intensity={state.sunIntensity} />
+      </>
+    );
   return (
     <>
       <mesh scale={300}>

@@ -37,6 +37,14 @@ Regras de escrita:
 
 Além do formato padrão (65–75s), o canal testa Shorts curtos: **20–35s, 50–90 palavras**. A mesma curva, comprimida: GANCHO (0–3s) → 2–4 batidas de história/prova → VIRADA → PUNCHLINE em loop. Hipótese em teste: vídeos curtos são assistidos até o fim mais vezes; vídeos de 50–60s somam mais visualizações. Escolha a duração pela história (a menor duração em que ela fica completa), não o contrário.
 
+## Embalagem primeiro (capa + título)
+
+Antes de escrever, defina a **embalagem**: título + conceito de capa (gatilho dominante, arquétipo e a anomalia que a imagem mostra), seguindo a skill `camada-extra-capa`.
+- **Vídeo longo: obrigatório antes do roteiro.**
+- **Short:** pelo menos o conceito.
+
+Se a ideia não rende uma capa que abra uma pergunta concreta, troque o ângulo da pauta. O gancho falado deve **cumprir a promessa da capa nos primeiros 3–5 s**: quem clicou precisa ver logo que está no lugar certo. Registre a embalagem em `## Embalagem` no `roteiro.md`.
+
 ## Ofício de retenção (aplique em TODO roteiro)
 
 O que decide um Short é quem assiste até o fim e quem assiste de novo. O roteiro é uma máquina de retenção, não um texto para ler.
@@ -101,7 +109,7 @@ O validador compara com os episódios recentes e avisa quando a montagem fica pa
 - O personagem oficial em `assets/characters/` é o **apresentador/explicador** do Camada Extra: sempre a mesma pessoa, conduzindo a narrativa em 3D e comentando/apontando no canto dos B-rolls (`hostOverlay`).
 - **Escolha o `hostVariant` do episódio** (declare no cabeçalho do `roteiro.md`):
   - `padrao` (boné e colete `#EF4444`): **default obrigatório** quando o tema não se encaixa em figurino específico, além de aberturas, ganchos gerais, viradas "Camada Extra" e encerramentos.
-  - Temáticos: `explorador` (história/geografia/arqueologia), `cientista` (ciência/física/química/biologia), `pirata` (marítima/navegação), `jornalista` (história contemporânea/investigação/Brasil), `aviador` (aviação/invenções/Santos-Dumont), `astronauta` (espaço/astronomia/sci-fi), `soldado_romano` (história antiga/guerras), `detetive` (mistérios/casos não resolvidos).
+  - Temáticos: `explorador` (história/geografia/arqueologia), `cientista` (ciência/física/química/biologia), `pirata` (marítima/navegação), `jornalista` (história contemporânea/investigação/Brasil), `aviador` (aviação/invenções/Santos-Dumont), `astronauta` (espaço/astronomia/sci-fi), `soldado_romano` (história antiga/Roma), `soldado_guerra` (guerras modernas/1ª e 2ª Guerra; `segurando` = binóculo), `tanque_guerra` (blindados/batalhas; sprite é o personagem num tanque: `andando`=avançando, `correndo`=acelerando, `segurando`=disparando), `detetive` (mistérios/casos não resolvidos).
 - **Figurantes/NPCs** usam o rig genérico `stickbean` **sem** boné/colete do explicador, para o público sempre reconhecer quem é o host do canal.
 - Em cada batida do roteiro onde o explicador aparece, marque explicitamente `hostVariant`, `expression` (`neutro`, `curioso`, `chocado`, `furioso`, `desconfiado`, `suando_frio`) e `movement` (`parado`, `andando`, `correndo`, `pulando`, `apontando`, `segurando`, `em_panico`, `caindo`).
 

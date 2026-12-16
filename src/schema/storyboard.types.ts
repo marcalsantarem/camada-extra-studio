@@ -15,6 +15,8 @@ export const HOST_VARIANTS = [
   "aviador",
   "astronauta",
   "soldado_romano",
+  "soldado_guerra",
+  "tanque_guerra",
   "detetive",
 ] as const;
 export const HostVariant = z.enum(HOST_VARIANTS);

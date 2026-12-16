@@ -18,6 +18,7 @@ import { LibraryModel } from "./LibraryModel";
 import { TextPanel } from "./TextPanel";
 import { SceneEnvironment, defaultHdri } from "./SceneEnvironment";
 import { PostFX } from "./PostFX";
+import { liftItem } from "./floor";
 
 const IMPACT_SFX = new Set(["crash_car", "wood_splinter", "cannon_boom", "metal_clang", "vine_boom_soft", "sub_bass_drop"]);
 
@@ -25,11 +26,19 @@ const IMPACT_SFX = new Set(["crash_car", "wood_splinter", "cannon_boom", "metal_
  * Cena 3D completa (sceneType "three_3d"). Deve ficar dentro de uma <Sequence from={startFrame}>.
  * Todos os keyframes do spec usam ms ABSOLUTOS do vídeo.
  */
-export const ThreeSceneView: React.FC<{ scene: ThreeSceneSpec; sfx: SfxCue[]; defaultHostVariant?: HostVariant }> = ({
-  scene,
-  sfx,
-  defaultHostVariant = "padrao",
-}) => {
+export const ThreeSceneView: React.FC<{
+  scene: ThreeSceneSpec;
+  sfx: SfxCue[];
+  defaultHostVariant?: HostVariant;
+  /** "hero" = só personagens/props (fundo transparente, sem céu/cenário/pós) — recorte para capas. */
+  layer?: "full" | "hero";
+  /** ids de props/personagens mantidos no modo hero (vazio = todos). */
+  heroIds?: string[];
+  /** luz de recorte (contraluz colorida) no modo hero. */
+  rimColor?: string;
+}> = ({ scene, sfx, defaultHostVariant = "padrao", layer = "full", heroIds, rimColor }) => {
+  const hero = layer === "hero";
+  const keep = (id: string) => !hero || !heroIds || heroIds.length === 0 || heroIds.includes(id);
   const frame = useCurrentFrame();
   const { width, height, fps } = useVideoConfig();
   const ms = scene.startMs + framesToMs(frame, fps);
@@ -42,21 +51,27 @@ export const ThreeSceneView: React.FC<{ scene: ThreeSceneSpec; sfx: SfxCue[]; de
       width={width}
       height={height}
       shadows={{ type: PCFShadowMap }}
-      gl={{ antialias: false, toneMapping: NoToneMapping, preserveDrawingBuffer: true }}
+      gl={{ antialias: hero, alpha: hero, toneMapping: NoToneMapping, preserveDrawingBuffer: true }}
       camera={{ fov: cam.fov, position: cam.position, near: 0.1, far: 400 }}
     >
       <CameraRig keys={scene.camera} ms={ms} impactsMs={impacts} />
-      <StylizedSky state={sky} ms={ms} />
+      <StylizedSky state={sky} ms={ms} lightsOnly={hero} />
       <SceneEnvironment hdri={scene.hdri ?? defaultHdri(scene.sky[scene.sky.length - 1].preset, scene.setting)} />
-      <StylizedSet setting={scene.setting} seed={scene.id} />
-      {scene.dressing && <SetDressing setting={scene.setting} seed={scene.id} ms={ms} />}
-      {scene.models.map((m) => (
+      {hero && rimColor && (
+        <>
+          <directionalLight position={[cam.position[0] * -1.2, cam.position[1] + 4, cam.position[2] * -1.6]} color={rimColor} intensity={2.6} />
+          <directionalLight position={[cam.position[0] + 2, cam.position[1] + 1, cam.position[2]]} color="#FFFFFF" intensity={1.2} />
+        </>
+      )}
+      {!hero && <StylizedSet setting={scene.setting} seed={scene.id} />}
+      {!hero && scene.dressing && <SetDressing setting={scene.setting} seed={scene.id} ms={ms} />}
+      {scene.models.filter((m) => keep(m.id)).map((m) => liftItem(scene.setting, m)).map((m) => (
         <LibraryModel key={m.id} model={m.model} position={m.position} rotationY={m.rotationY} scale={m.scale} height={m.height} moveTo={m.moveTo} moveFromMs={m.moveFromMs} moveToMs={m.moveToMs} ms={ms} />
       ))}
-      {scene.labels.map((l, i) => (
+      {!hero && scene.labels.map((l, i) => (
         <TextPanel key={`label${i}`} {...l} />
       ))}
-      {scene.props.map((p) => {
+      {scene.props.filter((p) => keep(p.id)).map((p) => liftItem(scene.setting, p as typeof p & { moveTo?: [number, number, number] })).map((p) => {
         if (p.type === "sign") return <GagSign key={p.id} spec={p} ms={ms} />;
         if (p.type === "face_prop") return <PropWithFace key={p.id} spec={p} ms={ms} />;
         if (p.type === "shape") return <ShapeObject key={p.id} spec={p} ms={ms} />;
@@ -71,7 +86,10 @@ export const ThreeSceneView: React.FC<{ scene: ThreeSceneSpec; sfx: SfxCue[]; de
           </mesh>
         );
       })}
-      {scene.characters.map((c) =>
+      {scene.characters
+        .filter((c) => keep(c.id))
+        .map((c) => liftItem(scene.setting, c))
+        .map((c) =>
         c.species === "host" || c.hostVariant !== undefined ? (
           <HostCharacter3D
             key={c.id}
@@ -89,7 +107,7 @@ export const ThreeSceneView: React.FC<{ scene: ThreeSceneSpec; sfx: SfxCue[]; de
       {scene.particles.map((p, i) => (
         <ParticleBurst key={i} kind={p.kind} atMs={p.atMs} ms={ms} position={p.position} count={p.count} scale={p.scale} seed={`${scene.id}-${i}`} />
       ))}
-      <PostFX look={scene.look} />
+      {!hero && <PostFX look={scene.look} />}
     </ThreeCanvas>
   );
 };

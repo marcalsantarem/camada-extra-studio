@@ -1,4 +1,5 @@
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
+import { Thumbnail, ThumbnailProps, calculateThumbnailMetadata } from "./compositions/Thumbnail";
 import { CamadaExtraShort, CamadaExtraShortProps, calculateShortMetadata } from "./compositions/CamadaExtraShort";
 
 /**
@@ -6,6 +7,7 @@ import { CamadaExtraShort, CamadaExtraShortProps, calculateShortMetadata } from 
  *   npx remotion render src/index.ts CamadaExtraShort out/<slug>.mp4 --props='{"storyboardPath":"episodes/<slug>/storyboard.json"}'
  */
 export const RemotionRoot: React.FC = () => (
+  <>
   <Composition
     id="CamadaExtraShort"
     component={CamadaExtraShort}
@@ -18,4 +20,15 @@ export const RemotionRoot: React.FC = () => (
     width={1080}
     height={1920}
   />
+  {/* Capas: npx tsx scripts/render_thumbnail.ts <slug> */}
+  <Still
+    id="Thumbnail"
+    component={Thumbnail}
+    schema={ThumbnailProps}
+    calculateMetadata={calculateThumbnailMetadata}
+    defaultProps={{ thumbPath: "episodes/projeto-pombo-25s/thumbnail.json", format: "16x9" as const }}
+    width={1280}
+    height={720}
+  />
+  </>
 );

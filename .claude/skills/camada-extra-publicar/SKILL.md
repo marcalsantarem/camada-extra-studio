@@ -16,6 +16,7 @@ Sempre que um episódio/Short terminar de ser renderizado (`out/<slug>.mp4`) e a
 1. **Defina o título escolhido** (≤ 100 caracteres):
    - Curto, direto, fiel aos fatos de `roteiro.md`, com gancho de curiosidade sem clickbait mentiroso.
    - Evite prefixos burocráticos ou sufixos como `(piloto)`.
+1b. **Capa:** se ainda não existir `episodes/<slug>/thumbnail.json`, crie a capa com a skill `camada-extra-capa` (renderiza em `out/thumbs/<slug>/`). O script aplica sozinho a variante `chosen` (9:16 em Shorts, 16:9 em vídeo longo); `--thumbnail none` envia sem capa.
 2. **Simule a publicação com `--dry-run`** (somente leitura, não envia nada):
    ```bash
    python3 scripts/publish_youtube.py <slug> --title "<Título Escolhido>" --dry-run
@@ -23,6 +24,7 @@ Sempre que um episódio/Short terminar de ser renderizado (`out/<slug>.mp4`) e a
    *(Se `token.json` não existir no ambiente atual, informe apenas que as credenciais locais do YouTube não estão configuradas nesta máquina e ainda assim entregue o `.mp4` + título.)*
 3. **Entregue na conversa para o usuário:**
    - Link/caminho clicável do vídeo `.mp4` final (`out/<slug>.mp4`),
+   - A **capa escolhida** (`out/thumbs/<slug>/<variante>_<formato>.jpg`) junto do título — capa e título são uma unidade,
    - O **título escolhido** (e, em 1 linha, o próximo horário previsto de publicação em Brasília retornado pelo `--dry-run`),
    - E **pergunte explicitamente**: *"Já posso publicar e agendar no YouTube com esse título (ou prefere ajustar o título/não publicar agora)?"*
 4. **Nunca publique sem confirmação explícita do usuário.** Só execute o upload real após o usuário responder confirmando.
