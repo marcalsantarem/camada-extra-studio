@@ -74,37 +74,36 @@ Novas: `rewind` (fita VHS voltando, OSD "◀◀ `transitionLabel`"; use para via
 
 `archival_broll`/`hybrid_pip` aceitam `video: {src, fromSec, playbackRate}` (mp4 sem áudio em `broll/`) no lugar da foto; `image` vira o pôster e define a proporção — extraia um quadro do próprio clipe. Corte o trecho com ffmpeg (`-an`, 5–8 s). Filme em movimento vale mais que foto: prefira quando houver material de domínio público (ex.: filmes do governo dos EUA no Internet Archive). Em `kenBurns` use escala 1,15–1,5 com centro 0,5: o clipe é horizontal e o quadro vertical.
 
-## Motion graphics (`graphics[]`)
+## Motion graphics (`graphics[]` — ver skill `camada-extra-motion` e `docs/motion-spec-camada-extra.md`)
 
-Camada 2D por cima da cena, com pop de entrada/saída. `y` = centro vertical (0,08–0,66; fique acima da legenda).
-- `year_counter` `{from, to, countMs, label}` — dígitos rolando até o ano (junto de `rewind`).
-- `title_card` `{title, subtitle, color}` — cartela de data/nome ("MARÇO\n2003").
-- `mix_bar` `{left, right, keys[{atMs, value}], title}` — barra de proporção que desliza (misturas, divisões, votos).
-- `stat` `{value, prefix, suffix, label, countMs}` — número grande contando.
-- `bars` `{title, items[{label, value, atMs}], max, suffix}` — até 5 barras crescendo; dados com fonte no roteiro.
-- `callout` `{text, x, targetY, side}` — seta apontando um ponto da tela.
-- `volume` `{label, keys[{atMs, value 0–10}], color}` — barra de volume de TV ("FOME ▮▮▮▯▯"); 0 mostra MUDO. Ótima para sensações que sobem/descem (fome, medo, barulho) e para o loop do final.
+Camada 2D por cima da cena, em *hold mode* sincronizado à narração. `y` = centro vertical (`0.08–0.66`; sempre acima das legendas).
+- `flow_nodes` `{title, nodes[{label, color, atMs}], accentColor}` — diagrama causa → efeito com pulsos acendendo cada nó.
+- `before_after` `{title, before{label,value,color}, after{label,value,color}, switchAtMs}` — comparativo com virada limpa de chip (ideal para `antes_depois`).
+- `chart_morph` `{title, items[{label,value}], suffix, morphAtMs, accentColor}` — barras que se transformam em linha contínua pelos mesmos valores verificados.
+- `pattern_grid` `{title, total, highlightCount, highlightLabel, highlightColor}` — grade simétrica onde a exceção destaca-se (ideal para proporções e `dossie`).
+- `layer_stack` `{title, layers[{label,detail,color}], spreadAtMs}` — camadas planas que se separam em perspectiva revelando a "Camada Extra".
+- `year_counter`, `title_card`, `mix_bar` (com marcador fantasma do valor inicial), `stat` (com micro-pulso no hold), `bars`, `callout`, `volume`.
 Use 1 gráfico por ideia numérica; nunca dois na mesma faixa de `y` ao mesmo tempo (o validador avisa). SFX `pop_in` na entrada, `cash_tick` em contagens.
 
-## Personagens, props e gags
+## Explicador Oficial (`host`), figurantes, props e gags
 
-- `characters[]`: `expressions` e `actions` por keyframe (ms absolutos). Troque a expressão **na palavra** que a motiva. `facing` aponta o gesto (`point` aponta para onde ele olha).
-- `props[]`:
-  - `sign`: placa-gag com `text`, `backText` + `flipAtMs` (virada = gag), `popInAtMs`.
-  - `face_prop`: objeto com rosto (`box`, `barrel`, `balloon`, `airplane`, `rock`) e `moveTo` para voar ou andar.
-  - `block`: geometria simples para montar cenário.
-- `particles[]`: `impact`, `smoke`, `dust` ou `sparkle` no instante do impacto (junto com o SFX forte; a câmera treme sozinha em `crash_car`, `cannon_boom` etc.).
+- **Explicador oficial (`species: "host"`):** fio condutor do episódio. Declare `hostVariant` na raiz do `storyboard.json` (`padrao` como default, ou `explorador`, `cientista`, `pirata`, `jornalista`, `aviador`, `astronauta`, `soldado_romano`, `detetive`). Em cenas específicas (ex.: abertura, virada "Camada Extra" ou encerramento), pode sobrescrever `character.hostVariant: "padrao"`.
+- Defina `movements: [{atMs, movement}]` (`parado`, `andando`, `correndo`, `pulando`, `apontando`, `segurando`, `em_panico`, `caindo`) e `expressions: [{atMs, expression}]` (`neutro`, `curioso`, `chocado`, `furioso`, `desconfiado`, `suando_frio`) sincronizados às palavras de `captions.json`. Para closes de reação, use `closeUpExpression: true`.
+- **Figurantes/NPCs:** continuam usando `species: "stickbean"` **sem** boné/colete do explicador, para nunca confundir o público.
+- **Marca oficial:** use `brandWatermark: true` (avatar discreto `assets/brand/avatar-perfil-1x1.jpg` na safe zone) e/ou `brandOutro: { durationMs: 1100, tagline: "@camadaextratv" }` (`assets/brand/logo-principal.jpg`) quando fizer sentido no fechamento.
+- `props[]`: `sign` (`text`, `backText` + `flipAtMs`, `popInAtMs`), `face_prop` (`box`, `barrel`, `balloon`, `airplane`, `rock`, `paper`, `ac_unit`, `pen`, `brain`, `stomach`, `pancreas`), `block`.
+- `particles[]`: `impact`, `smoke`, `dust` ou `sparkle` no instante do impacto (junto com o SFX forte).
 
 ## B-roll (`archival_broll` / `hybrid_pip`)
 
 - 1,5–3,5s por foto; `kenBurns` sempre em movimento (zoom 1.0 → 1.3–1.8 num detalhe).
-- `highlights[]` em coordenadas normalizadas da imagem `[x, y, w, h]`. O `atMs` é a palavra que cita o detalhe. Use `box` (vermelho) para "olha isto", `marker` (âmbar) para texto de documento e `spotlight` para isolar.
+- `highlights[]` em coordenadas normalizadas `[x, y, w, h]`. Styles: `box`, `marker`, `spotlight`, **`lens`** (lupa nítida 1.12× sobre documento desfocado) e **`circle`** (traço circular desenhado à mão).
+- `hostOverlay`: `{ corner: "bottom-left", hostVariant, movement: "apontando", expression: "curioso", display: "sprite" | "expression" }` — preferencial em relação ao `hybrid_pip` legado para manter o explicador oficial comentando os B-rolls históricos.
 - `label`: `[ CIDADE · ANO ]`. `credit`: copie do manifest.
-- `hybrid_pip`: personagem no canto, `point` + `chocado`/`desconfiado`.
 
 ## SFX (`sfx[]`)
 
-Mapa no guia (seção 5). Regras: SFX no **movimento** (whoosh em todo whip/wipe), `pop_in` em placa/rótulo, `camera_click` em foto entrando, impacto com o SFX forte correspondente. Preencha `word` quando o SFX for motivado por uma palavra (o validador confere a sincronia de <250ms). Média de 1 SFX a cada 2–3s; nunca 2 fortes em <0,5s. `volume` 0.5–0.9 (whoosh 0.5–0.6, impactos 0.8–0.9).
+Mapa no guia (seção 5). Regras: SFX no **movimento** (whoosh em todo whip/wipe), `pop_in` em placa/rótulo/gráfico, `camera_click` em foto entrando, impacto com o SFX forte correspondente. Preencha `word` quando o SFX for motivado por uma palavra (o validador confere a sincronia de <250ms). Média de 1 SFX a cada 2–3s; nunca 2 fortes em <0,5s. `volume` 0.5–0.9 (whoosh 0.5–0.6, impactos 0.8–0.9).
 
 ## Legendas e destaques
 
@@ -113,7 +112,8 @@ Mapa no guia (seção 5). Regras: SFX no **movimento** (whoosh em todo whip/wipe
 ## Antes de entregar
 
 - [ ] `validate_storyboard.ts` sem erros e sem aviso de "estrutura parecida demais"
+- [ ] `hostVariant` coerente com o tema + explicador presente em 3D e/ou `hostOverlay` nos B-rolls
 - [ ] Mediana entre composições ≤ 2,5s e nenhum trecho parado > 4s
 - [ ] 30–40% B-roll (exceto piloto) com créditos completos
 - [ ] Cada troca de cena tem SFX; cada impacto tem partícula + SFX forte
-- [ ] Folha de contato revisada (personagem no chão com sombra, placa legível, nada importante fora da safe zone)
+- [ ] Folha de contato revisada (personagem no chão com sombra, recortes limpos, gráficos legíveis nos 3 estados, nada fora da safe zone)

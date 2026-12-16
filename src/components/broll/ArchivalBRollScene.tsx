@@ -5,6 +5,7 @@ import { colors, fonts } from "../../theme/tokens";
 import { getSafeZone } from "../../theme/safeZones";
 import { clamp01, easings, framesToMs, lerp } from "../../lib/time";
 import { activeAt } from "../characters/stickBeanDraw";
+import { HostOverlay2D } from "../characters/HostSprite";
 import { StickBean2D } from "../characters/StickBean2D";
 import { resolveColor } from "../../lib/color";
 
@@ -42,8 +43,8 @@ const Grain: React.FC<{ amount: number; frame: number }> = ({ amount, frame }) =
 /**
  * B-roll histórico real com tratamento unificado do canal:
  * foto como "cópia de arquivo" com Ken Burns, fundo desfocado, vinheta, grão,
- * destaque animado (#EF4444/#F59E0B) sincronizado, rótulo técnico e crédito,
- * e (hybrid_pip) o Stick-Bean comentando no canto.
+ * destaque animado (#EF4444/#F59E0B) sincronizado (box, marker, spotlight, lens, circle),
+ * rótulo técnico e crédito, e explicador oficial no canto (`hostOverlay` ou `hybrid_pip`).
  */
 export const ArchivalBRollScene: React.FC<{ scene: ArchivalSceneSpec }> = ({ scene }) => {
   const frame = useCurrentFrame();
@@ -72,6 +73,7 @@ export const ArchivalBRollScene: React.FC<{ scene: ArchivalSceneSpec }> = ({ sce
 
   // Entrada: "flash" de câmera nos 4 primeiros frames
   const flash = 1 - clamp01(frame / 4);
+  const hasActiveLens = scene.highlights.some((h) => h.style === "lens" && ms >= h.atMs);
 
   return (
     <AbsoluteFill style={{ backgroundColor: colors.background, overflow: "hidden" }}>
@@ -97,12 +99,26 @@ export const ArchivalBRollScene: React.FC<{ scene: ArchivalSceneSpec }> = ({ sce
             muted
             trimBefore={Math.round(scene.video.fromSec * fps)}
             playbackRate={scene.video.playbackRate}
-            style={{ position: "absolute", inset: 0, width: cardW, height: cardH, objectFit: "cover", filter: "sepia(0.18) contrast(1.06)" }}
+            style={{
+              position: "absolute",
+              inset: 0,
+              width: cardW,
+              height: cardH,
+              objectFit: "cover",
+              filter: hasActiveLens ? "sepia(0.18) contrast(1.04) blur(3.5px) brightness(0.75)" : "sepia(0.18) contrast(1.06)",
+            }}
           />
         ) : (
           <Img
             src={src}
-            style={{ position: "absolute", inset: 0, width: cardW, height: cardH, objectFit: "cover", filter: "sepia(0.18) contrast(1.06)" }}
+            style={{
+              position: "absolute",
+              inset: 0,
+              width: cardW,
+              height: cardH,
+              objectFit: "cover",
+              filter: hasActiveLens ? "sepia(0.18) contrast(1.04) blur(3.5px) brightness(0.75)" : "sepia(0.18) contrast(1.06)",
+            }}
           />
         )}
         {scene.highlights.map((h, i) => {
@@ -133,6 +149,51 @@ export const ArchivalBRollScene: React.FC<{ scene: ArchivalSceneSpec }> = ({ sce
                     strokeDashoffset={1 - e}
                   />
                 </svg>
+              )}
+              {h.style === "circle" && (
+                <svg style={{ ...common, width: w * cardW, overflow: "visible" }}>
+                  <ellipse
+                    cx={(w * cardW) / 2}
+                    cy={(hh * cardH) / 2}
+                    rx={(w * cardW) / 2}
+                    ry={(hh * cardH) / 2}
+                    fill="none"
+                    stroke={c}
+                    strokeWidth={11 / kb.s}
+                    strokeLinecap="round"
+                    pathLength={1}
+                    strokeDasharray={1}
+                    strokeDashoffset={1 - e}
+                  />
+                </svg>
+              )}
+              {h.style === "lens" && (
+                <div
+                  style={{
+                    ...common,
+                    width: w * cardW,
+                    overflow: "hidden",
+                    borderRadius: 12 / kb.s,
+                    transform: `scale(${1 + 0.12 * e})`,
+                    transformOrigin: "50% 50%",
+                    border: `${6 / kb.s}px solid ${c}`,
+                    boxShadow: `0 0 0 ${3 / kb.s}px ${colors.ink}, 0 ${14 / kb.s}px ${32 / kb.s}px rgba(0,0,0,0.65), inset 0 ${3 / kb.s}px 0 rgba(255,255,255,0.45)`,
+                    opacity: e,
+                  }}
+                >
+                  <Img
+                    src={src}
+                    style={{
+                      position: "absolute",
+                      left: -x * cardW,
+                      top: -y * cardH,
+                      width: cardW,
+                      height: cardH,
+                      objectFit: "cover",
+                      filter: "sepia(0.12) contrast(1.12)",
+                    }}
+                  />
+                </div>
               )}
               {h.style === "spotlight" && (
                 <div
@@ -207,8 +268,10 @@ export const ArchivalBRollScene: React.FC<{ scene: ArchivalSceneSpec }> = ({ sce
         </div>
       </div>
 
-      {scene.sceneType === "hybrid_pip" && (
-        <PipCharacter scene={scene} ms={ms} safeLeft={safe.left} height={height} />
+      {scene.hostOverlay ? (
+        <HostOverlay2D spec={scene.hostOverlay} sceneStartMs={scene.startMs} ms={ms} safeLeft={safe.left} height={height} />
+      ) : (
+        scene.sceneType === "hybrid_pip" && <PipCharacter scene={scene} ms={ms} safeLeft={safe.left} height={height} />
       )}
 
       {flash > 0 && <AbsoluteFill style={{ background: "#FFFFFF", opacity: flash * 0.7 }} />}

@@ -36,6 +36,7 @@ export interface FaceSpec {
 
 export const FACES: Record<Expression, FaceSpec> = {
   neutro: { eyes: "dot", brow: 0, browLift: 0, mouth: "line" },
+  curioso: { eyes: "dot", brow: -0.2, browLift: 0.08, mouth: "smile" },
   desconfiado: { eyes: "half", brow: 0.25, browLift: -0.02, mouth: "smirk" },
   furioso: { eyes: "angry", brow: 0.55, browLift: -0.05, mouth: "grit", redEyes: true },
   chocado: { eyes: "wide", brow: -0.35, browLift: 0.12, mouth: "o" },

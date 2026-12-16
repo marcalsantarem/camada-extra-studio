@@ -29,6 +29,8 @@ Se `watch` não tiver transcrição disponível, compare as legendas renderizada
 ```bash
 ffmpeg -i out/<slug>.mp4 -af ebur128 -f null - 2>&1 | grep "I:"          # alvo: -14 LUFS (±1)
 ffmpeg -i out/<slug>.mp4 -af silencedetect=n=-40dB:d=0.6 -f null - 2>&1 | grep silence_   # buracos de áudio
+ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,pix_fmt,color_range,color_space -of compact out/<slug>.mp4
+# alvo de exportação (reel-export): h264, 1080x1920, yuv420p, bt709/tv + stream aac
 ```
 
 ## 2. Auditoria (cheque tudo)
@@ -36,11 +38,13 @@ ffmpeg -i out/<slug>.mp4 -af silencedetect=n=-40dB:d=0.6 -f null - 2>&1 | grep s
 | Área | O que procurar | Ajuste típico |
 |---|---|---|
 | **Clipping 3D** | câmera atravessando chão/objeto, personagem cortado pela borda, placa saindo do quadro | mover `camera[].position` para trás/cima, mudar `lookAt`, `fov` +5–10 |
-| **Personagem 2D** | pés flutuando ou afundando, sem sombra, gigante/minúsculo no quadro, virado para o lado errado, expressão trocando fora da palavra | `position[1]=0`, ajustar `scale`, `facing`, mover `expressions[].atMs` para o `startMs` da palavra |
+| **Explicador (Host)** | figurino (`hostVariant`) incoerente com o tema, halo escuro ou linha de grade no recorte do sprite, contorno preto cortado, pés flutuando/afundando, `hostOverlay` cobrindo legenda ou detalhe do B-roll | ajustar `hostVariant`/`movement`/`expression`, rodar `scripts/slice_character_sheets.py` se houver artefato, ajustar `scale`/`corner` |
+| **Personagem 2D (NPC)** | pés flutuando ou afundando, sem sombra, confundível com o explicador (usando boné/colete do host) | `position[1]=0`, ajustar `scale`, remover acessórios do explicador dos figurantes |
+| **Motion Graphics** | testar 3 momentos (`startMs+120`, meio do movimento e *hold*): animação parada, texto vazando da caixa, colisão com legenda/selo, número divergente de `## Fatos` | ajustar `y`, `startMs`/`endMs`, texto curto ou corrigir valor/componente em `MotionGraphics.tsx` |
 | **Gags** | placa ilegível (pequena/de lado), virada da placa rápida demais para ler | câmera mais perto ou `rotationY` virada para a câmera; segurar ≥1,2s após o `flipAtMs` |
-| **B-roll** | foto pixelada no zoom (largura < 1200px com `scale` > 1.6), destaque fora do detalhe citado, crédito ausente/ilegível, foto parada | reduzir `kenBurns.to.scale`, corrigir `highlights[].rect`, completar `credit` |
+| **B-roll** | foto pixelada no zoom (largura < 1200px com `scale` > 1.6), destaque (`box`/`lens`/`circle`) fora do detalhe citado, crédito ausente/ilegível, foto parada | reduzir `kenBurns.to.scale`, corrigir `highlights[].rect`, completar `credit` |
 | **Legendas** | texto dentro das faixas vermelhas da folha `--safe`, contraste ruim sobre fundo claro, bloco com 3+ palavras, atraso em relação à fala | (componente) ou trocar palavra de `emphasis`; se dessincronizado, regenerar narração |
-| **Áudio** | LUFS fora de -14±1, SFX antes da imagem, SFX mascarando palavra, trilha alta sob a voz, silêncio > 0,6s | mover `sfx[].atMs`, reduzir `volume`, `audio.bgm.volume` 0.15–0.3 |
+| **Áudio & Export** | LUFS fora de -14±1, SFX antes da imagem, SFX mascarando palavra, trilha alta sob a voz, silêncio > 0,6s, codec/cor fora de `h264`/`yuv420p` | mover `sfx[].atMs`, reduzir `volume`, `audio.bgm.volume` 0.15–0.3 |
 | **Ritmo** | composição parada > 4s, mediana > 2,5s, troca sem SFX | adicionar keyframe `whip` + `whoosh_fast`, dividir cena |
 | **Narrativa** | gancho sem imagem literal nos 2 primeiros segundos, virada sem mudança visual, punchline sem loop | reordenar cenas / trocar visual |
 | **Variedade** | montagem igual à de um episódio recente (mesma sequência de cenas, mesma abertura, mesmo final, mesma gag principal); aviso "estrutura parecida demais" do validador | trocar a `estrutura` (ver `camada-extra-roteiro`), mudar onde entra a foto real, o tipo de final, o céu e o cenário |

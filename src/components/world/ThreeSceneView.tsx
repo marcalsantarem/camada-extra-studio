@@ -1,9 +1,10 @@
 import { ThreeCanvas } from "@remotion/three";
 import { useCurrentFrame, useVideoConfig } from "remotion";
 import { NoToneMapping, PCFShadowMap } from "three";
-import type { SfxCue, ThreeSceneSpec } from "../../schema/storyboard.types";
+import type { HostVariant, SfxCue, ThreeSceneSpec } from "../../schema/storyboard.types";
 import { framesToMs } from "../../lib/time";
 import { resolveColor } from "../../lib/color";
+import { HostCharacter3D } from "../characters/HostSprite";
 import { StickBeanCharacter } from "../characters/StickBeanCharacter";
 import { PropWithFace } from "../characters/PropWithFace";
 import { CameraRig, cameraAt, shakeAt } from "./CameraRig";
@@ -23,7 +24,11 @@ const IMPACT_SFX = new Set(["crash_car", "wood_splinter", "cannon_boom", "metal_
  * Cena 3D completa (sceneType "three_3d"). Deve ficar dentro de uma <Sequence from={startFrame}>.
  * Todos os keyframes do spec usam ms ABSOLUTOS do vídeo.
  */
-export const ThreeSceneView: React.FC<{ scene: ThreeSceneSpec; sfx: SfxCue[] }> = ({ scene, sfx }) => {
+export const ThreeSceneView: React.FC<{ scene: ThreeSceneSpec; sfx: SfxCue[]; defaultHostVariant?: HostVariant }> = ({
+  scene,
+  sfx,
+  defaultHostVariant = "padrao",
+}) => {
   const frame = useCurrentFrame();
   const { width, height, fps } = useVideoConfig();
   const ms = scene.startMs + framesToMs(frame, fps);
@@ -63,9 +68,21 @@ export const ThreeSceneView: React.FC<{ scene: ThreeSceneSpec; sfx: SfxCue[] }> 
           </mesh>
         );
       })}
-      {scene.characters.map((c) => (
-        <StickBeanCharacter key={c.id} spec={c} ms={ms} sceneStartMs={scene.startMs} sceneEndMs={scene.endMs} cameraPosition={cam.position} />
-      ))}
+      {scene.characters.map((c) =>
+        c.species === "host" || c.hostVariant !== undefined ? (
+          <HostCharacter3D
+            key={c.id}
+            spec={c}
+            defaultVariant={defaultHostVariant}
+            ms={ms}
+            sceneStartMs={scene.startMs}
+            sceneEndMs={scene.endMs}
+            cameraPosition={cam.position}
+          />
+        ) : (
+          <StickBeanCharacter key={c.id} spec={c} ms={ms} sceneStartMs={scene.startMs} sceneEndMs={scene.endMs} cameraPosition={cam.position} />
+        ),
+      )}
       {scene.particles.map((p, i) => (
         <ParticleBurst key={i} kind={p.kind} atMs={p.atMs} ms={ms} position={p.position} count={p.count} scale={p.scale} seed={`${scene.id}-${i}`} />
       ))}

@@ -56,27 +56,36 @@ Varie também, de um episódio para o outro:
 
 O validador compara com os episódios recentes e avisa quando a montagem fica parecida demais.
 
-## Divisão visual: 60–70% cena 3D/2D, 30–40% B-roll
+## Explicador Oficial (Host Recorrente) — Diretriz Obrigatória
 
-- **3D/2D** (`three_3d`): ação, humor, dramatização, física. Personagens Stick-Bean com expressão (neutro, desconfiado, furioso, chocado, sorrindo, suando_frio, olhar_fixo, triste, pensativo, gritando) e ação (idle, walk, run, point, hold, panic, fall, wave, cheer).
-- **B-roll** (`archival_broll`): prova real. Use no CONTEXTO (data e lugar) e na VIRADA (documento, foto do objeto real). 1,5–3,5s por foto, no máximo 2 seguidas.
-- **Picture-in-Scene** (`hybrid_pip`): foto real + personagem no canto reagindo/apontando. Bom para o gancho e para a revelação.
+- O personagem oficial em `assets/characters/` é o **apresentador/explicador** do Camada Extra: sempre a mesma pessoa, conduzindo a narrativa em 3D e comentando/apontando no canto dos B-rolls (`hostOverlay`).
+- **Escolha o `hostVariant` do episódio** (declare no cabeçalho do `roteiro.md`):
+  - `padrao` (boné e colete `#EF4444`): **default obrigatório** quando o tema não se encaixa em figurino específico, além de aberturas, ganchos gerais, viradas "Camada Extra" e encerramentos.
+  - Temáticos: `explorador` (história/geografia/arqueologia), `cientista` (ciência/física/química/biologia), `pirata` (marítima/navegação), `jornalista` (história contemporânea/investigação/Brasil), `aviador` (aviação/invenções/Santos-Dumont), `astronauta` (espaço/astronomia/sci-fi), `soldado_romano` (história antiga/guerras), `detetive` (mistérios/casos não resolvidos).
+- **Figurantes/NPCs** usam o rig genérico `stickbean` **sem** boné/colete do explicador, para o público sempre reconhecer quem é o host do canal.
+- Em cada batida do roteiro onde o explicador aparece, marque explicitamente `hostVariant`, `expression` (`neutro`, `curioso`, `chocado`, `furioso`, `desconfiado`, `suando_frio`) e `movement` (`parado`, `andando`, `correndo`, `pulando`, `apontando`, `segurando`, `em_panico`, `caindo`).
+
+## Divisão visual: 60–70% cena 3D/2D, 30–40% B-roll + Motion Graphics
+
+- **3D/2D** (`three_3d`): ação, humor, dramatização, física. Explicador oficial (`species: "host"`) + figurantes (`stickbean`) ou animais (`emu`, `pigeon`, `gila`).
+- **B-roll** (`archival_broll`): prova real com `highlights` (`box`, `marker`, `spotlight`, `lens`, `circle`) e `hostOverlay` opcional (explicador `apontando` ou `curioso` no canto seguro reagindo à foto histórica). 1,5–3,5s por foto, no máximo 2 seguidas.
+- **Motion Graphics (`camada-extra-motion`)**: indique na coluna `Visual` quando um dado, processo ou contraste pedir `flow_nodes`, `before_after`, `chart_morph`, `pattern_grid`, `layer_stack`, `volume`, `mix_bar` ou `stat`. **Regra Facts First:** todo número, data ou percentual em tela precisa estar listado na seção `## Fatos` com fonte verificável (nada inventado ou arredondado).
 
 ## Formato do `roteiro.md`
 
 ```markdown
 # <Título> — [ + HISTÓRIA ]
-slug: <slug> · duração alvo: 70s · palavras: 178
+slug: <slug> · hostVariant: aviador · estrutura: classica · duração alvo: 70s · palavras: 178
 
-| # | Bloco | Texto falado | Tipo | Visual | SFX | B-roll (query) |
+| # | Bloco | Texto falado | Tipo | Visual (hostVariant / expression / movement + motion) | SFX | B-roll (query) |
 |---|---|---|---|---|---|---|
-| 1 | GANCHO | Em 1906, um brasileiro voou em Paris… e os franceses não acreditaram. | PIP | Foto do 14-bis + Zé chocado apontando | camera_click, record_scratch | `Santos-Dumont 14-bis Bagatelle 1906` |
-| 2 | HISTÓRIA | Acontece que… | 3D | Campo de Bagatelle, multidão, câmera baixa no avião | whoosh_fast, crowd_gasp | — |
+| 1 | GANCHO | Em 1906, um brasileiro voou em Paris… e os franceses não acreditaram. | BROLL+HOST | Foto do 14-bis (destaque `circle`) + host `padrao` (`chocado`, `apontando`) no canto | camera_click, record_scratch | `Santos-Dumont 14-bis Bagatelle 1906` |
+| 2 | HISTÓRIA | Acontece que… | 3D | Campo de Bagatelle, host `aviador` (`curioso`, `andando`) + `layer_stack` | whoosh_fast, crowd_gasp | — |
 ```
 
-- **Tipo**: `3D`, `BROLL` ou `PIP`.
-- **Visual**: o que a câmera mostra (plano + personagem + expressão + gag). Pense no `shot-director`: tamanho de plano, movimento, ponto de vista.
-- **SFX**: apenas IDs de `assets/sfx/manifest.json`: `whoosh_fast`, `whoosh_heavy`, `pop_in`, `pop_out`, `slide_whistle_up`, `boing`, `ding_idea`, `record_scratch`, `vine_boom_soft`, `sweat_drop`, `crowd_gasp`, `cash_register`, `crash_car`, `wood_splinter`, `cannon_boom`, `fire_ignite`, `metal_clang`, `camera_click`, `sub_bass_drop`, `tension_riser`. Trilha: `bgm_quirky` (humor/escalada) ou `bgm_mystery` (suspense).
+- **Tipo**: `3D`, `BROLL`, `BROLL+HOST` (com `hostOverlay`) ou `PIP`.
+- **Visual**: o que a câmera mostra (plano + `hostVariant` + `expression` + `movement` + gag + gráfico de `camada-extra-motion`). Pense no `shot-director`: tamanho de plano, movimento, ponto de vista.
+- **SFX**: apenas IDs de `assets/sfx/manifest.json`: `whoosh_fast`, `whoosh_heavy`, `pop_in`, `pop_out`, `slide_whistle_up`, `boing`, `ding_idea`, `record_scratch`, `vine_boom_soft`, `sweat_drop`, `crowd_gasp`, `cash_register`, `crash_car`, `wood_splinter`, `cannon_boom`, `fire_ignite`, `metal_clang`, `camera_click`, `sub_bass_drop`, `tension_riser`, `stamp_hit`, `tape_rewind`, `fuel_pour`, `cash_tick`. Trilha: `bgm_quirky` (humor/escalada) ou `bgm_mystery` (suspense).
 - **B-roll (query)**: termos em inglês/francês/português que funcionem no Wikimedia Commons / Internet Archive (nome + lugar + ano; nome do fotógrafo ajuda).
 
 ## `broll_queries.json`
@@ -88,10 +97,12 @@ slug: <slug> · duração alvo: 70s · palavras: 178
 ## Checklist antes de entregar
 
 - [ ] 165–190 palavras na `narration.txt` (conte!) e duração estimada de 65–75s
+- [ ] `hostVariant` definido (`padrao` se não combinar com figurino temático) + `expression` e `movement` explícitos em cada cena do explicador
 - [ ] `estrutura` escolhida e diferente dos 3 episódios mais recentes
 - [ ] Gancho em 1 frase, com imagem literal
-- [ ] 2–3 gags visuais com texto em prop
+- [ ] 2–3 gags visuais com texto em prop ou motion graphic expressivo (`camada-extra-motion`)
+- [ ] Seção `## Fatos` com fonte verificável para todos os nomes, datas e números
 - [ ] Pergunta de virada + nome do fenômeno + explicação com fato verificável
-- [ ] 30–40% do tempo em BROLL/PIP, cada foto com query
+- [ ] 30–40% do tempo em BROLL / BROLL+HOST, cada foto com query
 - [ ] Punchline que fecha o loop com o gancho
 - [ ] SFX só com IDs válidos

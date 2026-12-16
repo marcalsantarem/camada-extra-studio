@@ -6,8 +6,47 @@ import { z } from "zod";
  * O JSON Schema equivalente fica em src/schema/storyboard.schema.json (npm run schema).
  */
 
+export const HOST_VARIANTS = [
+  "padrao",
+  "explorador",
+  "cientista",
+  "pirata",
+  "jornalista",
+  "aviador",
+  "astronauta",
+  "soldado_romano",
+  "detetive",
+] as const;
+export const HostVariant = z.enum(HOST_VARIANTS);
+export type HostVariant = z.infer<typeof HostVariant>;
+
+export const HOST_EXPRESSIONS = [
+  "neutro",
+  "curioso",
+  "chocado",
+  "furioso",
+  "desconfiado",
+  "suando_frio",
+] as const;
+export const HostExpression = z.enum(HOST_EXPRESSIONS);
+export type HostExpression = z.infer<typeof HostExpression>;
+
+export const HOST_MOVEMENTS = [
+  "parado",
+  "andando",
+  "correndo",
+  "pulando",
+  "apontando",
+  "segurando",
+  "em_panico",
+  "caindo",
+] as const;
+export const HostMovement = z.enum(HOST_MOVEMENTS);
+export type HostMovement = z.infer<typeof HostMovement>;
+
 export const EXPRESSIONS = [
   "neutro",
+  "curioso",
   "desconfiado",
   "furioso",
   "chocado",
@@ -38,8 +77,14 @@ export const Keyframe = <T extends z.ZodTypeAny>(value: T) => z.object({ atMs: M
 export const Character = z.object({
   id: z.string(),
   name: z.string().optional(),
-  /** Arte do personagem: Stick-Bean (padrão) ou emu (mesmas expressões/ações; acessórios ignorados). */
-  species: z.enum(["stickbean", "emu", "pigeon", "gila"]).default("stickbean"),
+  /** Arte do personagem: "host" = explicador oficial do canal (sprites PNG); "stickbean" = figurante/NPC genérico; ou animais. */
+  species: z.enum(["stickbean", "host", "emu", "pigeon", "gila"]).default("stickbean"),
+  /** Figurino do explicador oficial (quando definido, renderiza os sprites oficiais do canal). */
+  hostVariant: HostVariant.optional(),
+  /** Poses/movimentos oficiais do explicador (parado, andando, correndo, pulando, apontando, segurando, em_panico, caindo). */
+  movements: z.array(z.object({ atMs: Ms, movement: HostMovement })).optional(),
+  /** Quando true em species="host", mostra o close da cabeça de expressão (expr_<expression>.png). */
+  closeUpExpression: z.boolean().default(false),
   position: Vec3.describe("posição no chão (y=0)"),
   /** Para onde o personagem anda ao longo da cena (opcional). */
   moveTo: Vec3.optional(),
@@ -201,9 +246,24 @@ export const Highlight = z.object({
   /** Retângulo normalizado na imagem original: [x, y, w, h] em 0–1. */
   rect: z.tuple([z.number(), z.number(), z.number(), z.number()]),
   color: z.enum(["primary", "accent"]).default("primary"),
-  style: z.enum(["marker", "box", "spotlight"]).default("box"),
+  style: z.enum(["marker", "box", "spotlight", "lens", "circle"]).default("box"),
   label: z.string().optional(),
 });
+
+export const HostOverlay = z.object({
+  corner: z.enum(["bottom-left", "top-left"]).default("bottom-left"),
+  hostVariant: HostVariant.default("padrao"),
+  expression: HostExpression.optional(),
+  movement: HostMovement.default("apontando"),
+  /** Keyframes opcionais de expressão durante o B-roll. */
+  expressions: z.array(z.object({ atMs: Ms, expression: HostExpression })).optional(),
+  /** Keyframes opcionais de movimento durante o B-roll. */
+  movements: z.array(z.object({ atMs: Ms, movement: HostMovement })).optional(),
+  /** "sprite" = corpo inteiro no movimento escolhido; "expression" = close da cabeça de expressão. */
+  display: z.enum(["sprite", "expression"]).default("sprite"),
+  scale: z.number().min(0.5).max(1.8).default(1),
+});
+export type HostOverlaySpec = z.infer<typeof HostOverlay>;
 
 export const ArchivalScene = SceneBase.extend({
   sceneType: z.literal("archival_broll"),
@@ -221,6 +281,8 @@ export const ArchivalScene = SceneBase.extend({
   kenBurns: KenBurns,
   highlights: z.array(Highlight).default([]),
   grain: z.number().min(0).max(1).default(0.35),
+  /** Explicador oficial do canal comentando/apontando no canto seguro do B-roll. */
+  hostOverlay: HostOverlay.optional(),
 });
 
 export const PipCharacter = z.object({
@@ -353,6 +415,61 @@ export const Graphic = z.discriminatedUnion("kind", [
     targetY: z.number().min(0).max(1),
     side: z.enum(["left", "right"]).default("right"),
   }),
+  GraphicBase.extend({
+    /** diagrama de causa e efeito (Flowing paths): pulsos percorrem as conexões e acendem cada nó */
+    kind: z.literal("flow_nodes"),
+    title: z.string().optional(),
+    nodes: z
+      .array(
+        z.object({
+          label: z.string(),
+          color: z.string().optional(),
+          atMs: Ms.optional(),
+        }),
+      )
+      .min(2)
+      .max(4),
+    accentColor: GColor.default("secondary"),
+  }),
+  GraphicBase.extend({
+    /** comparativo Antes × Depois (Vox Before/After) com virada animada de chip */
+    kind: z.literal("before_after"),
+    title: z.string().optional(),
+    before: z.object({ label: z.string(), value: z.string(), color: z.string().default("#06B6D4") }),
+    after: z.object({ label: z.string(), value: z.string(), color: z.string().default("#EF4444") }),
+    switchAtMs: Ms.optional(),
+  }),
+  GraphicBase.extend({
+    /** barras verticais que se afinam e se transformam em linha contínua pelos mesmos valores (Chart morph) */
+    kind: z.literal("chart_morph"),
+    title: z.string().optional(),
+    items: z
+      .array(z.object({ label: z.string(), value: z.number().min(0) }))
+      .min(3)
+      .max(7),
+    suffix: z.string().default(""),
+    morphAtMs: Ms.optional(),
+    accentColor: GColor.default("primary"),
+  }),
+  GraphicBase.extend({
+    /** grade simétrica onde todos os itens são iguais exceto a exceção destacada (Vox Grid) */
+    kind: z.literal("pattern_grid"),
+    title: z.string().optional(),
+    total: z.number().int().min(4).max(25),
+    highlightCount: z.number().int().min(1).max(10),
+    highlightLabel: z.string().optional(),
+    highlightColor: GColor.default("primary"),
+  }),
+  GraphicBase.extend({
+    /** camadas planas que se separam em perspectiva revelando a "Camada Extra" (Perspective shift) */
+    kind: z.literal("layer_stack"),
+    title: z.string().optional(),
+    layers: z
+      .array(z.object({ label: z.string(), detail: z.string().optional(), color: z.string().optional() }))
+      .min(2)
+      .max(3),
+    spreadAtMs: Ms.optional(),
+  }),
 ]);
 export type GraphicSpec = z.infer<typeof Graphic>;
 
@@ -363,6 +480,16 @@ export const Storyboard = z
     format: z.enum(["vertical", "horizontal"]).default("vertical"),
     fps: z.literal(30).default(30),
     badge: z.enum(["HISTORIA", "CIENCIA", "MISTERIOS"]),
+    /** Figurino principal do explicador oficial do canal neste episódio (default: "padrao"). */
+    hostVariant: HostVariant.default("padrao"),
+    /** Assinatura discreta de avatar no canto superior e/ou card rápido de encerramento com logo oficial. */
+    brandWatermark: z.boolean().default(false),
+    brandOutro: z
+      .object({
+        durationMs: Ms.default(1200),
+        tagline: z.string().optional(),
+      })
+      .optional(),
     estrutura: z.enum(ESTRUTURAS).optional().describe("estrutura do episódio; o validador avisa se repetir os últimos episódios"),
     scoreboard: Scoreboard.optional(),
     stamps: z.array(Stamp).default([]),

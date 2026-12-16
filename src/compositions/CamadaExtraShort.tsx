@@ -13,6 +13,7 @@ import { FlashTransition, RewindTransition, SceneEdge, ZoomTransition, transitio
 import { MotionGraphics } from "../components/overlay/MotionGraphics";
 import { DynamicCaptions, useCaptions } from "../components/overlay/DynamicCaptions";
 import { EditorialBadge } from "../components/overlay/EditorialBadge";
+import { BrandOutroCard, BrandWatermark } from "../components/overlay/BrandSignature";
 import { ScoreboardHUD } from "../components/overlay/ScoreboardHUD";
 import { StampOverlay } from "../components/overlay/StampOverlay";
 import { SafeZoneDebugOverlay } from "../components/overlay/SafeZoneDebugOverlay";
@@ -94,7 +95,11 @@ export const CamadaExtraShort: React.FC<CamadaExtraShortProps> = ({ storyboard }
         return (
           <Sequence key={scene.id} from={from} durationInFrames={dur} name={`${scene.sceneType}:${scene.id}`}>
             <SceneEdge inKind={i > 0 ? scene.transitionIn : undefined} outKind={next?.transitionIn} durationInFrames={dur}>
-              {scene.sceneType === "three_3d" ? <ThreeSceneView scene={scene} sfx={sb.sfx} /> : <ArchivalBRollScene scene={scene} />}
+              {scene.sceneType === "three_3d" ? (
+                <ThreeSceneView scene={scene} sfx={sb.sfx} defaultHostVariant={sb.hostVariant} />
+              ) : (
+                <ArchivalBRollScene scene={scene} />
+              )}
             </SceneEdge>
           </Sequence>
         );
@@ -124,10 +129,14 @@ export const CamadaExtraShort: React.FC<CamadaExtraShortProps> = ({ storyboard }
       })}
 
       <EditorialBadge badge={sb.badge} />
+      {sb.brandWatermark && <BrandWatermark />}
       {sb.stamps.length > 0 && <StampOverlay stamps={sb.stamps} sceneEnds={sb.scenes.map((s) => s.endMs)} />}
       {sb.scoreboard && <ScoreboardHUD spec={sb.scoreboard} />}
       {sb.graphics.length > 0 && <MotionGraphics graphics={sb.graphics} />}
       {captions && <DynamicCaptions captions={captions} emphasis={sb.emphasis} />}
+      {sb.brandOutro && (
+        <BrandOutroCard totalDurationMs={sb.durationMs} durationMs={sb.brandOutro.durationMs} tagline={sb.brandOutro.tagline} />
+      )}
       {sb.debugSafeZones && <SafeZoneDebugOverlay />}
 
       {/* áudio */}

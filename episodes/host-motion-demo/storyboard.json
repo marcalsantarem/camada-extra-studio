@@ -1,0 +1,261 @@
+{
+  "slug": "host-motion-demo",
+  "title": "Demo Visual: Explicador Oficial + Novos Motion Graphics",
+  "format": "vertical",
+  "fps": 30,
+  "badge": "HISTORIA",
+  "hostVariant": "aviador",
+  "brandWatermark": true,
+  "brandOutro": {
+    "durationMs": 1200,
+    "tagline": "@camadaextratv"
+  },
+  "estrutura": "antes_depois",
+  "durationMs": 19600,
+  "audio": {
+    "narration": "episodes/host-motion-demo/audio/narration.mp3",
+    "captions": "episodes/host-motion-demo/audio/captions.json",
+    "bgm": {
+      "id": "bgm_quirky",
+      "volume": 0.22
+    }
+  },
+  "emphasis": [
+    { "word": "camada", "color": "primary" },
+    { "word": "extra", "color": "primary" },
+    { "word": "novecentos", "color": "accent" },
+    { "word": "catapulta", "color": "primary" },
+    { "word": "decolagem", "color": "accent" },
+    { "word": "mistério", "color": "primary" }
+  ],
+  "graphics": [
+    {
+      "kind": "layer_stack",
+      "startMs": 2400,
+      "endMs": 4950,
+      "y": 0.27,
+      "title": "AS CAMADAS",
+      "spreadAtMs": 2650,
+      "layers": [
+        { "label": "VERSÃO CURTA", "detail": "O BÁSICO", "color": "surface" },
+        { "label": "PROVA REAL", "detail": "ARQUIVO", "color": "secondary" },
+        { "label": "CAMADA EXTRA", "detail": "O DETALHE", "color": "primary" }
+      ]
+    },
+    {
+      "kind": "before_after",
+      "startMs": 5150,
+      "endMs": 7300,
+      "y": 0.23,
+      "title": "SEM CATAPULTA",
+      "switchAtMs": 6011,
+      "before": { "label": "1903", "value": "TRILHO + PESO", "color": "#06B6D4" },
+      "after": { "label": "1906", "value": "RODAS PRÓPRIAS", "color": "#EF4444" }
+    },
+    {
+      "kind": "chart_morph",
+      "startMs": 7400,
+      "endMs": 10100,
+      "y": 0.24,
+      "title": "DISTÂNCIA (M)",
+      "morphAtMs": 8250,
+      "suffix": "m",
+      "accentColor": "primary",
+      "items": [
+        { "label": "SET", "value": 7 },
+        { "label": "OUT", "value": 60 },
+        { "label": "NOV", "value": 220 }
+      ]
+    },
+    {
+      "kind": "pattern_grid",
+      "startMs": 14800,
+      "endMs": 16250,
+      "y": 0.24,
+      "title": "UM VOO MUDOU TUDO",
+      "total": 12,
+      "highlightCount": 1,
+      "highlightLabel": "1 VOO PÚBLICO",
+      "highlightColor": "primary"
+    },
+    {
+      "kind": "flow_nodes",
+      "startMs": 16350,
+      "endMs": 18350,
+      "y": 0.23,
+      "title": "COMO DECOLOU",
+      "accentColor": "secondary",
+      "nodes": [
+        { "label": "MOTOR", "atMs": 16450 },
+        { "label": "HÉLICE", "atMs": 16850 },
+        { "label": "DECOLAGEM", "atMs": 17250, "color": "primary" }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "abertura_padrao",
+      "sceneType": "three_3d",
+      "startMs": 0,
+      "endMs": 5090,
+      "setting": "stage",
+      "note": "Explicador oficial no figurino padrão + layer_stack",
+      "sky": [{ "atMs": 0, "preset": "day" }],
+      "camera": [
+        { "atMs": 0, "position": [0, 1.9, 6.2], "lookAt": [0, 1.85, 0], "fov": 45, "ease": "inOut" },
+        { "atMs": 2572, "position": [0.4, 1.85, 5.2], "lookAt": [0, 1.8, 0], "fov": 44, "ease": "whip" },
+        { "atMs": 5090, "position": [0.2, 1.85, 4.9], "lookAt": [0, 1.8, 0], "fov": 44, "ease": "linear" }
+      ],
+      "characters": [
+        {
+          "id": "host_abertura",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [0, 0.5, 0],
+          "scale": 1.05,
+          "facing": "camera",
+          "expressions": [
+            { "atMs": 0, "expression": "neutro" },
+            { "atMs": 2572, "expression": "curioso" }
+          ],
+          "movements": [
+            { "atMs": 0, "movement": "parado" },
+            { "atMs": 2572, "movement": "apontando" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bagatelle_aviador",
+      "sceneType": "three_3d",
+      "startMs": 5090,
+      "endMs": 10227,
+      "transitionIn": "whip",
+      "setting": "field",
+      "note": "Explicador veste figurino aviador ao lado de figurante NPC genérico",
+      "sky": [{ "atMs": 5090, "preset": "day" }],
+      "camera": [
+        { "atMs": 5090, "position": [0, 1.55, 6.6], "lookAt": [0, 1.35, 0], "fov": 45, "ease": "inOut" },
+        { "atMs": 7340, "position": [0.6, 1.45, 5.8], "lookAt": [0.3, 1.3, 0], "fov": 44, "ease": "whip" },
+        { "atMs": 10227, "position": [1.0, 1.45, 5.6], "lookAt": [0.7, 1.3, 0], "fov": 44, "ease": "linear" }
+      ],
+      "characters": [
+        {
+          "id": "host_aviador",
+          "species": "host",
+          "hostVariant": "aviador",
+          "position": [-0.9, 0, 0.2],
+          "moveTo": [0.55, 0, 0.2],
+          "scale": 1.0,
+          "facing": "right",
+          "expressions": [
+            { "atMs": 5090, "expression": "curioso" },
+            { "atMs": 7340, "expression": "chocado" }
+          ],
+          "movements": [
+            { "atMs": 5090, "movement": "andando" },
+            { "atMs": 7340, "movement": "correndo" }
+          ]
+        },
+        {
+          "id": "npc_espectador",
+          "species": "stickbean",
+          "position": [1.25, 0, -0.4],
+          "bodyColor": "#3B82F6",
+          "outfit": "colete",
+          "outfitColor": "#1E3A8A",
+          "accessories": ["bigode"],
+          "scale": 0.92,
+          "facing": "left",
+          "expressions": [
+            { "atMs": 5090, "expression": "desconfiado" },
+            { "atMs": 7340, "expression": "chocado" }
+          ],
+          "actions": [
+            { "atMs": 5090, "action": "idle" },
+            { "atMs": 7340, "action": "cheer" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "broll_14bis_host",
+      "sceneType": "archival_broll",
+      "startMs": 10227,
+      "endMs": 14750,
+      "transitionIn": "layer_wipe",
+      "image": "episodes/santos-dumont-14bis/broll/voo14bis_1.jpg",
+      "label": "[ PARIS · 1906 ]",
+      "credit": {
+        "title": "Santos Dumont voa em seu 14-bis - Campo de Bagatelle (cropped)",
+        "author": "José Rosael/Hélio Nobre/Museu Paulista da USP",
+        "source": "Wikimedia Commons",
+        "license": "Domínio público",
+        "url": "https://commons.wikimedia.org/wiki/File:Santos_Dumont_voa_em_seu_14-bis_-_Campo_de_Bagatelle_(cropped).jpg",
+        "year": "1906"
+      },
+      "kenBurns": {
+        "from": { "x": 0.5, "y": 0.48, "scale": 1.05 },
+        "to": { "x": 0.52, "y": 0.44, "scale": 1.28 }
+      },
+      "highlights": [
+        { "atMs": 10522, "rect": [0.22, 0.22, 0.52, 0.38], "color": "primary", "style": "circle", "label": "14-BIS NO AR" },
+        { "atMs": 12200, "rect": [0.35, 0.28, 0.34, 0.24], "color": "accent", "style": "lens" }
+      ],
+      "hostOverlay": {
+        "corner": "bottom-left",
+        "hostVariant": "aviador",
+        "movement": "apontando",
+        "expression": "curioso",
+        "movements": [
+          { "atMs": 10227, "movement": "apontando" },
+          { "atMs": 12534, "movement": "segurando" }
+        ],
+        "display": "sprite",
+        "scale": 0.95
+      }
+    },
+    {
+      "id": "virada_detetive",
+      "sceneType": "three_3d",
+      "startMs": 14750,
+      "endMs": 19600,
+      "transitionIn": "zoom",
+      "setting": "city_street",
+      "note": "Troca para detetive na virada de mistério + encerramento oficial",
+      "sky": [{ "atMs": 14750, "preset": "night" }],
+      "camera": [
+        { "atMs": 14750, "position": [0, 1.5, 6.2], "lookAt": [0, 1.4, 0], "fov": 45, "ease": "inOut" },
+        { "atMs": 16340, "position": [0, 1.5, 4.4], "lookAt": [0, 1.35, 0], "fov": 42, "ease": "whip" },
+        { "atMs": 19600, "position": [0, 1.5, 4.2], "lookAt": [0, 1.35, 0], "fov": 42, "ease": "linear" }
+      ],
+      "characters": [
+        {
+          "id": "host_detetive",
+          "species": "host",
+          "hostVariant": "detetive",
+          "position": [0, 0, 0],
+          "scale": 1.05,
+          "facing": "camera",
+          "expressions": [
+            { "atMs": 14750, "expression": "desconfiado" },
+            { "atMs": 16340, "expression": "chocado" }
+          ],
+          "movements": [
+            { "atMs": 14750, "movement": "segurando" },
+            { "atMs": 16340, "movement": "em_panico" }
+          ]
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    { "id": "pop_in", "atMs": 2400, "volume": 0.65, "word": "camada" },
+    { "id": "whoosh_fast", "atMs": 5090, "volume": 0.6 },
+    { "id": "pop_in", "atMs": 7400, "volume": 0.6 },
+    { "id": "camera_click", "atMs": 10227, "volume": 0.75 },
+    { "id": "ding_idea", "atMs": 12534, "volume": 0.7, "word": "decolagem" },
+    { "id": "whoosh_heavy", "atMs": 14750, "volume": 0.75 },
+    { "id": "vine_boom_soft", "atMs": 16340, "volume": 0.8, "word": "mistério" }
+  ]
+}

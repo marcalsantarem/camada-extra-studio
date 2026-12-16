@@ -31,6 +31,39 @@
         "MISTERIOS"
       ]
     },
+    "hostVariant": {
+      "default": "padrao",
+      "type": "string",
+      "enum": [
+        "padrao",
+        "explorador",
+        "cientista",
+        "pirata",
+        "jornalista",
+        "aviador",
+        "astronauta",
+        "soldado_romano",
+        "detetive"
+      ]
+    },
+    "brandWatermark": {
+      "default": false,
+      "type": "boolean"
+    },
+    "brandOutro": {
+      "type": "object",
+      "properties": {
+        "durationMs": {
+          "default": 1200,
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "tagline": {
+          "type": "string"
+        }
+      }
+    },
     "estrutura": {
       "description": "estrutura do episódio; o validador avisa se repetir os últimos episódios",
       "type": "string",
@@ -661,6 +694,345 @@
               "x",
               "targetY"
             ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "startMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "endMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "y": {
+                "default": 0.3,
+                "type": "number",
+                "minimum": 0.08,
+                "maximum": 0.66
+              },
+              "kind": {
+                "type": "string",
+                "const": "flow_nodes"
+              },
+              "title": {
+                "type": "string"
+              },
+              "nodes": {
+                "minItems": 2,
+                "maxItems": 4,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "label": {
+                      "type": "string"
+                    },
+                    "color": {
+                      "type": "string"
+                    },
+                    "atMs": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 9007199254740991
+                    }
+                  },
+                  "required": [
+                    "label"
+                  ]
+                }
+              },
+              "accentColor": {
+                "default": "secondary",
+                "type": "string",
+                "enum": [
+                  "primary",
+                  "accent",
+                  "secondary",
+                  "surface"
+                ]
+              }
+            },
+            "required": [
+              "startMs",
+              "endMs",
+              "kind",
+              "nodes"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "startMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "endMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "y": {
+                "default": 0.3,
+                "type": "number",
+                "minimum": 0.08,
+                "maximum": 0.66
+              },
+              "kind": {
+                "type": "string",
+                "const": "before_after"
+              },
+              "title": {
+                "type": "string"
+              },
+              "before": {
+                "type": "object",
+                "properties": {
+                  "label": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "type": "string"
+                  },
+                  "color": {
+                    "default": "#06B6D4",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "label",
+                  "value"
+                ]
+              },
+              "after": {
+                "type": "object",
+                "properties": {
+                  "label": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "type": "string"
+                  },
+                  "color": {
+                    "default": "#EF4444",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "label",
+                  "value"
+                ]
+              },
+              "switchAtMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              }
+            },
+            "required": [
+              "startMs",
+              "endMs",
+              "kind",
+              "before",
+              "after"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "startMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "endMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "y": {
+                "default": 0.3,
+                "type": "number",
+                "minimum": 0.08,
+                "maximum": 0.66
+              },
+              "kind": {
+                "type": "string",
+                "const": "chart_morph"
+              },
+              "title": {
+                "type": "string"
+              },
+              "items": {
+                "minItems": 3,
+                "maxItems": 7,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "label": {
+                      "type": "string"
+                    },
+                    "value": {
+                      "type": "number",
+                      "minimum": 0
+                    }
+                  },
+                  "required": [
+                    "label",
+                    "value"
+                  ]
+                }
+              },
+              "suffix": {
+                "default": "",
+                "type": "string"
+              },
+              "morphAtMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "accentColor": {
+                "default": "primary",
+                "type": "string",
+                "enum": [
+                  "primary",
+                  "accent",
+                  "secondary",
+                  "surface"
+                ]
+              }
+            },
+            "required": [
+              "startMs",
+              "endMs",
+              "kind",
+              "items"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "startMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "endMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "y": {
+                "default": 0.3,
+                "type": "number",
+                "minimum": 0.08,
+                "maximum": 0.66
+              },
+              "kind": {
+                "type": "string",
+                "const": "pattern_grid"
+              },
+              "title": {
+                "type": "string"
+              },
+              "total": {
+                "type": "integer",
+                "minimum": 4,
+                "maximum": 25
+              },
+              "highlightCount": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 10
+              },
+              "highlightLabel": {
+                "type": "string"
+              },
+              "highlightColor": {
+                "default": "primary",
+                "type": "string",
+                "enum": [
+                  "primary",
+                  "accent",
+                  "secondary",
+                  "surface"
+                ]
+              }
+            },
+            "required": [
+              "startMs",
+              "endMs",
+              "kind",
+              "total",
+              "highlightCount"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "startMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "endMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "y": {
+                "default": 0.3,
+                "type": "number",
+                "minimum": 0.08,
+                "maximum": 0.66
+              },
+              "kind": {
+                "type": "string",
+                "const": "layer_stack"
+              },
+              "title": {
+                "type": "string"
+              },
+              "layers": {
+                "minItems": 2,
+                "maxItems": 3,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "label": {
+                      "type": "string"
+                    },
+                    "detail": {
+                      "type": "string"
+                    },
+                    "color": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "label"
+                  ]
+                }
+              },
+              "spreadAtMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              }
+            },
+            "required": [
+              "startMs",
+              "endMs",
+              "kind",
+              "layers"
+            ]
           }
         ]
       }
@@ -1101,10 +1473,59 @@
                       "type": "string",
                       "enum": [
                         "stickbean",
+                        "host",
                         "emu",
                         "pigeon",
                         "gila"
                       ]
+                    },
+                    "hostVariant": {
+                      "type": "string",
+                      "enum": [
+                        "padrao",
+                        "explorador",
+                        "cientista",
+                        "pirata",
+                        "jornalista",
+                        "aviador",
+                        "astronauta",
+                        "soldado_romano",
+                        "detetive"
+                      ]
+                    },
+                    "movements": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "atMs": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 9007199254740991
+                          },
+                          "movement": {
+                            "type": "string",
+                            "enum": [
+                              "parado",
+                              "andando",
+                              "correndo",
+                              "pulando",
+                              "apontando",
+                              "segurando",
+                              "em_panico",
+                              "caindo"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "atMs",
+                          "movement"
+                        ]
+                      }
+                    },
+                    "closeUpExpression": {
+                      "default": false,
+                      "type": "boolean"
                     },
                     "position": {
                       "type": "array",
@@ -1224,6 +1645,7 @@
                             "type": "string",
                             "enum": [
                               "neutro",
+                              "curioso",
                               "desconfiado",
                               "furioso",
                               "chocado",
@@ -1458,6 +1880,7 @@
                                 "type": "string",
                                 "enum": [
                                   "neutro",
+                                  "curioso",
                                   "desconfiado",
                                   "furioso",
                                   "chocado",
@@ -1872,7 +2295,9 @@
                       "enum": [
                         "marker",
                         "box",
-                        "spotlight"
+                        "spotlight",
+                        "lens",
+                        "circle"
                       ]
                     },
                     "label": {
@@ -1890,6 +2315,131 @@
                 "type": "number",
                 "minimum": 0,
                 "maximum": 1
+              },
+              "hostOverlay": {
+                "type": "object",
+                "properties": {
+                  "corner": {
+                    "default": "bottom-left",
+                    "type": "string",
+                    "enum": [
+                      "bottom-left",
+                      "top-left"
+                    ]
+                  },
+                  "hostVariant": {
+                    "default": "padrao",
+                    "type": "string",
+                    "enum": [
+                      "padrao",
+                      "explorador",
+                      "cientista",
+                      "pirata",
+                      "jornalista",
+                      "aviador",
+                      "astronauta",
+                      "soldado_romano",
+                      "detetive"
+                    ]
+                  },
+                  "expression": {
+                    "type": "string",
+                    "enum": [
+                      "neutro",
+                      "curioso",
+                      "chocado",
+                      "furioso",
+                      "desconfiado",
+                      "suando_frio"
+                    ]
+                  },
+                  "movement": {
+                    "default": "apontando",
+                    "type": "string",
+                    "enum": [
+                      "parado",
+                      "andando",
+                      "correndo",
+                      "pulando",
+                      "apontando",
+                      "segurando",
+                      "em_panico",
+                      "caindo"
+                    ]
+                  },
+                  "expressions": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "atMs": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "expression": {
+                          "type": "string",
+                          "enum": [
+                            "neutro",
+                            "curioso",
+                            "chocado",
+                            "furioso",
+                            "desconfiado",
+                            "suando_frio"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "atMs",
+                        "expression"
+                      ]
+                    }
+                  },
+                  "movements": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "atMs": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "movement": {
+                          "type": "string",
+                          "enum": [
+                            "parado",
+                            "andando",
+                            "correndo",
+                            "pulando",
+                            "apontando",
+                            "segurando",
+                            "em_panico",
+                            "caindo"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "atMs",
+                        "movement"
+                      ]
+                    }
+                  },
+                  "display": {
+                    "default": "sprite",
+                    "type": "string",
+                    "enum": [
+                      "sprite",
+                      "expression"
+                    ]
+                  },
+                  "scale": {
+                    "default": 1,
+                    "type": "number",
+                    "minimum": 0.5,
+                    "maximum": 1.8
+                  }
+                }
               }
             },
             "required": [
@@ -2109,7 +2659,9 @@
                       "enum": [
                         "marker",
                         "box",
-                        "spotlight"
+                        "spotlight",
+                        "lens",
+                        "circle"
                       ]
                     },
                     "label": {
@@ -2127,6 +2679,131 @@
                 "type": "number",
                 "minimum": 0,
                 "maximum": 1
+              },
+              "hostOverlay": {
+                "type": "object",
+                "properties": {
+                  "corner": {
+                    "default": "bottom-left",
+                    "type": "string",
+                    "enum": [
+                      "bottom-left",
+                      "top-left"
+                    ]
+                  },
+                  "hostVariant": {
+                    "default": "padrao",
+                    "type": "string",
+                    "enum": [
+                      "padrao",
+                      "explorador",
+                      "cientista",
+                      "pirata",
+                      "jornalista",
+                      "aviador",
+                      "astronauta",
+                      "soldado_romano",
+                      "detetive"
+                    ]
+                  },
+                  "expression": {
+                    "type": "string",
+                    "enum": [
+                      "neutro",
+                      "curioso",
+                      "chocado",
+                      "furioso",
+                      "desconfiado",
+                      "suando_frio"
+                    ]
+                  },
+                  "movement": {
+                    "default": "apontando",
+                    "type": "string",
+                    "enum": [
+                      "parado",
+                      "andando",
+                      "correndo",
+                      "pulando",
+                      "apontando",
+                      "segurando",
+                      "em_panico",
+                      "caindo"
+                    ]
+                  },
+                  "expressions": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "atMs": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "expression": {
+                          "type": "string",
+                          "enum": [
+                            "neutro",
+                            "curioso",
+                            "chocado",
+                            "furioso",
+                            "desconfiado",
+                            "suando_frio"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "atMs",
+                        "expression"
+                      ]
+                    }
+                  },
+                  "movements": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "atMs": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "movement": {
+                          "type": "string",
+                          "enum": [
+                            "parado",
+                            "andando",
+                            "correndo",
+                            "pulando",
+                            "apontando",
+                            "segurando",
+                            "em_panico",
+                            "caindo"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "atMs",
+                        "movement"
+                      ]
+                    }
+                  },
+                  "display": {
+                    "default": "sprite",
+                    "type": "string",
+                    "enum": [
+                      "sprite",
+                      "expression"
+                    ]
+                  },
+                  "scale": {
+                    "default": 1,
+                    "type": "number",
+                    "minimum": 0.5,
+                    "maximum": 1.8
+                  }
+                }
               },
               "pip": {
                 "type": "object",
@@ -2192,6 +2869,7 @@
                           "type": "string",
                           "enum": [
                             "neutro",
+                            "curioso",
                             "desconfiado",
                             "furioso",
                             "chocado",

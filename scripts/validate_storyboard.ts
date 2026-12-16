@@ -30,7 +30,30 @@ const fmt = (ms: number) => `${(ms / 1000).toFixed(2)}s`;
 
 // 1) Arquivos
 for (const p of [sb.audio.narration, sb.audio.captions]) if (!existsSync(pub(p))) errors.push(`arquivo não existe: ${p}`);
-for (const s of sb.scenes) if (s.sceneType !== "three_3d" && !existsSync(pub(s.image))) errors.push(`imagem não existe: ${s.image} (cena ${s.id})`);
+for (const s of sb.scenes) {
+  if (s.sceneType !== "three_3d") {
+    if (!existsSync(pub(s.image))) errors.push(`imagem não existe: ${s.image} (cena ${s.id})`);
+    if (s.hostOverlay) {
+      const ov = s.hostOverlay;
+      const sprite =
+        ov.display === "expression"
+          ? `assets/characters/sprites/${ov.hostVariant}/expr_${ov.expression ?? "curioso"}.png`
+          : `assets/characters/sprites/${ov.hostVariant}/${ov.movement}.png`;
+      if (!existsSync(pub(sprite))) errors.push(`sprite do host não existe: ${sprite} (cena ${s.id}; rode python3 scripts/slice_character_sheets.py)`);
+    }
+  } else {
+    for (const c of s.characters) {
+      if (c.species === "host" || c.hostVariant !== undefined) {
+        const hv = c.hostVariant ?? sb.hostVariant;
+        const mov = c.movements?.[0]?.movement ?? "parado";
+        const sprite = c.closeUpExpression
+          ? `assets/characters/sprites/${hv}/expr_neutro.png`
+          : `assets/characters/sprites/${hv}/${mov}.png`;
+        if (!existsSync(pub(sprite))) errors.push(`sprite do host não existe: ${sprite} (cena ${s.id})`);
+      }
+    }
+  }
+}
 
 // 2) Duração
 if (!pilot && (sb.durationMs < 65000 || sb.durationMs > 80000)) errors.push(`duração ${fmt(sb.durationMs)} fora de 65–80s`);
@@ -53,6 +76,7 @@ changes.push(sb.durationMs);
 // motion graphics: dentro do vídeo, sem dois ao mesmo tempo na mesma faixa vertical
 for (const g of sb.graphics) {
   if (g.endMs <= g.startMs || g.endMs > sb.durationMs) errors.push(`graphic ${g.kind} @ ${fmt(g.startMs)} com tempos inválidos`);
+  if (g.kind === "pattern_grid" && g.highlightCount > g.total) errors.push(`pattern_grid @ ${fmt(g.startMs)}: highlightCount > total`);
   for (const h of sb.graphics)
     if (h !== g && h.startMs > g.startMs && h.startMs < g.endMs && Math.abs(h.y - g.y) < 0.12)
       warnings.push(`graphics ${g.kind} e ${h.kind} se sobrepõem em ${fmt(h.startMs)}`);
