@@ -3,6 +3,7 @@ import {
   BufferGeometry,
   CatmullRomCurve3,
   CylinderGeometry,
+  DoubleSide,
   ExtrudeGeometry,
   LatheGeometry,
   Path,
@@ -117,7 +118,7 @@ const Primitive: React.FC<{ part: PrimitivePart; color: string; offset?: V3; rot
       {part.kind === "box" && <boxGeometry args={part.size} />}
       {part.kind === "cylinder" && <cylinderGeometry args={[part.radiusTop, part.radiusBottom, part.height, part.sides]} />}
       {part.kind === "sphere" && <sphereGeometry args={[part.radius, 24, 16]} />}
-      <meshToonMaterial color={col} />
+      <meshToonMaterial color={col} side={part.kind === "lathe" || part.kind === "tube" ? DoubleSide : undefined} />
     </mesh>
   );
 };

@@ -1,6 +1,6 @@
 ---
 name: camada-extra-roteiro
-description: Escreve roteiros pt-BR de 65–75s (165–190 palavras) para o canal Camada Extra (@camadaextratv) na curva Ricks Clips — gancho absurdo, história com gags visuais, virada "Camada Extra" com contexto histórico/científico e punchline em loop — já marcando quais trechos são cena 3D/2D e quais pedem B-roll histórico real, com queries de busca e IDs de SFX. Use quando pedirem um roteiro, uma pauta ou um episódio novo do Camada Extra, ou para revisar o ritmo de um roteiro.
+description: Escreve roteiros pt-BR de 65–75s (165–190 palavras) ou curtos de 20–35s para o canal Camada Extra (@camadaextratv) na curva Ricks Clips — gancho absurdo, história com gags visuais, virada "Camada Extra" com contexto histórico/científico e punchline em loop, com ofício de retenção (vários ganchos pontuados, loop aberto, teste do mudo, teste de corte, promessa paga, motivo de compartilhar) — já marcando quais trechos são cena 3D/2D e quais pedem B-roll histórico real, com queries de busca e IDs de SFX. Use quando pedirem um roteiro, uma pauta ou um episódio novo do Camada Extra, ou para revisar o ritmo de um roteiro.
 ---
 
 # Roteiro Camada Extra
@@ -32,6 +32,46 @@ Regras de escrita:
 - Uma ideia por frase. Frases de 4–12 palavras. Pontuação marca o ritmo (a vírgula vira pausa curta na voz).
 - Evite palavras com pronúncia ruim no TTS (siglas estrangeiras, nomes franceses): escreva foneticamente na `narration.txt` se precisar ("Santos Dumont", "Bagatéle").
 - Selo do episódio: `HISTORIA`, `CIENCIA` ou `MISTERIOS`.
+
+## Formato curto (20–35s)
+
+Além do formato padrão (65–75s), o canal testa Shorts curtos: **20–35s, 50–90 palavras**. A mesma curva, comprimida: GANCHO (0–3s) → 2–4 batidas de história/prova → VIRADA → PUNCHLINE em loop. Hipótese em teste: vídeos curtos são assistidos até o fim mais vezes; vídeos de 50–60s somam mais visualizações. Escolha a duração pela história (a menor duração em que ela fica completa), não o contrário.
+
+## Ofício de retenção (aplique em TODO roteiro)
+
+O que decide um Short é quem assiste até o fim e quem assiste de novo. O roteiro é uma máquina de retenção, não um texto para ler.
+
+### 1. Gancho: gere vários, pontue e escolha
+1. **Garimpe a matéria-prima no fato**, não invente: o resultado mais surpreendente, o maior risco ou custo, o número mais específico, o detalhe mais absurdo.
+2. **Escreva 5–8 candidatos com mecanismos diferentes**: lacuna de curiosidade, contraste/contrário, número específico, risco ("quase…"), erro, imagem absurda literal, pergunta, resultado primeiro.
+3. **Pontue** cada um (0–2 em cada): abre uma lacuna real? é específico? é 100% verdadeiro e o vídeo paga? cabe em ~3s (≤ 12 palavras)? tem imagem literal para os primeiros 2s? um estranho precisaria ouvir a próxima frase?
+4. **Registre** em `## Ganchos` no `roteiro.md`: os candidatos, a nota e o escolhido com 1 linha de motivo. A maioria dos ganchos deve morrer.
+5. **Gancho em 3 camadas**, ao mesmo tempo nos primeiros 2s: imagem (o quadro mais forte do vídeo, nada de abertura/logo) + texto na tela + fala.
+
+### 2. Loop aberto cedo
+Até ~5s, abra uma pergunta ou promessa que só se resolve no fim ("e o piloto não era humano"). Numere ou escalone as batidas quando der ("primeiro…", "e piorou").
+
+### 3. Teste do mudo (duas trilhas)
+A maioria assiste sem som. Na coluna **Na tela** do roteiro, escreva o texto/gráfico/carimbo que carrega cada batida. Lendo **só essa coluna** (sem a narração), a história precisa fazer sentido. Se não fizer, falta texto na tela.
+
+### 4. Teste de corte
+Marque cada frase na coluna **Função**: **P** (prende), **E** (ensina um fato) ou **D** (prepara o desfecho). Frase sem função sai. Em Shorts curtos, cada segundo precisa ganhar o próximo.
+
+### 5. Pague a promessa
+O desfecho entrega exatamente o que o gancho prometeu: nada de isca. Se o fato não sustenta o gancho, mude o gancho, nunca o fato. Gancho exagerado gera abandono no meio do vídeo.
+
+### 5b. Nenhum fio solto
+Toda frase que abre uma pergunta nova no meio do vídeo ("tentou de novo", "quase", "até que", "anos depois", "mas") precisa ser respondida antes do fim. Faça o **teste do "e aí?"**: leia o roteiro como espectador e marque cada ponto em que você perguntaria "e aí, o que aconteceu?". Se a resposta não está no vídeo, feche o fio (com o desfecho real) ou corte a frase. Um fio aberto no final parece vídeo cortado, não gancho.
+- **Na pesquisa:** para cada evento citado, levante também o **desfecho** (deu certo? foi cancelado? quando e por quê?) e registre em `## Fatos`. Se as fontes divergem sobre o motivo, use só o que é consenso (a data, o fato) e não afirme a causa disputada.
+
+### 6. Motivo de compartilhar
+Escreva em `## Por que compartilhar` (1 linha) por que alguém mandaria o vídeo para outra pessoa: espanto, humor, "fato para contar na mesa", indignação, identidade. Sem isso o vídeo tem visualização, não alcance.
+
+### 7. Final em loop
+A última frase/imagem deve emendar no primeiro quadro (a mesma imagem, a mesma palavra ou a resposta que faz o gancho soar diferente na segunda vez). Nada de "curta e siga".
+
+### Analisando referências (vídeos que deram certo)
+Use só o que foi visto (quadros, transcrição); nomeie o que falta. Para cada elemento (gancho, ritmo, gag, gráfico, final), pergunte: **"se eu tirar isso, ainda funciona?"**. O que não pode sair é a alavanca (normalmente 1–2: o gancho e o gatilho de compartilhamento). Um vídeo viral sozinho é anedota: procure o padrão em vários. Aplique a alavanca ao nosso tema, nunca copie o vídeo.
 
 ## Estruturas: mesmo estilo, montagens diferentes
 
@@ -77,10 +117,19 @@ O validador compara com os episódios recentes e avisa quando a montagem fica pa
 # <Título> — [ + HISTÓRIA ]
 slug: <slug> · hostVariant: aviador · estrutura: classica · duração alvo: 70s · palavras: 178
 
-| # | Bloco | Texto falado | Tipo | Visual (hostVariant / expression / movement + motion) | SFX | B-roll (query) |
-|---|---|---|---|---|---|---|
-| 1 | GANCHO | Em 1906, um brasileiro voou em Paris… e os franceses não acreditaram. | BROLL+HOST | Foto do 14-bis (destaque `circle`) + host `padrao` (`chocado`, `apontando`) no canto | camera_click, record_scratch | `Santos-Dumont 14-bis Bagatelle 1906` |
-| 2 | HISTÓRIA | Acontece que… | 3D | Campo de Bagatelle, host `aviador` (`curioso`, `andando`) + `layer_stack` | whoosh_fast, crowd_gasp | — |
+| # | Bloco | Texto falado | Função | Na tela (mudo) | Tipo | Visual (hostVariant / expression / movement + motion) | SFX | B-roll (query) |
+|---|---|---|---|---|---|---|---|---|
+| 1 | GANCHO | Em 1906, um brasileiro voou em Paris… e os franceses não acreditaram. | P | "PARIS · 1906" + carimbo "NINGUÉM ACREDITOU" | BROLL+HOST | Foto do 14-bis (destaque `circle`) + host `padrao` (`chocado`, `apontando`) no canto | camera_click, record_scratch | `Santos-Dumont 14-bis Bagatelle 1906` |
+| 2 | HISTÓRIA | Acontece que… | E | `layer_stack` | 3D | Campo de Bagatelle, host `aviador` (`curioso`, `andando`) | whoosh_fast, crowd_gasp | — |
+
+## Ganchos
+| Candidato | Mecanismo | Nota (0–12) |
+|---|---|---|
+| … | … | … |
+**Escolhido:** … — motivo em 1 linha.
+
+## Por que compartilhar
+…
 ```
 
 - **Tipo**: `3D`, `BROLL`, `BROLL+HOST` (com `hostOverlay`) ou `PIP`.
@@ -96,10 +145,15 @@ slug: <slug> · hostVariant: aviador · estrutura: classica · duração alvo: 7
 
 ## Checklist antes de entregar
 
-- [ ] 165–190 palavras na `narration.txt` (conte!) e duração estimada de 65–75s
+- [ ] 165–190 palavras e 65–75s (formato padrão) **ou** 50–90 palavras e 20–35s (formato curto), conferido na `narration.txt`
 - [ ] `hostVariant` definido (`padrao` se não combinar com figurino temático) + `expression` e `movement` explícitos em cada cena do explicador
 - [ ] `estrutura` escolhida e diferente dos 3 episódios mais recentes
-- [ ] Gancho em 1 frase, com imagem literal
+- [ ] `## Ganchos` com 5–8 candidatos de mecanismos diferentes, nota e escolhido; gancho em 3 camadas (imagem + texto na tela + fala)
+- [ ] Loop aberto até ~5s e pago no final (sem isca)
+- [ ] Teste do "e aí?": nenhum fio aberto no meio fica sem resposta; cada evento citado tem desfecho em `## Fatos`
+- [ ] Teste do mudo: a coluna **Na tela** conta a história sozinha
+- [ ] Teste de corte: toda frase marcada P, E ou D
+- [ ] `## Por que compartilhar` preenchido
 - [ ] 2–3 gags visuais com texto em prop ou motion graphic expressivo (`camada-extra-motion`)
 - [ ] Seção `## Fatos` com fonte verificável para todos os nomes, datas e números
 - [ ] Pergunta de virada + nome do fenômeno + explicação com fato verificável

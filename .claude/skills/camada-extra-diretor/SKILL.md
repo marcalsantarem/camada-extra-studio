@@ -122,4 +122,5 @@ Mapa no guia (seção 5). Regras: SFX no **movimento** (whoosh em todo whip/wipe
 - [ ] Mediana entre composições ≤ 2,5s e nenhum trecho parado > 4s
 - [ ] 30–40% B-roll (exceto piloto) com créditos completos
 - [ ] Cada troca de cena tem SFX; cada impacto tem partícula + SFX forte
+- [ ] Teste do mudo: cada item da coluna **Na tela** do roteiro virou `graphics`/`stamps`/`labels` no tempo da fala; o gancho aparece em 3 camadas (imagem + texto + fala) nos primeiros 2s
 - [ ] Folha de contato revisada (personagem no chão com sombra, recortes limpos, gráficos legíveis nos 3 estados, nada fora da safe zone)
