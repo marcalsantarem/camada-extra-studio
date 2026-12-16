@@ -26,7 +26,7 @@ export const RemotionRoot: React.FC = () => (
     component={Thumbnail}
     schema={ThumbnailProps}
     calculateMetadata={calculateThumbnailMetadata}
-    defaultProps={{ thumbPath: "episodes/projeto-pombo-25s/thumbnail.json", format: "16x9" as const }}
+    defaultProps={{ format: "16x9" as const }}
     width={1280}
     height={720}
   />
