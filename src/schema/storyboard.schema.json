@@ -1039,7 +1039,8 @@
                       "type": "string",
                       "enum": [
                         "stickbean",
-                        "emu"
+                        "emu",
+                        "pigeon"
                       ]
                     },
                     "position": {
@@ -1642,6 +1643,28 @@
                 "type": "string",
                 "description": "caminho relativo a public/, ex.: episodes/<slug>/broll/foto.jpg"
               },
+              "video": {
+                "type": "object",
+                "properties": {
+                  "src": {
+                    "type": "string"
+                  },
+                  "fromSec": {
+                    "default": 0,
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "playbackRate": {
+                    "default": 1,
+                    "type": "number",
+                    "minimum": 0.25,
+                    "maximum": 2
+                  }
+                },
+                "required": [
+                  "src"
+                ]
+              },
               "credit": {
                 "type": "object",
                 "properties": {
@@ -1856,6 +1879,28 @@
               "image": {
                 "type": "string",
                 "description": "caminho relativo a public/, ex.: episodes/<slug>/broll/foto.jpg"
+              },
+              "video": {
+                "type": "object",
+                "properties": {
+                  "src": {
+                    "type": "string"
+                  },
+                  "fromSec": {
+                    "default": 0,
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "playbackRate": {
+                    "default": 1,
+                    "type": "number",
+                    "minimum": 0.25,
+                    "maximum": 2
+                  }
+                },
+                "required": [
+                  "src"
+                ]
               },
               "credit": {
                 "type": "object",

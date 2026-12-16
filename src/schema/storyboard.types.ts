@@ -39,7 +39,7 @@ export const Character = z.object({
   id: z.string(),
   name: z.string().optional(),
   /** Arte do personagem: Stick-Bean (padrão) ou emu (mesmas expressões/ações; acessórios ignorados). */
-  species: z.enum(["stickbean", "emu"]).default("stickbean"),
+  species: z.enum(["stickbean", "emu", "pigeon"]).default("stickbean"),
   position: Vec3.describe("posição no chão (y=0)"),
   /** Para onde o personagem anda ao longo da cena (opcional). */
   moveTo: Vec3.optional(),
@@ -208,6 +208,14 @@ export const Highlight = z.object({
 export const ArchivalScene = SceneBase.extend({
   sceneType: z.literal("archival_broll"),
   image: z.string().describe("caminho relativo a public/, ex.: episodes/<slug>/broll/foto.jpg"),
+  /** trecho de filme real (mp4 sem áudio) no lugar da foto; `image` vira o pôster/fundo e define a proporção */
+  video: z
+    .object({
+      src: z.string(),
+      fromSec: z.number().nonnegative().default(0),
+      playbackRate: z.number().min(0.25).max(2).default(1),
+    })
+    .optional(),
   credit: Credit,
   label: z.string().describe("rótulo técnico, ex.: [ PARIS · 1906 ]"),
   kenBurns: KenBurns,

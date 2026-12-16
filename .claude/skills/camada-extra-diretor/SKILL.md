@@ -64,6 +64,13 @@ Novas: `rewind` (fita VHS voltando, OSD "◀◀ `transitionLabel`"; use para via
 - `look`: `{bloom, ao, saturation, contrast, vignette}`. Flashback/passado: `saturation -0.25`, `vignette 0.6`. `hdri`: um de `assets/hdri` (padrão pelo céu/cenário).
 - Enquadramento vertical é estreito (fov 40–50 ≈ 22–28° na horizontal): personagens a mais de ~1,2 m do eixo da câmera saem do quadro.
 - Personagens: `outfit` (`liso`, `listras`, `colete`, `gravata`, `macacao`, `uniforme`) + `outfitColor`. Dê roupas diferentes a cada papel.
+- `species`: `stickbean`, `emu` ou `pigeon` (pombo: use `scale` 0,4–0,6). `position[1]` > 0 põe o personagem em cima de algo (caixote, poleiro).
+- `face_prop` com rosto: `box`, `barrel`, `balloon`, `rock`, `airplane`, `paper` (resma de papel), `ac_unit` (split de parede).
+- `labels[]`: `bg: "transparent"` deixa só as letras (camadas de cor desalinhadas, texto sobre vidro); `rotationX: -1.5708` deita o texto sobre uma mesa.
+
+## Filme real no B-roll (`video`)
+
+`archival_broll`/`hybrid_pip` aceitam `video: {src, fromSec, playbackRate}` (mp4 sem áudio em `broll/`) no lugar da foto; `image` vira o pôster e define a proporção — extraia um quadro do próprio clipe. Corte o trecho com ffmpeg (`-an`, 5–8 s). Filme em movimento vale mais que foto: prefira quando houver material de domínio público (ex.: filmes do governo dos EUA no Internet Archive). Em `kenBurns` use escala 1,15–1,5 com centro 0,5: o clipe é horizontal e o quadro vertical.
 
 ## Motion graphics (`graphics[]`)
 

@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { AbsoluteFill, continueRender, delayRender, Img, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, continueRender, delayRender, Img, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import type { ArchivalSceneSpec } from "../../schema/storyboard.types";
 import { colors, fonts } from "../../theme/tokens";
 import { getSafeZone } from "../../theme/safeZones";
@@ -91,10 +91,20 @@ export const ArchivalBRollScene: React.FC<{ scene: ArchivalSceneSpec }> = ({ sce
             boxShadow: "0 40px 80px rgba(0,0,0,0.6)",
           }}
         />
-        <Img
-          src={src}
-          style={{ position: "absolute", inset: 0, width: cardW, height: cardH, objectFit: "cover", filter: "sepia(0.18) contrast(1.06)" }}
-        />
+        {scene.video ? (
+          <OffthreadVideo
+            src={scene.video.src.startsWith("http") ? scene.video.src : staticFile(scene.video.src)}
+            muted
+            trimBefore={Math.round(scene.video.fromSec * fps)}
+            playbackRate={scene.video.playbackRate}
+            style={{ position: "absolute", inset: 0, width: cardW, height: cardH, objectFit: "cover", filter: "sepia(0.18) contrast(1.06)" }}
+          />
+        ) : (
+          <Img
+            src={src}
+            style={{ position: "absolute", inset: 0, width: cardW, height: cardH, objectFit: "cover", filter: "sepia(0.18) contrast(1.06)" }}
+          />
+        )}
         {scene.highlights.map((h, i) => {
           const t = clamp01((ms - h.atMs) / 450);
           if (t <= 0) return null;
