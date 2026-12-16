@@ -1,0 +1,53 @@
+---
+name: camada-extra-publicar
+description: Etapa final obrigatória após gerar/renderizar qualquer vídeo do Camada Extra e comando direto de envio para o YouTube. Ao terminar um vídeo, apresenta na conversa o arquivo .mp4 final, o título escolhido (≤ 100 caracteres) e o próximo horário livre (7h ou 18h, Brasília), e pergunta explicitamente se já deve publicar ou não. Também permite publicar qualquer vídeo sob demanda quando o usuário pede para enviar/publicar passando o nome ou slug (ex.: "envie <slug>", "publique <nome>.mp4").
+---
+
+# Publicação no YouTube — Camada Extra (@camadaextratv)
+
+Usa `scripts/publish_youtube.py`, que consulta a fila real do canal e agenda automaticamente no próximo slot livre (**07:00** ou **18:00**, horário de Brasília, com margem mínima de 30 min).
+
+---
+
+## Modo 1 — Obrigatório ao terminar de gerar qualquer vídeo
+
+Sempre que um episódio/Short terminar de ser renderizado (`out/<slug>.mp4`) e aprovado na QA:
+
+1. **Defina o título escolhido** (≤ 100 caracteres):
+   - Curto, direto, fiel aos fatos de `roteiro.md`, com gancho de curiosidade sem clickbait mentiroso.
+   - Evite prefixos burocráticos ou sufixos como `(piloto)`.
+2. **Simule a publicação com `--dry-run`** (somente leitura, não envia nada):
+   ```bash
+   python3 scripts/publish_youtube.py <slug> --title "<Título Escolhido>" --dry-run
+   ```
+   *(Se `token.json` não existir no ambiente atual, informe apenas que as credenciais locais do YouTube não estão configuradas nesta máquina e ainda assim entregue o `.mp4` + título.)*
+3. **Entregue na conversa para o usuário:**
+   - Link/caminho clicável do vídeo `.mp4` final (`out/<slug>.mp4`),
+   - O **título escolhido** (e, em 1 linha, o próximo horário previsto de publicação em Brasília retornado pelo `--dry-run`),
+   - E **pergunte explicitamente**: *"Já posso publicar e agendar no YouTube com esse título (ou prefere ajustar o título/não publicar agora)?"*
+4. **Nunca publique sem confirmação explícita do usuário.** Só execute o upload real após o usuário responder confirmando.
+
+---
+
+## Modo 2 — Envio direto sob demanda ("envie <nome>" / "publique <slug>")
+
+Quando o usuário pedir explicitamente para enviar ou publicar um vídeo pelo nome ou slug (ex.: *"envie caneta-emagrecedora"*, *"publique projeto-pombo-25s"*, *"envia o vídeo meu_video.mp4"*):
+
+1. Execute diretamente:
+   ```bash
+   python3 scripts/publish_youtube.py <slug_ou_nome_do_video> [--title "<Título se informado>"]
+   ```
+   - O script resolve automaticamente `out/<nome>.mp4`, `<nome>.mp4` ou caminho relativo.
+   - Se existir `episodes/<slug>/storyboard.json`, preenche título, descrição limpa (**apenas descrição + chamada para acompanhar `@camadaextratv` + hashtags**, **sem** listar fontes ou arquivos históricos), `#Shorts`, tags e categoria (`27` para `HISTORIA`/`MISTERIOS`, `28` para `CIENCIA`) automaticamente.
+   - Se `episodes/<slug>/publish.json` já existir, o script bloqueia reenvio acidental (só use `--force` se o usuário confirmar reenvio).
+2. Ao concluir, devolva ao usuário:
+   - A URL publicada (`https://youtu.be/<videoId>`),
+   - O título enviado,
+   - A data e hora agendada em Brasília (`07:00` ou `18:00`).
+
+---
+
+## Regras de segurança
+
+- `client_secret.json` e `token.json` ficam **somente locais** (ignorados no `.gitignore`). Nunca imprima, copie para o chat nem versione tokens ou segredos.
+- Se `token.json` expirar/revogar em ambiente sem navegador, avise o usuário para renovar o `token.json` localmente.

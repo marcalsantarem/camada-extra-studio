@@ -17,7 +17,8 @@ Combina três fontes:
 3. **B-roll**: `python3 scripts/fetch_broll.py <slug> --from-file`. Abra as imagens (Read) e escolha as melhores. Use os créditos de `broll/manifest.json` **sem alterar**.
 4. **Storyboard**: escreva `episodes/<slug>/storyboard.json` seguindo `src/schema/storyboard.types.ts` (tempos em **ms absolutos** do vídeo, inclusive dentro das cenas).
 5. **Validação**: `npx tsx scripts/validate_storyboard.ts episodes/<slug>/storyboard.json` (use `--pilot` para pilotos curtos). Zero erros; trate os avisos.
-6. **Prévia**: `npx tsx scripts/qa_contact_sheet.ts <slug>` e olhe a folha. Depois passe para `camada-extra-qa`.
+6. **Prévia & QA**: `npx tsx scripts/qa_contact_sheet.ts <slug>` e olhe a folha. Depois passe para `camada-extra-qa`.
+7. **Entrega e Publicação**: após o render final `out/<slug>.mp4` aprovado na QA, siga obrigatoriamente `camada-extra-publicar` (entregar o `.mp4` + título escolhido na conversa e perguntar se já deve publicar no YouTube).
 
 ## Não copie a montagem
 

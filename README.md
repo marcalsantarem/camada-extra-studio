@@ -7,7 +7,9 @@ Pipeline de Shorts/TikToks do **Camada Extra** (@camadaextratv): personagens 2D 
 ```bash
 npm install
 pip install edge-tts requests
-cp .env.example .env   # preencha FREESOUND_API_KEY, WIKIMEDIA_CONTACT…
+# Opcional (publicação agendada no YouTube):
+pip install google-api-python-client google-auth-oauthlib tzdata
+cp .env.example .env.local   # preencha FREESOUND_API_KEY, WIKIMEDIA_CONTACT…
 ```
 
 Requisitos: Node 18+, Python 3.10+, FFmpeg. O render 3D usa WebGL via ANGLE/SwiftShader (funciona sem GPU).
@@ -24,6 +26,7 @@ Requisitos: Node 18+, Python 3.10+, FFmpeg. O render 3D usa WebGL via ANGLE/Swif
 | 6. Prévia | `npm run qa:sheet -- <slug> [--safe]` | `out/qa/<slug>/contact_sheet.jpg` |
 | 7. Render | `npx remotion render src/index.ts CamadaExtraShort out/<slug>.mp4 --props='{"storyboardPath":"episodes/<slug>/storyboard.json"}'` | MP4 1080x1920 30fps |
 | 8. QA | skill `camada-extra-qa` | `episodes/<slug>/qa/report.md` |
+| 9. Publicação | skill `camada-extra-publicar` / `python3 scripts/publish_youtube.py <slug>` | agendamento 7h/18h (Brasília) + `episodes/<slug>/publish.json` |
 
 Estúdio interativo: `npm run studio`.
 

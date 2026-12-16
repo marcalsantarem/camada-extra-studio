@@ -68,3 +68,7 @@ Ordene por gravidade (bloqueantes primeiro). Máximo 15 itens por rodada. Se est
 ## 4. Correção e nova rodada
 
 Aplique os ajustes no `storyboard.json` (ou nos componentes, se o problema for sistêmico), revalide, renderize de novo e rode a QA outra vez. Registre **antes/depois** no `report.md` (rodada 1 → rodada 2), com as folhas de contato de cada rodada salvas em `episodes/<slug>/qa/` (`contact_sheet_r1.jpg`, `contact_sheet_r2.jpg`).
+
+## 5. Entrega final (obrigatório após APROVADO)
+
+Assim que o vídeo `.mp4` final estiver aprovado, siga a skill **`camada-extra-publicar`**: apresente na conversa o arquivo `.mp4`, o **título escolhido** e o próximo horário livre (via `--dry-run`), e **pergunte se já deve publicar no YouTube ou não**. Nunca publique sem confirmação.
