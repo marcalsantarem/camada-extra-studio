@@ -39,7 +39,7 @@ export const Character = z.object({
   id: z.string(),
   name: z.string().optional(),
   /** Arte do personagem: Stick-Bean (padrão) ou emu (mesmas expressões/ações; acessórios ignorados). */
-  species: z.enum(["stickbean", "emu", "pigeon"]).default("stickbean"),
+  species: z.enum(["stickbean", "emu", "pigeon", "gila"]).default("stickbean"),
   position: Vec3.describe("posição no chão (y=0)"),
   /** Para onde o personagem anda ao longo da cena (opcional). */
   moveTo: Vec3.optional(),
@@ -79,7 +79,7 @@ export const PropItem = z.discriminatedUnion("type", [
   z.object({
     type: z.literal("face_prop"),
     id: z.string(),
-    kind: z.enum(["box", "barrel", "balloon", "airplane", "rock", "paper", "ac_unit"]),
+    kind: z.enum(["box", "barrel", "balloon", "airplane", "rock", "paper", "ac_unit", "pen", "brain", "stomach", "pancreas"]),
     position: Vec3,
     rotationY: z.number().default(0),
     scale: z.number().positive().default(1),
@@ -336,6 +336,14 @@ export const Graphic = z.discriminatedUnion("kind", [
       .array(z.object({ label: z.string(), value: z.number().min(0), color: z.string().optional(), atMs: Ms.optional() }))
       .min(1)
       .max(5),
+  }),
+  GraphicBase.extend({
+    /** barra de volume estilo TV (OSD): "FOME ▮▮▮▮▯▯" subindo ou descendo */
+    kind: z.literal("volume"),
+    label: z.string(),
+    /** nível 0–10 ao longo do tempo (interpolado) */
+    keys: z.array(z.object({ atMs: Ms, value: z.number().min(0).max(10) })).min(1),
+    color: z.string().default("#22C55E"),
   }),
   GraphicBase.extend({
     kind: z.literal("callout"),

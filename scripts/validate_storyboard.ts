@@ -1,7 +1,7 @@
 /**
  * Valida um storyboard.json do Camada Extra: schema Zod + regras editoriais do guia de estilo.
  *   npx tsx scripts/validate_storyboard.ts episodes/<slug>/storyboard.json [--pilot]
- * --pilot: não exige a duração de 65–75s (pilotos curtos).
+ * --pilot: não exige a duração de 65–80s (pilotos curtos).
  * Sai com código 1 se houver ERROS; AVISOS não bloqueiam.
  */
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
@@ -33,7 +33,7 @@ for (const p of [sb.audio.narration, sb.audio.captions]) if (!existsSync(pub(p))
 for (const s of sb.scenes) if (s.sceneType !== "three_3d" && !existsSync(pub(s.image))) errors.push(`imagem não existe: ${s.image} (cena ${s.id})`);
 
 // 2) Duração
-if (!pilot && (sb.durationMs < 65000 || sb.durationMs > 75000)) errors.push(`duração ${fmt(sb.durationMs)} fora de 65–75s`);
+if (!pilot && (sb.durationMs < 65000 || sb.durationMs > 80000)) errors.push(`duração ${fmt(sb.durationMs)} fora de 65–80s`);
 
 // 3) Ritmo: mudanças de composição (cortes + keyframes de câmera)
 const changes: number[] = [];

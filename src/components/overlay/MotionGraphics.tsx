@@ -143,6 +143,48 @@ export const MotionGraphics: React.FC<{ graphics: GraphicSpec[] }> = ({ graphics
               </div>,
             );
           }
+          case "volume": {
+            // OSD de TV: rótulo + 10 tracinhos verdes; o nível anda entre as keys
+            const { a, b, t } = segmentAt(g.keys, ms, () => easings.inOut);
+            const v = a.value + (b.value - a.value) * t;
+            const lit = Math.round(v);
+            const mute = lit <= 0;
+            return wrap(
+              <div
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  gap: 22 * sx,
+                  padding: `${18 * sx}px ${30 * sx}px`,
+                  background: "rgba(8,10,14,0.88)",
+                  border: `${5 * sx}px solid ${INK}`,
+                  borderRadius: 14 * sx,
+                  boxShadow: `${8 * sx}px ${10 * sx}px 0 ${INK}`,
+                  fontFamily: fonts.mono,
+                }}
+              >
+                <div style={{ fontSize: 58 * sx, fontWeight: 700, color: g.color, letterSpacing: 4 * sx, textShadow: `0 0 ${14 * sx}px ${g.color}` }}>
+                  {g.label}
+                </div>
+                <div style={{ display: "flex", gap: 9 * sx, alignItems: "flex-end" }}>
+                  {Array.from({ length: 10 }, (_, k) => (
+                    <div
+                      key={k}
+                      style={{
+                        width: 26 * sx,
+                        height: (34 + k * 5) * sx,
+                        background: k < lit ? g.color : "rgba(255,255,255,0.14)",
+                        boxShadow: k < lit ? `0 0 ${10 * sx}px ${g.color}` : "none",
+                      }}
+                    />
+                  ))}
+                </div>
+                <div style={{ fontSize: 52 * sx, fontWeight: 700, color: mute ? "#EF4444" : colors.surface, minWidth: 90 * sx, textAlign: "right" }}>
+                  {mute ? "MUDO" : String(lit).padStart(2, "0")}
+                </div>
+              </div>,
+            );
+          }
           case "mix_bar": {
             const { a, b, t } = segmentAt(g.keys, ms, () => easings.inOut);
             const v = a.value + (b.value - a.value) * t;

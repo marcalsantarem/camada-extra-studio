@@ -64,8 +64,10 @@ Novas: `rewind` (fita VHS voltando, OSD "◀◀ `transitionLabel`"; use para via
 - `look`: `{bloom, ao, saturation, contrast, vignette}`. Flashback/passado: `saturation -0.25`, `vignette 0.6`. `hdri`: um de `assets/hdri` (padrão pelo céu/cenário).
 - Enquadramento vertical é estreito (fov 40–50 ≈ 22–28° na horizontal): personagens a mais de ~1,2 m do eixo da câmera saem do quadro.
 - Personagens: `outfit` (`liso`, `listras`, `colete`, `gravata`, `macacao`, `uniforme`) + `outfitColor`. Dê roupas diferentes a cada papel.
-- `species`: `stickbean`, `emu` ou `pigeon` (pombo: use `scale` 0,4–0,6). `position[1]` > 0 põe o personagem em cima de algo (caixote, poleiro).
-- `face_prop` com rosto: `box`, `barrel`, `balloon`, `rock`, `airplane`, `paper` (resma de papel), `ac_unit` (split de parede).
+- `species`: `stickbean`, `emu`, `pigeon` (pombo: `scale` 0,4–0,6) ou `gila` (monstro-de-gila, lagarto comprido de perfil: `scale` 0,5–0,9; a cabeça fica ~0,6×scale à frente do centro). `position[1]` > 0 põe o personagem em cima de algo (caixote, poleiro, mesa, teto de van).
+- Cenário `stage` é um palco de **0,5 m de altura**: personagens, props e câmera no palco precisam de y +0,5 (senão as pernas somem dentro do palco).
+- Composição com gráficos: o topo (y 0,1–0,3) é dos `graphics`/carimbos. Deixe o `lookAt` da câmera ~1,3–1,45 m para a cabeça do personagem cair em ~0,33 do quadro. Sobre B-roll, ponha cartelas em y ≈ 0,56–0,58 (abaixo do cartão do filme).
+- `face_prop` com rosto: `box`, `barrel`, `balloon`, `rock`, `airplane`, `paper` (resma de papel), `ac_unit` (split de parede), `pen` (caneta injetora, ~2,5 m em scale 1: use 0,4–0,7), e órgãos para explicar o corpo: `brain`, `stomach`, `pancreas` (cores rosa/vermelho/amarelo; ficam escuros em céu `night`, prefira `day`).
 - `labels[]`: `bg: "transparent"` deixa só as letras (camadas de cor desalinhadas, texto sobre vidro); `rotationX: -1.5708` deita o texto sobre uma mesa.
 
 ## Filme real no B-roll (`video`)
@@ -81,6 +83,7 @@ Camada 2D por cima da cena, com pop de entrada/saída. `y` = centro vertical (0,
 - `stat` `{value, prefix, suffix, label, countMs}` — número grande contando.
 - `bars` `{title, items[{label, value, atMs}], max, suffix}` — até 5 barras crescendo; dados com fonte no roteiro.
 - `callout` `{text, x, targetY, side}` — seta apontando um ponto da tela.
+- `volume` `{label, keys[{atMs, value 0–10}], color}` — barra de volume de TV ("FOME ▮▮▮▯▯"); 0 mostra MUDO. Ótima para sensações que sobem/descem (fome, medo, barulho) e para o loop do final.
 Use 1 gráfico por ideia numérica; nunca dois na mesma faixa de `y` ao mesmo tempo (o validador avisa). SFX `pop_in` na entrada, `cash_tick` em contagens.
 
 ## Personagens, props e gags

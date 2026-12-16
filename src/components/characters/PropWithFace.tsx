@@ -55,6 +55,16 @@ export const PropWithFace: React.FC<{ spec: FaceProp; ms: number }> = ({ spec, m
         return { el: null, y: 0, face: [0, 0.42, 0.42] as const, faceSize: 0.62 };
       case "ac_unit":
         return { el: null, y: 0, face: [0, 0.02, 0.2] as const, faceSize: 0.42 };
+      // caneta injetora em pé (corpo, tampa, visor e dosador); rosto no corpo
+      case "pen":
+        return { el: null, y: 0, face: [0, 1.3, 0.3] as const, faceSize: 0.5 };
+      // órgãos para explicar o corpo humano (rosto na frente)
+      case "brain":
+        return { el: null, y: 0, face: [0, 0.62, 0.72] as const, faceSize: 0.72 };
+      case "stomach":
+        return { el: null, y: 0, face: [0.05, 0.5, 0.36] as const, faceSize: 0.5 };
+      case "pancreas":
+        return { el: null, y: 0, face: [-0.55, 0.5, 0.42] as const, faceSize: 0.55 };
       default:
         return { el: <boxGeometry args={[1.1, 1.1, 1.1]} />, y: 0.55, face: [0, 0.6, 0.56] as const, faceSize: 0.85 };
     }
@@ -95,6 +105,76 @@ export const PropWithFace: React.FC<{ spec: FaceProp; ms: number }> = ({ spec, m
           <mesh position={[0.5, -0.1, 0.19]}>
             <circleGeometry args={[0.025, 12]} />
             <meshBasicMaterial color="#22D3EE" toneMapped={false} />
+          </mesh>
+        </group>
+      )}
+      {spec.kind === "pen" && (
+        <group>
+          <mesh position={[0, 1.15, 0]} castShadow>
+            <cylinderGeometry args={[0.28, 0.28, 1.7, 32]} />
+            <meshStandardMaterial color={color} roughness={0.35} />
+          </mesh>
+          <mesh position={[0, 2.25, 0]} castShadow>
+            <cylinderGeometry args={[0.3, 0.3, 0.5, 32]} />
+            <meshStandardMaterial color="#1F2937" roughness={0.4} />
+          </mesh>
+          <mesh position={[0, 2.52, 0]}>
+            <sphereGeometry args={[0.3, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2]} />
+            <meshStandardMaterial color="#1F2937" roughness={0.4} />
+          </mesh>
+          <mesh position={[0, 0.62, 0.255]}>
+            <boxGeometry args={[0.24, 0.42, 0.06]} />
+            <meshStandardMaterial color="#67E8F9" roughness={0.1} emissive="#0E7490" emissiveIntensity={0.4} />
+          </mesh>
+          <mesh position={[0, 0.17, 0]} castShadow>
+            <cylinderGeometry args={[0.24, 0.26, 0.34, 24]} />
+            <meshStandardMaterial color="#9CA3AF" roughness={0.3} metalness={0.4} />
+          </mesh>
+          {[0.08, 0.17, 0.26].map((y) => (
+            <mesh key={y} position={[0, y, 0]}>
+              <torusGeometry args={[0.255, 0.012, 6, 32]} />
+              <meshStandardMaterial color="#4B5563" />
+            </mesh>
+          ))}
+        </group>
+      )}
+      {spec.kind === "brain" && (
+        <group position={[0, 0.65, 0]}>
+          {[-0.36, 0.36].map((x) => (
+            <mesh key={x} position={[x, 0, 0]} scale={[0.62, 0.72, 0.92]} castShadow>
+              <icosahedronGeometry args={[0.8, 2]} />
+              <meshStandardMaterial color={color} roughness={0.55} flatShading />
+            </mesh>
+          ))}
+          {[-0.3, 0, 0.3].map((y, k) => (
+            <mesh key={y} position={[0, y, 0]} rotation={[Math.PI / 2, 0, 0]} scale={[1, 1, 0.7]}>
+              <torusGeometry args={[0.74 - Math.abs(y) * 0.5, 0.035, 8, 40]} />
+              <meshStandardMaterial color={k === 1 ? "#B85C7A" : "#C9718E"} roughness={0.6} />
+            </mesh>
+          ))}
+        </group>
+      )}
+      {spec.kind === "stomach" && (
+        <group position={[0, 0.82, 0]}>
+          <mesh rotation={[0, 0, Math.PI * 0.62]} castShadow>
+            <torusGeometry args={[0.46, 0.34, 20, 40, Math.PI * 1.25]} />
+            <meshStandardMaterial color={color} roughness={0.5} />
+          </mesh>
+          <mesh position={[-0.42, 0.62, 0]} rotation={[0, 0, -0.35]} castShadow>
+            <cylinderGeometry args={[0.13, 0.17, 0.6, 16]} />
+            <meshStandardMaterial color={color} roughness={0.5} />
+          </mesh>
+        </group>
+      )}
+      {spec.kind === "pancreas" && (
+        <group position={[0, 0.5, 0]}>
+          <mesh position={[0.25, 0.02, 0]} rotation={[0, 0, Math.PI / 2 + 0.12]} castShadow>
+            <capsuleGeometry args={[0.24, 1.2, 8, 20]} />
+            <meshStandardMaterial color={color} roughness={0.7} flatShading />
+          </mesh>
+          <mesh position={[-0.55, 0, 0]} scale={[1, 0.95, 0.85]} castShadow>
+            <icosahedronGeometry args={[0.42, 2]} />
+            <meshStandardMaterial color={color} roughness={0.7} flatShading />
           </mesh>
         </group>
       )}

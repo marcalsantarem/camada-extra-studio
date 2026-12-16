@@ -5,6 +5,7 @@ import { resolveColor } from "../../lib/color";
 import { lerp3 } from "../../lib/time";
 import { drawEmu } from "./emuDraw";
 import { drawPigeon } from "./pigeonDraw";
+import { drawGila } from "./gilaDraw";
 import { activeAt, CANVAS_H, CANVAS_W, drawStickBean, FACES, FEET_Y, isBlinking, poseFor } from "./stickBeanDraw";
 
 const UNIT_PX = 240;
@@ -48,7 +49,7 @@ export const StickBeanCharacter: React.FC<{
 
   useLayoutEffect(() => {
     const ctx = canvas.getContext("2d")!;
-    const draw = spec.species === "emu" ? drawEmu : spec.species === "pigeon" ? drawPigeon : drawStickBean;
+    const draw = spec.species === "emu" ? drawEmu : spec.species === "pigeon" ? drawPigeon : spec.species === "gila" ? drawGila : drawStickBean;
     draw(ctx, {
       face: FACES[expr.expression],
       pose,

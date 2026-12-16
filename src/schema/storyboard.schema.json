@@ -567,6 +567,68 @@
               },
               "kind": {
                 "type": "string",
+                "const": "volume"
+              },
+              "label": {
+                "type": "string"
+              },
+              "keys": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "atMs": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 9007199254740991
+                    },
+                    "value": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 10
+                    }
+                  },
+                  "required": [
+                    "atMs",
+                    "value"
+                  ]
+                }
+              },
+              "color": {
+                "default": "#22C55E",
+                "type": "string"
+              }
+            },
+            "required": [
+              "startMs",
+              "endMs",
+              "kind",
+              "label",
+              "keys"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "startMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "endMs": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "y": {
+                "default": 0.3,
+                "type": "number",
+                "minimum": 0.08,
+                "maximum": 0.66
+              },
+              "kind": {
+                "type": "string",
                 "const": "callout"
               },
               "text": {
@@ -1040,7 +1102,8 @@
                       "enum": [
                         "stickbean",
                         "emu",
-                        "pigeon"
+                        "pigeon",
+                        "gila"
                       ]
                     },
                     "position": {
@@ -1323,7 +1386,11 @@
                             "airplane",
                             "rock",
                             "paper",
-                            "ac_unit"
+                            "ac_unit",
+                            "pen",
+                            "brain",
+                            "stomach",
+                            "pancreas"
                           ]
                         },
                         "position": {
