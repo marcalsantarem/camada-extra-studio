@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publicação agendada de Shorts no YouTube (@camadaextratv) — slots 7h e 18h (Brasília).
+"""Publicação agendada de Shorts no YouTube (@camadaextratv) — slots 7h, 12h, 18h e 22h (Brasília).
 
 O script:
   1. Resolve o vídeo a partir de um <slug> (out/<slug>.mp4) ou caminho/nome de arquivo .mp4.
@@ -40,8 +40,31 @@ from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
+try:  # ambiente com proxy HTTP (ex.: VM): httplib2 não atravessa o proxy
+    import google_auth_httplib2
+    import httplib2
+    import requests as _requests
+
+    class _RequestsHttp:
+        """Transporte compatível com httplib2 usando requests (respeita *_proxy)."""
+
+        def __init__(self):
+            self._session = _requests.Session()
+
+        def request(self, uri, method="GET", body=None, headers=None, **kwargs):
+            resp = self._session.request(method, uri, data=body, headers=headers or {}, timeout=120)
+            info = httplib2.Response({k.lower(): v for k, v in resp.headers.items()})
+            info.status = resp.status_code
+            info.reason = resp.reason
+            return info, resp.content
+
+except ImportError:  # pragma: no cover
+    google_auth_httplib2 = None
+    httplib2 = None
+    _RequestsHttp = None
+
 ROOT = Path(__file__).resolve().parent.parent
-HORARIOS = [7, 18]  # horas (Brasília) em que os vídeos ficam públicos
+HORARIOS = [7, 12, 18, 22]  # horas (Brasília) em que os vídeos ficam públicos
 FUSO = ZoneInfo("America/Sao_Paulo")
 MARGEM_MINUTOS = 30
 VIDEOS_CONSULTADOS = 50
@@ -164,8 +187,8 @@ def build_metadata(video_path: Path, slug: str | None, title_override: str | Non
     }
 
 
-def ultimo_agendamento(youtube) -> datetime | None:
-    """Retorna o publishAt mais distante no futuro (ou None se não houver)."""
+def agendamentos(youtube) -> set[datetime]:
+    """Retorna os publishAt futuros já ocupados no canal."""
     canal = youtube.channels().list(part="contentDetails,snippet", mine=True).execute()
     items = canal.get("items") or []
     if not items:
@@ -183,10 +206,11 @@ def ultimo_agendamento(youtube) -> datetime | None:
     ids = [i["contentDetails"]["videoId"] for i in itens]
     if not ids:
         print("Nenhum vídeo encontrado no canal.")
-        return None
+        return set()
 
     videos = youtube.videos().list(part="status,snippet", id=",".join(ids)).execute()
     agora = datetime.now(timezone.utc)
+    ocupados: set[datetime] = set()
     ultimo: datetime | None = None
     titulo = ""
     for v in videos.get("items", []):
@@ -194,25 +218,28 @@ def ultimo_agendamento(youtube) -> datetime | None:
         if not publish_at:
             continue
         data = datetime.fromisoformat(publish_at.replace("Z", "+00:00"))
-        if data > agora and (ultimo is None or data > ultimo):
-            ultimo = data
-            titulo = v["snippet"]["title"]
+        if data > agora:
+            ocupados.add(data.astimezone(FUSO))
+            if ultimo is None or data > ultimo:
+                ultimo = data
+                titulo = v["snippet"]["title"]
 
     if ultimo:
         print(f"Último agendado: '{titulo}' em {ultimo.astimezone(FUSO):%d/%m/%Y %H:%M} (Brasília)")
     else:
         print("Nenhum vídeo agendado no futuro no momento.")
-    return ultimo
+    return ocupados
 
 
-def proximo_horario(depois_de: datetime) -> datetime:
-    """Próximo horário livre na lista HORARIOS estritamente depois de 'depois_de'."""
+def proximo_horario(depois_de: datetime, ocupados: set[datetime] | None = None) -> datetime:
+    """Primeiro slot de HORARIOS depois de 'depois_de' que não esteja ocupado."""
     base = depois_de.astimezone(FUSO)
+    ocupados = ocupados or set()
     dia = base.date()
     for _ in range(366):
         for h in sorted(HORARIOS):
             candidato = datetime(dia.year, dia.month, dia.day, h, 0, tzinfo=FUSO)
-            if candidato > base:
+            if candidato > base and candidato not in ocupados:
                 return candidato
         dia += timedelta(days=1)
     raise RuntimeError("Não achei horário livre.")
@@ -326,7 +353,12 @@ def main() -> int:
         if args.dry_run:
             print("[DRY-RUN] Nenhuma capa foi enviada.")
             return 0
-        youtube = build("youtube", "v3", credentials=autenticar())
+        creds = autenticar()
+        if _RequestsHttp is not None and (os.environ.get("https_proxy") or os.environ.get("HTTPS_PROXY")):
+            http = google_auth_httplib2.AuthorizedHttp(creds, http=_RequestsHttp())
+            youtube = build("youtube", "v3", http=http)
+        else:
+            youtube = build("youtube", "v3", credentials=creds)
         if aplicar_capa(youtube, registro["videoId"], capa):
             registro["thumbnail"] = str(capa.relative_to(ROOT)) if capa.is_relative_to(ROOT) else str(capa)
             pub_record.write_text(json.dumps(registro, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -342,12 +374,16 @@ def main() -> int:
         )
 
     meta = build_metadata(video_path, slug, args.title, args.description)
-    youtube = build("youtube", "v3", credentials=autenticar())
+    creds = autenticar()
+    if _RequestsHttp is not None and (os.environ.get("https_proxy") or os.environ.get("HTTPS_PROXY")):
+        http = google_auth_httplib2.AuthorizedHttp(creds, http=_RequestsHttp())
+        youtube = build("youtube", "v3", http=http)
+    else:
+        youtube = build("youtube", "v3", credentials=creds)
 
     minimo = datetime.now(timezone.utc) + timedelta(minutes=MARGEM_MINUTOS)
-    ultimo = ultimo_agendamento(youtube)
-    referencia = max(minimo, ultimo) if ultimo else minimo
-    quando = proximo_horario(referencia)
+    ocupados = agendamentos(youtube)
+    quando = proximo_horario(minimo, ocupados)
 
     print(f"Arquivo   : {video_path}")
     print(f"Título    : {meta['title']} ({len(meta['title'])}/100)")

@@ -26,7 +26,7 @@ Requisitos: Node 18+, Python 3.10+, FFmpeg. O render 3D usa WebGL via ANGLE/Swif
 | 6. Prévia | `npm run qa:sheet -- <slug> [--safe]` | `out/qa/<slug>/contact_sheet.jpg` |
 | 7. Render | `npx remotion render src/index.ts CamadaExtraShort out/<slug>.mp4 --props='{"storyboardPath":"episodes/<slug>/storyboard.json"}'` | MP4 1080x1920 30fps |
 | 8. QA | skill `camada-extra-qa` | `episodes/<slug>/qa/report.md` |
-| 9. Publicação | skill `camada-extra-publicar` / `python3 scripts/publish_youtube.py <slug>` | agendamento 7h/18h (Brasília) + `episodes/<slug>/publish.json` |
+| 9. Publicação | skill `camada-extra-publicar` / `python3 scripts/publish_youtube.py <slug>` | agendamento 7h/12h/18h/22h (Brasília) + `episodes/<slug>/publish.json` |
 
 Estúdio interativo: `npm run studio`.
 

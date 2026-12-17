@@ -1,11 +1,11 @@
 ---
 name: camada-extra-publicar
-description: Etapa final obrigatória após gerar/renderizar qualquer vídeo do Camada Extra e comando direto de envio para o YouTube. Ao terminar um vídeo, apresenta na conversa o arquivo .mp4 final, o título escolhido (≤ 100 caracteres) e o próximo horário livre (7h ou 18h, Brasília), e pergunta explicitamente se já deve publicar ou não. Também permite publicar qualquer vídeo sob demanda quando o usuário pede para enviar/publicar passando o nome ou slug (ex.: "envie <slug>", "publique <nome>.mp4").
+description: Etapa final obrigatória após gerar/renderizar qualquer vídeo do Camada Extra e comando direto de envio para o YouTube. Ao terminar um vídeo, apresenta na conversa o arquivo .mp4 final, o título escolhido (≤ 100 caracteres) e o próximo horário livre (7h, 12h, 18h ou 22h, Brasília), e pergunta explicitamente se já deve publicar ou não. Também permite publicar qualquer vídeo sob demanda quando o usuário pede para enviar/publicar passando o nome ou slug (ex.: "envie <slug>", "publique <nome>.mp4").
 ---
 
 # Publicação no YouTube — Camada Extra (@camadaextratv)
 
-Usa `scripts/publish_youtube.py`, que consulta a fila real do canal e agenda automaticamente no próximo slot livre (**07:00** ou **18:00**, horário de Brasília, com margem mínima de 30 min).
+Usa `scripts/publish_youtube.py`, que consulta a fila real do canal e agenda automaticamente no próximo slot livre (**07:00**, **12:00**, **18:00** ou **22:00**, horário de Brasília, com margem mínima de 30 min).
 
 ---
 
@@ -45,7 +45,7 @@ Quando o usuário pedir explicitamente para enviar ou publicar um vídeo pelo no
 2. Ao concluir, devolva ao usuário:
    - A URL publicada (`https://youtu.be/<videoId>`),
    - O título enviado,
-   - A data e hora agendada em Brasília (`07:00` ou `18:00`).
+   - A data e hora agendada em Brasília (`07:00`, `12:00`, `18:00` ou `22:00`).
 
 ---
 
