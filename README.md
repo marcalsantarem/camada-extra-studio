@@ -54,3 +54,5 @@ docs/               style-guide-camada-extra.md + análise das referências
 ## Episódio de teste
 
 `episodes/smoke-test/` é um teste de 8s que exercita todos os componentes. Serve de exemplo de storyboard e de teste de regressão.
+
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIN6kbQWuO4YhRY74o5FM+pX2lr4dJL9RRtZEpLLcptK4 hatch
