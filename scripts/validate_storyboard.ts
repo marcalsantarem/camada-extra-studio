@@ -9,6 +9,8 @@ import { resolve } from "node:path";
 import { Storyboard, type StoryboardSpec } from "../src/schema/storyboard.types";
 import { PerspectiveCamera, Vector3 } from "three";
 import { cameraAt } from "../src/components/world/CameraRig";
+import { resolveLayout } from "../src/layout/occupancy";
+import { assignBiomes } from "../src/components/world/biomes";
 import { floorHeightAt } from "../src/components/world/floor";
 
 const ROOT = resolve(import.meta.dirname, "..");
@@ -58,6 +60,81 @@ for (const s of sb.scenes) {
   }
 }
 
+// 1b) Inventário de imagens reais (scripts/fetch_broll.py → broll/report.json), feito ANTES da montagem.
+//     O que não foi encontrado não pode aparecer como substituto genérico (totem, bloco, silhueta, placa com o nome).
+{
+  const epDir = resolve(ROOT, file, "..");
+  const reportPath = resolve(epDir, "broll/report.json");
+  const manifestPath = resolve(epDir, "broll/manifest.json");
+  type Item = {
+    subject: string; kind: string; essential: boolean; status: "ok" | "parcial" | "faltando"; files: string[]; confidence: string[]; planoB?: string;
+    verificado?: boolean; fontesSemResposta?: string[];
+  };
+  const report: { items: Record<string, Item> } | null = existsSync(reportPath) ? JSON.parse(readFileSync(reportPath, "utf8")) : null;
+  const manifest: Record<string, { url: string }> = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, "utf8")) : {};
+  const fileName = (p: string) => p.split("/").pop()!;
+  const archival = sb.scenes.filter((s) => s.sceneType !== "three_3d");
+  if (archival.length && !report)
+    warnings.push(`sem inventário de imagens: rode python3 scripts/fetch_broll.py <slug> --from-file ANTES de montar as cenas (gera broll/report.json)`);
+  for (const s of sb.scenes) {
+    if (s.sceneType === "three_3d" || !report) continue;
+    const m = manifest[fileName(s.image)];
+    if (!m) warnings.push(`${s.id}: imagem ${fileName(s.image)} não veio do inventário (broll/manifest.json) — procedência/crédito não conferidos`);
+    else if (m.url !== s.credit.url) warnings.push(`${s.id}: crédito diferente do manifest para ${fileName(s.image)} — copie do manifest sem alterar`);
+    const low = Object.values(report.items).find((it) => it.files.some((f, i) => fileName(f) === fileName(s.image) && it.confidence[i] !== "alta"));
+    if (low) warnings.push(`${s.id}: ${fileName(s.image)} tem confiança média de ser "${low.subject}" — abra a imagem e confirme antes de usar`);
+  }
+
+  if (report && existsSync(pub(sb.audio.captions))) {
+    const caps = JSON.parse(readFileSync(pub(sb.audio.captions), "utf8")) as { text: string; startMs: number; endMs: number }[];
+    const n = (w: string) => w.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, "");
+    const STOPW = new Set(["de", "da", "do", "das", "dos", "the", "of", "la", "le", "von", "van"]);
+    const STANDIN = /totem|placeholder|silhueta|silhouette|retrato|foto|photo|pessoa|person|figura|generic|manequim|dummy|vulto/i;
+    for (const [id, it] of Object.entries(report.items)) {
+      if (it.status !== "faltando") continue;
+      if (it.verificado === false && it.essential)
+        warnings.push(`"${it.subject}" (${id}) faltando sem verificação completa (${(it.fontesSemResposta ?? []).join(", ")} não responderam): tente de novo com fetch_broll.py --only ${id}; se continuar faltando, siga o plano B`);
+      const toks = it.subject.split(/[\s-]+/).map(n).filter((t) => t.length > 2 && !STOPW.has(t));
+      const key = it.kind === "pessoa" ? toks.slice(-1) : toks; // pessoa: o sobrenome basta
+      const hits = caps.filter((c) => key.some((t) => n(c.text) === t || n(c.text).startsWith(t)));
+      const what = `"${it.subject}" (${id}, sem imagem real)`;
+      if (!hits.length) {
+        if (it.essential) warnings.push(`${what}: item essencial faltando — confirme que a cena foi redirigida (plano B: ${it.planoB || "não definido"})`);
+        continue;
+      }
+      const named = (txt: string) => key.some((t) => n(txt).includes(t));
+      const flagged = new Set<string>();
+      for (const h of hits) {
+        for (const sc of sb.scenes) {
+          if (sc.sceneType !== "three_3d" || h.endMs < sc.startMs || h.startMs > sc.endMs || flagged.has(sc.id)) continue;
+          const standIns = sc.props.filter(
+            (p) =>
+              STANDIN.test(p.id) ||
+              named(p.id) ||
+              (p.type === "sign" && named(p.text)) ||
+              (p.type === "block" && p.size[1] >= 1.2 && Math.max(p.size[0], p.size[2]) <= 0.9),
+          );
+          const signs = sc.labels.filter((l) => named(l.text));
+          if (!standIns.length && !signs.length) continue;
+          flagged.add(sc.id);
+          errors.push(
+            `${sc.id} @ ${fmt(h.startMs)}: a narração cita ${what} e a cena mostra um substituto genérico (${[...standIns.map((p) => p.id), ...signs.map((l) => `rótulo "${l.text}"`)].join(", ")}). ` +
+              `Redirija a cena para não precisar da imagem (plano B: ${it.planoB || "defina no broll_queries.json"})`,
+          );
+        }
+      }
+    }
+  }
+}
+
+// Totem: bloco alto e fino isolado quase sempre é "alguém/algo" que não tinha imagem
+for (const sc of sb.scenes) {
+  if (sc.sceneType !== "three_3d") continue;
+  for (const p of sc.props)
+    if (p.type === "block" && p.size[1] >= 1.2 && Math.max(p.size[0], p.size[2]) <= 0.9)
+      warnings.push(`${sc.id}: bloco "${p.id}" alto e fino parece um totem/substituto — se representa pessoa ou objeto sem imagem, redirija a cena (nada genérico)`);
+}
+
 // 2) Duração
 if (!pilot && (sb.durationMs < 65000 || sb.durationMs > 80000)) errors.push(`duração ${fmt(sb.durationMs)} fora de 65–80s`);
 
@@ -80,9 +157,6 @@ changes.push(sb.durationMs);
 for (const g of sb.graphics) {
   if (g.endMs <= g.startMs || g.endMs > sb.durationMs) errors.push(`graphic ${g.kind} @ ${fmt(g.startMs)} com tempos inválidos`);
   if (g.kind === "pattern_grid" && g.highlightCount > g.total) errors.push(`pattern_grid @ ${fmt(g.startMs)}: highlightCount > total`);
-  for (const h of sb.graphics)
-    if (h !== g && h.startMs > g.startMs && h.startMs < g.endMs && Math.abs(h.y - g.y) < 0.12)
-      warnings.push(`graphics ${g.kind} e ${h.kind} se sobrepõem em ${fmt(h.startMs)}`);
 }
 // rewind pede rótulo (o ano para onde volta)
 // ── Enquadramento dos personagens 3D: pés dentro do piso (palco), pés/cabeça fora do quadro ou atrás da UI do Shorts.
@@ -137,6 +211,22 @@ for (const g of sb.graphics) {
   }
 }
 
+// ── Sobreposições: o motor (resolveLayout) move gráficos/carimbos/legenda para fora do personagem;
+// aqui lista o que foi movido e o que ficou sem solução.
+{
+  // ambiente (bioma) de cada cena aberta: escolhido no storyboard ou deduzido do assunto
+  let caps: { text: string; startMs: number; endMs: number }[] = [];
+  try {
+    caps = JSON.parse(readFileSync(resolve(ROOT, sb.audio.captions), "utf8"));
+  } catch {
+    caps = [];
+  }
+  for (const b of assignBiomes(sb, caps).report)
+    console.log(`🌍 ${b.sceneId}: ${b.biome}${b.auto ? ` (automático — ${b.reason})` : ""}`);
+  const lay = resolveLayout(sb);
+  for (const m of lay.moves) console.log(`↪ layout: ${m}`);
+  for (const c of lay.conflicts) warnings.push(`sobreposição: ${c}`);
+}
 for (const s of sb.scenes) if (s.transitionIn === "rewind" && !s.transitionLabel) warnings.push(`rewind em ${s.id} sem transitionLabel (ex.: "1994")`);
 for (const st of sb.stamps)
   if (st.x < 0.2 || st.x > 0.75 || st.y < 0.12 || st.y > 0.62)

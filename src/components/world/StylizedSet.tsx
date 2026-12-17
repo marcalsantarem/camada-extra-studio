@@ -55,7 +55,7 @@ const Building: React.FC<{ position: [number, number, number]; size: [number, nu
 );
 
 /** Textura de manchas (grama, terra, concreto): quebra o chão liso sem custo de asset. */
-const speckle = (color: string, seed: string) => {
+export const speckle = (color: string, seed: string, repeat = 90) => {
   const c = document.createElement("canvas");
   c.width = c.height = 256;
   const ctx = c.getContext("2d")!;
@@ -71,12 +71,12 @@ const speckle = (color: string, seed: string) => {
   const t = new CanvasTexture(c);
   t.colorSpace = SRGBColorSpace;
   t.wrapS = t.wrapT = RepeatWrapping;
-  t.repeat.set(90, 90);
+  t.repeat.set(repeat, repeat);
   t.anisotropy = 8;
   return t;
 };
 
-const Ground: React.FC<{ color: string }> = ({ color }) => {
+export const Ground: React.FC<{ color: string }> = ({ color }) => {
   const map = useMemo(() => speckle(color, color), [color]);
   return (
     <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
@@ -86,7 +86,7 @@ const Ground: React.FC<{ color: string }> = ({ color }) => {
   );
 };
 
-const Road: React.FC<{ width?: number; length?: number }> = ({ width = 6, length = 400 }) => (
+export const Road: React.FC<{ width?: number; length?: number }> = ({ width = 6, length = 400 }) => (
   <group>
     <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.01, 0]} receiveShadow>
       <planeGeometry args={[width, length]} />

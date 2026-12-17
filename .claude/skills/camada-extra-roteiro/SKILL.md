@@ -14,6 +14,7 @@ Antes de escrever, leia `docs/style-guide-camada-extra.md` (seções 2, 4 e 5). 
 1. `roteiro.md`: o roteiro anotado (formato abaixo)
 2. `narration.txt`: **só o texto falado**, sem marcações, pronto para `scripts/audio_pipeline.py`
 3. `broll_queries.json`: buscas para `scripts/fetch_broll.py --from-file`
+4. **Inventário de imagens antes de fechar o texto**: rode `python3 scripts/fetch_broll.py <slug> --from-file` **antes da narração** e leia o resumo (`broll/report.json`). Para cada item `faltando`, reescreva a direção (e, se preciso, a frase) conforme o plano B abaixo. Só então gere a narração.
 
 `<slug>`: minúsculas, números e hífens (ex.: `santos-dumont-14bis`).
 
@@ -143,13 +144,39 @@ slug: <slug> · hostVariant: aviador · estrutura: classica · duração alvo: 7
 - **Tipo**: `3D`, `BROLL`, `BROLL+HOST` (com `hostOverlay`) ou `PIP`.
 - **Visual**: o que a câmera mostra (plano + `hostVariant` + `expression` + `movement` + gag + gráfico de `camada-extra-motion`). Pense no `shot-director`: tamanho de plano, movimento, ponto de vista.
 - **SFX**: apenas IDs de `assets/sfx/manifest.json`: `whoosh_fast`, `whoosh_heavy`, `pop_in`, `pop_out`, `slide_whistle_up`, `boing`, `ding_idea`, `record_scratch`, `vine_boom_soft`, `sweat_drop`, `crowd_gasp`, `cash_register`, `crash_car`, `wood_splinter`, `cannon_boom`, `fire_ignite`, `metal_clang`, `camera_click`, `sub_bass_drop`, `tension_riser`, `stamp_hit`, `tape_rewind`, `fuel_pour`, `cash_tick`. Trilha: `bgm_quirky` (humor/escalada) ou `bgm_mystery` (suspense).
-- **B-roll (query)**: termos em inglês/francês/português que funcionem no Wikimedia Commons / Internet Archive (nome + lugar + ano; nome do fotógrafo ajuda).
+- **B-roll (query)**: termos em inglês/francês/português e no idioma original do assunto (nome + lugar + ano; nome do fotógrafo ajuda). Cada linha com B-roll vira um item em `broll_queries.json`.
 
 ## `broll_queries.json`
 
 ```json
-[{ "id": "14bis_voo", "query": "Santos-Dumont 14-bis Bagatelle 1906", "count": 2 }]
+[{
+  "id": "yamaguchi_retrato",
+  "subject": "Tsutomu Yamaguchi",
+  "kind": "pessoa",
+  "query": "Tsutomu Yamaguchi",
+  "alt": ["山口彊", "Yamaguchi hibakusha Nagasaki 1945"],
+  "count": 2,
+  "essential": true,
+  "planoB": "sem foto: a cena passa a ser o host em 3D contando, com carimbo 'SOBREVIVEU 2X' e o mapa Hiroshima → Nagasaki (flow_nodes); a frase 'olha a cara dele' sai do texto"
+}]
 ```
+
+- `subject`: nome exato do assunto. O buscador confere se a imagem é mesmo dele (pessoa exige o sobrenome na descrição/categoria) e descarta homônimos.
+- `kind`: `pessoa`, `lugar`, `evento`, `documento`, `objeto`, `obra` (pintura, gravura), `espaco` (NASA) ou `generico`. Define a ordem das fontes: Wikidata, Wikipedia (só imagem livre), Wikimedia Commons (busca + categorias), Openverse, Library of Congress, NASA, Met, Art Institute of Chicago, Internet Archive, Pixabay (Pixabay só para objeto/lugar).
+- `alt`: outras grafias, nome no idioma original, termo de época, evento + ano. Aumenta muito a chance de achar.
+- `essential: true` quando a cena só funciona com aquela imagem (o rosto da pessoa, o documento citado).
+- `planoB`: **obrigatório em todo item essencial**. É a direção da cena se a imagem não existir, e precisa funcionar **sem imagem nenhuma**.
+
+### Plano B: mude a cena, não a imagem
+
+Quando uma imagem real não existe, a cena **muda de direção**. Ela não ganha um substituto. Na ordem de preferência:
+
+1. **Mostrar outra coisa que a frase também diz**: a consequência, o lugar, a data, o número. Por exemplo, "Yamaguchi sobreviveu às duas bombas" vira o mapa Hiroshima → Nagasaki com "3 DIAS" e o carimbo "SOBREVIVEU 2X".
+2. **Host conta em 3D**: o explicador reage, com cenário do bioma certo, `graphics` com o nome e a data (cartela, `title_card`, `stat`), e gag visual.
+3. **Foto real de contexto que o inventário achou**: a cidade, o objeto, o evento. Só se ela serve à frase e não finge ser o que falta. Nunca use a foto de outra pessoa como se fosse a pessoa citada.
+4. **Reescrever a frase**: se o texto pede a imagem ("olha a cara dele", "essa é a carta"), troque a frase antes de gerar a narração.
+
+**Proibido como plano B:** totem, bloco, silhueta, boneco genérico ou placa com o nome no lugar da pessoa ou do objeto; foto de banco de imagens representando alguém real; imagem aleatória "parecida". O `validate_storyboard` dá **erro** quando a narração cita um item `faltando` e a cena mostra um substituto desses.
 
 ## Checklist antes de entregar
 
@@ -165,6 +192,7 @@ slug: <slug> · hostVariant: aviador · estrutura: classica · duração alvo: 7
 - [ ] 2–3 gags visuais com texto em prop ou motion graphic expressivo (`camada-extra-motion`)
 - [ ] Seção `## Fatos` com fonte verificável para todos os nomes, datas e números
 - [ ] Pergunta de virada + nome do fenômeno + explicação com fato verificável
-- [ ] 30–40% do tempo em BROLL / BROLL+HOST, cada foto com query
+- [ ] 30–40% do tempo em BROLL / BROLL+HOST, cada foto com query (`subject`, `kind`, `alt`)
+- [ ] Inventário rodado antes da narração; todo item essencial tem `planoB`, e o que veio `faltando` já está redirigido no roteiro
 - [ ] Punchline que fecha o loop com o gancho
 - [ ] SFX só com IDs válidos

@@ -1,0 +1,2692 @@
+{
+  "slug": "teste-cenarios",
+  "title": "Teste de cenários",
+  "format": "vertical",
+  "fps": 30,
+  "badge": "HISTORIA",
+  "hostVariant": "explorador",
+  "estrutura": "antes_depois",
+  "durationMs": 36000,
+  "audio": {
+    "narration": "episodes/teste-cenarios/audio/narration.mp3",
+    "captions": "episodes/teste-cenarios/audio/captions.json"
+  },
+  "graphics": [],
+  "scenes": [
+    {
+      "id": "deserto",
+      "sceneType": "three_3d",
+      "startMs": 0,
+      "endMs": 1000,
+      "setting": "field",
+      "note": "Caravana de camelos atravessando as dunas do Saara",
+      "sky": [
+        {
+          "atMs": 0,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 0,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 1000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 0,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 0,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "egito",
+      "sceneType": "three_3d",
+      "startMs": 1000,
+      "endMs": 2000,
+      "setting": "field",
+      "note": "A pirâmide de Quéops no Egito dos faraós",
+      "sky": [
+        {
+          "atMs": 1000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 1000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 2000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h0",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 1000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 1000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "landmark",
+          "id": "pir",
+          "kind": "piramide",
+          "position": [
+            3.5,
+            0,
+            -9
+          ],
+          "scale": 2.2
+        }
+      ],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "artico",
+      "sceneType": "three_3d",
+      "startMs": 2000,
+      "endMs": 3000,
+      "setting": "field",
+      "note": "Expedição ao Polo Norte entre icebergs",
+      "sky": [
+        {
+          "atMs": 2000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 2000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 3000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 2000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 2000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "batalha",
+      "sceneType": "three_3d",
+      "startMs": 3000,
+      "endMs": 4000,
+      "setting": "field",
+      "note": "Soldados nas trincheiras da Primeira Guerra",
+      "sky": [
+        {
+          "atMs": 3000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 3000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 4000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 3000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 3000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "praia",
+      "sceneType": "three_3d",
+      "startMs": 4000,
+      "endMs": 5000,
+      "setting": "field",
+      "note": "Banhistas tomando sol em Copacabana",
+      "sky": [
+        {
+          "atMs": 4000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 4000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 5000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 4000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 4000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "fundo",
+      "sceneType": "three_3d",
+      "startMs": 5000,
+      "endMs": 6000,
+      "setting": "field",
+      "note": "Mergulhador no fundo do mar entre corais",
+      "sky": [
+        {
+          "atMs": 5000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 5000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 6000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 5000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 5000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "vila",
+      "sceneType": "three_3d",
+      "startMs": 6000,
+      "endMs": 7000,
+      "setting": "field",
+      "note": "Na praça do vilarejo, os vizinhos comentam",
+      "sky": [
+        {
+          "atMs": 6000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 6000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 7000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 6000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 6000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "metropole",
+      "sceneType": "three_3d",
+      "startMs": 7000,
+      "endMs": 8000,
+      "setting": "field",
+      "note": "Trânsito em Nova York entre arranha-céus",
+      "sky": [
+        {
+          "atMs": 7000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 7000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 8000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 7000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 7000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "sala",
+      "sceneType": "three_3d",
+      "startMs": 8000,
+      "endMs": 9000,
+      "setting": "field",
+      "note": "A família assiste TV no sofá da sala de estar",
+      "sky": [
+        {
+          "atMs": 8000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 8000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 9000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 8000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 8000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "restaurante",
+      "sceneType": "three_3d",
+      "startMs": 9000,
+      "endMs": 10000,
+      "setting": "field",
+      "note": "O garçom traz o cardápio no restaurante",
+      "sky": [
+        {
+          "atMs": 9000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 9000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 10000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 9000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 9000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "carro",
+      "sceneType": "three_3d",
+      "startMs": 10000,
+      "endMs": 11000,
+      "setting": "field",
+      "note": "O motorista ao volante numa viagem de carro",
+      "sky": [
+        {
+          "atMs": 10000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 10000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 11000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 10000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 10000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "escritorio",
+      "sceneType": "three_3d",
+      "startMs": 11000,
+      "endMs": 12000,
+      "setting": "field",
+      "note": "Reunião no escritório com o chefe",
+      "sky": [
+        {
+          "atMs": 11000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 11000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 12000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 11000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 11000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "fazenda",
+      "sceneType": "three_3d",
+      "startMs": 12000,
+      "endMs": 13000,
+      "setting": "field",
+      "note": "Colheita na plantação de milho da fazenda",
+      "sky": [
+        {
+          "atMs": 12000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 12000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 13000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 12000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 12000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "orbita",
+      "sceneType": "three_3d",
+      "startMs": 13000,
+      "endMs": 14000,
+      "setting": "field",
+      "note": "Astronauta em órbita na estação espacial",
+      "sky": [
+        {
+          "atMs": 13000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 13000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 14000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 13000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 13000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "estrelas",
+      "sceneType": "three_3d",
+      "startMs": 14000,
+      "endMs": 15000,
+      "setting": "field",
+      "note": "Observando as constelações no céu estrelado",
+      "sky": [
+        {
+          "atMs": 14000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 14000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 15000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 14000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 14000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "nave",
+      "sceneType": "three_3d",
+      "startMs": 15000,
+      "endMs": 16000,
+      "setting": "field",
+      "note": "Dentro da espaçonave, os alienígenas pilotam",
+      "sky": [
+        {
+          "atMs": 15000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 15000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 16000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 15000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 15000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "cozinha",
+      "sceneType": "three_3d",
+      "startMs": 16000,
+      "endMs": 17000,
+      "setting": "field",
+      "note": "Receita de bolo na cozinha, forno e fogão",
+      "sky": [
+        {
+          "atMs": 16000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 16000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 17000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 16000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 16000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "hospital",
+      "sceneType": "three_3d",
+      "startMs": 17000,
+      "endMs": 18000,
+      "setting": "field",
+      "note": "O médico examina o paciente no hospital",
+      "sky": [
+        {
+          "atMs": 17000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 17000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 18000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 17000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 17000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "lab",
+      "sceneType": "three_3d",
+      "startMs": 18000,
+      "endMs": 19000,
+      "setting": "field",
+      "note": "Cientista no laboratório com o microscópio",
+      "sky": [
+        {
+          "atMs": 18000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 18000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 19000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 18000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 18000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "aviao",
+      "sceneType": "three_3d",
+      "startMs": 19000,
+      "endMs": 20000,
+      "setting": "field",
+      "note": "Turbulência durante o voo de avião",
+      "sky": [
+        {
+          "atMs": 19000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 19000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 20000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 19000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 19000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "trem",
+      "sceneType": "three_3d",
+      "startMs": 20000,
+      "endMs": 21000,
+      "setting": "field",
+      "note": "Viagem no vagão do trem",
+      "sky": [
+        {
+          "atMs": 20000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 20000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 21000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 20000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 20000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "castelo",
+      "sceneType": "three_3d",
+      "startMs": 21000,
+      "endMs": 22000,
+      "setting": "field",
+      "note": "Cavaleiros diante do castelo medieval",
+      "sky": [
+        {
+          "atMs": 21000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 21000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 22000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 21000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 21000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "roma",
+      "sceneType": "three_3d",
+      "startMs": 22000,
+      "endMs": 23000,
+      "setting": "field",
+      "note": "Gladiadores no Coliseu de Roma",
+      "sky": [
+        {
+          "atMs": 22000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 22000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 23000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 22000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 22000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "oeste",
+      "sceneType": "three_3d",
+      "startMs": 23000,
+      "endMs": 24000,
+      "setting": "field",
+      "note": "Um xerife no velho oeste",
+      "sky": [
+        {
+          "atMs": 23000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 23000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 24000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 23000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 23000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "vulcao",
+      "sceneType": "three_3d",
+      "startMs": 24000,
+      "endMs": 25000,
+      "setting": "field",
+      "note": "A erupção do Vesúvio em Pompeia",
+      "sky": [
+        {
+          "atMs": 24000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 24000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 25000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 24000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 24000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "selva",
+      "sceneType": "three_3d",
+      "startMs": 25000,
+      "endMs": 26000,
+      "setting": "field",
+      "note": "Exploradores na selva amazônica",
+      "sky": [
+        {
+          "atMs": 25000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 25000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 26000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 25000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 25000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "lua",
+      "sceneType": "three_3d",
+      "startMs": 26000,
+      "endMs": 27000,
+      "setting": "field",
+      "note": "Armstrong pisa na Lua com a Apollo 11",
+      "sky": [
+        {
+          "atMs": 26000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 26000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 27000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 26000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 26000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "aula",
+      "sceneType": "three_3d",
+      "startMs": 27000,
+      "endMs": 28000,
+      "setting": "field",
+      "note": "A professora passa a prova na sala de aula",
+      "sky": [
+        {
+          "atMs": 27000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 27000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 28000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 27000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 27000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "estadio",
+      "sceneType": "three_3d",
+      "startMs": 28000,
+      "endMs": 29000,
+      "setting": "field",
+      "note": "Gol no Maracanã, a torcida explode",
+      "sky": [
+        {
+          "atMs": 28000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 28000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 29000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 28000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 28000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "lanche",
+      "sceneType": "three_3d",
+      "startMs": 29000,
+      "endMs": 30000,
+      "setting": "field",
+      "note": "Hambúrguer e batata frita na lanchonete",
+      "sky": [
+        {
+          "atMs": 29000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 29000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 30000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 29000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 29000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "mercado",
+      "sceneType": "three_3d",
+      "startMs": 30000,
+      "endMs": 31000,
+      "setting": "field",
+      "note": "Preços nas prateleiras do supermercado",
+      "sky": [
+        {
+          "atMs": 30000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 30000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 31000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 30000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 30000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "museu",
+      "sceneType": "three_3d",
+      "startMs": 31000,
+      "endMs": 32000,
+      "setting": "field",
+      "note": "A Mona Lisa no museu do Louvre",
+      "sky": [
+        {
+          "atMs": 31000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 31000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 32000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 31000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 31000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "biblioteca",
+      "sceneType": "three_3d",
+      "startMs": 32000,
+      "endMs": 33000,
+      "setting": "field",
+      "note": "Os livros raros da biblioteca",
+      "sky": [
+        {
+          "atMs": 32000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 32000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 33000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 32000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 32000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "cemiterio",
+      "sceneType": "three_3d",
+      "startMs": 33000,
+      "endMs": 34000,
+      "setting": "field",
+      "note": "Uma lenda de fantasma no cemitério",
+      "sky": [
+        {
+          "atMs": 33000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 33000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 34000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 33000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 33000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "caverna",
+      "sceneType": "three_3d",
+      "startMs": 34000,
+      "endMs": 35000,
+      "setting": "field",
+      "note": "Pinturas rupestres numa caverna",
+      "sky": [
+        {
+          "atMs": 34000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 34000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 35000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 34000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 34000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "tundra",
+      "sceneType": "three_3d",
+      "startMs": 35000,
+      "endMs": 36000,
+      "setting": "field",
+      "note": "Mamutes lanosos na era do gelo",
+      "sky": [
+        {
+          "atMs": 35000,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 35000,
+          "position": [
+            0,
+            1.7,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 36000,
+          "position": [
+            0.3,
+            1.7,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2
+          ],
+          "fov": 50,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "h1",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 35000,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 35000,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "transitionIn": "cut"
+    }
+  ]
+}

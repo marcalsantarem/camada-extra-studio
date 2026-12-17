@@ -8,6 +8,7 @@ import { activeAt } from "../characters/stickBeanDraw";
 import { HostOverlay2D } from "../characters/HostSprite";
 import { StickBean2D } from "../characters/StickBean2D";
 import { resolveColor } from "../../lib/color";
+import { sourceLine } from "../../lib/sourceSite";
 
 const useImageSize = (src: string) => {
   const [size, setSize] = useState<{ w: number; h: number } | null>(null);
@@ -46,10 +47,23 @@ const Grain: React.FC<{ amount: number; frame: number }> = ({ amount, frame }) =
  * destaque animado (#EF4444/#F59E0B) sincronizado (box, marker, spotlight, lens, circle),
  * rótulo técnico e crédito, e explicador oficial no canto (`hostOverlay` ou `hybrid_pip`).
  */
-export const ArchivalBRollScene: React.FC<{ scene: ArchivalSceneSpec }> = ({ scene }) => {
+export const ArchivalBRollScene: React.FC<{
+  scene: ArchivalSceneSpec;
+  /** intervalos em que o explicador sai de cena para dar lugar a um gráfico (resolveLayout) */
+  hostHide?: { startMs: number; endMs: number }[];
+  /** intervalos em que rótulo + crédito saem para dar lugar a um gráfico no topo */
+  labelHide?: { startMs: number; endMs: number }[];
+}> = ({ scene, hostHide = [], labelHide = [] }) => {
   const frame = useCurrentFrame();
   const { width, height, fps } = useVideoConfig();
   const ms = scene.startMs + framesToMs(frame, fps);
+  // explicador sai deslizando para a esquerda quando um gráfico precisa do canto dele (e volta depois)
+  const hideK = hostHide.reduce((k, h) => {
+    const inK = clamp01((ms - (h.startMs - 120)) / 260);
+    const outK = clamp01((ms - h.endMs) / 260);
+    return Math.max(k, easings.inOut(inK) * (1 - easings.inOut(outK)));
+  }, 0);
+  const labelK = labelHide.reduce((k, h) => Math.max(k, clamp01((ms - (h.startMs - 200)) / 200) * (1 - clamp01((ms - h.endMs) / 250))), 0);
   const src = scene.image.startsWith("http") ? scene.image : staticFile(scene.image);
   const size = useImageSize(src);
   const safe = getSafeZone(width, height);
@@ -70,6 +84,19 @@ export const ArchivalBRollScene: React.FC<{ scene: ArchivalSceneSpec }> = ({ sce
   const cy = height * 0.45;
   const rot = lerp(-1.2, 0.6, p);
   const transform = `translate(${cx}px, ${cy}px) rotate(${rot}deg) scale(${kb.s}) translate(${-kb.x * cardW}px, ${-kb.y * cardH}px)`;
+
+  // Linha "Fonte: site" logo abaixo da parte visível da foto, discreta, sem invadir a faixa da legenda
+  const src_ = sourceLine(scene.credit);
+  const border = 18 * kb.s;
+  const visRight = Math.min(cx + kb.s * (1 - kb.x) * cardW + border, width - safe.right);
+  const visBottom = cy + kb.s * (1 - kb.y) * cardH + border;
+  const capTop = safe.captionCenterY - height * 0.042 - 10; // topo da faixa padrão da legenda
+  const lineH = 34;
+  // com autor/licença a linha pode quebrar em 2 (alinhada à direita, sem chegar no explicador do canto esquerdo)
+  const srcMaxW = Math.min(width * 0.5, visRight - safe.left);
+  const lines = Math.ceil((src_.length * 14) / srcMaxW);
+  const below = visBottom + 10 + lineH * lines <= capTop;
+  const srcBottom = below ? visBottom + 10 + lineH * lines : Math.min(visBottom - border, capTop) - 10;
 
   // Entrada: "flash" de câmera nos 4 primeiros frames
   const flash = 1 - clamp01(frame / 4);
@@ -237,8 +264,8 @@ export const ArchivalBRollScene: React.FC<{ scene: ArchivalSceneSpec }> = ({ sce
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 45%, rgba(13,17,23,0.78) 100%)" }} />
       <Grain amount={scene.grain} frame={frame} />
 
-      {/* rótulo técnico + crédito (dentro da safe zone, abaixo do selo editorial) */}
-      <div style={{ position: "absolute", left: safe.left, top: safe.top + 84, display: "flex", flexDirection: "column", gap: 10, maxWidth: safe.rect.width }}>
+      {/* rótulo técnico (dentro da safe zone, abaixo do selo editorial) */}
+      <div style={{ position: "absolute", left: safe.left, top: safe.top + 84, display: "flex", flexDirection: "column", gap: 10, maxWidth: safe.rect.width, opacity: 1 - labelK }}>
         <div
           style={{
             alignSelf: "flex-start",
@@ -253,26 +280,37 @@ export const ArchivalBRollScene: React.FC<{ scene: ArchivalSceneSpec }> = ({ sce
         >
           {scene.label}
         </div>
-        <div
-          style={{
-            alignSelf: "flex-start",
-            fontFamily: fonts.mono,
-            fontWeight: 600,
-            fontSize: 26,
-            color: colors.surface,
-            background: "rgba(13,17,23,0.78)",
-            padding: "4px 10px",
-          }}
-        >
-          FONTE: {scene.credit.author} · {scene.credit.source} · {scene.credit.license}
-        </div>
       </div>
 
-      {scene.hostOverlay ? (
-        <HostOverlay2D spec={scene.hostOverlay} sceneStartMs={scene.startMs} ms={ms} safeLeft={safe.left} height={height} />
-      ) : (
-        scene.sceneType === "hybrid_pip" && <PipCharacter scene={scene} ms={ms} safeLeft={safe.left} height={height} />
-      )}
+      {/* fonte da imagem: só o site principal (com autor/licença quando a licença exige atribuição) */}
+      <div
+        style={{
+          position: "absolute",
+          bottom: height - srcBottom,
+          right: width - visRight + (below ? 0 : 14),
+          maxWidth: srcMaxW,
+          textAlign: "right",
+          fontFamily: fonts.mono,
+          fontSize: 23,
+          lineHeight: `${lineH - 8}px`,
+          color: "rgba(244,239,230,0.72)",
+          background: below ? "transparent" : "rgba(13,17,23,0.55)",
+          padding: below ? 0 : "3px 9px",
+          borderRadius: 4,
+          textShadow: "0 1px 3px rgba(0,0,0,0.85)",
+          letterSpacing: 0.3,
+        }}
+      >
+        {src_}
+      </div>
+
+      <div style={{ position: "absolute", inset: 0, transform: `translateX(${-hideK * (width * 0.5)}px)`, opacity: 1 - hideK }}>
+        {scene.hostOverlay ? (
+          <HostOverlay2D spec={scene.hostOverlay} sceneStartMs={scene.startMs} ms={ms} safeLeft={safe.left} height={height} />
+        ) : (
+          scene.sceneType === "hybrid_pip" && <PipCharacter scene={scene} ms={ms} safeLeft={safe.left} height={height} />
+        )}
+      </div>
 
       {flash > 0 && <AbsoluteFill style={{ background: "#FFFFFF", opacity: flash * 0.7 }} />}
     </AbsoluteFill>

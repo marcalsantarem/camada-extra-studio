@@ -39,7 +39,7 @@ export const MotionGraphics: React.FC<{ graphics: GraphicSpec[] }> = ({ graphics
       {graphics.map((g, i) => {
         if (ms < g.startMs || ms > g.endMs) return null;
         const { s, o } = popIn(ms, g.startMs, g.endMs);
-        const wrap = (child: React.ReactNode, x = 0.5, origin = "50% 50%") => (
+        const wrap = (child: React.ReactNode, x = g.cx ?? 0.5, origin = "50% 50%") => (
           <div
             key={i}
             style={{
@@ -453,6 +453,10 @@ export const MotionGraphics: React.FC<{ graphics: GraphicSpec[] }> = ({ graphics
             const n = g.nodes.length;
             const stepMs = 340;
             const wavePhase = ((ms - g.startMs) % 1800) / 1800;
+            // fonte encolhe para todos os nós caberem no cartão (antes o último vazava pela borda)
+            const chars = g.nodes.reduce((a, nd) => a + nd.label.length, 0);
+            const avail = W - 52 * sx - n * 44 * sx - (n - 1) * 40 * sx;
+            const nodeFont = Math.min((n >= 4 ? 30 : 36) * sx, avail / Math.max(1, chars * 0.6));
             return wrap(
               <div style={box({ width: W, padding: `${22 * sx}px ${26 * sx}px`, background: "rgba(13,17,23,0.92)" })}>
                 {g.title && (
@@ -479,7 +483,7 @@ export const MotionGraphics: React.FC<{ graphics: GraphicSpec[] }> = ({ graphics
                             boxShadow: lit > 0.5 ? `0 0 ${(12 + pulse * 10) * sx}px ${nodeCol}` : "none",
                             fontFamily: fonts.heading,
                             fontWeight: 700,
-                            fontSize: (n >= 4 ? 30 : 36) * sx,
+                            fontSize: nodeFont,
                             color: lit > 0.2 ? colors.ink : colors.surface,
                             whiteSpace: "nowrap",
                             transform: `scale(${0.92 + 0.08 * lit})`,

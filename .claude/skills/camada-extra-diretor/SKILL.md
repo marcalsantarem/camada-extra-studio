@@ -12,9 +12,14 @@ Combina três fontes:
 
 ## Fluxo
 
-1. **Pré-requisitos** em `episodes/<slug>/`: `roteiro.md`, `narration.txt`.
+1. **Pré-requisitos** em `episodes/<slug>/`: `roteiro.md`, `narration.txt`, `broll_queries.json` e o **inventário** `broll/report.json`. Se o inventário não existir, rode `python3 scripts/fetch_broll.py <slug> --from-file` **antes de qualquer cena**.
 2. **Narração**: `python3 scripts/audio_pipeline.py <slug>` gera `audio/narration.mp3` (-14 LUFS) e `audio/captions.json` (palavra por palavra). Leia `audio/audio_meta.json`: a duração da fala define `durationMs` (fala + 400–800ms de respiro final).
-3. **B-roll**: `python3 scripts/fetch_broll.py <slug> --from-file`. Abra as imagens (Read) e escolha as melhores. Use os créditos de `broll/manifest.json` **sem alterar**.
+3. **Inventário de imagens (antes de montar)**: leia `broll/report.json`. Cada item vem `ok`, `parcial` ou `faltando`.
+   - Abra as imagens (Read) e confirme que mostram o assunto. As de confiança `media` são obrigatórias de conferir.
+   - Use os créditos de `broll/manifest.json` **sem alterar**.
+   - Para cada item `faltando` (ou imagem que não é do assunto), **redirija a cena** com o `planoB` do item. Siga a ordem da skill de roteiro: mostrar outra coisa que a frase diz, host em 3D com gráficos, ou foto de contexto real.
+   - **Nunca** ponha totem, bloco, silhueta, boneco genérico ou placa com o nome no lugar da imagem que faltou. Se o texto dependia da imagem, volte ao roteiro e troque a frase antes da narração.
+   - Item `faltando` com `verificado: false`: alguma fonte não respondeu (limite de taxa). Tente de novo mais tarde, ou com outras grafias em `alt`: `python3 scripts/fetch_broll.py <slug> --from-file --only <id>`. Se continuar faltando, plano B.
 4. **Storyboard**: escreva `episodes/<slug>/storyboard.json` seguindo `src/schema/storyboard.types.ts` (tempos em **ms absolutos** do vídeo, inclusive dentro das cenas).
 5. **Validação**: `npx tsx scripts/validate_storyboard.ts episodes/<slug>/storyboard.json` (use `--pilot` para pilotos curtos). Zero erros; trate os avisos.
 6. **Prévia & QA**: `npx tsx scripts/qa_contact_sheet.ts <slug>` e olhe a folha. Depois passe para `camada-extra-qa`.
@@ -61,6 +66,7 @@ Novas: `rewind` (fita VHS voltando, OSD "◀◀ `transitionLabel`"; use para via
 - Catálogo: `assets/models/catalog.json` (261 modelos CC0 Kenney/Quaternius, ids `lp.*` e `furn.*`; `size` em metros do arquivo). Recrie com `npx tsx scripts/build_model_library.ts`. Créditos em `assets/models/CREDITS.md`.
 - `models[]`: `{id, model, position, rotationY, height}` — prefira `height` em metros (carro 1,3–1,5; árvore 3–6; prédio 8–13). Carros: `rotationY` 0 = frente para a câmera (+z), 1.5708 = frente para +x. Movimento: `moveTo` + `moveFromMs/moveToMs`.
 - `dressing` (padrão `true`): cada cenário já vem montado com árvores, cercas, prédios, móveis. `gas_station` traz cobertura, bombas ÁLCOOL/GASOLINA e totem.
+- `biome` (ambiente): catálogo de ~56 ambientes em `src/components/world/biomes.ts` — natureza (`deserto`, `artico`, `tundra`, `savana`, `selva`, `floresta`, `outono`, `montanha`, `vulcao`, `pantano`, `caverna`, `acampamento`, `fazenda`, `campo`), água (`praia`, `ilha`, `oceano`, `fundo_do_mar`, `porto`), histórico (`egito`, `ruinas`, `medieval`, `cemiterio`), guerra (`batalha`, `base_militar`), urbano (`cidade_pequena`, `cidade_grande`, `favela`, `estadio`), espaço (`lua`, `marte`, `espaco`, `ceu_estrelado`), interiores (`casa`, `cozinha`, `quarto`, `banheiro`, `restaurante`, `lanchonete`, `supermercado`, `escritorio`, `sala_de_aula`, `laboratorio`, `hospital`, `biblioteca`, `museu`, `fabrica`, `igreja`, `tribunal`, `estudio_tv`) e veículos (`carro`, `onibus`, `trem`, `aviao`, `nave`). Em `field`/`road` sem `biome`, o motor escolhe sozinho pela nota da cena, pela fala, pelas cenas vizinhas e pela narração inteira — escreva notas concretas ("garçom traz o cardápio no restaurante"), não genéricas. Confira as linhas `🌍` do validador; se errar, fixe `biome`. O campo genérico só deve aparecer quando o assunto for mesmo um campo. Nos interiores, personagens ficam entre z 0 e −2 (parede do fundo em z ≈ −5).
 - `labels[]`: texto dentro do mundo (letreiros, faixas, placas de bomba). `glow: true` para neon/LED. Texto com `\n` quebra linha. Deixe 10 cm à frente da superfície para não afundar no modelo.
 - `look`: `{bloom, ao, saturation, contrast, vignette}`. Flashback/passado: `saturation -0.25`, `vignette 0.6`. `hdri`: um de `assets/hdri` (padrão pelo céu/cenário).
 - Enquadramento vertical é estreito (fov 40–50 ≈ 22–28° na horizontal): personagens a mais de ~1,2 m do eixo da câmera saem do quadro.
@@ -68,6 +74,7 @@ Novas: `rewind` (fita VHS voltando, OSD "◀◀ `transitionLabel`"; use para via
 - `species`: `stickbean`, `emu`, `pigeon` (pombo: `scale` 0,4–0,6) ou `gila` (monstro-de-gila, lagarto comprido de perfil: `scale` 0,5–0,9; a cabeça fica ~0,6×scale à frente do centro). `position[1]` > 0 põe o personagem em cima de algo (caixote, poleiro, mesa, teto de van).
 - Cenário `stage` é um palco de **0,5 m de altura**. O motor já sobe automaticamente para o tampo do palco personagens, modelos e props com y abaixo de 0,5 (dentro do raio 7,2). A câmera não sobe sozinha: some +0,5 ao `position`/`lookAt` dela.
 - **Enquadramento sem corte:** os pés do personagem ficam no máximo a ~82% da altura do quadro (abaixo disso entram a legenda e a interface do Shorts) e a cabeça não encosta no topo. O `validate_storyboard` projeta pés e cabeça em 15/50/85% de cada cena e avisa "corpo cortado" ou "pés atrás da UI". Corrija todo aviso afastando a câmera ou subindo o `lookAt`. Plano fechado só com `closeUpExpression`.
+- **Nada na frente do personagem:** o motor (`src/layout/occupancy.ts`) calcula onde o personagem está em cada cena e desvia sozinho a legenda (para o lado livre ou abaixo dos pés), os gráficos e os carimbos (para o y/x livre mais próximo). Se for preciso, o selo/rótulo do topo some e o explicador do B-roll sai de cena enquanto o gráfico aparece. O `validate_storyboard` lista o que foi movido (`↪ layout`) e avisa `sobreposição:` quando não há lugar livre: aí reenquadre (personagem num lado do quadro) ou mude o tempo/tamanho do gráfico. `autoLayout: false` desliga (só para comparação).
 - Composição com gráficos: o topo (y 0,1–0,3) é dos `graphics`/carimbos. Deixe o `lookAt` da câmera ~1,3–1,45 m para a cabeça do personagem cair em ~0,33 do quadro. Sobre B-roll, ponha cartelas em y ≈ 0,56–0,58 (abaixo do cartão do filme).
 - `face_prop` com rosto: `box`, `barrel`, `balloon`, `rock`, `airplane`, `paper` (resma de papel), `ac_unit` (split de parede), `pen` (caneta injetora, ~2,5 m em scale 1: use 0,4–0,7), e órgãos para explicar o corpo: `brain`, `stomach`, `pancreas` (cores rosa/vermelho/amarelo; ficam escuros em céu `night`, prefira `day`).
 - `labels[]`: `bg: "transparent"` deixa só as letras (camadas de cor desalinhadas, texto sobre vidro); `rotationX: -1.5708` deita o texto sobre uma mesa.
@@ -107,7 +114,8 @@ Use 1 gráfico por ideia numérica; nunca dois na mesma faixa de `y` ao mesmo te
 - 1,5–3,5s por foto; `kenBurns` sempre em movimento (zoom 1.0 → 1.3–1.8 num detalhe).
 - `highlights[]` em coordenadas normalizadas `[x, y, w, h]`. Styles: `box`, `marker`, `spotlight`, **`lens`** (lupa nítida 1.12× sobre documento desfocado) e **`circle`** (traço circular desenhado à mão).
 - `hostOverlay`: `{ corner: "bottom-left", hostVariant, movement: "apontando", expression: "curioso", display: "sprite" | "expression" }` — preferencial em relação ao `hybrid_pip` legado para manter o explicador oficial comentando os B-rolls históricos.
-- `label`: `[ CIDADE · ANO ]`. `credit`: copie do manifest.
+- `label`: `[ CIDADE · ANO ]`. `credit`: copie do manifest (inclui `site`).
+- A linha discreta **"Fonte: site"** sai automaticamente embaixo de cada foto/vídeo (ex.: `Fonte: archive.org`, `Fonte: wikimedia.org`). Em licença CC BY / BY-SA ela também leva autor e licença, como a licença exige. Não escreva fonte em `label`, `graphics` nem carimbos.
 
 ## SFX (`sfx[]`)
 
@@ -122,7 +130,8 @@ Mapa no guia (seção 5). Regras: SFX no **movimento** (whoosh em todo whip/wipe
 - [ ] `validate_storyboard.ts` sem erros e sem aviso de "estrutura parecida demais"
 - [ ] `hostVariant` coerente com o tema + explicador presente em 3D e/ou `hostOverlay` nos B-rolls
 - [ ] Mediana entre composições ≤ 2,5s e nenhum trecho parado > 4s
-- [ ] 30–40% B-roll (exceto piloto) com créditos completos
+- [ ] 30–40% B-roll (exceto piloto) com créditos completos, todos vindos do inventário
+- [ ] Nenhum item `faltando` aparece como substituto genérico: a cena foi redirigida (plano B)
 - [ ] Cada troca de cena tem SFX; cada impacto tem partícula + SFX forte
 - [ ] Teste do mudo: cada item da coluna **Na tela** do roteiro virou `graphics`/`stamps`/`labels` no tempo da fala; o gancho aparece em 3 camadas (imagem + texto + fala) nos primeiros 2s
 - [ ] Folha de contato revisada (personagem no chão com sombra, recortes limpos, gráficos legíveis nos 3 estados, nada fora da safe zone)

@@ -1,0 +1,236 @@
+{
+ "items": {
+  "sp_fundacao": {
+   "subject": "Fundação de São Paulo",
+   "kind": "obra",
+   "query": "Fundação de São Paulo Antônio Parreiras",
+   "essential": false,
+   "status": "faltando",
+   "verificado": false,
+   "fontesSemResposta": [
+    "met",
+    "wikimedia",
+    "openverse"
+   ],
+   "files": [],
+   "confidence": [],
+   "tried": [
+    {
+     "fonte": "aic",
+     "resultados": 15,
+     "relevantes": 0
+    },
+    {
+     "fonte": "wikidata",
+     "resultados": 1,
+     "relevantes": 1
+    },
+    {
+     "fonte": "met",
+     "erro": "HTTPError: 410 Client Error: Gone for url: https://collectionapi.metmuseum.org/public/collection/v1/search?q=Funda%C3%A7%C3%A3o+de+"
+    },
+    {
+     "fonte": "wikimedia",
+     "erro": "HTTPError: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&list=searc"
+    },
+    {
+     "fonte": "openverse",
+     "erro": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Funda%C3%A7%C3%A3o+de+S%C3%A3o+Paulo"
+    }
+   ],
+   "planoB": "cena 3D no bioma cidade_pequena (vila colonial) com o host e o contador 1554"
+  },
+  "sp_hoje": {
+   "subject": "São Paulo",
+   "kind": "lugar",
+   "query": "São Paulo skyline",
+   "essential": false,
+   "status": "ok",
+   "verificado": true,
+   "fontesSemResposta": [],
+   "files": [
+    "episodes/teste-30s-tres-historias/broll/sp_hoje_1.jpg"
+   ],
+   "confidence": [
+    "alta"
+   ],
+   "tried": [
+    {
+     "fonte": "wikidata",
+     "resultados": 41,
+     "relevantes": 41
+    }
+   ],
+   "planoB": "cena 3D no bioma cidade_grande"
+  },
+  "yamaguchi_retrato": {
+   "subject": "Tsutomu Yamaguchi",
+   "kind": "pessoa",
+   "query": "Tsutomu Yamaguchi",
+   "essential": true,
+   "status": "faltando",
+   "verificado": false,
+   "fontesSemResposta": [
+    "openverse"
+   ],
+   "files": [],
+   "confidence": [],
+   "tried": [
+    {
+     "fonte": "wikidata",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "wikipedia",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "wikimedia",
+     "resultados": 6,
+     "relevantes": 0
+    },
+    {
+     "fonte": "loc",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "archive",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "openverse",
+     "erro": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Tsutomu+Yamaguchi&license=pdm%2Ccc0%"
+    }
+   ],
+   "planoB": "sem foto: host em 3D contando, com cartela do nome + mapa Hiroshima → Nagasaki (flow_nodes) e carimbo SOBREVIVEU 2X"
+  },
+  "hiroshima_1945": {
+   "subject": "Hiroshima",
+   "kind": "evento",
+   "query": "Hiroshima atomic bomb 1945",
+   "essential": false,
+   "status": "ok",
+   "verificado": false,
+   "fontesSemResposta": [
+    "wikimedia"
+   ],
+   "files": [
+    "episodes/teste-30s-tres-historias/broll/hiroshima_1945_1.jpg"
+   ],
+   "confidence": [
+    "alta"
+   ],
+   "tried": [
+    {
+     "fonte": "wikimedia",
+     "erro": "sem resposta a tempo (commons.wikimedia.org: busca ocupada)"
+    },
+    {
+     "fonte": "wikipedia",
+     "resultados": 9,
+     "relevantes": 2
+    },
+    {
+     "fonte": "loc",
+     "resultados": 10,
+     "relevantes": 2
+    }
+   ],
+   "planoB": "host em 3D no bioma batalha"
+  },
+  "nagasaki_1945": {
+   "subject": "Nagasaki",
+   "kind": "evento",
+   "query": "Nagasaki atomic bomb 1945",
+   "essential": false,
+   "status": "ok",
+   "verificado": false,
+   "fontesSemResposta": [
+    "wikimedia"
+   ],
+   "files": [
+    "episodes/teste-30s-tres-historias/broll/nagasaki_1945_1.jpg"
+   ],
+   "confidence": [
+    "alta"
+   ],
+   "tried": [
+    {
+     "fonte": "wikimedia",
+     "erro": "sem resposta a tempo (commons.wikimedia.org: busca ocupada)"
+    },
+    {
+     "fonte": "wikipedia",
+     "resultados": 1,
+     "relevantes": 0
+    },
+    {
+     "fonte": "loc",
+     "resultados": 25,
+     "relevantes": 6
+    }
+   ],
+   "planoB": "flow_nodes Hiroshima → Nagasaki"
+  },
+  "wonderwerk": {
+   "subject": "Wonderwerk Cave",
+   "kind": "lugar",
+   "query": "Wonderwerk Cave",
+   "essential": false,
+   "status": "faltando",
+   "verificado": false,
+   "fontesSemResposta": [
+    "wikimedia",
+    "openverse"
+   ],
+   "files": [],
+   "confidence": [],
+   "tried": [
+    {
+     "fonte": "wikidata",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "wikipedia",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "loc",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "nasa",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "archive",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "pixabay",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "wikimedia",
+     "erro": "sem resposta a tempo (commons.wikimedia.org: busca ocupada)"
+    },
+    {
+     "fonte": "openverse",
+     "erro": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Wonderwerk+Cave&license=pdm%2Ccc0%2C"
+    }
+   ],
+   "planoB": "fogueira 3D no bioma caverna com contador de 1 milhão de anos"
+  }
+ },
+ "generatedAt": "2026-12-17T16:20:24"
+}

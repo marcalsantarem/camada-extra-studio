@@ -4,6 +4,7 @@ import { AbsoluteFill, cancelRender, continueRender, delayRender, staticFile, us
 import { colors, fonts } from "../../theme/tokens";
 import { getSafeZone } from "../../theme/safeZones";
 import { clamp01, easings, framesToMs } from "../../lib/time";
+import type { CaptionSlot } from "../../layout/occupancy";
 
 const normalize = (w: string) =>
   w
@@ -50,7 +51,9 @@ export const useCaptions = (path: string) => {
 export const DynamicCaptions: React.FC<{
   captions: Caption[];
   emphasis: { word: string; color: "primary" | "accent" }[];
-}> = ({ captions, emphasis }) => {
+  /** posição da legenda por cena (desvia do personagem); sem slot = faixa padrão */
+  slots?: CaptionSlot[];
+}> = ({ captions, emphasis, slots = [] }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const ms = framesToMs(frame, fps);
@@ -65,16 +68,21 @@ export const DynamicCaptions: React.FC<{
   const page = pages.find((p) => ms >= p.startMs && ms < p.startMs + p.durationMs);
   if (!page) return null;
   const pop = easings.out(clamp01((ms - page.startMs) / 110));
-  const fontSize = Math.round(width * 0.082);
+  const slot = slots.find((sl) => page.startMs >= sl.startMs && page.startMs < sl.endMs);
+  const boxW = slot ? slot.maxW * width : safe.rect.width;
+  // ao lado do personagem a faixa é mais estreita: fonte um pouco menor para não quebrar demais
+  const fontSize = Math.round(width * 0.082 * (slot && slot.maxW < 0.45 ? 0.85 : 1));
+  const boxLeft = slot ? slot.cx * width - boxW / 2 : safe.rect.x;
+  const boxTop = slot ? slot.cy * height : safe.captionCenterY;
 
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       <div
         style={{
           position: "absolute",
-          left: safe.rect.x,
-          width: safe.rect.width,
-          top: safe.captionCenterY,
+          left: boxLeft,
+          width: boxW,
+          top: boxTop,
           transform: `translateY(-50%) scale(${0.86 + 0.14 * pop})`,
           textAlign: "center",
           fontFamily: fonts.heading,
@@ -96,7 +104,7 @@ export const DynamicCaptions: React.FC<{
                 WebkitTextStroke: `${Math.round(fontSize * 0.16)}px ${colors.ink}`,
                 paintOrder: "stroke fill",
                 textShadow: `0 ${Math.round(fontSize * 0.06)}px 0 ${colors.ink}`,
-                whiteSpace: "pre",
+                whiteSpace: "pre-wrap",
               }}
             >
               {t.text}

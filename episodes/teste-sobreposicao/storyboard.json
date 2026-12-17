@@ -1,0 +1,249 @@
+{
+  "slug": "teste-sobreposicao",
+  "title": "Teste: elementos na frente do personagem",
+  "format": "vertical",
+  "fps": 30,
+  "badge": "HISTORIA",
+  "hostVariant": "explorador",
+  "brandWatermark": true,
+  "estrutura": "antes_depois",
+  "durationMs": 10000,
+  "audio": {
+    "narration": "episodes/teste-sobreposicao/audio/narration.mp3",
+    "captions": "episodes/teste-sobreposicao/audio/captions.json"
+  },
+  "emphasis": [],
+  "graphics": [
+    {
+      "kind": "year_counter",
+      "startMs": 1200,
+      "endMs": 4300,
+      "y": 0.1,
+      "from": 2000,
+      "to": 2560,
+      "countMs": 900,
+      "label": "a.C. · PIRÂMIDE DE QUÉOPS PRONTA"
+    },
+    {
+      "kind": "before_after",
+      "startMs": 4400,
+      "endMs": 6750,
+      "y": 0.56,
+      "title": "QUANDO ACONTECEU",
+      "switchAtMs": 5500,
+      "before": {
+        "label": "PIRÂMIDE PRONTA",
+        "value": "2560 a.C.",
+        "color": "#F59E0B"
+      },
+      "after": {
+        "label": "ÚLTIMOS MAMUTES",
+        "value": "2000 a.C.",
+        "color": "#EF4444"
+      }
+    },
+    {
+      "kind": "flow_nodes",
+      "startMs": 7000,
+      "endMs": 9800,
+      "y": 0.16,
+      "title": "COMO ELES SOBREVIVERAM",
+      "nodes": [
+        {
+          "label": "MAR SOBE"
+        },
+        {
+          "label": "ILHA ISOLADA"
+        },
+        {
+          "label": "MAMUTES PRESOS"
+        }
+      ]
+    }
+  ],
+  "stamps": [],
+  "scenes": [
+    {
+      "id": "campo_host_baixo",
+      "sceneType": "three_3d",
+      "startMs": 0,
+      "endMs": 3400,
+      "setting": "field",
+      "sky": [
+        {
+          "atMs": 0,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 0,
+          "position": [
+            0,
+            1.5,
+            6.6
+          ],
+          "lookAt": [
+            0,
+            1.3,
+            0
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 3400,
+          "position": [
+            0.15,
+            1.5,
+            6.3
+          ],
+          "lookAt": [
+            0,
+            1.3,
+            0
+          ],
+          "fov": 45,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host_a",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -1.25,
+            0,
+            0
+          ],
+          "scale": 1.0,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 0,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 0,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foto_com_host",
+      "sceneType": "archival_broll",
+      "startMs": 3400,
+      "endMs": 6800,
+      "transitionIn": "whip",
+      "image": "episodes/teste-sobreposicao/broll/voo14bis_1.jpg",
+      "label": "[ PARIS · 1906 ]",
+      "credit": {
+        "title": "Santos Dumont voa em seu 14-bis - Campo de Bagatelle (cropped)",
+        "author": "José Rosael/Hélio Nobre/Museu Paulista da USP",
+        "source": "Wikimedia Commons",
+        "license": "Domínio público",
+        "url": "https://commons.wikimedia.org/wiki/File:Santos_Dumont_voa_em_seu_14-bis_-_Campo_de_Bagatelle_(cropped).jpg",
+        "year": "1906"
+      },
+      "kenBurns": {
+        "from": {
+          "x": 0.5,
+          "y": 0.48,
+          "scale": 1.05
+        },
+        "to": {
+          "x": 0.52,
+          "y": 0.44,
+          "scale": 1.2
+        }
+      },
+      "highlights": [],
+      "hostOverlay": {
+        "corner": "bottom-left",
+        "hostVariant": "explorador",
+        "movement": "apontando",
+        "expression": "curioso",
+        "display": "sprite",
+        "scale": 1
+      }
+    },
+    {
+      "id": "campo_host_centro",
+      "sceneType": "three_3d",
+      "startMs": 6800,
+      "endMs": 10000,
+      "transitionIn": "whip",
+      "setting": "field",
+      "sky": [
+        {
+          "atMs": 6800,
+          "preset": "sunset"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 6800,
+          "position": [
+            0,
+            1.55,
+            5.6
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 10000,
+          "position": [
+            0,
+            1.55,
+            5.3
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 45,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host_c",
+          "species": "host",
+          "hostVariant": "explorador",
+          "position": [
+            -0.75,
+            0,
+            0
+          ],
+          "scale": 1.0,
+          "facing": "right",
+          "expressions": [
+            {
+              "atMs": 0,
+              "expression": "neutro"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 0,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "debugSafeZones": false
+}

@@ -16,7 +16,9 @@ import { EditorialBadge } from "../components/overlay/EditorialBadge";
 import { BrandOutroCard, BrandWatermark } from "../components/overlay/BrandSignature";
 import { ScoreboardHUD } from "../components/overlay/ScoreboardHUD";
 import { StampOverlay } from "../components/overlay/StampOverlay";
-import { SafeZoneDebugOverlay } from "../components/overlay/SafeZoneDebugOverlay";
+import { LayoutDebugOverlay, SafeZoneDebugOverlay } from "../components/overlay/SafeZoneDebugOverlay";
+import { resolveLayout } from "../layout/occupancy";
+import { assignBiomes } from "../components/world/biomes";
 
 export const CamadaExtraShortProps = z.object({
   /** Caminho do storyboard.json relativo a public/ (ex.: episodes/<slug>/storyboard.json). */
@@ -30,7 +32,15 @@ export const calculateShortMetadata: CalculateMetadataFunction<CamadaExtraShortP
   let raw = props.storyboard;
   if (!raw && props.storyboardPath) raw = await fetch(staticFile(props.storyboardPath)).then((r) => r.json());
   if (!raw) throw new Error("Informe storyboardPath ou storyboard.");
-  const sb = Storyboard.parse(raw);
+  const parsed = Storyboard.parse(raw);
+  // cenas abertas sem bioma: o motor escolhe pelo assunto (nota, fala da cena, título, marcos)
+  let caps: Caption[] = [];
+  try {
+    caps = await fetch(staticFile(parsed.audio.captions)).then((r) => r.json());
+  } catch {
+    caps = [];
+  }
+  const sb = assignBiomes(parsed, caps).storyboard;
   const dims = formats[sb.format];
   return {
     durationInFrames: msToFrames(sb.durationMs, sb.fps),
@@ -85,6 +95,14 @@ export const CamadaExtraShort: React.FC<CamadaExtraShortProps> = ({ storyboard }
   const sb = storyboard as StoryboardSpec;
   const { fps } = useVideoConfig();
   const captions = useCaptions(sb.audio.captions);
+  // gráficos, carimbos e legenda desviam dos personagens e uns dos outros (ver src/layout/occupancy.ts)
+  const layout = useMemo(
+    () =>
+      sb.autoLayout
+        ? resolveLayout(sb)
+        : { ...resolveLayout(sb), graphics: sb.graphics, stamps: sb.stamps, captionSlots: [], hostHide: [], topHide: [] },
+    [sb],
+  );
 
   return (
     <AbsoluteFill style={{ backgroundColor: colors.background }}>
@@ -98,7 +116,11 @@ export const CamadaExtraShort: React.FC<CamadaExtraShortProps> = ({ storyboard }
               {scene.sceneType === "three_3d" ? (
                 <ThreeSceneView scene={scene} sfx={sb.sfx} defaultHostVariant={sb.hostVariant} />
               ) : (
-                <ArchivalBRollScene scene={scene} />
+                <ArchivalBRollScene
+                  scene={scene}
+                  hostHide={layout.hostHide.filter((h) => h.sceneId === scene.id)}
+                  labelHide={layout.topHide.filter((h) => h.what === "label" && h.sceneId === scene.id)}
+                />
               )}
             </SceneEdge>
           </Sequence>
@@ -128,16 +150,17 @@ export const CamadaExtraShort: React.FC<CamadaExtraShortProps> = ({ storyboard }
         );
       })}
 
-      <EditorialBadge badge={sb.badge} />
+      <EditorialBadge badge={sb.badge} hide={layout.topHide.filter((h) => h.what === "badge")} />
       {sb.brandWatermark && <BrandWatermark />}
-      {sb.stamps.length > 0 && <StampOverlay stamps={sb.stamps} sceneEnds={sb.scenes.map((s) => s.endMs)} />}
+      {layout.stamps.length > 0 && <StampOverlay stamps={layout.stamps} sceneEnds={sb.scenes.map((s) => s.endMs)} />}
       {sb.scoreboard && <ScoreboardHUD spec={sb.scoreboard} />}
-      {sb.graphics.length > 0 && <MotionGraphics graphics={sb.graphics} />}
-      {captions && <DynamicCaptions captions={captions} emphasis={sb.emphasis} />}
+      {layout.graphics.length > 0 && <MotionGraphics graphics={layout.graphics} />}
+      {captions && <DynamicCaptions captions={captions} emphasis={sb.emphasis} slots={layout.captionSlots} />}
       {sb.brandOutro && (
         <BrandOutroCard totalDurationMs={sb.durationMs} durationMs={sb.brandOutro.durationMs} tagline={sb.brandOutro.tagline} />
       )}
       {sb.debugSafeZones && <SafeZoneDebugOverlay />}
+      {sb.debugSafeZones && <LayoutDebugOverlay boxes={layout.debug} />}
 
       {/* áudio */}
       <Audio src={staticFile(sb.audio.narration)} />

@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { BIOMES } from "../components/world/biomes";
 
 /**
  * Storyboard do Camada Extra. Fonte da verdade para a composição CamadaExtraShort.
@@ -263,6 +264,13 @@ const SceneBase = z.object({
 export const ThreeScene = SceneBase.extend({
   sceneType: z.literal("three_3d"),
   setting: z.enum(["field", "road", "city_street", "hangar", "stage", "workshop", "gas_station"]),
+  /**
+   * Ambiente do catálogo (src/components/world/biomes.ts, ~56 opções): natureza (deserto, ártico, selva,
+   * fundo do mar...), histórico (egito, ruínas, medieval), guerra, cidades, espaço, interiores (casa, cozinha,
+   * restaurante, escritório, hospital...) e veículos (carro, avião, trem, nave). Omitido em field/road = o motor
+   * escolhe pelo assunto (nota, fala, cenas vizinhas, narração inteira e marcos 3D). Em outros cenários só vale se pedido.
+   */
+  biome: z.enum(BIOMES).optional(),
   /** monta o cenário com modelos da biblioteca (árvores, prédios, carros, móveis). */
   dressing: z.boolean().default(true),
   /** HDRI de assets/hdri para a luz ambiente (padrão: escolhido pela atmosfera/cenário). */
@@ -321,6 +329,8 @@ export const Credit = z.object({
   title: z.string(),
   author: z.string(),
   source: z.string().describe("Wikimedia Commons, Internet Archive..."),
+  /** site principal exibido na linha "Fonte:" embaixo da foto (padrão: derivado de `url`) */
+  site: z.string().optional(),
   license: z.string(),
   url: z.string().url(),
   year: z.string().optional(),
@@ -446,7 +456,9 @@ export type StampSpec = z.infer<typeof Stamp>;
 const GraphicBase = z.object({
   startMs: Ms,
   endMs: Ms,
-  y: z.number().min(0.08).max(0.66).default(0.3),
+  y: z.number().min(0.08).max(0.72).default(0.3),
+  /** centro horizontal (0–1); normalmente omitido — o motor desloca para desviar do personagem */
+  cx: z.number().min(0).max(1).optional(),
 });
 const GColor = z.enum(["primary", "accent", "secondary", "surface"]);
 export const Graphic = z.discriminatedUnion("kind", [
@@ -623,6 +635,8 @@ export const Storyboard = z
     scenes: z.array(Scene).min(1),
     sfx: z.array(SfxCue).default([]),
     debugSafeZones: z.boolean().default(false),
+    /** desvio automático de legenda/gráficos/carimbos para fora do personagem (false = posições cruas, só para comparação) */
+    autoLayout: z.boolean().default(true),
   })
   .superRefine((sb, ctx) => {
     sb.scenes.forEach((s, i) => {

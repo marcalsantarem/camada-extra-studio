@@ -270,7 +270,12 @@
                 "default": 0.3,
                 "type": "number",
                 "minimum": 0.08,
-                "maximum": 0.66
+                "maximum": 0.72
+              },
+              "cx": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
               },
               "kind": {
                 "type": "string",
@@ -322,7 +327,12 @@
                 "default": 0.3,
                 "type": "number",
                 "minimum": 0.08,
-                "maximum": 0.66
+                "maximum": 0.72
+              },
+              "cx": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
               },
               "kind": {
                 "type": "string",
@@ -458,7 +468,12 @@
                 "default": 0.3,
                 "type": "number",
                 "minimum": 0.08,
-                "maximum": 0.66
+                "maximum": 0.72
+              },
+              "cx": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
               },
               "kind": {
                 "type": "string",
@@ -505,7 +520,12 @@
                 "default": 0.3,
                 "type": "number",
                 "minimum": 0.08,
-                "maximum": 0.66
+                "maximum": 0.72
+              },
+              "cx": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
               },
               "kind": {
                 "type": "string",
@@ -594,7 +614,12 @@
                 "default": 0.3,
                 "type": "number",
                 "minimum": 0.08,
-                "maximum": 0.66
+                "maximum": 0.72
+              },
+              "cx": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
               },
               "kind": {
                 "type": "string",
@@ -662,7 +687,12 @@
                 "default": 0.3,
                 "type": "number",
                 "minimum": 0.08,
-                "maximum": 0.66
+                "maximum": 0.72
+              },
+              "cx": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
               },
               "kind": {
                 "type": "string",
@@ -734,7 +764,12 @@
                 "default": 0.3,
                 "type": "number",
                 "minimum": 0.08,
-                "maximum": 0.66
+                "maximum": 0.72
+              },
+              "cx": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
               },
               "kind": {
                 "type": "string",
@@ -796,7 +831,12 @@
                 "default": 0.3,
                 "type": "number",
                 "minimum": 0.08,
-                "maximum": 0.66
+                "maximum": 0.72
+              },
+              "cx": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
               },
               "kind": {
                 "type": "string",
@@ -850,7 +890,12 @@
                 "default": 0.3,
                 "type": "number",
                 "minimum": 0.08,
-                "maximum": 0.66
+                "maximum": 0.72
+              },
+              "cx": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
               },
               "kind": {
                 "type": "string",
@@ -918,7 +963,12 @@
                 "default": 0.3,
                 "type": "number",
                 "minimum": 0.08,
-                "maximum": 0.66
+                "maximum": 0.72
+              },
+              "cx": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
               },
               "kind": {
                 "type": "string",
@@ -996,7 +1046,12 @@
                 "default": 0.3,
                 "type": "number",
                 "minimum": 0.08,
-                "maximum": 0.66
+                "maximum": 0.72
+              },
+              "cx": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
               },
               "kind": {
                 "type": "string",
@@ -1070,7 +1125,12 @@
                 "default": 0.3,
                 "type": "number",
                 "minimum": 0.08,
-                "maximum": 0.66
+                "maximum": 0.72
+              },
+              "cx": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
               },
               "kind": {
                 "type": "string",
@@ -1128,7 +1188,12 @@
                 "default": 0.3,
                 "type": "number",
                 "minimum": 0.08,
-                "maximum": 0.66
+                "maximum": 0.72
+              },
+              "cx": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
               },
               "kind": {
                 "type": "string",
@@ -1294,6 +1359,68 @@
                   "stage",
                   "workshop",
                   "gas_station"
+                ]
+              },
+              "biome": {
+                "type": "string",
+                "enum": [
+                  "campo",
+                  "outono",
+                  "fazenda",
+                  "deserto",
+                  "egito",
+                  "velho_oeste",
+                  "savana",
+                  "artico",
+                  "tundra",
+                  "montanha",
+                  "vulcao",
+                  "floresta",
+                  "selva",
+                  "pantano",
+                  "caverna",
+                  "acampamento",
+                  "aerodromo",
+                  "praia",
+                  "ilha",
+                  "oceano",
+                  "fundo_do_mar",
+                  "porto",
+                  "ruinas",
+                  "medieval",
+                  "cemiterio",
+                  "cidade_pequena",
+                  "cidade_grande",
+                  "favela",
+                  "estadio",
+                  "batalha",
+                  "base_militar",
+                  "lua",
+                  "marte",
+                  "espaco",
+                  "ceu_estrelado",
+                  "casa",
+                  "cozinha",
+                  "quarto",
+                  "banheiro",
+                  "restaurante",
+                  "lanchonete",
+                  "supermercado",
+                  "escritorio",
+                  "sala_de_aula",
+                  "laboratorio",
+                  "hospital",
+                  "biblioteca",
+                  "museu",
+                  "fabrica",
+                  "igreja",
+                  "tribunal",
+                  "estudio_tv",
+                  "carro",
+                  "onibus",
+                  "trem",
+                  "aviao",
+                  "nave"
                 ]
               },
               "dressing": {
@@ -5758,6 +5885,9 @@
                     "type": "string",
                     "description": "Wikimedia Commons, Internet Archive..."
                   },
+                  "site": {
+                    "type": "string"
+                  },
                   "license": {
                     "type": "string"
                   },
@@ -6123,6 +6253,9 @@
                   "source": {
                     "type": "string",
                     "description": "Wikimedia Commons, Internet Archive..."
+                  },
+                  "site": {
+                    "type": "string"
                   },
                   "license": {
                     "type": "string"
@@ -6573,6 +6706,10 @@
     },
     "debugSafeZones": {
       "default": false,
+      "type": "boolean"
+    },
+    "autoLayout": {
+      "default": true,
       "type": "boolean"
     }
   },

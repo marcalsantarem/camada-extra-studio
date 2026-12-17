@@ -76,7 +76,25 @@ const Cloud: React.FC<{ seed: number; color: string; ms: number }> = ({ seed, co
 };
 
 /** Céu em gradiente + nuvens volumosas toon + sol/lua + luzes coerentes com a atmosfera. */
-export const StylizedSky: React.FC<{ state: SkyState; ms: number; clouds?: number; lightsOnly?: boolean }> = ({ state, ms, clouds = 9, lightsOnly = false }) => {
+export const StylizedSky: React.FC<{
+  state: SkyState;
+  ms: number;
+  clouds?: number;
+  lightsOnly?: boolean;
+  /** tom do bioma: puxa a base do céu e a névoa para esta cor */
+  tint?: { color: string; amount: number };
+  /** cor da luz refletida pelo chão (hemisfério) */
+  bounce?: string;
+  /** céu substituído pelo ambiente (espaço, fundo do mar, noite estrelada, caverna) */
+  override?: { top: string; bottom: string; fog: string; fogNear?: number; fogFar?: number; night?: boolean };
+}> = ({ state: raw, ms, clouds = 9, lightsOnly = false, tint, bounce = "#6B8F4E", override }) => {
+  const mixC = (a: string, b: string, k: number) => interpolateColors(k, [0, 1], [a, b]);
+  const state = override
+    ? { ...raw, top: override.top, bottom: override.bottom, fog: override.fog, night: override.night ? 1 : raw.night }
+    : tint
+      ? { ...raw, bottom: mixC(raw.bottom, tint.color, tint.amount), fog: mixC(raw.fog, tint.color, tint.amount) }
+      : raw;
+  if (override) clouds = 0;
   const uniforms = useMemo(() => ({ top: { value: new Color() }, bottom: { value: new Color() } }), []);
   uniforms.top.value.set(state.top);
   uniforms.bottom.value.set(state.bottom);
@@ -85,7 +103,7 @@ export const StylizedSky: React.FC<{ state: SkyState; ms: number; clouds?: numbe
   if (lightsOnly)
     return (
       <>
-        <hemisphereLight args={[state.top, "#6B8F4E", state.ambient]} />
+        <hemisphereLight args={[state.top, bounce, state.ambient]} />
         <ambientLight intensity={state.ambient * 0.35} />
         <directionalLight position={[-18, 30, 14]} color={state.sun} intensity={state.sunIntensity} />
       </>
@@ -100,12 +118,12 @@ export const StylizedSky: React.FC<{ state: SkyState; ms: number; clouds?: numbe
         <Cloud key={i} seed={i} color={cloudColor} ms={ms} />
       ))}
       {/* sol / lua */}
-      <mesh position={[-60, 55 - state.night * 15, -140]}>
+      {!override && <mesh position={[-60, 55 - state.night * 15, -140]}>
         <circleGeometry args={[state.night > 0.5 ? 5 : 8, 32]} />
         <meshBasicMaterial color={state.sun} toneMapped={false} />
-      </mesh>
-      <fog attach="fog" args={[state.fog, 45, 210]} />
-      <hemisphereLight args={[state.top, "#6B8F4E", state.ambient]} />
+      </mesh>}
+      <fog attach="fog" args={[state.fog, override?.fogNear ?? 45, override?.fogFar ?? 210]} />
+      <hemisphereLight args={[state.top, bounce, state.ambient]} />
       <ambientLight intensity={state.ambient * 0.35} />
       <directionalLight
         position={[-18, 30, 14]}

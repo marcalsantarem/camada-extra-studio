@@ -19,6 +19,8 @@ import { TextPanel } from "./TextPanel";
 import { SceneEnvironment, defaultHdri } from "./SceneEnvironment";
 import { PostFX } from "./PostFX";
 import { liftItem } from "./floor";
+import { BiomeSet } from "./BiomeSet";
+import { RECIPES } from "./biomes";
 
 const IMPACT_SFX = new Set(["crash_car", "wood_splinter", "cannon_boom", "metal_clang", "vine_boom_soft", "sub_bass_drop"]);
 
@@ -45,6 +47,11 @@ export const ThreeSceneView: React.FC<{
   const sky = skyAt(scene.sky, ms);
   const impacts = sfx.filter((c) => IMPACT_SFX.has(c.id) && c.atMs >= scene.startMs && c.atMs < scene.endMs).map((c) => c.atMs);
   const cam = cameraAt(scene.camera, ms, shakeAt(impacts, ms));
+  // ambiente do catálogo: escolhido no storyboard ou deduzido do assunto em calculateMetadata
+  // (cenários abertos sem escolha caem no campo; palco/oficina/posto... só mudam se o storyboard pedir)
+  const outdoor = scene.setting === "field" || scene.setting === "road";
+  const biome = scene.biome ?? (outdoor ? "campo" : undefined);
+  const look = biome ? RECIPES[biome] : undefined;
 
   return (
     <ThreeCanvas
@@ -55,16 +62,22 @@ export const ThreeSceneView: React.FC<{
       camera={{ fov: cam.fov, position: cam.position, near: 0.1, far: 400 }}
     >
       <CameraRig keys={scene.camera} ms={ms} impactsMs={impacts} />
-      <StylizedSky state={sky} ms={ms} lightsOnly={hero} />
-      <SceneEnvironment hdri={scene.hdri ?? defaultHdri(scene.sky[scene.sky.length - 1].preset, scene.setting)} />
+      <StylizedSky state={sky} ms={ms} lightsOnly={hero} tint={look?.tint} bounce={look?.bounce} override={look?.sky} clouds={look?.clouds} />
+      <SceneEnvironment
+        hdri={
+          scene.hdri ??
+          (look && scene.sky[scene.sky.length - 1].preset === "day" ? look.hdri : defaultHdri(scene.sky[scene.sky.length - 1].preset, scene.setting))
+        }
+      />
       {hero && rimColor && (
         <>
           <directionalLight position={[cam.position[0] * -1.2, cam.position[1] + 4, cam.position[2] * -1.6]} color={rimColor} intensity={2.6} />
           <directionalLight position={[cam.position[0] + 2, cam.position[1] + 1, cam.position[2]]} color="#FFFFFF" intensity={1.2} />
         </>
       )}
-      {!hero && <StylizedSet setting={scene.setting} seed={scene.id} />}
-      {!hero && scene.dressing && <SetDressing setting={scene.setting} seed={scene.id} ms={ms} />}
+      {!hero && biome && <BiomeSet biome={biome} setting={scene.setting} seed={scene.id} ms={ms} dressing={scene.dressing} />}
+      {!hero && !biome && <StylizedSet setting={scene.setting} seed={scene.id} />}
+      {!hero && !biome && scene.dressing && <SetDressing setting={scene.setting} seed={scene.id} ms={ms} />}
       {scene.models.filter((m) => keep(m.id)).map((m) => liftItem(scene.setting, m)).map((m) => (
         <LibraryModel key={m.id} model={m.model} position={m.position} rotationY={m.rotationY} scale={m.scale} height={m.height} moveTo={m.moveTo} moveFromMs={m.moveFromMs} moveToMs={m.moveToMs} ms={ms} />
       ))}

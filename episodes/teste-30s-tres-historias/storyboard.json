@@ -1,0 +1,1345 @@
+{
+ "slug": "teste-30s-tres-historias",
+ "title": "Teste 30s: São Paulo, o homem das duas bombas e a origem do fogo",
+ "format": "vertical",
+ "fps": 30,
+ "badge": "HISTORIA",
+ "hostVariant": "padrao",
+ "brandWatermark": true,
+ "estrutura": "contagem",
+ "durationMs": 30400,
+ "audio": {
+  "narration": "episodes/teste-30s-tres-historias/audio/narration.mp3",
+  "captions": "episodes/teste-30s-tres-historias/audio/captions.json",
+  "bgm": {
+   "id": "bgm_quirky",
+   "volume": 0.18
+  }
+ },
+ "emphasis": [
+  {
+   "word": "1554",
+   "color": "accent"
+  },
+  {
+   "word": "paulo",
+   "color": "primary"
+  },
+  {
+   "word": "yamaguchi",
+   "color": "primary"
+  },
+  {
+   "word": "segunda",
+   "color": "primary"
+  },
+  {
+   "word": "93",
+   "color": "accent"
+  },
+  {
+   "word": "fogo",
+   "color": "accent"
+  },
+  {
+   "word": "domar",
+   "color": "accent"
+  },
+  {
+   "word": "milhão",
+   "color": "primary"
+  }
+ ],
+ "graphics": [
+  {
+   "kind": "year_counter",
+   "startMs": 200,
+   "endMs": 2550,
+   "y": 0.14,
+   "from": 1500,
+   "to": 1554,
+   "countMs": 900,
+   "label": "25 DE JANEIRO"
+  },
+  {
+   "kind": "stat",
+   "startMs": 7800,
+   "endMs": 9450,
+   "y": 0.2,
+   "value": 11,
+   "suffix": " MILHÕES",
+   "label": "DE PAULISTANOS",
+   "countMs": 800,
+   "color": "accent"
+  },
+  {
+   "kind": "year_counter",
+   "startMs": 9600,
+   "endMs": 11650,
+   "y": 0.14,
+   "from": 1939,
+   "to": 1945,
+   "countMs": 700,
+   "label": "AGOSTO"
+  },
+  {
+   "kind": "title_card",
+   "startMs": 11900,
+   "endMs": 13450,
+   "y": 0.18,
+   "title": "YAMAGUCHI",
+   "subtitle": "TSUTOMU · ENGENHEIRO · 29 ANOS",
+   "color": "primary"
+  },
+  {
+   "kind": "flow_nodes",
+   "startMs": 15050,
+   "endMs": 16550,
+   "y": 0.18,
+   "title": "3 DIAS DEPOIS",
+   "nodes": [
+    {
+     "label": "HIROSHIMA 6/8"
+    },
+    {
+     "label": "NAGASAKI 9/8"
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "startMs": 18050,
+   "endMs": 19850,
+   "y": 0.22,
+   "value": 93,
+   "suffix": " ANOS",
+   "label": "SOBREVIVEU 2X E VIVEU ATÉ",
+   "countMs": 650,
+   "color": "accent"
+  },
+  {
+   "kind": "title_card",
+   "startMs": 20100,
+   "endMs": 22100,
+   "y": 0.18,
+   "title": "E O FOGO?",
+   "subtitle": "QUEM INVENTOU?",
+   "color": "accent"
+  },
+  {
+   "kind": "stat",
+   "startMs": 27900,
+   "endMs": 30300,
+   "y": 0.2,
+   "value": 1000000,
+   "suffix": " DE ANOS",
+   "label": "CINZAS DE FOGUEIRA",
+   "countMs": 1000,
+   "color": "primary"
+  }
+ ],
+ "stamps": [
+  {
+   "atMs": 3740,
+   "toMs": 5750,
+   "text": "1ª MISSA",
+   "color": "accent",
+   "x": 0.6,
+   "y": 0.3,
+   "rotation": -8,
+   "size": 84
+  },
+  {
+   "atMs": 16650,
+   "toMs": 17950,
+   "text": "DE NOVO?!",
+   "color": "primary",
+   "x": 0.6,
+   "y": 0.62,
+   "rotation": -8,
+   "size": 90
+  },
+  {
+   "atMs": 25110,
+   "toMs": 25950,
+   "text": "DOMADO",
+   "color": "accent",
+   "x": 0.6,
+   "y": 0.3,
+   "rotation": -8,
+   "size": 90
+  }
+ ],
+ "scenes": [
+  {
+   "id": "sp_1554",
+   "sceneType": "three_3d",
+   "startMs": 0,
+   "endMs": 2600,
+   "transitionIn": "cut",
+   "setting": "field",
+   "biome": "campo",
+   "sky": [
+    {
+     "atMs": 0,
+     "preset": "sunset"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 0,
+     "position": [
+      0,
+      1.5,
+      6.6
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 2600,
+     "position": [
+      0.15,
+      1.5,
+      6.2
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "characters": [
+    {
+     "id": "h1",
+     "species": "host",
+     "hostVariant": "padrao",
+     "position": [
+      -1.0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "facing": "right",
+     "expressions": [
+      {
+       "atMs": 0,
+       "expression": "curioso"
+      }
+     ],
+     "movements": [
+      {
+       "atMs": 0,
+       "movement": "apontando"
+      }
+     ]
+    }
+   ],
+   "note": "25 de janeiro de 1554, planalto de Piratininga"
+  },
+  {
+   "id": "sp_missa",
+   "sceneType": "three_3d",
+   "startMs": 2600,
+   "endMs": 5800,
+   "transitionIn": "whip",
+   "setting": "field",
+   "biome": "igreja",
+   "sky": [
+    {
+     "atMs": 2600,
+     "preset": "day"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 2600,
+     "position": [
+      0,
+      1.55,
+      6.6
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 5800,
+     "position": [
+      0.1,
+      1.55,
+      6.1
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "characters": [
+    {
+     "id": "h2",
+     "species": "host",
+     "hostVariant": "padrao",
+     "position": [
+      -0.95,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "facing": "right",
+     "expressions": [
+      {
+       "atMs": 0,
+       "expression": "sorrindo"
+      }
+     ],
+     "movements": [
+      {
+       "atMs": 0,
+       "movement": "parado"
+      }
+     ]
+    }
+   ],
+   "note": "dois jesuítas rezam uma missa num morro entre dois rios"
+  },
+  {
+   "id": "sp_hoje",
+   "sceneType": "archival_broll",
+   "startMs": 5800,
+   "endMs": 7700,
+   "transitionIn": "layer_wipe",
+   "image": "episodes/teste-30s-tres-historias/broll/sp_hoje_1.jpg",
+   "label": "[ SÃO PAULO · HOJE ]",
+   "credit": {
+    "title": "Sao Paulo Skyline in Brazil",
+    "author": "Thomas Hobbs",
+    "source": "Wikimedia Commons",
+    "site": "wikimedia.org",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sao_Paulo_Skyline_in_Brazil.jpg",
+    "year": "2005"
+   },
+   "kenBurns": {
+    "from": {
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.05
+    },
+    "to": {
+     "x": 0.55,
+     "y": 0.45,
+     "scale": 1.3
+    }
+   },
+   "highlights": [],
+   "hostOverlay": {
+    "corner": "bottom-left",
+    "hostVariant": "padrao",
+    "movement": "apontando",
+    "expression": "curioso",
+    "display": "sprite",
+    "scale": 1
+   }
+  },
+  {
+   "id": "sp_metropole",
+   "sceneType": "three_3d",
+   "startMs": 7700,
+   "endMs": 9500,
+   "transitionIn": "whip",
+   "setting": "field",
+   "biome": "cidade_grande",
+   "sky": [
+    {
+     "atMs": 7700,
+     "preset": "day"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 7700,
+     "position": [
+      0,
+      1.5,
+      6.6
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 9500,
+     "position": [
+      0.15,
+      1.5,
+      6.2
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "characters": [
+    {
+     "id": "h3",
+     "species": "host",
+     "hostVariant": "padrao",
+     "position": [
+      -1.0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "facing": "right",
+     "expressions": [
+      {
+       "atMs": 0,
+       "expression": "chocado"
+      }
+     ],
+     "movements": [
+      {
+       "atMs": 0,
+       "movement": "pulando"
+      }
+     ]
+    }
+   ],
+   "note": "mais de onze milhões de pessoas"
+  },
+  {
+   "id": "y_1945",
+   "sceneType": "three_3d",
+   "startMs": 9500,
+   "endMs": 11700,
+   "transitionIn": "layer_wipe",
+   "setting": "field",
+   "biome": "cidade_pequena",
+   "sky": [
+    {
+     "atMs": 9500,
+     "preset": "sunset"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 9500,
+     "position": [
+      0,
+      1.5,
+      6.6
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 11700,
+     "position": [
+      0.15,
+      1.5,
+      6.2
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "characters": [
+    {
+     "id": "h4",
+     "species": "host",
+     "hostVariant": "padrao",
+     "position": [
+      -1.0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "facing": "right",
+     "expressions": [
+      {
+       "atMs": 0,
+       "expression": "desconfiado"
+      }
+     ],
+     "movements": [
+      {
+       "atMs": 0,
+       "movement": "andando"
+      }
+     ]
+    }
+   ],
+   "note": "agosto de 1945, Japão"
+  },
+  {
+   "id": "y_engenheiro",
+   "sceneType": "three_3d",
+   "startMs": 11700,
+   "endMs": 13500,
+   "transitionIn": "whip",
+   "setting": "field",
+   "biome": "fabrica",
+   "sky": [
+    {
+     "atMs": 11700,
+     "preset": "day"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 11700,
+     "position": [
+      0,
+      1.55,
+      6.0
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 13500,
+     "position": [
+      0.1,
+      1.55,
+      5.6
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "characters": [
+    {
+     "id": "h5",
+     "species": "host",
+     "hostVariant": "padrao",
+     "position": [
+      -1.0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "facing": "right",
+     "expressions": [
+      {
+       "atMs": 0,
+       "expression": "curioso"
+      }
+     ],
+     "movements": [
+      {
+       "atMs": 0,
+       "movement": "apontando"
+      }
+     ]
+    }
+   ],
+   "note": "o engenheiro Tsutomu Yamaguchi (Mitsubishi)"
+  },
+  {
+   "id": "y_hiroshima",
+   "sceneType": "archival_broll",
+   "startMs": 13500,
+   "endMs": 15000,
+   "transitionIn": "layer_wipe",
+   "image": "episodes/teste-30s-tres-historias/broll/hiroshima_1945_1.jpg",
+   "label": "[ HIROSHIMA · 6/8/1945 ]",
+   "credit": {
+    "title": "First atomic bombing of Hiroshima, Japan by B-29 superfortresses on August 6, 1945",
+    "author": "Library of Congress",
+    "source": "Library of Congress",
+    "site": "loc.gov",
+    "license": "No known restrictions (Library of Congress)",
+    "url": "https://www.loc.gov/item/2017659326/",
+    "year": "1945"
+   },
+   "kenBurns": {
+    "from": {
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 1.1
+    },
+    "to": {
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 1.45
+    }
+   },
+   "highlights": [
+    {
+     "atMs": 13800,
+     "rect": [
+      0.38,
+      0.05,
+      0.24,
+      0.55
+     ],
+     "style": "circle",
+     "color": "primary"
+    }
+   ],
+   "hostOverlay": {
+    "corner": "bottom-left",
+    "hostVariant": "padrao",
+    "movement": "em_panico",
+    "expression": "chocado",
+    "display": "sprite",
+    "scale": 1
+   }
+  },
+  {
+   "id": "y_volta",
+   "sceneType": "three_3d",
+   "startMs": 15000,
+   "endMs": 16600,
+   "transitionIn": "whip",
+   "setting": "road",
+   "biome": "cidade_pequena",
+   "sky": [
+    {
+     "atMs": 15000,
+     "preset": "sunset"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 15000,
+     "position": [
+      0,
+      1.5,
+      6.6
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 16600,
+     "position": [
+      0.15,
+      1.5,
+      6.2
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "characters": [
+    {
+     "id": "h6",
+     "species": "host",
+     "hostVariant": "padrao",
+     "position": [
+      -1.0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "facing": "right",
+     "expressions": [
+      {
+       "atMs": 0,
+       "expression": "suando_frio"
+      }
+     ],
+     "movements": [
+      {
+       "atMs": 0,
+       "movement": "correndo"
+      }
+     ]
+    }
+   ],
+   "note": "volta para casa em Nagasaki"
+  },
+  {
+   "id": "y_nagasaki",
+   "sceneType": "archival_broll",
+   "startMs": 16600,
+   "endMs": 18000,
+   "transitionIn": "layer_wipe",
+   "image": "episodes/teste-30s-tres-historias/broll/nagasaki_1945_1.jpg",
+   "label": "[ NAGASAKI · 9/8/1945 ]",
+   "credit": {
+    "title": "Nagasaki, Japan under atomic bomb attack",
+    "author": "Library of Congress",
+    "source": "Library of Congress",
+    "site": "loc.gov",
+    "license": "No known restrictions (Library of Congress)",
+    "url": "https://www.loc.gov/item/2002722137/",
+    "year": "1945"
+   },
+   "kenBurns": {
+    "from": {
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 1.05
+    },
+    "to": {
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 1.35
+    }
+   },
+   "highlights": [],
+   "hostOverlay": {
+    "corner": "bottom-left",
+    "hostVariant": "padrao",
+    "movement": "caindo",
+    "expression": "chocado",
+    "display": "sprite",
+    "scale": 1
+   }
+  },
+  {
+   "id": "y_sobreviveu",
+   "sceneType": "three_3d",
+   "startMs": 18000,
+   "endMs": 19900,
+   "transitionIn": "whip",
+   "setting": "field",
+   "biome": "campo",
+   "sky": [
+    {
+     "atMs": 18000,
+     "preset": "sunset"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 18000,
+     "position": [
+      0,
+      1.5,
+      6.6
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 19900,
+     "position": [
+      0.15,
+      1.5,
+      6.2
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "characters": [
+    {
+     "id": "h7",
+     "species": "host",
+     "hostVariant": "padrao",
+     "position": [
+      -1.0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "facing": "right",
+     "expressions": [
+      {
+       "atMs": 0,
+       "expression": "sorrindo"
+      }
+     ],
+     "movements": [
+      {
+       "atMs": 0,
+       "movement": "pulando"
+      }
+     ]
+    }
+   ],
+   "note": "sobreviveu às duas e viveu até os 93"
+  },
+  {
+   "id": "f_pergunta",
+   "sceneType": "three_3d",
+   "startMs": 19900,
+   "endMs": 22200,
+   "transitionIn": "layer_wipe",
+   "setting": "field",
+   "biome": "floresta",
+   "sky": [
+    {
+     "atMs": 19900,
+     "preset": "storm"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 19900,
+     "position": [
+      0,
+      1.5,
+      6.6
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 22200,
+     "position": [
+      0.15,
+      1.5,
+      6.2
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "characters": [
+    {
+     "id": "h8",
+     "species": "host",
+     "hostVariant": "explorador",
+     "position": [
+      -1.0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "facing": "right",
+     "expressions": [
+      {
+       "atMs": 0,
+       "expression": "pensativo"
+      }
+     ],
+     "movements": [
+      {
+       "atMs": 0,
+       "movement": "parado"
+      }
+     ]
+    }
+   ],
+   "note": "E o fogo? Ninguém inventou"
+  },
+  {
+   "id": "f_raio",
+   "sceneType": "three_3d",
+   "startMs": 22200,
+   "endMs": 24300,
+   "transitionIn": "whip",
+   "setting": "field",
+   "biome": "floresta",
+   "sky": [
+    {
+     "atMs": 22200,
+     "preset": "storm"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 22200,
+     "position": [
+      0,
+      1.5,
+      6.6
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 24300,
+     "position": [
+      0.15,
+      1.5,
+      6.2
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "characters": [
+    {
+     "id": "h9",
+     "species": "host",
+     "hostVariant": "explorador",
+     "position": [
+      -1.0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "facing": "right",
+     "expressions": [
+      {
+       "atMs": 0,
+       "expression": "chocado"
+      }
+     ],
+     "movements": [
+      {
+       "atMs": 0,
+       "movement": "em_panico"
+      }
+     ]
+    }
+   ],
+   "note": "raios já queimavam florestas",
+   "particles": [
+    {
+     "atMs": 22350,
+     "kind": "impact",
+     "position": [
+      1.4,
+      0.2,
+      -2.5
+     ],
+     "count": 40,
+     "scale": 1.4
+    },
+    {
+     "atMs": 22500,
+     "kind": "smoke",
+     "position": [
+      1.4,
+      0.3,
+      -2.5
+     ],
+     "count": 40,
+     "scale": 1.6
+    }
+   ]
+  },
+  {
+   "id": "f_domar",
+   "sceneType": "three_3d",
+   "startMs": 24300,
+   "endMs": 26000,
+   "transitionIn": "whip",
+   "setting": "field",
+   "biome": "acampamento",
+   "sky": [
+    {
+     "atMs": 24300,
+     "preset": "night"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 24300,
+     "position": [
+      0,
+      1.5,
+      6.6
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 26000,
+     "position": [
+      0.15,
+      1.5,
+      6.2
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "characters": [
+    {
+     "id": "h10",
+     "species": "host",
+     "hostVariant": "explorador",
+     "position": [
+      -1.0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "facing": "right",
+     "expressions": [
+      {
+       "atMs": 0,
+       "expression": "sorrindo"
+      }
+     ],
+     "movements": [
+      {
+       "atMs": 0,
+       "movement": "segurando"
+      }
+     ]
+    }
+   ],
+   "note": "a sacada foi domar o fogo"
+  },
+  {
+   "id": "f_caverna",
+   "sceneType": "three_3d",
+   "startMs": 26000,
+   "endMs": 27800,
+   "transitionIn": "whip",
+   "setting": "field",
+   "biome": "caverna",
+   "sky": [
+    {
+     "atMs": 26000,
+     "preset": "night"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 26000,
+     "position": [
+      0,
+      1.5,
+      6.4
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 27800,
+     "position": [
+      0.1,
+      1.5,
+      5.8
+     ],
+     "lookAt": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "characters": [
+    {
+     "id": "h11",
+     "species": "host",
+     "hostVariant": "explorador",
+     "position": [
+      -1.0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "facing": "right",
+     "expressions": [
+      {
+       "atMs": 0,
+       "expression": "curioso"
+      }
+     ],
+     "movements": [
+      {
+       "atMs": 0,
+       "movement": "apontando"
+      }
+     ]
+    }
+   ],
+   "note": "numa caverna sul-africana (Wonderwerk)"
+  },
+  {
+   "id": "f_milhao",
+   "sceneType": "three_3d",
+   "startMs": 27800,
+   "endMs": 30400,
+   "transitionIn": "zoom",
+   "setting": "field",
+   "biome": "caverna",
+   "sky": [
+    {
+     "atMs": 27800,
+     "preset": "night"
+    }
+   ],
+   "camera": [
+    {
+     "atMs": 27800,
+     "position": [
+      0.1,
+      1.5,
+      5.6
+     ],
+     "lookAt": [
+      0,
+      1.25,
+      0
+     ],
+     "fov": 45,
+     "ease": "inOut"
+    },
+    {
+     "atMs": 30400,
+     "position": [
+      0,
+      1.5,
+      5.0
+     ],
+     "lookAt": [
+      0,
+      1.25,
+      0
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "characters": [
+    {
+     "id": "h12",
+     "species": "host",
+     "hostVariant": "explorador",
+     "position": [
+      -1.0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "facing": "right",
+     "expressions": [
+      {
+       "atMs": 0,
+       "expression": "chocado"
+      }
+     ],
+     "movements": [
+      {
+       "atMs": 0,
+       "movement": "parado"
+      }
+     ]
+    }
+   ],
+   "note": "cinzas de fogueira de um milhão de anos"
+  }
+ ],
+ "sfx": [
+  {
+   "id": "tension_riser",
+   "atMs": 0,
+   "volume": 0.4
+  },
+  {
+   "id": "pop_in",
+   "atMs": 250,
+   "volume": 0.6
+  },
+  {
+   "id": "whoosh_fast",
+   "atMs": 2550,
+   "volume": 0.55
+  },
+  {
+   "id": "stamp_hit",
+   "atMs": 3740,
+   "volume": 0.8,
+   "word": "missa"
+  },
+  {
+   "id": "camera_click",
+   "atMs": 5800,
+   "volume": 0.7
+  },
+  {
+   "id": "whoosh_fast",
+   "atMs": 7650,
+   "volume": 0.55
+  },
+  {
+   "id": "cash_tick",
+   "atMs": 7900,
+   "volume": 0.6
+  },
+  {
+   "id": "tape_rewind",
+   "atMs": 9500,
+   "volume": 0.6
+  },
+  {
+   "id": "whoosh_fast",
+   "atMs": 11650,
+   "volume": 0.5
+  },
+  {
+   "id": "pop_in",
+   "atMs": 11900,
+   "volume": 0.6
+  },
+  {
+   "id": "camera_click",
+   "atMs": 13500,
+   "volume": 0.7
+  },
+  {
+   "id": "sub_bass_drop",
+   "atMs": 13590,
+   "volume": 0.9,
+   "word": "bomba"
+  },
+  {
+   "id": "whoosh_heavy",
+   "atMs": 14950,
+   "volume": 0.55
+  },
+  {
+   "id": "camera_click",
+   "atMs": 16600,
+   "volume": 0.6
+  },
+  {
+   "id": "cannon_boom",
+   "atMs": 16870,
+   "volume": 0.85,
+   "word": "segunda."
+  },
+  {
+   "id": "whoosh_fast",
+   "atMs": 17950,
+   "volume": 0.5
+  },
+  {
+   "id": "ding_idea",
+   "atMs": 18690,
+   "volume": 0.7,
+   "word": "93."
+  },
+  {
+   "id": "record_scratch",
+   "atMs": 20150,
+   "volume": 0.7,
+   "word": "fogo?"
+  },
+  {
+   "id": "whoosh_fast",
+   "atMs": 22150,
+   "volume": 0.5
+  },
+  {
+   "id": "crash_car",
+   "atMs": 22350,
+   "volume": 0.6
+  },
+  {
+   "id": "fire_ignite",
+   "atMs": 24350,
+   "volume": 0.8
+  },
+  {
+   "id": "stamp_hit",
+   "atMs": 25110,
+   "volume": 0.8,
+   "word": "domar."
+  },
+  {
+   "id": "whoosh_fast",
+   "atMs": 25950,
+   "volume": 0.5
+  },
+  {
+   "id": "vine_boom_soft",
+   "atMs": 28420,
+   "volume": 0.8,
+   "word": "milhão"
+  }
+ ]
+}

@@ -4,14 +4,20 @@ import { getSafeZone } from "../../theme/safeZones";
 import { clamp01, easings } from "../../lib/time";
 
 /** Selo editorial [ + HISTÓRIA ] / [ + CIÊNCIA ] / [ + MISTÉRIOS ] no canto superior esquerdo da safe zone. */
-export const EditorialBadge: React.FC<{ badge: BadgeId; showUntilMs?: number }> = ({ badge, showUntilMs = Infinity }) => {
+export const EditorialBadge: React.FC<{ badge: BadgeId; showUntilMs?: number; hide?: { startMs: number; endMs: number }[] }> = ({
+  badge,
+  showUntilMs = Infinity,
+  hide = [],
+}) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const ms = (frame / fps) * 1000;
   const safe = getSafeZone(width, height);
   const inT = easings.out(clamp01((ms - 150) / 350));
   const outT = clamp01((ms - showUntilMs) / 300);
-  const o = inT * (1 - outT);
+  // some enquanto um gráfico precisa do canto (resolveLayout)
+  const hideK = hide.reduce((k, h) => Math.max(k, clamp01((ms - (h.startMs - 200)) / 200) * (1 - clamp01((ms - h.endMs) / 250))), 0);
+  const o = inT * (1 - outT) * (1 - hideK);
   if (o <= 0) return null;
   return (
     <div
