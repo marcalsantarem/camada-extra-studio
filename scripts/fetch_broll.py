@@ -50,6 +50,7 @@ import io
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import unicodedata
@@ -73,7 +74,7 @@ PD_RE = re.compile(r"(public domain|^pd\b|pd-|cc0|no known restrictions|no restr
 BY_RE = re.compile(r"cc[- ]by(?![- ]?nc)(?![- ]?nd)", re.I)  # CC BY / BY-SA (nunca NC/ND)
 COMMONS = "https://commons.wikimedia.org/w/api.php"
 
-ALL_SOURCES = ["wikidata", "wikipedia", "wikimedia", "openverse", "loc", "nasa", "met", "aic", "archive", "pixabay"]
+ALL_SOURCES = ["acervo", "wikidata", "wikipedia", "wikimedia", "openverse", "loc", "nasa", "met", "aic", "archive", "pixabay"]
 ORDER = {
     "pessoa": ["wikidata", "wikipedia", "wikimedia", "loc", "openverse", "archive"],
     "lugar": ["wikidata", "wikipedia", "wikimedia", "loc", "openverse", "nasa", "archive", "pixabay"],
@@ -84,6 +85,20 @@ ORDER = {
     "espaco": ["nasa", "wikimedia", "wikidata", "openverse"],
     "generico": ["wikimedia", "openverse", "pixabay", "loc", "archive", "nasa"],
 }
+# o acervo do canal (assets/acervo) vem antes de qualquer site
+ORDER = {k: ["acervo", *v] for k, v in ORDER.items()}
+# filme (job "video": true): só fontes com vídeo de uso livre
+VIDEO_ORDER = {
+    "espaco": ["acervo", "nasa", "archive"],
+    "generico": ["acervo", "archive", "nasa", "pixabay"],
+    "objeto": ["acervo", "archive", "pixabay", "nasa"],
+    "lugar": ["acervo", "archive", "pixabay", "nasa"],
+}
+VIDEO_DEFAULT = ["acervo", "archive", "nasa"]  # pessoa/evento/documento: nunca banco de imagens
+MAX_VIDEO_MB = 300
+VIDEO_CACHE = Path(os.environ.get("XDG_CACHE_HOME", Path.home() / ".cache")) / "camada-extra" / "videos"
+ACERVO = ROOT / "assets" / "acervo" / "acervo.json"
+CHANNEL_URL = "https://www.youtube.com/@camadaextratv"
 STOP = set("a o as os de da do das dos e em no na nos nas um uma the of and in on at to for by with la le les du des el los y von van der".split())
 
 
@@ -108,8 +123,45 @@ class Net:
         self.s.headers["User-Agent"] = ua(env)
         self.deadline = float("inf")
 
+    def key(self, name: str) -> str:
+        return (os.environ.get(name) or self.env.get(name, "")).strip()
+
+    def auth(self, url: str) -> dict[str, str]:
+        """Chaves opcionais (.env.local) que aumentam muito o limite de acesso; nunca são impressas."""
+        host = urlparse(url).netloc
+        if re.search(r"(wikimedia|wikipedia|wikidata)\.org$", host) and self.key("WIKIMEDIA_TOKEN") and "upload." not in host:
+            return {"Authorization": f"Bearer {self.key('WIKIMEDIA_TOKEN')}"}
+        if host == "api.openverse.org" and "/auth_tokens/" not in url:
+            tok = self.openverse_token()
+            return {"Authorization": f"Bearer {tok}"} if tok else {}
+        return {}
+
+    def openverse_token(self) -> str | None:
+        cid, sec = self.key("OPENVERSE_CLIENT_ID"), self.key("OPENVERSE_CLIENT_SECRET")
+        if not (cid and sec):
+            return None
+        cache = CACHE_DIR.parent / "openverse_token.json"
+        if cache.exists():
+            t = json.loads(cache.read_text())
+            if t.get("client") == hashlib.sha1(cid.encode()).hexdigest() and t.get("exp", 0) > time.time() + 300:
+                return t["token"]
+        try:
+            r = self.s.post("https://api.openverse.org/v1/auth_tokens/token/", timeout=TIMEOUT,
+                            data={"grant_type": "client_credentials", "client_id": cid, "client_secret": sec})
+            r.raise_for_status()
+            j = r.json()
+        except (requests.RequestException, ValueError):
+            print("    … Openverse: não consegui o token (confira OPENVERSE_CLIENT_ID/SECRET e o e-mail de verificação)", flush=True)
+            return None
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        cache.write_text(json.dumps({"token": j["access_token"], "exp": time.time() + int(j.get("expires_in", 3600)),
+                                     "client": hashlib.sha1(cid.encode()).hexdigest()}))
+        cache.chmod(0o600)
+        return j["access_token"]
+
     def get(self, url: str, **kw) -> requests.Response:
         r = None
+        kw["headers"] = {**self.auth(url), **kw.get("headers", {})}
         for attempt in range(3):
             if time.time() > self.deadline:
                 raise Budget(f"tempo esgotado em {urlparse(url).netloc}")
@@ -190,6 +242,8 @@ class Cand:
     conf: str = ""
     score: float = 0.0
     qscore: float = 0.0
+    video: bool = False          # filme (mp4) em vez de foto
+    duration: float = 0.0        # duração do filme de origem (s), quando a fonte informa
 
 
 @dataclass
@@ -203,6 +257,9 @@ class Job:
     essential: bool = False
     planoB: str = ""
     sources: list[str] | None = None
+    video: bool = False              # quer filme em movimento (corta um trecho sem áudio)
+    clipSec: float = 6.0             # duração do trecho cortado
+    clipFrom: float | None = None    # início do trecho no filme de origem (padrão: ~15% do filme)
 
     @property
     def queries(self) -> list[str]:
@@ -504,7 +561,101 @@ def src_pixabay(net: Net, job: Job, allow_by: bool) -> list[Cand]:
     return out
 
 
+def src_acervo(net: Net, job: Job, allow_by: bool) -> list[Cand]:
+    """Fotos/filmes que o canal tem (scripts/acervo_add.py). Assunto igual ao do item = confiança máxima."""
+    if not ACERVO.exists():
+        return []
+    want = set(tokens(job.subject))
+    out: list[Cand] = []
+    for it in json.loads(ACERVO.read_text(encoding="utf-8")).get("items", []):
+        if job.video and not it.get("video"):
+            continue
+        names = [it["subject"], *it.get("aliases", [])]
+        exact = any(want and want <= set(tokens(n)) for n in names)
+        local = ROOT / (it["video"] if job.video else it["file"])
+        if not local.exists():
+            continue
+        out.append(Cand(
+            title=it.get("title") or it["subject"], author=it.get("author") or "Arquivo do canal", source="Arquivo do canal",
+            license=it.get("license") or "Uso autorizado pelo canal", url=CHANNEL_URL, download=f"file:{local}",
+            text=" ".join([*names, it.get("title", ""), " ".join(it.get("tags", []))]), year=it.get("year"), entity=exact, video=job.video,
+        ))
+    return out
+
+
+def vsrc_archive(net: Net, job: Job, allow_by: bool) -> list[Cand]:
+    out: list[Cand] = []
+    for q in job.queries[:2]:
+        qq = f'({q}) AND mediatype:movies AND (licenseurl:*publicdomain* OR licenseurl:*cc0* OR rights:"public domain")'
+        docs = net.json("https://archive.org/advancedsearch.php", params={
+            "q": qq, "fl[]": ["identifier", "title", "creator", "licenseurl", "year", "description", "subject"], "rows": 10, "output": "json",
+        }).get("response", {}).get("docs", [])
+        for d in docs[:6]:
+            ident = d["identifier"]
+            m = net.get(f"https://archive.org/metadata/{ident}")
+            if m.status_code != 200:
+                continue
+            mp4 = [f for f in m.json().get("files", []) if f.get("name", "").lower().endswith(".mp4") and int(f.get("size", 0) or 0) > 0]
+            if not mp4:
+                continue
+            # busca por faixa: só o trecho é baixado, então vale a melhor versão (a menor fica de reserva)
+            best = max(mp4, key=lambda f: int(f["size"]))
+            small = min(mp4, key=lambda f: int(f["size"]))
+            out.append(Cand(
+                title=clean(d.get("title")) or ident, author=clean(d.get("creator")) or "Autor desconhecido", source="Internet Archive",
+                license="CC0" if "cc0" in str(d.get("licenseurl", "")).lower() else "Public domain",
+                url=f"https://archive.org/details/{ident}", download=f"https://archive.org/download/{ident}/{quote(best['name'])}",
+                fallback=f"https://archive.org/download/{ident}/{quote(small['name'])}" if small is not best else None,
+                text=" ".join([clean(d.get("title")), clean(d.get("description"))[:500], clean(d.get("subject"))]),
+                year=str(d.get("year") or "") or None, video=True, duration=float(best.get("length") or 0) if str(best.get("length", "")).replace(".", "").isdigit() else 0,
+            ))
+    return out
+
+
+def vsrc_nasa(net: Net, job: Job, allow_by: bool) -> list[Cand]:
+    out: list[Cand] = []
+    for q in job.queries[:2]:
+        data = net.json("https://images-api.nasa.gov/search", params={"q": q, "media_type": "video", "page_size": 15})
+        for it in (data.get("collection") or {}).get("items", [])[:8]:
+            d = (it.get("data") or [{}])[0]
+            nid = d.get("nasa_id", "")
+            files = [x.get("href", "") for x in (net.json(f"https://images-api.nasa.gov/asset/{quote(nid)}").get("collection") or {}).get("items", [])]
+            mp4s = [f.replace("http://", "https://") for pref in ("~large.mp4", "~medium.mp4", "~small.mp4", "~orig.mp4", "~mobile.mp4") for f in files if f.endswith(pref)]
+            if not mp4s:
+                continue
+            pick = mp4s[0]
+            out.append(Cand(
+                title=clean(d.get("title")), author=clean(d.get("center") or "NASA"), source="NASA Image Library", license="Public domain (NASA)",
+                url=f"https://images.nasa.gov/details/{quote(nid)}", download=pick, fallback=mp4s[1] if len(mp4s) > 1 else None,
+                text=" ".join([clean(d.get("title")), clean(d.get("description"))[:500], " ".join(d.get("keywords") or [])]),
+                year=year_of(d.get("date_created", "")), video=True,
+            ))
+    return out
+
+
+def vsrc_pixabay(net: Net, job: Job, allow_by: bool) -> list[Cand]:
+    key = (os.environ.get("PIXABAY_API_KEY") or net.env.get("PIXABAY_API_KEY", "")).strip()
+    if not key or job.kind not in ("objeto", "lugar", "generico", "espaco"):
+        return []
+    out: list[Cand] = []
+    for q in job.queries[:2]:
+        data = net.json("https://pixabay.com/api/videos/", params={"key": key, "q": q[:100], "safesearch": "true", "per_page": 15, "lang": "pt"})
+        for h in data.get("hits", []):
+            v = h.get("videos") or {}
+            src = (v.get("medium") or v.get("small") or v.get("large") or {}).get("url")
+            if not src:
+                continue
+            out.append(Cand(
+                title=h.get("tags", q), author=h.get("user") or "Pixabay", source="Pixabay", license="Pixabay Content License", url=h.get("pageURL", ""),
+                download=src, text=h.get("tags", ""), video=True, duration=float(h.get("duration") or 0),
+            ))
+    return out
+
+
+VIDEO_FN = {"acervo": src_acervo, "archive": vsrc_archive, "nasa": vsrc_nasa, "pixabay": vsrc_pixabay}
+
 SOURCE_FN = {
+    "acervo": src_acervo,
     "wikidata": src_wikidata, "wikipedia": src_wikipedia, "wikimedia": src_wikimedia, "openverse": src_openverse, "loc": src_loc,
     "nasa": src_nasa, "met": src_met, "aic": src_aic, "archive": src_archive, "pixabay": src_pixabay,
 }
@@ -555,16 +706,20 @@ def fetch_image(net: Net, c: Cand) -> bytes | None:
     for url in [c.download, c.fallback]:
         if not url:
             continue
+        if url.startswith("file:"):
+            content = Path(url[5:]).read_bytes()
+        else:
+            try:
+                r = net.get(url)
+            except Budget:
+                return None
+            except requests.RequestException:
+                continue
+            if r.status_code != 200 or not r.headers.get("content-type", "").startswith("image"):
+                continue
+            content = r.content
         try:
-            r = net.get(url)
-        except Budget:
-            return None
-        except requests.RequestException:
-            continue
-        if r.status_code != 200 or not r.headers.get("content-type", "").startswith("image"):
-            continue
-        try:
-            im = Image.open(io.BytesIO(r.content))
+            im = Image.open(io.BytesIO(content))
             im.load()
         except Exception:  # noqa: BLE001 — arquivo corrompido ou não-imagem
             continue
@@ -580,6 +735,116 @@ def fetch_image(net: Net, c: Cand) -> bytes | None:
     return None
 
 
+CA_BUNDLE = next((p for p in (os.environ.get("SSL_CERT_FILE"), os.environ.get("REQUESTS_CA_BUNDLE"), "/root/.ccr/ca-bundle.crt") if p and Path(p).exists()), None)
+
+
+def ff_env() -> dict[str, str]:
+    """ffmpeg lê o proxy de http_proxy (também para https)."""
+    env = dict(os.environ)
+    proxy = env.get("HTTPS_PROXY") or env.get("https_proxy")
+    if proxy:
+        env["http_proxy"] = proxy
+    return env
+
+
+def ff_in(src: str) -> list[str]:
+    """Entrada do ffmpeg: arquivo local ou URL (com verificação TLS ativa)."""
+    if src.startswith("http"):
+        return ["-tls_verify", "1", *(["-ca_file", CA_BUNDLE] if CA_BUNDLE else []), "-i", src]
+    return ["-i", src]
+
+
+def probe_secs(src: str | Path) -> float:
+    src = str(src)
+    tls = ["-tls_verify", "1", *(["-ca_file", CA_BUNDLE] if CA_BUNDLE else [])] if src.startswith("http") else []
+    r = subprocess.run(["ffprobe", "-v", "error", *tls, "-show_entries", "format=duration", "-of", "csv=p=0", src],
+                       capture_output=True, text=True, env=ff_env(), timeout=90)
+    try:
+        return float(r.stdout.strip())
+    except ValueError:
+        return 0.0
+
+
+def download_capped(net: Net, url: str) -> Path | None:
+    """Reserva para fontes sem busca por faixa (range): baixa inteiro, com limite de tamanho e cache."""
+    VIDEO_CACHE.mkdir(parents=True, exist_ok=True)
+    dst = VIDEO_CACHE / (hashlib.sha1(url.encode()).hexdigest() + ".mp4")
+    if dst.exists():
+        return dst
+    try:
+        with net.s.get(url, stream=True, timeout=TIMEOUT) as r:
+            if r.status_code != 200:
+                return None
+            total, tmp = 0, dst.with_suffix(".part")
+            with tmp.open("wb") as f:
+                for chunk in r.iter_content(1 << 20):
+                    total += len(chunk)
+                    if total > MAX_VIDEO_MB * 1_000_000:
+                        tmp.unlink(missing_ok=True)
+                        print(f"    … filme maior que {MAX_VIDEO_MB} MB, pulado", flush=True)
+                        return None
+                    f.write(chunk)
+            tmp.rename(dst)
+            return dst
+    except requests.RequestException:
+        return None
+
+
+def fetch_video(net: Net, c: Cand, job: Job, out_dir: Path, base: str) -> dict | None:
+    """Corta um trecho sem áudio direto da URL (só os bytes do trecho), extrai pôster e tira de 6 quadros."""
+    ff = ["ffmpeg", "-nostdin", "-y", "-v", "error"]
+    mp4, poster, strip = out_dir / f"{base}.mp4", out_dir / f"{base}.jpg", out_dir / ".tiras" / f"{base}_tira.jpg"
+    for url in [c.download, c.fallback]:
+        if not url:
+            continue
+        src = url[5:] if url.startswith("file:") else url
+        dur = probe_secs(src)
+        if dur < 2 and src.startswith("http"):  # sem range: baixa inteiro (com limite)
+            local = download_capped(net, src)
+            src, dur = (str(local), probe_secs(local)) if local else (src, 0)
+        if dur < 2:
+            continue
+        clip = min(job.clipSec, dur)
+        start = job.clipFrom if job.clipFrom is not None else min(dur * 0.15, max(0.0, dur - clip))
+        start = max(0.0, min(start, dur - clip))
+        r = subprocess.run([*ff, "-ss", f"{start:.2f}", *ff_in(src), "-t", f"{clip:.2f}", "-an", "-vf", "scale='min(1280,iw)':-2",
+                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(mp4)],
+                           env=ff_env(), timeout=300, capture_output=True)
+        if r.returncode != 0 or probe_secs(mp4) < 1:
+            mp4.unlink(missing_ok=True)
+            continue
+        wh = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=width", "-of", "csv=p=0", str(mp4)],
+                            capture_output=True, text=True).stdout.strip()
+        if wh.isdigit() and int(wh) < 480 and url == c.download and c.fallback:
+            continue  # pequeno demais para o cartão de 1000 px: tenta a outra versão
+        subprocess.run([*ff, "-i", str(mp4), "-frames:v", "1", "-q:v", "3", str(poster)])
+        # tira com 6 quadros do filme inteiro (buscas rápidas): ajuda a escolher outro clipFrom
+        strip.parent.mkdir(exist_ok=True)
+        frames = []
+        for i in range(6):
+            fp = strip.parent / f"{base}_{i}.jpg"
+            subprocess.run([*ff, "-ss", f"{dur * (i + 0.5) / 6:.2f}", *ff_in(src), "-frames:v", "1", "-vf", "scale=320:-2", "-q:v", "4", str(fp)],
+                           env=ff_env(), timeout=120, capture_output=True)
+            if fp.exists():
+                frames.append(fp)
+        if frames:
+            from PIL import Image, ImageDraw
+
+            ims = [Image.open(f) for f in frames]
+            h = max(i.height for i in ims)
+            sheet = Image.new("RGB", (320 * len(ims), h + 26), "#111")
+            for i, im in enumerate(ims):
+                sheet.paste(im, (320 * i, 0))
+                ImageDraw.Draw(sheet).text((320 * i + 6, h + 6), f"{dur * (i + 0.5) / 6:.0f}s", fill="white")
+            sheet.save(strip, quality=85)
+            for f in frames:
+                f.unlink()
+        c.duration = dur
+        return {"video": f"{base}.mp4", "poster": f"{base}.jpg", "sourceSec": round(dur, 1), "clipFrom": round(start, 1), "clipSec": round(clip, 1),
+                "strip": f".tiras/{base}_tira.jpg" if strip.exists() else None}
+    return None
+
+
 def ahash(data: bytes) -> str:
     from PIL import Image
 
@@ -591,12 +856,12 @@ def ahash(data: bytes) -> str:
 
 def run_job(net: Net, job: Job, allow_by: bool, out_dir: Path, slug: str, seen: set[str], only: list[str] | None = None,
             prev: dict | None = None) -> tuple[dict, list[dict]]:
-    order = job.sources or ORDER.get(job.kind, ORDER["generico"])
+    order = job.sources or (VIDEO_ORDER.get(job.kind, VIDEO_DEFAULT) if job.video else ORDER.get(job.kind, ORDER["generico"]))
     if only:
         order = [o for o in order if o in only]
     tried, pool = [], []
     for name in order:
-        fn = SOURCE_FN.get(name)
+        fn = (VIDEO_FN if job.video else SOURCE_FN).get(name)
         if not fn:
             continue
         net.deadline = time.time() + SOURCE_BUDGET
@@ -615,7 +880,8 @@ def run_job(net: Net, job: Job, allow_by: bool, out_dir: Path, slug: str, seen: 
         except (requests.RequestException, ValueError, KeyError) as e:
             tried.append({"fonte": name, "erro": f"{type(e).__name__}: {str(e)[:120]}"})
             print(f"  · {name:<9} falhou ({type(e).__name__})", flush=True)
-        enough = sum(1 for c in pool if c.tier == 0 and c.conf == "alta") >= job.count * 2
+        enough = (sum(1 for c in pool if c.tier == 0 and c.conf == "alta") >= job.count * 2
+                  or sum(1 for c in pool if c.entity) >= job.count)  # acervo/verbete oficial já resolve
         if enough:
             break
 
@@ -632,6 +898,19 @@ def run_job(net: Net, job: Job, allow_by: bool, out_dir: Path, slug: str, seen: 
         if c.download in urls:
             continue
         urls.add(c.download)
+        if job.video:
+            n = len(saved) + 1
+            v = fetch_video(net, c, job, out_dir, f"{job.id}_{n}")
+            if not v:
+                continue
+            saved.append({
+                "file": f"episodes/{slug}/broll/{v['poster']}", "video": f"episodes/{slug}/broll/{v['video']}", "title": c.title[:200], "author": c.author,
+                "source": c.source, "site": "arquivo do canal" if c.source == "Arquivo do canal" else site_of(c.url), "license": c.license, "url": c.url, "year": c.year, "confidence": c.conf,
+                "sourceSec": v["sourceSec"], "clipFrom": v["clipFrom"], "clipSec": v["clipSec"],
+                **({"strip": f"episodes/{slug}/broll/{v['strip']}"} if v["strip"] else {}),
+            })
+            print(f"  ✔ {v['video']}  [{c.license}] {site_of(c.url)} · trecho {v['clipFrom']}s+{v['clipSec']}s de {v['sourceSec']}s · {c.title[:45]}", flush=True)
+            continue
         data = fetch_image(net, c)
         if not data:
             continue
@@ -642,7 +921,7 @@ def run_job(net: Net, job: Job, allow_by: bool, out_dir: Path, slug: str, seen: 
         fname = f"{job.id}_{len(saved) + 1}.jpg"
         (out_dir / fname).write_bytes(data)
         saved.append({
-            "file": f"episodes/{slug}/broll/{fname}", "title": c.title[:200], "author": c.author, "source": c.source, "site": site_of(c.url),
+            "file": f"episodes/{slug}/broll/{fname}", "title": c.title[:200], "author": c.author, "source": c.source, "site": "arquivo do canal" if c.source == "Arquivo do canal" else site_of(c.url),
             "license": c.license, "url": c.url, "year": c.year, "confidence": c.conf, "width": c.width, "height": c.height,
         })
         print(f"  ✔ {fname}  [{c.license}] {site_of(c.url)} · confiança {c.conf} · {c.title[:50]}", flush=True)
@@ -653,7 +932,7 @@ def run_job(net: Net, job: Job, allow_by: bool, out_dir: Path, slug: str, seen: 
         tried = [t for t in prev["tried"] if t["fonte"] not in {x["fonte"] for x in tried}] + tried
     failed = [t["fonte"] for t in tried if "erro" in t]
     entry = {
-        "subject": job.subject, "kind": job.kind, "query": job.query, "essential": job.essential, "status": status,
+        "subject": job.subject, "kind": job.kind, "query": job.query, "essential": job.essential, "status": status, "video": job.video,
         # verificado=false: alguma fonte não respondeu (limite de taxa/rede) — "faltando" pode ser só falta de resposta
         "verificado": not failed, "fontesSemResposta": failed,
         "files": [s["file"] for s in saved], "confidence": [s["confidence"] for s in saved], "tried": tried, "planoB": job.planoB,
@@ -684,18 +963,99 @@ def append_global_credits(items: list[dict], slug: str) -> None:
         path.write_text(existing.rstrip("\n") + "\n" + "\n".join(rows) + "\n", encoding="utf-8")
 
 
+def _font(size: int, bold: bool = False):
+    from PIL import ImageFont
+
+    for f in (f"/usr/share/fonts/truetype/dejavu/DejaVuSans{'-Bold' if bold else ''}.ttf",):
+        if Path(f).exists():
+            return ImageFont.truetype(f, size)
+    return ImageFont.load_default(size=size)
+
+
+def _wrap(draw, text: str, font, width: int) -> list[str]:
+    lines, cur = [], ""
+    for w in text.split():
+        t = f"{cur} {w}".strip()
+        if draw.textlength(t, font=font) <= width:
+            cur = t
+        else:
+            lines.append(cur)
+            cur = w
+    return [*lines, cur] if cur else lines
+
+
+def make_sheet(report: dict, manifest: dict, out_dir: Path) -> Path | None:
+    """broll/candidatas.jpg: tudo o que o inventário achou (e o que faltou), para conferir de relance."""
+    from PIL import Image, ImageDraw
+
+    TW, TH, PAD, HEAD = 360, 270, 14, 44
+    rows = []
+    for jid, it in report["items"].items():
+        files = [manifest.get(Path(f).name, {"file": f}) for f in it["files"]]
+        rows.append((jid, it, files))
+    if not rows:
+        return None
+    cols = max(2, max(len(f) + (2 if any(x.get("strip") for x in f) else 0) for _, _, f in rows))
+    W = PAD + cols * (TW + PAD)
+    H = PAD + len(rows) * (HEAD + TH + 52 + PAD)
+    sheet = Image.new("RGB", (W, H), "#0D1117")
+    d = ImageDraw.Draw(sheet)
+    f_head, f_small, f_big = _font(22, True), _font(16), _font(30, True)
+    y = PAD
+    colors = {"ok": "#22C55E", "parcial": "#F59E0B", "faltando": "#EF4444"}
+    for jid, it, files in rows:
+        tag = f"{jid} · {it['subject']} ({it['kind']}{', filme' if it.get('video') else ''}{', ESSENCIAL' if it['essential'] else ''})"
+        d.text((PAD, y + 8), it["status"].upper(), fill=colors[it["status"]], font=f_head)
+        d.text((PAD + 140, y + 8), tag, fill="#F4EFE6", font=f_head)
+        y += HEAD
+        x = PAD
+        for m in files:
+            path = ROOT / m["file"]
+            if path.exists():
+                im = Image.open(path).convert("RGB")
+                im.thumbnail((TW, TH))
+                sheet.paste(im, (x + (TW - im.width) // 2, y + (TH - im.height) // 2))
+            if m.get("video"):
+                d.rectangle([x, y, x + 110, y + 30], fill="#EF4444")
+                d.text((x + 8, y + 5), "▶ FILME", fill="white", font=f_small)
+            conf = m.get("confidence", "")
+            d.text((x, y + TH + 6), f"{Path(m['file']).name} · {m.get('site', '')}", fill="#F4EFE6", font=f_small)
+            d.text((x, y + TH + 26), f"{m.get('license', '')[:30]} · confiança {conf}", fill="#22C55E" if conf == "alta" else "#F59E0B", font=f_small)
+            x += TW + PAD
+        strips = [m["strip"] for m in files if m.get("strip") and (ROOT / m["strip"]).exists()]
+        if strips:
+            im = Image.open(ROOT / strips[0]).convert("RGB")
+            im.thumbnail((TW * 2 + PAD, TH))
+            sheet.paste(im, (x, y + (TH - im.height) // 2))
+            d.text((x, y + TH + 6), "filme inteiro (escolha outro clipFrom)", fill="#9CA3AF", font=f_small)
+        if it["status"] == "faltando":
+            d.rectangle([x, y, x + TW * 2 + PAD, y + TH], outline="#EF4444", width=3)
+            d.text((x + 16, y + 16), "SEM IMAGEM REAL", fill="#EF4444", font=f_big)
+            plan = it.get("planoB") or "defina um plano B (sem substituto genérico)"
+            for i, line in enumerate(_wrap(d, "Plano B: " + plan, f_head, TW * 2 - 20)[:6]):
+                d.text((x + 16, y + 64 + i * 30), line, fill="#F4EFE6", font=f_head)
+            if not it.get("verificado", True):
+                d.text((x + 16, y + TH - 34), f"não verificado: {', '.join(it.get('fontesSemResposta', []))} sem resposta", fill="#F59E0B", font=f_small)
+        y += TH + 52 + PAD
+    out = out_dir / "candidatas.jpg"
+    sheet.save(out, quality=88)
+    return out
+
+
 def load_jobs(args, ep: Path) -> list[Job]:
     if args.from_file:
         raw = json.loads((ep / "broll_queries.json").read_text(encoding="utf-8"))
     else:
         raw = [{"id": args.id or re.sub(r"[^a-z0-9]+", "_", norm(args.query)).strip("_")[:40], "query": args.query, "count": args.count,
-                "kind": args.kind, "subject": args.subject or args.query, "essential": args.essential}]
+                "kind": args.kind, "subject": args.subject or args.query, "essential": args.essential,
+                "video": args.video, "clipSec": args.clip_sec}]
     jobs = []
     for r in raw:
         jobs.append(Job(
             id=r["id"], query=r["query"], subject=r.get("subject") or r["query"], kind=r.get("kind", "generico"), alt=r.get("alt", []),
             count=int(r.get("count", args.count)), essential=bool(r.get("essential", False)), planoB=r.get("planoB", ""),
             sources=r.get("sources") or ([args.source] if args.source not in (None, "all", "both") else None),
+            video=bool(r.get("video", False)), clipSec=float(r.get("clipSec", 6)), clipFrom=r.get("clipFrom"),
         ))
     if args.only:
         jobs = [j for j in jobs if j.id in args.only.split(",")]
@@ -711,6 +1071,8 @@ def main() -> int:
     ap.add_argument("--id", help="prefixo do arquivo (padrão: derivado da query)")
     ap.add_argument("--count", type=int, default=2)
     ap.add_argument("--essential", action="store_true")
+    ap.add_argument("--video", action="store_true", help="procura filme (mp4) e corta um trecho sem áudio")
+    ap.add_argument("--clip-sec", type=float, default=6.0)
     ap.add_argument("--source", choices=[*ALL_SOURCES, "all", "both"], help="força uma única fonte")
     ap.add_argument("--pd-only", action="store_true", help="só domínio público / CC0 (sem CC BY)")
     ap.add_argument("--allow-cc-by", action="store_true", help=argparse.SUPPRESS)  # compatibilidade: CC BY já é o padrão de reserva
@@ -738,6 +1100,9 @@ def main() -> int:
         print(f"🔎 {job.id} ({job.kind}{', essencial' if job.essential else ''}): \"{job.subject}\"", flush=True)
         for old in [k for k in manifest if k.startswith(f"{job.id}_")]:  # refazer um item substitui os arquivos dele
             (out_dir / old).unlink(missing_ok=True)
+            for extra in ("video", "strip"):
+                if manifest[old].get(extra):
+                    (ROOT / manifest[old][extra]).unlink(missing_ok=True)
             manifest.pop(old)
         entry, saved = run_job(net, job, not args.pd_only, out_dir, args.slug, seen)
         results[job.id] = (job, entry, saved)
@@ -766,6 +1131,7 @@ def main() -> int:
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     report_path.write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     append_global_credits(all_saved, args.slug)
+    sheet = make_sheet(report, manifest, out_dir)
 
     items = report["items"]
     missing = [k for k, v in items.items() if v["status"] == "faltando"]
@@ -775,6 +1141,8 @@ def main() -> int:
     for k in missing:
         unv = "" if items[k].get("verificado", True) else f" [não verificado: {', '.join(items[k]['fontesSemResposta'])} sem resposta — rode de novo mais tarde com --only {k}]"
         print(f"   ✗ {k}{' (ESSENCIAL)' if items[k]['essential'] else ''} — plano B: {items[k]['planoB'] or '(defina)'}{unv}")
+    if sheet:
+        print(f"   🖼  confira tudo de relance: {sheet.relative_to(ROOT)}")
     low = [f for v in items.values() for f, c in zip(v["files"], v["confidence"]) if c != "alta"]
     if low:
         print(f"   👁 confira visualmente (confiança média): {', '.join(Path(f).name for f in low)}")

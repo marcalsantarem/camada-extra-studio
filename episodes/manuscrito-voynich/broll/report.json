@@ -1,0 +1,278 @@
+{
+ "items": {
+  "voynich_plantas": {
+   "subject": "Voynich manuscript",
+   "kind": "documento",
+   "query": "Voynich manuscript herbal plant folio",
+   "essential": true,
+   "status": "ok",
+   "video": false,
+   "verificado": false,
+   "fontesSemResposta": [
+    "wikimedia"
+   ],
+   "files": [
+    "episodes/manuscrito-voynich/broll/voynich_plantas_1.jpg",
+    "episodes/manuscrito-voynich/broll/voynich_plantas_2.jpg",
+    "episodes/manuscrito-voynich/broll/voynich_plantas_3.jpg"
+   ],
+   "confidence": [
+    "alta",
+    "alta",
+    "alta"
+   ],
+   "tried": [
+    {
+     "fonte": "acervo",
+     "resultados": 1,
+     "relevantes": 0
+    },
+    {
+     "fonte": "wikimedia",
+     "erro": "HTTPError: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&list=searc"
+    },
+    {
+     "fonte": "loc",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "archive",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "wikipedia",
+     "resultados": 16,
+     "relevantes": 11
+    }
+   ],
+   "planoB": "sem as páginas não há vídeo: o host em 3D numa biblioteca segura um livro fechado e a história vira cartelas; a frase 'olha essa planta' sai"
+  },
+  "voynich_banhos": {
+   "subject": "Voynich manuscript",
+   "kind": "documento",
+   "query": "Voynich manuscript balneological women bathing folio",
+   "essential": false,
+   "status": "ok",
+   "video": false,
+   "verificado": false,
+   "fontesSemResposta": [
+    "wikimedia",
+    "openverse"
+   ],
+   "files": [
+    "episodes/manuscrito-voynich/broll/voynich_banhos_1.jpg",
+    "episodes/manuscrito-voynich/broll/voynich_banhos_2.jpg"
+   ],
+   "confidence": [
+    "media",
+    "alta"
+   ],
+   "tried": [
+    {
+     "fonte": "acervo",
+     "resultados": 1,
+     "relevantes": 0
+    },
+    {
+     "fonte": "wikimedia",
+     "erro": "sem resposta a tempo (tempo esgotado em commons.wikimedia.org)"
+    },
+    {
+     "fonte": "loc",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "archive",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "wikipedia",
+     "resultados": 16,
+     "relevantes": 10
+    },
+    {
+     "fonte": "openverse",
+     "erro": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Voynich+manuscript+balneological+wom"
+    }
+   ],
+   "planoB": "cortar a menção às mulheres nas piscinas e mostrar outra página de plantas",
+   "conferidaAOlho": [
+    "voynich_banhos_2.jpg: página f. com flores azul/vermelha do Voynich (conferida na candidatas.jpg)"
+   ]
+  },
+  "voynich_astronomia": {
+   "subject": "Voynich manuscript",
+   "kind": "documento",
+   "query": "Voynich manuscript astronomical zodiac folio",
+   "essential": false,
+   "status": "ok",
+   "video": false,
+   "verificado": false,
+   "fontesSemResposta": [
+    "wikimedia"
+   ],
+   "files": [
+    "episodes/manuscrito-voynich/broll/voynich_astronomia_1.jpg",
+    "episodes/manuscrito-voynich/broll/voynich_astronomia_2.jpg"
+   ],
+   "confidence": [
+    "alta",
+    "alta"
+   ],
+   "tried": [
+    {
+     "fonte": "acervo",
+     "resultados": 1,
+     "relevantes": 0
+    },
+    {
+     "fonte": "wikimedia",
+     "erro": "sem resposta a tempo (commons.wikimedia.org: busca ocupada)"
+    },
+    {
+     "fonte": "loc",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "archive",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "wikipedia",
+     "resultados": 16,
+     "relevantes": 11
+    }
+   ],
+   "planoB": "usar a página de plantas com lente sobre o texto"
+  },
+  "wilfrid_voynich": {
+   "subject": "Wilfrid Voynich",
+   "kind": "pessoa",
+   "query": "Wilfrid Voynich",
+   "essential": false,
+   "status": "ok",
+   "video": false,
+   "verificado": true,
+   "fontesSemResposta": [],
+   "files": [
+    "episodes/manuscrito-voynich/broll/wilfrid_voynich_1.jpg"
+   ],
+   "confidence": [
+    "alta"
+   ],
+   "tried": [
+    {
+     "fonte": "acervo",
+     "resultados": 1,
+     "relevantes": 0
+    },
+    {
+     "fonte": "wikidata",
+     "resultados": 3,
+     "relevantes": 3
+    }
+   ],
+   "planoB": "cartela '1912 · UM LIVREIRO COMPRA O LIVRO' sobre a foto do manuscrito; sem rosto"
+  },
+  "friedman": {
+   "subject": "William F. Friedman",
+   "kind": "pessoa",
+   "query": "William F. Friedman cryptologist",
+   "essential": false,
+   "status": "ok",
+   "video": false,
+   "verificado": true,
+   "fontesSemResposta": [],
+   "files": [
+    "episodes/manuscrito-voynich/broll/friedman_1.jpg"
+   ],
+   "confidence": [
+    "alta"
+   ],
+   "tried": [
+    {
+     "fonte": "acervo",
+     "resultados": 1,
+     "relevantes": 0
+    },
+    {
+     "fonte": "wikidata",
+     "resultados": 20,
+     "relevantes": 20
+    }
+   ],
+   "planoB": "cartela 'DECIFRADORES DA 2ª GUERRA' + host detetive em 3D quebrando a cabeça"
+  },
+  "rodolfo_ii": {
+   "subject": "Rudolf II",
+   "kind": "pessoa",
+   "query": "Rudolf II Holy Roman Emperor portrait",
+   "essential": false,
+   "status": "ok",
+   "video": false,
+   "verificado": true,
+   "fontesSemResposta": [],
+   "files": [
+    "episodes/manuscrito-voynich/broll/rodolfo_ii_1.jpg"
+   ],
+   "confidence": [
+    "alta"
+   ],
+   "tried": [
+    {
+     "fonte": "acervo",
+     "resultados": 1,
+     "relevantes": 0
+    },
+    {
+     "fonte": "wikidata",
+     "resultados": 15,
+     "relevantes": 15
+    }
+   ],
+   "planoB": "cartela '600 DUCADOS' com moedas em 3D"
+  },
+  "beinecke": {
+   "subject": "Beinecke Rare Book and Manuscript Library",
+   "kind": "lugar",
+   "query": "Beinecke Rare Book and Manuscript Library",
+   "essential": false,
+   "status": "ok",
+   "video": false,
+   "verificado": false,
+   "fontesSemResposta": [
+    "wikidata"
+   ],
+   "files": [
+    "episodes/manuscrito-voynich/broll/beinecke_1.jpg"
+   ],
+   "confidence": [
+    "alta"
+   ],
+   "tried": [
+    {
+     "fonte": "acervo",
+     "resultados": 1,
+     "relevantes": 0
+    },
+    {
+     "fonte": "wikidata",
+     "erro": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&sear"
+    },
+    {
+     "fonte": "wikipedia",
+     "resultados": 1,
+     "relevantes": 1
+    }
+   ],
+   "planoB": "cartela 'YALE · EUA' sobre a página do manuscrito"
+  }
+ },
+ "generatedAt": "2026-12-17T18:57:01"
+}

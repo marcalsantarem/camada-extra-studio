@@ -619,6 +619,8 @@ export const Storyboard = z
       })
       .optional(),
     estrutura: z.enum(ESTRUTURAS).optional().describe("estrutura do episódio; o validador avisa se repetir os últimos episódios"),
+    /** "padrao" = 65–80s; "curto" = 20–45s (o validador cobra a faixa certa) */
+    formato: z.enum(["padrao", "curto"]).default("padrao"),
     scoreboard: Scoreboard.optional(),
     stamps: z.array(Stamp).default([]),
     graphics: z.array(Graphic).default([]),

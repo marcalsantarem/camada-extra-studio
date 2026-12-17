@@ -18,6 +18,10 @@ Variáveis (.env): TTS_PROVIDER, EDGE_TTS_VOICE, EDGE_TTS_RATE, EDGE_TTS_PITCH, 
 
 Uso:
   python3 scripts/audio_pipeline.py <slug> [--provider edge_tts] [--lead-in-ms 250]
+  python3 scripts/audio_pipeline.py <slug> --duracao 30   # ajusta a velocidade da fala para o vídeo fechar em ~30s
+--duracao: duração-alvo do VÍDEO em segundos (a fala fica ~0,5s mais curta, para o respiro final).
+  edge_tts: regera a voz na velocidade calculada (até 4 tentativas, faixa -20% a +40%).
+  outros provedores: acelera/desacelera o áudio com atempo (0,85×–1,25×, sem mudar o tom).
 """
 from __future__ import annotations
 
@@ -321,11 +325,52 @@ def tts_openai(text: str, raw: Path, env: dict[str, str]) -> list[Word]:
 PROVIDERS = {"edge_tts", "local_file", "kokoro", "elevenlabs", "openai"}
 
 
+def _pct(rate: str) -> float:
+    m = re.match(r"([+-]?\d+(?:\.\d+)?)%", rate.strip())
+    return float(m.group(1)) if m else 0.0
+
+
+def fit_edge_rate(text: str, raw: Path, env: dict[str, str], words: list[Word], target_ms: float) -> list[Word]:
+    """Regera a voz do Edge na velocidade que faz a fala durar ~target_ms (tolerância 0,4s)."""
+    rate = _pct(env.get("EDGE_TTS_RATE", "+10%"))
+    for _ in range(4):
+        dur = duration_ms(raw)
+        if abs(dur - target_ms) <= 400:
+            break
+        speed = (1 + rate / 100) * dur / target_ms
+        new = max(-20.0, min(40.0, round((speed - 1) * 100)))
+        if new == rate:
+            break
+        rate = new
+        log(f"  · fala com {dur / 1000:.2f}s, alvo {target_ms / 1000:.2f}s → velocidade {rate:+.0f}%")
+        words = tts_edge(text, raw, {**env, "EDGE_TTS_RATE": f"{rate:+.0f}%"})
+    dur = duration_ms(raw)
+    if abs(dur - target_ms) > 1500:
+        n = len(text.split())
+        extra = round(n * (dur - target_ms) / dur)
+        log(f"  ⚠ mesmo no limite de velocidade a fala tem {dur / 1000:.1f}s: {'corte' if extra > 0 else 'acrescente'} ~{abs(extra)} palavras")
+    return words
+
+
+def fit_atempo(raw: Path, words: list[Word], target_ms: float, td: Path) -> list[Word]:
+    """Acelera/desacelera o áudio pronto (sem mudar o tom) e reescala os tempos das palavras."""
+    dur = duration_ms(raw)
+    k = max(0.85, min(1.25, dur / target_ms))
+    if abs(k - 1) < 0.01:
+        return words
+    log(f"  · fala com {dur / 1000:.2f}s, alvo {target_ms / 1000:.2f}s → atempo {k:.3f}×")
+    out = td / "tempo.mp3"
+    run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-i", str(raw), "-filter:a", f"atempo={k:.4f}", str(out)])
+    shutil.move(out, raw)
+    return [Word(w.text, round(w.start_ms / k), round(w.end_ms / k), w.confidence) for w in words]
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("slug")
     ap.add_argument("--provider", choices=sorted(PROVIDERS))
     ap.add_argument("--lead-in-ms", type=int, default=0, help="silêncio no início (desloca as legendas)")
+    ap.add_argument("--duracao", type=float, help="duração-alvo do vídeo em segundos (ajusta a velocidade da fala)")
     args = ap.parse_args()
 
     env = load_env()
@@ -344,8 +389,11 @@ def main() -> int:
     log(f"Narração '{args.slug}' via {provider} ({len(text.split())} palavras)")
     with tempfile.TemporaryDirectory() as td:
         raw = Path(td) / "raw.mp3"
+        target = (args.duracao * 1000 - 500 - args.lead_in_ms) if args.duracao else None
         if provider == "edge_tts":
             words = tts_edge(text, raw, env)
+            if target:
+                words = fit_edge_rate(text, raw, env, words, target)
         elif provider == "local_file":
             words = tts_local_file(text, raw, env, audio_dir)
         elif provider == "kokoro":
@@ -354,6 +402,8 @@ def main() -> int:
             words = tts_elevenlabs(text, raw, env)
         else:
             words = tts_openai(text, raw, env)
+        if target and provider != "edge_tts":
+            words = fit_atempo(raw, words, target, Path(td))
 
         out_mp3 = audio_dir / "narration.mp3"
         loudnorm(raw, out_mp3, args.lead_in_ms)

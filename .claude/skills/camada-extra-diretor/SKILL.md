@@ -12,18 +12,21 @@ Combina três fontes:
 
 ## Fluxo
 
+Do pedido ao `.mp4` o fluxo é **autônomo**: roteiro (3 versões + leitor frio), narração, cenas, QA e render seguem sem perguntar nada ao usuário. A primeira pergunta é a da publicação.
+
 1. **Pré-requisitos** em `episodes/<slug>/`: `roteiro.md`, `narration.txt`, `broll_queries.json` e o **inventário** `broll/report.json`. Se o inventário não existir, rode `python3 scripts/fetch_broll.py <slug> --from-file` **antes de qualquer cena**.
-2. **Narração**: `python3 scripts/audio_pipeline.py <slug>` gera `audio/narration.mp3` (-14 LUFS) e `audio/captions.json` (palavra por palavra). Leia `audio/audio_meta.json`: a duração da fala define `durationMs` (fala + 400–800ms de respiro final).
+2. **Narração**: `python3 scripts/audio_pipeline.py <slug> [--duracao 30]` gera `audio/narration.mp3` (-14 LUFS) e `audio/captions.json` (palavra por palavra). Leia `audio/audio_meta.json`: a duração da fala define `durationMs` (fala + 400–800ms de respiro final). Com `--duracao N` a velocidade da voz é ajustada sozinha para o vídeo fechar em ~N s; se nem no limite couber, ele diz quantas palavras cortar.
 3. **Inventário de imagens (antes de montar)**: leia `broll/report.json`. Cada item vem `ok`, `parcial` ou `faltando`.
-   - Abra as imagens (Read) e confirme que mostram o assunto. As de confiança `media` são obrigatórias de conferir.
+   - Olhe `broll/candidatas.jpg` (tudo de relance) e abra as imagens (Read) para confirmar que mostram o assunto. As de confiança `media` são obrigatórias de conferir.
    - Use os créditos de `broll/manifest.json` **sem alterar**.
    - Para cada item `faltando` (ou imagem que não é do assunto), **redirija a cena** com o `planoB` do item. Siga a ordem da skill de roteiro: mostrar outra coisa que a frase diz, host em 3D com gráficos, ou foto de contexto real.
    - **Nunca** ponha totem, bloco, silhueta, boneco genérico ou placa com o nome no lugar da imagem que faltou. Se o texto dependia da imagem, volte ao roteiro e troque a frase antes da narração.
    - Item `faltando` com `verificado: false`: alguma fonte não respondeu (limite de taxa). Tente de novo mais tarde, ou com outras grafias em `alt`: `python3 scripts/fetch_broll.py <slug> --from-file --only <id>`. Se continuar faltando, plano B.
 4. **Storyboard**: escreva `episodes/<slug>/storyboard.json` seguindo `src/schema/storyboard.types.ts` (tempos em **ms absolutos** do vídeo, inclusive dentro das cenas).
-5. **Validação**: `npx tsx scripts/validate_storyboard.ts episodes/<slug>/storyboard.json` (use `--pilot` para pilotos curtos). Zero erros; trate os avisos.
+5. **Validação**: `npx tsx scripts/validate_storyboard.ts episodes/<slug>/storyboard.json`. Vídeo curto (20–45s): `"formato": "curto"` no storyboard; `--pilot` só para testes. Zero erros; trate os avisos.
 6. **Prévia & QA**: `npx tsx scripts/qa_contact_sheet.ts <slug>` e olhe a folha. Depois passe para `camada-extra-qa`.
-7. **Entrega e Publicação**: após o render final `out/<slug>.mp4` aprovado na QA, siga obrigatoriamente `camada-extra-publicar` (entregar o `.mp4` + título escolhido na conversa e perguntar se já deve publicar no YouTube).
+7. **Render**: `npm run render <slug>` (valida, renderiza `out/<slug>.mp4` e confere a duração). Recorte rápido: `npm run render <slug> -- --frames 0-90`.
+8. **Entrega e Publicação**: após o render final `out/<slug>.mp4` aprovado na QA, siga obrigatoriamente `camada-extra-publicar` (entregar o `.mp4` + título escolhido na conversa e perguntar se já deve publicar no YouTube).
 
 ## Não copie a montagem
 
@@ -87,7 +90,7 @@ Novas: `rewind` (fita VHS voltando, OSD "◀◀ `transitionLabel`"; use para via
 
 ## Filme real no B-roll (`video`)
 
-`archival_broll`/`hybrid_pip` aceitam `video: {src, fromSec, playbackRate}` (mp4 sem áudio em `broll/`) no lugar da foto; `image` vira o pôster e define a proporção — extraia um quadro do próprio clipe. Corte o trecho com ffmpeg (`-an`, 5–8 s). Filme em movimento vale mais que foto: prefira quando houver material de domínio público (ex.: filmes do governo dos EUA no Internet Archive). Em `kenBurns` use escala 1,15–1,5 com centro 0,5: o clipe é horizontal e o quadro vertical.
+`archival_broll`/`hybrid_pip` aceitam `video: {src, fromSec, playbackRate}` (mp4 sem áudio em `broll/`) no lugar da foto; `image` vira o pôster e define a proporção. Itens com `"video": true` no `broll_queries.json` já chegam cortados pelo inventário: use `image` = o `.jpg` do manifest, `video.src` = o campo `video` do manifest e `fromSec: 0`. Filme em movimento vale mais que foto: prefira quando houver material de domínio público (ex.: filmes do governo dos EUA no Internet Archive). Em `kenBurns` use escala 1,15–1,5 com centro 0,5: o clipe é horizontal e o quadro vertical.
 
 ## Motion graphics (`graphics[]` — ver skill `camada-extra-motion` e `docs/motion-spec-camada-extra.md`)
 
@@ -126,6 +129,8 @@ Mapa no guia (seção 5). Regras: SFX no **movimento** (whoosh em todo whip/wipe
 `emphasis[]`: 6–12 palavras de impacto (nomes, números, a palavra da virada) em `primary` (#EF4444) ou `accent` (#F59E0B). As legendas já respeitam as safe zones (topo 180px, direita 160px, rodapé 340px).
 
 ## Antes de entregar
+
+**Evidência antes de dizer "pronto".** Só diga que o vídeo está pronto depois de ver, nesta rodada: `npm run render` terminar sem erro com a duração conferida, a folha de contato olhada e o `.mp4` assistido pela QA. "Deve estar certo" não vale; se algo não foi verificado, diga o que faltou.
 
 - [ ] `validate_storyboard.ts` sem erros e sem aviso de "estrutura parecida demais"
 - [ ] `hostVariant` coerente com o tema + explicador presente em 3D e/ou `hostOverlay` nos B-rolls

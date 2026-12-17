@@ -1,6 +1,6 @@
 ---
 name: camada-extra-roteiro
-description: Escreve roteiros pt-BR de 65–75s (165–190 palavras) ou curtos de 20–35s para o canal Camada Extra (@camadaextratv) na curva Ricks Clips — gancho absurdo, história com gags visuais, virada "Camada Extra" com contexto histórico/científico e punchline em loop, com ofício de retenção (vários ganchos pontuados, loop aberto, teste do mudo, teste de corte, promessa paga, motivo de compartilhar) — já marcando quais trechos são cena 3D/2D e quais pedem B-roll histórico real, com queries de busca e IDs de SFX. Use quando pedirem um roteiro, uma pauta ou um episódio novo do Camada Extra, ou para revisar o ritmo de um roteiro.
+description: Escreve roteiros pt-BR de 65–75s (165–190 palavras) ou curtos de 20–45s para o canal Camada Extra (@camadaextratv) na curva Ricks Clips — gancho absurdo, história com gags visuais, virada "Camada Extra" com contexto histórico/científico e punchline em loop, com ofício de retenção (vários ganchos pontuados, loop aberto, teste do mudo, teste de corte, promessa paga, motivo de compartilhar) — já marcando quais trechos são cena 3D/2D e quais pedem B-roll histórico real, com queries de busca e IDs de SFX. Escreve 3 versões de ângulos diferentes e um leitor frio (subagente sem contexto) escolhe a melhor, sem pedir aprovação a ninguém. Use quando pedirem um roteiro, uma pauta ou um episódio novo do Camada Extra, ou para revisar o ritmo de um roteiro.
 ---
 
 # Roteiro Camada Extra
@@ -11,12 +11,29 @@ Antes de escrever, leia `docs/style-guide-camada-extra.md` (seções 2, 4 e 5). 
 
 ## Entregáveis (em `episodes/<slug>/`)
 
-1. `roteiro.md`: o roteiro anotado (formato abaixo)
+1. `roteiro.md`: o roteiro anotado (formato abaixo), com `## Versões`
+1b. `versoes/`: `para-leitor.md` e `leitor-frio.md` (as 3 versões e o veredito)
 2. `narration.txt`: **só o texto falado**, sem marcações, pronto para `scripts/audio_pipeline.py`
 3. `broll_queries.json`: buscas para `scripts/fetch_broll.py --from-file`
-4. **Inventário de imagens antes de fechar o texto**: rode `python3 scripts/fetch_broll.py <slug> --from-file` **antes da narração** e leia o resumo (`broll/report.json`). Para cada item `faltando`, reescreva a direção (e, se preciso, a frase) conforme o plano B abaixo. Só então gere a narração.
+4. **Inventário de imagens antes de fechar o texto**: rode `python3 scripts/fetch_broll.py <slug> --from-file` **antes da narração** e leia o resumo (`broll/report.json`) e a folha `broll/candidatas.jpg` (tudo o que foi achado, de relance). Para cada item `faltando`, reescreva a direção (e, se preciso, a frase) conforme o plano B abaixo. Só então gere a narração.
 
 `<slug>`: minúsculas, números e hífens (ex.: `santos-dumont-14bis`).
+
+## Sem interação: 3 versões + leitor frio
+
+O pedido chega assim: "Faça um vídeo sobre X. Gancho: Y." Daí em diante **ninguém aprova nada**: não pergunte, não ofereça opções, não espere resposta. Quem escolhe é o processo abaixo. (Só a publicação no YouTube continua pedindo confirmação, na skill `camada-extra-publicar`.)
+
+**O que o pedido fixa é fixo.** Tema, gancho, duração ou formato que vieram no pedido valem para as 3 versões. Use o gancho dado palavra por palavra, salvo se for falso: aí faça o mínimo ajuste para ficar verdadeiro, use-o assim e registre o motivo em `## Fatos`. O mesmo vale para a premissa do pedido ("plantas que não existem" vira "plantas que ninguém identificou", se é isso que as fontes dizem). O que o pedido não disse é decisão sua.
+
+1. **Pesquisa (recon).** Levante os fatos com fonte (`## Fatos`), o desfecho de cada evento e o que é consenso × disputa. Rode o inventário das imagens do assunto (`broll_queries.json` com os itens centrais → `fetch_broll.py`) e veja `candidatas.jpg`: as versões só se apoiam no que existe.
+2. **3 versões de ângulos diferentes.** Elas mudam o **caminho**, não as palavras: outra `estrutura`, outra virada (o fato que surpreende), outra punchline, outra gag principal. Ex.: uma `dossie` (as pistas e quem tentou decifrar), uma `fim_primeiro` (começa pelo que a ciência já descobriu), uma `contagem` (3 teorias). Cada uma completa: título, gancho, texto falado final e uma linha "Na tela" por frase, dentro da duração. Ganchos, teste do mudo, "e aí?" e corte valem para cada versão.
+3. **Leitor frio.** Monte `versoes/para-leitor.md` (só o que o espectador vê e ouve, ordem embaralhada X/Y/Z) e chame **um subagente novo** com `leitor-frio-prompt.md` (nesta pasta). Salve a resposta em `versoes/leitor-frio.md`.
+4. **A escolha do leitor vale.** Você só passa para a segunda colocada se a escolhida quebrar uma regra dura: fato errado, imagem essencial `faltando` sem plano B, `estrutura` repetida dos 3 últimos episódios. Diga o motivo.
+5. **Aplique as correções** do leitor na vencedora: todo "e aí?" e toda frase confusa são resolvidos (fechando o fio com o fato ou cortando a frase); onde ele deslizaria, a frase muda. Pode trazer uma frase boa de outra versão.
+6. **Segunda leitura** se a vencedora mudou muito (gancho, virada ou final trocados): outro subagente novo lê só a versão final (mesmo prompt, versão única) e você corrige os "e aí?" restantes. No máximo 2 leituras: depois disso, decida você.
+7. Escreva o `roteiro.md` completo da vencedora e registre em `## Versões`: as 3 (título, estrutura, ângulo em 1 linha), a correspondência X/Y/Z, a nota e a escolha do leitor, e as correções aplicadas.
+
+Sem ferramenta de subagente, faça a leitura você mesmo seguindo o prompt à risca, sem olhar `## Fatos`, e anote em `## Versões` que a leitura não foi independente.
 
 ## Curva obrigatória (65–75s, 165–190 palavras ≈ 2,5 palavras/s)
 
@@ -34,9 +51,9 @@ Regras de escrita:
 - Evite palavras com pronúncia ruim no TTS (siglas estrangeiras, nomes franceses): escreva foneticamente na `narration.txt` se precisar ("Santos Dumont", "Bagatéle").
 - Selo do episódio: `HISTORIA`, `CIENCIA` ou `MISTERIOS`.
 
-## Formato curto (20–35s)
+## Formato curto (20–45s)
 
-Além do formato padrão (65–75s), o canal testa Shorts curtos: **20–35s, 50–90 palavras**. A mesma curva, comprimida: GANCHO (0–3s) → 2–4 batidas de história/prova → VIRADA → PUNCHLINE em loop. Hipótese em teste: vídeos curtos são assistidos até o fim mais vezes; vídeos de 50–60s somam mais visualizações. Escolha a duração pela história (a menor duração em que ela fica completa), não o contrário.
+Além do formato padrão (65–75s), o canal testa Shorts curtos: **20–45s, 50–110 palavras**, marcados com `"formato": "curto"` no storyboard (o validador cobra 20–45s em vez de 65–80s). A mesma curva, comprimida: GANCHO (0–3s) → 2–4 batidas de história/prova → VIRADA → PUNCHLINE em loop. Hipótese em teste: vídeos curtos são assistidos até o fim mais vezes; vídeos de 50–60s somam mais visualizações. Escolha a duração pela história (a menor duração em que ela fica completa), não o contrário.
 
 ## Embalagem primeiro (capa + título)
 
@@ -165,6 +182,8 @@ slug: <slug> · hostVariant: aviador · estrutura: classica · duração alvo: 7
 - `kind`: `pessoa`, `lugar`, `evento`, `documento`, `objeto`, `obra` (pintura, gravura), `espaco` (NASA) ou `generico`. Define a ordem das fontes: Wikidata, Wikipedia (só imagem livre), Wikimedia Commons (busca + categorias), Openverse, Library of Congress, NASA, Met, Art Institute of Chicago, Internet Archive, Pixabay (Pixabay só para objeto/lugar).
 - `alt`: outras grafias, nome no idioma original, termo de época, evento + ano. Aumenta muito a chance de achar.
 - `essential: true` quando a cena só funciona com aquela imagem (o rosto da pessoa, o documento citado).
+- `video: true`: procura **filme** (Internet Archive, NASA, Pixabay) e corta sozinho um trecho sem áudio de `clipSec` segundos (padrão 6), a partir de `clipFrom` (padrão: ~15% do filme). A tira `broll/.tiras/<id>_1_tira.jpg` mostra o filme inteiro em 6 quadros: para outro trecho, ponha `clipFrom` e rode `--only <id>`. Filme em movimento vale mais que foto.
+- **Acervo do canal**: foto ou filme que o canal tem e a internet não (enviado pelo dono, licenciado) entra uma vez com `python3 scripts/acervo_add.py arquivo.jpg --subject "Nome" --kind pessoa [--alias ...]`. O inventário consulta o acervo antes de qualquer site, em todos os episódios, e a tela mostra "Fonte: arquivo do canal".
 - `planoB`: **obrigatório em todo item essencial**. É a direção da cena se a imagem não existir, e precisa funcionar **sem imagem nenhuma**.
 
 ### Plano B: mude a cena, não a imagem
@@ -180,7 +199,9 @@ Quando uma imagem real não existe, a cena **muda de direção**. Ela não ganha
 
 ## Checklist antes de entregar
 
-- [ ] 165–190 palavras e 65–75s (formato padrão) **ou** 50–90 palavras e 20–35s (formato curto), conferido na `narration.txt`
+- [ ] 3 versões de ângulos diferentes lidas pelo leitor frio; escolha dele aplicada com as correções, registrada em `## Versões`
+- [ ] Nenhuma pergunta ao usuário no caminho
+- [ ] 165–190 palavras e 65–75s (formato padrão) **ou** 50–110 palavras e 20–45s (formato curto), conferido na `narration.txt`
 - [ ] `hostVariant` definido (`padrao` se não combinar com figurino temático) + `expression` e `movement` explícitos em cada cena do explicador
 - [ ] `estrutura` escolhida e diferente dos 3 episódios mais recentes
 - [ ] `## Ganchos` com 5–8 candidatos de mecanismos diferentes, nota e escolhido; gancho em 3 camadas (imagem + texto na tela + fala)

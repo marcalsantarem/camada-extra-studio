@@ -19,12 +19,12 @@ Requisitos: Node 18+, Python 3.10+, FFmpeg. O render 3D usa WebGL via ANGLE/Swif
 | Passo | Comando / skill | Saída |
 |---|---|---|
 | 1. Roteiro | skill `camada-extra-roteiro` | `episodes/<slug>/roteiro.md`, `narration.txt`, `broll_queries.json` |
-| 2. Narração | `python3 scripts/audio_pipeline.py <slug>` | `audio/narration.mp3` (-14 LUFS), `audio/captions.json` |
-| 3. B-roll | `python3 scripts/fetch_broll.py <slug> --from-file` | `broll/*.jpg`, `broll/manifest.json`, `assets/CREDITS.md` |
+| 2. Inventário de imagens | `python3 scripts/fetch_broll.py <slug> --from-file` (antes da narração) | `broll/*.jpg`/`*.mp4`, `broll/report.json`, `broll/candidatas.jpg`, `broll/manifest.json`, `assets/CREDITS.md` |
+| 3. Narração | `python3 scripts/audio_pipeline.py <slug> [--duracao 30]` | `audio/narration.mp3` (-14 LUFS), `audio/captions.json` |
 | 4. Storyboard | skill `camada-extra-diretor` | `storyboard.json` |
 | 5. Validação | `npm run validate -- episodes/<slug>/storyboard.json` | erros/avisos editoriais |
 | 6. Prévia | `npm run qa:sheet -- <slug> [--safe]` | `out/qa/<slug>/contact_sheet.jpg` |
-| 7. Render | `npx remotion render src/index.ts CamadaExtraShort out/<slug>.mp4 --props='{"storyboardPath":"episodes/<slug>/storyboard.json"}'` | MP4 1080x1920 30fps |
+| 7. Render | `npm run render <slug>` (valida antes e confere a duração) | MP4 1080x1920 30fps em `out/<slug>.mp4` |
 | 8. QA | skill `camada-extra-qa` | `episodes/<slug>/qa/report.md` |
 | 9. Publicação | skill `camada-extra-publicar` / `python3 scripts/publish_youtube.py <slug>` | agendamento 7h/12h/18h/22h (Brasília) + `episodes/<slug>/publish.json` |
 
@@ -38,8 +38,8 @@ src/schema/         storyboard.types.ts (Zod) + storyboard.schema.json (npm run 
 src/components/     characters/ (StickBean 3D e 2D, PropWithFace), world/ (céu, câmera, cenários, placas, partículas),
                     broll/ (ArchivalBRollScene, LayerWipeTransition), overlay/ (legendas, selo, safe zones)
 src/compositions/   CamadaExtraShort.tsx
-scripts/            audio_pipeline.py, fetch_sfx.py, fetch_broll.py, validate_storyboard.ts, qa_contact_sheet.ts
-assets/             brand/, sfx/ (20 SFX CC0), bgm/ (2 trilhas CC0), CREDITS.md
+scripts/            audio_pipeline.py, fetch_sfx.py, fetch_broll.py, acervo_add.py, openverse_register.py, validate_storyboard.ts, qa_contact_sheet.ts, render.ts
+assets/             brand/, sfx/ (20 SFX CC0), bgm/ (2 trilhas CC0), acervo/ (fotos/filmes do canal, ver acervo_add.py), CREDITS.md
 episodes/<slug>/    roteiro, narração, legendas, B-roll e storyboard de cada vídeo
 docs/               style-guide-camada-extra.md + análise das referências
 .claude/skills/     skills externas (threejs-*, rea-video, watch, shot-director) e próprias (camada-extra-*)

@@ -1,7 +1,7 @@
 /**
  * Valida um storyboard.json do Camada Extra: schema Zod + regras editoriais do guia de estilo.
  *   npx tsx scripts/validate_storyboard.ts episodes/<slug>/storyboard.json [--pilot]
- * --pilot: não exige a duração de 65–80s (pilotos curtos).
+ * --pilot: não cobra a duração (pilotos/testes). Vídeos curtos de verdade usam "formato": "curto" (20–45s).
  * Sai com código 1 se houver ERROS; AVISOS não bloqueiam.
  */
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
@@ -38,6 +38,7 @@ for (const p of [sb.audio.narration, sb.audio.captions]) if (!existsSync(pub(p))
 for (const s of sb.scenes) {
   if (s.sceneType !== "three_3d") {
     if (!existsSync(pub(s.image))) errors.push(`imagem não existe: ${s.image} (cena ${s.id})`);
+    if (s.video && !s.video.src.startsWith("http") && !existsSync(pub(s.video.src))) errors.push(`filme não existe: ${s.video.src} (cena ${s.id})`);
     if (s.hostOverlay) {
       const ov = s.hostOverlay;
       const sprite =
@@ -136,7 +137,12 @@ for (const sc of sb.scenes) {
 }
 
 // 2) Duração
-if (!pilot && (sb.durationMs < 65000 || sb.durationMs > 80000)) errors.push(`duração ${fmt(sb.durationMs)} fora de 65–80s`);
+const [minD, maxD] = sb.formato === "curto" ? [20000, 45000] : [65000, 80000];
+if (!pilot && (sb.durationMs < minD || sb.durationMs > maxD))
+  errors.push(
+    `duração ${fmt(sb.durationMs)} fora de ${minD / 1000}–${maxD / 1000}s (formato ${sb.formato})` +
+      (sb.formato === "padrao" && sb.durationMs <= 45000 ? ' — vídeo curto? use "formato": "curto"' : ""),
+  );
 
 // 3) Ritmo: mudanças de composição (cortes + keyframes de câmera)
 const changes: number[] = [];

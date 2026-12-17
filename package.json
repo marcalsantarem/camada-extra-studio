@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "studio": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts CamadaExtraShort",
+    "render": "tsx scripts/render.ts",
+    "render:raw": "remotion render src/index.ts CamadaExtraShort",
     "still": "remotion still src/index.ts CamadaExtraShort",
     "schema": "tsx scripts/generate_schema.ts",
     "validate": "tsx scripts/validate_storyboard.ts",
