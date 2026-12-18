@@ -67,7 +67,7 @@
       }
     },
     "estrutura": {
-      "description": "estrutura do episódio; o validador avisa se repetir os últimos episódios",
+      "description": "LEGADO: use arco + moldura",
       "type": "string",
       "enum": [
         "classica",
@@ -79,6 +79,33 @@
         "dialogo",
         "dossie"
       ]
+    },
+    "arco": {
+      "description": "ordem da história; o validador avisa se os 3 últimos episódios usaram o mesmo",
+      "type": "string",
+      "enum": [
+        "cronologico",
+        "fim_primeiro",
+        "prova_primeiro",
+        "investigacao",
+        "contagem",
+        "comparacao"
+      ]
+    },
+    "moldura": {
+      "default": "nenhuma",
+      "description": "fantasia opcional; só com motivo real no assunto",
+      "type": "string",
+      "enum": [
+        "nenhuma",
+        "transmissao",
+        "dossie",
+        "dialogo"
+      ]
+    },
+    "molduraMotivo": {
+      "description": "o fato do assunto que justifica a moldura (obrigatório se moldura ≠ nenhuma)",
+      "type": "string"
     },
     "formato": {
       "default": "padrao",

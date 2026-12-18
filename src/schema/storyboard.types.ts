@@ -413,8 +413,29 @@ export const SfxCue = z.object({
 });
 export type SfxCue = z.infer<typeof SfxCue>;
 
-/** Estruturas narrativas/visuais do canal. Mesmo estilo, montagens diferentes: ver skill camada-extra-roteiro. */
+/** LEGADO: lista antiga que misturava ordem, formato e fantasia. Use `arco` + `moldura`. */
 export const ESTRUTURAS = ["classica", "prova_primeiro", "transmissao", "contagem", "antes_depois", "fim_primeiro", "dialogo", "dossie"] as const;
+
+/** Arco: a ORDEM em que a história é contada (obrigatório; ver skill camada-extra-roteiro → Arco e moldura). */
+export const ARCOS = ["cronologico", "fim_primeiro", "prova_primeiro", "investigacao", "contagem", "comparacao"] as const;
+
+/**
+ * Moldura: fantasia opcional sobre o arco. Quase sempre "nenhuma".
+ * Só entra se o ASSUNTO tem isso de verdade (disputa real → transmissao; crime/documento → dossie; conflito entre 2 partes → dialogo).
+ */
+export const MOLDURAS = ["nenhuma", "transmissao", "dossie", "dialogo"] as const;
+
+/** Tradução da `estrutura` antiga para arco + moldura (storyboards antigos continuam válidos). */
+export const ESTRUTURA_LEGADA: Record<(typeof ESTRUTURAS)[number], { arco: (typeof ARCOS)[number]; moldura: (typeof MOLDURAS)[number] }> = {
+  classica: { arco: "cronologico", moldura: "nenhuma" },
+  prova_primeiro: { arco: "prova_primeiro", moldura: "nenhuma" },
+  transmissao: { arco: "cronologico", moldura: "transmissao" },
+  contagem: { arco: "contagem", moldura: "nenhuma" },
+  antes_depois: { arco: "comparacao", moldura: "nenhuma" },
+  fim_primeiro: { arco: "fim_primeiro", moldura: "nenhuma" },
+  dialogo: { arco: "cronologico", moldura: "dialogo" },
+  dossie: { arco: "investigacao", moldura: "dossie" },
+};
 
 /** Placar ao vivo (lower third de transmissão esportiva) sobreposto ao vídeo. */
 export const Scoreboard = z.object({
@@ -439,7 +460,7 @@ export const Scoreboard = z.object({
 });
 export type ScoreboardSpec = z.infer<typeof Scoreboard>;
 
-/** Carimbo que "bate" na tela (estrutura dossiê, documentos, vereditos). Posição normalizada no quadro. */
+/** Carimbo que "bate" na tela (moldura dossiê, documentos, vereditos). Posição normalizada no quadro. */
 export const Stamp = z.object({
   atMs: Ms,
   toMs: Ms.optional().describe("some depois disso; sem toMs fica até o fim da cena em que entrou"),
@@ -618,7 +639,10 @@ export const Storyboard = z
         tagline: z.string().optional(),
       })
       .optional(),
-    estrutura: z.enum(ESTRUTURAS).optional().describe("estrutura do episódio; o validador avisa se repetir os últimos episódios"),
+    estrutura: z.enum(ESTRUTURAS).optional().describe("LEGADO: use arco + moldura"),
+    arco: z.enum(ARCOS).optional().describe("ordem da história; o validador avisa se os 3 últimos episódios usaram o mesmo"),
+    moldura: z.enum(MOLDURAS).default("nenhuma").describe("fantasia opcional; só com motivo real no assunto"),
+    molduraMotivo: z.string().optional().describe("o fato do assunto que justifica a moldura (obrigatório se moldura ≠ nenhuma)"),
     /** "padrao" = 65–80s; "curto" = 20–45s (o validador cobra a faixa certa) */
     formato: z.enum(["padrao", "curto"]).default("padrao"),
     scoreboard: Scoreboard.optional(),

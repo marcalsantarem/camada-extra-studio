@@ -1,0 +1,1664 @@
+{
+  "slug": "lab-arvores-estrelas",
+  "title": "Tem mais árvore na Terra do que estrela na galáxia",
+  "badge": "CIENCIA",
+  "hostVariant": "cientista",
+  "brandWatermark": true,
+  "arco": "comparacao",
+  "moldura": "nenhuma",
+  "formato": "curto",
+  "durationMs": 42100,
+  "audio": {
+    "narration": "episodes/lab-arvores-estrelas/audio/narration.mp3",
+    "captions": "episodes/lab-arvores-estrelas/audio/captions.json",
+    "bgm": {
+      "id": "bgm_quirky",
+      "volume": 0.2
+    }
+  },
+  "emphasis": [
+    {
+      "word": "árvores",
+      "color": "accent"
+    },
+    {
+      "word": "estrelas",
+      "color": "accent"
+    },
+    {
+      "word": "quatrocentos",
+      "color": "primary"
+    },
+    {
+      "word": "trilhões",
+      "color": "primary"
+    },
+    {
+      "word": "sete",
+      "color": "primary"
+    },
+    {
+      "word": "2015",
+      "color": "accent"
+    },
+    {
+      "word": "oito",
+      "color": "primary"
+    },
+    {
+      "word": "quinze",
+      "color": "primary"
+    },
+    {
+      "word": "enquanto",
+      "color": "primary"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01_gancho",
+      "sceneType": "three_3d",
+      "startMs": 0,
+      "endMs": 3483,
+      "transitionIn": "cut",
+      "note": "GANCHO em 3 camadas: floresta sob a Via Láctea, host chocado apontando para cima; câmera inclina do host para o céu",
+      "setting": "field",
+      "biome": "ceu_estrelado",
+      "sky": [
+        {
+          "atMs": 0,
+          "preset": "night"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 0,
+          "position": [
+            0,
+            1.5,
+            6.5
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 1300,
+          "position": [
+            0,
+            1.5,
+            6.2
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 1658,
+          "position": [
+            0,
+            1.0,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            16,
+            -6
+          ],
+          "fov": 50,
+          "ease": "whip"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "cientista",
+          "position": [
+            -0.9,
+            0,
+            0
+          ],
+          "facing": "camera",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 0,
+              "expression": "chocado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 0,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "models": [
+        {
+          "id": "p1",
+          "model": "lp.tree_pine_tall",
+          "position": [
+            -2.6,
+            0,
+            -2.5
+          ],
+          "height": 7
+        },
+        {
+          "id": "p2",
+          "model": "lp.tree_pine_tall",
+          "position": [
+            2.6,
+            0,
+            -3
+          ],
+          "height": 7.5
+        }
+      ],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s02_galaxia",
+      "sceneType": "three_3d",
+      "startMs": 3483,
+      "endMs": 7633,
+      "transitionIn": "whip",
+      "note": "De um lado: a galáxia. Céu cheio em órbita, push-in lento",
+      "setting": "field",
+      "biome": "espaco",
+      "sky": [
+        {
+          "atMs": 3483,
+          "preset": "night"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 3483,
+          "position": [
+            0,
+            2,
+            8
+          ],
+          "lookAt": [
+            0,
+            3,
+            -20
+          ],
+          "fov": 55,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 5092,
+          "position": [
+            0,
+            2.2,
+            6
+          ],
+          "lookAt": [
+            0,
+            3.5,
+            -20
+          ],
+          "fov": 48,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [],
+      "props": [],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s03_arvores",
+      "sceneType": "three_3d",
+      "startMs": 7633,
+      "endMs": 10645,
+      "transitionIn": "whip",
+      "note": "Do outro: as árvores. Plano aéreo da floresta, mergulho no 'três'",
+      "setting": "field",
+      "biome": "floresta",
+      "sky": [
+        {
+          "atMs": 7633,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 7633,
+          "position": [
+            0,
+            18,
+            16
+          ],
+          "lookAt": [
+            0,
+            0,
+            0
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 9129,
+          "position": [
+            0,
+            11,
+            11
+          ],
+          "lookAt": [
+            0,
+            1,
+            0
+          ],
+          "fov": 48,
+          "ease": "whip"
+        }
+      ],
+      "characters": [],
+      "props": [],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s04_por_pessoa",
+      "sceneType": "three_3d",
+      "startMs": 10645,
+      "endMs": 13514,
+      "transitionIn": "whip",
+      "note": "Gag: placas 'SUA' brotando nas árvores em volta do host",
+      "setting": "field",
+      "biome": "floresta",
+      "sky": [
+        {
+          "atMs": 10645,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 10645,
+          "position": [
+            0,
+            1.6,
+            6.5
+          ],
+          "lookAt": [
+            0,
+            1.4,
+            0
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 12172,
+          "position": [
+            0.8,
+            1.6,
+            5.5
+          ],
+          "lookAt": [
+            0,
+            1.15,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "cientista",
+          "position": [
+            -0.9,
+            0,
+            0
+          ],
+          "facing": "camera",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 10645,
+              "expression": "curioso"
+            },
+            {
+              "atMs": 12172,
+              "expression": "sorrindo"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 10645,
+              "movement": "parado"
+            },
+            {
+              "atMs": 12172,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "sign",
+          "id": "sua1",
+          "position": [
+            -1.3,
+            0,
+            -1.6
+          ],
+          "rotationY": 0.3,
+          "text": "SUA",
+          "color": "accent",
+          "popInAtMs": 11055
+        },
+        {
+          "type": "sign",
+          "id": "sua2",
+          "position": [
+            1.3,
+            0,
+            -1.9
+          ],
+          "rotationY": -0.3,
+          "text": "SUA",
+          "color": "accent",
+          "popInAtMs": 11598
+        },
+        {
+          "type": "sign",
+          "id": "sua3",
+          "position": [
+            0,
+            0,
+            -3.2
+          ],
+          "text": "SUA TAMBÉM",
+          "color": "accent",
+          "popInAtMs": 12397
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s05_sete_vezes",
+      "sceneType": "three_3d",
+      "startMs": 13514,
+      "endMs": 17192,
+      "transitionIn": "whip",
+      "note": "Comparação lado a lado: barras árvores × estrelas sobre plano aberto noturno",
+      "setting": "field",
+      "biome": "ceu_estrelado",
+      "sky": [
+        {
+          "atMs": 13514,
+          "preset": "night"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 13514,
+          "position": [
+            0,
+            3,
+            12
+          ],
+          "lookAt": [
+            0,
+            2.5,
+            0
+          ],
+          "fov": 50,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 15163,
+          "position": [
+            0,
+            2.2,
+            8
+          ],
+          "lookAt": [
+            0,
+            1.7,
+            0
+          ],
+          "fov": 46,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "cientista",
+          "position": [
+            1.2,
+            0,
+            0
+          ],
+          "facing": "camera",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 13514,
+              "expression": "curioso"
+            },
+            {
+              "atMs": 15163,
+              "expression": "chocado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 13514,
+              "movement": "parado"
+            },
+            {
+              "atMs": 15163,
+              "movement": "pulando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "models": [
+        {
+          "id": "pf0",
+          "model": "lp.tree_pine",
+          "position": [
+            -3.0,
+            0,
+            -2
+          ],
+          "height": 4
+        },
+        {
+          "id": "pf1",
+          "model": "lp.tree_pine",
+          "position": [
+            -2.1,
+            0,
+            -3
+          ],
+          "height": 4
+        },
+        {
+          "id": "pf2",
+          "model": "lp.tree_pine",
+          "position": [
+            -1.2,
+            0,
+            -2
+          ],
+          "height": 4
+        },
+        {
+          "id": "pf3",
+          "model": "lp.tree_pine",
+          "position": [
+            -0.2999999999999998,
+            0,
+            -3
+          ],
+          "height": 4
+        },
+        {
+          "id": "pf4",
+          "model": "lp.tree_pine",
+          "position": [
+            0.6000000000000001,
+            0,
+            -2
+          ],
+          "height": 4
+        }
+      ],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s06_quem_contou",
+      "sceneType": "three_3d",
+      "startMs": 17192,
+      "endMs": 19405,
+      "transitionIn": "cut",
+      "note": "Pergunta de virada: close desconfiado do host",
+      "setting": "field",
+      "biome": "floresta",
+      "sky": [
+        {
+          "atMs": 17192,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 17192,
+          "position": [
+            0,
+            1.65,
+            2.6
+          ],
+          "lookAt": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 35,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 17879,
+          "position": [
+            0.4,
+            1.6,
+            2.3
+          ],
+          "lookAt": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 35,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "cientista",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "facing": "camera",
+          "closeUpExpression": true,
+          "expressions": [
+            {
+              "atMs": 17192,
+              "expression": "desconfiado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 17192,
+              "movement": "segurando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s07_satelite",
+      "sceneType": "three_3d",
+      "startMs": 19405,
+      "endMs": 22264,
+      "transitionIn": "whip",
+      "note": "Satélite em órbita sobre a Terra (prova 1: fotos de satélite)",
+      "setting": "field",
+      "biome": "espaco",
+      "sky": [
+        {
+          "atMs": 19405,
+          "preset": "night"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 19405,
+          "position": [
+            0,
+            4.5,
+            7
+          ],
+          "lookAt": [
+            0,
+            4.2,
+            -2
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 21352,
+          "position": [
+            2.5,
+            5,
+            5.5
+          ],
+          "lookAt": [
+            0,
+            4,
+            -2
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "type": "shape",
+          "id": "satelite",
+          "position": [
+            0,
+            4.2,
+            -2
+          ],
+          "color": "#CBD5E1",
+          "spin": 0.05,
+          "moveTo": [
+            1.2,
+            4.3,
+            -2
+          ],
+          "moveFromMs": 19405,
+          "moveToMs": 22264,
+          "parts": [
+            {
+              "kind": "box",
+              "size": [
+                0.8,
+                0.8,
+                1.1
+              ],
+              "color": "#E5E7EB"
+            },
+            {
+              "kind": "box",
+              "size": [
+                2.2,
+                0.05,
+                0.8
+              ],
+              "offset": [
+                -1.55,
+                0,
+                0
+              ],
+              "color": "#1E3A8A"
+            },
+            {
+              "kind": "box",
+              "size": [
+                2.2,
+                0.05,
+                0.8
+              ],
+              "offset": [
+                1.55,
+                0,
+                0
+              ],
+              "color": "#1E3A8A"
+            },
+            {
+              "kind": "cylinder",
+              "radiusTop": 0.05,
+              "radiusBottom": 0.35,
+              "height": 0.4,
+              "offset": [
+                0,
+                -0.6,
+                0
+              ],
+              "rotation": [
+                3.1416,
+                0,
+                0
+              ],
+              "color": "#F59E0B"
+            }
+          ]
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s08_medicoes",
+      "sceneType": "three_3d",
+      "startMs": 22264,
+      "endMs": 25389,
+      "transitionIn": "whip",
+      "note": "Prova 2: host cientista medindo o tronco no chão; placa com o número da medição",
+      "setting": "field",
+      "biome": "floresta",
+      "sky": [
+        {
+          "atMs": 22264,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 22264,
+          "position": [
+            0,
+            1.6,
+            6
+          ],
+          "lookAt": [
+            0,
+            1.4,
+            0
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 23493,
+          "position": [
+            -1.2,
+            1.3,
+            4.2
+          ],
+          "lookAt": [
+            0.6,
+            1.2,
+            -0.5
+          ],
+          "fov": 40,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "cientista",
+          "position": [
+            -1.1,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 22264,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 22264,
+              "movement": "segurando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "models": [
+        {
+          "id": "tronco",
+          "model": "lp.tree_oak",
+          "position": [
+            0.9,
+            0,
+            -0.6
+          ],
+          "height": 5.5
+        }
+      ],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s09_antes",
+      "sceneType": "three_3d",
+      "startMs": 25389,
+      "endMs": 30286,
+      "transitionIn": "rewind",
+      "note": "Flashback dessaturado: o chute antigo quase empatava com as estrelas",
+      "setting": "field",
+      "biome": "ceu_estrelado",
+      "sky": [
+        {
+          "atMs": 25389,
+          "preset": "night"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 25389,
+          "position": [
+            0,
+            2,
+            9
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            0
+          ],
+          "fov": 48,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 28135,
+          "position": [
+            0,
+            1.8,
+            6.5
+          ],
+          "lookAt": [
+            0,
+            1.3,
+            0
+          ],
+          "fov": 44,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "cientista",
+          "position": [
+            -0.9,
+            0,
+            0
+          ],
+          "facing": "camera",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 25389,
+              "expression": "curioso"
+            },
+            {
+              "atMs": 28135,
+              "expression": "chocado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 25389,
+              "movement": "parado"
+            },
+            {
+              "atMs": 28422,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "models": [],
+      "labels": [],
+      "particles": [],
+      "look": {
+        "saturation": -0.3,
+        "vignette": 0.6
+      },
+      "transitionLabel": "◀◀ ANTES DE 2015"
+    },
+    {
+      "id": "s10_corte",
+      "sceneType": "three_3d",
+      "startMs": 30286,
+      "endMs": 34293,
+      "transitionIn": "whip",
+      "note": "Gag: árvores afundando uma a uma no 'corta'; balanço cortadas × plantadas",
+      "setting": "field",
+      "biome": "floresta",
+      "sky": [
+        {
+          "atMs": 30286,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 30286,
+          "position": [
+            0,
+            2.2,
+            8.5
+          ],
+          "lookAt": [
+            0,
+            1.4,
+            -1
+          ],
+          "fov": 48,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 32756,
+          "position": [
+            0,
+            1.8,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.1,
+            -1
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "cientista",
+          "position": [
+            0,
+            0,
+            1
+          ],
+          "facing": "camera",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 30286,
+              "expression": "neutro"
+            },
+            {
+              "atMs": 31444,
+              "expression": "chocado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 30286,
+              "movement": "parado"
+            },
+            {
+              "atMs": 31444,
+              "movement": "em_panico"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "models": [
+        {
+          "id": "arv0",
+          "model": "lp.tree_oak",
+          "position": [
+            -3.0,
+            0,
+            -3
+          ],
+          "height": 4.5,
+          "moveTo": [
+            -3.0,
+            -6,
+            -3
+          ],
+          "moveFromMs": 31444,
+          "moveToMs": 32044
+        },
+        {
+          "id": "arv1",
+          "model": "lp.tree_oak",
+          "position": [
+            -1.5,
+            0,
+            -4
+          ],
+          "height": 4.5,
+          "moveTo": [
+            -1.5,
+            -6,
+            -4
+          ],
+          "moveFromMs": 31694,
+          "moveToMs": 32294
+        },
+        {
+          "id": "arv2",
+          "model": "lp.tree_oak",
+          "position": [
+            0.0,
+            0,
+            -3
+          ],
+          "height": 4.5,
+          "moveTo": [
+            0.0,
+            -6,
+            -3
+          ],
+          "moveFromMs": 31944,
+          "moveToMs": 32544
+        },
+        {
+          "id": "arv3",
+          "model": "lp.tree_oak",
+          "position": [
+            1.5,
+            0,
+            -4
+          ],
+          "height": 4.5
+        },
+        {
+          "id": "arv4",
+          "model": "lp.tree_oak",
+          "position": [
+            3.0,
+            0,
+            -3
+          ],
+          "height": 4.5
+        }
+      ],
+      "labels": [],
+      "particles": [
+        {
+          "atMs": 32044,
+          "kind": "dust",
+          "position": [
+            -3,
+            0,
+            -3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s11_ritmo",
+      "sceneType": "three_3d",
+      "startMs": 34293,
+      "endMs": 38145,
+      "transitionIn": "whip",
+      "note": "Contagem até o empate no ritmo de hoje; push-in até o suor frio",
+      "setting": "field",
+      "biome": "ceu_estrelado",
+      "sky": [
+        {
+          "atMs": 34293,
+          "preset": "night"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 34293,
+          "position": [
+            0,
+            1.6,
+            6
+          ],
+          "lookAt": [
+            0,
+            1.4,
+            0
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 36168,
+          "position": [
+            0,
+            1.6,
+            5.6
+          ],
+          "lookAt": [
+            0,
+            1.1,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "cientista",
+          "position": [
+            -0.9,
+            0,
+            0
+          ],
+          "facing": "camera",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 34293,
+              "expression": "desconfiado"
+            },
+            {
+              "atMs": 36168,
+              "expression": "suando_frio"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 34293,
+              "movement": "parado"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s12_loop",
+      "sceneType": "three_3d",
+      "startMs": 38145,
+      "endMs": 42100,
+      "transitionIn": "zoom",
+      "note": "Loop: mesmo enquadramento do gancho + carimbo POR ENQUANTO",
+      "setting": "field",
+      "biome": "ceu_estrelado",
+      "sky": [
+        {
+          "atMs": 38145,
+          "preset": "night"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 38145,
+          "position": [
+            0,
+            1.5,
+            6.5
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 39865,
+          "position": [
+            0,
+            1.5,
+            6.2
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 40215,
+          "position": [
+            0,
+            1.0,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            16,
+            -6
+          ],
+          "fov": 50,
+          "ease": "whip"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "cientista",
+          "position": [
+            -0.9,
+            0,
+            0
+          ],
+          "facing": "camera",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 38145,
+              "expression": "sorrindo"
+            },
+            {
+              "atMs": 40215,
+              "expression": "desconfiado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 38145,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "models": [
+        {
+          "id": "p1",
+          "model": "lp.tree_pine_tall",
+          "position": [
+            -2.6,
+            0,
+            -2.5
+          ],
+          "height": 7
+        },
+        {
+          "id": "p2",
+          "model": "lp.tree_pine_tall",
+          "position": [
+            2.6,
+            0,
+            -3
+          ],
+          "height": 7.5
+        }
+      ],
+      "labels": [],
+      "particles": []
+    }
+  ],
+  "graphics": [
+    {
+      "kind": "title_card",
+      "startMs": 200,
+      "endMs": 3383,
+      "y": 0.16,
+      "title": "MAIS ÁRVORES",
+      "subtitle": "QUE ESTRELAS NA VIA LÁCTEA",
+      "color": "accent"
+    },
+    {
+      "kind": "stat",
+      "startMs": 5092,
+      "endMs": 7533,
+      "y": 0.22,
+      "value": 400,
+      "suffix": " BILHÕES",
+      "label": "ESTRELAS NA VIA LÁCTEA (NO MÁXIMO)",
+      "color": "surface",
+      "countMs": 1
+    },
+    {
+      "kind": "stat",
+      "startMs": 9129,
+      "endMs": 10545,
+      "y": 0.22,
+      "value": 3,
+      "suffix": " TRILHÕES",
+      "label": "ÁRVORES NA TERRA",
+      "color": "accent",
+      "countMs": 1
+    },
+    {
+      "kind": "stat",
+      "startMs": 11055,
+      "endMs": 13414,
+      "y": 0.16,
+      "value": 370,
+      "prefix": "~",
+      "label": "ÁRVORES POR PESSOA",
+      "color": "accent",
+      "countMs": 700
+    },
+    {
+      "kind": "bars",
+      "startMs": 13614,
+      "endMs": 17092,
+      "y": 0.24,
+      "title": "EM BILHÕES",
+      "max": 3040,
+      "suffix": "",
+      "items": [
+        {
+          "label": "ESTRELAS",
+          "value": 400,
+          "color": "#94A3B8",
+          "atMs": 13714
+        },
+        {
+          "label": "ÁRVORES",
+          "value": 3040,
+          "color": "#22C55E",
+          "atMs": 15163
+        }
+      ]
+    },
+    {
+      "kind": "title_card",
+      "startMs": 19405,
+      "endMs": 22164,
+      "y": 0.16,
+      "title": "ESTUDO DE 2015",
+      "subtitle": "FOTOS DE SATÉLITE",
+      "color": "primary"
+    },
+    {
+      "kind": "stat",
+      "startMs": 22735,
+      "endMs": 25289,
+      "y": 0.16,
+      "value": 400,
+      "suffix": " MIL",
+      "label": "MEDIÇÕES NO CHÃO",
+      "color": "accent",
+      "countMs": 800
+    },
+    {
+      "kind": "bars",
+      "startMs": 25689,
+      "endMs": 30186,
+      "y": 0.24,
+      "title": "ANTES DE 2015 (EM BILHÕES)",
+      "max": 3040,
+      "suffix": "",
+      "items": [
+        {
+          "label": "ESTRELAS",
+          "value": 400,
+          "color": "#94A3B8"
+        },
+        {
+          "label": "ÁRVORES (CHUTE)",
+          "value": 380,
+          "color": "#22C55E",
+          "atMs": 27079
+        }
+      ]
+    },
+    {
+      "kind": "before_after",
+      "startMs": 30666,
+      "endMs": 34193,
+      "y": 0.2,
+      "title": "TODO ANO",
+      "before": {
+        "label": "CORTADAS",
+        "value": "15 BI",
+        "color": "#EF4444"
+      },
+      "after": {
+        "label": "PLANTADAS",
+        "value": "5 BI",
+        "color": "#22C55E"
+      },
+      "switchAtMs": 32756
+    },
+    {
+      "kind": "stat",
+      "startMs": 35666,
+      "endMs": 38045,
+      "y": 0.18,
+      "value": 260,
+      "prefix": "~",
+      "suffix": " ANOS",
+      "label": "ATÉ O EMPATE, NO RITMO DE HOJE",
+      "color": "primary",
+      "countMs": 900
+    }
+  ],
+  "stamps": [
+    {
+      "atMs": 15163,
+      "toMs": 17092,
+      "text": "7× MAIS",
+      "color": "accent",
+      "x": 0.5,
+      "y": 0.4,
+      "rotation": -8,
+      "size": 96
+    },
+    {
+      "atMs": 17879,
+      "toMs": 19355,
+      "text": "QUEM CONTOU?",
+      "color": "primary",
+      "x": 0.5,
+      "y": 0.2,
+      "rotation": -6,
+      "size": 84
+    },
+    {
+      "atMs": 28422,
+      "toMs": 30186,
+      "text": "QUASE EMPATE",
+      "color": "primary",
+      "x": 0.5,
+      "y": 0.52,
+      "rotation": -8,
+      "size": 84
+    },
+    {
+      "atMs": 38345,
+      "toMs": 40165,
+      "text": "ÁRVORES > ESTRELAS",
+      "color": "accent",
+      "x": 0.5,
+      "y": 0.2,
+      "rotation": -4,
+      "size": 72
+    },
+    {
+      "atMs": 40358,
+      "text": "POR ENQUANTO",
+      "color": "primary",
+      "x": 0.5,
+      "y": 0.3,
+      "rotation": -8,
+      "size": 110
+    }
+  ],
+  "sfx": [
+    {
+      "id": "vine_boom_soft",
+      "atMs": 726,
+      "volume": 0.7,
+      "word": "árvores"
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 1658,
+      "volume": 0.55
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 3483,
+      "volume": 0.55
+    },
+    {
+      "id": "pop_in",
+      "atMs": 5092,
+      "volume": 0.7,
+      "word": "até"
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 7633,
+      "volume": 0.55
+    },
+    {
+      "id": "whoosh_heavy",
+      "atMs": 9129,
+      "volume": 0.6,
+      "word": "três"
+    },
+    {
+      "id": "cash_tick",
+      "atMs": 9279,
+      "volume": 0.6
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 10645,
+      "volume": 0.55
+    },
+    {
+      "id": "pop_in",
+      "atMs": 11055,
+      "volume": 0.7,
+      "word": "trezentas"
+    },
+    {
+      "id": "pop_in",
+      "atMs": 11598,
+      "volume": 0.6,
+      "word": "setenta"
+    },
+    {
+      "id": "pop_in",
+      "atMs": 12397,
+      "volume": 0.6,
+      "word": "pessoa"
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 13514,
+      "volume": 0.55
+    },
+    {
+      "id": "slide_whistle_up",
+      "atMs": 15063,
+      "volume": 0.7
+    },
+    {
+      "id": "stamp_hit",
+      "atMs": 15313,
+      "volume": 0.85,
+      "word": "sete"
+    },
+    {
+      "id": "record_scratch",
+      "atMs": 17192,
+      "volume": 0.85,
+      "word": "espera"
+    },
+    {
+      "id": "stamp_hit",
+      "atMs": 17879,
+      "volume": 0.8,
+      "word": "quem"
+    },
+    {
+      "id": "whoosh_heavy",
+      "atMs": 19405,
+      "volume": 0.6
+    },
+    {
+      "id": "camera_click",
+      "atMs": 21352,
+      "volume": 0.7,
+      "word": "fotos"
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 22264,
+      "volume": 0.55
+    },
+    {
+      "id": "cash_tick",
+      "atMs": 22735,
+      "volume": 0.6,
+      "word": "quatrocentas"
+    },
+    {
+      "id": "pop_in",
+      "atMs": 22935,
+      "volume": 0.6
+    },
+    {
+      "id": "tape_rewind",
+      "atMs": 25189,
+      "volume": 0.7
+    },
+    {
+      "id": "ding_idea",
+      "atMs": 27079,
+      "volume": 0.6,
+      "word": "oito"
+    },
+    {
+      "id": "stamp_hit",
+      "atMs": 28422,
+      "volume": 0.85,
+      "word": "empate"
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 30286,
+      "volume": 0.55
+    },
+    {
+      "id": "wood_splinter",
+      "atMs": 31444,
+      "volume": 0.85,
+      "word": "corta"
+    },
+    {
+      "id": "pop_in",
+      "atMs": 32756,
+      "volume": 0.6,
+      "word": "planta"
+    },
+    {
+      "id": "tension_riser",
+      "atMs": 34293,
+      "volume": 0.6
+    },
+    {
+      "id": "sweat_drop",
+      "atMs": 36168,
+      "volume": 0.7,
+      "word": "duzentos"
+    },
+    {
+      "id": "whoosh_heavy",
+      "atMs": 38145,
+      "volume": 0.6
+    },
+    {
+      "id": "stamp_hit",
+      "atMs": 40358,
+      "volume": 0.9,
+      "word": "enquanto"
+    },
+    {
+      "id": "sub_bass_drop",
+      "atMs": 40478,
+      "volume": 0.6
+    }
+  ]
+}

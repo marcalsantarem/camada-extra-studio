@@ -51,6 +51,8 @@ Pipeline: `episodes/<slug>/thumbnail.json` (schema `src/schema/thumbnail.types.t
 7. **Reação:** o apresentador (expressão genuína) **olhando para** a anomalia. O olhar dirige o olho do público.
 8. **Número extremo:** um único número absurdo e grande ("200.000.000", "3 POMBOS") + o objeto.
 
+**Sem metáfora inventada.** Placar, "×", "VS", "FIM DE JOGO" ou carimbo de dossiê só entram na capa se o próprio assunto tem aquilo de verdade (a mesma regra da `moldura` em `camada-extra-roteiro`). "5 × 0 / HUMANIDADE PERDE" num livro que ninguém leu é forçado: o número extremo verdadeiro ("600 ANOS") ou o detalhe escondido funcionam melhor.
+
 ## 4. Linguagem visual da série (o "molde" Camada Extra)
 
 - **Herói recortado** (`hero`): render 3D só dos personagens/props escolhidos (`ids`), com **contorno de adesivo** (`outline` surface), **brilho** (`glow` accent) e **contraluz** (`rim`).
@@ -79,7 +81,7 @@ Pipeline: `episodes/<slug>/thumbnail.json` (schema `src/schema/thumbnail.types.t
 
 1. **Promessa** (`promise`): uma frase que o vídeo cumpre.
 2. **Gatilho dominante + arquétipo.** Escreva-os no `note` de cada variante.
-3. **3 conceitos diferentes.** Para vídeo longo, as variantes mudam **o gatilho ou o arquétipo**, não a cor: são ideias diferentes. Para Short (sem A/B), gere 2–3, escolha uma (`chosen`) e registre o motivo.
+3. **3 conceitos diferentes.** Para vídeo longo, as variantes mudam **o gatilho ou o arquétipo**, não a cor: são ideias diferentes. Para Short (sem A/B), gere 2–3; o revisor frio do passo 7b escolhe (`chosen`) e o motivo vai no `note`.
 4. **Título como par:** a capa **mostra**, o título **conta**. Teste a frase "capa + título" em voz alta: juntos devem formar uma pergunta irresistível.
 5. **Monte o `thumbnail.json`:**
    ```jsonc
@@ -105,6 +107,7 @@ Pipeline: `episodes/<slug>/thumbnail.json` (schema `src/schema/thumbnail.types.t
    - [ ] **Texto:** ≤ 4 palavras, não repete o título, legível no 168×94.
    - [ ] **Canto inferior direito livre.**
    - [ ] **Promessa:** tudo o que aparece está no vídeo; não há afirmação falsa.
+7b. **Revisor frio de capa + título** (`camada-extra-qa/revisores-frios.md` §3): `python3 scripts/feed_mock.py <slug> --titulo "…"` monta as variantes como no feed, em ordem embaralhada; um subagente novo escolhe em qual clicaria. A escolha dele vira `chosen` (salvo se a capa promete o que o vídeo não mostra). Sem perguntar ao usuário.
 8. **Apresente** capa + título juntos (skill `camada-extra-publicar`). Aplicar a capa num vídeo já publicado é uma ação externa e só ocorre com confirmação:
    ```bash
    python3 scripts/publish_youtube.py <slug> --only-thumbnail

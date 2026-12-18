@@ -9,6 +9,8 @@ Você é exigente e concreto. Nada de "melhorar o ritmo": cada problema vira um 
 
 ## 1. Coletar evidências
 
+**Antes do render final**, o revisor frio do vídeo mudo já julgou a folha cega (`revisores-frios.md` §2, nesta pasta): esta QA confere o `.mp4` e o que a folha não mostra (ritmo, áudio, sincronia). Os três revisores frios (imagens, vídeo mudo, capa + título) estão descritos em `revisores-frios.md`.
+
 ```bash
 export REMOTION_BROWSER_EXECUTABLE=...   # só se o ambiente não baixar o Chrome Headless Shell
 npx tsx scripts/validate_storyboard.ts episodes/<slug>/storyboard.json [--pilot]
@@ -47,7 +49,7 @@ ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,pix_fmt
 | **Áudio & Export** | LUFS fora de -14±1, SFX antes da imagem, SFX mascarando palavra, trilha alta sob a voz, silêncio > 0,6s, codec/cor fora de `h264`/`yuv420p` | mover `sfx[].atMs`, reduzir `volume`, `audio.bgm.volume` 0.15–0.3 |
 | **Ritmo** | composição parada > 4s, mediana > 2,5s, troca sem SFX | adicionar keyframe `whip` + `whoosh_fast`, dividir cena |
 | **Narrativa** | gancho sem imagem literal nos 2 primeiros segundos, virada sem mudança visual, punchline sem loop | reordenar cenas / trocar visual |
-| **Variedade** | montagem igual à de um episódio recente (mesma sequência de cenas, mesma abertura, mesmo final, mesma gag principal); aviso "estrutura parecida demais" do validador | trocar a `estrutura` (ver `camada-extra-roteiro`), mudar onde entra a foto real, o tipo de final, o céu e o cenário |
+| **Variedade** | montagem igual à de um episódio recente (mesma sequência de cenas, mesma abertura, mesmo final, mesma gag principal); aviso "montagem parecida demais" do validador | trocar o `arco` (nunca inventar uma moldura só para variar; ver `camada-extra-roteiro` → Arco e moldura), mudar onde entra a foto real, o tipo de final, o céu e o cenário |
 
 ## 3. Saída obrigatória
 

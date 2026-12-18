@@ -1,0 +1,188 @@
+{
+  "slug": "lab-arvores-estrelas",
+  "videoTitle": "Tem mais árvore na Terra que estrela na galáxia",
+  "promise": "O vídeo mostra que a Terra tem cerca de 3 trilhões de árvores, até 7 vezes mais que as estrelas da Via Láctea, quem contou e por que isso pode mudar.",
+  "storyboard": "episodes/lab-arvores-estrelas/storyboard.json",
+  "variants": [
+    {
+      "id": "a",
+      "note": "Gatilho: contradição (o número desmente o senso comum). Arquétipo: número extremo sobre a floresta sob a Via Láctea.",
+      "background": {
+        "kind": "scene",
+        "from": "s01_gancho",
+        "atMs": 600,
+        "patch": {
+          "characters": []
+        }
+      },
+      "backdropFx": {
+        "blur": 0,
+        "darken": 0.05
+      },
+      "lines": [
+        {
+          "text": "3 TRILHÕES",
+          "color": "accent",
+          "rotate": -4,
+          "scale": 1.1
+        },
+        {
+          "text": "> 400 BI ★",
+          "color": "ink",
+          "box": "surface",
+          "rotate": -4,
+          "scale": 1.0
+        }
+      ],
+      "layouts": {
+        "9x16": {
+          "camera": {
+            "position": [
+              0,
+              1.2,
+              9
+            ],
+            "lookAt": [
+              0,
+              4.5,
+              -6
+            ],
+            "fov": 55
+          },
+          "anchor": "top",
+          "host": {
+            "variant": "cientista",
+            "display": "sprite",
+            "movement": "apontando",
+            "expression": "chocado",
+            "at": [
+              0.3,
+              0.74
+            ],
+            "height": 0.36
+          }
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "Gatilho: curiosidade. Arquétipo: reação — host chocado sob o céu estrelado, '7× / QUEM CONTOU?' sem dizer de quê.",
+      "background": {
+        "kind": "scene",
+        "from": "s05_sete_vezes",
+        "atMs": 15200
+      },
+      "backdropFx": {
+        "blur": 6,
+        "darken": 0.3
+      },
+      "hero": {
+        "from": "s05_sete_vezes",
+        "atMs": 15200,
+        "ids": [
+          "host"
+        ],
+        "glow": "accent",
+        "tilt": -6
+      },
+      "lines": [
+        {
+          "text": "7×",
+          "color": "accent",
+          "rotate": -5,
+          "scale": 1.5
+        },
+        {
+          "text": "QUEM CONTOU?",
+          "rotate": -5
+        }
+      ],
+      "layouts": {
+        "9x16": {
+          "camera": {
+            "position": [
+              1.2,
+              1.6,
+              4.2
+            ],
+            "lookAt": [
+              1.2,
+              1.2,
+              0
+            ],
+            "fov": 45
+          },
+          "anchor": "top",
+          "fx": [
+            {
+              "kind": "sparkles",
+              "at": [
+                0.5,
+                0.25
+              ],
+              "size": 0.5,
+              "color": "surface"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "Gatilho: perigo/tensão. Arquétipo: momento antes — árvore recortada sobre raios, host suando frio, 'POR ENQUANTO' (o empate pode voltar).",
+      "background": {
+        "kind": "burst",
+        "colors": [
+          "#0B1020",
+          "#16264A"
+        ],
+        "center": [
+          0.5,
+          0.55
+        ],
+        "glow": "#22C55E"
+      },
+      "hero": {
+        "from": "s08_medicoes",
+        "atMs": 23000,
+        "ids": [
+          "tronco",
+          "host"
+        ],
+        "glow": "accent",
+        "tilt": 0
+      },
+      "lines": [
+        {
+          "text": "POR",
+          "rotate": -4
+        },
+        {
+          "text": "ENQUANTO…",
+          "color": "accent",
+          "rotate": -4
+        }
+      ],
+      "layouts": {
+        "9x16": {
+          "camera": {
+            "position": [
+              0,
+              2.6,
+              9
+            ],
+            "lookAt": [
+              0,
+              2.4,
+              0
+            ],
+            "fov": 42
+          },
+          "anchor": "top"
+        }
+      }
+    }
+  ],
+  "chosen": "a",
+  "note": "Revisor frio do feed escolheu a (clicaria 2/3; X=1, Z=2). Ajustes: comparação explícita \"> 400 BI ★\", fundo mais claro, título mais curto."
+}

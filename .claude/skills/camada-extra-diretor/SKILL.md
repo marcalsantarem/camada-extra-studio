@@ -16,7 +16,7 @@ Do pedido ao `.mp4` o fluxo é **autônomo**: roteiro (3 versões + leitor frio)
 
 1. **Pré-requisitos** em `episodes/<slug>/`: `roteiro.md`, `narration.txt`, `broll_queries.json` e o **inventário** `broll/report.json`. Se o inventário não existir, rode `python3 scripts/fetch_broll.py <slug> --from-file` **antes de qualquer cena**.
 2. **Narração**: `python3 scripts/audio_pipeline.py <slug> [--duracao 30]` gera `audio/narration.mp3` (-14 LUFS) e `audio/captions.json` (palavra por palavra). Leia `audio/audio_meta.json`: a duração da fala define `durationMs` (fala + 400–800ms de respiro final). Com `--duracao N` a velocidade da voz é ajustada sozinha para o vídeo fechar em ~N s; se nem no limite couber, ele diz quantas palavras cortar.
-3. **Inventário de imagens (antes de montar)**: leia `broll/report.json`. Cada item vem `ok`, `parcial` ou `faltando`.
+3. **Inventário de imagens (antes de montar)**: confira que o revisor frio de imagens já passou (`revisorFrio` em cada item do `broll/report.json`; se não, rode `camada-extra-qa/revisores-frios.md` §1). Leia `broll/report.json`. Cada item vem `ok`, `parcial` ou `faltando`.
    - Olhe `broll/candidatas.jpg` (tudo de relance) e abra as imagens (Read) para confirmar que mostram o assunto. As de confiança `media` são obrigatórias de conferir.
    - Use os créditos de `broll/manifest.json` **sem alterar**.
    - Para cada item `faltando` (ou imagem que não é do assunto), **redirija a cena** com o `planoB` do item. Siga a ordem da skill de roteiro: mostrar outra coisa que a frase diz, host em 3D com gráficos, ou foto de contexto real.
@@ -24,15 +24,15 @@ Do pedido ao `.mp4` o fluxo é **autônomo**: roteiro (3 versões + leitor frio)
    - Item `faltando` com `verificado: false`: alguma fonte não respondeu (limite de taxa). Tente de novo mais tarde, ou com outras grafias em `alt`: `python3 scripts/fetch_broll.py <slug> --from-file --only <id>`. Se continuar faltando, plano B.
 4. **Storyboard**: escreva `episodes/<slug>/storyboard.json` seguindo `src/schema/storyboard.types.ts` (tempos em **ms absolutos** do vídeo, inclusive dentro das cenas).
 5. **Validação**: `npx tsx scripts/validate_storyboard.ts episodes/<slug>/storyboard.json`. Vídeo curto (20–45s): `"formato": "curto"` no storyboard; `--pilot` só para testes. Zero erros; trate os avisos.
-6. **Prévia & QA**: `npx tsx scripts/qa_contact_sheet.ts <slug>` e olhe a folha. Depois passe para `camada-extra-qa`.
-7. **Render**: `npm run render <slug>` (valida, renderiza `out/<slug>.mp4` e confere a duração). Recorte rápido: `npm run render <slug> -- --frames 0-90`.
+6. **Prévia & QA (antes do render)**: `npx tsx scripts/qa_contact_sheet.ts <slug>` e olhe a folha. Depois o **revisor frio do vídeo mudo** (`camada-extra-qa/revisores-frios.md` §2) julga a folha cega `--cego`; corrija o storyboard e gere outra folha até ele entender a história. Só então renderize.
+7. **Render**: `npm run render <slug>`, seguido da QA do `.mp4` (`camada-extra-qa`) e da capa (`camada-extra-capa`, com o revisor frio de capa + título) (valida, renderiza `out/<slug>.mp4` e confere a duração). Recorte rápido: `npm run render <slug> -- --frames 0-90`.
 8. **Entrega e Publicação**: após o render final `out/<slug>.mp4` aprovado na QA, siga obrigatoriamente `camada-extra-publicar` (entregar o `.mp4` + título escolhido na conversa e perguntar se já deve publicar no YouTube).
 
 ## Não copie a montagem
 
-Nunca parta do storyboard de outro episódio. Comece da `estrutura` do roteiro (tabela em `camada-extra-roteiro`) e declare-a no campo `estrutura`. Antes de escrever, liste o que os 3 últimos episódios usaram (sequência de cenas, abertura, final, gag principal, céu) e escolha diferente. Recursos de montagem disponíveis:
+Nunca parta do storyboard de outro episódio. Comece do `arco` e da `moldura` do roteiro (tabelas em `camada-extra-roteiro` → Arco e moldura) e declare-os nos campos `arco`, `moldura` e, se a moldura não for `nenhuma`, `molduraMotivo` (o fato do assunto que a justifica). Não use o campo legado `estrutura`. Antes de escrever, liste o que os 3 últimos episódios usaram (sequência de cenas, abertura, final, gag principal, céu) e escolha diferente. Recursos de montagem disponíveis:
 - `three_3d`, `archival_broll` (foto em tela cheia, sem personagem), `hybrid_pip` (foto + personagem no canto);
-- `scoreboard` (placar ao vivo de transmissão, com rounds e FIM DE JOGO);
+- `scoreboard` (placar ao vivo de transmissão, com rounds e FIM DE JOGO): **só com moldura `transmissao`**, quando o assunto é uma disputa real;
 - placas (`sign`, com ou sem `flipAtMs`), objetos com rosto (`face_prop`), personagens `species: "emu"` ou Stick-Bean;
 - transições `cut`, `whip`, `layer_wipe`, `rewind`, `zoom`, `flash`; céus `day`, `sunset`, `night`, `storm`; 7 cenários.
 
@@ -132,7 +132,7 @@ Mapa no guia (seção 5). Regras: SFX no **movimento** (whoosh em todo whip/wipe
 
 **Evidência antes de dizer "pronto".** Só diga que o vídeo está pronto depois de ver, nesta rodada: `npm run render` terminar sem erro com a duração conferida, a folha de contato olhada e o `.mp4` assistido pela QA. "Deve estar certo" não vale; se algo não foi verificado, diga o que faltou.
 
-- [ ] `validate_storyboard.ts` sem erros e sem aviso de "estrutura parecida demais"
+- [ ] `validate_storyboard.ts` sem erros e sem aviso de "montagem parecida demais", "moldura sem molduraMotivo" ou "scoreboard sem moldura transmissao"
 - [ ] `hostVariant` coerente com o tema + explicador presente em 3D e/ou `hostOverlay` nos B-rolls
 - [ ] Mediana entre composições ≤ 2,5s e nenhum trecho parado > 4s
 - [ ] 30–40% B-roll (exceto piloto) com créditos completos, todos vindos do inventário

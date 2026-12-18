@@ -63,6 +63,6 @@ Só o que o espectador vê e ouve, nada de bastidor:
 ...
 ```
 
-- **Fora do arquivo:** nome da estrutura, notas, fontes, a seção `## Fatos`, seus comentários e qualquer pista de qual versão você prefere.
+- **Fora do arquivo:** nome do arco e da moldura, notas, fontes, a seção `## Fatos`, seus comentários e qualquer pista de qual versão você prefere.
 - **Ordem embaralhada:** a versão que você acha melhor não pode ser sempre a X. Anote a correspondência (X = versão 2 etc.) só no `roteiro.md`.
 - **Na tela:** descreva em poucas palavras o que se vê ("host em 3D chocado num deserto", "foto real da página com plantas"), como um espectador descreveria. Nada de nomes de componentes.

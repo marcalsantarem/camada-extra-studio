@@ -15,7 +15,7 @@ Antes de escrever, leia `docs/style-guide-camada-extra.md` (seções 2, 4 e 5). 
 1b. `versoes/`: `para-leitor.md` e `leitor-frio.md` (as 3 versões e o veredito)
 2. `narration.txt`: **só o texto falado**, sem marcações, pronto para `scripts/audio_pipeline.py`
 3. `broll_queries.json`: buscas para `scripts/fetch_broll.py --from-file`
-4. **Inventário de imagens antes de fechar o texto**: rode `python3 scripts/fetch_broll.py <slug> --from-file` **antes da narração** e leia o resumo (`broll/report.json`) e a folha `broll/candidatas.jpg` (tudo o que foi achado, de relance). Para cada item `faltando`, reescreva a direção (e, se preciso, a frase) conforme o plano B abaixo. Só então gere a narração.
+4. **Inventário de imagens antes de fechar o texto**: rode `python3 scripts/fetch_broll.py <slug> --from-file` **antes da narração** e leia o resumo (`broll/report.json`) e a folha `broll/candidatas.jpg` (tudo o que foi achado, de relance). Depois, **revisor frio de imagens** (`camada-extra-qa/revisores-frios.md` §1): `python3 scripts/blind_broll_sheet.py <slug>` e um subagente novo descreve cada imagem sem saber o assunto; o que não bate é rejeitado e rebuscado. Para cada item `faltando`, reescreva a direção (e, se preciso, a frase) conforme o plano B abaixo. Só então gere a narração.
 
 `<slug>`: minúsculas, números e hífens (ex.: `santos-dumont-14bis`).
 
@@ -26,12 +26,12 @@ O pedido chega assim: "Faça um vídeo sobre X. Gancho: Y." Daí em diante **nin
 **O que o pedido fixa é fixo.** Tema, gancho, duração ou formato que vieram no pedido valem para as 3 versões. Use o gancho dado palavra por palavra, salvo se for falso: aí faça o mínimo ajuste para ficar verdadeiro, use-o assim e registre o motivo em `## Fatos`. O mesmo vale para a premissa do pedido ("plantas que não existem" vira "plantas que ninguém identificou", se é isso que as fontes dizem). O que o pedido não disse é decisão sua.
 
 1. **Pesquisa (recon).** Levante os fatos com fonte (`## Fatos`), o desfecho de cada evento e o que é consenso × disputa. Rode o inventário das imagens do assunto (`broll_queries.json` com os itens centrais → `fetch_broll.py`) e veja `candidatas.jpg`: as versões só se apoiam no que existe.
-2. **3 versões de ângulos diferentes.** Elas mudam o **caminho**, não as palavras: outra `estrutura`, outra virada (o fato que surpreende), outra punchline, outra gag principal. Ex.: uma `dossie` (as pistas e quem tentou decifrar), uma `fim_primeiro` (começa pelo que a ciência já descobriu), uma `contagem` (3 teorias). Cada uma completa: título, gancho, texto falado final e uma linha "Na tela" por frase, dentro da duração. Ganchos, teste do mudo, "e aí?" e corte valem para cada versão.
+2. **3 versões de ângulos diferentes.** Elas mudam o **caminho**, não as palavras: outro `arco`, outra virada (o fato que surpreende), outra punchline, outra gag principal. Ex.: uma `investigacao` (as pistas e quem tentou decifrar), uma `fim_primeiro` (começa pelo que a ciência já descobriu), uma `contagem` (3 teorias). Moldura só se passar no teste da moldura. Cada uma completa: título, gancho, texto falado final e uma linha "Na tela" por frase, dentro da duração. Ganchos, teste do mudo, "e aí?" e corte valem para cada versão.
 3. **Leitor frio.** Monte `versoes/para-leitor.md` (só o que o espectador vê e ouve, ordem embaralhada X/Y/Z) e chame **um subagente novo** com `leitor-frio-prompt.md` (nesta pasta). Salve a resposta em `versoes/leitor-frio.md`.
-4. **A escolha do leitor vale.** Você só passa para a segunda colocada se a escolhida quebrar uma regra dura: fato errado, imagem essencial `faltando` sem plano B, `estrutura` repetida dos 3 últimos episódios. Diga o motivo.
+4. **A escolha do leitor vale.** Você só passa para a segunda colocada se a escolhida quebrar uma regra dura: fato errado, imagem essencial `faltando` sem plano B, `arco` igual ao dos 3 últimos episódios, moldura sem motivo real no assunto. Diga o motivo.
 5. **Aplique as correções** do leitor na vencedora: todo "e aí?" e toda frase confusa são resolvidos (fechando o fio com o fato ou cortando a frase); onde ele deslizaria, a frase muda. Pode trazer uma frase boa de outra versão.
-6. **Segunda leitura** se a vencedora mudou muito (gancho, virada ou final trocados): outro subagente novo lê só a versão final (mesmo prompt, versão única) e você corrige os "e aí?" restantes. No máximo 2 leituras: depois disso, decida você.
-7. Escreva o `roteiro.md` completo da vencedora e registre em `## Versões`: as 3 (título, estrutura, ângulo em 1 linha), a correspondência X/Y/Z, a nota e a escolha do leitor, e as correções aplicadas.
+6. **Até a nota 8.** Se a nota da vencedora ficou abaixo de 8, ou se ela mudou muito com as correções (gancho, virada ou final trocados), outro subagente novo lê só a versão final (mesmo prompt, versão única) e você corrige de novo. Repita até nota ≥ 8, no máximo 4 leituras; se não chegar, siga com o aviso "não atingiu a meta (nota X/10)" registrado em `## Versões` e dito na entrega.
+7. Escreva o `roteiro.md` completo da vencedora e registre em `## Versões`: as 3 (título, arco, moldura, ângulo em 1 linha), a correspondência X/Y/Z, a nota e a escolha do leitor, e as correções aplicadas.
 
 Sem ferramenta de subagente, faça a leitura você mesmo seguindo o prompt à risca, sem olhar `## Fatos`, e anote em `## Versões` que a leitura não foi independente.
 
@@ -99,28 +99,52 @@ A última frase/imagem deve emendar no primeiro quadro (a mesma imagem, a mesma 
 ### Analisando referências (vídeos que deram certo)
 Use só o que foi visto (quadros, transcrição); nomeie o que falta. Para cada elemento (gancho, ritmo, gag, gráfico, final), pergunte: **"se eu tirar isso, ainda funciona?"**. O que não pode sair é a alavanca (normalmente 1–2: o gancho e o gatilho de compartilhamento). Um vídeo viral sozinho é anedota: procure o padrão em vários. Aplique a alavanca ao nosso tema, nunca copie o vídeo.
 
-## Estruturas: mesmo estilo, montagens diferentes
+## Arco e moldura: mesmo estilo, montagens diferentes
 
-A curva acima é a **lógica** (prender → contar → surpreender → fechar). Ela **não** é uma ordem fixa de cenas. Todo episódio escolhe uma `estrutura` e a declara no storyboard. **Não repita a estrutura de nenhum dos 3 episódios mais recentes**, e nunca use o storyboard de outro episódio como molde.
+A curva acima é a **lógica** (prender → contar → surpreender → fechar). Ela **não** é uma ordem fixa de cenas. Todo episódio declara no storyboard duas coisas separadas:
+- **`arco`** (obrigatório): a ordem em que a história é contada.
+- **`moldura`** (opcional, quase sempre `nenhuma`): uma fantasia por cima do arco.
 
-| `estrutura` | Como funciona | Abre com | Fecha com |
+Nunca use o storyboard de outro episódio como molde.
+
+### Arco: a ordem da história
+
+| `arco` | Como funciona | Abre com | Fecha com | Bom para |
+|---|---|---|---|---|
+| `cronologico` | gancho → história em ordem com gags → prova → virada → punchline | o gancho literal | a punchline que volta ao gancho | eventos com começo, meio e fim |
+| `fim_primeiro` | começa pelo resultado absurdo, "como chegamos aqui?", e volta no tempo | o desfecho | o momento que explica o início | acidentes, fracassos, finais estranhos |
+| `prova_primeiro` | abre na foto/documento real ("isso aconteceu"), depois reconstrói em 3D | `archival_broll` em tela cheia | a foto de novo, agora entendida | quando existe uma imagem forte de verdade |
+| `investigacao` | pergunta → pistas em ordem → o que se sabe × o que não se sabe | a pergunta sem resposta | a peça que faltava (ou a honestidade de que falta) | mistérios, enigmas, casos abertos |
+| `contagem` | lista ou contagem ("3 tentativas de…"), números grandes em tela | o item 1 (ou o maior) | o item mais absurdo | vários casos do mesmo tipo |
+| `comparacao` | dois momentos ou duas coisas lado a lado | o "antes" (ou o lado A) | o contraste revelado | antes × depois, mito × fato |
+
+**O arco vem do assunto.** Pergunte: "qual é o jeito mais claro de contar ESTE fato?" As 3 versões do roteirista usam **3 arcos diferentes**, e o leitor frio escolhe. O validador só avisa se os 3 últimos episódios e este usarem o mesmo arco.
+
+### Moldura: só se o assunto tem isso de verdade
+
+| `moldura` | O que é | Só quando… | Nunca quando… |
 |---|---|---|---|
-| `classica` | gancho 3D → história com gags → foto como prova → virada → punchline | cena 3D literal do gancho | personagem + gag final |
-| `prova_primeiro` | abre direto na foto/documento real ("isso aconteceu"), depois reconstrói em 3D | `archival_broll` em tela cheia | volta à foto, agora entendida |
-| `transmissao` | narrado como jogo, telejornal ou corrida: placar ao vivo (`scoreboard`), rounds, replay | foto ou 3D com o placar entrando | placar final / FIM DE JOGO |
-| `contagem` | lista ou contagem regressiva ("3 erros que…"), números grandes em tela | o número 1 (ou o maior) | o item mais absurdo |
-| `antes_depois` | dois momentos lado a lado (foto antiga × cena 3D atual, ou 2 cenários) | o "antes" | o contraste revelado |
-| `fim_primeiro` | começa pelo resultado absurdo, "como chegamos aqui?", e volta no tempo | o desfecho | o momento que explica o início |
-| `dialogo` | dois personagens discutindo o fato; a narração vira as falas | personagem fazendo a pergunta | réplica seca do outro |
-| `dossie` | investigação: sequência de fotos/documentos com carimbos, destaques e pistas | documento com carimbo | a peça que faltava |
+| `nenhuma` | o padrão: o host conta, sem fantasia | sempre que nenhuma das outras passar no teste | — |
+| `transmissao` | narrado como jogo, corrida ou telejornal: placar (`scoreboard`), rounds, replay | existe **disputa real com lados e resultado** (corrida espacial, recorde, eleição, competição, guerra de patentes) | é só "pessoas tentaram e falharam" (ex.: Voynich não é um jogo "humanidade × livro") |
+| `dossie` | documentos com carimbos, destaques, pistas | é **crime, processo, espionagem ou documento real** | o "documento" seria inventado |
+| `dialogo` | dois personagens discutindo; a narração vira falas | há **duas partes reais em conflito** (cientista × cientista, país × país) | um dos lados é inventado só para ter diálogo |
 
-Varie também, de um episódio para o outro:
+**Teste da moldura:** escreva em uma frase o fato do assunto que justifica a moldura (`molduraMotivo` no storyboard). Se precisar de "é como se…", a moldura é forçada: use `nenhuma`. A moldura **nunca** entra por variedade.
+
+Um elemento do fato não é moldura. Na Varig 254, o jogo Brasil × Chile faz parte da história: estádio e rádio aparecem, mas a moldura é `nenhuma`, porque o vídeo não é narrado como uma partida. O validador avisa quando há `scoreboard` sem moldura `transmissao`, ou moldura sem `molduraMotivo`.
+
+### Variedade vem da montagem, não da fantasia
+
+De um episódio para o outro, varie:
+- **o arco** (não repita o mesmo 4 vezes seguidas);
 - **onde entra a primeira foto real** (início, meio, fim);
-- **a gag principal** (placa que vira, placar, objeto com rosto, reação, contagem, split…);
+- **a gag principal** (placa que vira, objeto com rosto, reação, contagem, split…);
 - **o final** (pôr do sol + placa + brilho é UMA opção, não o padrão);
-- **atmosfera** (`day`, `sunset`, `night`, `storm`) e **cenário** (`field`, `road`, `city_street`, `hangar`, `stage`).
+- **atmosfera** (`day`, `sunset`, `night`, `storm`) e **cenário** (bioma).
 
 O validador compara com os episódios recentes e avisa quando a montagem fica parecida demais.
+
+> **Legado:** storyboards antigos com `estrutura` continuam válidos. A tradução é: `classica` → `cronologico`, `antes_depois` → `comparacao`, `transmissao` → `cronologico` + moldura `transmissao`, `dossie` → `investigacao` + moldura `dossie`, `dialogo` → `cronologico` + moldura `dialogo`; os demais têm o mesmo nome.
 
 ## Explicador Oficial (Host Recorrente) — Diretriz Obrigatória
 
@@ -141,7 +165,7 @@ O validador compara com os episódios recentes e avisa quando a montagem fica pa
 
 ```markdown
 # <Título> — [ + HISTÓRIA ]
-slug: <slug> · hostVariant: aviador · estrutura: classica · duração alvo: 70s · palavras: 178
+slug: <slug> · hostVariant: aviador · arco: cronologico · moldura: nenhuma · duração alvo: 70s · palavras: 178
 
 | # | Bloco | Texto falado | Função | Na tela (mudo) | Tipo | Visual (hostVariant / expression / movement + motion) | SFX | B-roll (query) |
 |---|---|---|---|---|---|---|---|---|
@@ -203,7 +227,7 @@ Quando uma imagem real não existe, a cena **muda de direção**. Ela não ganha
 - [ ] Nenhuma pergunta ao usuário no caminho
 - [ ] 165–190 palavras e 65–75s (formato padrão) **ou** 50–110 palavras e 20–45s (formato curto), conferido na `narration.txt`
 - [ ] `hostVariant` definido (`padrao` se não combinar com figurino temático) + `expression` e `movement` explícitos em cada cena do explicador
-- [ ] `estrutura` escolhida e diferente dos 3 episódios mais recentes
+- [ ] `arco` escolhido pelo assunto (não o mesmo dos 3 últimos episódios); `moldura` `nenhuma`, salvo se passar no teste da moldura (`molduraMotivo` escrito)
 - [ ] `## Ganchos` com 5–8 candidatos de mecanismos diferentes, nota e escolhido; gancho em 3 camadas (imagem + texto na tela + fala)
 - [ ] Loop aberto até ~5s e pago no final (sem isca)
 - [ ] Teste do "e aí?": nenhum fio aberto no meio fica sem resposta; cada evento citado tem desfecho em `## Fatos`

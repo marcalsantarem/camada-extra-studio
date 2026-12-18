@@ -18,7 +18,7 @@ const ROOT = resolve(import.meta.dirname, "..");
 const args = process.argv.slice(2);
 const slug = args[0];
 if (!slug) {
-  console.error("uso: npx tsx scripts/qa_contact_sheet.ts <slug> [--every 1000] [--at ms,ms] [--safe] [--cols 6]");
+  console.error("uso: npx tsx scripts/qa_contact_sheet.ts <slug> [--every 1000] [--at ms,ms] [--safe] [--cols 6] [--cego]");
   process.exit(2);
 }
 const opt = (name: string) => {
@@ -28,6 +28,8 @@ const opt = (name: string) => {
 const every = Number(opt("--every") ?? 1000);
 const cols = Number(opt("--cols") ?? 6);
 const safe = args.includes("--safe");
+const cego = args.includes("--cego");
+const tag = safe ? "_safe" : cego ? "_cego" : "";
 
 const sbPath = `episodes/${slug}/storyboard.json`;
 const raw = JSON.parse(readFileSync(resolve(ROOT, sbPath), "utf8"));
@@ -39,13 +41,13 @@ if (opt("--at")) times = opt("--at")!.split(",").map(Number);
 else {
   times = [];
   for (let t = Math.min(250, sb.durationMs / 2); t < sb.durationMs; t += every) times.push(Math.round(t));
-  // sempre inclui o meio de cada cena e o instante logo após cada transição
-  for (const s of sb.scenes) times.push(Math.round((s.startMs + s.endMs) / 2), s.startMs + 200);
+  // sempre inclui o meio de cada cena e o instante logo após cada transição (exceto na folha cega: ritmo uniforme)
+  if (!cego) for (const s of sb.scenes) times.push(Math.round((s.startMs + s.endMs) / 2), s.startMs + 200);
   times = [...new Set(times)].filter((t) => t < sb.durationMs).sort((a, b) => a - b);
 }
 
 const outDir = resolve(ROOT, "out/qa", slug);
-const framesDir = resolve(outDir, safe ? "frames_safe" : "frames");
+const framesDir = resolve(outDir, `frames${tag}`);
 rmSync(framesDir, { recursive: true, force: true });
 mkdirSync(framesDir, { recursive: true });
 
@@ -71,7 +73,7 @@ console.log("");
 // Grade com rótulo (tempo + cena) desenhado pelo ffmpeg
 const labelled = index.map((f, i) => {
   const out = resolve(framesDir, `lbl_${String(i).padStart(3, "0")}.jpg`);
-  const text = `${(f.ms / 1000).toFixed(2)}s  ${f.scene}`.replace(/:/g, "\\:");
+  const text = (cego ? `${(f.ms / 1000).toFixed(1)}s` : `${(f.ms / 1000).toFixed(2)}s  ${f.scene}`).replace(/:/g, "\\:");
   execFileSync("ffmpeg", [
     "-nostdin", "-v", "error", "-y", "-i", f.file,
     "-vf", `scale=360:-2,drawtext=text='${text}':x=8:y=8:fontsize=18:fontcolor=white:box=1:boxcolor=black@0.7:boxborderw=6`,
@@ -79,11 +81,22 @@ const labelled = index.map((f, i) => {
   ]);
   return out;
 });
-const rows = Math.ceil(labelled.length / cols);
-const sheet = resolve(outDir, safe ? "contact_sheet_safe.jpg" : "contact_sheet.jpg");
-execFileSync("ffmpeg", [
-  "-nostdin", "-v", "error", "-y", "-framerate", "1", "-i", resolve(framesDir, "lbl_%03d.jpg"),
-  "-vf", `tile=${cols}x${rows}:padding=6:color=0x0D1117`, "-frames:v", "1", sheet,
-]);
-writeFileSync(resolve(outDir, safe ? "index_safe.json" : "index.json"), JSON.stringify(index, null, 1));
-console.log(`✔ ${sheet.replace(ROOT + "/", "")} (${index.length} quadros)`);
+// folha cega: páginas de até 24 quadros (legível quando o revisor abre a imagem)
+const perPage = cego ? 24 : labelled.length;
+const pages = Math.ceil(labelled.length / perPage);
+const sheets: string[] = [];
+for (let p = 0; p < pages; p++) {
+  const chunk = labelled.slice(p * perPage, (p + 1) * perPage);
+  const listFile = resolve(framesDir, `page_${p}.txt`);
+  writeFileSync(listFile, chunk.map((f) => `file '${f}'`).join("\n"));
+  const rows = Math.ceil(chunk.length / cols);
+  const sheet = resolve(outDir, `contact_sheet${tag}${pages > 1 ? `_${p + 1}` : ""}.jpg`);
+  execFileSync("ffmpeg", [
+    "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", listFile,
+    "-vf", `tile=${cols}x${rows}:padding=6:color=0x0D1117`, "-frames:v", "1", sheet,
+  ]);
+  sheets.push(sheet);
+}
+const sheet = sheets.join(", ");
+writeFileSync(resolve(outDir, `index${tag}.json`), JSON.stringify(index, null, 1));
+console.log(`✔ ${sheet.replaceAll(ROOT + "/", "")} (${index.length} quadros)`);

@@ -1,0 +1,1576 @@
+{
+  "slug": "lab-spielberg",
+  "title": "Recusado na escola de cinema, virou Spielberg",
+  "badge": "HISTORIA",
+  "hostVariant": "padrao",
+  "brandWatermark": true,
+  "arco": "cronologico",
+  "moldura": "nenhuma",
+  "formato": "curto",
+  "durationMs": 42200,
+  "audio": {
+    "narration": "episodes/lab-spielberg/audio/narration.mp3",
+    "captions": "episodes/lab-spielberg/audio/captions.json",
+    "bgm": {
+      "id": "bgm_quirky",
+      "volume": 0.2
+    }
+  },
+  "emphasis": [
+    {
+      "word": "recusou",
+      "color": "primary"
+    },
+    {
+      "word": "spielberg",
+      "color": "accent"
+    },
+    {
+      "word": "universal",
+      "color": "accent"
+    },
+    {
+      "word": "nunca",
+      "color": "primary"
+    },
+    {
+      "word": "schindler",
+      "color": "accent"
+    },
+    {
+      "word": "oscars",
+      "color": "accent"
+    },
+    {
+      "word": "honorário",
+      "color": "accent"
+    },
+    {
+      "word": "1994",
+      "color": "accent"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01_recusado",
+      "sceneType": "three_3d",
+      "startMs": 0,
+      "endMs": 3513,
+      "transitionIn": "cut",
+      "note": "GANCHO: portão da escola de cinema, placa vira 'RECUSADO'",
+      "setting": "field",
+      "biome": "cidade_grande",
+      "sky": [
+        {
+          "atMs": 0,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 0,
+          "position": [
+            0,
+            1.6,
+            6.5
+          ],
+          "lookAt": [
+            0,
+            1.3,
+            0
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 3313,
+          "position": [
+            0,
+            1.5,
+            5.2
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 0,
+              "expression": "chocado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 0,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s02_boletim",
+      "sceneType": "three_3d",
+      "startMs": 3513,
+      "endMs": 5037,
+      "transitionIn": "whip",
+      "note": "Close do host segurando o boletim; 'C' grande em gráfico",
+      "setting": "field",
+      "biome": "cidade_grande",
+      "sky": [
+        {
+          "atMs": 3513,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 3513,
+          "position": [
+            0,
+            1.8,
+            6.5
+          ],
+          "lookAt": [
+            0,
+            1.25,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 3513,
+              "expression": "desconfiado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 3513,
+              "movement": "segurando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s03_retrato",
+      "sceneType": "archival_broll",
+      "startMs": 5037,
+      "endMs": 8001,
+      "transitionIn": "flash",
+      "note": "Revelação do nome: foto real",
+      "image": "episodes/lab-spielberg/broll/spielberg_retrato_1.jpg",
+      "label": "STEVEN SPIELBERG",
+      "credit": {
+        "title": "Steven Spielberg by Gage Skidmore",
+        "author": "Gage Skidmore",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Steven_Spielberg_by_Gage_Skidmore.jpg",
+        "year": "2017",
+        "site": "wikimedia.org"
+      },
+      "kenBurns": {
+        "from": {
+          "x": 0.5,
+          "y": 0.4,
+          "scale": 1.05
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.35,
+          "scale": 1.2
+        }
+      },
+      "highlights": [
+        {
+          "style": "circle",
+          "atMs": 6287,
+          "rect": [
+            0.3,
+            0.12,
+            0.4,
+            0.45
+          ]
+        }
+      ],
+      "hostOverlay": {
+        "corner": "bottom-left",
+        "hostVariant": "padrao",
+        "expression": "chocado",
+        "movement": "apontando",
+        "display": "sprite",
+        "scale": 1
+      }
+    },
+    {
+      "id": "s04_long_beach",
+      "sceneType": "three_3d",
+      "startMs": 8001,
+      "endMs": 10198,
+      "transitionIn": "whip",
+      "note": "Plano B do campus: host com mochila chegando à placa LONG BEACH",
+      "setting": "field",
+      "biome": "praia",
+      "sky": [
+        {
+          "atMs": 8001,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 8001,
+          "position": [
+            0,
+            1.6,
+            7
+          ],
+          "lookAt": [
+            0,
+            1.3,
+            0
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 9998,
+          "position": [
+            1,
+            1.6,
+            6
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.2,
+            0,
+            0
+          ],
+          "facing": "camera",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 8001,
+              "expression": "neutro"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 8001,
+              "movement": "andando"
+            }
+          ],
+          "moveTo": [
+            0.2,
+            0,
+            0
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "sign",
+          "id": "lb",
+          "position": [
+            0.8,
+            0,
+            -1.2
+          ],
+          "rotationY": -0.3,
+          "text": "LONG BEACH",
+          "color": "surface",
+          "popInAtMs": 8948
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s05_curta",
+      "sceneType": "three_3d",
+      "startMs": 10198,
+      "endMs": 13939,
+      "transitionIn": "whip",
+      "note": "Curta de 1968 filmado no deserto: claquete batendo",
+      "setting": "field",
+      "biome": "deserto",
+      "sky": [
+        {
+          "atMs": 10198,
+          "preset": "sunset"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 10198,
+          "position": [
+            0,
+            1.4,
+            6
+          ],
+          "lookAt": [
+            0,
+            1.1,
+            0
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 12540,
+          "position": [
+            0.8,
+            1.3,
+            4.5
+          ],
+          "lookAt": [
+            0.3,
+            1.0,
+            0
+          ],
+          "fov": 40,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 10198,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 10198,
+              "movement": "segurando"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "shape",
+          "id": "claquete",
+          "position": [
+            0.9,
+            1.0,
+            -0.2
+          ],
+          "color": "#111827",
+          "popInAtMs": 11770,
+          "rotationY": 0.3,
+          "parts": [
+            {
+              "kind": "box",
+              "size": [
+                1.2,
+                0.8,
+                0.08
+              ],
+              "color": "#111827"
+            },
+            {
+              "kind": "box",
+              "size": [
+                1.2,
+                0.18,
+                0.08
+              ],
+              "offset": [
+                0,
+                0.52,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0.25
+              ],
+              "color": "#F8FAFC"
+            }
+          ]
+        },
+        {
+          "type": "sign",
+          "id": "c68",
+          "position": [
+            0.6,
+            0,
+            -1.8
+          ],
+          "rotationY": -0.3,
+          "text": "1968",
+          "color": "accent",
+          "popInAtMs": 12054
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s06_universal",
+      "sceneType": "archival_broll",
+      "startMs": 13939,
+      "endMs": 17083,
+      "transitionIn": "flash",
+      "note": "Prova real: a Universal; contrato de 7 anos em gráfico",
+      "image": "episodes/lab-spielberg/broll/universal_studios_1.jpg",
+      "label": "UNIVERSAL STUDIOS",
+      "credit": {
+        "title": "Universal Studios Hollywood (recorte)",
+        "author": "林振宇",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Universal_Studios_Hollywood_(recorte).jpg",
+        "year": "2017",
+        "site": "wikimedia.org"
+      },
+      "kenBurns": {
+        "from": {
+          "x": 0.5,
+          "y": 0.5,
+          "scale": 1.05
+        },
+        "to": {
+          "x": 0.45,
+          "y": 0.5,
+          "scale": 1.2
+        }
+      },
+      "highlights": [],
+      "hostOverlay": {
+        "corner": "bottom-left",
+        "hostVariant": "padrao",
+        "expression": "chocado",
+        "movement": "apontando",
+        "display": "sprite",
+        "scale": 1
+      }
+    },
+    {
+      "id": "s07_larga",
+      "sceneType": "three_3d",
+      "startMs": 17083,
+      "endMs": 18750,
+      "transitionIn": "whip",
+      "note": "Gag: placa FACULDADE vira TCHAU, host pulando",
+      "setting": "field",
+      "biome": "cidade_grande",
+      "sky": [
+        {
+          "atMs": 17083,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 17083,
+          "position": [
+            0,
+            1.8,
+            7
+          ],
+          "lookAt": [
+            0,
+            1.3,
+            0
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "facing": "camera",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 17083,
+              "expression": "sorrindo"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 17083,
+              "movement": "pulando"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "sign",
+          "id": "fac",
+          "position": [
+            -0.8,
+            0,
+            -1.2
+          ],
+          "rotationY": 0.3,
+          "text": "FACULDADE",
+          "color": "surface",
+          "flipAtMs": 17253,
+          "flipText": "TCHAU"
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s08_sucessos",
+      "sceneType": "three_3d",
+      "startMs": 18750,
+      "endMs": 21875,
+      "transitionIn": "whip",
+      "note": "Três 'cartazes' surgindo em sequência na tela grande do estádio à noite",
+      "setting": "field",
+      "biome": "cidade_grande",
+      "sky": [
+        {
+          "atMs": 18750,
+          "preset": "night"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 18750,
+          "position": [
+            0,
+            2.0,
+            9
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            0
+          ],
+          "fov": 48,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 20473,
+          "position": [
+            0,
+            1.8,
+            7
+          ],
+          "lookAt": [
+            0,
+            1.5,
+            0
+          ],
+          "fov": 44,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.4,
+            0,
+            0.5
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 18750,
+              "expression": "chocado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 18750,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "sign",
+          "id": "f1",
+          "position": [
+            -0.3,
+            0,
+            -1.4
+          ],
+          "rotationY": 0.1,
+          "text": "TUBARÃO",
+          "color": "primary",
+          "popInAtMs": 19185
+        },
+        {
+          "type": "sign",
+          "id": "f2",
+          "position": [
+            0.7,
+            0,
+            -1.8
+          ],
+          "rotationY": -0.1,
+          "text": "E.T.",
+          "color": "accent",
+          "popInAtMs": 20208
+        },
+        {
+          "type": "sign",
+          "id": "f3",
+          "position": [
+            1.6,
+            0,
+            -2.3
+          ],
+          "rotationY": -0.3,
+          "text": "JURASSIC",
+          "color": "surface",
+          "popInAtMs": 20473
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s09_bilheteria",
+      "sceneType": "three_3d",
+      "startMs": 21875,
+      "endMs": 23797,
+      "transitionIn": "whip",
+      "note": "Bilheteria: contador de dólares subindo",
+      "setting": "field",
+      "biome": "cidade_grande",
+      "sky": [
+        {
+          "atMs": 21875,
+          "preset": "night"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 21875,
+          "position": [
+            0,
+            1.6,
+            6.5
+          ],
+          "lookAt": [
+            0,
+            1.3,
+            0
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 23497,
+          "position": [
+            0,
+            1.5,
+            5.2
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "facing": "camera",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 21875,
+              "expression": "chocado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 21875,
+              "movement": "parado"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s10_sem_diploma",
+      "sceneType": "three_3d",
+      "startMs": 23797,
+      "endMs": 25700,
+      "transitionIn": "cut",
+      "note": "Virada: moldura de diploma vazia; host suando frio",
+      "setting": "field",
+      "biome": "cidade_pequena",
+      "sky": [
+        {
+          "atMs": 23797,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 23797,
+          "position": [
+            0,
+            1.9,
+            6.8
+          ],
+          "lookAt": [
+            0.3,
+            1.2,
+            -0.5
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 24706,
+          "position": [
+            0,
+            1.65,
+            2.8
+          ],
+          "lookAt": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 35,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -0.8,
+            0,
+            0
+          ],
+          "facing": "camera",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 23797,
+              "expression": "neutro"
+            },
+            {
+              "atMs": 24706,
+              "expression": "suando_frio"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 23797,
+              "movement": "parado"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "shape",
+          "id": "vazio",
+          "position": [
+            0.9,
+            1.4,
+            -0.8
+          ],
+          "color": "#F8FAFC",
+          "parts": [
+            {
+              "kind": "box",
+              "size": [
+                1.1,
+                0.8,
+                0.06
+              ],
+              "color": "#7C5A2E"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.9,
+                0.6,
+                0.07
+              ],
+              "offset": [
+                0,
+                0,
+                0.01
+              ],
+              "color": "#F8FAFC"
+            }
+          ]
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s11_volta",
+      "sceneType": "three_3d",
+      "startMs": 25700,
+      "endMs": 29517,
+      "transitionIn": "zoom",
+      "note": "Volta para a mesma placa LONG BEACH, mais velho (rima com s04)",
+      "setting": "field",
+      "biome": "praia",
+      "sky": [
+        {
+          "atMs": 25700,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 25700,
+          "position": [
+            0,
+            1.6,
+            7
+          ],
+          "lookAt": [
+            0,
+            1.3,
+            0
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.4,
+            0,
+            0
+          ],
+          "facing": "camera",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 25700,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 25700,
+              "movement": "andando"
+            }
+          ],
+          "moveTo": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "sign",
+          "id": "lb2",
+          "position": [
+            0.8,
+            0,
+            -1.2
+          ],
+          "rotationY": -0.3,
+          "text": "LONG BEACH",
+          "color": "surface"
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": [],
+      "look": {
+        "saturation": -0.1
+      }
+    },
+    {
+      "id": "s12_trabalho",
+      "sceneType": "three_3d",
+      "startMs": 29517,
+      "endMs": 33342,
+      "transitionIn": "whip",
+      "note": "Entrega do trabalho final",
+      "setting": "field",
+      "biome": "cidade_pequena",
+      "sky": [
+        {
+          "atMs": 29517,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 29517,
+          "position": [
+            0,
+            1.6,
+            5.5
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 29517,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 29517,
+              "movement": "segurando"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "sign",
+          "id": "tf",
+          "position": [
+            1.0,
+            0,
+            -0.6
+          ],
+          "rotationY": -0.3,
+          "text": "TRABALHO FINAL",
+          "color": "surface",
+          "popInAtMs": 31079
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s13_oscars",
+      "sceneType": "three_3d",
+      "startMs": 33342,
+      "endMs": 35606,
+      "transitionIn": "whip",
+      "note": "Punch: 7 estatuetas douradas brotam na mesa; carimbo APROVADO",
+      "setting": "field",
+      "biome": "cidade_pequena",
+      "sky": [
+        {
+          "atMs": 33342,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 33342,
+          "position": [
+            0,
+            1.5,
+            5
+          ],
+          "lookAt": [
+            0.5,
+            1.0,
+            -0.4
+          ],
+          "fov": 40,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 34545,
+          "position": [
+            0.6,
+            1.3,
+            3.8
+          ],
+          "lookAt": [
+            0.8,
+            1.0,
+            -0.4
+          ],
+          "fov": 36,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 33342,
+              "expression": "chocado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 33342,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "shape",
+          "id": "oscars",
+          "position": [
+            0.9,
+            0.75,
+            -0.8
+          ],
+          "color": "#F59E0B",
+          "popInAtMs": 34251,
+          "scale": 0.45,
+          "parts": [
+            {
+              "kind": "array",
+              "count": 7,
+              "step": [
+                0.28,
+                0,
+                0
+              ],
+              "offset": [
+                -0.84,
+                0,
+                0
+              ],
+              "of": {
+                "kind": "cylinder",
+                "radiusTop": 0.07,
+                "radiusBottom": 0.1,
+                "height": 0.55,
+                "color": "#F59E0B"
+              }
+            },
+            {
+              "kind": "array",
+              "count": 7,
+              "step": [
+                0.28,
+                0,
+                0
+              ],
+              "offset": [
+                -0.84,
+                0.33,
+                0
+              ],
+              "of": {
+                "kind": "sphere",
+                "radius": 0.08,
+                "color": "#F59E0B"
+              }
+            }
+          ]
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s14_honorario",
+      "sceneType": "three_3d",
+      "startMs": 35606,
+      "endMs": 42200,
+      "transitionIn": "zoom",
+      "note": "Loop: volta ao portão do gancho (RECUSADO) e surge o diploma dourado HONORÁRIO 1994",
+      "setting": "field",
+      "biome": "cidade_grande",
+      "sky": [
+        {
+          "atMs": 35606,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 35606,
+          "position": [
+            0,
+            1.6,
+            6.5
+          ],
+          "lookAt": [
+            0,
+            1.3,
+            0
+          ],
+          "fov": 45,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 37348,
+          "position": [
+            0,
+            1.6,
+            6.0
+          ],
+          "lookAt": [
+            0,
+            1.3,
+            0
+          ],
+          "fov": 44,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.0,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 35606,
+              "expression": "desconfiado"
+            },
+            {
+              "atMs": 38541,
+              "expression": "chocado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 35606,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "shape",
+          "id": "hon",
+          "position": [
+            0.9,
+            1.6,
+            -0.7
+          ],
+          "color": "#F59E0B",
+          "parts": [
+            {
+              "kind": "box",
+              "size": [
+                1.1,
+                0.8,
+                0.06
+              ],
+              "color": "#7C5A2E"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.9,
+                0.6,
+                0.07
+              ],
+              "offset": [
+                0,
+                0,
+                0.01
+              ],
+              "color": "#F59E0B"
+            }
+          ],
+          "popInAtMs": 38257
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    }
+  ],
+  "graphics": [
+    {
+      "kind": "title_card",
+      "startMs": 300,
+      "endMs": 3413,
+      "y": 0.16,
+      "title": "ESCOLA DE CINEMA",
+      "subtitle": "UNIVERSITY OF SOUTHERN CALIFORNIA",
+      "color": "surface"
+    },
+    {
+      "kind": "title_card",
+      "startMs": 3613,
+      "endMs": 4937,
+      "y": 0.16,
+      "title": "NOTAS: C",
+      "subtitle": "MEDIANAS",
+      "color": "surface"
+    },
+    {
+      "kind": "stat",
+      "startMs": 15265,
+      "endMs": 16983,
+      "y": 0.45,
+      "value": 7,
+      "suffix": " ANOS",
+      "label": "CONTRATO COM A UNIVERSAL",
+      "color": "accent",
+      "countMs": 500
+    },
+    {
+      "kind": "stat",
+      "startMs": 21975,
+      "endMs": 23697,
+      "y": 0.18,
+      "value": 11,
+      "prefix": "US$ ",
+      "suffix": " BI",
+      "label": "BILHETERIA DOS FILMES DELE",
+      "color": "accent",
+      "countMs": 900
+    },
+    {
+      "kind": "year_counter",
+      "startMs": 25800,
+      "endMs": 29417,
+      "y": 0.18,
+      "from": 1969,
+      "to": 2002,
+      "label": "33 ANOS DEPOIS"
+    },
+    {
+      "kind": "title_card",
+      "startMs": 31950,
+      "endMs": 33242,
+      "y": 0.16,
+      "title": "A LISTA DE SCHINDLER",
+      "subtitle": "ACEITO COMO TRABALHO FINAL",
+      "color": "accent"
+    },
+    {
+      "kind": "title_card",
+      "startMs": 38457,
+      "endMs": 42100,
+      "y": 0.16,
+      "title": "JÁ EM 1994",
+      "subtitle": "DIPLOMA HONORÁRIO DA ESCOLA QUE RECUSOU",
+      "color": "accent"
+    }
+  ],
+  "stamps": [
+    {
+      "atMs": 2029,
+      "toMs": 3413,
+      "text": "RECUSADO",
+      "color": "primary",
+      "x": 0.5,
+      "y": 0.5,
+      "rotation": -8,
+      "size": 96
+    },
+    {
+      "atMs": 34545,
+      "toMs": 35506,
+      "text": "APROVADO",
+      "color": "accent",
+      "x": 0.5,
+      "y": 0.22,
+      "rotation": -6,
+      "size": 96
+    }
+  ],
+  "sfx": [
+    {
+      "id": "stamp_hit",
+      "atMs": 2029,
+      "volume": 0.9,
+      "word": "recusou"
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 3513,
+      "volume": 0.55
+    },
+    {
+      "id": "record_scratch",
+      "atMs": 5037,
+      "volume": 0.7
+    },
+    {
+      "id": "camera_click",
+      "atMs": 6287,
+      "volume": 0.7,
+      "word": "steven"
+    },
+    {
+      "id": "vine_boom_soft",
+      "atMs": 6842,
+      "volume": 0.6
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 8001,
+      "volume": 0.55
+    },
+    {
+      "id": "pop_in",
+      "atMs": 8948,
+      "volume": 0.6,
+      "word": "long"
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 10198,
+      "volume": 0.55
+    },
+    {
+      "id": "wood_splinter",
+      "atMs": 11850,
+      "volume": 0.6
+    },
+    {
+      "id": "camera_click",
+      "atMs": 12054,
+      "volume": 0.6,
+      "word": "curta"
+    },
+    {
+      "id": "whoosh_heavy",
+      "atMs": 13939,
+      "volume": 0.6
+    },
+    {
+      "id": "cash_register",
+      "atMs": 15265,
+      "volume": 0.7,
+      "word": "contrato"
+    },
+    {
+      "id": "boing",
+      "atMs": 17253,
+      "volume": 0.7,
+      "word": "larga"
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 18750,
+      "volume": 0.55
+    },
+    {
+      "id": "pop_in",
+      "atMs": 19185,
+      "volume": 0.7,
+      "word": "tubarão"
+    },
+    {
+      "id": "pop_in",
+      "atMs": 20208,
+      "volume": 0.7
+    },
+    {
+      "id": "pop_in",
+      "atMs": 20473,
+      "volume": 0.7,
+      "word": "jurassic"
+    },
+    {
+      "id": "cash_tick",
+      "atMs": 22025,
+      "volume": 0.7
+    },
+    {
+      "id": "cash_register",
+      "atMs": 22755,
+      "volume": 0.7,
+      "word": "história"
+    },
+    {
+      "id": "record_scratch",
+      "atMs": 23797,
+      "volume": 0.85,
+      "word": "só"
+    },
+    {
+      "id": "sweat_drop",
+      "atMs": 24706,
+      "volume": 0.7,
+      "word": "formou"
+    },
+    {
+      "id": "tape_rewind",
+      "atMs": 25500,
+      "volume": 0.7
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 29517,
+      "volume": 0.55
+    },
+    {
+      "id": "ding_idea",
+      "atMs": 31950,
+      "volume": 0.6,
+      "word": "lista"
+    },
+    {
+      "id": "sub_bass_drop",
+      "atMs": 34545,
+      "volume": 0.6
+    },
+    {
+      "id": "stamp_hit",
+      "atMs": 34645,
+      "volume": 0.9,
+      "word": "oscars"
+    },
+    {
+      "id": "whoosh_heavy",
+      "atMs": 35606,
+      "volume": 0.6
+    },
+    {
+      "id": "crowd_gasp",
+      "atMs": 38541,
+      "volume": 0.6,
+      "word": "honorário"
+    },
+    {
+      "id": "stamp_hit",
+      "atMs": 39554,
+      "volume": 0.8
+    }
+  ]
+}

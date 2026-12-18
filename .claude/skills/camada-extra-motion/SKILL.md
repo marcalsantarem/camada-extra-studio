@@ -18,7 +18,7 @@ Escolha o gráfico que **mostra o mecanismo ou contraste** — nunca use `title_
 | `kind` | Origem / inspiração | Quando usar | Efeito visual |
 |---|---|---|---|
 | `flow_nodes` | *Flowing paths (#15)* | Mecanismo científico, cadeia de causa → efeito, rota | 2–4 nós ligados por curvas; pulsos luminosos desenham as conexões e acendem cada nó na chegada (`atMs`), com 2ª onda no *hold* |
-| `before_after` | *Vox Before/After* | Estrutura `antes_depois`, evolução histórica, contraste | Mesmo card alternando ou dividindo estado antigo × atual com flip de chip de data/rótulo |
+| `before_after` | *Vox Before/After* | Arco `comparacao`, evolução histórica, contraste | Mesmo card alternando ou dividindo estado antigo × atual com flip de chip de data/rótulo |
 | `chart_morph` | *Chart morph (#05)* | Dados com tendência (crescimento, queda, curva) | Barras verticais com valores exatos se afinam em cascata e se transformam numa linha contínua pelos mesmos pontos, destacando o valor final |
 | `pattern_grid` | *Vox Grid* | Proporções impactantes ("19 recusaram, 1 aceitou", "1 em 20") | Grade simétrica de tiles iguais entrando em stagger; os itens de exceção destacam-se em `#EF4444`/`#F59E0B` |
 | `layer_stack` | *Perspective shift (#13)* | Virada **"Camada Extra"**, anatomia de sistema, segredo oculto | 2–3 camadas planas empilhadas se separam em perspectiva com linhas-guia convergentes e respiração suave no *hold* |
@@ -42,13 +42,20 @@ Paths SVG desenhados em sequência (`atMs`, `drawMs`), com `fill` opcional depoi
 
 ---
 
-## 2. Mapeamento por `estrutura` do Episódio
+## 2. Mapeamento por `arco` e `moldura` do Episódio
 
-- `antes_depois` → `before_after` + `mix_bar` ou `chart_morph`
-- `dossie` → `highlights[].style = "lens"` / `"circle"` + `pattern_grid` + `stamps[]`
+Arco (ordem da história):
+- `comparacao` → `before_after` + `mix_bar` ou `chart_morph`
+- `investigacao` → `highlights[].style = "lens"` / `"circle"` + `pattern_grid` + `callout`
 - `contagem` / ciência → `flow_nodes` + `chart_morph` + `volume`
 - `fim_primeiro` → `year_counter` (com `rewind`) + `layer_stack` na virada
 - `prova_primeiro` → `highlights[].style = "circle"` / `"lens"` na abertura + `layer_stack` na explicação
+- `cronologico` → `year_counter` + `title_card` nas viradas de tempo
+
+Moldura (só quando o assunto tem isso de verdade):
+- `transmissao` → `scoreboard` (placar só aqui)
+- `dossie` → `stamps[]` + destaques `lens`/`circle` nos documentos reais
+- `dialogo` → `callout` como balão de fala
 
 ---
 

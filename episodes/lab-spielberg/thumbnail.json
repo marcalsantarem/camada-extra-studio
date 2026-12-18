@@ -1,0 +1,157 @@
+{
+  "slug": "lab-spielberg",
+  "videoTitle": "A escola de cinema recusou esse aluno",
+  "promise": "O vídeo mostra que a USC recusou Spielberg, ele largou a faculdade pela Universal e só se formou em 2002, com A Lista de Schindler como trabalho final.",
+  "storyboard": "episodes/lab-spielberg/storyboard.json",
+  "variants": [
+    {
+      "id": "a",
+      "note": "Gatilho: contradição. Arquétipo: prova real + número extremo — foto real de Spielberg em duotom, 'NOTA C → 7 OSCARS'.",
+      "background": {
+        "kind": "image",
+        "src": "episodes/lab-spielberg/broll/spielberg_retrato_1.jpg",
+        "focus": [
+          0.5,
+          0.35
+        ],
+        "zoom": 1.3,
+        "duotone": [
+          "#0D1117",
+          "#F59E0B"
+        ]
+      },
+      "lines": [
+        {
+          "text": "NOTA C",
+          "color": "surface",
+          "box": "primary",
+          "rotate": -4,
+          "scale": 1.1
+        },
+        {
+          "text": "→ 7 OSCARS",
+          "color": "accent",
+          "rotate": -4,
+          "scale": 1.1,
+          "box": "ink"
+        }
+      ],
+      "layouts": {
+        "9x16": {
+          "anchor": "middle"
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "Gatilho: curiosidade/anomalia. Arquétipo: objeto absurdo — 7 estatuetas sobre o trabalho final, host chocado, 'TCC COM 7 OSCARS'.",
+      "background": {
+        "kind": "burst",
+        "colors": [
+          "#0D1117",
+          "#1B2A4A"
+        ],
+        "center": [
+          0.5,
+          0.55
+        ],
+        "glow": "#F59E0B"
+      },
+      "hero": {
+        "from": "s13_oscars",
+        "atMs": 35000,
+        "ids": [
+          "host",
+          "oscars"
+        ],
+        "glow": "accent",
+        "tilt": -5
+      },
+      "lines": [
+        {
+          "text": "TCC COM",
+          "rotate": -4
+        },
+        {
+          "text": "7 OSCARS",
+          "color": "accent",
+          "rotate": -4,
+          "scale": 1.3
+        }
+      ],
+      "layouts": {
+        "9x16": {
+          "camera": {
+            "position": [
+              0,
+              1.4,
+              5.5
+            ],
+            "lookAt": [
+              0,
+              1.0,
+              0
+            ],
+            "fov": 45
+          },
+          "anchor": "top"
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "Gatilho: tensão. Arquétipo: reação — host suando frio diante da moldura de diploma vazia, 'NUNCA SE FORMOU?'.",
+      "background": {
+        "kind": "scene",
+        "from": "s10_sem_diploma",
+        "atMs": 24300
+      },
+      "backdropFx": {
+        "blur": 4,
+        "darken": 0.25
+      },
+      "hero": {
+        "from": "s10_sem_diploma",
+        "atMs": 24300,
+        "ids": [
+          "host",
+          "vazio"
+        ],
+        "glow": "primary",
+        "tilt": 0
+      },
+      "lines": [
+        {
+          "text": "NUNCA SE",
+          "rotate": -4
+        },
+        {
+          "text": "FORMOU?",
+          "color": "primary",
+          "rotate": -4,
+          "scale": 1.3
+        }
+      ],
+      "layouts": {
+        "9x16": {
+          "camera": {
+            "position": [
+              0,
+              1.6,
+              5.2
+            ],
+            "lookAt": [
+              0.2,
+              1.3,
+              -0.4
+            ],
+            "fov": 42
+          },
+          "anchor": "top"
+        }
+      }
+    }
+  ],
+  "chosen": "a",
+  "note": "Revisor frio do feed escolheu a (clicaria 3/3; b=2, c=1). Ajustes: \"→ 7 OSCARS\" do tamanho de \"NOTA C\" com caixa escura, texto subido para o meio."
+}

@@ -6,7 +6,7 @@
  */
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { resolve } from "node:path";
-import { Storyboard, type StoryboardSpec } from "../src/schema/storyboard.types";
+import { ARCOS, ESTRUTURA_LEGADA, Storyboard, type StoryboardSpec } from "../src/schema/storyboard.types";
 import { PerspectiveCamera, Vector3 } from "three";
 import { cameraAt } from "../src/components/world/CameraRig";
 import { resolveLayout } from "../src/layout/occupancy";
@@ -281,7 +281,11 @@ if (existsSync(pub(sb.audio.captions))) {
   }
 }
 
-// 6) Variedade: mesmo estilo, estruturas diferentes. Compara com os 3 episódios mais recentes.
+// 6) Variedade: mesmo estilo, montagens diferentes. Compara com os 3 episódios mais recentes.
+// Arco (ordem da história) + moldura (fantasia opcional). A moldura nunca é cobrada por variedade:
+// ela só entra quando o assunto tem aquilo de verdade.
+const arcoDe = (b: StoryboardSpec) => b.arco ?? (b.estrutura ? ESTRUTURA_LEGADA[b.estrutura].arco : undefined);
+const molduraDe = (b: StoryboardSpec) => (b.arco || !b.estrutura ? b.moldura : ESTRUTURA_LEGADA[b.estrutura].moldura);
 const TYPE = { three_3d: "3D", archival_broll: "FOTO", hybrid_pip: "PIP" } as const;
 const sceneSig = (s: StoryboardSpec["scenes"][number]) => {
   if (s.sceneType !== "three_3d") return TYPE[s.sceneType];
@@ -294,7 +298,7 @@ const fingerprint = (b: StoryboardSpec) => {
   const types = b.scenes.map((s) => TYPE[s.sceneType]).filter((x, i, a) => x !== a[i - 1]);
   const firstReal = b.scenes.find((s) => s.sceneType !== "three_3d");
   return {
-    estrutura: b.estrutura,
+    arco: arcoDe(b),
     sequencia: types.join(" "),
     abertura: sceneSig(b.scenes[0]).split("+").slice(0, 1).join("") + (b.scenes[0].sceneType === "three_3d" && b.scenes[0].props.some((p) => p.type === "sign") ? "+placa" : ""),
     final: sceneSig(b.scenes[b.scenes.length - 1]),
@@ -302,7 +306,13 @@ const fingerprint = (b: StoryboardSpec) => {
     placaQueVira: b.scenes.some((s) => s.sceneType === "three_3d" && s.props.some((p) => p.type === "sign" && p.flipAtMs !== undefined)),
   };
 };
-if (!sb.estrutura) warnings.push(`defina "estrutura" (${"classica, prova_primeiro, transmissao, contagem, antes_depois, fim_primeiro, dialogo, dossie"})`);
+if (!arcoDe(sb)) warnings.push(`defina "arco" (${ARCOS.join(", ")}); "moldura" é opcional`);
+if (!sb.arco && sb.estrutura) warnings.push(`"estrutura" é legado: use arco "${ESTRUTURA_LEGADA[sb.estrutura].arco}" + moldura "${ESTRUTURA_LEGADA[sb.estrutura].moldura}"`);
+const moldura = molduraDe(sb);
+if (sb.arco && moldura !== "nenhuma" && !sb.molduraMotivo?.trim())
+  warnings.push(`moldura "${moldura}" sem "molduraMotivo": diga qual fato do assunto justifica a moldura, ou use "nenhuma"`);
+if (sb.scoreboard && moldura !== "transmissao")
+  warnings.push(`"scoreboard" (placar) sem moldura "transmissao": placar só quando o assunto é uma disputa de verdade`);
 const mine = fingerprint(sb);
 const epDir = resolve(ROOT, "episodes");
 const others = readdirSync(epDir)
@@ -315,13 +325,18 @@ for (const { d, f } of others) {
   if (!o.success) continue;
   const fp = fingerprint(o.data);
   const same: string[] = [];
-  if (mine.estrutura && mine.estrutura === fp.estrutura) same.push(`estrutura "${fp.estrutura}"`);
+  if (mine.arco && mine.arco === fp.arco) same.push(`arco "${fp.arco}"`);
   if (mine.sequencia === fp.sequencia) same.push(`sequência de cenas (${fp.sequencia})`);
   if (mine.abertura === fp.abertura) same.push(`abertura (${fp.abertura})`);
   if (mine.final === fp.final) same.push(`final (${fp.final})`);
   if (mine.primeiraFoto === fp.primeiraFoto) same.push("primeira foto real no mesmo quarto do vídeo");
   if (mine.placaQueVira && fp.placaQueVira) same.push("gag de placa que vira");
-  if (same.length >= 3) warnings.push(`estrutura parecida demais com "${d}": ${same.join(", ")}. Mude a montagem (ver skill camada-extra-roteiro → Estruturas)`);
+  if (same.length >= 3) warnings.push(`montagem parecida demais com "${d}": ${same.join(", ")}. Mude a montagem (ver skill camada-extra-roteiro → Arco e moldura)`);
+}
+{
+  const recentes = others.map(({ f }) => Storyboard.safeParse(JSON.parse(readFileSync(f, "utf8")))).filter((o) => o.success).map((o) => arcoDe(o.data!));
+  const a = arcoDe(sb);
+  if (a && recentes.length >= 3 && recentes.every((x) => x === a)) warnings.push(`arco "${a}" nos 3 últimos episódios e neste: troque o arco (a moldura não conta)`);
 }
 
 console.log(`Storyboard ${sb.slug}: ${sb.scenes.length} cenas, ${fmt(sb.durationMs)}, B-roll ${brollPct.toFixed(0)}%, ${sb.sfx.length} SFX, mediana entre composições ${fmt(median)}`);

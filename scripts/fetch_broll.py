@@ -684,19 +684,44 @@ def judge(c: Cand, job: Job) -> bool:
         return True
     hit = sum(1 for t in want if t in have)
     c.score = hit / len(want)
+    seq = tokens(c.text)
+    n = len(want)
+    # o nome do assunto tem de aparecer JUNTO (em qualquer ordem, com no máximo 1 palavra no meio) — palavras
+    # espalhadas em categorias longas não contam: "Walt Disney Concert Hall … California … State … University"
+    # não é "California State University Long Beach"; um retrato do barão Wrangel não é "Wrangel Island".
+    def together(words: list[str], bag: list[str]) -> bool:
+        k = len(words)
+        if k <= 1:
+            return bool(words) and words[0] in bag
+        target = sorted(words)
+        for w in ((k,) if k == 2 else (k, k + 1)):  # 2 palavras: lado a lado; 3+: aceita 1 no meio
+            for i in range(max(0, len(bag) - w + 1)):
+                win = bag[i : i + w]
+                if all(win.count(t) >= target.count(t) for t in set(target)):
+                    return True
+        return False
+    title_seq = tokens(c.title)
+    in_title = sum(1 for t in want if t in title) / n
+    joined = together(want, seq)
     if job.kind == "pessoa":
         # o nome tem de aparecer junto (em qualquer ordem: "Tsutomu Yamaguchi" ou "Yamaguchi Tsutomu"), não espalhado
-        seq = tokens(c.text)
-        n = len(want)
         windows = {tuple(sorted(seq[i : i + n])) for i in range(max(0, len(seq) - n + 1))}
         ok = tuple(sorted(want)) in windows or (n > 2 and want[-1] in have and c.score >= 0.66 and tuple(sorted(want[-2:])) in {tuple(sorted(seq[i : i + 2])) for i in range(len(seq) - 1)})
     elif job.kind in ("generico", "objeto", "espaco"):
         ok = c.score >= 0.34 or any(t in have for t in tokens(job.query))
     elif job.kind in ("evento", "documento"):
-        ok = c.score >= 0.5 and c.qscore >= 0.4  # o acontecimento, não só o lugar
+        ok = c.score >= 0.5 and c.qscore >= 0.4 and (n < 2 or joined or (n >= 3 and in_title >= 0.6))  # o acontecimento, não só o lugar
     else:
-        ok = c.score >= 0.5
-    c.conf = "alta" if c.score >= 0.99 and (job.kind in ("pessoa", "lugar") or c.qscore >= 0.6) else "media"
+        ok = c.score >= 0.5 and (n < 2 or joined or (n >= 3 and in_title >= 0.6))
+    # confiança alta só com o nome junto NO TÍTULO (ou no texto, para pessoa) e, fora de pessoa, a busca inteira presente:
+    # "Hogwarts — Universal Studios Japan" não é alta para "Universal Studios Hollywood".
+    best_q = max(qs, key=lambda q: frac(have, q))
+    full_query = all(t in have for t in tokens(best_q))
+    if job.kind == "pessoa":
+        strong = ok and c.score >= 0.99
+    else:
+        strong = ok and c.score >= 0.99 and together(want, title_seq) and full_query and (job.kind == "lugar" or c.qscore >= 0.6)
+    c.conf = "alta" if strong else "media"
     return ok
 
 
@@ -941,6 +966,19 @@ def run_job(net: Net, job: Job, allow_by: bool, out_dir: Path, slug: str, seen: 
     return entry, saved
 
 
+def persist(results: dict, manifest: dict, report: dict, manifest_path: Path, report_path: Path) -> None:
+    """Grava manifest.json e report.json com o que já foi baixado (chamado após cada item)."""
+    for job, entry, saved in results.values():
+        for s in saved:
+            manifest[Path(s["file"]).name] = {k: v for k, v in s.items() if k not in ("width", "height")}
+        report["items"][job.id] = {k: v for k, v in entry.items() if k != "_saved"}
+    report["generatedAt"] = datetime.now().isoformat(timespec="seconds")
+    for path, data in ((manifest_path, manifest), (report_path, report)):
+        tmp = path.with_suffix(".json.tmp")
+        tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        tmp.replace(path)
+
+
 def append_global_credits(items: list[dict], slug: str) -> None:
     path = ROOT / "assets" / "CREDITS.md"
     if not path.exists():
@@ -1106,6 +1144,7 @@ def main() -> int:
             manifest.pop(old)
         entry, saved = run_job(net, job, not args.pd_only, out_dir, args.slug, seen)
         results[job.id] = (job, entry, saved)
+        persist(results, manifest, report, manifest_path, report_path)  # se for interrompido, os créditos já estão gravados
 
     # 2ª passada: fontes que não responderam (429/ocupada/rede) ganham outra chance depois de uma pausa
     retry = [jid for jid, (job, e, _) in results.items() if e["status"] != "ok" and e["fontesSemResposta"]]
@@ -1117,6 +1156,7 @@ def main() -> int:
             print(f"🔁 {jid}: {', '.join(e['fontesSemResposta'])}", flush=True)
             e2, saved2 = run_job(net, job, not args.pd_only, out_dir, args.slug, seen, only=e["fontesSemResposta"], prev=e)
             results[jid] = (job, e2, saved2)
+            persist(results, manifest, report, manifest_path, report_path)
 
     for jid, (job, entry, saved) in results.items():
         entry.pop("_saved", None)

@@ -1,0 +1,187 @@
+{
+ "slug": "manuscrito-voynich",
+ "videoTitle": "O livro que ninguém no mundo consegue ler",
+ "promise": "O Manuscrito Voynich, do século XV, nunca foi lido: imperador, livreiro, decifradores da guerra e computadores falharam.",
+ "variants": [
+  {
+   "id": "a",
+   "note": "prova real · curiosidade: a página real com plantas estranhas e o carimbo ILEGÍVEL · escolhida pelo revisor frio (3/3; X=1, Y=2); ajustes: '600 ANOS' maior com caixa escura, zoom nas plantas",
+   "background": {
+    "kind": "image",
+    "src": "episodes/manuscrito-voynich/broll/voynich_banhos_2.jpg",
+    "focus": [
+     0.6,
+     0.36
+    ],
+    "zoom": 1.45
+   },
+   "lines": [
+    {
+     "text": "ILEGÍVEL",
+     "color": "surface",
+     "box": "primary",
+     "rotate": -5
+    },
+    {
+     "text": "HÁ 600 ANOS",
+     "color": "accent",
+     "box": "ink",
+     "scale": 0.9,
+     "rotate": -5
+    }
+   ],
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "textOffset": [
+      0,
+      0.04
+     ],
+     "maxWidth": 0.9,
+     "shade": {
+      "side": "top",
+      "strength": 0.6
+     },
+     "host": {
+      "variant": "detetive",
+      "movement": "apontando",
+      "expression": "chocado",
+      "at": [
+       0.24,
+       0.8
+      ],
+      "height": 0.34
+     }
+    }
+   }
+  },
+  {
+   "id": "b",
+   "note": "placar · competição: humanidade perdendo de 5 a 0 para um livro",
+   "background": {
+    "kind": "burst",
+    "colors": [
+     "#0B1020",
+     "#16264A"
+    ],
+    "center": [
+     0.6,
+     0.55
+    ],
+    "glow": "#F59E0B"
+   },
+   "lines": [
+    {
+     "text": "5 × 0",
+     "color": "accent",
+     "scale": 1.5
+    },
+    {
+     "text": "HUMANIDADE PERDE",
+     "color": "surface",
+     "box": "primary",
+     "scale": 0.6,
+     "rotate": -4
+    }
+   ],
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "textOffset": [
+      0,
+      0.03
+     ],
+     "maxWidth": 0.9,
+     "inset": {
+      "src": "episodes/manuscrito-voynich/broll/voynich_banhos_2.jpg",
+      "at": [
+       0.64,
+       0.6
+      ],
+      "size": 0.5,
+      "shape": "polaroid",
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "zoom": 1.1,
+      "ring": "accent",
+      "rotate": 5
+     },
+     "host": {
+      "variant": "detetive",
+      "movement": "em_panico",
+      "expression": "chocado",
+      "at": [
+       0.24,
+       0.82
+      ],
+      "height": 0.34
+     }
+    }
+   }
+  },
+  {
+   "id": "c",
+   "note": "anomalia · mistério: zoom na escrita desconhecida com a pergunta",
+   "background": {
+    "kind": "image",
+    "src": "episodes/manuscrito-voynich/broll/voynich_plantas_3.jpg",
+    "focus": [
+     0.45,
+     0.3
+    ],
+    "zoom": 2.2
+   },
+   "lines": [
+    {
+     "text": "QUE ESCRITA",
+     "color": "surface",
+     "rotate": -4
+    },
+    {
+     "text": "É ESSA?",
+     "color": "ink",
+     "box": "accent",
+     "rotate": -4
+    }
+   ],
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "textOffset": [
+      0,
+      0.05
+     ],
+     "maxWidth": 0.9,
+     "shade": {
+      "side": "top",
+      "strength": 0.7
+     },
+     "fx": [
+      {
+       "kind": "circle",
+       "at": [
+        0.55,
+        0.55
+       ],
+       "size": 0.5,
+       "color": "primary"
+      }
+     ],
+     "host": {
+      "variant": "detetive",
+      "movement": "parado",
+      "expression": "desconfiado",
+      "at": [
+       0.22,
+       0.82
+      ],
+      "height": 0.32
+     }
+    }
+   }
+  }
+ ],
+ "chosen": "a"
+}
