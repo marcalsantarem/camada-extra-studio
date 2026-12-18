@@ -26,7 +26,7 @@ Requisitos: Node 18+, Python 3.10+, FFmpeg. O render 3D usa WebGL via ANGLE/Swif
 | 6. Prévia | `npm run qa:sheet -- <slug> [--safe]` | `out/qa/<slug>/contact_sheet.jpg` |
 | 7. Render | `npm run render <slug>` (valida antes e confere a duração) | MP4 1080x1920 30fps em `out/<slug>.mp4` |
 | 8. QA | skill `camada-extra-qa` | `episodes/<slug>/qa/report.md` |
-| 9. Publicação | skill `camada-extra-publicar` / `python3 scripts/publish_youtube.py <slug>` | agendamento 7h/12h/18h/22h (Brasília) + `episodes/<slug>/publish.json` |
+| 9. Publicação | skill `camada-extra-publicar` / `python3 scripts/publish_youtube.py <slug>` | agendamento 12h/17h/20h30 (Brasília; 9h especial e 15h curinga com `--slot`) + `episodes/<slug>/publish.json` |
 
 Estúdio interativo: `npm run studio`.
 

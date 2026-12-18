@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Publicação agendada de Shorts no YouTube (@camadaextratv) — slots 7h, 12h, 18h e 22h (Brasília).
+"""Publicação agendada de Shorts no YouTube (@camadaextratv) — slots normais 12h, 17h e 20h30 (Brasília);
+especial diário (9h) e curinga diário (15h) só com --slot.
 
 O script:
   1. Resolve o vídeo a partir de um <slug> (out/<slug>.mp4) ou caminho/nome de arquivo .mp4.
@@ -64,7 +65,12 @@ except ImportError:  # pragma: no cover
     _RequestsHttp = None
 
 ROOT = Path(__file__).resolve().parent.parent
-HORARIOS = [7, 12, 18, 22]  # horas (Brasília) em que os vídeos ficam públicos
+# horários (Brasília) em que os vídeos ficam públicos, por tipo
+HORARIOS = {
+    "especial": [(9, 0)],   # especial diário — só com --slot especial
+    "normal": [(12, 0), (17, 0), (20, 30)],  # padrão do agendamento automático
+    "curinga": [(15, 0)],   # curinga diário — só com --slot curinga
+}
 FUSO = ZoneInfo("America/Sao_Paulo")
 MARGEM_MINUTOS = 30
 VIDEOS_CONSULTADOS = 50
@@ -231,14 +237,14 @@ def agendamentos(youtube) -> set[datetime]:
     return ocupados
 
 
-def proximo_horario(depois_de: datetime, ocupados: set[datetime] | None = None) -> datetime:
-    """Primeiro slot de HORARIOS depois de 'depois_de' que não esteja ocupado."""
+def proximo_horario(depois_de: datetime, ocupados: set[datetime] | None = None, slot: str = "normal") -> datetime:
+    """Primeiro horário do tipo 'slot' em HORARIOS depois de 'depois_de' que não esteja ocupado."""
     base = depois_de.astimezone(FUSO)
     ocupados = ocupados or set()
     dia = base.date()
     for _ in range(366):
-        for h in sorted(HORARIOS):
-            candidato = datetime(dia.year, dia.month, dia.day, h, 0, tzinfo=FUSO)
+        for h, m in sorted(HORARIOS[slot]):
+            candidato = datetime(dia.year, dia.month, dia.day, h, m, tzinfo=FUSO)
             if candidato > base and candidato not in ocupados:
                 return candidato
         dia += timedelta(days=1)
@@ -335,6 +341,8 @@ def main() -> int:
     ap.add_argument("--title", help="sobrescreve o título escolhido (máx. 100 caracteres)")
     ap.add_argument("--description", help="sobrescreve a descrição completa")
     ap.add_argument("--dry-run", action="store_true", help="simula metadados e próximo horário sem enviar o vídeo")
+    ap.add_argument("--slot", choices=list(HORARIOS), default="normal",
+                    help="tipo de horário: normal (12h, 17h, 20h30 — padrão), especial (9h) ou curinga (15h)")
     ap.add_argument("--force", action="store_true", help="permite reenviar mesmo se episodes/<slug>/publish.json já existir")
     ap.add_argument("--thumbnail", default="auto", help="auto (padrão: out/thumbs/<slug>/), none, ou caminho de um .jpg")
     ap.add_argument("--only-thumbnail", action="store_true", help="só aplica a capa ao vídeo já registrado em publish.json")
@@ -383,7 +391,7 @@ def main() -> int:
 
     minimo = datetime.now(timezone.utc) + timedelta(minutes=MARGEM_MINUTOS)
     ocupados = agendamentos(youtube)
-    quando = proximo_horario(minimo, ocupados)
+    quando = proximo_horario(minimo, ocupados, args.slot)
 
     print(f"Arquivo   : {video_path}")
     print(f"Título    : {meta['title']} ({len(meta['title'])}/100)")

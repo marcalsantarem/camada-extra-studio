@@ -1,11 +1,11 @@
 ---
 name: camada-extra-publicar
-description: Etapa final obrigatória após gerar/renderizar qualquer vídeo do Camada Extra e comando direto de envio para o YouTube. Ao terminar um vídeo, apresenta na conversa o arquivo .mp4 final, o título escolhido (≤ 100 caracteres) e o próximo horário livre (7h, 12h, 18h ou 22h, Brasília), e pergunta explicitamente se já deve publicar ou não. Também permite publicar qualquer vídeo sob demanda quando o usuário pede para enviar/publicar passando o nome ou slug (ex.: "envie <slug>", "publique <nome>.mp4").
+description: Etapa final obrigatória após gerar/renderizar qualquer vídeo do Camada Extra e comando direto de envio para o YouTube. Ao terminar um vídeo, apresenta na conversa o arquivo .mp4 final, o título escolhido (≤ 100 caracteres) e o próximo horário livre (12h, 17h ou 20h30, Brasília; 9h especial e 15h curinga só quando pedido), e pergunta explicitamente se já deve publicar ou não. Também permite publicar qualquer vídeo sob demanda quando o usuário pede para enviar/publicar passando o nome ou slug (ex.: "envie <slug>", "publique <nome>.mp4").
 ---
 
 # Publicação no YouTube — Camada Extra (@camadaextratv)
 
-Usa `scripts/publish_youtube.py`, que consulta a fila real do canal e agenda automaticamente no próximo slot livre (**07:00**, **12:00**, **18:00** ou **22:00**, horário de Brasília, com margem mínima de 30 min).
+Usa `scripts/publish_youtube.py`, que consulta a fila real do canal e agenda automaticamente no próximo slot livre (normais: **12:00**, **17:00** ou **20:30**, horário de Brasília, com margem mínima de 30 min). Há também o **especial diário (09:00)** e o **curinga diário (15:00)**, que só são usados quando o usuário pedir explicitamente: `--slot especial` ou `--slot curinga`.
 
 ---
 
@@ -45,7 +45,7 @@ Quando o usuário pedir explicitamente para enviar ou publicar um vídeo pelo no
 2. Ao concluir, devolva ao usuário:
    - A URL publicada (`https://youtu.be/<videoId>`),
    - O título enviado,
-   - A data e hora agendada em Brasília (`07:00`, `12:00`, `18:00` ou `22:00`).
+   - A data e hora agendada em Brasília (`12:00`, `17:00` ou `20:30`; `09:00`/`15:00` só com `--slot`).
 
 ---
 
