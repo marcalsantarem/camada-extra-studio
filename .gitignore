@@ -12,3 +12,18 @@ token*.json
 episodes/*/broll/.tiras/
 episodes/*/broll/candidatas.jpg
 episodes/*/broll/.cego/
+
+# mídia de episódio não é versionada (refazer com audio_pipeline.py e fetch_broll.py)
+episodes/**/*.mp3
+episodes/**/*.wav
+episodes/**/*.m4a
+episodes/**/*.jpg
+episodes/**/*.jpeg
+episodes/**/*.png
+episodes/**/*.webp
+episodes/**/*.gif
+episodes/**/*.mp4
+episodes/**/*.webm
+episodes/**/*.mov
+# vídeos de referência ficam só na máquina local
+references/
