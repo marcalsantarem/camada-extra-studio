@@ -15,6 +15,7 @@ Antes de escrever, leia `docs/style-guide-camada-extra.md` (seções 2, 4 e 5). 
 1b. `versoes/`: `para-leitor.md` e `leitor-frio.md` (as 3 versões e o veredito)
 2. `narration.txt`: **só o texto falado**, sem marcações, pronto para `scripts/audio_pipeline.py`
 3. `broll_queries.json`: buscas para `scripts/fetch_broll.py --from-file`
+3b. `comentario.txt`: o **gancho de comentário** do episódio — o texto exato do comentário-pergunta que o próprio canal posta no vídeo (ver "Ofício de retenção" §8). Obrigatório em todo vídeo.
 4. **Inventário de imagens antes de fechar o texto**: rode `python3 scripts/fetch_broll.py <slug> --from-file` **antes da narração** e leia o resumo (`broll/report.json`) e a folha `broll/candidatas.jpg` (tudo o que foi achado, de relance). Depois, **revisor frio de imagens** (`camada-extra-qa/revisores-frios.md` §1): `python3 scripts/blind_broll_sheet.py <slug>` e um subagente novo descreve cada imagem sem saber o assunto; o que não bate é rejeitado e rebuscado. Para cada item `faltando`, reescreva a direção (e, se preciso, a frase) conforme o plano B abaixo. Só então gere a narração.
 
 `<slug>`: minúsculas, números e hífens (ex.: `santos-dumont-14bis`).
@@ -26,7 +27,7 @@ O pedido chega assim: "Faça um vídeo sobre X. Gancho: Y." Daí em diante **nin
 **O que o pedido fixa é fixo.** Tema, gancho, duração ou formato que vieram no pedido valem para as 3 versões. Use o gancho dado palavra por palavra, salvo se for falso: aí faça o mínimo ajuste para ficar verdadeiro, use-o assim e registre o motivo em `## Fatos`. O mesmo vale para a premissa do pedido ("plantas que não existem" vira "plantas que ninguém identificou", se é isso que as fontes dizem). O que o pedido não disse é decisão sua.
 
 1. **Pesquisa (recon).** Levante os fatos com fonte (`## Fatos`), o desfecho de cada evento e o que é consenso × disputa. Rode o inventário das imagens do assunto (`broll_queries.json` com os itens centrais → `fetch_broll.py`) e veja `candidatas.jpg`: as versões só se apoiam no que existe.
-2. **3 versões de ângulos diferentes.** Elas mudam o **caminho**, não as palavras: outro `arco`, outra virada (o fato que surpreende), outra punchline, outra gag principal. Ex.: uma `investigacao` (as pistas e quem tentou decifrar), uma `fim_primeiro` (começa pelo que a ciência já descobriu), uma `contagem` (3 teorias). Moldura só se passar no teste da moldura. Cada uma completa: título, gancho, texto falado final e uma linha "Na tela" por frase, dentro da duração. Ganchos, teste do mudo, "e aí?" e corte valem para cada versão.
+2. **3 versões de ângulos diferentes.** Elas mudam o **caminho**, não as palavras: outro `arco`, outra virada (o fato que surpreende), outra punchline, outra gag principal. Ex.: uma `investigacao` (as pistas e quem tentou decifrar), uma `fim_primeiro` (começa pelo que a ciência já descobriu), uma `contagem` (3 teorias). Moldura só se passar no teste da moldura. Cada uma completa: título, gancho, texto falado final, uma linha "Na tela" por frase e o seu **gancho de comentário** (a pergunta que o canal postaria), dentro da duração. Ganchos, teste do mudo, "e aí?" e corte valem para cada versão.
 3. **Leitor frio.** Monte `versoes/para-leitor.md` (só o que o espectador vê e ouve, ordem embaralhada X/Y/Z) e chame **um subagente novo** com `leitor-frio-prompt.md` (nesta pasta). Salve a resposta em `versoes/leitor-frio.md`.
 4. **A escolha do leitor vale.** Você só passa para a segunda colocada se a escolhida quebrar uma regra dura: fato errado, imagem essencial `faltando` sem plano B, `arco` igual ao dos 3 últimos episódios, moldura sem motivo real no assunto. Diga o motivo.
 5. **Aplique as correções** do leitor na vencedora: todo "e aí?" e toda frase confusa são resolvidos (fechando o fio com o fato ou cortando a frase); onde ele deslizaria, a frase muda. Pode trazer uma frase boa de outra versão.
@@ -95,6 +96,14 @@ Escreva em `## Por que compartilhar` (1 linha) por que alguém mandaria o vídeo
 
 ### 7. Final em loop
 A última frase/imagem deve emendar no primeiro quadro (a mesma imagem, a mesma palavra ou a resposta que faz o gancho soar diferente na segunda vez). Nada de "curta e siga".
+
+### 8. Gancho de comentário (planejado em TODO vídeo)
+Todo episódio nasce com um **gancho de comentário** planejado no roteiro, não improvisado depois que o vídeo sobe. É uma pergunta curta e específica do fato, fácil de responder (opinião, escolha, "você imaginava?", "tem pior que isso?"), que o próprio canal posta como comentário-pergunta no vídeo para puxar a primeira resposta de quem está chegando.
+- Escreva 2–3 candidatos e escolha o mais respondível; registre em `## Gancho de comentário` no `roteiro.md` e salve o texto exato escolhido em `episodes/<slug>/comentario.txt` (1–2 frases + emoji do tema).
+- **Leitor frio também sobre a pergunta:** cada uma das 3 versões leva a sua pergunta para o `para-leitor.md`, e o leitor frio responde como espectador — escreve a resposta que daria de verdade (ou por que passaria direto) e dá nota 0–10 só para a pergunta. A pergunta da versão vencedora só fecha com **nota ≥ 8**; abaixo disso, reescreva a partir da resposta/correção dele e submeta só a pergunta nova (título + pergunta, sem contexto) a outro leitor frio rápido, até ≥ 8, no máximo 3 tentativas. Registre a nota final em `## Gancho de comentário`; se não atingir a meta, registre "não atingiu a meta (nota X/10)" e siga, como no roteiro.
+- A pergunta nasce do fato do episódio: nada de pergunta genérica ("o que você achou?"), nada de pedir like/inscrição, nada de isca que o vídeo não paga, e não repita o título.
+- Se a punchline abrir espaço natural, a pergunta pode ser embutida na última batida falada ou no texto em tela, sem quebrar o loop nem alongar o vídeo só para isso; se não couber, ela vive só no comentário do canal.
+- A postagem do comentário é etapa da publicação (skill `camada-extra-publicar`): comentário planejado e não postado é entrega incompleta.
 
 ### Analisando referências (vídeos que deram certo)
 Use só o que foi visto (quadros, transcrição); nomeie o que falta. Para cada elemento (gancho, ritmo, gag, gráfico, final), pergunte: **"se eu tirar isso, ainda funciona?"**. O que não pode sair é a alavanca (normalmente 1–2: o gancho e o gatilho de compartilhamento). Um vídeo viral sozinho é anedota: procure o padrão em vários. Aplique a alavanca ao nosso tema, nunca copie o vídeo.
@@ -180,6 +189,10 @@ slug: <slug> · hostVariant: aviador · arco: cronologico · moldura: nenhuma ·
 
 ## Por que compartilhar
 …
+
+## Gancho de comentário
+Candidatos: … / …
+**Escolhido (vai para `comentario.txt`):** "…? 🐜"
 ```
 
 - **Tipo**: `3D`, `BROLL`, `BROLL+HOST` (com `hostOverlay`) ou `PIP`.
@@ -234,6 +247,7 @@ Quando uma imagem real não existe, a cena **muda de direção**. Ela não ganha
 - [ ] Teste do mudo: a coluna **Na tela** conta a história sozinha
 - [ ] Teste de corte: toda frase marcada P, E ou D
 - [ ] `## Por que compartilhar` preenchido
+- [ ] `## Gancho de comentário` com candidatos, escolhido e nota do leitor frio sobre a pergunta (meta ≥ 8); texto exato salvo em `comentario.txt`
 - [ ] 2–3 gags visuais com texto em prop ou motion graphic expressivo (`camada-extra-motion`)
 - [ ] Seção `## Fatos` com fonte verificável para todos os nomes, datas e números
 - [ ] Pergunta de virada + nome do fenômeno + explicação com fato verificável

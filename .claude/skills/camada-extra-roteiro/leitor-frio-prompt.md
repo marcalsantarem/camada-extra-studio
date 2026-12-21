@@ -24,6 +24,11 @@ Para CADA versão, responda:
 5. Mandaria para alguém? (0 = não, 3 = mandaria agora) e para quem.
 6. Assistiria de novo? O final faz você querer rever o começo? (sim / não)
 7. Nota de 0 a 10.
+8. Comentário do canal: cada versão traz um comentário-pergunta que o
+   próprio canal postaria no vídeo. Você responderia? Escreva a resposta
+   que você daria de verdade, do jeito que digitaria no celular — ou diga
+   por que passaria direto (genérica, difícil, óbvia, sem graça). Dê uma
+   nota de 0 a 10 só para a pergunta: ela te faz querer responder?
 
 Depois:
 - ESCOLHA: a versão que você mais assistiria até o fim e mandaria para
@@ -31,12 +36,15 @@ Depois:
 - CORREÇÕES: até 5 ajustes concretos na versão escolhida, citando a frase,
   só sobre o que te faria deslizar, os "e aí?" e o que ficou confuso.
   Se uma frase boa de outra versão resolveria, diga qual.
+- PERGUNTA: se a pergunta da versão escolhida ficou abaixo de 8 ou você
+  não responderia, reescreva a pergunta do seu jeito — a versão que faria
+  você parar e responder.
 
 Seja direto e honesto: elogio vazio não ajuda. Responda em português, no
-máximo 450 palavras, neste formato:
+máximo 550 palavras, neste formato:
 
 ## X
-1. ... 7. ...
+1. ... 8. ...
 ## Y
 ...
 ## Z
@@ -45,6 +53,8 @@ máximo 450 palavras, neste formato:
 ...
 ## CORREÇÕES
 - ...
+## PERGUNTA
+...
 ```
 
 ## Como montar `para-leitor.md`
@@ -58,6 +68,8 @@ Só o que o espectador vê e ouve, nada de bastidor:
 |---|---|
 | Ninguém no mundo consegue ler esse livro. | Foto real do manuscrito aberto + "ILEGÍVEL" |
 | ... | ... |
+
+**Comentário do canal:** "...?"
 
 # Versão Y
 ...

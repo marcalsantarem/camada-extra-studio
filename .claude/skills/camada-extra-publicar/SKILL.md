@@ -49,6 +49,17 @@ Quando o usuário pedir explicitamente para enviar ou publicar um vídeo pelo no
 
 ---
 
+## Comentário-pergunta do canal (todo vídeo)
+
+Todo vídeo tem um gancho de comentário planejado no roteiro (skill `camada-extra-roteiro` §8), com o texto exato em `episodes/<slug>/comentario.txt`. Ao publicar/agendar:
+
+1. Poste o comentário do próprio canal com esse texto via YouTube Data API (`commentThreads.insert`, escopo `youtube.force-ssl`), logo após o upload/agendamento.
+2. Antes de postar, liste os comentários do vídeo e não duplique se o mesmo texto já estiver lá.
+3. Confira que o comentário existe (1 comentário do @camadaextratv) e registre o `commentId` junto do registro de publicação. Fixar não é possível pela API — não prometa fixação.
+4. Se a API recusar porque o vídeo ainda está privado/agendado, registre o comentário como **pendente** no registro do episódio e poste assim que o vídeo ficar público; nunca diga que postou sem conferir. Vídeo sem `comentario.txt` (legado): escreva a pergunta na hora, seguindo a mesma regra, e salve o arquivo.
+
+---
+
 ## Regras de segurança
 
 - `client_secret.json` e `token.json` ficam **somente locais** (ignorados no `.gitignore`). Nunca imprima, copie para o chat nem versione tokens ou segredos.
