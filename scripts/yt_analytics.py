@@ -129,12 +129,17 @@ def info_episodio(slug: str) -> dict:
     ep = ROOT / "episodes" / slug
     info: dict = {"slug": slug}
     sb = ep / "storyboard.json"
+    longo = ep / "longo.json"
+    if longo.exists():  # vídeo longo: arco/moldura vêm do 1º capítulo
+        lj = json.loads(longo.read_text(encoding="utf-8"))
+        sb = ROOT / "episodes" / lj["capitulos"][0]["slug"] / "storyboard.json"
+        cap = ROOT / "episodes" / lj["capitulos"][0]["slug"] / "audio" / "captions.json"
     if sb.exists():
         d = json.loads(sb.read_text(encoding="utf-8"))
         legado = ESTRUTURA_LEGADA.get(d.get("estrutura") or "", (None, None))
         info["arco"] = d.get("arco") or legado[0]
         info["moldura"] = d.get("moldura") or legado[1] or "nenhuma"
-        info["formato"] = d.get("formato", "padrao")
+        info["formato"] = "longo" if longo.exists() else d.get("formato", "padrao")
     th = ep / "thumbnail.json"
     if th.exists():
         t = json.loads(th.read_text(encoding="utf-8"))
@@ -147,7 +152,8 @@ def info_episodio(slug: str) -> dict:
         info["capa_texto"] = " ".join(l["text"] for l in v.get("lines", []))
         layouts = [L for L in v.get("layouts", {}).values() if L]
         info["capa_rosto"] = any((L.get("host") or {}).get("display") == "expression" for L in layouts)
-    cap = ep / "audio" / "captions.json"
+    if not longo.exists():
+        cap = ep / "audio" / "captions.json"
     if cap.exists():
         words = json.loads(cap.read_text(encoding="utf-8"))
         info["gancho"] = "".join(w["text"] for w in words if w["startMs"] < GANCHO_S * 1000).strip()

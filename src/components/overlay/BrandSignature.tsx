@@ -2,6 +2,7 @@ import { AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig } from "
 import { colors, fonts } from "../../theme/tokens";
 import { getSafeZone } from "../../theme/safeZones";
 import { clamp01, easings, framesToMs } from "../../lib/time";
+import { uiScale } from "../../theme/uiScale";
 
 /**
  * Marca d'água discreta com o avatar oficial (assets/brand/avatar-perfil-1x1.jpg)
@@ -12,7 +13,7 @@ export const BrandWatermark: React.FC = () => {
   const { fps, width, height } = useVideoConfig();
   const ms = framesToMs(frame, fps);
   const safe = getSafeZone(width, height);
-  const sx = width / 1080;
+  const sx = uiScale(width, height);
   const o = easings.out(clamp01((ms - 200) / 350));
   if (o <= 0) return null;
 
@@ -48,12 +49,12 @@ export const BrandOutroCard: React.FC<{
   tagline?: string;
 }> = ({ totalDurationMs, durationMs, tagline }) => {
   const frame = useCurrentFrame();
-  const { fps, width } = useVideoConfig();
+  const { fps, width, height } = useVideoConfig();
   const ms = framesToMs(frame, fps);
   const startMs = Math.max(0, totalDurationMs - durationMs);
   if (ms < startMs) return null;
 
-  const sx = width / 1080;
+  const sx = uiScale(width, height);
   const t = easings.out(clamp01((ms - startMs) / 280));
   const logoW = Math.round(420 * sx);
 

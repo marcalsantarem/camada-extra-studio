@@ -1,0 +1,57 @@
+{
+  "slug": "origem-natal",
+  "videoTitle": "Jesus nasceu mesmo em 25 de dezembro?",
+  "promise": "O vídeo mostra que a Bíblia não diz a data, que o registro mais antigo do 25/12 é de Roma (336) e coincide com o dia do deus Sol, as duas teorias dos historiadores e a época em que o Natal foi proibido.",
+  "storyboard": "episodes/origem-natal-c01/storyboard.json",
+  "variants": [
+    {
+      "id": "a",
+      "note": "Gatilho: contradição. Arquétipo: isto × aquilo — presépio (prova real) contra um sol gigante, explicador chocado no meio, '25/12'.",
+      "background": { "kind": "burst", "colors": ["#2A0E05", "#5A2A06"], "center": [0.82, 0.38], "rays": 22, "glow": "#FBBF24" },
+      "lines": [ { "text": "25/12", "color": "accent", "rotate": -5, "scale": 1.25 } ],
+      "layouts": {
+        "16x9": {
+          "anchor": "right",
+          "maxWidth": 0.42,
+          "textOffset": [0, 0.22],
+          "inset": { "src": "episodes/origem-natal-c01/broll/natividade_bartolommeo.jpg", "at": [0.2, 0.5], "size": 0.62, "shape": "polaroid", "focus": [0.5, 0.62], "zoom": 1.6, "ring": "surface", "rotate": -5 },
+          "host": { "variant": "padrao", "display": "sprite", "movement": "apontando", "expression": "chocado", "at": [0.5, 1.0], "height": 0.82 },
+          "fx": [ { "kind": "sparkles", "at": [0.82, 0.3], "size": 0.35, "color": "accent" } ]
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "Gatilho: curiosidade (lacuna). Arquétipo: pergunta visual — a Natividade em duotom, explicador desconfiado, 'CADÊ A DATA?'.",
+      "background": { "kind": "image", "src": "episodes/origem-natal-c01/broll/natividade_durer.jpg", "focus": [0.5, 0.78], "zoom": 1.3, "duotone": ["#0D1117", "#F59E0B"] },
+      "backdropFx": { "blur": 2, "darken": 0.25 },
+      "lines": [ { "text": "CADÊ", "rotate": -4 }, { "text": "A DATA?", "color": "accent", "rotate": -4 } ],
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "maxWidth": 0.5,
+          "shade": { "side": "left", "strength": 0.7 },
+          "host": { "variant": "padrao", "display": "sprite", "movement": "parado", "expression": "desconfiado", "at": [0.78, 1.0], "height": 0.8 }
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "Gatilho: polêmica. Arquétipo: prova real — moeda de Aureliano (o imperador do templo do Sol) sobre o Fórum Romano, 'NATAL PAGÃO?'.",
+      "background": { "kind": "image", "src": "episodes/origem-natal-c02/broll/forum_romano.jpg", "focus": [0.5, 0.55], "zoom": 1.2, "duotone": ["#0D1117", "#B45309"] },
+      "backdropFx": { "blur": 3, "darken": 0.3 },
+      "lines": [ { "text": "NATAL", "rotate": -4 }, { "text": "PAGÃO?", "color": "primary", "rotate": -4 } ],
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "maxWidth": 0.48,
+          "shade": { "side": "left", "strength": 0.6 },
+          "inset": { "src": "episodes/origem-natal-c02/broll/aureliano_moeda.jpg", "at": [0.74, 0.46], "size": 0.5, "shape": "circle", "focus": [0.27, 0.5], "zoom": 1.7, "ring": "accent", "rotate": 0 },
+          "host": { "variant": "soldado_romano", "display": "sprite", "movement": "apontando", "expression": "chocado", "at": [0.5, 1.0], "height": 0.6 }
+        }
+      }
+    }
+  ],
+  "chosen": "a",
+  "note": "Embalagem Z escolhida pelo leitor frio (nota 8): presépio × sol + '25/12'. b e c para o Testar e comparar."
+}

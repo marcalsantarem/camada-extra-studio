@@ -33,8 +33,11 @@ export const getSafeZone = (width: number, height: number) => {
       width: width - margins.left - margins.right,
       height: height - margins.top - margins.bottom,
     },
-    /** Linha de base das legendas: ~70% da altura (medido nas referências), sempre acima do rodapé. */
-    captionCenterY: Math.min(Math.round(height * 0.7), height - margins.bottom - Math.round(90 * sy)),
+    /** Linha de base das legendas: ~70% da altura no vertical (medido nas referências), rodapé na paisagem. */
+    // paisagem: legenda no rodapé (~85% da altura), logo acima da barra do player
+    captionCenterY: isVertical
+      ? Math.min(Math.round(height * 0.7), height - margins.bottom - Math.round(90 * sy))
+      : height - margins.bottom - Math.round(10 * sy),
   };
 };
 

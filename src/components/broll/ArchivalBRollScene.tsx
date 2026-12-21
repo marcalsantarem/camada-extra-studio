@@ -78,7 +78,8 @@ export const ArchivalBRollScene: React.FC<{
 
   // Cartão da foto: cabe na largura útil com borda de papel
   const aspect = size ? size.w / size.h : 4 / 3;
-  const cardW = Math.min(width - 80, (height * 0.62) * aspect);
+  // paisagem: a foto ocupa mais da altura (a legenda fica no rodapé)
+  const cardW = Math.min(width - 80, height * (width > height ? 0.7 : 0.62) * aspect);
   const cardH = cardW / aspect;
   const cx = width / 2;
   const cy = height * 0.45;

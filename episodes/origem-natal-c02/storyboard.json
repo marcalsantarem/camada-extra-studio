@@ -1,0 +1,1260 @@
+{
+  "slug": "origem-natal-c02",
+  "title": "O calendário de Roma",
+  "format": "horizontal",
+  "badge": "HISTORIA",
+  "hostVariant": "padrao",
+  "brandWatermark": true,
+  "arco": "investigacao",
+  "moldura": "nenhuma",
+  "formato": "capitulo",
+  "badgeVisible": false,
+  "durationMs": 56300,
+  "audio": {
+    "narration": "episodes/origem-natal-c02/audio/narration.mp3",
+    "captions": "episodes/origem-natal-c02/audio/captions.json"
+  },
+  "emphasis": [
+    {
+      "word": "354",
+      "color": "accent"
+    },
+    {
+      "word": "336",
+      "color": "accent"
+    },
+    {
+      "word": "25",
+      "color": "accent"
+    },
+    {
+      "word": "dezembro",
+      "color": "accent"
+    },
+    {
+      "word": "sol",
+      "color": "accent"
+    },
+    {
+      "word": "aureliano",
+      "color": "accent"
+    },
+    {
+      "word": "solstício",
+      "color": "accent"
+    },
+    {
+      "word": "coincidência",
+      "color": "primary"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01_roma354",
+      "sceneType": "three_3d",
+      "startMs": 0,
+      "endMs": 3136,
+      "transitionIn": "cut",
+      "note": "Roma, 354: soldado romano entre as ruínas",
+      "setting": "field",
+      "biome": "ruinas",
+      "sky": [
+        {
+          "atMs": 0,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 0,
+          "position": [
+            -0.4,
+            1.6,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 2986,
+          "position": [
+            0.2,
+            1.5,
+            6.0
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "soldado_romano",
+          "position": [
+            -1.6,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 0,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 0,
+              "movement": "andando"
+            }
+          ],
+          "moveTo": [
+            -0.9,
+            0,
+            0
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "shape",
+          "id": "calendario",
+          "position": [
+            0.9,
+            1.0,
+            -0.6
+          ],
+          "color": "#1E3A8A",
+          "rotationY": 0.4,
+          "parts": [
+            {
+              "kind": "box",
+              "size": [
+                0.9,
+                0.18,
+                1.2
+              ],
+              "color": "#1E3A8A"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.84,
+                0.14,
+                1.14
+              ],
+              "offset": [
+                0.03,
+                0,
+                0
+              ],
+              "color": "#F4EFE6"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.08,
+                0.5,
+                0.06
+              ],
+              "offset": [
+                0,
+                0.1,
+                0
+              ],
+              "color": "#F59E0B"
+            }
+          ],
+          "popInAtMs": 902
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s02_presente",
+      "sceneType": "three_3d",
+      "startMs": 3136,
+      "endMs": 8761,
+      "transitionIn": "whip",
+      "note": "Calendário de luxo ilustrado à mão",
+      "setting": "workshop",
+      "biome": "biblioteca",
+      "sky": [
+        {
+          "atMs": 3136,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 3136,
+          "position": [
+            0.3,
+            1.6,
+            6.5
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 8611,
+          "position": [
+            0.6,
+            1.5,
+            5.3
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 3136,
+              "expression": "sorrindo"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 3136,
+              "movement": "segurando"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "shape",
+          "id": "calendario",
+          "position": [
+            0.6,
+            1.0,
+            -0.3
+          ],
+          "color": "#1E3A8A",
+          "rotationY": 0.4,
+          "parts": [
+            {
+              "kind": "box",
+              "size": [
+                0.9,
+                0.18,
+                1.2
+              ],
+              "color": "#1E3A8A"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.84,
+                0.14,
+                1.14
+              ],
+              "offset": [
+                0.03,
+                0,
+                0
+              ],
+              "color": "#F4EFE6"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.08,
+                0.5,
+                0.06
+              ],
+              "offset": [
+                0,
+                0.1,
+                0
+              ],
+              "color": "#F59E0B"
+            }
+          ],
+          "popInAtMs": 5738
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s03_lista",
+      "sceneType": "three_3d",
+      "startMs": 8761,
+      "endMs": 15670,
+      "transitionIn": "whip",
+      "note": "Dentro do calendário: a lista de 336",
+      "setting": "stage",
+      "biome": "museu",
+      "sky": [
+        {
+          "atMs": 8761,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 8761,
+          "position": [
+            -0.3,
+            2.1,
+            7.0
+          ],
+          "lookAt": [
+            0,
+            1.7,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 15520,
+          "position": [
+            0.3,
+            2.0,
+            5.8
+          ],
+          "lookAt": [
+            0,
+            1.7,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0.5,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 8761,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 8761,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "sign",
+          "id": "336",
+          "position": [
+            0.9,
+            0.5,
+            -1.3
+          ],
+          "rotationY": -0.2,
+          "text": "LISTA DE 336",
+          "color": "surface",
+          "popInAtMs": 13534
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s04_cristo",
+      "sceneType": "archival_broll",
+      "startMs": 15670,
+      "endMs": 19636,
+      "transitionIn": "flash",
+      "note": "Natividade (Perugino)",
+      "image": "episodes/origem-natal-c01/broll/natividade_perugino.jpg",
+      "label": "NASCIMENTO DE CRISTO: 25/12",
+      "credit": {
+        "title": "The Nativity",
+        "author": "Perugino",
+        "source": "Art Institute of Chicago",
+        "license": "CC0 (domínio público)",
+        "url": "https://www.artic.edu/artworks/16205",
+        "year": "1500–05",
+        "site": "artic.edu"
+      },
+      "kenBurns": {
+        "from": {
+          "x": 0.5,
+          "y": 0.5,
+          "scale": 1.05
+        },
+        "to": {
+          "x": 0.55,
+          "y": 0.5,
+          "scale": 1.2
+        }
+      },
+      "highlights": [],
+      "hostOverlay": {
+        "corner": "bottom-left",
+        "hostVariant": "padrao",
+        "expression": "chocado",
+        "movement": "apontando",
+        "display": "sprite",
+        "scale": 1
+      }
+    },
+    {
+      "id": "s05_300anos",
+      "sceneType": "three_3d",
+      "startMs": 19636,
+      "endMs": 25943,
+      "transitionIn": "whip",
+      "note": "Registro mais antigo, 300+ anos depois",
+      "setting": "road",
+      "biome": "deserto",
+      "sky": [
+        {
+          "atMs": 19636,
+          "preset": "sunset"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 19636,
+          "position": [
+            0.4,
+            1.6,
+            7.0
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 25793,
+          "position": [
+            -0.2,
+            1.5,
+            6.0
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 19636,
+              "expression": "desconfiado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 19636,
+              "movement": "parado"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s06_aniversariante",
+      "sceneType": "three_3d",
+      "startMs": 25943,
+      "endMs": 29738,
+      "transitionIn": "whip",
+      "note": "Só que... outro aniversariante surge no céu",
+      "setting": "field",
+      "biome": "ruinas",
+      "sky": [
+        {
+          "atMs": 25943,
+          "preset": "sunset"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 25943,
+          "position": [
+            0.0,
+            1.6,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 29588,
+          "position": [
+            0.6,
+            1.5,
+            6.3
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "soldado_romano",
+          "position": [
+            -1.6,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 25943,
+              "expression": "desconfiado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 25943,
+              "movement": "parado"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "shape",
+          "id": "sol",
+          "position": [
+            1.6,
+            2.2,
+            -2.2
+          ],
+          "color": "#F59E0B",
+          "scale": 0.9,
+          "parts": [
+            {
+              "kind": "sphere",
+              "radius": 0.7,
+              "color": "#FBBF24"
+            },
+            {
+              "kind": "array",
+              "count": 8,
+              "step": [
+                0,
+                0,
+                0
+              ],
+              "offset": [
+                0,
+                0,
+                0
+              ],
+              "of": {
+                "kind": "box",
+                "size": [
+                  2.2,
+                  0.12,
+                  0.06
+                ],
+                "color": "#F59E0B"
+              }
+            }
+          ],
+          "popInAtMs": 29738
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s07_sol",
+      "sceneType": "archival_broll",
+      "startMs": 29738,
+      "endMs": 33659,
+      "transitionIn": "flash",
+      "note": "Antoniniano de Aureliano (270–275)",
+      "image": "episodes/origem-natal-c02/broll/aureliano_moeda2.jpg",
+      "label": "SOL INVICTO",
+      "credit": {
+        "title": "Antoninianus (Coin) Portraying Emperor Aurelian",
+        "author": "Ancient Roman",
+        "source": "Art Institute of Chicago",
+        "license": "CC0 (domínio público)",
+        "url": "https://www.artic.edu/artworks/141662",
+        "year": "270-275",
+        "site": "artic.edu"
+      },
+      "kenBurns": {
+        "from": {
+          "x": 0.5,
+          "y": 0.5,
+          "scale": 1.0
+        },
+        "to": {
+          "x": 0.7,
+          "y": 0.5,
+          "scale": 1.35
+        }
+      },
+      "highlights": []
+    },
+    {
+      "id": "s08_aureliano",
+      "sceneType": "archival_broll",
+      "startMs": 33659,
+      "endMs": 39840,
+      "transitionIn": "flash",
+      "note": "Áureo de Aureliano (272)",
+      "image": "episodes/origem-natal-c02/broll/aureliano_moeda.jpg",
+      "label": "IMPERADOR AURELIANO",
+      "credit": {
+        "title": "Aureus (Coin) Portraying Emperor Aurelian",
+        "author": "Ancient Roman",
+        "source": "Art Institute of Chicago",
+        "license": "CC0 (domínio público)",
+        "url": "https://www.artic.edu/artworks/5714",
+        "year": "272, issued by Aurelian",
+        "site": "artic.edu"
+      },
+      "kenBurns": {
+        "from": {
+          "x": 0.5,
+          "y": 0.5,
+          "scale": 1.0
+        },
+        "to": {
+          "x": 0.3,
+          "y": 0.5,
+          "scale": 1.3
+        }
+      },
+      "highlights": [],
+      "hostOverlay": {
+        "corner": "bottom-left",
+        "hostVariant": "padrao",
+        "expression": "curioso",
+        "movement": "apontando",
+        "display": "sprite",
+        "scale": 1
+      }
+    },
+    {
+      "id": "s09_solsticio",
+      "sceneType": "three_3d",
+      "startMs": 39840,
+      "endMs": 45397,
+      "transitionIn": "whip",
+      "note": "Solstício de inverno no calendário romano",
+      "setting": "road",
+      "biome": "montanha",
+      "sky": [
+        {
+          "atMs": 39840,
+          "preset": "sunset"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 39840,
+          "position": [
+            -0.5,
+            1.6,
+            8.0
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 45247,
+          "position": [
+            0.3,
+            1.5,
+            6.5
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 39840,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 39840,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "sign",
+          "id": "sols",
+          "position": [
+            1.0,
+            0,
+            -1.4
+          ],
+          "rotationY": -0.2,
+          "text": "SOLSTÍCIO",
+          "color": "accent",
+          "popInAtMs": 43477
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s10_luz",
+      "sceneType": "three_3d",
+      "startMs": 45397,
+      "endMs": 50579,
+      "transitionIn": "whip",
+      "note": "Dia mais curto; a luz volta a crescer",
+      "setting": "city_street",
+      "biome": "campo",
+      "sky": [
+        {
+          "atMs": 45397,
+          "preset": "night"
+        },
+        {
+          "atMs": 48784,
+          "preset": "sunset"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 45397,
+          "position": [
+            0.3,
+            1.6,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 50429,
+          "position": [
+            -0.2,
+            1.5,
+            6.0
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 45397,
+              "expression": "pensativo"
+            },
+            {
+              "atMs": 48784,
+              "expression": "sorrindo"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 45397,
+              "movement": "parado"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "shape",
+          "id": "sol2",
+          "position": [
+            1.4,
+            1.6,
+            -2.4
+          ],
+          "color": "#F59E0B",
+          "scale": 0.7,
+          "parts": [
+            {
+              "kind": "sphere",
+              "radius": 0.7,
+              "color": "#FBBF24"
+            },
+            {
+              "kind": "array",
+              "count": 8,
+              "step": [
+                0,
+                0,
+                0
+              ],
+              "offset": [
+                0,
+                0,
+                0
+              ],
+              "of": {
+                "kind": "box",
+                "size": [
+                  2.2,
+                  0.12,
+                  0.06
+                ],
+                "color": "#F59E0B"
+              }
+            }
+          ],
+          "popInAtMs": 48784
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s11_coincidencia",
+      "sceneType": "three_3d",
+      "startMs": 50579,
+      "endMs": 56300,
+      "transitionIn": "zoom",
+      "note": "Jesus × Sol; 'Coincidência?' em close",
+      "setting": "stage",
+      "biome": "ruinas",
+      "sky": [
+        {
+          "atMs": 50579,
+          "preset": "sunset"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 50579,
+          "position": [
+            0,
+            2.2,
+            6.5
+          ],
+          "lookAt": [
+            0,
+            1.7,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 54547,
+          "position": [
+            -0.4,
+            2.25,
+            4.2
+          ],
+          "lookAt": [
+            -1.2,
+            1.95,
+            0
+          ],
+          "fov": 36,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "soldado_romano",
+          "position": [
+            -1.6,
+            0.5,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 50579,
+              "expression": "chocado"
+            },
+            {
+              "atMs": 54647,
+              "expression": "desconfiado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 50579,
+              "movement": "parado"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "shape",
+          "id": "sol3",
+          "position": [
+            1.6,
+            2.7,
+            -2.2
+          ],
+          "color": "#F59E0B",
+          "scale": 0.9,
+          "parts": [
+            {
+              "kind": "sphere",
+              "radius": 0.7,
+              "color": "#FBBF24"
+            },
+            {
+              "kind": "array",
+              "count": 8,
+              "step": [
+                0,
+                0,
+                0
+              ],
+              "offset": [
+                0,
+                0,
+                0
+              ],
+              "of": {
+                "kind": "box",
+                "size": [
+                  2.2,
+                  0.12,
+                  0.06
+                ],
+                "color": "#F59E0B"
+              }
+            }
+          ]
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    }
+  ],
+  "graphics": [
+    {
+      "kind": "title_card",
+      "startMs": 250,
+      "endMs": 2986,
+      "y": 0.24,
+      "title": "O CALENDÁRIO DE ROMA",
+      "color": "surface",
+      "subtitle": "CAPÍTULO 2",
+      "cx": 0.62
+    },
+    {
+      "kind": "title_card",
+      "startMs": 3295,
+      "endMs": 8611,
+      "y": 0.24,
+      "title": "CALENDÁRIO DE LUXO",
+      "color": "accent",
+      "subtitle": "FEITO À MÃO PARA UM CRISTÃO RICO",
+      "cx": 0.66
+    },
+    {
+      "kind": "year_counter",
+      "startMs": 20084,
+      "endMs": 25793,
+      "y": 0.2,
+      "cx": 0.66,
+      "from": 1,
+      "to": 336,
+      "countMs": 1200,
+      "label": "MAIS DE 300 ANOS DEPOIS"
+    },
+    {
+      "kind": "title_card",
+      "startMs": 33795,
+      "endMs": 39690,
+      "y": 0.24,
+      "title": "25/12/274",
+      "color": "accent",
+      "subtitle": "TEMPLO NOVO AO SOL",
+      "cx": 0.66
+    },
+    {
+      "kind": "title_card",
+      "startMs": 45534,
+      "endMs": 50429,
+      "y": 0.24,
+      "title": "O DIA MAIS CURTO DO ANO",
+      "color": "surface",
+      "subtitle": "SOLSTÍCIO DE INVERNO",
+      "cx": 0.64
+    }
+  ],
+  "stamps": [
+    {
+      "atMs": 51318,
+      "toMs": 56100,
+      "text": "JESUS",
+      "color": "accent",
+      "x": 0.55,
+      "y": 0.3,
+      "rotation": -6,
+      "size": 80
+    },
+    {
+      "atMs": 52488,
+      "toMs": 56100,
+      "text": "SOL",
+      "color": "primary",
+      "x": 0.75,
+      "y": 0.45,
+      "rotation": 8,
+      "size": 80
+    }
+  ],
+  "sfx": [
+    {
+      "id": "whoosh_heavy",
+      "atMs": 0,
+      "volume": 0.4
+    },
+    {
+      "id": "pop_in",
+      "atMs": 902,
+      "volume": 0.6
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 3136,
+      "volume": 0.5
+    },
+    {
+      "id": "cash_register",
+      "atMs": 4931,
+      "volume": 0.5
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 8761,
+      "volume": 0.5
+    },
+    {
+      "id": "pop_in",
+      "atMs": 13534,
+      "volume": 0.6
+    },
+    {
+      "id": "camera_click",
+      "atMs": 15670,
+      "volume": 0.6
+    },
+    {
+      "id": "vine_boom_soft",
+      "atMs": 17681,
+      "volume": 0.5
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 19636,
+      "volume": 0.5
+    },
+    {
+      "id": "cash_tick",
+      "atMs": 20284,
+      "volume": 0.5
+    },
+    {
+      "id": "record_scratch",
+      "atMs": 25943,
+      "volume": 0.8,
+      "word": "só"
+    },
+    {
+      "id": "fire_ignite",
+      "atMs": 29738,
+      "volume": 0.5
+    },
+    {
+      "id": "camera_click",
+      "atMs": 29738,
+      "volume": 0.6
+    },
+    {
+      "id": "whoosh_heavy",
+      "atMs": 33659,
+      "volume": 0.5
+    },
+    {
+      "id": "metal_clang",
+      "atMs": 36897,
+      "volume": 0.4
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 39840,
+      "volume": 0.5
+    },
+    {
+      "id": "pop_in",
+      "atMs": 43477,
+      "volume": 0.6
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 45397,
+      "volume": 0.45
+    },
+    {
+      "id": "ding_idea",
+      "atMs": 48784,
+      "volume": 0.5
+    },
+    {
+      "id": "stamp_hit",
+      "atMs": 51318,
+      "volume": 0.8
+    },
+    {
+      "id": "stamp_hit",
+      "atMs": 52488,
+      "volume": 0.8
+    },
+    {
+      "id": "tension_riser",
+      "atMs": 53193,
+      "volume": 0.45
+    },
+    {
+      "id": "vine_boom_soft",
+      "atMs": 54647,
+      "volume": 0.6,
+      "word": "coincidência"
+    }
+  ]
+}

@@ -2,6 +2,7 @@ import { useCurrentFrame, useVideoConfig } from "remotion";
 import type { GraphicSpec } from "../../schema/storyboard.types";
 import { colors, fonts } from "../../theme/tokens";
 import { clamp01, easings, segmentAt } from "../../lib/time";
+import { uiScale } from "../../theme/uiScale";
 
 /**
  * Motion graphics 2D (contadores, cartelas, barra de mistura, números, barras, setas).
@@ -25,7 +26,7 @@ export const MotionGraphics: React.FC<{ graphics: GraphicSpec[] }> = ({ graphics
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const ms = (frame / fps) * 1000;
-  const sx = width / 1080;
+  const sx = uiScale(width, height);
   const box = (extra: React.CSSProperties = {}): React.CSSProperties => ({
     background: colors.surface,
     border: `${7 * sx}px solid ${INK}`,

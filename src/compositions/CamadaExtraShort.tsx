@@ -150,7 +150,7 @@ export const CamadaExtraShort: React.FC<CamadaExtraShortProps> = ({ storyboard }
         );
       })}
 
-      <EditorialBadge badge={sb.badge} hide={layout.topHide.filter((h) => h.what === "badge")} />
+      {sb.badgeVisible && <EditorialBadge badge={sb.badge} hide={layout.topHide.filter((h) => h.what === "badge")} />}
       {sb.brandWatermark && <BrandWatermark />}
       {layout.stamps.length > 0 && <StampOverlay stamps={layout.stamps} sceneEnds={sb.scenes.map((s) => s.endMs)} />}
       {sb.scoreboard && <ScoreboardHUD spec={sb.scoreboard} />}

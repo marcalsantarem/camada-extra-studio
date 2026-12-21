@@ -13,6 +13,7 @@ import type { GraphicSpec, Scene, StampSpec, StoryboardSpec } from "../schema/st
 import { cameraAt } from "../components/world/CameraRig";
 import { floorHeightAt } from "../components/world/floor";
 import { sourceLine } from "../lib/sourceSite";
+import { uiScale } from "../theme/uiScale";
 
 export interface Rect {
   x0: number;
@@ -88,11 +89,11 @@ export function brollSourceRect(sb: StoryboardSpec, scene: Scene): Rect | null {
   return { x0: (right - wPx) / W, y0: capTop - 110 / H, x1: right / W, y1: capTop };
 }
 
-/** Faixa padrão da legenda (centro ~70% da altura). */
+/** Faixa padrão da legenda (centro ~70% da altura no vertical; rodapé na paisagem). */
 export function defaultCaptionY(sb: StoryboardSpec) {
   const { H } = dims(sb);
-  const bottom = sb.format === "vertical" ? 340 : 140;
-  return Math.min(Math.round(H * 0.7), H - bottom - 90) / H;
+  if (sb.format === "horizontal") return (H - 140 - 10) / H; // paisagem: rodapé (igual a safeZones.captionCenterY)
+  return Math.min(Math.round(H * 0.7), H - 340 - 90) / H;
 }
 const CAPTION_HALF = 0.042; // meia altura de uma linha de legenda (fonte 8,2% da largura)
 const captionRect = (cx: number, cy: number, maxW: number): Rect => ({ x0: cx - maxW / 2, y0: cy - CAPTION_HALF, x1: cx + maxW / 2, y1: cy + CAPTION_HALF });
@@ -199,7 +200,7 @@ export function graphicSize(g: GraphicSpec): { w: number; h: number } {
 
 export function graphicRect(sb: StoryboardSpec, g: GraphicSpec, y = g.y, cx = g.kind === "callout" ? 0.5 : (g.cx ?? 0.5)): Rect {
   const { W, H } = dims(sb);
-  const sx = W / 1080;
+  const sx = uiScale(W, H);
   const { w, h } = graphicSize(g);
   if (g.kind === "callout") {
     // caixa do rótulo começa 120px ao lado do alvo

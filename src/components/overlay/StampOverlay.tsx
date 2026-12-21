@@ -2,6 +2,7 @@ import { useCurrentFrame, useVideoConfig } from "remotion";
 import type { StampSpec } from "../../schema/storyboard.types";
 import { colors, fonts } from "../../theme/tokens";
 import { clamp01, easings } from "../../lib/time";
+import { uiScale } from "../../theme/uiScale";
 
 /**
  * Carimbos que batem na tela: entram grandes e "esmagam" até o tamanho final em ~160ms,
@@ -11,7 +12,7 @@ export const StampOverlay: React.FC<{ stamps: StampSpec[]; sceneEnds: number[] }
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const ms = (frame / fps) * 1000;
-  const sx = width / 1080;
+  const sx = uiScale(width, height);
   return (
     <>
       <svg width={0} height={0} style={{ position: "absolute" }}>

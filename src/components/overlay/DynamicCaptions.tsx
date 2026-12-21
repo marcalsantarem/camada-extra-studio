@@ -71,7 +71,9 @@ export const DynamicCaptions: React.FC<{
   const slot = slots.find((sl) => page.startMs >= sl.startMs && page.startMs < sl.endMs);
   const boxW = slot ? slot.maxW * width : safe.rect.width;
   // ao lado do personagem a faixa é mais estreita: fonte um pouco menor para não quebrar demais
-  const fontSize = Math.round(width * 0.082 * (slot && slot.maxW < 0.45 ? 0.85 : 1));
+  // paisagem (vídeo longo): legenda de rodapé, menor e mais larga — o quadro é visto numa tela grande
+  const landscape = width > height;
+  const fontSize = Math.round((landscape ? height * 0.064 : width * 0.082) * (slot && slot.maxW < 0.45 ? 0.85 : 1));
   const boxLeft = slot ? slot.cx * width - boxW / 2 : safe.rect.x;
   const boxTop = slot ? slot.cy * height : safe.captionCenterY;
 

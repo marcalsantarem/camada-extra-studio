@@ -643,8 +643,10 @@ export const Storyboard = z
     arco: z.enum(ARCOS).optional().describe("ordem da história; o validador avisa se os 3 últimos episódios usaram o mesmo"),
     moldura: z.enum(MOLDURAS).default("nenhuma").describe("fantasia opcional; só com motivo real no assunto"),
     molduraMotivo: z.string().optional().describe("o fato do assunto que justifica a moldura (obrigatório se moldura ≠ nenhuma)"),
-    /** "padrao" = 65–80s; "curto" = 20–45s (o validador cobra a faixa certa) */
-    formato: z.enum(["padrao", "curto"]).default("padrao"),
+    /** "padrao" = 65–80s; "curto" = 20–45s; "capitulo" = 30–180s, um trecho de vídeo longo em paisagem (episodes/<slug>/longo.json) */
+    formato: z.enum(["padrao", "curto", "capitulo"]).default("padrao"),
+    /** selo editorial ([ + HISTÓRIA ]) no início — em vídeo longo, só no 1º capítulo */
+    badgeVisible: z.boolean().default(true),
     scoreboard: Scoreboard.optional(),
     stamps: z.array(Stamp).default([]),
     graphics: z.array(Graphic).default([]),

@@ -137,7 +137,8 @@ for (const sc of sb.scenes) {
 }
 
 // 2) Duração
-const [minD, maxD] = sb.formato === "curto" ? [20000, 45000] : [65000, 80000];
+const [minD, maxD] = sb.formato === "curto" ? [20000, 45000] : sb.formato === "capitulo" ? [30000, 180000] : [65000, 80000];
+if (sb.formato === "capitulo" && sb.format !== "horizontal") errors.push('formato "capitulo" (vídeo longo) pede "format": "horizontal"');
 if (!pilot && (sb.durationMs < minD || sb.durationMs > maxD))
   errors.push(
     `duração ${fmt(sb.durationMs)} fora de ${minD / 1000}–${maxD / 1000}s (formato ${sb.formato})` +
@@ -239,13 +240,18 @@ for (const st of sb.stamps)
     warnings.push(`carimbo "${st.text}" @ ${fmt(st.atMs)} perto da borda/legenda (x 0.2–0.75, y 0.12–0.62)`);
 const uniq = [...new Set(changes)].sort((a, b) => a - b);
 const gaps = uniq.slice(1).map((t, i) => [uniq[i], t - uniq[i]] as const);
-for (const [at, g] of gaps) if (g > 4000) warnings.push(`composição parada por ${fmt(g)} a partir de ${fmt(at)} (guia: nova composição a cada 1,5–3,5s)`);
+// capítulo de vídeo longo: ritmo de minutos (nova composição a cada 3–6 s, nada parado por mais de 8 s)
+const paradoMax = sb.formato === "capitulo" ? 8000 : 4000;
+for (const [at, g] of gaps)
+  if (g > paradoMax)
+    warnings.push(`composição parada por ${fmt(g)} a partir de ${fmt(at)} (guia: nova composição a cada ${sb.formato === "capitulo" ? "3–6s" : "1,5–3,5s"})`);
 const median = [...gaps.map((g) => g[1])].sort((a, b) => a - b)[Math.floor(gaps.length / 2)] ?? 0;
 
 // 4) B-roll: proporção e créditos
 const brollMs = sb.scenes.filter((s) => s.sceneType !== "three_3d").reduce((a, s) => a + (s.endMs - s.startMs), 0);
 const brollPct = (brollMs / sb.durationMs) * 100;
-if (!pilot && (brollPct < 30 || brollPct > 40)) warnings.push(`B-roll ocupa ${brollPct.toFixed(0)}% (alvo 30–40%)`);
+// no longo a meta de B-roll é do vídeo inteiro (validate_longo.ts); um capítulo pode ser quase todo 3D ou quase todo foto
+if (!pilot && sb.formato !== "capitulo" && (brollPct < 30 || brollPct > 40)) warnings.push(`B-roll ocupa ${brollPct.toFixed(0)}% (alvo 30–40%)`);
 for (const s of sb.scenes) {
   if (s.sceneType === "three_3d") continue;
   const d = s.endMs - s.startMs;
@@ -306,7 +312,8 @@ const fingerprint = (b: StoryboardSpec) => {
     placaQueVira: b.scenes.some((s) => s.sceneType === "three_3d" && s.props.some((p) => p.type === "sign" && p.flipAtMs !== undefined)),
   };
 };
-if (!arcoDe(sb)) warnings.push(`defina "arco" (${ARCOS.join(", ")}); "moldura" é opcional`);
+const capitulo = sb.formato === "capitulo"; // vídeo longo: arco e variedade são do vídeo inteiro (validate_longo.ts)
+if (!capitulo && !arcoDe(sb)) warnings.push(`defina "arco" (${ARCOS.join(", ")}); "moldura" é opcional`);
 if (!sb.arco && sb.estrutura) warnings.push(`"estrutura" é legado: use arco "${ESTRUTURA_LEGADA[sb.estrutura].arco}" + moldura "${ESTRUTURA_LEGADA[sb.estrutura].moldura}"`);
 const moldura = molduraDe(sb);
 if (sb.arco && moldura !== "nenhuma" && !sb.molduraMotivo?.trim())
@@ -317,10 +324,12 @@ const mine = fingerprint(sb);
 const epDir = resolve(ROOT, "episodes");
 const others = readdirSync(epDir)
   .filter((d) => d !== sb.slug && d !== "smoke-test" && d !== "shape-kit-demo" && existsSync(resolve(epDir, d, "storyboard.json")))
+  // capítulos de vídeo longo não contam na variedade dos Shorts (nem o contrário)
+  .filter((d) => (JSON.parse(readFileSync(resolve(epDir, d, "storyboard.json"), "utf8")).formato === "capitulo") === capitulo)
   .map((d) => ({ d, f: resolve(epDir, d, "storyboard.json") }))
   .sort((a, b) => statSync(b.f).mtimeMs - statSync(a.f).mtimeMs)
   .slice(0, 3);
-for (const { d, f } of others) {
+for (const { d, f } of capitulo ? [] : others) {
   const o = Storyboard.safeParse(JSON.parse(readFileSync(f, "utf8")));
   if (!o.success) continue;
   const fp = fingerprint(o.data);
@@ -336,7 +345,7 @@ for (const { d, f } of others) {
 {
   const recentes = others.map(({ f }) => Storyboard.safeParse(JSON.parse(readFileSync(f, "utf8")))).filter((o) => o.success).map((o) => arcoDe(o.data!));
   const a = arcoDe(sb);
-  if (a && recentes.length >= 3 && recentes.every((x) => x === a)) warnings.push(`arco "${a}" nos 3 últimos episódios e neste: troque o arco (a moldura não conta)`);
+  if (!capitulo && a && recentes.length >= 3 && recentes.every((x) => x === a)) warnings.push(`arco "${a}" nos 3 últimos episódios e neste: troque o arco (a moldura não conta)`);
 }
 
 console.log(`Storyboard ${sb.slug}: ${sb.scenes.length} cenas, ${fmt(sb.durationMs)}, B-roll ${brollPct.toFixed(0)}%, ${sb.sfx.length} SFX, mediana entre composições ${fmt(median)}`);

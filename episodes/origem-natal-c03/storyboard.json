@@ -1,0 +1,1553 @@
+{
+  "slug": "origem-natal-c03",
+  "title": "Sol, conta ou multa?",
+  "format": "horizontal",
+  "badge": "HISTORIA",
+  "hostVariant": "padrao",
+  "brandWatermark": true,
+  "arco": "investigacao",
+  "moldura": "nenhuma",
+  "formato": "capitulo",
+  "badgeVisible": false,
+  "durationMs": 77600,
+  "audio": {
+    "narration": "episodes/origem-natal-c03/audio/narration.mp3",
+    "captions": "episodes/origem-natal-c03/audio/captions.json"
+  },
+  "emphasis": [
+    {
+      "word": "sol",
+      "color": "accent"
+    },
+    {
+      "word": "conta",
+      "color": "accent"
+    },
+    {
+      "word": "25",
+      "color": "accent"
+    },
+    {
+      "word": "janeiro",
+      "color": "accent"
+    },
+    {
+      "word": "proibiu",
+      "color": "primary"
+    },
+    {
+      "word": "multa",
+      "color": "primary"
+    },
+    {
+      "word": "xelins",
+      "color": "primary"
+    },
+    {
+      "word": "bíblia",
+      "color": "accent"
+    },
+    {
+      "word": "luz",
+      "color": "accent"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01_briga",
+      "sceneType": "three_3d",
+      "startMs": 0,
+      "endMs": 2454,
+      "transitionIn": "cut",
+      "note": "Tribunal: historiadores brigam",
+      "setting": "stage",
+      "biome": "tribunal",
+      "sky": [
+        {
+          "atMs": 0,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 0,
+          "position": [
+            0.4,
+            2.1,
+            7.0
+          ],
+          "lookAt": [
+            0,
+            1.7,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 2304,
+          "position": [
+            0.0,
+            2.0,
+            5.8
+          ],
+          "lookAt": [
+            0,
+            1.7,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0.5,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 0,
+              "expression": "furioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 0,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s02_teoria_sol",
+      "sceneType": "archival_broll",
+      "startMs": 2454,
+      "endMs": 7954,
+      "transitionIn": "flash",
+      "note": "Moeda de Aureliano (reverso com Sol)",
+      "image": "episodes/origem-natal-c02/broll/aureliano_moeda2.jpg",
+      "label": "TEORIA 1: A FESTA DO SOL",
+      "credit": {
+        "title": "Antoninianus (Coin) Portraying Emperor Aurelian",
+        "author": "Ancient Roman",
+        "source": "Art Institute of Chicago",
+        "license": "CC0 (domínio público)",
+        "url": "https://www.artic.edu/artworks/141662",
+        "year": "270-275",
+        "site": "artic.edu"
+      },
+      "kenBurns": {
+        "from": {
+          "x": 0.7,
+          "y": 0.5,
+          "scale": 1.3
+        },
+        "to": {
+          "x": 0.6,
+          "y": 0.5,
+          "scale": 1.05
+        }
+      },
+      "highlights": [],
+      "hostOverlay": {
+        "corner": "bottom-left",
+        "hostVariant": "padrao",
+        "expression": "desconfiado",
+        "movement": "apontando",
+        "display": "sprite",
+        "scale": 1
+      }
+    },
+    {
+      "id": "s03_teoria_conta",
+      "sceneType": "three_3d",
+      "startMs": 7954,
+      "endMs": 15318,
+      "transitionIn": "whip",
+      "note": "Teoria 2: conta",
+      "setting": "workshop",
+      "biome": "biblioteca",
+      "sky": [
+        {
+          "atMs": 7954,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 7954,
+          "position": [
+            -0.3,
+            1.6,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 15168,
+          "position": [
+            0.4,
+            1.5,
+            5.9
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 7954,
+              "expression": "pensativo"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 7954,
+              "movement": "segurando"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "sign",
+          "id": "t2",
+          "position": [
+            0.9,
+            0,
+            -1.3
+          ],
+          "rotationY": -0.2,
+          "text": "TEORIA 2: CONTA",
+          "color": "accent",
+          "popInAtMs": 8977
+        },
+        {
+          "type": "shape",
+          "id": "liv",
+          "position": [
+            0.4,
+            1.0,
+            -0.3
+          ],
+          "color": "#7F1D1D",
+          "rotationY": 0.4,
+          "parts": [
+            {
+              "kind": "box",
+              "size": [
+                0.9,
+                0.18,
+                1.2
+              ],
+              "color": "#7F1D1D"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.84,
+                0.14,
+                1.14
+              ],
+              "offset": [
+                0.03,
+                0,
+                0
+              ],
+              "color": "#F4EFE6"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.08,
+                0.5,
+                0.06
+              ],
+              "offset": [
+                0,
+                0.1,
+                0
+              ],
+              "color": "#F59E0B"
+            }
+          ]
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s04_nove_meses",
+      "sceneType": "three_3d",
+      "startMs": 15318,
+      "endMs": 22647,
+      "transitionIn": "whip",
+      "note": "25/03 + 9 meses = 25/12",
+      "setting": "city_street",
+      "biome": "igreja",
+      "sky": [
+        {
+          "atMs": 15318,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 15318,
+          "position": [
+            0.3,
+            1.6,
+            7.0
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 22497,
+          "position": [
+            -0.3,
+            1.5,
+            6.0
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 15318,
+              "expression": "curioso"
+            },
+            {
+              "atMs": 20659,
+              "expression": "sorrindo"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 15318,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s05_empate",
+      "sceneType": "three_3d",
+      "startMs": 22647,
+      "endMs": 27409,
+      "transitionIn": "zoom",
+      "note": "Empate: SOL × CONTA",
+      "setting": "stage",
+      "biome": "tribunal",
+      "sky": [
+        {
+          "atMs": 22647,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 22647,
+          "position": [
+            -0.2,
+            2.1,
+            6.8
+          ],
+          "lookAt": [
+            0,
+            1.7,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 27259,
+          "position": [
+            0.2,
+            2.0,
+            5.6
+          ],
+          "lookAt": [
+            0,
+            1.7,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0.5,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 22647,
+              "expression": "pensativo"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 22647,
+              "movement": "parado"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "sign",
+          "id": "sol",
+          "position": [
+            -0.1,
+            0.5,
+            -1.4
+          ],
+          "rotationY": 0.2,
+          "text": "SOL",
+          "color": "primary",
+          "popInAtMs": 23511
+        },
+        {
+          "type": "sign",
+          "id": "conta",
+          "position": [
+            1.6,
+            0.5,
+            -1.4
+          ],
+          "rotationY": -0.2,
+          "text": "CONTA",
+          "color": "accent",
+          "popInAtMs": 23811
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s06_unanimidade",
+      "sceneType": "three_3d",
+      "startMs": 27409,
+      "endMs": 29943,
+      "transitionIn": "cut",
+      "note": "Close: nunca foi unanimidade",
+      "setting": "stage",
+      "biome": "tribunal",
+      "sky": [
+        {
+          "atMs": 27409,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 27409,
+          "position": [
+            -0.4,
+            2.25,
+            4.2
+          ],
+          "lookAt": [
+            -1.2,
+            1.95,
+            0
+          ],
+          "fov": 36,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0.5,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 27409,
+              "expression": "desconfiado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 27409,
+              "movement": "parado"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s07_oriente",
+      "sceneType": "three_3d",
+      "startMs": 29943,
+      "endMs": 35647,
+      "transitionIn": "whip",
+      "note": "No Oriente: 6 de janeiro",
+      "setting": "road",
+      "biome": "montanha",
+      "sky": [
+        {
+          "atMs": 29943,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 29943,
+          "position": [
+            0.5,
+            1.6,
+            8.0
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 35497,
+          "position": [
+            0.0,
+            1.5,
+            6.6
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 29943,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 29943,
+              "movement": "andando"
+            }
+          ],
+          "moveTo": [
+            -0.8,
+            0,
+            0
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "sign",
+          "id": "6jan",
+          "position": [
+            1.0,
+            0,
+            -1.5
+          ],
+          "rotationY": -0.2,
+          "text": "6 DE JANEIRO",
+          "color": "accent",
+          "popInAtMs": 32113
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s08_armenia",
+      "sceneType": "three_3d",
+      "startMs": 35647,
+      "endMs": 38454,
+      "transitionIn": "whip",
+      "note": "Igreja Armênia, até hoje",
+      "setting": "field",
+      "biome": "igreja",
+      "sky": [
+        {
+          "atMs": 35647,
+          "preset": "sunset"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 35647,
+          "position": [
+            -0.3,
+            1.6,
+            6.5
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 38304,
+          "position": [
+            0.3,
+            1.5,
+            5.5
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 35647,
+              "expression": "sorrindo"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 35647,
+              "movement": "parado"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "sign",
+          "id": "arm",
+          "position": [
+            0.9,
+            0,
+            -1.3
+          ],
+          "rotationY": -0.2,
+          "text": "IGREJA ARMÊNIA",
+          "color": "surface",
+          "popInAtMs": 36125
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s09_inimigos",
+      "sceneType": "three_3d",
+      "startMs": 38454,
+      "endMs": 41090,
+      "transitionIn": "whip",
+      "note": "Quebra de padrão: tempestade, inimigos do Natal",
+      "setting": "city_street",
+      "biome": "cidade_pequena",
+      "sky": [
+        {
+          "atMs": 38454,
+          "preset": "storm"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 38454,
+          "position": [
+            0,
+            1.8,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 40940,
+          "position": [
+            0.2,
+            1.6,
+            5.0
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 38454,
+              "expression": "chocado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 38454,
+              "movement": "em_panico"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s10_puritanos",
+      "sceneType": "archival_broll",
+      "startMs": 41090,
+      "endMs": 49511,
+      "transitionIn": "flash",
+      "note": "The Puritan (Saint-Gaudens)",
+      "image": "episodes/origem-natal-c03/broll/puritano.jpg",
+      "label": "PURITANOS",
+      "credit": {
+        "title": "The Puritan",
+        "author": "Augustus Saint-Gaudens",
+        "source": "Art Institute of Chicago",
+        "license": "CC0 (domínio público)",
+        "url": "https://www.artic.edu/artworks/191185",
+        "year": "Modeled 1883–86, cast after 1899",
+        "site": "artic.edu"
+      },
+      "kenBurns": {
+        "from": {
+          "x": 0.5,
+          "y": 0.3,
+          "scale": 1.05
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.35,
+          "scale": 1.25
+        }
+      },
+      "highlights": []
+    },
+    {
+      "id": "s11_boston",
+      "sceneType": "three_3d",
+      "startMs": 49511,
+      "endMs": 55954,
+      "transitionIn": "whip",
+      "note": "Boston, 1659: multa de 5 xelins",
+      "setting": "road",
+      "biome": "cidade_pequena",
+      "sky": [
+        {
+          "atMs": 49511,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 49511,
+          "position": [
+            -0.3,
+            1.6,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 55804,
+          "position": [
+            0.3,
+            1.5,
+            5.8
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 49511,
+              "expression": "desconfiado"
+            },
+            {
+              "atMs": 53761,
+              "expression": "chocado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 49511,
+              "movement": "parado"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "sign",
+          "id": "bos",
+          "position": [
+            1.0,
+            0,
+            -1.4
+          ],
+          "rotationY": -0.2,
+          "text": "BOSTON",
+          "color": "surface",
+          "popInAtMs": 51568
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s12_motivo",
+      "sceneType": "three_3d",
+      "startMs": 55954,
+      "endMs": 61340,
+      "transitionIn": "zoom",
+      "note": "Callback do começo: a Bíblia sem a data",
+      "setting": "stage",
+      "biome": "igreja",
+      "sky": [
+        {
+          "atMs": 55954,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 55954,
+          "position": [
+            0.3,
+            2.1,
+            6.5
+          ],
+          "lookAt": [
+            0,
+            1.7,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 61190,
+          "position": [
+            0.6,
+            2.0,
+            5.3
+          ],
+          "lookAt": [
+            0,
+            1.7,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0.5,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 55954,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 55954,
+              "movement": "segurando"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "shape",
+          "id": "biblia",
+          "position": [
+            0.6,
+            1.5,
+            -0.3
+          ],
+          "color": "#7F1D1D",
+          "rotationY": 0.4,
+          "parts": [
+            {
+              "kind": "box",
+              "size": [
+                0.9,
+                0.18,
+                1.2
+              ],
+              "color": "#7F1D1D"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.84,
+                0.14,
+                1.14
+              ],
+              "offset": [
+                0.03,
+                0,
+                0
+              ],
+              "color": "#F4EFE6"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.08,
+                0.5,
+                0.06
+              ],
+              "offset": [
+                0,
+                0.1,
+                0
+              ],
+              "color": "#F59E0B"
+            }
+          ]
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s13_ninguem",
+      "sceneType": "three_3d",
+      "startMs": 61340,
+      "endMs": 67522,
+      "transitionIn": "whip",
+      "note": "Calmo: ninguém vai saber",
+      "setting": "field",
+      "biome": "ceu_estrelado",
+      "sky": [
+        {
+          "atMs": 61340,
+          "preset": "night"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 61340,
+          "position": [
+            0.0,
+            1.6,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 67372,
+          "position": [
+            0.3,
+            1.5,
+            6.5
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 61340,
+              "expression": "pensativo"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 61340,
+              "movement": "parado"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s14_luz",
+      "sceneType": "three_3d",
+      "startMs": 67522,
+      "endMs": 73295,
+      "transitionIn": "zoom",
+      "note": "Amanhecer: a luz volta a crescer (calmo)",
+      "setting": "road",
+      "biome": "campo",
+      "sky": [
+        {
+          "atMs": 67522,
+          "preset": "night"
+        },
+        {
+          "atMs": 71568,
+          "preset": "sunset"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 67522,
+          "position": [
+            -0.3,
+            1.6,
+            8.0
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 73145,
+          "position": [
+            0.2,
+            1.5,
+            6.8
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 67522,
+              "expression": "neutro"
+            },
+            {
+              "atMs": 71568,
+              "expression": "sorrindo"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 67522,
+              "movement": "parado"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "shape",
+          "id": "sol",
+          "position": [
+            1.4,
+            1.4,
+            -2.6
+          ],
+          "color": "#F59E0B",
+          "scale": 0.7,
+          "parts": [
+            {
+              "kind": "sphere",
+              "radius": 0.7,
+              "color": "#FBBF24"
+            },
+            {
+              "kind": "array",
+              "count": 8,
+              "step": [
+                0,
+                0,
+                0
+              ],
+              "offset": [
+                0,
+                0,
+                0
+              ],
+              "of": {
+                "kind": "box",
+                "size": [
+                  2.2,
+                  0.12,
+                  0.06
+                ],
+                "color": "#F59E0B"
+              }
+            }
+          ],
+          "popInAtMs": 71568
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s15_natal",
+      "sceneType": "archival_broll",
+      "startMs": 73295,
+      "endMs": 77600,
+      "transitionIn": "zoom",
+      "note": "Winslow Homer, 1858 — fechamento calmo",
+      "image": "episodes/origem-natal-c03/broll/natal_homer.jpg",
+      "label": "NATAL",
+      "credit": {
+        "title": "Christmas—Gathering Evergreens and The Christmas-Tree",
+        "author": "Winslow Homer",
+        "source": "Art Institute of Chicago",
+        "license": "CC0 (domínio público)",
+        "url": "https://www.artic.edu/artworks/158356",
+        "year": "published December 25, 1858",
+        "site": "artic.edu"
+      },
+      "kenBurns": {
+        "from": {
+          "x": 0.5,
+          "y": 0.45,
+          "scale": 1.05
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.5,
+          "scale": 1.15
+        }
+      },
+      "highlights": []
+    }
+  ],
+  "graphics": [
+    {
+      "kind": "title_card",
+      "startMs": 250,
+      "endMs": 2304,
+      "y": 0.24,
+      "title": "SOL, CONTA OU MULTA?",
+      "color": "surface",
+      "subtitle": "CAPÍTULO 3",
+      "cx": 0.62
+    },
+    {
+      "kind": "title_card",
+      "startMs": 17511,
+      "endMs": 19213,
+      "y": 0.24,
+      "title": "25/03",
+      "color": "surface",
+      "subtitle": "A MORTE, PARA ELES",
+      "cx": 0.66
+    },
+    {
+      "kind": "title_card",
+      "startMs": 19363,
+      "endMs": 20559,
+      "y": 0.24,
+      "title": "+ 9 MESES",
+      "color": "surface",
+      "cx": 0.66
+    },
+    {
+      "kind": "title_card",
+      "startMs": 20659,
+      "endMs": 22497,
+      "y": 0.24,
+      "title": "= 25/12",
+      "color": "accent",
+      "cx": 0.66
+    },
+    {
+      "kind": "title_card",
+      "startMs": 41090,
+      "endMs": 45895,
+      "y": 0.24,
+      "title": "1647",
+      "color": "surface",
+      "subtitle": "PARLAMENTO DA INGLATERRA",
+      "cx": 0.68
+    },
+    {
+      "kind": "title_card",
+      "startMs": 49511,
+      "endMs": 52111,
+      "y": 0.24,
+      "title": "1659",
+      "color": "surface",
+      "subtitle": "BOSTON",
+      "cx": 0.66
+    },
+    {
+      "kind": "title_card",
+      "startMs": 67852,
+      "endMs": 73145,
+      "y": 0.24,
+      "title": "QUASE 1.700 ANOS",
+      "color": "accent",
+      "cx": 0.66
+    }
+  ],
+  "stamps": [
+    {
+      "atMs": 46045,
+      "toMs": 49411,
+      "text": "PROIBIDO",
+      "color": "primary",
+      "x": 0.66,
+      "y": 0.45,
+      "rotation": -8,
+      "size": 90
+    },
+    {
+      "atMs": 53761,
+      "toMs": 55854,
+      "text": "MULTA: 5 XELINS",
+      "color": "primary",
+      "x": 0.64,
+      "y": 0.42,
+      "rotation": -6,
+      "size": 76
+    }
+  ],
+  "sfx": [
+    {
+      "id": "whoosh_heavy",
+      "atMs": 0,
+      "volume": 0.4
+    },
+    {
+      "id": "metal_clang",
+      "atMs": 1277,
+      "volume": 0.5
+    },
+    {
+      "id": "camera_click",
+      "atMs": 2454,
+      "volume": 0.6
+    },
+    {
+      "id": "fire_ignite",
+      "atMs": 6840,
+      "volume": 0.45
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 7954,
+      "volume": 0.5
+    },
+    {
+      "id": "pop_in",
+      "atMs": 8977,
+      "volume": 0.6
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 15318,
+      "volume": 0.5
+    },
+    {
+      "id": "cash_tick",
+      "atMs": 19363,
+      "volume": 0.5
+    },
+    {
+      "id": "ding_idea",
+      "atMs": 20659,
+      "volume": 0.55
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 22647,
+      "volume": 0.5
+    },
+    {
+      "id": "pop_in",
+      "atMs": 23511,
+      "volume": 0.5
+    },
+    {
+      "id": "record_scratch",
+      "atMs": 27409,
+      "volume": 0.6
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 29943,
+      "volume": 0.5
+    },
+    {
+      "id": "pop_in",
+      "atMs": 32113,
+      "volume": 0.6
+    },
+    {
+      "id": "pop_in",
+      "atMs": 36125,
+      "volume": 0.5
+    },
+    {
+      "id": "sub_bass_drop",
+      "atMs": 38454,
+      "volume": 0.5
+    },
+    {
+      "id": "camera_click",
+      "atMs": 41090,
+      "volume": 0.6
+    },
+    {
+      "id": "stamp_hit",
+      "atMs": 46045,
+      "volume": 0.85,
+      "word": "proibiu"
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 49511,
+      "volume": 0.5
+    },
+    {
+      "id": "pop_in",
+      "atMs": 51568,
+      "volume": 0.5
+    },
+    {
+      "id": "stamp_hit",
+      "atMs": 53761,
+      "volume": 0.85,
+      "word": "multa"
+    },
+    {
+      "id": "cash_register",
+      "atMs": 54670,
+      "volume": 0.6
+    },
+    {
+      "id": "tape_rewind",
+      "atMs": 55954,
+      "volume": 0.5
+    },
+    {
+      "id": "whoosh_heavy",
+      "atMs": 61340,
+      "volume": 0.4
+    },
+    {
+      "id": "ding_idea",
+      "atMs": 71568,
+      "volume": 0.4
+    }
+  ],
+  "brandOutro": {
+    "durationMs": 1600
+  }
+}

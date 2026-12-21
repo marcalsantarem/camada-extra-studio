@@ -2,6 +2,7 @@ import type { CSSProperties } from "react";
 import { AbsoluteFill, random, useCurrentFrame, useVideoConfig } from "remotion";
 import { colors, fonts } from "../../theme/tokens";
 import { clamp01, easings } from "../../lib/time";
+import { uiScale } from "../../theme/uiScale";
 
 /** Duração (frames) de cada transição, centrada no corte. */
 export const transitionFrames = {
@@ -71,7 +72,7 @@ export const SceneEdge: React.FC<{
 export const RewindTransition: React.FC<{ durationInFrames: number; label?: string }> = ({ durationInFrames, label }) => {
   const frame = useCurrentFrame();
   const { width, height } = useVideoConfig();
-  const sx = width / 1080;
+  const sx = uiScale(width, height);
   const t = clamp01(frame / durationInFrames);
   const peak = Math.sin(t * Math.PI);
   const mid = Math.abs(t - 0.5) < 0.5 / durationInFrames + 0.02;

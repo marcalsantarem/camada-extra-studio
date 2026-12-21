@@ -1,0 +1,963 @@
+{
+  "slug": "origem-natal-c01",
+  "title": "A data que não está na Bíblia",
+  "format": "horizontal",
+  "badge": "HISTORIA",
+  "hostVariant": "padrao",
+  "brandWatermark": true,
+  "arco": "investigacao",
+  "moldura": "nenhuma",
+  "formato": "capitulo",
+  "badgeVisible": true,
+  "durationMs": 38400,
+  "audio": {
+    "narration": "episodes/origem-natal-c01/audio/narration.mp3",
+    "captions": "episodes/origem-natal-c01/audio/captions.json"
+  },
+  "emphasis": [
+    {
+      "word": "bíblia",
+      "color": "accent"
+    },
+    {
+      "word": "25",
+      "color": "accent"
+    },
+    {
+      "word": "dezembro",
+      "color": "accent"
+    },
+    {
+      "word": "sol",
+      "color": "accent"
+    },
+    {
+      "word": "multa",
+      "color": "primary"
+    },
+    {
+      "word": "roma",
+      "color": "accent"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01_biblia",
+      "sceneType": "three_3d",
+      "startMs": 0,
+      "endMs": 3250,
+      "transitionIn": "cut",
+      "note": "GANCHO: host folheando uma Bíblia gigante na igreja",
+      "setting": "stage",
+      "biome": "igreja",
+      "sky": [
+        {
+          "atMs": 0,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 0,
+          "position": [
+            0.0,
+            2.1,
+            6.5
+          ],
+          "lookAt": [
+            0,
+            1.7,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 3100,
+          "position": [
+            0.3,
+            2.0,
+            5.2
+          ],
+          "lookAt": [
+            0,
+            1.7,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0.5,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 0,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 0,
+              "movement": "segurando"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "shape",
+          "id": "biblia",
+          "position": [
+            0.6,
+            1.5,
+            -0.3
+          ],
+          "color": "#7F1D1D",
+          "rotationY": 0.4,
+          "parts": [
+            {
+              "kind": "box",
+              "size": [
+                0.9,
+                0.18,
+                1.2
+              ],
+              "color": "#7F1D1D"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.84,
+                0.14,
+                1.14
+              ],
+              "offset": [
+                0.03,
+                0,
+                0
+              ],
+              "color": "#F4EFE6"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.08,
+                0.5,
+                0.06
+              ],
+              "offset": [
+                0,
+                0.1,
+                0
+              ],
+              "color": "#F59E0B"
+            }
+          ]
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s02_nao_esta",
+      "sceneType": "three_3d",
+      "startMs": 3250,
+      "endMs": 4784,
+      "transitionIn": "cut",
+      "note": "Close: 'Não está lá'",
+      "setting": "stage",
+      "biome": "igreja",
+      "sky": [
+        {
+          "atMs": 3250,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 3250,
+          "position": [
+            -0.4,
+            2.25,
+            4.2
+          ],
+          "lookAt": [
+            -1.2,
+            1.95,
+            0
+          ],
+          "fov": 36,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0.5,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 3250,
+              "expression": "chocado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 3250,
+              "movement": "parado"
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s03_belem",
+      "sceneType": "archival_broll",
+      "startMs": 4784,
+      "endMs": 7886,
+      "transitionIn": "flash",
+      "note": "Natividade (Fra Bartolommeo, 1504–07)",
+      "image": "episodes/origem-natal-c01/broll/natividade_bartolommeo.jpg",
+      "label": "MATEUS E LUCAS: BELÉM",
+      "credit": {
+        "title": "The Nativity",
+        "author": "Fra Bartolommeo",
+        "source": "Art Institute of Chicago",
+        "license": "CC0 (domínio público)",
+        "url": "https://www.artic.edu/artworks/184371",
+        "year": "1504–7",
+        "site": "artic.edu"
+      },
+      "kenBurns": {
+        "from": {
+          "x": 0.5,
+          "y": 0.55,
+          "scale": 1.05
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.6,
+          "scale": 1.25
+        }
+      },
+      "highlights": []
+    },
+    {
+      "id": "s04_sem_data",
+      "sceneType": "three_3d",
+      "startMs": 7886,
+      "endMs": 13977,
+      "transitionIn": "whip",
+      "note": "Três placas com interrogação surgindo",
+      "setting": "workshop",
+      "biome": "biblioteca",
+      "sky": [
+        {
+          "atMs": 7886,
+          "preset": "day"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 7886,
+          "position": [
+            0.4,
+            1.6,
+            7.2
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 13827,
+          "position": [
+            0.8,
+            1.5,
+            6.0
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 7886,
+              "expression": "desconfiado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 7886,
+              "movement": "apontando"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "sign",
+          "id": "dia",
+          "position": [
+            -0.4,
+            0,
+            -1.6
+          ],
+          "rotationY": 0.2,
+          "text": "DIA?",
+          "color": "surface",
+          "popInAtMs": 9250
+        },
+        {
+          "type": "sign",
+          "id": "mes",
+          "position": [
+            1.5,
+            0,
+            -1.6
+          ],
+          "rotationY": 0,
+          "text": "MÊS?",
+          "color": "surface",
+          "popInAtMs": 10704
+        },
+        {
+          "type": "sign",
+          "id": "est",
+          "position": [
+            3.4,
+            0,
+            -1.6
+          ],
+          "rotationY": -0.2,
+          "text": "ESTAÇÃO?",
+          "color": "surface",
+          "popInAtMs": 12272
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s05_durer",
+      "sceneType": "archival_broll",
+      "startMs": 13977,
+      "endMs": 19670,
+      "transitionIn": "flash",
+      "note": "Natividade (Dürer, 1504)",
+      "image": "episodes/origem-natal-c01/broll/natividade_durer.jpg",
+      "label": "25 DE DEZEMBRO",
+      "credit": {
+        "title": "Nativity",
+        "author": "Albrecht Dürer",
+        "source": "Art Institute of Chicago",
+        "license": "CC0 (domínio público)",
+        "url": "https://www.artic.edu/artworks/14448",
+        "year": "1504",
+        "site": "artic.edu"
+      },
+      "kenBurns": {
+        "from": {
+          "x": 0.5,
+          "y": 0.75,
+          "scale": 1.15
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.8,
+          "scale": 1.4
+        }
+      },
+      "highlights": [],
+      "hostOverlay": {
+        "corner": "bottom-left",
+        "hostVariant": "padrao",
+        "expression": "curioso",
+        "movement": "apontando",
+        "display": "sprite",
+        "scale": 1
+      }
+    },
+    {
+      "id": "s06_quem",
+      "sceneType": "three_3d",
+      "startMs": 19670,
+      "endMs": 24250,
+      "transitionIn": "zoom",
+      "note": "Cidade enfeitada à noite: quem escolheu?",
+      "setting": "city_street",
+      "biome": "cidade_pequena",
+      "sky": [
+        {
+          "atMs": 19670,
+          "preset": "night"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 19670,
+          "position": [
+            -0.3,
+            1.6,
+            7.0
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 24100,
+          "position": [
+            0.2,
+            1.5,
+            5.8
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 19670,
+              "expression": "pensativo"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 19670,
+              "movement": "parado"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "sign",
+          "id": "q",
+          "position": [
+            0.9,
+            0,
+            -1.4
+          ],
+          "rotationY": -0.2,
+          "text": "QUEM ESCOLHEU?",
+          "color": "accent",
+          "popInAtMs": 20272
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s07_pistas",
+      "sceneType": "three_3d",
+      "startMs": 24250,
+      "endMs": 29613,
+      "transitionIn": "whip",
+      "note": "Pistas: calendário de luxo e o sol romano",
+      "setting": "field",
+      "biome": "ruinas",
+      "sky": [
+        {
+          "atMs": 24250,
+          "preset": "sunset"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 24250,
+          "position": [
+            0.5,
+            1.6,
+            7.5
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 29463,
+          "position": [
+            0.0,
+            1.5,
+            6.2
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 24250,
+              "expression": "curioso"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 24250,
+              "movement": "andando"
+            }
+          ],
+          "moveTo": [
+            -0.8,
+            0,
+            0
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "shape",
+          "id": "cal",
+          "position": [
+            0.3,
+            1.0,
+            -0.4
+          ],
+          "color": "#1E3A8A",
+          "rotationY": 0.4,
+          "parts": [
+            {
+              "kind": "box",
+              "size": [
+                0.9,
+                0.18,
+                1.2
+              ],
+              "color": "#1E3A8A"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.84,
+                0.14,
+                1.14
+              ],
+              "offset": [
+                0.03,
+                0,
+                0
+              ],
+              "color": "#F4EFE6"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.08,
+                0.5,
+                0.06
+              ],
+              "offset": [
+                0,
+                0.1,
+                0
+              ],
+              "color": "#F59E0B"
+            }
+          ],
+          "popInAtMs": 25363
+        },
+        {
+          "type": "shape",
+          "id": "sol",
+          "position": [
+            1.8,
+            2.4,
+            -2.5
+          ],
+          "color": "#F59E0B",
+          "scale": 0.8,
+          "parts": [
+            {
+              "kind": "sphere",
+              "radius": 0.7,
+              "color": "#FBBF24"
+            },
+            {
+              "kind": "array",
+              "count": 8,
+              "step": [
+                0,
+                0,
+                0
+              ],
+              "offset": [
+                0,
+                0,
+                0
+              ],
+              "of": {
+                "kind": "box",
+                "size": [
+                  2.2,
+                  0.12,
+                  0.06
+                ],
+                "color": "#F59E0B"
+              }
+            }
+          ],
+          "popInAtMs": 27477
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s08_multa",
+      "sceneType": "three_3d",
+      "startMs": 29613,
+      "endMs": 32602,
+      "transitionIn": "whip",
+      "note": "Conta de nove meses; carimbo MULTA",
+      "setting": "road",
+      "biome": "cidade_pequena",
+      "sky": [
+        {
+          "atMs": 29613,
+          "preset": "storm"
+        }
+      ],
+      "camera": [
+        {
+          "atMs": 29613,
+          "position": [
+            0.0,
+            1.6,
+            6.8
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        },
+        {
+          "atMs": 32452,
+          "position": [
+            0.3,
+            1.5,
+            5.4
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "ease": "inOut"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "species": "host",
+          "hostVariant": "padrao",
+          "position": [
+            -1.6,
+            0,
+            0
+          ],
+          "facing": "right",
+          "closeUpExpression": false,
+          "expressions": [
+            {
+              "atMs": 29613,
+              "expression": "desconfiado"
+            },
+            {
+              "atMs": 31465,
+              "expression": "chocado"
+            }
+          ],
+          "movements": [
+            {
+              "atMs": 29613,
+              "movement": "parado"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "sign",
+          "id": "nove",
+          "position": [
+            0.8,
+            0,
+            -1.3
+          ],
+          "rotationY": -0.2,
+          "text": "9 MESES",
+          "color": "surface",
+          "popInAtMs": 28681
+        }
+      ],
+      "models": [],
+      "labels": [],
+      "particles": []
+    },
+    {
+      "id": "s09_roma",
+      "sceneType": "archival_broll",
+      "startMs": 32602,
+      "endMs": 38400,
+      "transitionIn": "zoom",
+      "note": "Fórum Romano (Bisson Frères, 1854/57) — gancho para o cap. 2",
+      "image": "episodes/origem-natal-c02/broll/forum_romano.jpg",
+      "label": "ROMA",
+      "credit": {
+        "title": "Forum Romanum, Rome",
+        "author": "Bisson Frères",
+        "source": "Art Institute of Chicago",
+        "license": "CC0 (domínio público)",
+        "url": "https://www.artic.edu/artworks/123657",
+        "year": "1854/57",
+        "site": "artic.edu"
+      },
+      "kenBurns": {
+        "from": {
+          "x": 0.5,
+          "y": 0.6,
+          "scale": 1.05
+        },
+        "to": {
+          "x": 0.45,
+          "y": 0.55,
+          "scale": 1.25
+        }
+      },
+      "highlights": []
+    }
+  ],
+  "graphics": [
+    {
+      "kind": "title_card",
+      "startMs": 250,
+      "endMs": 3100,
+      "y": 0.24,
+      "title": "A DATA QUE NÃO ESTÁ NA BÍBLIA",
+      "color": "surface",
+      "subtitle": "CAPÍTULO 1",
+      "cx": 0.62
+    },
+    {
+      "kind": "title_card",
+      "startMs": 17681,
+      "endMs": 19520,
+      "y": 0.24,
+      "title": "25/12",
+      "color": "accent",
+      "subtitle": "BILHÕES DE PESSOAS, O MESMO DIA",
+      "cx": 0.66
+    },
+    {
+      "kind": "title_card",
+      "startMs": 35715,
+      "endMs": 38200,
+      "y": 0.24,
+      "title": "DUAS FESTAS",
+      "color": "accent",
+      "subtitle": "NO MESMO DIA",
+      "cx": 0.66
+    }
+  ],
+  "stamps": [
+    {
+      "atMs": 31465,
+      "toMs": 32502,
+      "text": "MULTA",
+      "color": "primary",
+      "x": 0.66,
+      "y": 0.42,
+      "rotation": -8,
+      "size": 90
+    }
+  ],
+  "sfx": [
+    {
+      "id": "record_scratch",
+      "atMs": 3250,
+      "volume": 0.8,
+      "word": "não"
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 4784,
+      "volume": 0.5
+    },
+    {
+      "id": "camera_click",
+      "atMs": 6750,
+      "volume": 0.6
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 7886,
+      "volume": 0.5
+    },
+    {
+      "id": "pop_in",
+      "atMs": 9250,
+      "volume": 0.6
+    },
+    {
+      "id": "pop_in",
+      "atMs": 10704,
+      "volume": 0.6
+    },
+    {
+      "id": "pop_in",
+      "atMs": 12272,
+      "volume": 0.6
+    },
+    {
+      "id": "whoosh_heavy",
+      "atMs": 13977,
+      "volume": 0.55
+    },
+    {
+      "id": "vine_boom_soft",
+      "atMs": 17681,
+      "volume": 0.55
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 19670,
+      "volume": 0.5
+    },
+    {
+      "id": "pop_in",
+      "atMs": 20272,
+      "volume": 0.6
+    },
+    {
+      "id": "whoosh_fast",
+      "atMs": 24250,
+      "volume": 0.5
+    },
+    {
+      "id": "ding_idea",
+      "atMs": 25363,
+      "volume": 0.5
+    },
+    {
+      "id": "fire_ignite",
+      "atMs": 27477,
+      "volume": 0.5,
+      "word": "sol"
+    },
+    {
+      "id": "pop_in",
+      "atMs": 28681,
+      "volume": 0.6
+    },
+    {
+      "id": "stamp_hit",
+      "atMs": 31465,
+      "volume": 0.85,
+      "word": "multa"
+    },
+    {
+      "id": "whoosh_heavy",
+      "atMs": 32602,
+      "volume": 0.55
+    },
+    {
+      "id": "tension_riser",
+      "atMs": 35215,
+      "volume": 0.45
+    }
+  ]
+}

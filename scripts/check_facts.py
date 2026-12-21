@@ -14,7 +14,8 @@ copiado dela que a sustenta:
 O script baixa cada fonte (Wikipedia pela API de texto puro; outros sites, HTML sem tags)
 e confere:
   1. o trecho existe na fonte (ignorando acento, caixa e espaços);
-  2. todo número da afirmação aparece na fonte;
+  2. todo número da afirmação aparece na fonte (exceto em "calculo": "336 + …" — número derivado de dados da fonte,
+     com a conta escrita para o revisor frio conferir);
   3. todo número e nome próprio da narration.txt está coberto por alguma afirmação.
 
   python3 scripts/check_facts.py <slug> [--offline]
@@ -96,8 +97,8 @@ def por_extenso(texto: str) -> str:
                 elif t in _UNID and livre:
                     atual += _UNID[t]
                     fim, livre = j, False
-                elif t == "e" and not livre:
-                    livre = True
+                elif t == "e" and (not livre or atual == 0 < total):
+                    livre = True  # "quarenta e oito", "mil e setecentos"
                 elif bruto.isspace():
                     pass
                 else:
@@ -214,7 +215,7 @@ def main() -> int:
                 fonte = norm(baixar(r["fonte"], cache, a.offline))
                 if norm(f["trecho"]) not in fonte:
                     r["problemas"].append("trecho não encontrado na fonte")
-                for n in numeros(r["afirmacao"]):
+                for n in [] if f.get("calculo") else numeros(r["afirmacao"]):
                     if not tem_numero(n, fonte):
                         r["problemas"].append(f"número {n} não aparece na fonte")
             except Exception as err:  # noqa: BLE001 — relatar e seguir
@@ -231,7 +232,7 @@ def main() -> int:
     narr = ep / "narration.txt"
     if narr.exists():
         falado = por_extenso(narr.read_text(encoding="utf-8"))
-        base = norm(" ".join(f.get("afirmacao", "") + " " + f.get("trecho", "") for f in fatos))
+        base = norm(por_extenso(" ".join(f.get("afirmacao", "") + " " + f.get("trecho", "") for f in fatos)))
         for n in sorted(set(numeros(falado))):
             if n in ("0", "1"):  # ruído ("um zero", dígitos soletrados)
                 continue

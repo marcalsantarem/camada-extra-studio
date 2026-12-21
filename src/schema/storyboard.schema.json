@@ -112,8 +112,13 @@
       "type": "string",
       "enum": [
         "padrao",
-        "curto"
+        "curto",
+        "capitulo"
       ]
+    },
+    "badgeVisible": {
+      "default": true,
+      "type": "boolean"
     },
     "scoreboard": {
       "type": "object",

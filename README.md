@@ -32,6 +32,23 @@ Requisitos: Node 18+, Python 3.10+, FFmpeg. O render 3D usa WebGL via ANGLE/Swif
 
 Estúdio interativo: `npm run studio`.
 
+## Vídeo longo (7–10 min, paisagem 16:9)
+
+Skills próprias (as dos Shorts não mudam): `camada-extra-longo-embalagem` → `camada-extra-longo-roteiro` → `camada-extra-longo-diretor` → `camada-extra-longo-publicar`.
+
+Um longo `<slug>` = `episodes/<slug>/longo.json` (título, badge, trilha contínua, lista de capítulos) + um episódio comum por capítulo, `episodes/<slug>-c01/ … -cNN/` (`"format": "horizontal"`, `"formato": "capitulo"`), para reaproveitar narração, B-roll, validação, prévia e render.
+
+| Etapa | Comando | Saída |
+|---|---|---|
+| Embalagem (antes do roteiro) | skill `camada-extra-longo-embalagem` | `episodes/<slug>/embalagem.md` |
+| Roteiro + capítulos | skill `camada-extra-longo-roteiro` + `check_facts.py <slug>-cNN` | `roteiro.md`, `longo.json`, `descricao.md`, `comentario.txt`; por capítulo `narration.txt`, `broll_queries.json`, `fatos.json` |
+| B-roll e narração | `fetch_broll.py <slug>-cNN --from-file` · `audio_pipeline.py <slug>-cNN` | por capítulo |
+| Storyboards | skill `camada-extra-longo-diretor` | `episodes/<slug>-cNN/storyboard.json` |
+| Validação | `npx tsx scripts/validate_longo.ts <slug>` | 7–10 min, variedade de cenários, ritmo, regras por capítulo |
+| Render | `npx tsx scripts/render_longo.ts <slug> [--only c03]` | `out/<slug>.mp4` (trilha com ducking, -14 LUFS) + `episodes/<slug>/capitulos.txt` |
+| Capas 16:9 | `render_thumbnail.ts <slug> --format 16x9` | 3 variantes para o Testar e comparar |
+| Publicação | `python3 scripts/publish_longo.py <slug> [--dry-run]` | descrição com capítulos, fontes e créditos; capa; comentário |
+
 ## Estrutura
 
 ```

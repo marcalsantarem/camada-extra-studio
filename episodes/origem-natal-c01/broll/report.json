@@ -1,0 +1,97 @@
+{
+ "items": {
+  "natividade_giotto": {
+   "subject": "Nativity Giotto",
+   "kind": "obra",
+   "query": "Giotto Nativity Scrovegni Chapel",
+   "essential": true,
+   "status": "faltando",
+   "video": false,
+   "verificado": false,
+   "fontesSemResposta": [
+    "met",
+    "wikimedia",
+    "openverse"
+   ],
+   "files": [],
+   "confidence": [],
+   "tried": [
+    {
+     "fonte": "acervo",
+     "resultados": 1,
+     "relevantes": 0
+    },
+    {
+     "fonte": "aic",
+     "resultados": 15,
+     "relevantes": 0
+    },
+    {
+     "fonte": "wikidata",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "met",
+     "erro": "HTTPError: 410 Client Error: Gone for url: https://collectionapi.metmuseum.org/public/collection/v1/search?q=Giotto+Nativity+Scrove"
+    },
+    {
+     "fonte": "wikimedia",
+     "erro": "HTTPError: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&list=searc"
+    },
+    {
+     "fonte": "openverse",
+     "erro": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Giotto+Nativity+Scrovegni+Chapel&lic"
+    }
+   ],
+   "planoB": "presépio montado com o kit de formas na cena 3D"
+  },
+  "evangelho_manuscrito": {
+   "subject": "Gospel of Luke manuscript",
+   "kind": "documento",
+   "query": "Gospel of Luke illuminated manuscript nativity",
+   "essential": false,
+   "status": "faltando",
+   "video": false,
+   "verificado": false,
+   "fontesSemResposta": [
+    "wikimedia",
+    "openverse"
+   ],
+   "files": [],
+   "confidence": [],
+   "tried": [
+    {
+     "fonte": "acervo",
+     "resultados": 1,
+     "relevantes": 0
+    },
+    {
+     "fonte": "loc",
+     "resultados": 1,
+     "relevantes": 0
+    },
+    {
+     "fonte": "archive",
+     "resultados": 3,
+     "relevantes": 2
+    },
+    {
+     "fonte": "wikipedia",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "wikimedia",
+     "erro": "HTTPError: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&list=searc"
+    },
+    {
+     "fonte": "openverse",
+     "erro": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Gospel+of+Luke+illuminated+manuscrip"
+    }
+   ],
+   "planoB": "Bíblia gigante em 3D com página em branco"
+  }
+ },
+ "generatedAt": "2026-12-21T17:51:00"
+}
