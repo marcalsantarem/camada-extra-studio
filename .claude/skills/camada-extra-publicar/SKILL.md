@@ -53,6 +53,13 @@ Quando o usuário pedir explicitamente para enviar ou publicar um vídeo pelo no
 
 Todo vídeo tem um gancho de comentário planejado no roteiro (skill `camada-extra-roteiro` §8), com o texto exato em `episodes/<slug>/comentario.txt`. Ao publicar/agendar:
 
+O `publish_youtube.py` faz isso sozinho logo após o upload e grava o resultado em `publish.json` (`comment`: `status` postado/pendente, `commentId`, `motivo`). Comandos:
+- `python3 scripts/publish_youtube.py <slug> --only-comment` — posta (ou tenta de novo) o comentário de um vídeo já enviado.
+- `python3 scripts/publish_youtube.py --pending-comments` — posta os pendentes de todos os vídeos que já ficaram públicos (rode depois de cada horário de publicação).
+- `--no-comment` ao publicar pula a etapa.
+- O token precisa da permissão `youtube.force-ssl`; sem ela, o comentário fica pendente com esse motivo e o usuário reautoriza numa máquina com navegador.
+
+Regras:
 1. Poste o comentário do próprio canal com esse texto via YouTube Data API (`commentThreads.insert`, escopo `youtube.force-ssl`), logo após o upload/agendamento.
 2. Antes de postar, liste os comentários do vídeo e não duplique se o mesmo texto já estiver lá.
 3. Confira que o comentário existe (1 comentário do @camadaextratv) e registre o `commentId` junto do registro de publicação. Fixar não é possível pela API — não prometa fixação.

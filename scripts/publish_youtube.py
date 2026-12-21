@@ -39,6 +39,7 @@ from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
+from googleapiclient.errors import HttpError
 from googleapiclient.http import MediaFileUpload
 
 try:  # ambiente com proxy HTTP (ex.: VM): httplib2 não atravessa o proxy
@@ -80,7 +81,9 @@ TOKEN = ROOT / "token.json"
 SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
     "https://www.googleapis.com/auth/youtube.readonly",
+    "https://www.googleapis.com/auth/youtube.force-ssl",  # postar o comentário-pergunta do canal
 ]
+ESCOPO_COMENTARIO = "https://www.googleapis.com/auth/youtube.force-ssl"
 
 BADGE_CATEGORY = {
     "HISTORIA": "27",   # Education
@@ -97,14 +100,19 @@ BADGE_TAGS = {
 
 def autenticar() -> Credentials:
     creds: Credentials | None = None
+    interativo = bool(os.environ.get("DISPLAY")) or not sys.platform.startswith("linux")
     if TOKEN.exists():
-        creds = Credentials.from_authorized_user_file(str(TOKEN), SCOPES)
+        # carrega com as permissões que o token realmente tem (não força as novas)
+        creds = Credentials.from_authorized_user_file(str(TOKEN))
+        if ESCOPO_COMENTARIO not in (creds.scopes or []) and interativo:
+            print("O token não tem permissão para comentar: autorize de novo (inclui youtube.force-ssl).")
+            creds = None
     if not creds or not creds.valid:
         if creds and creds.expired and creds.refresh_token:
             try:
                 creds.refresh(Request())
             except RefreshError as err:
-                if not os.environ.get("DISPLAY") and sys.platform.startswith("linux"):
+                if not interativo:
                     raise SystemExit(
                         f"token.json expirado ou revogado ({err}).\n"
                         "Gere um novo token.json localmente com client_secret.json ou reautentique em máquina com navegador."
@@ -121,6 +129,77 @@ def autenticar() -> Credentials:
         except OSError:
             pass
     return creds
+
+
+def cliente(creds: Credentials):
+    if _RequestsHttp is not None and (os.environ.get("https_proxy") or os.environ.get("HTTPS_PROXY")):
+        return build("youtube", "v3", http=google_auth_httplib2.AuthorizedHttp(creds, http=_RequestsHttp()))
+    return build("youtube", "v3", credentials=creds)
+
+
+def _limpo(t: str) -> str:
+    return re.sub(r"\s+", " ", t).strip().casefold()
+
+
+def _comentarios_do_canal(youtube, video_id: str, canal_id: str) -> list[dict]:
+    """Comentários de primeiro nível do próprio canal no vídeo."""
+    out, token = [], None
+    while True:
+        r = youtube.commentThreads().list(
+            part="snippet", videoId=video_id, maxResults=100, textFormat="plainText", pageToken=token
+        ).execute()
+        for th in r.get("items", []):
+            c = th["snippet"]["topLevelComment"]
+            if c["snippet"].get("authorChannelId", {}).get("value") == canal_id:
+                out.append({"id": c["id"], "texto": c["snippet"].get("textOriginal") or c["snippet"].get("textDisplay", "")})
+        token = r.get("nextPageToken")
+        if not token:
+            return out
+
+
+def postar_comentario(youtube, creds: Credentials, slug: str, registro: dict) -> dict:
+    """Posta o comentário-pergunta (episodes/<slug>/comentario.txt) do próprio canal no vídeo.
+
+    Não duplica (confere os comentários do canal antes), confere depois de postar e devolve o
+    estado para o publish.json: postado (com commentId) ou pendente (com o motivo).
+    Nunca diz que postou sem conferir.
+    """
+    arq = ROOT / "episodes" / slug / "comentario.txt"
+    agora = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    if not arq.exists():
+        print(f"⚠ Sem {arq.relative_to(ROOT)}: escreva o gancho de comentário (skill camada-extra-roteiro §8).")
+        return {"status": "pendente", "motivo": "sem comentario.txt", "em": agora}
+    texto = arq.read_text(encoding="utf-8").strip()
+    estado = {"texto": texto, "em": agora}
+    if ESCOPO_COMENTARIO not in (creds.scopes or []):
+        print("⚠ Comentário pendente: o token não tem a permissão youtube.force-ssl. "
+              "Reautorize numa máquina com navegador e rode --only-comment.")
+        return {**estado, "status": "pendente", "motivo": "token sem permissão youtube.force-ssl"}
+    video_id = registro["videoId"]
+    try:
+        canal_id = youtube.channels().list(part="id", mine=True).execute()["items"][0]["id"]
+        existentes = _comentarios_do_canal(youtube, video_id, canal_id)
+        igual = next((c for c in existentes if _limpo(c["texto"]) == _limpo(texto)), None)
+        if igual:
+            print(f"✔ Comentário já estava no vídeo (id {igual['id']}); não dupliquei.")
+            return {**estado, "status": "postado", "commentId": igual["id"]}
+        r = youtube.commentThreads().insert(
+            part="snippet",
+            body={"snippet": {"videoId": video_id, "topLevelComment": {"snippet": {"textOriginal": texto}}}},
+        ).execute()
+        novo = r["snippet"]["topLevelComment"]["id"]
+        if not any(c["id"] == novo for c in _comentarios_do_canal(youtube, video_id, canal_id)):
+            print("⚠ O YouTube aceitou o comentário, mas ele ainda não aparece no vídeo; ficou como pendente de conferência.")
+            return {**estado, "status": "pendente", "motivo": "postado mas não conferido", "commentId": novo}
+    except HttpError as err:
+        motivo = getattr(err, "reason", None) or str(err)
+        print(f"⚠ Comentário pendente ({err.resp.status}): {motivo}")
+        if registro.get("publishAt") and registro["publishAt"] > agora:
+            print(f"  O vídeo só fica público em {registro.get('publishAtBrasilia')}; rode depois: "
+                  f"python3 scripts/publish_youtube.py {slug} --only-comment")
+        return {**estado, "status": "pendente", "motivo": f"{err.resp.status}: {motivo}"[:300]}
+    print(f"✔ Comentário postado e conferido (id {novo}). Fixar não é possível pela API: fixe no app, se quiser.")
+    return {**estado, "status": "postado", "commentId": novo}
 
 
 def resolve_video_and_slug(target: str) -> tuple[Path, str | None]:
@@ -337,7 +416,7 @@ def enviar(youtube, caminho: Path, meta: dict, quando: datetime) -> dict:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("target", help="slug do episódio (ex.: caneta-emagrecedora) ou caminho/nome do arquivo .mp4")
+    ap.add_argument("target", nargs="?", help="slug do episódio (ex.: caneta-emagrecedora) ou caminho/nome do arquivo .mp4")
     ap.add_argument("--title", help="sobrescreve o título escolhido (máx. 100 caracteres)")
     ap.add_argument("--description", help="sobrescreve a descrição completa")
     ap.add_argument("--dry-run", action="store_true", help="simula metadados e próximo horário sem enviar o vídeo")
@@ -346,7 +425,39 @@ def main() -> int:
     ap.add_argument("--force", action="store_true", help="permite reenviar mesmo se episodes/<slug>/publish.json já existir")
     ap.add_argument("--thumbnail", default="auto", help="auto (padrão: out/thumbs/<slug>/), none, ou caminho de um .jpg")
     ap.add_argument("--only-thumbnail", action="store_true", help="só aplica a capa ao vídeo já registrado em publish.json")
+    ap.add_argument("--only-comment", action="store_true", help="só posta o comentário-pergunta no vídeo já registrado em publish.json")
+    ap.add_argument("--pending-comments", action="store_true",
+                    help="posta os comentários pendentes de todos os episódios cujo vídeo já está público")
+    ap.add_argument("--no-comment", action="store_true", help="não posta o comentário-pergunta ao publicar")
     args = ap.parse_args()
+    if not args.target and not args.pending_comments:
+        ap.error("informe o slug/arquivo (ou use --pending-comments)")
+
+    if args.only_comment or args.pending_comments:
+        if args.pending_comments:
+            agora = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            alvos = []
+            for p in sorted((ROOT / "episodes").glob("*/publish.json")):
+                reg = json.loads(p.read_text(encoding="utf-8"))
+                if (reg.get("comment") or {}).get("status") != "postado" and reg.get("publishAt", "") <= agora:
+                    alvos.append(p.parent.name)
+            print("Pendentes:", ", ".join(alvos) or "nenhum")
+        else:
+            alvos = [args.target]
+        if args.dry_run or not alvos:
+            return 0
+        creds = autenticar()
+        youtube = cliente(creds)
+        for slug in alvos:
+            pub_record = ROOT / "episodes" / slug / "publish.json"
+            if not pub_record.exists():
+                print(f"⚠ Sem publish.json para '{slug}'.")
+                continue
+            registro = json.loads(pub_record.read_text(encoding="utf-8"))
+            print(f"— {slug}: {registro['url']}")
+            registro["comment"] = postar_comentario(youtube, creds, slug, registro)
+            pub_record.write_text(json.dumps(registro, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        return 0
 
     if args.only_thumbnail:
         slug = args.target
@@ -361,12 +472,7 @@ def main() -> int:
         if args.dry_run:
             print("[DRY-RUN] Nenhuma capa foi enviada.")
             return 0
-        creds = autenticar()
-        if _RequestsHttp is not None and (os.environ.get("https_proxy") or os.environ.get("HTTPS_PROXY")):
-            http = google_auth_httplib2.AuthorizedHttp(creds, http=_RequestsHttp())
-            youtube = build("youtube", "v3", http=http)
-        else:
-            youtube = build("youtube", "v3", credentials=creds)
+        youtube = cliente(autenticar())
         if aplicar_capa(youtube, registro["videoId"], capa):
             registro["thumbnail"] = str(capa.relative_to(ROOT)) if capa.is_relative_to(ROOT) else str(capa)
             pub_record.write_text(json.dumps(registro, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -383,11 +489,7 @@ def main() -> int:
 
     meta = build_metadata(video_path, slug, args.title, args.description)
     creds = autenticar()
-    if _RequestsHttp is not None and (os.environ.get("https_proxy") or os.environ.get("HTTPS_PROXY")):
-        http = google_auth_httplib2.AuthorizedHttp(creds, http=_RequestsHttp())
-        youtube = build("youtube", "v3", http=http)
-    else:
-        youtube = build("youtube", "v3", credentials=creds)
+    youtube = cliente(creds)
 
     minimo = datetime.now(timezone.utc) + timedelta(minutes=MARGEM_MINUTOS)
     ocupados = agendamentos(youtube)
@@ -399,6 +501,8 @@ def main() -> int:
     print(f"Horário   : {quando:%d/%m/%Y às %H:%M} (Brasília)")
     capa = resolve_thumbnail(slug, args.thumbnail)
     print(f"Capa      : {capa.relative_to(ROOT) if capa and capa.is_relative_to(ROOT) else (capa or '— (frame automático do YouTube)')}")
+    com = ROOT / "episodes" / slug / "comentario.txt" if slug else None
+    print(f"Comentário: {com.read_text(encoding='utf-8').strip() if com and com.exists() else '— (sem comentario.txt)'}")
 
     if args.dry_run:
         print("\n[DRY-RUN] Nenhum vídeo foi enviado. Descrição gerada:")
@@ -410,6 +514,8 @@ def main() -> int:
     result = enviar(youtube, video_path, meta, quando)
     if capa and aplicar_capa(youtube, result["videoId"], capa):
         result["thumbnail"] = str(capa.relative_to(ROOT)) if capa.is_relative_to(ROOT) else str(capa)
+    if slug and not args.no_comment:
+        result["comment"] = postar_comentario(youtube, creds, slug, result)
     if pub_record:
         pub_record.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"✔ Registro salvo em {pub_record.relative_to(ROOT)}")
