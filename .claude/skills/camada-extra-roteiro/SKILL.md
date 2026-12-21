@@ -11,10 +11,12 @@ Antes de escrever, leia `docs/style-guide-camada-extra.md` (seções 2, 4 e 5). 
 
 ## Entregáveis (em `episodes/<slug>/`)
 
+0. `embalagem.md`: **capa + título escolhidos ANTES do roteiro** (skill `camada-extra-capa` §5 passo 0). O roteiro existe para pagar a promessa dessa embalagem.
 1. `roteiro.md`: o roteiro anotado (formato abaixo), com `## Versões`
 1b. `versoes/`: `para-leitor.md` e `leitor-frio.md` (as 3 versões e o veredito)
 2. `narration.txt`: **só o texto falado**, sem marcações, pronto para `scripts/audio_pipeline.py`
 3. `broll_queries.json`: buscas para `scripts/fetch_broll.py --from-file`
+3a. `fatos.json`: cada afirmação falada ou em tela (nome, data, número, causa) com `fonte` (URL) e `trecho` copiado da fonte — ver "Checagem de fatos". Obrigatório.
 3b. `comentario.txt`: o **gancho de comentário** do episódio — o texto exato do comentário-pergunta que o próprio canal posta no vídeo (ver "Ofício de retenção" §8). Obrigatório em todo vídeo.
 4. **Inventário de imagens antes de fechar o texto**: rode `python3 scripts/fetch_broll.py <slug> --from-file` **antes da narração** e leia o resumo (`broll/report.json`) e a folha `broll/candidatas.jpg` (tudo o que foi achado, de relance). Depois, **revisor frio de imagens** (`camada-extra-qa/revisores-frios.md` §1): `python3 scripts/blind_broll_sheet.py <slug>` e um subagente novo descreve cada imagem sem saber o assunto; o que não bate é rejeitado e rebuscado. Para cada item `faltando`, reescreva a direção (e, se preciso, a frase) conforme o plano B abaixo. Só então gere a narração.
 
@@ -26,6 +28,7 @@ O pedido chega assim: "Faça um vídeo sobre X. Gancho: Y." Daí em diante **nin
 
 **O que o pedido fixa é fixo.** Tema, gancho, duração ou formato que vieram no pedido valem para as 3 versões. Use o gancho dado palavra por palavra, salvo se for falso: aí faça o mínimo ajuste para ficar verdadeiro, use-o assim e registre o motivo em `## Fatos`. O mesmo vale para a premissa do pedido ("plantas que não existem" vira "plantas que ninguém identificou", se é isso que as fontes dizem). O que o pedido não disse é decisão sua.
 
+0. **Aprendizados e embalagem.** Leia `docs/aprendizados.md` (gerado por `scripts/yt_analytics.py` com os dados reais do canal): os ganchos que mais seguraram e os que mais perderam nos 3 primeiros segundos, e o que rendeu por arco, moldura e capa. Use os melhores como referência de mecanismo (nunca copie a frase) e evite os padrões dos piores. Depois faça a embalagem (`embalagem.md`, skill `camada-extra-capa` §5 passo 0): as 3 versões abaixo pagam a promessa do pacote escolhido; se a pesquisa não sustentar a promessa, troque o pacote antes de escrever.
 1. **Pesquisa (recon).** Levante os fatos com fonte (`## Fatos`), o desfecho de cada evento e o que é consenso × disputa. Rode o inventário das imagens do assunto (`broll_queries.json` com os itens centrais → `fetch_broll.py`) e veja `candidatas.jpg`: as versões só se apoiam no que existe.
 2. **3 versões de ângulos diferentes.** Elas mudam o **caminho**, não as palavras: outro `arco`, outra virada (o fato que surpreende), outra punchline, outra gag principal. Ex.: uma `investigacao` (as pistas e quem tentou decifrar), uma `fim_primeiro` (começa pelo que a ciência já descobriu), uma `contagem` (3 teorias). Moldura só se passar no teste da moldura. Cada uma completa: título, gancho, texto falado final, uma linha "Na tela" por frase e o seu **gancho de comentário** (a pergunta que o canal postaria), dentro da duração. Ganchos, teste do mudo, "e aí?" e corte valem para cada versão.
 3. **Leitor frio.** Monte `versoes/para-leitor.md` (só o que o espectador vê e ouve, ordem embaralhada X/Y/Z) e chame **um subagente novo** com `leitor-frio-prompt.md` (nesta pasta). Salve a resposta em `versoes/leitor-frio.md`.
@@ -234,6 +237,23 @@ Quando uma imagem real não existe, a cena **muda de direção**. Ela não ganha
 
 **Proibido como plano B:** totem, bloco, silhueta, boneco genérico ou placa com o nome no lugar da pessoa ou do objeto; foto de banco de imagens representando alguém real; imagem aleatória "parecida". O `validate_storyboard` dá **erro** quando a narração cita um item `faltando` e a cena mostra um substituto desses.
 
+## Checagem de fatos (precisão)
+
+Erro de data, número ou nome derruba a credibilidade nos comentários. Por isso todo fato do roteiro é conferido contra a fonte, por máquina e por um revisor frio.
+
+1. **`fatos.json`** — uma entrada por afirmação do texto falado e do texto em tela:
+   ```json
+   [{"afirmacao": "O voo decolou de Marabá em 3/9/1989",
+     "fonte": "https://pt.wikipedia.org/wiki/Voo_Varig_254",
+     "trecho": "em 3 de setembro de 1989",
+     "status": "consenso"}]
+   ```
+   - `trecho`: copiado **literalmente** da fonte (curto, 3–20 palavras), é o que prova a afirmação. Nada de paráfrase.
+   - Fontes preferidas: Wikipedia pt/en (a do idioma que traz o dado), Wikidata, sites oficiais e acervos (museus, NASA, LoC). Evite blogs e agregadores.
+   - `status: "disputa"` quando as fontes divergem: o roteiro não afirma isso como fato (usa "suspeitaram", "dizem").
+2. **Máquina:** `python3 scripts/check_facts.py <slug>` baixa as fontes e confere se cada trecho existe na fonte, se os números da afirmação aparecem nela e se todo número e nome falado na `narration.txt` (inclusive por extenso: "quarenta e oito") tem uma afirmação. Zero ✖ e zero ⚠ antes da narração; um nome comum que o script confunda com nome próprio pode ficar, com o motivo em `## Fatos`.
+3. **Revisor frio de fatos:** um subagente novo recebe só a `narration.txt`, o texto em tela e o `fatos.json` (sem o resto do roteiro) e responde, frase por frase: a frase diz **exatamente** o que o trecho prova? Aponta exagero, arredondamento, causa disputada dita como certa, data ou número trocado. Corrija tudo o que ele apontar e rode o script de novo.
+
 ## Checklist antes de entregar
 
 - [ ] 3 versões de ângulos diferentes lidas pelo leitor frio; escolha dele aplicada com as correções, registrada em `## Versões`
@@ -249,7 +269,10 @@ Quando uma imagem real não existe, a cena **muda de direção**. Ela não ganha
 - [ ] `## Por que compartilhar` preenchido
 - [ ] `## Gancho de comentário` com candidatos, escolhido e nota do leitor frio sobre a pergunta (meta ≥ 8); texto exato salvo em `comentario.txt`
 - [ ] 2–3 gags visuais com texto em prop ou motion graphic expressivo (`camada-extra-motion`)
+- [ ] `embalagem.md` feito antes do roteiro; o roteiro paga a promessa da capa + título escolhidos
+- [ ] `docs/aprendizados.md` lido (quando existir); gancho escolhido com mecanismo dos que seguraram, não dos que perderam
 - [ ] Seção `## Fatos` com fonte verificável para todos os nomes, datas e números
+- [ ] `fatos.json` completo; `check_facts.py` sem ✖ nem ⚠; revisor frio de fatos sem apontamentos pendentes
 - [ ] Pergunta de virada + nome do fenômeno + explicação com fato verificável
 - [ ] 30–40% do tempo em BROLL / BROLL+HOST, cada foto com query (`subject`, `kind`, `alt`)
 - [ ] Inventário rodado antes da narração; todo item essencial tem `planoB`, e o que veio `faltando` já está redirigido no roteiro

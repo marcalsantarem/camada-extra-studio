@@ -18,7 +18,8 @@ Requisitos: Node 18+, Python 3.10+, FFmpeg. O render 3D usa WebGL via ANGLE/Swif
 
 | Passo | Comando / skill | Saída |
 |---|---|---|
-| 1. Roteiro | skill `camada-extra-roteiro` | `episodes/<slug>/roteiro.md`, `narration.txt`, `broll_queries.json` |
+| 0. Embalagem | skill `camada-extra-capa` §5 passo 0 (antes do roteiro) | `episodes/<slug>/embalagem.md` (capa + título + promessa) |
+| 1. Roteiro | skill `camada-extra-roteiro` + `python3 scripts/check_facts.py <slug>` | `episodes/<slug>/roteiro.md`, `narration.txt`, `broll_queries.json`, `fatos.json` |
 | 2. Inventário de imagens | `python3 scripts/fetch_broll.py <slug> --from-file` (antes da narração) | `broll/*.jpg`/`*.mp4`, `broll/report.json`, `broll/candidatas.jpg`, `broll/manifest.json`, `assets/CREDITS.md` |
 | 3. Narração | `python3 scripts/audio_pipeline.py <slug> [--duracao 30]` | `audio/narration.mp3` (-14 LUFS), `audio/captions.json` |
 | 4. Storyboard | skill `camada-extra-diretor` | `storyboard.json` |
@@ -27,6 +28,7 @@ Requisitos: Node 18+, Python 3.10+, FFmpeg. O render 3D usa WebGL via ANGLE/Swif
 | 7. Render | `npm run render <slug>` (valida antes e confere a duração) | MP4 1080x1920 30fps em `out/<slug>.mp4` |
 | 8. QA | skill `camada-extra-qa` | `episodes/<slug>/qa/report.md` |
 | 9. Publicação | skill `camada-extra-publicar` / `python3 scripts/publish_youtube.py <slug>` | agendamento 12h/17h/20h30 (Brasília; 9h especial e 15h curinga com `--slot`) + `episodes/<slug>/publish.json` |
+| 10. Aprendizados | `python3 scripts/yt_analytics.py` (semanal) | `docs/aprendizados.md`, `episodes/<slug>/metricas.json` |
 
 Estúdio interativo: `npm run studio`.
 

@@ -1,6 +1,6 @@
 ---
 name: camada-extra-capa
-description: Cria capas e thumbnails do Camada Extra com foco em gatilhos de clique — conceito antes do design (gatilho emocional, pergunta visual, anomalia), arquétipos de capa para história/ciência/mistério, herói 3D recortado com contorno de adesivo, fundos dramáticos (raios, B-roll em duotom), "prova real" de arquivo, efeitos e texto com volume — em 9:16 (capa de Short) e 16:9 (thumbnail de vídeo longo), com teste do relance em 168×94, P&B e até 3 conceitos para A/B. Use ao planejar a embalagem de um vídeo (antes do roteiro em vídeos longos), ao terminar um episódio, quando pedirem capa/thumbnail/miniatura, ou para refazer a capa de um vídeo publicado.
+description: Cria capas e thumbnails do Camada Extra com foco em gatilhos de clique — conceito antes do design (gatilho emocional, pergunta visual, anomalia), arquétipos de capa para história/ciência/mistério, herói 3D recortado com contorno de adesivo, fundos dramáticos (raios, B-roll em duotom), "prova real" de arquivo, efeitos e texto com volume — em 9:16 (capa de Short) e 16:9 (thumbnail de vídeo longo), com teste do relance em 168×94, P&B e até 3 conceitos para A/B. Use ao planejar a embalagem de um vídeo (SEMPRE antes do roteiro: embalagem.md), ao terminar um episódio, quando pedirem capa/thumbnail/miniatura, ou para refazer a capa de um vídeo publicado.
 ---
 
 # Capas e thumbnails — Camada Extra
@@ -64,10 +64,15 @@ Pipeline: `episodes/<slug>/thumbnail.json` (schema `src/schema/thumbnail.types.t
   - A cena 3D desfocada.
   - **Nunca** o cenário cru e poluído.
 - **Efeitos** (`fx`): `speed_lines` (sempre **atrás** do objeto, no sentido contrário ao movimento), `impact` (estouro atrás do herói), `circle` (destaque), `sparkles`. No máximo 2 por capa.
-- **Texto:** 0–4 palavras, Space Grotesk 700 com **volume** (`textStyle: "extrude"`), leve inclinação (`rotate` ±4°).
+- **Texto:** 0–3 palavras (o validador barra 4+), fonte bem grossa, Space Grotesk 700 com **volume** (`textStyle: "extrude"`), leve inclinação (`rotate` ±4°).
   - 1ª linha `surface`, 2ª `accent`.
   - Data ou número numa caixa `primary`.
   - **Texto não repete o título** (o validador barra) e adiciona **tensão ou contexto** que a imagem não dá.
+- **Rosto que reage** (padrão em toda capa; o render avisa quando falta):
+  - Um rosto com expressão **exagerada** — `chocado`, `furioso`, `suando_frio`, `desconfiado` (host, `display: "expression"`) ou `gritando`/`chocado`/`olhar_fixo` no personagem 3D do herói (`hero.patch.characters[].expressions`). `neutro` e `curioso` não contam.
+  - O rosto **olha para o objeto** (use `flip` no host): o olhar do espectador segue o olhar do personagem até a anomalia.
+  - Rosto grande (cabeça ≥ 15% da altura no 9:16), nunca coberto pelo texto. Uma reação só: a emoção do rosto é o gatilho dominante, não compete com ele.
+  - Exceção: quando o objeto sozinho já é a anomalia mais forte e o rosto o esconderia. Diga isso no `note`.
 - **Cores:**
   - Base escura (azul-noite) + herói claro + **âmbar** como destaque, numa proporção 60-30-10.
   - Vermelho da marca só em detalhes (caixa, anel, selo), nunca dominante: some na interface do YouTube.
@@ -79,7 +84,13 @@ Pipeline: `episodes/<slug>/thumbnail.json` (schema `src/schema/thumbnail.types.t
 
 ## 5. Processo
 
-1. **Promessa** (`promise`): uma frase que o vídeo cumpre.
+**0. A capa nasce ANTES do roteiro** (`episodes/<slug>/embalagem.md`). Com a pauta em mãos e antes de escrever o roteiro:
+   - Escreva **3 pacotes capa + título** de gatilhos/arquétipos diferentes. Cada um: título (≤ 60 caracteres), descrição da imagem em 1 frase (a anomalia + o rosto reagindo), texto da capa (≤ 3 palavras), gatilho, arquétipo, e a promessa que o vídeo terá de pagar.
+   - Um **leitor frio** (subagente novo, só os 3 pacotes, sem o tema explicado) escolhe em qual clicaria e por quê, com nota 0–10. Meta ≥ 8; abaixo, reescreva a partir da crítica (máx. 3 rodadas).
+   - Registre em `embalagem.md`: os 3 pacotes, o escolhido, a nota e a **promessa**. O roteiro é escrito para **pagar essa promessa** (skill `camada-extra-roteiro`, passo 0); o `thumbnail.json` nasce do pacote escolhido (o `note` cita gatilho e arquétipo).
+   - Se, ao escrever o roteiro, os fatos não sustentarem a promessa, volte aqui e troque o pacote — nunca entregue uma capa que o vídeo não paga.
+
+1. **Promessa** (`promise`): uma frase que o vídeo cumpre (a de `embalagem.md`).
 2. **Gatilho dominante + arquétipo.** Escreva-os no `note` de cada variante.
 3. **3 conceitos diferentes.** Para vídeo longo, as variantes mudam **o gatilho ou o arquétipo**, não a cor: são ideias diferentes. Para Short (sem A/B), gere 2–3; o revisor frio do passo 7b escolhe (`chosen`) e o motivo vai no `note`.
 4. **Título como par:** a capa **mostra**, o título **conta**. Teste a frase "capa + título" em voz alta: juntos devem formar uma pergunta irresistível.
@@ -104,7 +115,8 @@ Pipeline: `episodes/<slug>/thumbnail.json` (schema `src/schema/thumbnail.types.t
    - [ ] **Pergunta:** a capa abre uma pergunta específica (e não só nomeia o assunto).
    - [ ] **Um gatilho dominante**, sem competir com outro.
    - [ ] **Herói inteiro**, 40–60%, separado do fundo. O P&B continua legível.
-   - [ ] **Texto:** ≤ 4 palavras, não repete o título, legível no 168×94.
+   - [ ] **Rosto reagindo:** um rosto com expressão forte olha para o objeto.
+   - [ ] **Texto:** ≤ 3 palavras, não repete o título, legível no 168×94.
    - [ ] **Canto inferior direito livre.**
    - [ ] **Promessa:** tudo o que aparece está no vídeo; não há afirmação falsa.
 7b. **Revisor frio de capa + título** (`camada-extra-qa/revisores-frios.md` §3): `python3 scripts/feed_mock.py <slug> --titulo "…"` monta as variantes como no feed, em ordem embaralhada; um subagente novo escolhe em qual clicaria. A escolha dele vira `chosen` (salvo se a capa promete o que o vídeo não mostra). Sem perguntar ao usuário.
@@ -116,7 +128,8 @@ Pipeline: `episodes/<slug>/thumbnail.json` (schema `src/schema/thumbnail.types.t
 ## 6. Aprender com os dados
 
 - **Vídeo longo:** rode Test & Compare com os 3 conceitos e anote o vencedor e o gatilho em `episodes/<slug>/thumbnail.json` (`note`).
-- **Shorts:** compare a taxa de cliques entre episódios por arquétipo. A cada ~10 vídeos, promova o arquétipo vencedor a padrão e rebaixe o perdedor.
+- **Shorts:** `python3 scripts/yt_analytics.py` gera `docs/aprendizados.md` com views, % assistido e retenção por gatilho, arquétipo e "capa com rosto reagindo". Leia antes de montar a embalagem. Para isso funcionar, o `note` da variante escolhida traz `gatilho: <x>; arquétipo: <y>`.
+- Compare entre episódios por arquétipo. A cada ~10 vídeos, promova o arquétipo vencedor a padrão e rebaixe o perdedor.
 
 ## Erros comuns
 

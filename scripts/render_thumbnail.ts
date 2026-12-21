@@ -34,6 +34,24 @@ if (!parsed.success) {
   process.exit(1);
 }
 const file = parsed.data;
+
+// rosto reagindo: capa com rosto expressivo olhando para o objeto tende a ganhar o clique
+const FORTES = new Set(["chocado", "furioso", "suando_frio", "gritando", "em_panico", "desconfiado", "olhar_fixo", "triste"]);
+const temReacao = (v: (typeof file.variants)[number]) => {
+  const hostOk = Object.values(v.layouts).some(
+    (L) => L?.host && (L.host.display === "expression" ? FORTES.has(L.host.expression) : L.host.movement === "em_panico"),
+  );
+  const chars = (v.hero?.patch?.characters ?? []) as Array<{ expressions?: Array<{ expression?: string }>; expression?: string }>;
+  const heroOk = chars.some((c) => FORTES.has(c.expression ?? "") || (c.expressions ?? []).some((e) => FORTES.has(e.expression ?? "")));
+  return hostOk || heroOk;
+};
+for (const v of file.variants) {
+  if (!temReacao(v))
+    console.warn(`⚠ variante ${v.id}: sem rosto reagindo (expressão forte no host ou no personagem do herói) — veja camada-extra-capa §4 "Rosto que reage"`);
+  if (!v.note || !/gatilho/i.test(v.note)) console.warn(`⚠ variante ${v.id}: note sem o gatilho/arquétipo (venha de embalagem.md)`);
+}
+if (!existsSync(resolve(ROOT, "episodes", slug, "embalagem.md")))
+  console.warn("⚠ sem episodes/" + slug + "/embalagem.md — a capa deve nascer antes do roteiro (camada-extra-capa §5)");
 const outDir = resolve(ROOT, "out/thumbs", slug);
 mkdirSync(outDir, { recursive: true });
 

@@ -3,7 +3,7 @@ import { HostExpression, HostMovement, HostVariant, ThreeScene } from "./storybo
 
 /**
  * Capas do Camada Extra (episodes/<slug>/thumbnail.json).
- * Uma capa = 1 fundo (cena 3D do episódio ou B-roll) + até 4 palavras + elemento direcional opcional.
+ * Uma capa = 1 fundo (cena 3D do episódio ou B-roll) + até 3 palavras + elemento direcional opcional.
  * Cada variante sai em 16:9 (1280×720, vídeo longo/compartilhamento) e/ou 9:16 (1080×1920, capa de Short).
  */
 const Vec2 = z.tuple([z.number(), z.number()]);
@@ -159,7 +159,7 @@ export const ThumbVariant = z.object({
   background: ThumbBackground,
   backdropFx: BackdropFx.optional(),
   hero: ThumbHero.optional(),
-  /** 0–4 palavras no total, divididas em 1–2 linhas. Vazio = capa só com imagem. */
+  /** 0–3 palavras no total, divididas em 1–2 linhas. Vazio = capa só com imagem. */
   lines: z.array(ThumbLine).max(3).default([]),
   layouts: z.object({ "16x9": ThumbLayout.optional(), "9x16": ThumbLayout.optional() }),
 });
@@ -187,7 +187,7 @@ export const ThumbnailFile = z
     const titleWords = new Set(norm(t.videoTitle).split(/\s+/).filter((w) => w.length > 3));
     t.variants.forEach((v, i) => {
       const words = v.lines.flatMap((l) => norm(l.text).split(/\s+/).filter(Boolean));
-      if (words.length > 4) ctx.addIssue({ code: "custom", path: ["variants", i, "lines"], message: `variante ${v.id}: ${words.length} palavras (máx. 4)` });
+      if (words.length > 3) ctx.addIssue({ code: "custom", path: ["variants", i, "lines"], message: `variante ${v.id}: ${words.length} palavras (máx. 3)` });
       const rep = words.filter((w) => titleWords.has(w));
       if (rep.length > 0)
         ctx.addIssue({ code: "custom", path: ["variants", i, "lines"], message: `variante ${v.id}: repete o título (${rep.join(", ")}) — a capa mostra, o título conta` });
