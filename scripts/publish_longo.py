@@ -73,6 +73,8 @@ def metadados(slug: str) -> dict:
         partes += ["", "Imagens de arquivo:", *creditos]
     partes += ["", "Inscreva-se no Camada Extra (@camadaextratv) para mais histórias reais.", "", f"#CamadaExtra {HASHTAGS.get(badge, '#Historia')} #Documentario"]
     descricao = "\n".join(partes)
+    if len(descricao) > 5000:  # não coube: créditos sem o link (título, autor e licença ficam)
+        descricao = "\n".join(x.rsplit(" — ", 1)[0] if x in creditos and " — http" in x else x for x in partes)
     if len(descricao) > 5000:  # limite do YouTube: corta os créditos excedentes, nunca os capítulos
         descricao = descricao[:4950].rsplit("\n", 1)[0] + "\n(créditos completos em assets/CREDITS.md)"
     return {
