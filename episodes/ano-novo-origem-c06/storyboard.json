@@ -86,7 +86,7 @@
      ],
      "text": "Lyon: Natal",
      "atMs": 5150,
-     "size": 22
+     "size": 27
     },
     {
      "at": [
@@ -95,7 +95,8 @@
      ],
      "text": "Vienne: 25 de março",
      "atMs": 7850,
-     "size": 22
+     "size": 27,
+     "side": "left"
     }
    ]
   },
@@ -375,14 +376,14 @@
     },
     {
      "type": "model",
-     "model": "lp.mini_female_b",
+     "model": "lp.blocky_e",
      "position": [
-      0.75,
+      0.65,
       0.32,
-      -0.2
+      -0.25
      ],
-     "height": 1.55,
-     "rotationY": -0.35
+     "height": 1.35,
+     "rotationY": -0.3
     },
     {
      "type": "panel",
@@ -455,7 +456,8 @@
     "x": 0.5,
     "y": 0.45,
     "scale": 1.35
-   }
+   },
+   "look": "vivo"
   },
   {
    "id": "londres",
@@ -944,7 +946,7 @@
     },
     {
      "atMs": 56900,
-     "lon": -176,
+     "lon": 184,
      "lat": -15,
      "alt": 1.3,
      "tilt": 0.1
@@ -1145,7 +1147,7 @@
     ],
     "angle": 0.62
    },
-   "fov": 31,
+   "fov": 34,
    "blur": 1.2
   },
   {
@@ -1153,24 +1155,25 @@
    "sceneType": "photo",
    "startMs": 70200,
    "endMs": 74950,
-   "image": "episodes/ano-novo-origem-c06/broll/colunata.jpg",
+   "image": "episodes/ano-novo-origem-c06/broll/senador.jpg",
    "credit": {
-    "title": "A Colonnade in Ruins",
-    "author": "Hubert Robert",
+    "title": "Marble portrait bust of a man",
+    "author": "Autor desconhecido",
     "source": "The Met",
     "license": "CC0",
-    "url": "https://www.metmuseum.org/art/collection/search/437475"
+    "url": "https://www.metmuseum.org/art/collection/search/248118"
    },
    "from": {
-    "x": 0.4,
-    "y": 0.5,
+    "x": 0.5,
+    "y": 0.25,
     "scale": 1.05
    },
    "to": {
-    "x": 0.6,
-    "y": 0.5,
-    "scale": 1.2
-   }
+    "x": 0.5,
+    "y": 0.22,
+    "scale": 1.3
+   },
+   "look": "contraste"
   },
   {
    "id": "r_cesar",
@@ -2012,9 +2015,9 @@
   {
    "startMs": 48200,
    "endMs": 52700,
-   "text": "14 de janeiro de 1890",
-   "eyebrow": "Baía de Guanabara",
-   "size": 44
+   "text": "Festa nacional",
+   "eyebrow": "Brasil, 14 de janeiro de 1890",
+   "size": 48
   },
   {
    "startMs": 55400,
@@ -2030,25 +2033,32 @@
    "size": 44
   },
   {
-   "startMs": 72350,
+   "startMs": 71800,
    "endMs": 74750,
-   "text": "153 a.C.",
-   "eyebrow": "A pressa",
+   "text": "O Senado",
+   "eyebrow": "153 a.C. · a pressa",
    "size": 50
   },
   {
    "startMs": 75750,
    "endMs": 78950,
-   "text": "45 a.C.",
-   "eyebrow": "A reforma",
+   "text": "Júlio César",
+   "eyebrow": "45 a.C. · a reforma",
    "size": 50
   },
   {
    "startMs": 80400,
    "endMs": 83450,
-   "text": "1564",
-   "eyebrow": "A volta",
+   "text": "Carlos IX",
+   "eyebrow": "1564 · a volta",
    "size": 50
+  },
+  {
+   "startMs": 92600,
+   "endMs": 95800,
+   "text": "O muro de Segeda",
+   "eyebrow": "Inacabado",
+   "size": 46
   }
  ],
  "sounds": [
