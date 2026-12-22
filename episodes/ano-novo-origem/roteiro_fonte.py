@@ -4,7 +4,7 @@ from pathlib import Path
 R = Path(__file__).resolve().parents[2]; S = "ano-novo-origem"
 TIT = "Quem decidiu que o ano começa em 1º de janeiro?"
 CAPA = 'Capa: o rosto de Júlio César em mármore, bem de perto; um personagem de desenho com cara de susto; texto "445 DIAS" e tarja vermelha "UM ANO SÓ".'
-COMENT = "Pegou a estrada para o ano passado: o que você faria diferente lá? 🐎"
+COMENT = "2026 merecia 445 dias ou você encurtava ele? 👀"
 # (título, papel, [(fala, na tela, tipo)])
 C = [
 ("Um ano de 445 dias", "gancho", [

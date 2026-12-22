@@ -83,7 +83,7 @@ Arco: investigacao · Moldura: nenhuma
 Pergunta 1 → cap. 2 · pergunta 2 → cap. 3 · pergunta 3 → cap. 6 · promessa → cap. 5
 
 ## Gancho de comentário
-Pegou a estrada para o ano passado: o que você faria diferente lá? 🐎
+2026 merecia 445 dias ou você encurtava ele? 👀
 
 ## Fatos
 Um `fatos.json` por capítulo, com fonte e trecho. Pontos que o roteiro trata com cuidado:
