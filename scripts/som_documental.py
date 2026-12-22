@@ -130,7 +130,9 @@ def main() -> int:
     # abaixa sob a voz: segue a envoltória da narração
     voz = np.zeros((n, 2))
     v = carregar(ROOT / sb["audio"]["narration"])
-    voz[: min(n, len(v))] = v[:n]
+    a0 = int(sb["audio"].get("delayMs", 0) / 1000 * SR)
+    v = v[: max(0, n - a0)]
+    voz[a0 : a0 + len(v)] = v
     env = np.sqrt(np.maximum(grave(np.square(voz).mean(1, keepdims=True), 4), 1e-9))
     mix *= 0.68 * (0.55 + 0.45 / (1 + env / 0.03 * 0.9))
     dif = 20 * np.log10(np.sqrt((voz**2).mean()) / np.sqrt((mix**2).mean()))

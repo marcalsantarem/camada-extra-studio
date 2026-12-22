@@ -26,6 +26,7 @@ const Credito: React.FC<{ c: Credit }> = ({ c }) => (
 
 const LOOK: Record<SceneOf<"photo">["look"], { filter: string; grade?: string }> = {
   natural: { filter: "saturate(.82) contrast(1.1) brightness(.8)" },
+  vivo: { filter: "saturate(1.3) contrast(1.08) brightness(.9)" }, // quando a fala aponta uma cor da foto
   escuro: { filter: "saturate(.8) contrast(1.18) brightness(.64)" },
   noite: { filter: "brightness(.5) saturate(.55) contrast(1.3)", grade: "linear-gradient(to bottom, rgba(14,18,44,.55), rgba(190,88,40,.28) 75%, rgba(5,7,11,.4))" },
   sepia: { filter: "sepia(.25) contrast(1.15) brightness(.72)" },

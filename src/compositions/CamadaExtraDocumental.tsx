@@ -1,5 +1,5 @@
 import type { Caption } from "@remotion/captions";
-import { AbsoluteFill, Audio, type CalculateMetadataFunction, interpolate, staticFile } from "remotion";
+import { AbsoluteFill, Audio, type CalculateMetadataFunction, interpolate, Sequence, staticFile } from "remotion";
 import { z } from "zod";
 import { DynamicCaptions, useCaptions } from "../components/overlay/DynamicCaptions";
 import { FlyoverScene, PageScene, PhotoScene, PortraitScene } from "../components/documental/fotos";
@@ -65,11 +65,13 @@ export const CamadaExtraDocumental: React.FC<Props> = ({ storyboard, sharpness =
         })}
         <Textos texts={sb.texts} />
         <Camadas layers={sb.layers} scenes={sb.scenes} />
-        {sb.burnedCaptions && <Legendas path={sb.audio.captions} />}
         <Grao />
         {/* capítulos entram e saem do preto: a junção fica invisível */}
         <AbsoluteFill style={{ background: "#000", opacity: Math.max(interpolate(ms, [0, 260], [0.7, 0], { extrapolateRight: "clamp" }), interpolate(ms, [sb.durationMs - 420, sb.durationMs - 40], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })) }} />
-        <Audio src={staticFile(sb.audio.narration)} />
+        <Sequence from={msToFrames(sb.audio.delayMs, sb.fps)} layout="none">
+          <Audio src={staticFile(sb.audio.narration)} />
+          {sb.burnedCaptions && <Legendas path={sb.audio.captions} />}
+        </Sequence>
         {sb.audio.ambience && <Audio src={staticFile(sb.audio.ambience)} />}
       </AbsoluteFill>
     </Sharpness.Provider>

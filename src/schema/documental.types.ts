@@ -35,7 +35,7 @@ const Photo = Base.extend({
   from: z.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1), scale: z.number().min(1).max(4) }).default({ x: 0.5, y: 0.5, scale: 1.06 }),
   to: z.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1), scale: z.number().min(1).max(4) }).default({ x: 0.5, y: 0.5, scale: 1.18 }),
   rotate: Faixa.default([0, 0]),
-  look: z.enum(["natural", "escuro", "noite", "sepia", "contraste"]).default("natural"),
+  look: z.enum(["natural", "escuro", "noite", "sepia", "contraste", "vivo"]).default("natural"),
 });
 
 /** Retrato em duas camadas (pessoa na frente, fundo atrás). Gere os recortes com scripts/recorte_retrato.py. */
@@ -90,6 +90,8 @@ const ObjBase = z.object({
   rotationY: z.number().default(0),
   /** trajetória: o objeto vai de chave em chave (substitui position). */
   moves: z.array(z.object({ atMs: Ms, position: Vec3 })).default([]),
+  /** inclinação lateral ao longo do tempo, em radianos (gangorra, prato de balança, avião em curva). */
+  tilt: Chaves.optional(),
   fromMs: Ms.optional(),
   untilMs: Ms.optional(),
 });
@@ -99,7 +101,7 @@ export const MaquetteObject = z.discriminatedUnion("type", [
     type: z.literal("host"),
     variant: z.enum(DOC_VARIANTS),
     poses: z.array(z.object({ atMs: Ms, pose: z.enum(HOST_MOVEMENTS) })).min(1),
-    scale: z.number().min(0.3).max(1.6).default(1),
+    scale: z.number().min(0.3).max(2.4).default(1),
     flip: z.boolean().default(false),
     lit: z.number().min(0).max(0.6).default(0.18).describe("brilho próprio: 0 = só a luz da cena (silhueta quando ela está apagada)"),
   }),
@@ -113,9 +115,10 @@ export const MaquetteObject = z.discriminatedUnion("type", [
     glow: z.number().min(0).max(4).default(0),
     repeat: z.object({ count: z.number().int().min(1).max(60), step: Vec3 }).optional(),
   }),
-  ObjBase.extend({ type: z.literal("image"), image: z.string(), height: z.number().default(1.6), tilt: z.number().default(0).describe("inclinação para trás, em radianos") }),
-  ObjBase.extend({ type: z.literal("book"), left: z.string(), right: z.string(), scale: z.number().default(0.86), tilt: z.number().default(-0.62) }),
+  ObjBase.extend({ type: z.literal("image"), image: z.string(), height: z.number().default(1.6), lean: z.number().default(0).describe("inclinação para trás, em radianos") }),
+  ObjBase.extend({ type: z.literal("book"), left: z.string(), right: z.string(), scale: z.number().default(0.86), lean: z.number().default(-0.62) }),
   ObjBase.extend({ type: z.literal("radar") }),
+  ObjBase.extend({ type: z.literal("fan"), scale: z.number().default(1), power: Chaves.default([{ atMs: 0, value: 1 }]).describe("1 = girando forte; 0 = parado (muda ao longo do tempo)") }),
   ObjBase.extend({
     type: z.literal("crowd"),
     models: z.array(z.string()).min(1).max(4),
@@ -212,6 +215,8 @@ export const Documental = z
     audio: z.object({
       narration: z.string(),
       captions: z.string(),
+      /** silêncio antes da fala (a cartela do capítulo respira). Os tempos do storyboard = tempo da legenda + delayMs. */
+      delayMs: Ms.default(0),
       /** gerado por scripts/som_documental.py (grave contínuo + sounds[], já abaixados sob a voz). */
       ambience: z.string().optional(),
     }),

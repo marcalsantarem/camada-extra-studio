@@ -87,7 +87,7 @@ const ImageObject: React.FC<{ o: Of<"image"> }> = ({ o }) => {
   if (!t) return null;
   const w = o.height * aspectOf(t);
   return (
-    <group position={[0, (o.height / 2) * Math.cos(o.tilt) + 0.06, 0]} rotation={[-o.tilt, 0, 0]}>
+    <group position={[0, (o.height / 2) * Math.cos(o.lean) + 0.06, 0]} rotation={[-o.lean, 0, 0]}>
       <mesh position={[0, 0, -0.04]} castShadow><boxGeometry args={[w + 0.14, o.height + 0.14, 0.07]} /><meshStandardMaterial color="#1B2129" roughness={0.5} /></mesh>
       <mesh receiveShadow><planeGeometry args={[w, o.height]} /><meshStandardMaterial map={t} roughness={0.9} /></mesh>
     </group>
@@ -113,13 +113,35 @@ const BookObject: React.FC<{ o: Of<"book"> }> = ({ o }) => {
   return (
     <>
       <mesh position={[0, 0.45, -0.1]} castShadow receiveShadow><cylinderGeometry args={[0.28, 0.5, 0.9, 40]} /><meshStandardMaterial color="#20262E" roughness={0.5} /></mesh>
-      <group position={[0, 1.35, 0]} rotation={[o.tilt, 0, 0]} scale={o.scale}>
+      <group position={[0, 1.35, 0]} rotation={[o.lean, 0, 0]} scale={o.scale}>
         <mesh position={[0, 0, -0.05]} castShadow receiveShadow><boxGeometry args={[3.16, 2.14, 0.06]} /><meshStandardMaterial color="#6B4A2C" roughness={0.8} /></mesh>
         {[-1, 1].map((d) => <mesh key={d} position={[d * 0.77, 0, -0.01]} castShadow><boxGeometry args={[1.5, 1.98, 0.05]} /><meshStandardMaterial color="#CDBB97" roughness={1} /></mesh>)}
         {l && <mesh geometry={L} castShadow receiveShadow><meshStandardMaterial map={l} side={THREE.DoubleSide} roughness={0.95} /></mesh>}
         {r && <mesh geometry={R} castShadow receiveShadow><meshStandardMaterial map={r} side={THREE.DoubleSide} roughness={0.95} /></mesh>}
       </group>
     </>
+  );
+};
+/** ventilador de coluna virado para +x; a força muda no tempo e as pás desaceleram junto */
+const FanObject: React.FC<{ o: Of<"fan"> }> = ({ o }) => {
+  const ms = useMs();
+  let giro = 0; // integra a velocidade: o ângulo não salta quando a força muda
+  for (let t = 0; t < ms; t += 40) giro += valueAt(o.power, t) * 0.55;
+  const aro = (r: number, x: number) => <mesh position={[x, 0, 0]} rotation={[0, Math.PI / 2, 0]} castShadow><torusGeometry args={[r, 0.022, 10, 48]} /><meshStandardMaterial color="#D8D2C6" roughness={0.4} metalness={0.3} /></mesh>;
+  return (
+    <group scale={o.scale}>
+      <mesh position={[0, 0.05, 0]} castShadow><cylinderGeometry args={[0.36, 0.42, 0.1, 32]} /><meshStandardMaterial color="#D8D2C6" roughness={0.5} /></mesh>
+      <mesh position={[0, 0.65, 0]} castShadow><cylinderGeometry args={[0.04, 0.05, 1.2]} /><meshStandardMaterial color="#8D949E" /></mesh>
+      <group position={[0, 1.45, 0]}>
+        <mesh position={[-0.14, 0, 0]} rotation={[0, 0, Math.PI / 2]} castShadow><cylinderGeometry args={[0.13, 0.16, 0.3, 24]} /><meshStandardMaterial color="#D8D2C6" roughness={0.5} /></mesh>
+        {aro(0.62, 0.02)}{aro(0.62, 0.16)}{aro(0.32, 0.18)}
+        {Array.from({ length: 12 }, (_, i) => <mesh key={i} position={[0.18, 0, 0]} rotation={[(i * Math.PI) / 12, 0, 0]}><boxGeometry args={[0.01, 1.24, 0.01]} /><meshStandardMaterial color="#B9B5AB" /></mesh>)}
+        <group position={[0.08, 0, 0]} rotation={[giro, 0, 0]}>
+          <mesh rotation={[0, 0, Math.PI / 2]}><cylinderGeometry args={[0.09, 0.09, 0.08, 20]} /><meshStandardMaterial color="#EF4444" /></mesh>
+          {[0, 1, 2].map((i) => <group key={i} rotation={[(i * Math.PI * 2) / 3, 0, 0]}><mesh position={[0, 0.32, 0]} rotation={[0, 0.5, 0]} castShadow><boxGeometry args={[0.02, 0.46, 0.24]} /><meshStandardMaterial color="#EF4444" roughness={0.5} /></mesh></group>)}
+        </group>
+      </group>
+    </group>
   );
 };
 /** mesa com tela de radar girando */
@@ -224,13 +246,14 @@ export const Objeto: React.FC<{ o: MaquetteObjectSpec; cam: V3 }> = ({ o, cam })
   if (o.type === "host") return <HostObject o={o} at={at} cam={cam} />;
   const surge = o.fromMs !== undefined ? 0.6 + 0.4 * outCubic(prog(ms, o.fromMs, o.fromMs + 260)) : 1;
   return (
-    <group position={at} rotation={[0, o.rotationY, 0]} scale={surge}>
+    <group position={at} rotation={[0, o.rotationY, o.tilt ? valueAt(o.tilt, ms) : 0]} scale={surge}>
       {o.type === "model" && <LibraryModel model={o.model} position={[0, 0, 0]} height={o.height} />}
       {o.type === "panel" && <PanelObject o={o} />}
       {o.type === "airplane" && <group scale={o.scale}><Aviao wheels={o.wheels} blink={ms % 1050 < 120} /></group>}
       {o.type === "image" && <ImageObject o={o} />}
       {o.type === "book" && <BookObject o={o} />}
       {o.type === "radar" && <RadarObject />}
+      {o.type === "fan" && <FanObject o={o} />}
       {o.type === "crowd" && <CrowdObject o={o} />}
       {o.type === "light" && <pointLight color={o.color} intensity={o.intensity} distance={o.distance} />}
       {o.type === "block" && Array.from({ length: o.repeat?.count ?? 1 }, (_, i) => (

@@ -27,7 +27,7 @@ Tempos em ms desde o início do capítulo; cada cena começa onde a anterior ter
 
 | `sceneType` | Para quê | Atenção |
 |---|---|---|
-| `photo` | prova, lugar, época | `from`/`to` = ponto de interesse (0–1) e zoom, 1.06 → 1.18. `look`: `natural`, `escuro`, `noite`, `sepia`, `contraste` (documento apagado). Foto vertical: `"layout": "card"` |
+| `photo` | prova, lugar, época | `from`/`to` = ponto de interesse (0–1) e zoom, 1.06 → 1.18. `look`: `natural`, `escuro`, `noite`, `sepia`, `contraste` (documento apagado), `vivo` (quando a fala aponta uma cor da foto). Foto vertical: `"layout": "card"` |
 | `portrait` | apresentar uma pessoa | rode antes `python3 scripts/recorte_retrato.py <foto>`; texto fica do lado oposto a `side` |
 | `flyover` | voar sobre uma paisagem | a foto precisa de **horizonte visível** e chão plano; `horizon` = altura dele (0 = topo). `airplane` põe o avião |
 | `page` | documento verdadeiro de perto | página com 3 de altura centrada em 0,0; câmera a ~1,5 de distância, vinda de baixo |
@@ -38,7 +38,7 @@ Tempos em ms desde o início do capítulo; cada cena começa onde a anterior ter
 
 ## 3. Maquete
 
-Pedestal no escuro, um foco de luz, poeira no ar. Objetos: `host`, `model` (`assets/models/catalog.json`), `airplane`, `panel` (placa), `image` (foto real emoldurada), `book`, `radar`, `crowd` (até 600 iguais, aparecendo com `count`), `block`, `light`.
+Pedestal no escuro, um foco de luz, poeira no ar. Objetos: `host`, `model` (`assets/models/catalog.json`), `airplane`, `panel` (placa), `image` (foto real emoldurada), `book`, `radar`, `fan` (ventilador, com `power` no tempo), `crowd` (até 600 iguais, aparecendo com `count`), `block`, `light`. Qualquer objeto aceita `moves` (trajetória) e `tilt` (gangorra).
 
 - **Personagem:** `variant` = pasta de `assets/characters/sprites/` (`piloto` só tem `parado`, `apontando`, `segurando`). Escala 1 ≈ 2 unidades de altura. `lit`: 0.18 normal; 0.07 em cena escura.
 - **Câmera:** no mínimo 2 chaves, de `startMs − 300` a `endMs + 300`, para não parar na passagem. Distância 6–9, `fov` 29–34, altura 1,2–3. Um travelling lento vale mais que três cortes.

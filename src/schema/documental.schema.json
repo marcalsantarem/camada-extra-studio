@@ -57,6 +57,12 @@
         "captions": {
           "type": "string"
         },
+        "delayMs": {
+          "default": 0,
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
         "ambience": {
           "type": "string"
         }
@@ -295,7 +301,8 @@
                   "escuro",
                   "noite",
                   "sepia",
-                  "contraste"
+                  "contraste",
+                  "vivo"
                 ]
               }
             },
@@ -1246,6 +1253,27 @@
                             ]
                           }
                         },
+                        "tilt": {
+                          "minItems": 1,
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "atMs": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 9007199254740991
+                              },
+                              "value": {
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "atMs",
+                              "value"
+                            ]
+                          }
+                        },
                         "fromMs": {
                           "type": "integer",
                           "minimum": 0,
@@ -1340,6 +1368,27 @@
                             ]
                           }
                         },
+                        "tilt": {
+                          "minItems": 1,
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "atMs": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 9007199254740991
+                              },
+                              "value": {
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "atMs",
+                              "value"
+                            ]
+                          }
+                        },
                         "fromMs": {
                           "type": "integer",
                           "minimum": 0,
@@ -1406,7 +1455,7 @@
                           "default": 1,
                           "type": "number",
                           "minimum": 0.3,
-                          "maximum": 1.6
+                          "maximum": 2.4
                         },
                         "flip": {
                           "default": false,
@@ -1487,6 +1536,27 @@
                             "required": [
                               "atMs",
                               "position"
+                            ]
+                          }
+                        },
+                        "tilt": {
+                          "minItems": 1,
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "atMs": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 9007199254740991
+                              },
+                              "value": {
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "atMs",
+                              "value"
                             ]
                           }
                         },
@@ -1608,6 +1678,27 @@
                             ]
                           }
                         },
+                        "tilt": {
+                          "minItems": 1,
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "atMs": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 9007199254740991
+                              },
+                              "value": {
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "atMs",
+                              "value"
+                            ]
+                          }
+                        },
                         "fromMs": {
                           "type": "integer",
                           "minimum": 0,
@@ -1696,6 +1787,27 @@
                             "required": [
                               "atMs",
                               "position"
+                            ]
+                          }
+                        },
+                        "tilt": {
+                          "minItems": 1,
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "atMs": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 9007199254740991
+                              },
+                              "value": {
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "atMs",
+                              "value"
                             ]
                           }
                         },
@@ -1852,6 +1964,27 @@
                             ]
                           }
                         },
+                        "tilt": {
+                          "minItems": 1,
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "atMs": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 9007199254740991
+                              },
+                              "value": {
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "atMs",
+                              "value"
+                            ]
+                          }
+                        },
                         "fromMs": {
                           "type": "integer",
                           "minimum": 0,
@@ -1873,7 +2006,7 @@
                           "default": 1.6,
                           "type": "number"
                         },
-                        "tilt": {
+                        "lean": {
                           "default": 0,
                           "description": "inclinação para trás, em radianos",
                           "type": "number"
@@ -1948,6 +2081,27 @@
                             ]
                           }
                         },
+                        "tilt": {
+                          "minItems": 1,
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "atMs": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 9007199254740991
+                              },
+                              "value": {
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "atMs",
+                              "value"
+                            ]
+                          }
+                        },
                         "fromMs": {
                           "type": "integer",
                           "minimum": 0,
@@ -1972,7 +2126,7 @@
                           "default": 0.86,
                           "type": "number"
                         },
-                        "tilt": {
+                        "lean": {
                           "default": -0.62,
                           "type": "number"
                         }
@@ -2044,6 +2198,27 @@
                             "required": [
                               "atMs",
                               "position"
+                            ]
+                          }
+                        },
+                        "tilt": {
+                          "minItems": 1,
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "atMs": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 9007199254740991
+                              },
+                              "value": {
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "atMs",
+                              "value"
                             ]
                           }
                         },
@@ -2127,6 +2302,163 @@
                             "required": [
                               "atMs",
                               "position"
+                            ]
+                          }
+                        },
+                        "tilt": {
+                          "minItems": 1,
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "atMs": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 9007199254740991
+                              },
+                              "value": {
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "atMs",
+                              "value"
+                            ]
+                          }
+                        },
+                        "fromMs": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "untilMs": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "type": {
+                          "type": "string",
+                          "const": "fan"
+                        },
+                        "scale": {
+                          "default": 1,
+                          "type": "number"
+                        },
+                        "power": {
+                          "default": [
+                            {
+                              "atMs": 0,
+                              "value": 1
+                            }
+                          ],
+                          "description": "1 = girando forte; 0 = parado (muda ao longo do tempo)",
+                          "minItems": 1,
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "atMs": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 9007199254740991
+                              },
+                              "value": {
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "atMs",
+                              "value"
+                            ]
+                          }
+                        }
+                      },
+                      "required": [
+                        "type"
+                      ]
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "position": {
+                          "default": [
+                            0,
+                            0.02,
+                            0
+                          ],
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 3,
+                          "maxItems": 3
+                        },
+                        "rotationY": {
+                          "default": 0,
+                          "type": "number"
+                        },
+                        "moves": {
+                          "default": [],
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "atMs": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 9007199254740991
+                              },
+                              "position": {
+                                "type": "array",
+                                "prefixItems": [
+                                  {
+                                    "type": "number"
+                                  },
+                                  {
+                                    "type": "number"
+                                  },
+                                  {
+                                    "type": "number"
+                                  }
+                                ],
+                                "items": false,
+                                "minItems": 3,
+                                "maxItems": 3
+                              }
+                            },
+                            "required": [
+                              "atMs",
+                              "position"
+                            ]
+                          }
+                        },
+                        "tilt": {
+                          "minItems": 1,
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "atMs": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 9007199254740991
+                              },
+                              "value": {
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "atMs",
+                              "value"
                             ]
                           }
                         },
@@ -2280,6 +2612,27 @@
                             "required": [
                               "atMs",
                               "position"
+                            ]
+                          }
+                        },
+                        "tilt": {
+                          "minItems": 1,
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "atMs": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 9007199254740991
+                              },
+                              "value": {
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "atMs",
+                              "value"
                             ]
                           }
                         },

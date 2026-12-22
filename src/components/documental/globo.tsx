@@ -52,13 +52,23 @@ const Terra: React.FC<{ children?: React.ReactNode; countries: string[]; detail?
     </>
   );
 };
+/** curva que acompanha a superfície: trechos longos ganham pontos no meio, senão a corda afunda no globo */
+const curvaNaTerra = (pts: LL[], raio: number) => {
+  const v = pts.map((p) => lonLat(p[0], p[1], 1).normalize());
+  const out = [v[0].clone().multiplyScalar(raio)];
+  for (let i = 1; i < v.length; i++) {
+    const n = Math.max(1, Math.ceil(v[i - 1].angleTo(v[i]) / 0.07));
+    for (let j = 1; j <= n; j++) out.push(v[i - 1].clone().lerp(v[i], j / n).normalize().multiplyScalar(raio));
+  }
+  return new THREE.CatmullRomCurve3(out);
+};
 const Rota: React.FC<{ pts: LL[]; k: number; r?: number; color: string; lift?: number }> = ({ pts, k, r = 0.0011, color, lift = 0.004 }) => {
-  const g = useMemo(() => new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map((p) => lonLat(p[0], p[1], 1 + lift))), 160, r, 8), [JSON.stringify(pts), r]);
+  const g = useMemo(() => new THREE.TubeGeometry(curvaNaTerra(pts, 1 + lift), 160, r, 8), [JSON.stringify(pts), r]);
   g.setDrawRange(0, Math.floor(160 * clamp01(k)) * 48);
   return k > 0 ? <mesh geometry={g} renderOrder={5}><meshBasicMaterial color={color} toneMapped={false} /></mesh> : null;
 };
 const AviaoNaRota: React.FC<{ pts: LL[]; k: number; s: number }> = ({ pts, k, s }) => {
-  const c = useMemo(() => new THREE.CatmullRomCurve3(pts.map((p) => lonLat(p[0], p[1], 1.011))), [JSON.stringify(pts)]);
+  const c = useMemo(() => curvaNaTerra(pts, 1.011), [JSON.stringify(pts)]);
   const p = c.getPoint(clamp01(k));
   const f = c.getTangent(clamp01(k)).normalize();
   const u = p.clone().normalize();

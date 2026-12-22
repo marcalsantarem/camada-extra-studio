@@ -1,0 +1,933 @@
+{
+ "slug": "el-nino-c05",
+ "title": "O gigante que ninguém viu",
+ "formato": "documental",
+ "badge": "CIENCIA",
+ "arco": "investigacao",
+ "durationMs": 59900,
+ "audio": {
+  "narration": "episodes/el-nino-c05/audio/narration.mp3",
+  "captions": "episodes/el-nino-c05/audio/captions.json",
+  "delayMs": 2000,
+  "ambience": "episodes/el-nino-c05/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "alreadyPaid": [
+   1,
+   2,
+   3
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2200,
+   "layer": 4,
+   "title": "O gigante que ninguém viu"
+  },
+  {
+   "id": "vigias",
+   "sceneType": "globe",
+   "startMs": 2200,
+   "endMs": 5900,
+   "camera": [
+    {
+     "atMs": 1900,
+     "lon": -170,
+     "lat": 5,
+     "alt": 2.6,
+     "tilt": 0
+    },
+    {
+     "atMs": 6200,
+     "lon": -140,
+     "lat": 2,
+     "alt": 2.0,
+     "tilt": 0.05
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -150,
+     "lat": 5
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 0,
+     "value": 0.5
+    }
+   ]
+  },
+  {
+   "id": "satelite",
+   "sceneType": "maquette",
+   "startMs": 5900,
+   "endMs": 9850,
+   "camera": [
+    {
+     "atMs": 5600,
+     "position": [
+      -1.6,
+      1.9,
+      7.4
+     ],
+     "target": [
+      0.1,
+      1.25,
+      0
+     ]
+    },
+    {
+     "atMs": 10150,
+     "position": [
+      1.0,
+      1.7,
+      6.6
+     ],
+     "target": [
+      0.1,
+      1.25,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0.34,
+      0.44
+     ],
+     "color": "#D8D2C6",
+     "moves": [
+      {
+       "atMs": 2000,
+       "position": [
+        -2.2,
+        2.0,
+        0.9
+       ]
+      },
+      {
+       "atMs": 9900,
+       "position": [
+        1.5,
+        2.45,
+        0.9
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.62,
+      0.03,
+      0.36
+     ],
+     "color": "#2B4C8C",
+     "moves": [
+      {
+       "atMs": 2000,
+       "position": [
+        -2.72,
+        2.0,
+        0.9
+       ]
+      },
+      {
+       "atMs": 9900,
+       "position": [
+        0.98,
+        2.45,
+        0.9
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.62,
+      0.03,
+      0.36
+     ],
+     "color": "#2B4C8C",
+     "moves": [
+      {
+       "atMs": 2000,
+       "position": [
+        -1.6800000000000002,
+        2.0,
+        0.9
+       ]
+      },
+      {
+       "atMs": 9900,
+       "position": [
+        2.02,
+        2.45,
+        0.9
+       ]
+      }
+     ]
+    },
+    {
+     "type": "model",
+     "model": "lp.satellite_dish",
+     "position": [
+      -1.5,
+      0.02,
+      -0.5
+     ],
+     "height": 1.35,
+     "rotationY": 0.6
+    },
+    {
+     "type": "host",
+     "variant": "cientista",
+     "position": [
+      1.2,
+      0.02,
+      0.2
+     ],
+     "poses": [
+      {
+       "atMs": 0,
+       "pose": "apontando"
+      }
+     ],
+     "scale": 0.7,
+     "lit": 0.16
+    }
+   ],
+   "base": {
+    "radius": 2.5,
+    "color": "#2A313B"
+   },
+   "fov": 31,
+   "blur": 1.4
+  },
+  {
+   "id": "chichon",
+   "sceneType": "globe",
+   "startMs": 9850,
+   "endMs": 14300,
+   "camera": [
+    {
+     "atMs": 9600,
+     "lon": -100,
+     "lat": 14,
+     "alt": 1.3,
+     "tilt": 0.1
+    },
+    {
+     "atMs": 12300,
+     "lon": -93.4,
+     "lat": 16.9,
+     "alt": 0.3,
+     "tilt": 0.4
+    },
+    {
+     "atMs": 14600,
+     "lon": -93.3,
+     "lat": 17,
+     "alt": 0.24,
+     "tilt": 0.45
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -95,
+     "lat": 10
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 9800,
+     "value": 0.4
+    },
+    {
+     "atMs": 12000,
+     "value": 0.15
+    }
+   ],
+   "countries": [
+    "Mexico"
+   ],
+   "pins": [
+    {
+     "at": [
+      -93.23,
+      17.36
+     ],
+     "text": "El Chichón",
+     "atMs": 10900,
+     "size": 20
+    }
+   ]
+  },
+  {
+   "id": "veu",
+   "sceneType": "photo",
+   "startMs": 14300,
+   "endMs": 18200,
+   "image": "episodes/el-nino-c05/broll/chich1.jpg",
+   "credit": {
+    "title": "El Chichón",
+    "author": "National Aeronautics and Space Administration (NASA)",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:El_Chich%C3%B3n.jpg"
+   },
+   "layout": "card",
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.02
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.12
+   }
+  },
+  {
+   "id": "tela",
+   "sceneType": "maquette",
+   "startMs": 18200,
+   "endMs": 26800,
+   "camera": [
+    {
+     "atMs": 17900,
+     "position": [
+      2.6,
+      1.6,
+      7.2
+     ],
+     "target": [
+      1.0,
+      1.15,
+      0
+     ]
+    },
+    {
+     "atMs": 27100,
+     "position": [
+      1.2,
+      1.55,
+      6.3
+     ],
+     "target": [
+      1.0,
+      1.15,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "model",
+     "model": "furn.desk",
+     "position": [
+      -0.9,
+      0.02,
+      0
+     ],
+     "height": 0.95,
+     "rotationY": 0
+    },
+    {
+     "type": "block",
+     "size": [
+      1.7,
+      1.15,
+      0.16
+     ],
+     "position": [
+      -0.9,
+      1.58,
+      -0.1
+     ],
+     "color": "#1B2129"
+    },
+    {
+     "type": "panel",
+     "text": "TUDO NORMAL",
+     "width": 1.5,
+     "height": 0.95,
+     "px": 50,
+     "background": "#0E3B2C",
+     "color": "#7CF0B8",
+     "position": [
+      -0.9,
+      1.1,
+      0.0
+     ],
+     "glow": 0.8
+    },
+    {
+     "type": "host",
+     "variant": "cientista",
+     "position": [
+      0.75,
+      0.02,
+      0.5
+     ],
+     "poses": [
+      {
+       "atMs": 0,
+       "pose": "parado"
+      },
+      {
+       "atMs": 21300,
+       "pose": "segurando"
+      },
+      {
+       "atMs": 24400,
+       "pose": "parado"
+      }
+     ],
+     "scale": 0.8,
+     "lit": 0.12
+    },
+    {
+     "type": "light",
+     "position": [
+      -0.9,
+      1.6,
+      1.2
+     ],
+     "color": "#46F0AA",
+     "intensity": 6,
+     "distance": 4
+    }
+   ],
+   "base": {
+    "radius": 2.5,
+    "color": "#2A313B"
+   },
+   "mood": {
+    "level": [
+     {
+      "atMs": 18000,
+      "value": 0.5
+     },
+     {
+      "atMs": 25500,
+      "value": 0.4
+     },
+     {
+      "atMs": 26700,
+      "value": 0.02
+     }
+    ],
+    "ambient": 0.4,
+    "beam": 0.12,
+    "focus": [
+     0,
+     1,
+     0
+    ]
+   },
+   "fov": 30,
+   "blur": 1.6,
+   "focusAt": [
+    -0.5,
+    1.3,
+    0
+   ]
+  },
+  {
+   "id": "nao_era",
+   "sceneType": "globe",
+   "startMs": 26800,
+   "endMs": 32750,
+   "camera": [
+    {
+     "atMs": 26500,
+     "lon": -170,
+     "lat": 0,
+     "alt": 1.5,
+     "tilt": 0.1
+    },
+    {
+     "atMs": 33000,
+     "lon": -100,
+     "lat": -2,
+     "alt": 1.05,
+     "tilt": 0.15
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -140,
+     "lat": 0
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 0,
+     "value": 0.2
+    }
+   ],
+   "exposure": 1.1,
+   "routes": [
+    {
+     "points": [
+      [
+       165,
+       0
+      ],
+      [
+       -150,
+       1
+      ],
+      [
+       -120,
+       0
+      ],
+      [
+       -84,
+       -2
+      ]
+     ],
+     "startMs": 27300,
+     "endMs": 30800,
+     "color": "#FF5A50"
+    }
+   ]
+  },
+  {
+   "id": "yeti",
+   "sceneType": "maquette",
+   "startMs": 32750,
+   "endMs": 38250,
+   "camera": [
+    {
+     "atMs": 32450,
+     "position": [
+      1.9,
+      1.5,
+      7.6
+     ],
+     "target": [
+      0.55,
+      1.3,
+      0
+     ]
+    },
+    {
+     "atMs": 38550,
+     "position": [
+      0.9,
+      1.75,
+      6.4
+     ],
+     "target": [
+      0.55,
+      1.3,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "host",
+     "variant": "padrao",
+     "position": [
+      -0.75,
+      0.02,
+      -1.0
+     ],
+     "poses": [
+      {
+       "atMs": 0,
+       "pose": "parado"
+      }
+     ],
+     "scale": 1.72,
+     "lit": 0.05
+    },
+    {
+     "type": "light",
+     "position": [
+      -0.9,
+      0.5,
+      0.6
+     ],
+     "color": "#FF5A3C",
+     "intensity": 9,
+     "distance": 4.5,
+     "fromMs": 34900
+    },
+    {
+     "type": "host",
+     "variant": "cientista",
+     "position": [
+      0.55,
+      0.02,
+      1.0
+     ],
+     "poses": [
+      {
+       "atMs": 0,
+       "pose": "parado"
+      },
+      {
+       "atMs": 36300,
+       "pose": "em_panico"
+      }
+     ],
+     "scale": 0.62,
+     "lit": 0.22
+    }
+   ],
+   "base": {
+    "radius": 2.5,
+    "color": "#242A33"
+   },
+   "mood": {
+    "level": [
+     {
+      "atMs": 32500,
+      "value": 0.03
+     },
+     {
+      "atMs": 34900,
+      "value": 0.03
+     },
+     {
+      "atMs": 35600,
+      "value": 0.75
+     }
+    ],
+    "ambient": 0.3,
+    "rim": "#FF8A66",
+    "beam": 0.16,
+    "focus": [
+     -0.2,
+     1,
+     0
+    ]
+   },
+   "fov": 30,
+   "blur": 1.2,
+   "focusAt": [
+    0.2,
+    1.1,
+    0.6
+   ]
+  },
+  {
+   "id": "blumenau",
+   "sceneType": "globe",
+   "startMs": 38250,
+   "endMs": 46350,
+   "camera": [
+    {
+     "atMs": 37900,
+     "lon": -52,
+     "lat": -20,
+     "alt": 1.0,
+     "tilt": 0.2
+    },
+    {
+     "atMs": 45000,
+     "lon": -49.1,
+     "lat": -26.9,
+     "alt": 0.24,
+     "tilt": 0.5
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -35,
+     "lat": 5
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 38000,
+     "value": 0.5
+    },
+    {
+     "atMs": 43000,
+     "value": 0.3
+    }
+   ],
+   "countries": [
+    "Brazil"
+   ],
+   "brazilDetail": true,
+   "pins": [
+    {
+     "at": [
+      -49.07,
+      -26.92
+     ],
+     "text": "Blumenau",
+     "atMs": 40700,
+     "size": 20
+    }
+   ]
+  },
+  {
+   "id": "boia",
+   "sceneType": "photo",
+   "startMs": 46350,
+   "endMs": 52350,
+   "image": "episodes/el-nino-c05/broll/boia.jpg",
+   "credit": {
+    "title": "NOAA buoy (Wea04312 9627120059)",
+    "author": "NOAA Photo Library",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:NOAA_buoy_%28Wea04312_9627120059%29.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.58,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.55,
+    "y": 0.55,
+    "scale": 1.32
+   }
+  },
+  {
+   "id": "set97",
+   "sceneType": "photo",
+   "startMs": 52350,
+   "endMs": 56050,
+   "image": "episodes/el-nino-c05/broll/PIA00736.jpg",
+   "credit": {
+    "title": "TOPEX/El Niño Watch, 20 de setembro de 1997",
+    "author": "NASA/JPL",
+    "source": "NASA",
+    "license": "Domínio público",
+    "url": "https://images.nasa.gov/details/PIA00736",
+    "year": "1997"
+   },
+   "from": {
+    "x": 0.6,
+    "y": 0.52,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.7,
+    "y": 0.55,
+    "scale": 1.18
+   }
+  },
+  {
+   "id": "dez97",
+   "sceneType": "photo",
+   "startMs": 56050,
+   "endMs": 59900,
+   "image": "episodes/el-nino-c05/broll/PIA01140.jpg",
+   "credit": {
+    "title": "TOPEX/El Niño Watch, 10 de dezembro de 1997",
+    "author": "NASA/JPL",
+    "source": "NASA",
+    "license": "Domínio público",
+    "url": "https://images.nasa.gov/details/PIA01140",
+    "year": "1997"
+   },
+   "from": {
+    "x": 0.62,
+    "y": 0.52,
+    "scale": 1.08
+   },
+   "to": {
+    "x": 0.78,
+    "y": 0.55,
+    "scale": 1.3
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 2500,
+   "endMs": 6900,
+   "text": "1982",
+   "eyebrow": "Satélites vigiam o mar",
+   "size": 60
+  },
+  {
+   "startMs": 10050,
+   "endMs": 14050,
+   "text": "El Chichón explode",
+   "eyebrow": "México",
+   "size": 46
+  },
+  {
+   "startMs": 14500,
+   "endMs": 17900,
+   "text": "Satélite ofuscado",
+   "eyebrow": "Poeira na estratosfera",
+   "size": 42
+  },
+  {
+   "startMs": 21300,
+   "endMs": 25000,
+   "text": "Água quente demais",
+   "eyebrow": "Algumas medições",
+   "position": "free",
+   "x": 770,
+   "y": 200,
+   "size": 34
+  },
+  {
+   "startMs": 24700,
+   "endMs": 26300,
+   "text": "Erro",
+   "stamp": true,
+   "position": "free",
+   "x": 770,
+   "y": 320,
+   "size": 38
+  },
+  {
+   "startMs": 26950,
+   "endMs": 28300,
+   "text": "Não era",
+   "size": 60
+  },
+  {
+   "startMs": 28600,
+   "endMs": 32500,
+   "text": "Quase 5 °C acima",
+   "eyebrow": "Outubro de 1982",
+   "color": "primary",
+   "size": 52
+  },
+  {
+   "startMs": 35400,
+   "endMs": 38000,
+   "text": "Não existe",
+   "eyebrow": "Havia quem dissesse",
+   "position": "free",
+   "x": 800,
+   "y": 230,
+   "size": 42
+  },
+  {
+   "startMs": 40700,
+   "endMs": 44000,
+   "text": "Julho de 1983",
+   "eyebrow": "Santa Catarina",
+   "size": 44
+  },
+  {
+   "startMs": 44200,
+   "endMs": 46100,
+   "text": "15,34 metros",
+   "eyebrow": "Nível do rio Itajaí-Açu",
+   "size": 48
+  },
+  {
+   "startMs": 49700,
+   "endMs": 52150,
+   "text": "70 boias",
+   "eyebrow": "De ponta a ponta do Pacífico",
+   "size": 52
+  },
+  {
+   "startMs": 52600,
+   "endMs": 55800,
+   "text": "Setembro",
+   "eyebrow": "1997 · branco: mar mais quente",
+   "size": 44
+  },
+  {
+   "startMs": 56900,
+   "endMs": 59500,
+   "text": "Dezembro",
+   "eyebrow": "1997",
+   "size": 52
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1900
+  },
+  {
+   "id": "impacto",
+   "atMs": 10000
+  },
+  {
+   "id": "vento",
+   "atMs": 10000,
+   "durationMs": 8000
+  },
+  {
+   "id": "clique",
+   "atMs": 19600
+  },
+  {
+   "id": "carimbo",
+   "atMs": 24600,
+   "volume": 0.8
+  },
+  {
+   "id": "impacto",
+   "atMs": 26900,
+   "volume": 0.8
+  },
+  {
+   "id": "subida",
+   "atMs": 26900,
+   "durationMs": 1700
+  },
+  {
+   "id": "impacto",
+   "atMs": 28700
+  },
+  {
+   "id": "impacto",
+   "atMs": 35000,
+   "volume": 1.1
+  },
+  {
+   "id": "passagem",
+   "atMs": 38000
+  },
+  {
+   "id": "impacto",
+   "atMs": 44200,
+   "volume": 0.8
+  },
+  {
+   "id": "vento",
+   "atMs": 46400,
+   "durationMs": 5800,
+   "volume": 0.7
+  },
+  {
+   "id": "subida",
+   "atMs": 54900,
+   "durationMs": 1900
+  },
+  {
+   "id": "impacto",
+   "atMs": 56900,
+   "volume": 1.2
+  }
+ ]
+}

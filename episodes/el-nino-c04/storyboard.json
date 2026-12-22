@@ -1,0 +1,753 @@
+{
+ "slug": "el-nino-c04",
+ "title": "A gangorra do mundo",
+ "formato": "documental",
+ "badge": "CIENCIA",
+ "arco": "investigacao",
+ "durationMs": 58200,
+ "audio": {
+  "narration": "episodes/el-nino-c04/audio/narration.mp3",
+  "captions": "episodes/el-nino-c04/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/el-nino-c04/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "alreadyPaid": [
+   1,
+   2
+  ],
+  "pay": [
+   {
+    "layer": 3,
+    "atMs": 55500
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 3,
+   "title": "A gangorra do mundo"
+  },
+  {
+   "id": "ceara",
+   "sceneType": "photo",
+   "startMs": 2100,
+   "endMs": 8350,
+   "image": "episodes/el-nino-c04/broll/seca1.jpg",
+   "credit": {
+    "title": "Dry land in Ceará",
+    "author": "Porto Neto",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dry_land_in_Cear%C3%A1.jpg"
+   },
+   "look": "sepia",
+   "from": {
+    "x": 0.5,
+    "y": 0.62,
+    "scale": 1.06
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.22
+   }
+  },
+  {
+   "id": "grande_seca",
+   "sceneType": "photo",
+   "startMs": 8350,
+   "endMs": 12600,
+   "image": "episodes/el-nino-c04/broll/seca2.jpg",
+   "credit": {
+    "title": "Dry weir in Santa Quitéria, Ceará",
+    "author": "Porto Neto",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dry_weir_in_Santa_Quit%C3%A9ria%2C_Cear%C3%A1.jpg"
+   },
+   "look": "escuro",
+   "from": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.5,
+    "scale": 1.2
+   }
+  },
+  {
+   "id": "mundo",
+   "sceneType": "globe",
+   "startMs": 12600,
+   "endMs": 22100,
+   "camera": [
+    {
+     "atMs": 12300,
+     "lon": -30,
+     "lat": 5,
+     "alt": 2.2,
+     "tilt": 0.05
+    },
+    {
+     "atMs": 16500,
+     "lon": 60,
+     "lat": 14,
+     "alt": 2.0,
+     "tilt": 0.05
+    },
+    {
+     "atMs": 22400,
+     "lon": 96,
+     "lat": 20,
+     "alt": 1.6,
+     "tilt": 0.05
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": 62,
+     "lat": 8
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 0,
+     "value": 0.15
+    }
+   ],
+   "exposure": 1.15,
+   "countries": [
+    "India",
+    "China",
+    "Brazil"
+   ],
+   "pins": [
+    {
+     "at": [
+      78,
+      21
+     ],
+     "text": "Índia",
+     "atMs": 14600
+    },
+    {
+     "at": [
+      108,
+      33
+     ],
+     "text": "China",
+     "atMs": 15100
+    },
+    {
+     "at": [
+      37,
+      8
+     ],
+     "text": "África",
+     "atMs": 15800,
+     "untilMs": 18500,
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "id": "silencio",
+   "sceneType": "photo",
+   "startMs": 22100,
+   "endMs": 25450,
+   "image": "episodes/el-nino-c04/broll/olmos2.jpg",
+   "credit": {
+    "title": "Desert al Districte d'Olmos des de la Panamericana Norte02",
+    "author": "Pitxiquin",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Desert_al_Districte_d%27Olmos_des_de_la_Panamericana_Norte02.jpg"
+   },
+   "look": "noite",
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.55,
+    "y": 0.5,
+    "scale": 1.24
+   }
+  },
+  {
+   "id": "walker",
+   "sceneType": "portrait",
+   "startMs": 25450,
+   "endMs": 31750,
+   "image": "episodes/el-nino-c04/broll/walker.jpg",
+   "credit": {
+    "title": "Gilbert Walker",
+    "author": "Autor desconhecido",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Gilbert_Walker.jpg"
+   }
+  },
+  {
+   "id": "gangorra",
+   "sceneType": "maquette",
+   "startMs": 31750,
+   "endMs": 42150,
+   "camera": [
+    {
+     "atMs": 31450,
+     "position": [
+      -3.0,
+      1.9,
+      8.2
+     ],
+     "target": [
+      0.1,
+      1.05,
+      0
+     ]
+    },
+    {
+     "atMs": 42450,
+     "position": [
+      1.6,
+      2.3,
+      7.4
+     ],
+     "target": [
+      0.1,
+      1.05,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      0.95,
+      0.55
+     ],
+     "position": [
+      0,
+      0.49,
+      0
+     ],
+     "color": "#8E2B2B",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      5,
+      0.1,
+      0.8
+     ],
+     "position": [
+      0,
+      1.02,
+      0
+     ],
+     "color": "#D8CDB8",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 0
+      },
+      {
+       "atMs": 35300,
+       "value": 0
+      },
+      {
+       "atMs": 36600,
+       "value": 0.2
+      },
+      {
+       "atMs": 38200,
+       "value": 0.2
+      },
+      {
+       "atMs": 39600,
+       "value": -0.2
+      },
+      {
+       "atMs": 42500,
+       "value": -0.12
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "shape": "sphere",
+     "size": [
+      0.3,
+      0,
+      0
+     ],
+     "color": "#E8622C",
+     "moves": [
+      {
+       "atMs": 0,
+       "position": [
+        2.05,
+        1.36,
+        0
+       ]
+      },
+      {
+       "atMs": 35300,
+       "position": [
+        2.05,
+        1.36,
+        0
+       ]
+      },
+      {
+       "atMs": 36600,
+       "position": [
+        2.009136484574545,
+        1.7672721281298756,
+        0
+       ]
+      },
+      {
+       "atMs": 38200,
+       "position": [
+        2.009136484574545,
+        1.7672721281298756,
+        0
+       ]
+      },
+      {
+       "atMs": 39600,
+       "position": [
+        2.009136484574545,
+        0.9527278718701246,
+        0
+       ]
+      },
+      {
+       "atMs": 42500,
+       "position": [
+        2.0352577035004256,
+        1.1145899750577155,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "shape": "sphere",
+     "size": [
+      0.3,
+      0,
+      0
+     ],
+     "color": "#2F7FB5",
+     "moves": [
+      {
+       "atMs": 0,
+       "position": [
+        -2.05,
+        1.36,
+        0
+       ]
+      },
+      {
+       "atMs": 35300,
+       "position": [
+        -2.05,
+        1.36,
+        0
+       ]
+      },
+      {
+       "atMs": 36600,
+       "position": [
+        -2.009136484574545,
+        0.9527278718701246,
+        0
+       ]
+      },
+      {
+       "atMs": 38200,
+       "position": [
+        -2.009136484574545,
+        0.9527278718701246,
+        0
+       ]
+      },
+      {
+       "atMs": 39600,
+       "position": [
+        -2.009136484574545,
+        1.7672721281298756,
+        0
+       ]
+      },
+      {
+       "atMs": 42500,
+       "position": [
+        -2.0352577035004256,
+        1.6054100249422847,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "panel",
+     "text": "ÁSIA",
+     "width": 1,
+     "height": 0.36,
+     "px": 54,
+     "background": "#0D1117",
+     "position": [
+      -2.05,
+      0.02,
+      1.05
+     ],
+     "glow": 0.4
+    },
+    {
+     "type": "panel",
+     "text": "AMÉRICA",
+     "width": 1.3,
+     "height": 0.36,
+     "px": 54,
+     "background": "#0D1117",
+     "position": [
+      2.05,
+      0.02,
+      1.05
+     ],
+     "glow": 0.4
+    },
+    {
+     "type": "host",
+     "variant": "cientista",
+     "position": [
+      0.15,
+      0.02,
+      -1.15
+     ],
+     "poses": [
+      {
+       "atMs": 0,
+       "pose": "parado"
+      },
+      {
+       "atMs": 33700,
+       "pose": "apontando"
+      },
+      {
+       "atMs": 39900,
+       "pose": "parado"
+      }
+     ],
+     "scale": 1.08,
+     "lit": 0.16
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     7.4,
+     3.8
+    ],
+    "color": "#2A313B"
+   },
+   "mood": {
+    "ambient": 0.42,
+    "focus": [
+     0,
+     0.9,
+     0
+    ],
+    "angle": 0.6
+   },
+   "fov": 32,
+   "blur": 1.4,
+   "focusAt": [
+    0,
+    1,
+    0.2
+   ]
+  },
+  {
+   "id": "bjerknes",
+   "sceneType": "portrait",
+   "startMs": 42150,
+   "endMs": 46700,
+   "image": "episodes/el-nino-c04/broll/bjerk.jpg",
+   "credit": {
+    "title": "Jacob bjerknes headshot",
+    "author": "Hedvig Bjerknes",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jacob_bjerknes_headshot.jpg"
+   },
+   "side": "left"
+  },
+  {
+   "id": "era_o_mar",
+   "sceneType": "photo",
+   "startMs": 46700,
+   "endMs": 53050,
+   "image": "episodes/el-nino-c04/broll/PIA01140.jpg",
+   "credit": {
+    "title": "TOPEX/El Niño Watch, 10 de dezembro de 1997",
+    "author": "NASA/JPL",
+    "source": "NASA",
+    "license": "Domínio público",
+    "url": "https://images.nasa.gov/details/PIA01140",
+    "year": "1997"
+   },
+   "look": "natural",
+   "from": {
+    "x": 0.6,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.75,
+    "y": 0.52,
+    "scale": 1.3
+   }
+  },
+  {
+   "id": "mesma",
+   "sceneType": "globe",
+   "startMs": 53050,
+   "endMs": 58200,
+   "camera": [
+    {
+     "atMs": 52700,
+     "lon": -62,
+     "lat": -6,
+     "alt": 1.35,
+     "tilt": 0.1
+    },
+    {
+     "atMs": 58500,
+     "lon": -60,
+     "lat": -5,
+     "alt": 0.95,
+     "tilt": 0.15
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -85,
+     "lat": 0
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 0,
+     "value": 0.25
+    }
+   ],
+   "countries": [
+    "Brazil",
+    "Peru"
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -81.11,
+       -5.09
+      ],
+      [
+       -71,
+       -2.6
+      ],
+      [
+       -60,
+       -1.6
+      ],
+      [
+       -49,
+       -2.6
+      ],
+      [
+       -39.3,
+       -5.2
+      ]
+     ],
+     "startMs": 54300,
+     "endMs": 56300,
+     "color": "#FFC46B"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -81.11,
+      -5.09
+     ],
+     "text": "Mar morno",
+     "atMs": 54100,
+     "side": "left",
+     "size": 20
+    },
+    {
+     "at": [
+      -39.3,
+      -5.2
+     ],
+     "text": "Seca",
+     "atMs": 53300,
+     "size": 20
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 2400,
+   "endMs": 8000,
+   "text": "1877",
+   "eyebrow": "Ceará · foto atual",
+   "size": 60
+  },
+  {
+   "startMs": 9150,
+   "endMs": 12400,
+   "text": "Até 500 mil mortos",
+   "eyebrow": "A Grande Seca · foto atual",
+   "size": 44
+  },
+  {
+   "startMs": 12800,
+   "endMs": 17600,
+   "text": "A mesma falha",
+   "eyebrow": "Do outro lado do mundo",
+   "size": 44
+  },
+  {
+   "startMs": 18350,
+   "endMs": 21900,
+   "text": "19 milhões ou mais",
+   "eyebrow": "Mortos, na menor estimativa",
+   "size": 44
+  },
+  {
+   "startMs": 26900,
+   "endMs": 31500,
+   "text": "Gilbert Walker",
+   "eyebrow": "Matemático, na Índia",
+   "size": 44
+  },
+  {
+   "startMs": 33650,
+   "endMs": 38700,
+   "text": "Um lado sobe, o outro desce",
+   "eyebrow": "Pressão do ar",
+   "size": 40
+  },
+  {
+   "startMs": 39900,
+   "endMs": 42000,
+   "text": "Quem empurra?",
+   "color": "primary",
+   "size": 46
+  },
+  {
+   "startMs": 42800,
+   "endMs": 46500,
+   "text": "Jacob Bjerknes",
+   "eyebrow": "1969",
+   "position": "free",
+   "x": 760,
+   "y": 560,
+   "size": 44
+  },
+  {
+   "startMs": 47400,
+   "endMs": 52800,
+   "text": "O mar",
+   "eyebrow": "Quem empurrava",
+   "size": 60
+  },
+  {
+   "startMs": 55450,
+   "endMs": 57900,
+   "text": "A mesma história",
+   "size": 48
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "vento",
+   "atMs": 2100,
+   "durationMs": 10000
+  },
+  {
+   "id": "impacto",
+   "atMs": 9150,
+   "volume": 0.7
+  },
+  {
+   "id": "impacto",
+   "atMs": 18350,
+   "volume": 0.8
+  },
+  {
+   "id": "vento",
+   "atMs": 21900,
+   "durationMs": 3600
+  },
+  {
+   "id": "passagem",
+   "atMs": 25200
+  },
+  {
+   "id": "toque",
+   "atMs": 33700
+  },
+  {
+   "id": "passagem",
+   "atMs": 36000
+  },
+  {
+   "id": "passagem",
+   "atMs": 38900
+  },
+  {
+   "id": "passagem",
+   "atMs": 42000
+  },
+  {
+   "id": "subida",
+   "atMs": 45500,
+   "durationMs": 1700
+  },
+  {
+   "id": "impacto",
+   "atMs": 47350
+  },
+  {
+   "id": "impacto",
+   "atMs": 55450
+  }
+ ]
+}

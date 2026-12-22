@@ -1,0 +1,833 @@
+{
+ "slug": "el-nino-c02",
+ "title": "Um nome de Natal",
+ "formato": "documental",
+ "badge": "CIENCIA",
+ "arco": "investigacao",
+ "durationMs": 54800,
+ "audio": {
+  "narration": "episodes/el-nino-c02/audio/narration.mp3",
+  "captions": "episodes/el-nino-c02/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/el-nino-c02/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "pay": [
+   {
+    "layer": 1,
+    "atMs": 38750
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 1,
+   "title": "Um nome de Natal"
+  },
+  {
+   "id": "paita",
+   "sceneType": "globe",
+   "startMs": 2100,
+   "endMs": 8150,
+   "camera": [
+    {
+     "atMs": 1900,
+     "lon": -84,
+     "lat": -4,
+     "alt": 1.5,
+     "tilt": 0.1
+    },
+    {
+     "atMs": 7800,
+     "lon": -81.2,
+     "lat": -5.3,
+     "alt": 0.27,
+     "tilt": 0.5
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -75,
+     "lat": 0
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 2000,
+     "value": 0.4
+    },
+    {
+     "atMs": 6000,
+     "value": 0.15
+    }
+   ],
+   "countries": [
+    "Peru"
+   ],
+   "pins": [
+    {
+     "at": [
+      -81.11,
+      -5.09
+     ],
+     "text": "Paita",
+     "atMs": 3600,
+     "size": 20
+    }
+   ]
+  },
+  {
+   "id": "porto",
+   "sceneType": "photo",
+   "startMs": 8150,
+   "endMs": 12950,
+   "image": "episodes/el-nino-c02/broll/paita.jpg",
+   "credit": {
+    "title": "N° 380. Paita Vista del puerto",
+    "author": "Fernando Garreaud",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:N%C2%B0_380._Paita_Vista_del_puerto.png"
+   },
+   "look": "sepia",
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.45,
+    "y": 0.5,
+    "scale": 1.2
+   }
+  },
+  {
+   "id": "mar_frio",
+   "sceneType": "maquette",
+   "startMs": 12950,
+   "endMs": 19350,
+   "camera": [
+    {
+     "atMs": 12650,
+     "position": [
+      -2.4,
+      1.9,
+      7.2
+     ],
+     "target": [
+      0.1,
+      0.85,
+      0
+     ]
+    },
+    {
+     "atMs": 19650,
+     "position": [
+      0.6,
+      2.2,
+      6.6
+     ],
+     "target": [
+      0.1,
+      0.85,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      5.6,
+      0.3,
+      2.6
+     ],
+     "position": [
+      0,
+      0.17,
+      0
+     ],
+     "color": "#164A6E"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.7,
+      0.12,
+      1.1
+     ],
+     "position": [
+      -1.75,
+      0.82,
+      0.1
+     ],
+     "color": "#6B4A2C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1,
+      0.8,
+      0.1
+     ],
+     "position": [
+      -2.5,
+      0.42,
+      -0.35
+     ],
+     "color": "#4A331F"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1,
+      0.8,
+      0.1
+     ],
+     "position": [
+      -2.5,
+      0.42,
+      0.55
+     ],
+     "color": "#4A331F"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1,
+      0.8,
+      0.1
+     ],
+     "position": [
+      -1.05,
+      0.42,
+      -0.35
+     ],
+     "color": "#4A331F"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1,
+      0.8,
+      0.1
+     ],
+     "position": [
+      -1.05,
+      0.42,
+      0.55
+     ],
+     "color": "#4A331F"
+    },
+    {
+     "type": "host",
+     "variant": "explorador",
+     "position": [
+      -1.75,
+      0.88,
+      0.1
+     ],
+     "poses": [
+      {
+       "atMs": 0,
+       "pose": "parado"
+      },
+      {
+       "atMs": 15200,
+       "pose": "pulando"
+      },
+      {
+       "atMs": 16300,
+       "pose": "apontando"
+      }
+     ],
+     "scale": 0.68,
+     "lit": 0.16
+    },
+    {
+     "type": "model",
+     "model": "lp.fish",
+     "height": 0.42,
+     "rotationY": 1.2,
+     "moves": [
+      {
+       "atMs": 14700,
+       "position": [
+        0.1,
+        -0.35,
+        0.4
+       ]
+      },
+      {
+       "atMs": 16200,
+       "position": [
+        0.1,
+        0.62,
+        0.4
+       ]
+      }
+     ]
+    },
+    {
+     "type": "model",
+     "model": "lp.fish",
+     "height": 0.42,
+     "rotationY": 1.2,
+     "moves": [
+      {
+       "atMs": 15000,
+       "position": [
+        0.9,
+        -0.35,
+        -0.3
+       ]
+      },
+      {
+       "atMs": 16500,
+       "position": [
+        0.9,
+        0.62,
+        -0.3
+       ]
+      }
+     ]
+    },
+    {
+     "type": "model",
+     "model": "lp.fish",
+     "height": 0.42,
+     "rotationY": 1.2,
+     "moves": [
+      {
+       "atMs": 15300,
+       "position": [
+        1.6,
+        -0.35,
+        0.5
+       ]
+      },
+      {
+       "atMs": 16800,
+       "position": [
+        1.6,
+        0.62,
+        0.5
+       ]
+      }
+     ]
+    },
+    {
+     "type": "model",
+     "model": "lp.fish",
+     "height": 0.42,
+     "rotationY": 1.2,
+     "moves": [
+      {
+       "atMs": 15600,
+       "position": [
+        2.2,
+        -0.35,
+        -0.1
+       ]
+      },
+      {
+       "atMs": 17100,
+       "position": [
+        2.2,
+        0.62,
+        -0.1
+       ]
+      }
+     ]
+    },
+    {
+     "type": "model",
+     "model": "lp.fish",
+     "height": 0.42,
+     "rotationY": 1.2,
+     "moves": [
+      {
+       "atMs": 15900,
+       "position": [
+        0.5,
+        -0.35,
+        -0.8
+       ]
+      },
+      {
+       "atMs": 17400,
+       "position": [
+        0.5,
+        0.62,
+        -0.8
+       ]
+      }
+     ]
+    },
+    {
+     "type": "model",
+     "model": "lp.fish",
+     "height": 0.42,
+     "rotationY": 1.2,
+     "moves": [
+      {
+       "atMs": 16200,
+       "position": [
+        1.3,
+        -0.35,
+        0.95
+       ]
+      },
+      {
+       "atMs": 17700,
+       "position": [
+        1.3,
+        0.62,
+        0.95
+       ]
+      }
+     ]
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6,
+     3
+    ],
+    "color": "#10324A"
+   },
+   "mood": {
+    "key": "#CFE4FF",
+    "rim": "#6EC3E8",
+    "ambient": 0.55,
+    "level": [
+     {
+      "atMs": 0,
+      "value": 0.8
+     }
+    ],
+    "focus": [
+     0.2,
+     0.4,
+     0
+    ]
+   },
+   "fov": 31
+  },
+  {
+   "id": "corrente",
+   "sceneType": "globe",
+   "startMs": 19350,
+   "endMs": 27500,
+   "camera": [
+    {
+     "atMs": 19000,
+     "lon": -86,
+     "lat": -1,
+     "alt": 0.9,
+     "tilt": 0.25
+    },
+    {
+     "atMs": 27800,
+     "lon": -81.5,
+     "lat": -5.2,
+     "alt": 0.45,
+     "tilt": 0.45
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -75,
+     "lat": 0
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 0,
+     "value": 0.2
+    }
+   ],
+   "countries": [
+    "Peru"
+   ],
+   "pins": [
+    {
+     "at": [
+      -81.11,
+      -5.09
+     ],
+     "text": "Paita",
+     "atMs": 19300
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -83.5,
+       3.4
+      ],
+      [
+       -82.6,
+       0
+      ],
+      [
+       -82,
+       -3
+      ],
+      [
+       -81.9,
+       -5.4
+      ],
+      [
+       -80.8,
+       -7.6
+      ]
+     ],
+     "startMs": 22300,
+     "endMs": 26000,
+     "color": "#FF5A50"
+    }
+   ]
+  },
+  {
+   "id": "firma",
+   "sceneType": "maquette",
+   "startMs": 27500,
+   "endMs": 31900,
+   "camera": [
+    {
+     "atMs": 27200,
+     "position": [
+      3.0,
+      1.9,
+      7.6
+     ],
+     "target": [
+      0.35,
+      1.05,
+      0
+     ]
+    },
+    {
+     "atMs": 32200,
+     "position": [
+      1.3,
+      1.7,
+      6.7
+     ],
+     "target": [
+      0.35,
+      1.05,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "model",
+     "model": "lp.building_e",
+     "position": [
+      -1.1,
+      0.02,
+      -0.6
+     ],
+     "height": 2.5,
+     "rotationY": 0.1
+    },
+    {
+     "type": "panel",
+     "text": "MUDAMOS",
+     "width": 1.7,
+     "height": 0.5,
+     "px": 70,
+     "background": "#8E2B2B",
+     "position": [
+      -0.55,
+      0.62,
+      1.35
+     ],
+     "glow": 0.35,
+     "fromMs": 29600
+    },
+    {
+     "type": "host",
+     "variant": "padrao",
+     "position": [
+      1.3,
+      0.02,
+      0.75
+     ],
+     "poses": [
+      {
+       "atMs": 0,
+       "pose": "andando"
+      },
+      {
+       "atMs": 29650,
+       "pose": "em_panico"
+      }
+     ],
+     "scale": 0.72,
+     "lit": 0.2,
+     "moves": [
+      {
+       "atMs": 27300,
+       "position": [
+        2.7,
+        0.02,
+        0.8
+       ]
+      },
+      {
+       "atMs": 29500,
+       "position": [
+        1.3,
+        0.02,
+        0.8
+       ]
+      }
+     ],
+     "flip": true
+    }
+   ],
+   "base": {
+    "radius": 2.7,
+    "color": "#39424E"
+   },
+   "fov": 31,
+   "blur": 1.8
+  },
+  {
+   "id": "batismo",
+   "sceneType": "photo",
+   "startMs": 31900,
+   "endMs": 39700,
+   "image": "episodes/el-nino-c02/broll/totora.jpg",
+   "credit": {
+    "title": "FMIB 42117 Peruvian fishing with hook and line from a caballito, Pacasmayo",
+    "author": "Autor desconhecido",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:FMIB_42117_Peruvian_fishing_with_hook_and_line_from_a_caballito%2C_Pacasmayo.jpeg"
+   },
+   "look": "sepia",
+   "layout": "card",
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.12
+   }
+  },
+  {
+   "id": "carrillo",
+   "sceneType": "sheet",
+   "startMs": 39700,
+   "endMs": 46100,
+   "background": "episodes/el-nino-c02/broll/paita.jpg",
+   "header": [
+    "Sociedade Geográfica",
+    "Lima, 1892"
+   ],
+   "label": "Corrente do",
+   "size": 120,
+   "characters": [
+    {
+     "text": "N",
+     "atMs": 42900
+    },
+    {
+     "text": "i",
+     "atMs": 43070
+    },
+    {
+     "text": "ñ",
+     "atMs": 43240
+    },
+    {
+     "text": "o",
+     "atMs": 43410
+    }
+   ]
+  },
+  {
+   "id": "tamanho",
+   "sceneType": "globe",
+   "startMs": 46100,
+   "endMs": 54800,
+   "camera": [
+    {
+     "atMs": 45800,
+     "lon": -81.5,
+     "lat": -5.2,
+     "alt": 0.3,
+     "tilt": 0.45
+    },
+    {
+     "atMs": 55000,
+     "lon": -118,
+     "lat": -3,
+     "alt": 2.3,
+     "tilt": 0.05
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -120,
+     "lat": 0
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 0,
+     "value": 0.35
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -81.11,
+      -5.09
+     ],
+     "text": "Paita",
+     "atMs": 45900,
+     "untilMs": 52500
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 2350,
+   "endMs": 6100,
+   "text": "Paita",
+   "eyebrow": "Norte do Peru",
+   "size": 52
+  },
+  {
+   "startMs": 8300,
+   "endMs": 12700,
+   "text": "Água fria",
+   "eyebrow": "Quase no Equador",
+   "size": 44
+  },
+  {
+   "startMs": 13900,
+   "endMs": 19000,
+   "text": "Mar frio, mar cheio",
+   "size": 44
+  },
+  {
+   "startMs": 19500,
+   "endMs": 25250,
+   "text": "Uma corrente morna",
+   "eyebrow": "Perto do Natal",
+   "size": 44
+  },
+  {
+   "startMs": 25500,
+   "endMs": 27400,
+   "text": "O peixe vai embora",
+   "color": "primary",
+   "size": 44
+  },
+  {
+   "startMs": 37500,
+   "endMs": 39500,
+   "text": "El Niño",
+   "eyebrow": "O menino",
+   "size": 60
+  },
+  {
+   "startMs": 40100,
+   "endMs": 45900,
+   "text": "Camilo Carrillo",
+   "eyebrow": "O capitão que registrou o nome",
+   "size": 40
+  },
+  {
+   "startMs": 46300,
+   "endMs": 50900,
+   "text": "Só uma corrente?",
+   "size": 44
+  },
+  {
+   "startMs": 51250,
+   "endMs": 54500,
+   "text": "Ninguém desconfiava",
+   "size": 44
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "vento",
+   "atMs": 8200,
+   "durationMs": 5000,
+   "volume": 0.8
+  },
+  {
+   "id": "toque",
+   "atMs": 14700
+  },
+  {
+   "id": "passagem",
+   "atMs": 19000
+  },
+  {
+   "id": "impacto",
+   "atMs": 25500,
+   "volume": 0.7
+  },
+  {
+   "id": "clique",
+   "atMs": 29600
+  },
+  {
+   "id": "impacto",
+   "atMs": 38600
+  },
+  {
+   "id": "clique",
+   "atMs": 42900
+  },
+  {
+   "id": "clique",
+   "atMs": 43070
+  },
+  {
+   "id": "clique",
+   "atMs": 43240
+  },
+  {
+   "id": "clique",
+   "atMs": 43410
+  },
+  {
+   "id": "subida",
+   "atMs": 51300,
+   "durationMs": 2200
+  }
+ ]
+}
