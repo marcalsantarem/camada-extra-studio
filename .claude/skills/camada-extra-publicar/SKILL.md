@@ -16,7 +16,7 @@ Usa `scripts/publish_youtube.py`, que consulta a fila real do canal e agenda aut
 
 - **normal**: automático dos Shorts. **longo**: só vídeos longos (`publish_longo.py`).
 - **especial** e **curinga**: Shorts, só quando o usuário pedir explicitamente (`--slot especial` ou `--slot curinga`).
-- **Datas especiais** (lista `DATAS_ESPECIAIS`) usam outra grade: 08:30 especial, 11:30 normal, 15:00 curinga, 17:00 e 20:30 normais; em segunda, quarta ou sexta, 11:30 é longo e 15:00 é normal. Só inclua datas que o usuário indicar.
+- **Datas especiais** (lista `DATAS_ESPECIAIS`; hoje 24/12, 25/12, 31/12 e 01/01, todo ano) usam outra grade: 08:30 especial, 11:30 normal, 15:00 curinga, 17:00 e 20:30 normais; em segunda, quarta ou sexta, 11:30 é longo e 15:00 é normal. Só inclua datas que o usuário indicar.
 - Um vídeo já na fila a até 1h de um horário ocupa esse horário.
 
 ---

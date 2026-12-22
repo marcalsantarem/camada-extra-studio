@@ -86,7 +86,7 @@ GRADE_DATAS_ESPECIAIS = {
     (17, 0):  (N,  N,  N,  N,  N,  N,  N),
     (20, 30): (N,  N,  N,  N,  N,  N,  N),
 }
-DATAS_ESPECIAIS: set[str] = set()  # "AAAA-MM-DD" (só aquele ano) ou "MM-DD" (todo ano)
+DATAS_ESPECIAIS: set[str] = {"12-24", "12-25", "12-31", "01-01"}  # "AAAA-MM-DD" (só aquele ano) ou "MM-DD" (todo ano)
 SLOTS_SHORTS = (N, E, C)
 # Vídeo na fila a até 1h de um horário ocupa esse horário (ex.: agendado às 12:00 na grade antiga ocupa 11:30).
 DISTANCIA_MINIMA = timedelta(minutes=60)
