@@ -1,11 +1,12 @@
-# Embalagem — Natal na cultura pop
+# Embalagem — Natal na cultura pop (v3)
 
-- **Escolhido (X):** "Tem outro filme escondido em Esqueceram de Mim" · capa: homem em preto e branco (James Stewart, fotograma real de 1946) e a casa ao fundo, rosto do canal chocado · "QUEM É ELE?" + tarja "ESQUECERAM DE MIM" · gatilho: curiosidade · arquétipo: detalhe escondido
-- **Y:** "O fracasso de 1946 que virou o Natal da TV" · "FOI UM FRACASSO" + "O CLÁSSICO DO NATAL" · gatilho: contradição · arquétipo: prova real
-- **Z:** "Por que todo filme de Natal conta a mesma história?" · "MESMA HISTÓRIA" + "FILMES DE NATAL" · gatilho: contradição · arquétipo: isto × aquilo
+Tom pedido pelo dono do canal: leve e nostálgico, sem desastre nem tragédia.
 
-Pergunta central: que filme em preto e branco é esse, e por que ele aparece em tanto Natal dos anos 90?
-Promessa: era um fracasso que virou clássico porque alguém esqueceu um papel.
-Leitor frio (subagente novo): **X 8,5** · Z 7 · Y 4,5.
-**Espera ver nos primeiros 30 s:** a cena com a TV ligada, o homem em preto e branco e a frase "não é o filme do gângster". Sairia se o vídeo virasse lista de filmes sem avisar: cada capítulo precisa voltar ao filme escondido.
-Fotos usadas nas capas têm licença livre; fotograma de Esqueceram de Mim não tem, por isso a casa/o filme de 1946.
+- **Escolhido (A):** "Os Natais que marcaram os anos 90 e 2000" · capa: a casa de Esqueceram de Mim com o rosto do canal surpreso · "VOCÊ LEMBRA?" + tarja "NATAL DOS ANOS 90" · gatilho: nostalgia
+- **B:** o cenário verdadeiro do Grinch · "É DE VERDADE!" + "O NATAL DO GRINCH" · gatilho: curiosidade
+- **C:** o sofá de Friends × a casa do Kevin · "QUAL É O SEU?" + "NATAL DOS ANOS 90" · gatilho: identificação
+
+Pergunta central: que histórias existem por trás dos Natais que a gente revê todo ano?
+Promessa: um presente num episódio de Natal ajudou The Office a virar um fenômeno.
+Leitor frio (roteiro v3, subagente novo): **8/10**, "nostalgia leve e aconchegante".
+**Espera ver nos primeiros 30 s:** a casa do Kevin, Friends, o Grinch e o trem.

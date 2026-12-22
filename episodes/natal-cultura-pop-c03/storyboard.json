@@ -1,0 +1,3960 @@
+{
+ "slug": "natal-cultura-pop-c03",
+ "title": "O boneco mais procurado do Natal",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 86900,
+ "audio": {
+  "narration": "episodes/natal-cultura-pop-c03/audio/narration.mp3",
+  "captions": "episodes/natal-cultura-pop-c03/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/natal-cultura-pop-c03/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "pay": [
+   {
+    "layer": 1,
+    "atMs": 24100
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 1900,
+   "layer": 1,
+   "title": "O boneco mais procurado do Natal"
+  },
+  {
+   "id": "natal95",
+   "sceneType": "photo",
+   "startMs": 1900,
+   "endMs": 6750,
+   "image": "episodes/natal-cultura-pop-c03/broll/moa2.jpg",
+   "credit": {
+    "title": "Mall of America (2184406493)",
+    "author": "Tony Webster from Portland, Oregon, United States",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mall_of_America_(2184406493).jpg"
+   },
+   "look": "vivo",
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.22
+   }
+  },
+  {
+   "id": "buzz",
+   "sceneType": "photo",
+   "startMs": 6750,
+   "endMs": 9800,
+   "image": "episodes/natal-cultura-pop-c03/broll/buzz.jpg",
+   "credit": {
+    "title": "Buzz Lightyear sculpture of Toy Story Hotel Shanghai (cropped)",
+    "author": "Edo-biscuit",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Buzz_Lightyear_sculpture_of_Toy_Story_Hotel_Shanghai_(cropped).jpg"
+   },
+   "layout": "card",
+   "from": {
+    "x": 0.5,
+    "y": 0.35,
+    "scale": 1.02
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.32,
+    "scale": 1.16
+   }
+  },
+  {
+   "id": "todos",
+   "sceneType": "maquette",
+   "startMs": 9800,
+   "endMs": 16300,
+   "camera": [
+    {
+     "atMs": 9500,
+     "position": [
+      -2.4,
+      2.4,
+      7.8
+     ],
+     "target": [
+      0,
+      0.8,
+      0
+     ]
+    },
+    {
+     "atMs": 16600,
+     "position": [
+      1.4,
+      2.0,
+      6.6
+     ],
+     "target": [
+      0,
+      0.8,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.9,
+      0.6,
+      0.9
+     ],
+     "position": [
+      0,
+      0.32,
+      0
+     ],
+     "color": "#2B2F36",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.55,
+      0.44000000000000006,
+      0.55
+     ],
+     "position": [
+      0,
+      0.8400000000000001,
+      0
+     ],
+     "color": "#5B3FA0"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.08800000000000001,
+      0.451,
+      0.561
+     ],
+     "position": [
+      0,
+      0.84275,
+      0
+     ],
+     "color": "#8CF07A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.561,
+      0.451,
+      0.08800000000000001
+     ],
+     "position": [
+      0,
+      0.84275,
+      0
+     ],
+     "color": "#8CF07A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07150000000000001,
+      0,
+      0
+     ],
+     "position": [
+      -0.05500000000000001,
+      1.104,
+      0
+     ],
+     "color": "#8CF07A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07150000000000001,
+      0,
+      0
+     ],
+     "position": [
+      0.05500000000000001,
+      1.104,
+      0
+     ],
+     "color": "#8CF07A",
+     "shape": "sphere"
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      1.7,
+      0.8
+     ],
+     "color": "#C9FFD0",
+     "intensity": 9,
+     "distance": 3
+    },
+    {
+     "type": "crowd",
+     "models": [
+      "lp.blocky_a",
+      "lp.blocky_b",
+      "lp.blocky_c",
+      "lp.blocky_f"
+     ],
+     "height": 0.6,
+     "area": [
+      4.6,
+      4.6
+     ],
+     "round": true,
+     "max": 46,
+     "clear": 0.8,
+     "natural": false,
+     "count": [
+      {
+       "atMs": 9500,
+       "value": 6
+      },
+      {
+       "atMs": 12300,
+       "value": 46
+      }
+     ],
+     "position": [
+      0,
+      0.02,
+      0
+     ]
+    }
+   ],
+   "base": {
+    "radius": 2.7
+   },
+   "mood": {
+    "key": "#FFE0B0",
+    "rim": "#7FB0D8",
+    "background": "#12171F",
+    "level": [
+     {
+      "atMs": 1900,
+      "value": 0.9
+     }
+    ],
+    "ambient": 0.5
+   },
+   "fov": 31,
+   "blur": 1.0
+  },
+  {
+   "id": "cidade",
+   "sceneType": "maquette",
+   "startMs": 16300,
+   "endMs": 23700,
+   "camera": [
+    {
+     "atMs": 16000,
+     "position": [
+      -3.0,
+      1.9,
+      7.8
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    },
+    {
+     "atMs": 24000,
+     "position": [
+      2.2,
+      1.8,
+      7.2
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "model",
+     "model": "lp.building_a",
+     "position": [
+      -2.1,
+      0.02,
+      -1.0
+     ],
+     "height": 1.9,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.building_c",
+     "position": [
+      -0.8,
+      0.02,
+      -1.0
+     ],
+     "height": 2.3,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.building_e",
+     "position": [
+      0.6,
+      0.02,
+      -1.0
+     ],
+     "height": 2.0,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.building_g",
+     "position": [
+      2.0,
+      0.02,
+      -1.0
+     ],
+     "height": 2.4,
+     "rotationY": 0
+    },
+    {
+     "type": "block",
+     "size": [
+      5.8,
+      0.03,
+      1.1
+     ],
+     "position": [
+      0,
+      0.03,
+      0.5
+     ],
+     "color": "#20262E"
+    },
+    {
+     "type": "host",
+     "variant": "aviador",
+     "position": [
+      0,
+      0.03,
+      0.55
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "correndo"
+      }
+     ],
+     "scale": 0.72,
+     "lit": 0.2,
+     "moves": [
+      {
+       "atMs": 16300,
+       "position": [
+        -2.2,
+        0.03,
+        0.55
+       ]
+      },
+      {
+       "atMs": 23700,
+       "position": [
+        2.0,
+        0.03,
+        0.55
+       ]
+      }
+     ]
+    },
+    {
+     "type": "model",
+     "model": "lp.taxi",
+     "position": [
+      0,
+      0.04,
+      1.05
+     ],
+     "height": 0.5,
+     "rotationY": 1.57,
+     "moves": [
+      {
+       "atMs": 16300,
+       "position": [
+        2.4,
+        0.04,
+        1.05
+       ]
+      },
+      {
+       "atMs": 22400,
+       "position": [
+        -2.6,
+        0.04,
+        1.05
+       ]
+      }
+     ]
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      -1.45,
+      0.02,
+      -0.35
+     ],
+     "height": 0.8,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      1.3,
+      0.02,
+      -0.35
+     ],
+     "height": 0.8,
+     "rotationY": 0
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6.0,
+     3.4
+    ],
+    "color": "#DDE5EC"
+   },
+   "mood": {
+    "key": "#A8BEE8",
+    "rim": "#6E8AC4",
+    "background": "#0A0F1A",
+    "level": [
+     {
+      "atMs": 1900,
+      "value": 0.8
+     }
+    ],
+    "ambient": 1.0
+   },
+   "fov": 31,
+   "blur": 1.0
+  },
+  {
+   "id": "arnold",
+   "sceneType": "photo",
+   "startMs": 23700,
+   "endMs": 28400,
+   "image": "episodes/natal-cultura-pop-c03/broll/arnold.jpg",
+   "credit": {
+    "title": "A. Schwarzenegger (reduced flash)",
+    "author": "State of California",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:A._Schwarzenegger_(reduced_flash).jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.36,
+    "scale": 1.2
+   }
+  },
+  {
+   "id": "robo",
+   "sceneType": "maquette",
+   "startMs": 28400,
+   "endMs": 32050,
+   "camera": [
+    {
+     "atMs": 28100,
+     "position": [
+      2.6,
+      1.5,
+      7.2
+     ],
+     "target": [
+      0,
+      0.95,
+      0
+     ]
+    },
+    {
+     "atMs": 32350,
+     "position": [
+      -1.2,
+      1.4,
+      6.4
+     ],
+     "target": [
+      0,
+      0.95,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.62,
+      0.7,
+      0.4
+     ],
+     "position": [
+      1.7,
+      1.0,
+      0
+     ],
+     "color": "#8D99A6",
+     "moves": [
+      {
+       "atMs": 28300,
+       "position": [
+        1.7,
+        1.0,
+        0
+       ]
+      },
+      {
+       "atMs": 28762,
+       "position": [
+        1.53125,
+        1.06,
+        0
+       ]
+      },
+      {
+       "atMs": 29225,
+       "position": [
+        1.3624999999999998,
+        1.0,
+        0
+       ]
+      },
+      {
+       "atMs": 29688,
+       "position": [
+        1.1937499999999999,
+        1.06,
+        0
+       ]
+      },
+      {
+       "atMs": 30150,
+       "position": [
+        1.025,
+        1.0,
+        0
+       ]
+      },
+      {
+       "atMs": 30612,
+       "position": [
+        0.85625,
+        1.06,
+        0
+       ]
+      },
+      {
+       "atMs": 31075,
+       "position": [
+        0.6874999999999998,
+        1.0,
+        0
+       ]
+      },
+      {
+       "atMs": 31538,
+       "position": [
+        0.5187499999999998,
+        1.06,
+        0
+       ]
+      },
+      {
+       "atMs": 32000,
+       "position": [
+        0.34999999999999987,
+        1.0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.36,
+      0.36
+     ],
+     "position": [
+      1.7,
+      1.56,
+      0
+     ],
+     "color": "#8D99A6",
+     "moves": [
+      {
+       "atMs": 28300,
+       "position": [
+        1.7,
+        1.56,
+        0
+       ]
+      },
+      {
+       "atMs": 28762,
+       "position": [
+        1.53125,
+        1.62,
+        0
+       ]
+      },
+      {
+       "atMs": 29225,
+       "position": [
+        1.3624999999999998,
+        1.56,
+        0
+       ]
+      },
+      {
+       "atMs": 29688,
+       "position": [
+        1.1937499999999999,
+        1.62,
+        0
+       ]
+      },
+      {
+       "atMs": 30150,
+       "position": [
+        1.025,
+        1.56,
+        0
+       ]
+      },
+      {
+       "atMs": 30612,
+       "position": [
+        0.85625,
+        1.62,
+        0
+       ]
+      },
+      {
+       "atMs": 31075,
+       "position": [
+        0.6874999999999998,
+        1.56,
+        0
+       ]
+      },
+      {
+       "atMs": 31538,
+       "position": [
+        0.5187499999999998,
+        1.62,
+        0
+       ]
+      },
+      {
+       "atMs": 32000,
+       "position": [
+        0.34999999999999987,
+        1.56,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.1,
+      0.3
+     ],
+     "position": [
+      1.7,
+      1.36,
+      0
+     ],
+     "color": "#5B6672",
+     "moves": [
+      {
+       "atMs": 28300,
+       "position": [
+        1.7,
+        1.36,
+        0
+       ]
+      },
+      {
+       "atMs": 28762,
+       "position": [
+        1.53125,
+        1.4200000000000002,
+        0
+       ]
+      },
+      {
+       "atMs": 29225,
+       "position": [
+        1.3624999999999998,
+        1.36,
+        0
+       ]
+      },
+      {
+       "atMs": 29688,
+       "position": [
+        1.1937499999999999,
+        1.4200000000000002,
+        0
+       ]
+      },
+      {
+       "atMs": 30150,
+       "position": [
+        1.025,
+        1.36,
+        0
+       ]
+      },
+      {
+       "atMs": 30612,
+       "position": [
+        0.85625,
+        1.4200000000000002,
+        0
+       ]
+      },
+      {
+       "atMs": 31075,
+       "position": [
+        0.6874999999999998,
+        1.36,
+        0
+       ]
+      },
+      {
+       "atMs": 31538,
+       "position": [
+        0.5187499999999998,
+        1.4200000000000002,
+        0
+       ]
+      },
+      {
+       "atMs": 32000,
+       "position": [
+        0.34999999999999987,
+        1.36,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.06,
+      0.02
+     ],
+     "position": [
+      1.7,
+      1.6,
+      0.19
+     ],
+     "color": "#FF4A3D",
+     "moves": [
+      {
+       "atMs": 28300,
+       "position": [
+        1.7,
+        1.6,
+        0.19
+       ]
+      },
+      {
+       "atMs": 28762,
+       "position": [
+        1.53125,
+        1.6600000000000001,
+        0.19
+       ]
+      },
+      {
+       "atMs": 29225,
+       "position": [
+        1.3624999999999998,
+        1.6,
+        0.19
+       ]
+      },
+      {
+       "atMs": 29688,
+       "position": [
+        1.1937499999999999,
+        1.6600000000000001,
+        0.19
+       ]
+      },
+      {
+       "atMs": 30150,
+       "position": [
+        1.025,
+        1.6,
+        0.19
+       ]
+      },
+      {
+       "atMs": 30612,
+       "position": [
+        0.85625,
+        1.6600000000000001,
+        0.19
+       ]
+      },
+      {
+       "atMs": 31075,
+       "position": [
+        0.6874999999999998,
+        1.6,
+        0.19
+       ]
+      },
+      {
+       "atMs": 31538,
+       "position": [
+        0.5187499999999998,
+        1.6600000000000001,
+        0.19
+       ]
+      },
+      {
+       "atMs": 32000,
+       "position": [
+        0.34999999999999987,
+        1.6,
+        0.19
+       ]
+      }
+     ],
+     "glow": 1.8
+    },
+    {
+     "type": "block",
+     "size": [
+      0.16,
+      0.62,
+      0.2
+     ],
+     "position": [
+      1.28,
+      0.98,
+      0.1
+     ],
+     "color": "#5B6672",
+     "moves": [
+      {
+       "atMs": 28300,
+       "position": [
+        1.28,
+        0.98,
+        0.1
+       ]
+      },
+      {
+       "atMs": 28762,
+       "position": [
+        1.11125,
+        1.04,
+        0.1
+       ]
+      },
+      {
+       "atMs": 29225,
+       "position": [
+        0.9425,
+        0.98,
+        0.1
+       ]
+      },
+      {
+       "atMs": 29688,
+       "position": [
+        0.7737499999999999,
+        1.04,
+        0.1
+       ]
+      },
+      {
+       "atMs": 30150,
+       "position": [
+        0.605,
+        0.98,
+        0.1
+       ]
+      },
+      {
+       "atMs": 30612,
+       "position": [
+        0.43625,
+        1.04,
+        0.1
+       ]
+      },
+      {
+       "atMs": 31075,
+       "position": [
+        0.26749999999999985,
+        0.98,
+        0.1
+       ]
+      },
+      {
+       "atMs": 31538,
+       "position": [
+        0.0987499999999999,
+        1.04,
+        0.1
+       ]
+      },
+      {
+       "atMs": 32000,
+       "position": [
+        -0.07000000000000006,
+        0.98,
+        0.1
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.16,
+      0.62,
+      0.2
+     ],
+     "position": [
+      2.12,
+      0.98,
+      0.1
+     ],
+     "color": "#5B6672",
+     "moves": [
+      {
+       "atMs": 28300,
+       "position": [
+        2.12,
+        0.98,
+        0.1
+       ]
+      },
+      {
+       "atMs": 28762,
+       "position": [
+        1.9512500000000002,
+        1.04,
+        0.1
+       ]
+      },
+      {
+       "atMs": 29225,
+       "position": [
+        1.7825000000000002,
+        0.98,
+        0.1
+       ]
+      },
+      {
+       "atMs": 29688,
+       "position": [
+        1.61375,
+        1.04,
+        0.1
+       ]
+      },
+      {
+       "atMs": 30150,
+       "position": [
+        1.445,
+        0.98,
+        0.1
+       ]
+      },
+      {
+       "atMs": 30612,
+       "position": [
+        1.27625,
+        1.04,
+        0.1
+       ]
+      },
+      {
+       "atMs": 31075,
+       "position": [
+        1.1075,
+        0.98,
+        0.1
+       ]
+      },
+      {
+       "atMs": 31538,
+       "position": [
+        0.93875,
+        1.04,
+        0.1
+       ]
+      },
+      {
+       "atMs": 32000,
+       "position": [
+        0.77,
+        0.98,
+        0.1
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2,
+      0.62,
+      0.24
+     ],
+     "position": [
+      1.53,
+      0.34,
+      0
+     ],
+     "color": "#5B6672",
+     "moves": [
+      {
+       "atMs": 28300,
+       "position": [
+        1.53,
+        0.34,
+        0
+       ]
+      },
+      {
+       "atMs": 28762,
+       "position": [
+        1.36125,
+        0.4,
+        0
+       ]
+      },
+      {
+       "atMs": 29225,
+       "position": [
+        1.1925,
+        0.34,
+        0
+       ]
+      },
+      {
+       "atMs": 29688,
+       "position": [
+        1.02375,
+        0.4,
+        0
+       ]
+      },
+      {
+       "atMs": 30150,
+       "position": [
+        0.855,
+        0.34,
+        0
+       ]
+      },
+      {
+       "atMs": 30612,
+       "position": [
+        0.68625,
+        0.4,
+        0
+       ]
+      },
+      {
+       "atMs": 31075,
+       "position": [
+        0.5174999999999998,
+        0.34,
+        0
+       ]
+      },
+      {
+       "atMs": 31538,
+       "position": [
+        0.3487499999999999,
+        0.4,
+        0
+       ]
+      },
+      {
+       "atMs": 32000,
+       "position": [
+        0.17999999999999994,
+        0.34,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2,
+      0.62,
+      0.24
+     ],
+     "position": [
+      1.8699999999999999,
+      0.34,
+      0
+     ],
+     "color": "#5B6672",
+     "moves": [
+      {
+       "atMs": 28300,
+       "position": [
+        1.8699999999999999,
+        0.34,
+        0
+       ]
+      },
+      {
+       "atMs": 28762,
+       "position": [
+        1.70125,
+        0.4,
+        0
+       ]
+      },
+      {
+       "atMs": 29225,
+       "position": [
+        1.5324999999999998,
+        0.34,
+        0
+       ]
+      },
+      {
+       "atMs": 29688,
+       "position": [
+        1.3637499999999998,
+        0.4,
+        0
+       ]
+      },
+      {
+       "atMs": 30150,
+       "position": [
+        1.1949999999999998,
+        0.34,
+        0
+       ]
+      },
+      {
+       "atMs": 30612,
+       "position": [
+        1.0262499999999999,
+        0.4,
+        0
+       ]
+      },
+      {
+       "atMs": 31075,
+       "position": [
+        0.8574999999999997,
+        0.34,
+        0
+       ]
+      },
+      {
+       "atMs": 31538,
+       "position": [
+        0.6887499999999998,
+        0.4,
+        0
+       ]
+      },
+      {
+       "atMs": 32000,
+       "position": [
+        0.5199999999999998,
+        0.34,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.1,
+      0.24
+     ],
+     "position": [
+      1.7,
+      0.68,
+      0
+     ],
+     "color": "#3E4752",
+     "moves": [
+      {
+       "atMs": 28300,
+       "position": [
+        1.7,
+        0.68,
+        0
+       ]
+      },
+      {
+       "atMs": 28762,
+       "position": [
+        1.53125,
+        0.74,
+        0
+       ]
+      },
+      {
+       "atMs": 29225,
+       "position": [
+        1.3624999999999998,
+        0.68,
+        0
+       ]
+      },
+      {
+       "atMs": 29688,
+       "position": [
+        1.1937499999999999,
+        0.74,
+        0
+       ]
+      },
+      {
+       "atMs": 30150,
+       "position": [
+        1.025,
+        0.68,
+        0
+       ]
+      },
+      {
+       "atMs": 30612,
+       "position": [
+        0.85625,
+        0.74,
+        0
+       ]
+      },
+      {
+       "atMs": 31075,
+       "position": [
+        0.6874999999999998,
+        0.68,
+        0
+       ]
+      },
+      {
+       "atMs": 31538,
+       "position": [
+        0.5187499999999998,
+        0.74,
+        0
+       ]
+      },
+      {
+       "atMs": 32000,
+       "position": [
+        0.34999999999999987,
+        0.68,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.09,
+      0.09,
+      0.02
+     ],
+     "position": [
+      1.8499999999999999,
+      1.15,
+      0.21
+     ],
+     "color": "#FFC46B",
+     "moves": [
+      {
+       "atMs": 28300,
+       "position": [
+        1.8499999999999999,
+        1.15,
+        0.21
+       ]
+      },
+      {
+       "atMs": 28762,
+       "position": [
+        1.68125,
+        1.21,
+        0.21
+       ]
+      },
+      {
+       "atMs": 29225,
+       "position": [
+        1.5124999999999997,
+        1.15,
+        0.21
+       ]
+      },
+      {
+       "atMs": 29688,
+       "position": [
+        1.3437499999999998,
+        1.21,
+        0.21
+       ]
+      },
+      {
+       "atMs": 30150,
+       "position": [
+        1.1749999999999998,
+        1.15,
+        0.21
+       ]
+      },
+      {
+       "atMs": 30612,
+       "position": [
+        1.0062499999999999,
+        1.21,
+        0.21
+       ]
+      },
+      {
+       "atMs": 31075,
+       "position": [
+        0.8374999999999997,
+        1.15,
+        0.21
+       ]
+      },
+      {
+       "atMs": 31538,
+       "position": [
+        0.6687499999999997,
+        1.21,
+        0.21
+       ]
+      },
+      {
+       "atMs": 32000,
+       "position": [
+        0.4999999999999998,
+        1.15,
+        0.21
+       ]
+      }
+     ],
+     "glow": 1.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.4,
+      0.5
+     ],
+     "position": [
+      -0.1,
+      0.22,
+      0.2
+     ],
+     "color": "#5B3FA0",
+     "moves": [
+      {
+       "atMs": 28300,
+       "position": [
+        -0.1,
+        0.22,
+        0.2
+       ]
+      },
+      {
+       "atMs": 32000,
+       "position": [
+        -1.6,
+        0.22,
+        0.2
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.08,
+      0.41,
+      0.51
+     ],
+     "position": [
+      -0.1,
+      0.2225,
+      0.2
+     ],
+     "color": "#8CF07A",
+     "moves": [
+      {
+       "atMs": 28300,
+       "position": [
+        -0.1,
+        0.2225,
+        0.2
+       ]
+      },
+      {
+       "atMs": 32000,
+       "position": [
+        -1.6,
+        0.2225,
+        0.2
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.51,
+      0.41,
+      0.08
+     ],
+     "position": [
+      -0.1,
+      0.2225,
+      0.2
+     ],
+     "color": "#8CF07A",
+     "moves": [
+      {
+       "atMs": 28300,
+       "position": [
+        -0.1,
+        0.2225,
+        0.2
+       ]
+      },
+      {
+       "atMs": 32000,
+       "position": [
+        -1.6,
+        0.2225,
+        0.2
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.065,
+      0,
+      0
+     ],
+     "position": [
+      -0.15000000000000002,
+      0.46,
+      0.2
+     ],
+     "color": "#8CF07A",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 28300,
+       "position": [
+        -0.15000000000000002,
+        0.46,
+        0.2
+       ]
+      },
+      {
+       "atMs": 32000,
+       "position": [
+        -1.65,
+        0.46,
+        0.2
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.065,
+      0,
+      0
+     ],
+     "position": [
+      -0.05,
+      0.46,
+      0.2
+     ],
+     "color": "#8CF07A",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 28300,
+       "position": [
+        -0.05,
+        0.46,
+        0.2
+       ]
+      },
+      {
+       "atMs": 32000,
+       "position": [
+        -1.55,
+        0.46,
+        0.2
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.32000000000000006,
+      0.4
+     ],
+     "position": [
+      -1.9,
+      0.18000000000000002,
+      -0.7
+     ],
+     "color": "#FF5A50"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.064,
+      0.328,
+      0.40800000000000003
+     ],
+     "position": [
+      -1.9,
+      0.18200000000000002,
+      -0.7
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.40800000000000003,
+      0.328,
+      0.064
+     ],
+     "position": [
+      -1.9,
+      0.18200000000000002,
+      -0.7
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.052000000000000005,
+      0,
+      0
+     ],
+     "position": [
+      -1.94,
+      0.37200000000000005,
+      -0.7
+     ],
+     "color": "#F4EFE6",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.052000000000000005,
+      0,
+      0
+     ],
+     "position": [
+      -1.8599999999999999,
+      0.37200000000000005,
+      -0.7
+     ],
+     "color": "#F4EFE6",
+     "shape": "sphere"
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      1.6,
+      0.02,
+      -1.0
+     ],
+     "height": 1.6,
+     "rotationY": 0
+    }
+   ],
+   "base": {
+    "radius": 2.7,
+    "color": "#3A3038"
+   },
+   "mood": {
+    "key": "#FFCB94",
+    "rim": "#8FA8D8",
+    "background": "#17131A",
+    "level": [
+     {
+      "atMs": 1900,
+      "value": 0.85
+     }
+    ],
+    "ambient": 0.55
+   },
+   "fov": 31,
+   "blur": 1.2
+  },
+  {
+   "id": "turbo",
+   "sceneType": "maquette",
+   "startMs": 32050,
+   "endMs": 39850,
+   "camera": [
+    {
+     "atMs": 31750,
+     "position": [
+      2.2,
+      1.6,
+      7.0
+     ],
+     "target": [
+      0.2,
+      1.1,
+      0
+     ]
+    },
+    {
+     "atMs": 40150,
+     "position": [
+      -0.8,
+      1.5,
+      5.6
+     ],
+     "target": [
+      0.2,
+      1.1,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      1.3,
+      1.9,
+      0.06
+     ],
+     "position": [
+      0,
+      1.0,
+      -0.32
+     ],
+     "color": "#B7352E"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.3,
+      0.12,
+      0.6
+     ],
+     "position": [
+      0,
+      0.08,
+      -0.02
+     ],
+     "color": "#E8B33C"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.3,
+      0.34,
+      0.08
+     ],
+     "position": [
+      0,
+      1.76,
+      -0.29
+     ],
+     "color": "#E8B33C"
+    },
+    {
+     "type": "host",
+     "variant": "astronauta",
+     "position": [
+      0,
+      0.14,
+      0
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "parado"
+      },
+      {
+       "atMs": 33300,
+       "pose": "apontando"
+      },
+      {
+       "atMs": 36300,
+       "pose": "parado"
+      }
+     ],
+     "scale": 0.74,
+     "lit": 0.2
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      1.55,
+      0.5
+     ],
+     "position": [
+      -0.66,
+      0.95,
+      -0.05
+     ],
+     "color": "#E8B33C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      1.55,
+      0.5
+     ],
+     "position": [
+      0.66,
+      0.95,
+      -0.05
+     ],
+     "color": "#E8B33C"
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      1.4,
+      1.3
+     ],
+     "color": "#FFF1D6",
+     "intensity": 8,
+     "distance": 3
+    },
+    {
+     "type": "panel",
+     "text": "EDIÇÃO DE NATAL",
+     "width": 1.6,
+     "height": 0.28,
+     "px": 32,
+     "background": "#24303C",
+     "position": [
+      0,
+      0.02,
+      0.55
+     ],
+     "glow": 0.45
+    },
+    {
+     "type": "model",
+     "model": "furn.televisionModern",
+     "position": [
+      -1.75,
+      0.55,
+      -0.4
+     ],
+     "height": 0.7,
+     "rotationY": 0.5
+    },
+    {
+     "type": "block",
+     "size": [
+      0.9,
+      0.5,
+      0.5
+     ],
+     "position": [
+      -1.75,
+      0.27,
+      -0.45
+     ],
+     "color": "#6B4A2C"
+    },
+    {
+     "type": "host",
+     "variant": "cientista",
+     "position": [
+      1.55,
+      0.02,
+      0.3
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "apontando"
+      }
+     ],
+     "scale": 0.76,
+     "lit": 0.18,
+     "flip": true
+    }
+   ],
+   "base": {
+    "radius": 2.7
+   },
+   "mood": {
+    "key": "#FFE0B0",
+    "rim": "#7FB0D8",
+    "background": "#12171F",
+    "level": [
+     {
+      "atMs": 1900,
+      "value": 0.9
+     }
+    ],
+    "ambient": 0.5
+   },
+   "fov": 30,
+   "blur": 1.2
+  },
+  {
+   "id": "minnesota",
+   "sceneType": "globe",
+   "startMs": 39850,
+   "endMs": 44300,
+   "camera": [
+    {
+     "atMs": 39500,
+     "lon": -98,
+     "lat": 40,
+     "alt": 1.1,
+     "tilt": 0.08
+    },
+    {
+     "atMs": 44100,
+     "lon": -93.4,
+     "lat": 44.6,
+     "alt": 0.3,
+     "tilt": 0.42
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 39550,
+     "lon": -150,
+     "lat": 5
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 38900,
+     "value": 0.25
+    },
+    {
+     "atMs": 41900,
+     "value": 0.1
+    }
+   ],
+   "exposure": 1.35,
+   "countries": [
+    "United States of America"
+   ],
+   "pins": [
+    {
+     "at": [
+      -93.1,
+      44.95
+     ],
+     "text": "Saint Paul",
+     "atMs": 41300,
+     "size": 22
+    }
+   ]
+  },
+  {
+   "id": "luzes",
+   "sceneType": "photo",
+   "startMs": 44300,
+   "endMs": 49400,
+   "image": "episodes/natal-cultura-pop-c03/broll/luzes2.jpg",
+   "credit": {
+    "title": "Christmas lights galore",
+    "author": "AgnosticPreachersKid",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Christmas_lights_galore.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.22
+   }
+  },
+  {
+   "id": "do_ano",
+   "sceneType": "photo",
+   "startMs": 49400,
+   "endMs": 54400,
+   "image": "episodes/natal-cultura-pop-c03/broll/noel.jpg",
+   "credit": {
+    "title": "Santa Claus at Pioneer Place, Portland (2013)",
+    "author": "Another Believer",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Santa_Claus_at_Pioneer_Place,_Portland_(2013).JPG"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.36,
+    "scale": 1.2
+   }
+  },
+  {
+   "id": "tb",
+   "sceneType": "photo",
+   "startMs": 54400,
+   "endMs": 55900,
+   "image": "episodes/natal-cultura-pop-c03/broll/talkboy.jpg",
+   "credit": {
+    "title": "Deluxe Talkboy on table",
+    "author": "Y2kcrazyjoker4",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Deluxe_Talkboy_on_table.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.2
+   }
+  },
+  {
+   "id": "pr",
+   "sceneType": "photo",
+   "startMs": 55900,
+   "endMs": 57900,
+   "image": "episodes/natal-cultura-pop-c03/broll/shopping2.jpg",
+   "credit": {
+    "title": "Where is Santa Claus - panoramio",
+    "author": "Jiaqian AirplaneFan",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Where_is_Santa_Claus_-_panoramio.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.14
+   }
+  },
+  {
+   "id": "bz",
+   "sceneType": "photo",
+   "startMs": 57900,
+   "endMs": 59400,
+   "image": "episodes/natal-cultura-pop-c03/broll/buzz.jpg",
+   "credit": {
+    "title": "Buzz Lightyear sculpture of Toy Story Hotel Shanghai (cropped)",
+    "author": "Edo-biscuit",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Buzz_Lightyear_sculpture_of_Toy_Story_Hotel_Shanghai_(cropped).jpg"
+   },
+   "layout": "card",
+   "from": {
+    "x": 0.5,
+    "y": 0.28,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.26,
+    "scale": 1.18
+   }
+  },
+  {
+   "id": "elmo",
+   "sceneType": "maquette",
+   "startMs": 59400,
+   "endMs": 69100,
+   "camera": [
+    {
+     "atMs": 59100,
+     "position": [
+      -1.9,
+      1.5,
+      6.4
+     ],
+     "target": [
+      0.1,
+      0.95,
+      0
+     ]
+    },
+    {
+     "atMs": 69400,
+     "position": [
+      1.0,
+      1.35,
+      5.0
+     ],
+     "target": [
+      0.1,
+      0.95,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.52,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      0.55,
+      0
+     ],
+     "color": "#D8342B",
+     "shape": "sphere",
+     "tilt": [
+      {
+       "atMs": 66500,
+       "value": -0.07
+      },
+      {
+       "atMs": 66620,
+       "value": 0.07
+      },
+      {
+       "atMs": 66740,
+       "value": -0.07
+      },
+      {
+       "atMs": 66860,
+       "value": 0.07
+      },
+      {
+       "atMs": 66980,
+       "value": -0.07
+      },
+      {
+       "atMs": 67100,
+       "value": 0.07
+      },
+      {
+       "atMs": 67220,
+       "value": -0.07
+      },
+      {
+       "atMs": 67340,
+       "value": 0.07
+      },
+      {
+       "atMs": 67460,
+       "value": -0.07
+      },
+      {
+       "atMs": 67580,
+       "value": 0.07
+      },
+      {
+       "atMs": 67700,
+       "value": -0.07
+      },
+      {
+       "atMs": 67820,
+       "value": 0.07
+      },
+      {
+       "atMs": 67940,
+       "value": -0.07
+      },
+      {
+       "atMs": 68060,
+       "value": 0.07
+      },
+      {
+       "atMs": 68180,
+       "value": -0.07
+      },
+      {
+       "atMs": 68300,
+       "value": 0.07
+      },
+      {
+       "atMs": 68420,
+       "value": -0.07
+      },
+      {
+       "atMs": 68540,
+       "value": 0.07
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.44,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      1.3,
+      0.02
+     ],
+     "color": "#D8342B",
+     "shape": "sphere",
+     "tilt": [
+      {
+       "atMs": 66500,
+       "value": -0.07
+      },
+      {
+       "atMs": 66620,
+       "value": 0.07
+      },
+      {
+       "atMs": 66740,
+       "value": -0.07
+      },
+      {
+       "atMs": 66860,
+       "value": 0.07
+      },
+      {
+       "atMs": 66980,
+       "value": -0.07
+      },
+      {
+       "atMs": 67100,
+       "value": 0.07
+      },
+      {
+       "atMs": 67220,
+       "value": -0.07
+      },
+      {
+       "atMs": 67340,
+       "value": 0.07
+      },
+      {
+       "atMs": 67460,
+       "value": -0.07
+      },
+      {
+       "atMs": 67580,
+       "value": 0.07
+      },
+      {
+       "atMs": 67700,
+       "value": -0.07
+      },
+      {
+       "atMs": 67820,
+       "value": 0.07
+      },
+      {
+       "atMs": 67940,
+       "value": -0.07
+      },
+      {
+       "atMs": 68060,
+       "value": 0.07
+      },
+      {
+       "atMs": 68180,
+       "value": -0.07
+      },
+      {
+       "atMs": 68300,
+       "value": 0.07
+      },
+      {
+       "atMs": 68420,
+       "value": -0.07
+      },
+      {
+       "atMs": 68540,
+       "value": 0.07
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.17,
+      0,
+      0
+     ],
+     "position": [
+      -0.55,
+      0.75,
+      0.1
+     ],
+     "color": "#D8342B",
+     "shape": "sphere",
+     "tilt": [
+      {
+       "atMs": 66500,
+       "value": -0.07
+      },
+      {
+       "atMs": 66620,
+       "value": 0.07
+      },
+      {
+       "atMs": 66740,
+       "value": -0.07
+      },
+      {
+       "atMs": 66860,
+       "value": 0.07
+      },
+      {
+       "atMs": 66980,
+       "value": -0.07
+      },
+      {
+       "atMs": 67100,
+       "value": 0.07
+      },
+      {
+       "atMs": 67220,
+       "value": -0.07
+      },
+      {
+       "atMs": 67340,
+       "value": 0.07
+      },
+      {
+       "atMs": 67460,
+       "value": -0.07
+      },
+      {
+       "atMs": 67580,
+       "value": 0.07
+      },
+      {
+       "atMs": 67700,
+       "value": -0.07
+      },
+      {
+       "atMs": 67820,
+       "value": 0.07
+      },
+      {
+       "atMs": 67940,
+       "value": -0.07
+      },
+      {
+       "atMs": 68060,
+       "value": 0.07
+      },
+      {
+       "atMs": 68180,
+       "value": -0.07
+      },
+      {
+       "atMs": 68300,
+       "value": 0.07
+      },
+      {
+       "atMs": 68420,
+       "value": -0.07
+      },
+      {
+       "atMs": 68540,
+       "value": 0.07
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.17,
+      0,
+      0
+     ],
+     "position": [
+      0.55,
+      0.75,
+      0.1
+     ],
+     "color": "#D8342B",
+     "shape": "sphere",
+     "tilt": [
+      {
+       "atMs": 66500,
+       "value": -0.07
+      },
+      {
+       "atMs": 66620,
+       "value": 0.07
+      },
+      {
+       "atMs": 66740,
+       "value": -0.07
+      },
+      {
+       "atMs": 66860,
+       "value": 0.07
+      },
+      {
+       "atMs": 66980,
+       "value": -0.07
+      },
+      {
+       "atMs": 67100,
+       "value": 0.07
+      },
+      {
+       "atMs": 67220,
+       "value": -0.07
+      },
+      {
+       "atMs": 67340,
+       "value": 0.07
+      },
+      {
+       "atMs": 67460,
+       "value": -0.07
+      },
+      {
+       "atMs": 67580,
+       "value": 0.07
+      },
+      {
+       "atMs": 67700,
+       "value": -0.07
+      },
+      {
+       "atMs": 67820,
+       "value": 0.07
+      },
+      {
+       "atMs": 67940,
+       "value": -0.07
+      },
+      {
+       "atMs": 68060,
+       "value": 0.07
+      },
+      {
+       "atMs": 68180,
+       "value": -0.07
+      },
+      {
+       "atMs": 68300,
+       "value": 0.07
+      },
+      {
+       "atMs": 68420,
+       "value": -0.07
+      },
+      {
+       "atMs": 68540,
+       "value": 0.07
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2,
+      0,
+      0
+     ],
+     "position": [
+      -0.28,
+      0.16,
+      0.3
+     ],
+     "color": "#D8342B",
+     "shape": "sphere",
+     "tilt": [
+      {
+       "atMs": 66500,
+       "value": -0.07
+      },
+      {
+       "atMs": 66620,
+       "value": 0.07
+      },
+      {
+       "atMs": 66740,
+       "value": -0.07
+      },
+      {
+       "atMs": 66860,
+       "value": 0.07
+      },
+      {
+       "atMs": 66980,
+       "value": -0.07
+      },
+      {
+       "atMs": 67100,
+       "value": 0.07
+      },
+      {
+       "atMs": 67220,
+       "value": -0.07
+      },
+      {
+       "atMs": 67340,
+       "value": 0.07
+      },
+      {
+       "atMs": 67460,
+       "value": -0.07
+      },
+      {
+       "atMs": 67580,
+       "value": 0.07
+      },
+      {
+       "atMs": 67700,
+       "value": -0.07
+      },
+      {
+       "atMs": 67820,
+       "value": 0.07
+      },
+      {
+       "atMs": 67940,
+       "value": -0.07
+      },
+      {
+       "atMs": 68060,
+       "value": 0.07
+      },
+      {
+       "atMs": 68180,
+       "value": -0.07
+      },
+      {
+       "atMs": 68300,
+       "value": 0.07
+      },
+      {
+       "atMs": 68420,
+       "value": -0.07
+      },
+      {
+       "atMs": 68540,
+       "value": 0.07
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2,
+      0,
+      0
+     ],
+     "position": [
+      0.28,
+      0.16,
+      0.3
+     ],
+     "color": "#D8342B",
+     "shape": "sphere",
+     "tilt": [
+      {
+       "atMs": 66500,
+       "value": -0.07
+      },
+      {
+       "atMs": 66620,
+       "value": 0.07
+      },
+      {
+       "atMs": 66740,
+       "value": -0.07
+      },
+      {
+       "atMs": 66860,
+       "value": 0.07
+      },
+      {
+       "atMs": 66980,
+       "value": -0.07
+      },
+      {
+       "atMs": 67100,
+       "value": 0.07
+      },
+      {
+       "atMs": 67220,
+       "value": -0.07
+      },
+      {
+       "atMs": 67340,
+       "value": 0.07
+      },
+      {
+       "atMs": 67460,
+       "value": -0.07
+      },
+      {
+       "atMs": 67580,
+       "value": 0.07
+      },
+      {
+       "atMs": 67700,
+       "value": -0.07
+      },
+      {
+       "atMs": 67820,
+       "value": 0.07
+      },
+      {
+       "atMs": 67940,
+       "value": -0.07
+      },
+      {
+       "atMs": 68060,
+       "value": 0.07
+      },
+      {
+       "atMs": 68180,
+       "value": -0.07
+      },
+      {
+       "atMs": 68300,
+       "value": 0.07
+      },
+      {
+       "atMs": 68420,
+       "value": -0.07
+      },
+      {
+       "atMs": 68540,
+       "value": 0.07
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.13,
+      0,
+      0
+     ],
+     "position": [
+      -0.14,
+      1.62,
+      0.28
+     ],
+     "color": "#F7F7F7",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.13,
+      0,
+      0
+     ],
+     "position": [
+      0.14,
+      1.62,
+      0.28
+     ],
+     "color": "#F7F7F7",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      0,
+      0
+     ],
+     "position": [
+      -0.133,
+      1.64,
+      0.4
+     ],
+     "color": "#11151C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      0,
+      0
+     ],
+     "position": [
+      0.133,
+      1.64,
+      0.4
+     ],
+     "color": "#11151C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      1.45,
+      0.45
+     ],
+     "color": "#F08A24",
+     "shape": "sphere"
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      1.5,
+      1.4
+     ],
+     "color": "#FFE9D0",
+     "intensity": 7,
+     "distance": 3
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.4,
+      0.5
+     ],
+     "position": [
+      -1.6,
+      0.22,
+      -0.5
+     ],
+     "color": "#2E7D4F"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.08,
+      0.41,
+      0.51
+     ],
+     "position": [
+      -1.6,
+      0.2225,
+      -0.5
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.51,
+      0.41,
+      0.08
+     ],
+     "position": [
+      -1.6,
+      0.2225,
+      -0.5
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.065,
+      0,
+      0
+     ],
+     "position": [
+      -1.6500000000000001,
+      0.46,
+      -0.5
+     ],
+     "color": "#F4EFE6",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.065,
+      0,
+      0
+     ],
+     "position": [
+      -1.55,
+      0.46,
+      -0.5
+     ],
+     "color": "#F4EFE6",
+     "shape": "sphere"
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      1.7,
+      0.02,
+      -0.8
+     ],
+     "height": 1.9,
+     "rotationY": 0
+    },
+    {
+     "type": "light",
+     "position": [
+      1.8,
+      1.045,
+      -0.10000000000000009
+     ],
+     "color": "#FFC46B",
+     "intensity": 5,
+     "distance": 2.6
+    },
+    {
+     "type": "block",
+     "size": [
+      0.09,
+      0,
+      0
+     ],
+     "position": [
+      1.7,
+      1.96,
+      -0.8
+     ],
+     "color": "#FFD36B",
+     "shape": "sphere",
+     "glow": 1.6
+    },
+    {
+     "type": "host",
+     "variant": "padrao",
+     "position": [
+      1.35,
+      0.02,
+      0.5
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "parado"
+      },
+      {
+       "atMs": 66700,
+       "pose": "apontando"
+      }
+     ],
+     "scale": 0.66,
+     "lit": 0.18,
+     "flip": true
+    }
+   ],
+   "base": {
+    "radius": 2.5,
+    "color": "#3A3038"
+   },
+   "mood": {
+    "key": "#FFCB94",
+    "rim": "#8FA8D8",
+    "background": "#17131A",
+    "level": [
+     {
+      "atMs": 1900,
+      "value": 0.85
+     }
+    ],
+    "ambient": 0.55
+   },
+   "fov": 30,
+   "blur": 1.0
+  },
+  {
+   "id": "preco",
+   "sceneType": "photo",
+   "startMs": 69100,
+   "endMs": 74400,
+   "image": "episodes/natal-cultura-pop-c03/broll/moa.jpg",
+   "credit": {
+    "title": "2018 Mall of America 01",
+    "author": "Farragutful",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2018_Mall_of_America_01.jpg"
+   },
+   "look": "vivo",
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.22
+   }
+  },
+  {
+   "id": "milhao",
+   "sceneType": "maquette",
+   "startMs": 74400,
+   "endMs": 77600,
+   "camera": [
+    {
+     "atMs": 74100,
+     "position": [
+      2.4,
+      2.4,
+      7.6
+     ],
+     "target": [
+      0,
+      0.7,
+      0
+     ]
+    },
+    {
+     "atMs": 77900,
+     "position": [
+      -1.0,
+      2.8,
+      8.0
+     ],
+     "target": [
+      0,
+      0.7,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -2.0,
+      0.15,
+      -0.4
+     ],
+     "color": "#B7352E",
+     "fromMs": 74500
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -1.6,
+      0.15,
+      -0.30000000000000004
+     ],
+     "color": "#D8342B",
+     "fromMs": 74550
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -1.2,
+      0.15,
+      -0.2
+     ],
+     "color": "#B7352E",
+     "fromMs": 74600
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -0.7999999999999998,
+      0.15,
+      -0.4
+     ],
+     "color": "#D8342B",
+     "fromMs": 74650
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -0.3999999999999999,
+      0.15,
+      -0.30000000000000004
+     ],
+     "color": "#B7352E",
+     "fromMs": 74700
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      0.0,
+      0.15,
+      -0.2
+     ],
+     "color": "#D8342B",
+     "fromMs": 74750
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      0.40000000000000036,
+      0.15,
+      -0.4
+     ],
+     "color": "#B7352E",
+     "fromMs": 74800
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      0.8000000000000003,
+      0.15,
+      -0.30000000000000004
+     ],
+     "color": "#D8342B",
+     "fromMs": 74850
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      1.2000000000000002,
+      0.15,
+      -0.2
+     ],
+     "color": "#B7352E",
+     "fromMs": 74900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      1.6,
+      0.15,
+      -0.4
+     ],
+     "color": "#D8342B",
+     "fromMs": 74950
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      2.0,
+      0.15,
+      -0.30000000000000004
+     ],
+     "color": "#B7352E",
+     "fromMs": 75000
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -2.0,
+      0.42000000000000004,
+      -0.2
+     ],
+     "color": "#D8342B",
+     "fromMs": 75050
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -1.6,
+      0.42000000000000004,
+      -0.4
+     ],
+     "color": "#B7352E",
+     "fromMs": 75100
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -1.2,
+      0.42000000000000004,
+      -0.30000000000000004
+     ],
+     "color": "#D8342B",
+     "fromMs": 75150
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -0.7999999999999998,
+      0.42000000000000004,
+      -0.2
+     ],
+     "color": "#B7352E",
+     "fromMs": 75200
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -0.3999999999999999,
+      0.42000000000000004,
+      -0.4
+     ],
+     "color": "#D8342B",
+     "fromMs": 75250
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      0.0,
+      0.42000000000000004,
+      -0.30000000000000004
+     ],
+     "color": "#B7352E",
+     "fromMs": 75300
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      0.40000000000000036,
+      0.42000000000000004,
+      -0.2
+     ],
+     "color": "#D8342B",
+     "fromMs": 75350
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      0.8000000000000003,
+      0.42000000000000004,
+      -0.4
+     ],
+     "color": "#B7352E",
+     "fromMs": 75400
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      1.2000000000000002,
+      0.42000000000000004,
+      -0.30000000000000004
+     ],
+     "color": "#D8342B",
+     "fromMs": 75450
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      1.6,
+      0.42000000000000004,
+      -0.2
+     ],
+     "color": "#B7352E",
+     "fromMs": 75500
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      2.0,
+      0.42000000000000004,
+      -0.4
+     ],
+     "color": "#D8342B",
+     "fromMs": 75550
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -2.0,
+      0.6900000000000001,
+      -0.30000000000000004
+     ],
+     "color": "#B7352E",
+     "fromMs": 75600
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -1.6,
+      0.6900000000000001,
+      -0.2
+     ],
+     "color": "#D8342B",
+     "fromMs": 75650
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -1.2,
+      0.6900000000000001,
+      -0.4
+     ],
+     "color": "#B7352E",
+     "fromMs": 75700
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -0.7999999999999998,
+      0.6900000000000001,
+      -0.30000000000000004
+     ],
+     "color": "#D8342B",
+     "fromMs": 75750
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -0.3999999999999999,
+      0.6900000000000001,
+      -0.2
+     ],
+     "color": "#B7352E",
+     "fromMs": 75800
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      0.0,
+      0.6900000000000001,
+      -0.4
+     ],
+     "color": "#D8342B",
+     "fromMs": 75850
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      0.40000000000000036,
+      0.6900000000000001,
+      -0.30000000000000004
+     ],
+     "color": "#B7352E",
+     "fromMs": 75900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      0.8000000000000003,
+      0.6900000000000001,
+      -0.2
+     ],
+     "color": "#D8342B",
+     "fromMs": 75950
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      1.2000000000000002,
+      0.6900000000000001,
+      -0.4
+     ],
+     "color": "#B7352E",
+     "fromMs": 76000
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      1.6,
+      0.6900000000000001,
+      -0.30000000000000004
+     ],
+     "color": "#D8342B",
+     "fromMs": 76050
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      2.0,
+      0.6900000000000001,
+      -0.2
+     ],
+     "color": "#B7352E",
+     "fromMs": 76100
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -2.0,
+      0.9600000000000001,
+      -0.4
+     ],
+     "color": "#D8342B",
+     "fromMs": 76150
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -1.6,
+      0.9600000000000001,
+      -0.30000000000000004
+     ],
+     "color": "#B7352E",
+     "fromMs": 76200
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -1.2,
+      0.9600000000000001,
+      -0.2
+     ],
+     "color": "#D8342B",
+     "fromMs": 76250
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -0.7999999999999998,
+      0.9600000000000001,
+      -0.4
+     ],
+     "color": "#B7352E",
+     "fromMs": 76300
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      -0.3999999999999999,
+      0.9600000000000001,
+      -0.30000000000000004
+     ],
+     "color": "#D8342B",
+     "fromMs": 76350
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      0.0,
+      0.9600000000000001,
+      -0.2
+     ],
+     "color": "#B7352E",
+     "fromMs": 76400
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      0.40000000000000036,
+      0.9600000000000001,
+      -0.4
+     ],
+     "color": "#D8342B",
+     "fromMs": 76450
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      0.8000000000000003,
+      0.9600000000000001,
+      -0.30000000000000004
+     ],
+     "color": "#B7352E",
+     "fromMs": 76500
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      1.2000000000000002,
+      0.9600000000000001,
+      -0.2
+     ],
+     "color": "#D8342B",
+     "fromMs": 76550
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      1.6,
+      0.9600000000000001,
+      -0.4
+     ],
+     "color": "#B7352E",
+     "fromMs": 76600
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.26,
+      0.3
+     ],
+     "position": [
+      2.0,
+      0.9600000000000001,
+      -0.30000000000000004
+     ],
+     "color": "#D8342B",
+     "fromMs": 76650
+    },
+    {
+     "type": "model",
+     "model": "lp.delivery_van",
+     "position": [
+      0,
+      0.02,
+      1.0
+     ],
+     "height": 0.85,
+     "rotationY": 1.57,
+     "moves": [
+      {
+       "atMs": 74300,
+       "position": [
+        -1.8,
+        0.02,
+        1.0
+       ]
+      },
+      {
+       "atMs": 77600,
+       "position": [
+        1.0,
+        0.02,
+        1.0
+       ]
+      }
+     ]
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     5.4,
+     3.4
+    ],
+    "color": "#2A313B"
+   },
+   "mood": {
+    "key": "#FFE0B0",
+    "rim": "#7FB0D8",
+    "background": "#12171F",
+    "level": [
+     {
+      "atMs": 1900,
+      "value": 0.9
+     }
+    ],
+    "ambient": 0.5
+   },
+   "fov": 31,
+   "blur": 1.0
+  },
+  {
+   "id": "igual",
+   "sceneType": "photo",
+   "startMs": 77600,
+   "endMs": 81500,
+   "image": "episodes/natal-cultura-pop-c03/broll/estrela_arnold.jpg",
+   "credit": {
+    "title": "Arnold Schwarzenegger's star on the Hollywood Walk of Fame",
+    "author": "cs:User:DaBler",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger%27s_star_on_the_Hollywood_Walk_of_Fame.jpeg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.24
+   }
+  },
+  {
+   "id": "fila2",
+   "sceneType": "photo",
+   "startMs": 81500,
+   "endMs": 84250,
+   "image": "episodes/natal-cultura-pop-c03/broll/shopping2.jpg",
+   "credit": {
+    "title": "Where is Santa Claus - panoramio",
+    "author": "Jiaqian AirplaneFan",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Where_is_Santa_Claus_-_panoramio.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.16
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.04
+   }
+  },
+  {
+   "id": "hanks",
+   "sceneType": "photo",
+   "startMs": 84250,
+   "endMs": 86900,
+   "image": "episodes/natal-cultura-pop-c03/broll/hanks.jpg",
+   "credit": {
+    "title": "Tom Hanks 2016",
+    "author": "Dick Thomas Johnson",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Tom_Hanks_2016.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.36,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.34,
+    "scale": 1.12
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 2400,
+   "endMs": 6400,
+   "text": "Procurando um presente",
+   "eyebrow": "Chris Columbus",
+   "size": 42
+  },
+  {
+   "startMs": 7200,
+   "endMs": 9500,
+   "text": "Buzz Lightyear",
+   "eyebrow": "Toy Story",
+   "size": 48
+  },
+  {
+   "startMs": 11100,
+   "endMs": 15300,
+   "text": "Todo mundo quer um",
+   "position": "free",
+   "x": 770,
+   "y": 90,
+   "size": 36
+  },
+  {
+   "startMs": 17700,
+   "endMs": 22700,
+   "text": "Dia 24, em cima da hora",
+   "position": "free",
+   "x": 130,
+   "y": 70,
+   "size": 34
+  },
+  {
+   "startMs": 24100,
+   "endMs": 28000,
+   "text": "Um Herói de Brinquedo",
+   "eyebrow": "1996",
+   "size": 46
+  },
+  {
+   "startMs": 33500,
+   "endMs": 38900,
+   "text": "Turbo Man",
+   "position": "free",
+   "x": 830,
+   "y": 90,
+   "eyebrow": "Só existia no filme",
+   "size": 42
+  },
+  {
+   "startMs": 42700,
+   "endMs": 44100,
+   "text": "Abril",
+   "size": 54
+  },
+  {
+   "startMs": 45300,
+   "endMs": 49000,
+   "text": "Rice Park",
+   "eyebrow": "Luzes acesas na primavera",
+   "size": 46
+  },
+  {
+   "startMs": 51800,
+   "endMs": 54200,
+   "text": "O brinquedo do ano",
+   "size": 46
+  },
+  {
+   "startMs": 54650,
+   "endMs": 55700,
+   "text": "Talkboy",
+   "size": 46
+  },
+  {
+   "startMs": 56100,
+   "endMs": 57700,
+   "text": "Power Rangers",
+   "size": 46
+  },
+  {
+   "startMs": 58100,
+   "endMs": 59200,
+   "text": "Buzz",
+   "size": 46
+  },
+  {
+   "startMs": 62500,
+   "endMs": 66200,
+   "text": "Elmo",
+   "position": "free",
+   "x": 130,
+   "y": 90,
+   "eyebrow": "Natal de 1996",
+   "size": 52
+  },
+  {
+   "startMs": 66500,
+   "endMs": 68700,
+   "text": "Ha ha ha!",
+   "position": "free",
+   "x": 130,
+   "y": 90,
+   "size": 44,
+   "color": "primary"
+  },
+  {
+   "startMs": 69500,
+   "endMs": 74200,
+   "text": "US$ {n}",
+   "eyebrow": "Nos anúncios",
+   "size": 56,
+   "counter": {
+    "from": 29,
+    "to": 1500,
+    "startMs": 71900,
+    "endMs": 73700
+   }
+  },
+  {
+   "startMs": 74900,
+   "endMs": 77300,
+   "text": "1.000.000",
+   "position": "free",
+   "x": 130,
+   "y": 90,
+   "size": 48
+  },
+  {
+   "startMs": 78300,
+   "endMs": 81200,
+   "text": "O filme na vida real",
+   "size": 44
+  },
+  {
+   "startMs": 84650,
+   "endMs": 86500,
+   "text": "Tom Hanks",
+   "size": 50
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "impacto",
+   "atMs": 1950,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 7200
+  },
+  {
+   "id": "subida",
+   "atMs": 10300,
+   "durationMs": 1900
+  },
+  {
+   "id": "passagem",
+   "atMs": 16200
+  },
+  {
+   "id": "passagem",
+   "atMs": 23600
+  },
+  {
+   "id": "impacto",
+   "atMs": 24100
+  },
+  {
+   "id": "passagem",
+   "atMs": 28300
+  },
+  {
+   "id": "impacto",
+   "atMs": 33500,
+   "volume": 0.6
+  },
+  {
+   "id": "toque",
+   "atMs": 41300
+  },
+  {
+   "id": "clique",
+   "atMs": 44900
+  },
+  {
+   "id": "clique",
+   "atMs": 54650
+  },
+  {
+   "id": "clique",
+   "atMs": 56100
+  },
+  {
+   "id": "clique",
+   "atMs": 58100
+  },
+  {
+   "id": "impacto",
+   "atMs": 62500,
+   "volume": 0.7
+  },
+  {
+   "id": "toque",
+   "atMs": 66600,
+   "volume": 0.6
+  },
+  {
+   "id": "toque",
+   "atMs": 67100,
+   "volume": 0.6
+  },
+  {
+   "id": "toque",
+   "atMs": 67600,
+   "volume": 0.6
+  },
+  {
+   "id": "subida",
+   "atMs": 71800,
+   "durationMs": 1800
+  },
+  {
+   "id": "impacto",
+   "atMs": 73700,
+   "volume": 0.8
+  },
+  {
+   "id": "passagem",
+   "atMs": 77500
+  },
+  {
+   "id": "toque",
+   "atMs": 84700
+  }
+ ]
+}

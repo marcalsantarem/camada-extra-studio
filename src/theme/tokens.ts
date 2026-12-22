@@ -1,6 +1,4 @@
-import { loadFont as loadSpaceGrotesk } from "@remotion/google-fonts/SpaceGrotesk";
-import { loadFont as loadJakarta } from "@remotion/google-fonts/PlusJakartaSans";
-import { loadFont as loadJetBrains } from "@remotion/google-fonts/JetBrainsMono";
+import { cancelRender, continueRender, delayRender, staticFile } from "remotion";
 
 /** Paleta oficial do Camada Extra (@camadaextratv). */
 export const colors = {
@@ -21,9 +19,28 @@ export const colors = {
 
 export type BrandColor = keyof typeof colors;
 
-const heading = loadSpaceGrotesk("normal", { weights: ["700"], subsets: ["latin", "latin-ext"] });
-const body = loadJakarta("normal", { weights: ["500"], subsets: ["latin", "latin-ext"] });
-const mono = loadJetBrains("normal", { weights: ["600"], subsets: ["latin", "latin-ext"] });
+const FAIXAS = {
+  latin: "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+  "latin-ext": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+} as const;
+
+/** Fontes (licença OFL) guardadas em public/fonts: o render não depende da internet. */
+const local = (fontFamily: string, arquivo: string, weight: string) => {
+  let pronta: Promise<unknown> = Promise.resolve();
+  if (typeof document !== "undefined") {
+    const h = delayRender(`fonte ${fontFamily}`);
+    pronta = Promise.all(
+      Object.entries(FAIXAS).map(async ([faixa, unicodeRange]) => {
+        const f = new FontFace(fontFamily, `url(${staticFile(`fonts/${arquivo}-${weight}-${faixa}.woff2`)}) format("woff2")`, { weight, style: "normal", unicodeRange });
+        (document.fonts as unknown as { add: (f: FontFace) => void }).add(await f.load());
+      }),
+    ).then(() => continueRender(h), (e) => cancelRender(e));
+  }
+  return { fontFamily, waitUntilDone: () => pronta };
+};
+const heading = local("Space Grotesk", "SpaceGrotesk", "700");
+const body = local("Plus Jakarta Sans", "PlusJakartaSans", "500");
+const mono = local("JetBrains Mono", "JetBrainsMono", "600");
 
 export const fonts = {
   heading: heading.fontFamily,

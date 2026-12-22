@@ -1,0 +1,1978 @@
+{
+ "slug": "natal-cultura-pop-c02",
+ "title": "A casa do Kevin",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 94800,
+ "audio": {
+  "narration": "episodes/natal-cultura-pop-c02/audio/narration.mp3",
+  "captions": "episodes/natal-cultura-pop-c02/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/natal-cultura-pop-c02/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 1900,
+   "layer": 1,
+   "title": "A casa do Kevin"
+  },
+  {
+   "id": "lista",
+   "sceneType": "maquette",
+   "startMs": 1900,
+   "endMs": 8900,
+   "camera": [
+    {
+     "atMs": 1600,
+     "position": [
+      -2.3,
+      1.7,
+      7.0
+     ],
+     "target": [
+      0.3,
+      1.0,
+      0
+     ]
+    },
+    {
+     "atMs": 9200,
+     "position": [
+      1.0,
+      1.6,
+      6.0
+     ],
+     "target": [
+      0.3,
+      1.0,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      1.1,
+      0.75,
+      0.4
+     ],
+     "position": [
+      0.2,
+      0.42,
+      0
+     ],
+     "color": "#8A4B2A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.06,
+      0.08
+     ],
+     "position": [
+      0.2,
+      0.84,
+      0
+     ],
+     "color": "#3A2417"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.7,
+      0.5,
+      0.3
+     ],
+     "position": [
+      1.15,
+      0.28,
+      0.35
+     ],
+     "color": "#2F6FB5"
+    },
+    {
+     "type": "panel",
+     "text": "PASSAPORTE  OK",
+     "width": 1.7,
+     "height": 0.3,
+     "px": 40,
+     "background": "#1C2530",
+     "position": [
+      1.55,
+      1.55,
+      -0.6
+     ],
+     "glow": 0.45
+    },
+    {
+     "type": "panel",
+     "text": "MALAS  OK",
+     "width": 1.7,
+     "height": 0.3,
+     "px": 40,
+     "background": "#1C2530",
+     "position": [
+      1.55,
+      1.2,
+      -0.6
+     ],
+     "glow": 0.45,
+     "fromMs": 6100
+    },
+    {
+     "type": "panel",
+     "text": "CRIANÇAS  ?",
+     "width": 1.7,
+     "height": 0.3,
+     "px": 40,
+     "background": "#8E2B2B",
+     "position": [
+      1.55,
+      0.85,
+      -0.6
+     ],
+     "glow": 0.45,
+     "fromMs": 7500
+    },
+    {
+     "type": "host",
+     "variant": "jornalista",
+     "position": [
+      -1.05,
+      0.02,
+      0.2
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "segurando"
+      },
+      {
+       "atMs": 7500,
+       "pose": "em_panico"
+      }
+     ],
+     "scale": 0.84,
+     "lit": 0.18
+    }
+   ],
+   "base": {
+    "radius": 2.7
+   },
+   "mood": {
+    "key": "#FFE0B0",
+    "rim": "#7FB0D8",
+    "background": "#12171F",
+    "level": [
+     {
+      "atMs": 1900,
+      "value": 0.9
+     }
+    ],
+    "ambient": 0.5
+   },
+   "fov": 30,
+   "blur": 1.2
+  },
+  {
+   "id": "e_se",
+   "sceneType": "photo",
+   "startMs": 8900,
+   "endMs": 14700,
+   "image": "episodes/natal-cultura-pop-c02/broll/casa2.jpg",
+   "credit": {
+    "title": "2015-05-11 06 39 52 View of the \"Home Alone\" house at 671 Lincoln Avenue in Winnetka, Illinois",
+    "author": "Famartin",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2015-05-11_06_39_52_View_of_the_%22Home_Alone%22_house_at_671_Lincoln_Avenue_in_Winnetka,_Illinois.jpg"
+   },
+   "look": "noite",
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.32
+   }
+  },
+  {
+   "id": "warner",
+   "sceneType": "photo",
+   "startMs": 14700,
+   "endMs": 20000,
+   "image": "episodes/natal-cultura-pop-c02/broll/warner.jpg",
+   "credit": {
+    "title": "Warner Bros Studios (51212906920)",
+    "author": "Chris Yarzab",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Warner_Bros_Studios_(51212906920).jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.25,
+    "scale": 1.22
+   }
+  },
+  {
+   "id": "fox",
+   "sceneType": "photo",
+   "startMs": 20000,
+   "endMs": 26100,
+   "image": "episodes/natal-cultura-pop-c02/broll/fox.jpg",
+   "credit": {
+    "title": "Foxstudiosentrance",
+    "author": "Coolcaesar",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Foxstudiosentrance.jpg"
+   },
+   "from": {
+    "x": 0.45,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.55,
+    "y": 0.5,
+    "scale": 1.22
+   }
+  },
+  {
+   "id": "fora",
+   "sceneType": "maquette",
+   "startMs": 26100,
+   "endMs": 30000,
+   "camera": [
+    {
+     "atMs": 25800,
+     "position": [
+      2.4,
+      1.6,
+      7.2
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    },
+    {
+     "atMs": 30300,
+     "position": [
+      -0.8,
+      1.7,
+      6.6
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.55,
+      0.06,
+      0.55
+     ],
+     "position": [
+      0,
+      0.78,
+      0
+     ],
+     "color": "#8E2B2B",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0.74,
+      0.06
+     ],
+     "position": [
+      0,
+      0.4,
+      0
+     ],
+     "color": "#6B4A2C",
+     "shape": "cylinder"
+    },
+    {
+     "type": "model",
+     "model": "lp.pizza",
+     "position": [
+      0,
+      0.82,
+      0
+     ],
+     "height": 0.07,
+     "rotationY": 0
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.2,
+      0.03
+     ],
+     "position": [
+      0.3,
+      0.9,
+      -0.1
+     ],
+     "color": "#F4EFE6",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.035,
+      0,
+      0
+     ],
+     "position": [
+      0.3,
+      1.03,
+      -0.1
+     ],
+     "color": "#FFC46B",
+     "shape": "sphere",
+     "glow": 2
+    },
+    {
+     "type": "host",
+     "variant": "padrao",
+     "position": [
+      -1.05,
+      0.02,
+      0.1
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "em_panico"
+      },
+      {
+       "atMs": 27900,
+       "pose": "apontando"
+      }
+     ],
+     "scale": 0.78,
+     "lit": 0.2
+    },
+    {
+     "type": "host",
+     "variant": "jornalista",
+     "position": [
+      1.5,
+      0.02,
+      0.3
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "andando"
+      }
+     ],
+     "scale": 0.78,
+     "lit": 0.16,
+     "moves": [
+      {
+       "atMs": 26400,
+       "position": [
+        0.95,
+        0.02,
+        0.2
+       ]
+      },
+      {
+       "atMs": 27700,
+       "position": [
+        3.2,
+        0.02,
+        0.6
+       ]
+      }
+     ],
+     "untilMs": 27750
+    },
+    {
+     "type": "host",
+     "variant": "aviador",
+     "position": [
+      2.9,
+      0.02,
+      0.4
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "andando"
+      },
+      {
+       "atMs": 29100,
+       "pose": "parado"
+      }
+     ],
+     "scale": 0.78,
+     "lit": 0.2,
+     "flip": true,
+     "moves": [
+      {
+       "atMs": 27800,
+       "position": [
+        3.0,
+        0.02,
+        0.5
+       ]
+      },
+      {
+       "atMs": 29100,
+       "position": [
+        1.05,
+        0.02,
+        0.2
+       ]
+      }
+     ],
+     "fromMs": 27800
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      1.6,
+      0.7
+     ],
+     "color": "#FFB35C",
+     "intensity": 6,
+     "distance": 3
+    }
+   ],
+   "base": {
+    "radius": 2.7,
+    "color": "#3A3038"
+   },
+   "mood": {
+    "key": "#FFCB94",
+    "rim": "#8FA8D8",
+    "background": "#17131A",
+    "level": [
+     {
+      "atMs": 1900,
+      "value": 0.85
+     }
+    ],
+    "ambient": 0.55
+   },
+   "fov": 31,
+   "blur": 1.4
+  },
+  {
+   "id": "existe",
+   "sceneType": "photo",
+   "startMs": 30000,
+   "endMs": 33000,
+   "image": "episodes/natal-cultura-pop-c02/broll/casa4.jpg",
+   "credit": {
+    "title": "Home Alone house -02- (9807303134)",
+    "author": "Ben Schumin from Montgomery Village, Maryland, USA",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Home_Alone_house_-02-_(9807303134).jpg"
+   },
+   "look": "vivo",
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.06
+   },
+   "to": {
+    "x": 0.52,
+    "y": 0.5,
+    "scale": 1.22
+   }
+  },
+  {
+   "id": "ginasio",
+   "sceneType": "maquette",
+   "startMs": 33000,
+   "endMs": 37900,
+   "camera": [
+    {
+     "atMs": 32700,
+     "position": [
+      3.0,
+      2.5,
+      8.2
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    },
+    {
+     "atMs": 38200,
+     "position": [
+      -1.2,
+      2.1,
+      7.0
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      5.6,
+      0.04,
+      3.4
+     ],
+     "position": [
+      0,
+      0.03,
+      0
+     ],
+     "color": "#B9823F"
+    },
+    {
+     "type": "block",
+     "size": [
+      5.3,
+      0.012,
+      0.05
+     ],
+     "position": [
+      0,
+      0.06,
+      1.4
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.08,
+      2.1,
+      0.08
+     ],
+     "position": [
+      2.45,
+      1.05,
+      -0.9
+     ],
+     "color": "#7F8894"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.95,
+      0.6,
+      0.05
+     ],
+     "position": [
+      2.2,
+      2.05,
+      -0.9
+     ],
+     "color": "#F4EFE6",
+     "rotationY": -0.5
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2,
+      0.04,
+      0.2
+     ],
+     "position": [
+      2.05,
+      1.8,
+      -0.72
+     ],
+     "color": "#FF5A50",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      2.5,
+      0.06,
+      1.9
+     ],
+     "position": [
+      -0.5,
+      0.08,
+      0
+     ],
+     "color": "#7A2F33"
+    },
+    {
+     "type": "block",
+     "size": [
+      2.5,
+      1.5,
+      0.08
+     ],
+     "position": [
+      -0.5,
+      0.8,
+      -0.95
+     ],
+     "color": "#C9B48A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.08,
+      1.5,
+      1.9
+     ],
+     "position": [
+      -1.75,
+      0.8,
+      0
+     ],
+     "color": "#B8A27A"
+    },
+    {
+     "type": "model",
+     "model": "furn.loungeSofa",
+     "position": [
+      -0.75,
+      0.11,
+      -0.55
+     ],
+     "height": 0.62,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "furn.lampRoundFloor",
+     "position": [
+      0.45,
+      0.11,
+      -0.6
+     ],
+     "height": 1.25,
+     "rotationY": 0
+    },
+    {
+     "type": "light",
+     "position": [
+      -0.4,
+      1.2,
+      0.3
+     ],
+     "color": "#FFB35C",
+     "intensity": 6,
+     "distance": 2.6
+    },
+    {
+     "type": "model",
+     "model": "furn.speaker",
+     "position": [
+      1.35,
+      0.05,
+      0.7
+     ],
+     "height": 0.6,
+     "rotationY": 0
+    },
+    {
+     "type": "host",
+     "variant": "explorador",
+     "position": [
+      1.7,
+      0.05,
+      0.5
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "apontando"
+      }
+     ],
+     "scale": 0.62,
+     "lit": 0.2,
+     "flip": true
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6.2,
+     3.8
+    ],
+    "color": "#2A313B"
+   },
+   "mood": {
+    "ambient": 0.45,
+    "focus": [
+     0,
+     0.7,
+     0
+    ],
+    "angle": 0.62
+   },
+   "fov": 32,
+   "blur": 1.0
+  },
+  {
+   "id": "piscina",
+   "sceneType": "maquette",
+   "startMs": 37900,
+   "endMs": 42100,
+   "camera": [
+    {
+     "atMs": 37600,
+     "position": [
+      -2.6,
+      2.4,
+      7.4
+     ],
+     "target": [
+      0,
+      0.8,
+      0
+     ]
+    },
+    {
+     "atMs": 42400,
+     "position": [
+      1.0,
+      2.0,
+      6.4
+     ],
+     "target": [
+      0,
+      0.8,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      4.4,
+      0.5,
+      0.12
+     ],
+     "position": [
+      0,
+      0.27,
+      -1.25
+     ],
+     "color": "#C7D4DC"
+    },
+    {
+     "type": "block",
+     "size": [
+      4.4,
+      0.22,
+      0.12
+     ],
+     "position": [
+      0,
+      0.13,
+      1.25
+     ],
+     "color": "#C7D4DC"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12,
+      0.5,
+      2.5
+     ],
+     "position": [
+      -2.2,
+      0.27,
+      0
+     ],
+     "color": "#C7D4DC"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12,
+      0.5,
+      2.5
+     ],
+     "position": [
+      2.2,
+      0.27,
+      0
+     ],
+     "color": "#C7D4DC"
+    },
+    {
+     "type": "block",
+     "size": [
+      4.3,
+      0.3,
+      2.4
+     ],
+     "position": [
+      0,
+      0.17,
+      0
+     ],
+     "color": "#2F7FB5",
+     "moves": [
+      {
+       "atMs": 37900,
+       "position": [
+        0,
+        0.02,
+        0
+       ]
+      },
+      {
+       "atMs": 40700,
+       "position": [
+        0,
+        0.19,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "model",
+     "model": "furn.cabinetBedDrawerTable",
+     "position": [
+      -1.3,
+      0.22,
+      -0.5
+     ],
+     "height": 0.6,
+     "rotationY": 0.4,
+     "tilt": [
+      {
+       "atMs": 37900,
+       "value": 0.1
+      },
+      {
+       "atMs": 39900,
+       "value": -0.12
+      },
+      {
+       "atMs": 41900,
+       "value": 0.1
+      }
+     ]
+    },
+    {
+     "type": "model",
+     "model": "lp.barrel",
+     "position": [
+      1.35,
+      0.2,
+      -0.4
+     ],
+     "height": 0.75,
+     "rotationY": 0,
+     "tilt": [
+      {
+       "atMs": 37900,
+       "value": -0.2
+      },
+      {
+       "atMs": 39900,
+       "value": 0.15
+      },
+      {
+       "atMs": 41900,
+       "value": -0.1
+      }
+     ]
+    },
+    {
+     "type": "host",
+     "variant": "padrao",
+     "position": [
+      0,
+      0.1,
+      0.1
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "segurando"
+      }
+     ],
+     "scale": 0.72,
+     "lit": 0.18
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     5.2,
+     3.3
+    ],
+    "color": "#2A313B"
+   },
+   "mood": {
+    "key": "#CFE4FF",
+    "rim": "#6EC3E8",
+    "ambient": 0.5,
+    "focus": [
+     0,
+     0.5,
+     0
+    ],
+    "angle": 0.6
+   },
+   "fov": 31,
+   "blur": 1.0
+  },
+  {
+   "id": "quadra",
+   "sceneType": "photo",
+   "startMs": 42100,
+   "endMs": 46300,
+   "image": "episodes/natal-cultura-pop-c02/broll/ginasio.jpg",
+   "credit": {
+    "title": "HoosierGymInterior",
+    "author": "Hammersoft",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:HoosierGymInterior.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.2
+   }
+  },
+  {
+   "id": "fita",
+   "sceneType": "photo",
+   "startMs": 46300,
+   "endMs": 50700,
+   "image": "episodes/natal-cultura-pop-c02/broll/vhs.jpg",
+   "credit": {
+    "title": "Maxell VHS tapes 01",
+    "author": "Jonmallard",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Maxell_VHS_tapes_01.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.22
+   }
+  },
+  {
+   "id": "falso",
+   "sceneType": "maquette",
+   "startMs": 50700,
+   "endMs": 54300,
+   "camera": [
+    {
+     "atMs": 50400,
+     "position": [
+      -2.6,
+      1.6,
+      7.4
+     ],
+     "target": [
+      0.45,
+      1.15,
+      0
+     ]
+    },
+    {
+     "atMs": 54600,
+     "position": [
+      0.7,
+      1.8,
+      6.6
+     ],
+     "target": [
+      0.45,
+      1.15,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "host",
+     "variant": "detetive",
+     "position": [
+      -0.95,
+      0.02,
+      0.2
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "apontando"
+      }
+     ],
+     "scale": 0.86,
+     "lit": 0.14
+    },
+    {
+     "type": "model",
+     "model": "furn.desk",
+     "position": [
+      0.55,
+      0.02,
+      -0.2
+     ],
+     "height": 0.85,
+     "rotationY": 0
+    },
+    {
+     "type": "panel",
+     "text": "CENA 1 · DIA 1",
+     "width": 1.6,
+     "height": 0.5,
+     "px": 42,
+     "background": "#0D1117",
+     "position": [
+      0.55,
+      0.92,
+      0.15
+     ],
+     "glow": 0.45
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      2.2,
+      0.05
+     ],
+     "position": [
+      2.0,
+      1.1,
+      -0.9
+     ],
+     "color": "#7F8894"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.32,
+      0.4
+     ],
+     "position": [
+      1.95,
+      2.25,
+      -0.75
+     ],
+     "color": "#11151C"
+    },
+    {
+     "type": "light",
+     "position": [
+      1.5,
+      2.0,
+      0.2
+     ],
+     "color": "#FFF1D6",
+     "intensity": 9,
+     "distance": 4.5
+    }
+   ],
+   "base": {
+    "radius": 2.7,
+    "color": "#242A33"
+   },
+   "mood": {
+    "ambient": 0.35,
+    "beam": 0.24,
+    "key": "#E8EDF6"
+   },
+   "fov": 30,
+   "blur": 1.2
+  },
+  {
+   "id": "bilheteria",
+   "sceneType": "photo",
+   "startMs": 54300,
+   "endMs": 59450,
+   "image": "episodes/natal-cultura-pop-c02/broll/culkin.jpg",
+   "credit": {
+    "title": "Macaulay Culkin 1991 - no red eyes",
+    "author": "Macaulay_Culkin_1991.jpg: Alan Light derivative work: Mr. Richard Bolla (talk)",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Macaulay_Culkin_1991_-_no_red_eyes.jpg"
+   },
+   "layout": "card",
+   "from": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.02
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.36,
+    "scale": 1.14
+   }
+  },
+  {
+   "id": "polonia",
+   "sceneType": "globe",
+   "startMs": 59450,
+   "endMs": 63600,
+   "camera": [
+    {
+     "atMs": 59100,
+     "lon": 6,
+     "lat": 47,
+     "alt": 1.2,
+     "tilt": 0.05
+    },
+    {
+     "atMs": 63300,
+     "lon": 19.3,
+     "lat": 51.6,
+     "alt": 0.42,
+     "tilt": 0.35
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 59150,
+     "lon": 150,
+     "lat": 0
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 58900,
+     "value": 0.15
+    }
+   ],
+   "exposure": 1.4,
+   "countries": [
+    "Poland"
+   ],
+   "pins": [
+    {
+     "at": [
+      21,
+      52.2
+     ],
+     "text": "Varsóvia",
+     "atMs": 60500,
+     "size": 20
+    }
+   ]
+  },
+  {
+   "id": "acervo",
+   "sceneType": "photo",
+   "startMs": 63600,
+   "endMs": 69900,
+   "image": "episodes/natal-cultura-pop-c02/broll/acervo.jpg",
+   "credit": {
+    "title": "PM1225",
+    "author": "Grp24 at en.wikipedia",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:PM1225.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.48,
+    "scale": 1.24
+   }
+  },
+  {
+   "id": "talkboy",
+   "sceneType": "photo",
+   "startMs": 69900,
+   "endMs": 75850,
+   "image": "episodes/natal-cultura-pop-c02/broll/talkboy.jpg",
+   "credit": {
+    "title": "Deluxe Talkboy on table",
+    "author": "Y2kcrazyjoker4",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Deluxe_Talkboy_on_table.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.3
+   }
+  },
+  {
+   "id": "inventado",
+   "sceneType": "photo",
+   "startMs": 75850,
+   "endMs": 81300,
+   "image": "episodes/natal-cultura-pop-c02/broll/talkboy2.jpg",
+   "credit": {
+    "title": "Reverse side of Deluxe Talkboy on table",
+    "author": "Y2kcrazyjoker4",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Reverse_side_of_Deluxe_Talkboy_on_table.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.25
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   }
+  },
+  {
+   "id": "prateleira",
+   "sceneType": "maquette",
+   "startMs": 81300,
+   "endMs": 86350,
+   "camera": [
+    {
+     "atMs": 81000,
+     "position": [
+      -2.2,
+      1.7,
+      7.4
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    },
+    {
+     "atMs": 86650,
+     "position": [
+      1.1,
+      1.6,
+      6.2
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      3.6,
+      0.06,
+      0.5
+     ],
+     "position": [
+      0,
+      0.5,
+      -0.6
+     ],
+     "color": "#9AA7B4"
+    },
+    {
+     "type": "block",
+     "size": [
+      3.6,
+      0.06,
+      0.5
+     ],
+     "position": [
+      0,
+      1.05,
+      -0.6
+     ],
+     "color": "#9AA7B4"
+    },
+    {
+     "type": "block",
+     "size": [
+      3.6,
+      0.06,
+      0.5
+     ],
+     "position": [
+      0,
+      1.6,
+      -0.6
+     ],
+     "color": "#9AA7B4"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      1.9,
+      0.5
+     ],
+     "position": [
+      -1.8,
+      0.97,
+      -0.6
+     ],
+     "color": "#7F8894"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      1.9,
+      0.5
+     ],
+     "position": [
+      1.8,
+      0.97,
+      -0.6
+     ],
+     "color": "#7F8894"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.3,
+      0.2
+     ],
+     "position": [
+      -1.4,
+      0.6799999999999999,
+      -0.55
+     ],
+     "color": "#2F6FB5",
+     "untilMs": 82500
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.3,
+      0.2
+     ],
+     "position": [
+      -0.8399999999999999,
+      0.6799999999999999,
+      -0.55
+     ],
+     "color": "#D9A441",
+     "untilMs": 83750
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.3,
+      0.2
+     ],
+     "position": [
+      -0.2799999999999998,
+      0.6799999999999999,
+      -0.55
+     ],
+     "color": "#2F6FB5",
+     "untilMs": 85000
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.3,
+      0.2
+     ],
+     "position": [
+      0.28000000000000025,
+      0.6799999999999999,
+      -0.55
+     ],
+     "color": "#D9A441",
+     "untilMs": 83500
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.3,
+      0.2
+     ],
+     "position": [
+      0.8400000000000003,
+      0.6799999999999999,
+      -0.55
+     ],
+     "color": "#2F6FB5",
+     "untilMs": 84750
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.3,
+      0.2
+     ],
+     "position": [
+      1.4000000000000004,
+      0.6799999999999999,
+      -0.55
+     ],
+     "color": "#D9A441",
+     "untilMs": 83250
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.3,
+      0.2
+     ],
+     "position": [
+      -1.4,
+      1.23,
+      -0.55
+     ],
+     "color": "#D9A441",
+     "untilMs": 83250
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.3,
+      0.2
+     ],
+     "position": [
+      -0.8399999999999999,
+      1.23,
+      -0.55
+     ],
+     "color": "#2F6FB5",
+     "untilMs": 84500
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.3,
+      0.2
+     ],
+     "position": [
+      -0.2799999999999998,
+      1.23,
+      -0.55
+     ],
+     "color": "#D9A441",
+     "untilMs": 83000
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.3,
+      0.2
+     ],
+     "position": [
+      0.28000000000000025,
+      1.23,
+      -0.55
+     ],
+     "color": "#2F6FB5",
+     "untilMs": 84250
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.3,
+      0.2
+     ],
+     "position": [
+      0.8400000000000003,
+      1.23,
+      -0.55
+     ],
+     "color": "#D9A441",
+     "untilMs": 82750
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.3,
+      0.2
+     ],
+     "position": [
+      1.4000000000000004,
+      1.23,
+      -0.55
+     ],
+     "color": "#2F6FB5",
+     "untilMs": 84000
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.3,
+      0.2
+     ],
+     "position": [
+      -1.4,
+      1.78,
+      -0.55
+     ],
+     "color": "#2F6FB5",
+     "untilMs": 84000
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.3,
+      0.2
+     ],
+     "position": [
+      -0.8399999999999999,
+      1.78,
+      -0.55
+     ],
+     "color": "#D9A441",
+     "untilMs": 82500
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.3,
+      0.2
+     ],
+     "position": [
+      -0.2799999999999998,
+      1.78,
+      -0.55
+     ],
+     "color": "#2F6FB5",
+     "untilMs": 83750
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.3,
+      0.2
+     ],
+     "position": [
+      0.28000000000000025,
+      1.78,
+      -0.55
+     ],
+     "color": "#D9A441",
+     "untilMs": 85000
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.3,
+      0.2
+     ],
+     "position": [
+      0.8400000000000003,
+      1.78,
+      -0.55
+     ],
+     "color": "#2F6FB5",
+     "untilMs": 83500
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.3,
+      0.2
+     ],
+     "position": [
+      1.4000000000000004,
+      1.78,
+      -0.55
+     ],
+     "color": "#D9A441",
+     "untilMs": 84750
+    },
+    {
+     "type": "panel",
+     "text": "ESGOTADO",
+     "width": 1.6,
+     "height": 0.42,
+     "px": 60,
+     "background": "#8E2B2B",
+     "position": [
+      0,
+      0.62,
+      0.0
+     ],
+     "glow": 0.45,
+     "fromMs": 85100
+    },
+    {
+     "type": "model",
+     "model": "lp.blocky_c",
+     "position": [
+      -1.1,
+      0.02,
+      0.8
+     ],
+     "height": 0.8,
+     "rotationY": 3.3
+    },
+    {
+     "type": "model",
+     "model": "lp.blocky_b",
+     "position": [
+      -0.3,
+      0.02,
+      0.95
+     ],
+     "height": 0.78,
+     "rotationY": 3.0
+    },
+    {
+     "type": "model",
+     "model": "lp.blocky_e",
+     "position": [
+      0.6,
+      0.02,
+      0.85
+     ],
+     "height": 0.76,
+     "rotationY": 3.2
+    },
+    {
+     "type": "model",
+     "model": "lp.blocky_i",
+     "position": [
+      1.35,
+      0.02,
+      0.8
+     ],
+     "height": 0.8,
+     "rotationY": 2.9
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     4.8,
+     3.2
+    ],
+    "color": "#2A313B"
+   },
+   "mood": {
+    "key": "#FFE0B0",
+    "rim": "#7FB0D8",
+    "background": "#12171F",
+    "level": [
+     {
+      "atMs": 1900,
+      "value": 0.9
+     }
+    ],
+    "ambient": 0.5
+   },
+   "fov": 31,
+   "blur": 1.0
+  },
+  {
+   "id": "columbus",
+   "sceneType": "photo",
+   "startMs": 86350,
+   "endMs": 91800,
+   "image": "episodes/natal-cultura-pop-c02/broll/columbus.jpg",
+   "credit": {
+    "title": "Chris Columbus",
+    "author": "Nightscream",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chris_Columbus.jpg"
+   },
+   "layout": "card",
+   "from": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.02
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.38,
+    "scale": 1.14
+   }
+  },
+  {
+   "id": "fila",
+   "sceneType": "photo",
+   "startMs": 91800,
+   "endMs": 94800,
+   "image": "episodes/natal-cultura-pop-c02/broll/shopping.jpg",
+   "credit": {
+    "title": "King of Prussia Mall Bloomingdale's court from second floor at Christmas",
+    "author": "Dough4872",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:King_of_Prussia_Mall_Bloomingdale%27s_court_from_second_floor_at_Christmas.jpeg"
+   },
+   "look": "vivo",
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.16
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 5400,
+   "endMs": 8600,
+   "text": "John Hughes",
+   "position": "free",
+   "x": 130,
+   "y": 80,
+   "eyebrow": "Roteirista",
+   "size": 38
+  },
+  {
+   "startMs": 12800,
+   "endMs": 14400,
+   "text": "E se...",
+   "size": 52
+  },
+  {
+   "startMs": 15200,
+   "endMs": 19600,
+   "text": "Mais de US$ 14 milhões",
+   "eyebrow": "Orçamento da Warner",
+   "size": 42
+  },
+  {
+   "startMs": 20600,
+   "endMs": 25700,
+   "text": "O plano B",
+   "eyebrow": "Fox",
+   "size": 48
+  },
+  {
+   "startMs": 30600,
+   "endMs": 32700,
+   "text": "Winnetka, Illinois",
+   "size": 46
+  },
+  {
+   "startMs": 42900,
+   "endMs": 46000,
+   "text": "Primeira classe",
+   "eyebrow": "Foto: ginásio parecido",
+   "size": 46
+  },
+  {
+   "startMs": 46900,
+   "endMs": 50400,
+   "text": "O filme de gângster",
+   "size": 46
+  },
+  {
+   "startMs": 54800,
+   "endMs": 59100,
+   "text": "US$ {n} milhões",
+   "eyebrow": "Bilheteria",
+   "size": 50,
+   "counter": {
+    "from": 18,
+    "to": 476,
+    "startMs": 56900,
+    "endMs": 58700
+   }
+  },
+  {
+   "startMs": 64300,
+   "endMs": 69500,
+   "text": "Registro Nacional de Filmes",
+   "eyebrow": "Biblioteca do Congresso, 2023",
+   "size": 40
+  },
+  {
+   "startMs": 72300,
+   "endMs": 75500,
+   "text": "Talkboy",
+   "size": 54
+  },
+  {
+   "startMs": 76400,
+   "endMs": 81000,
+   "text": "Primeiro o filme",
+   "eyebrow": "Depois a loja",
+   "size": 46
+  },
+  {
+   "startMs": 88300,
+   "endMs": 91500,
+   "text": "Chris Columbus",
+   "eyebrow": "Diretor",
+   "size": 48
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "impacto",
+   "atMs": 1950,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 6100
+  },
+  {
+   "id": "clique",
+   "atMs": 7500
+  },
+  {
+   "id": "toque",
+   "atMs": 12900
+  },
+  {
+   "id": "passagem",
+   "atMs": 19900
+  },
+  {
+   "id": "clique",
+   "atMs": 23700
+  },
+  {
+   "id": "toque",
+   "atMs": 27800
+  },
+  {
+   "id": "passagem",
+   "atMs": 32900
+  },
+  {
+   "id": "clique",
+   "atMs": 38500
+  },
+  {
+   "id": "passagem",
+   "atMs": 42000
+  },
+  {
+   "id": "clique",
+   "atMs": 51200
+  },
+  {
+   "id": "subida",
+   "atMs": 56800,
+   "durationMs": 1800
+  },
+  {
+   "id": "impacto",
+   "atMs": 58700,
+   "volume": 0.7
+  },
+  {
+   "id": "toque",
+   "atMs": 60600
+  },
+  {
+   "id": "passagem",
+   "atMs": 63500
+  },
+  {
+   "id": "clique",
+   "atMs": 72400
+  },
+  {
+   "id": "clique",
+   "atMs": 82700
+  },
+  {
+   "id": "clique",
+   "atMs": 83700
+  },
+  {
+   "id": "carimbo",
+   "atMs": 85100,
+   "volume": 0.6
+  },
+  {
+   "id": "passagem",
+   "atMs": 86300
+  }
+ ]
+}
