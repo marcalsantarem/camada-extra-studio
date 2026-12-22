@@ -1,0 +1,75 @@
+{
+  "slug": "capa-ursos",
+  "subject": "Ursos",
+  "videoTitle": "A caverna a 2.850m cheia de esqueletos de urso 🐻",
+  "promise": "Uma caverna a 2.850 m, nas Dolomitas, está cheia de esqueletos de urso.",
+  "storyboard": "episodes/capa-ursos/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: curiosidade; arquétipo: prova real (crânios e mandíbulas de urso-das-cavernas × montanha do mesmo parque). Os ossos são de cavernas da Alemanha",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-ursos/broll/cranio.jpg",
+            "focus": [
+              0.5,
+              0.3
+            ],
+            "zoom": 1.0,
+            "look": "natural"
+          },
+          {
+            "src": "episodes/capa-ursos/broll/croda.jpg",
+            "focus": [
+              0.5,
+              0.2
+            ],
+            "zoom": 1.0,
+            "look": "natural"
+          }
+        ],
+        "at": 0.53
+      },
+      "lines": [
+        {
+          "text": "CEMITÉRIO"
+        },
+        {
+          "text": "DE URSOS"
+        }
+      ],
+      "tag": {
+        "text": "A 2.850 M",
+        "scale": 0.88
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "badge": false,
+          "host": {
+            "variant": "explorador",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.2,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 205,
+          "textOffset": [
+            0,
+            0.275
+          ]
+        }
+      }
+    }
+  ]
+}
