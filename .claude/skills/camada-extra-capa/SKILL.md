@@ -27,6 +27,17 @@ Quem vê a capa **sem ler o título** precisa saber, em 1 segundo, **do que é o
 - **Frases que não dizem nada sozinhas** estão proibidas como texto único: "ninguém viu", "eles mentiram", "o segredo", "impossível", "não era isso", "olha isso".
 - **Peso visual:** o texto ocupa cerca de 40% do quadro, em letras de 150 px ou mais no 16:9 e 200 px ou mais no 9:16; a imagem é **prova do assunto** (foto, mapa ou objeto real), não um cenário neutro ou preto.
 
+### Receita aprovada pelo dono do canal (Shorts, 9:16)
+
+É o estilo padrão de toda capa nova. Copie um `episodes/capa-*/thumbnail.json` e troque o conteúdo.
+
+1. **Fundo de foto real em tela cheia.** Duas coisas em contraste → `split` (`at` 0.5–0.55): a surpresa ou a pessoa em cima, a outra metade embaixo. Um assunto só → `image`. Modelos: `capa-mamutes`, `capa-ilha` (split) e `capa-voynich`, `capa-spielberg` (foto única).
+2. **Texto no meio, sobre a divisa** (`anchor: "top"`, `size` 205–250, `maxWidth` 0.96, `textStyle: "flat"`, `textOffset` y 0.2–0.25). Em retrato de foto única, o texto desce (y 0.3–0.44) com `shade` embaixo.
+3. **Tarja vermelha** (`tag`, `scale` 0.6) que completa a frase: "MAMUTES E PIRÂMIDES" + "NA MESMA ÉPOCA".
+4. **Personagem chocado embaixo**, com `outline: "surface"`, altura 0.15–0.3, figurino do tema (detetive, explorador, astronauta, soldado).
+5. **Nada cobre o que importa:** olhos de pessoa, cabeça de bicho e o objeto da prova ficam livres de texto, selo e personagem. Se o selo cobrir um rosto, `badge: false`.
+6. **Confira em 180×320** antes de enviar, e guarde autor, licença e link de cada foto em `creditos.md`.
+
 ---
 
 ## 1. A ciência do clique (o que a pesquisa diz)
@@ -80,7 +91,7 @@ Quem vê a capa **sem ler o título** precisa saber, em 1 segundo, **do que é o
   - Inclinação de ação com `tilt` (−15° a 15°).
   - Herói em 40–60% do quadro, **inteiro** (silhueta legível).
 - **Fundo dramático** atrás do herói:
-  - `burst`: raios em azul-noite com brilho âmbar. É o padrão.
+  - `burst`: raios em azul-noite com brilho âmbar. Só quando não existe foto real do assunto (o padrão é a receita do §0).
   - `split`: antes/depois com duas fotos (lado a lado no 16:9, uma sobre a outra no 9:16).
   - B-roll de arquivo em `duotone` + `backdropFx` (blur/escurecer). Bom para dar contexto histórico.
   - A cena 3D desfocada.

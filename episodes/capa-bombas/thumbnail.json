@@ -1,0 +1,74 @@
+{
+  "slug": "capa-bombas",
+  "subject": "Bombas",
+  "videoTitle": "Ele sobreviveu às DUAS bombas atômicas 😱",
+  "promise": "Tsutomu Yamaguchi sobreviveu a Hiroshima e a Nagasaki.",
+  "storyboard": "episodes/capa-bombas/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: assombro; arquétipo: prova real (Nagasaki, 1945, e o retrato dele)",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-bombas/broll/nag.jpg",
+            "focus": [
+              0.5,
+              0.02
+            ],
+            "zoom": 1.0,
+            "look": "natural"
+          },
+          {
+            "src": "episodes/capa-bombas/broll/yama.jpg",
+            "focus": [
+              0.3,
+              0
+            ],
+            "zoom": 1.0,
+            "look": "natural"
+          }
+        ],
+        "at": 0.33
+      },
+      "lines": [
+        {
+          "text": "2 BOMBAS"
+        },
+        {
+          "text": "ATÔMICAS"
+        }
+      ],
+      "tag": {
+        "text": "E ELE SOBREVIVEU",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.85,
+              0.63
+            ],
+            "height": 0.15,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 235,
+          "textOffset": [
+            0,
+            0.44
+          ]
+        }
+      }
+    }
+  ]
+}

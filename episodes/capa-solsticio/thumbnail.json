@@ -1,0 +1,74 @@
+{
+  "slug": "capa-solsticio",
+  "subject": "Dia mais longo",
+  "videoTitle": "O dia mais longo do ano no Sul é o mais curto em Boa Vista ☀️",
+  "promise": "No solstício de dezembro, Porto Alegre tem o dia mais longo do ano e Boa Vista, no hemisfério norte, o mais curto.",
+  "storyboard": "episodes/capa-solsticio/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: contradição; arquétipo: isto × aquilo",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-solsticio/broll/gas.jpg",
+            "focus": [
+              0.5,
+              0.1
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/capa-solsticio/broll/bv1.jpg",
+            "focus": [
+              0.45,
+              0.4
+            ],
+            "zoom": 1.0,
+            "look": "frio"
+          }
+        ],
+        "at": 0.52
+      },
+      "lines": [
+        {
+          "text": "DIA"
+        },
+        {
+          "text": "MAIS LONGO"
+        }
+      ],
+      "tag": {
+        "text": "MENOS EM BOA VISTA",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "explorador",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.19,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 235,
+          "textOffset": [
+            0,
+            0.23
+          ]
+        }
+      }
+    }
+  ]
+}

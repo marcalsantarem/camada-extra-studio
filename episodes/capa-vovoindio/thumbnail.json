@@ -1,0 +1,74 @@
+{
+  "slug": "capa-vovoindio",
+  "subject": "Vovô Índio",
+  "videoTitle": "O Brasil já tentou trocar o Papai Noel pelo Vovô Índio 🎅",
+  "promise": "Nos anos 1930 houve campanha para trocar o Papai Noel por um personagem brasileiro.",
+  "storyboard": "episodes/capa-vovoindio/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: surpresa; arquétipo: isto × aquilo",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-vovoindio/broll/joy.jpg",
+            "focus": [
+              0.6,
+              0.12
+            ],
+            "zoom": 1.0,
+            "look": "natural"
+          },
+          {
+            "src": "episodes/capa-vovoindio/broll/bor.jpg",
+            "focus": [
+              0.62,
+              0.0
+            ],
+            "zoom": 1.9,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.52
+      },
+      "lines": [
+        {
+          "text": "VOVÔ"
+        },
+        {
+          "text": "ÍNDIO"
+        }
+      ],
+      "tag": {
+        "text": "NO LUGAR DO NOEL",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.2,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 270,
+          "textOffset": [
+            0,
+            0.23
+          ]
+        }
+      }
+    }
+  ]
+}

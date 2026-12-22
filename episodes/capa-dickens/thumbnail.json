@@ -1,0 +1,74 @@
+{
+  "slug": "capa-dickens",
+  "subject": "Conto de Natal",
+  "videoTitle": "Ele pagou do bolso pra publicar o conto de Natal mais famoso do mundo 🎄",
+  "promise": "Charles Dickens bancou a impressão de Um Conto de Natal em 1843.",
+  "storyboard": "episodes/capa-dickens/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: curiosidade; arquétipo: prova real (Dickens e a ilustração original de 1843)",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-dickens/broll/dick.jpg",
+            "focus": [
+              0.5,
+              0.1
+            ],
+            "zoom": 1.0,
+            "look": "natural"
+          },
+          {
+            "src": "episodes/capa-dickens/broll/scrooge.jpg",
+            "focus": [
+              0.5,
+              0
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.5
+      },
+      "lines": [
+        {
+          "text": "CONTO"
+        },
+        {
+          "text": "DE NATAL"
+        }
+      ],
+      "tag": {
+        "text": "ELE PAGOU DO BOLSO",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.84,
+              0.985
+            ],
+            "height": 0.15,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 225,
+          "textOffset": [
+            0,
+            0.165
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "capa-ilha",
+  "subject": "Ilha proibida",
+  "videoTitle": "A ilha brasileira onde é PROIBIDO pisar 🐍",
+  "promise": "A Ilha da Queimada Grande tem uma das maiores concentrações de cobras do mundo.",
+  "storyboard": "episodes/capa-ilha/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: medo; arquétipo: lugar proibido + prova real",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-ilha/broll/ilha.jpg",
+            "focus": [
+              0.85,
+              0.2
+            ],
+            "zoom": 1.25,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/capa-ilha/broll/cobra.jpg",
+            "focus": [
+              0.45,
+              0.6
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.52
+      },
+      "lines": [
+        {
+          "text": "ILHA"
+        },
+        {
+          "text": "PROIBIDA"
+        }
+      ],
+      "tag": {
+        "text": "DOMINADA POR COBRAS",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "explorador",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.83,
+              0.985
+            ],
+            "height": 0.17,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 250,
+          "textOffset": [
+            0,
+            0.2
+          ]
+        }
+      }
+    }
+  ]
+}

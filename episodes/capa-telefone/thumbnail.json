@@ -1,0 +1,74 @@
+{
+  "slug": "capa-telefone",
+  "subject": "Noel",
+  "videoTitle": "A criança que ligou pro Papai Noel e caiu no exército 📞",
+  "promise": "Em 1955 um anúncio de loja levou crianças a ligar para um comando militar dos EUA.",
+  "storyboard": "episodes/capa-telefone/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: surpresa; arquétipo: prova real (o coronel Shoup e o anúncio de 1955)",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-telefone/broll/shoup.jpg",
+            "focus": [
+              0.5,
+              0.1
+            ],
+            "zoom": 1.0,
+            "look": "natural"
+          },
+          {
+            "src": "episodes/capa-telefone/broll/why.jpg",
+            "focus": [
+              0.4,
+              0.0
+            ],
+            "zoom": 1.0,
+            "look": "natural"
+          }
+        ],
+        "at": 0.52
+      },
+      "lines": [
+        {
+          "text": "LIGOU PRO"
+        },
+        {
+          "text": "NOEL"
+        }
+      ],
+      "tag": {
+        "text": "ATENDEU O EXÉRCITO",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.82,
+              0.985
+            ],
+            "height": 0.17,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 245,
+          "textOffset": [
+            0,
+            0.25
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "capa-noelvermelho",
+  "subject": "Noel",
+  "videoTitle": "O Papai Noel já vestia vermelho antes da Coca-Cola 🎅",
+  "promise": "O Papai Noel de vermelho já aparecia antes dos anúncios de 1931.",
+  "storyboard": "episodes/capa-noelvermelho/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: mito quebrado; arquétipo: isto × aquilo",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-noelvermelho/broll/meath.jpg",
+            "focus": [
+              0.5,
+              0.1
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/capa-noelvermelho/broll/co1.jpg",
+            "focus": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.52
+      },
+      "lines": [
+        {
+          "text": "NOEL"
+        },
+        {
+          "text": "VERMELHO"
+        }
+      ],
+      "tag": {
+        "text": "ANTES DA COCA-COLA",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "detetive",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.17,
+              0.985
+            ],
+            "height": 0.17,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 250,
+          "textOffset": [
+            0,
+            0.25
+          ]
+        }
+      }
+    }
+  ]
+}

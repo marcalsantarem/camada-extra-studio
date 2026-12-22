@@ -1,0 +1,74 @@
+{
+  "slug": "capa-oxford",
+  "subject": "Oxford",
+  "videoTitle": "Oxford é mais antiga que o Império Asteca 😱",
+  "promise": "Já se ensinava em Oxford em 1096; Tenochtitlán foi fundada em 1325.",
+  "storyboard": "episodes/capa-oxford/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: contradição; arquétipo: isto × aquilo",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-oxford/broll/oxf.jpg",
+            "focus": [
+              0.5,
+              0.12
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/capa-oxford/broll/sol.jpg",
+            "focus": [
+              0.52,
+              0.5
+            ],
+            "zoom": 1.0,
+            "look": "natural"
+          }
+        ],
+        "at": 0.52
+      },
+      "lines": [
+        {
+          "text": "OXFORD"
+        },
+        {
+          "text": "VEIO ANTES"
+        }
+      ],
+      "tag": {
+        "text": "DO IMPÉRIO ASTECA",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "explorador",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.18,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 225,
+          "textOffset": [
+            0,
+            0.2
+          ]
+        }
+      }
+    }
+  ]
+}

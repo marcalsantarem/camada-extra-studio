@@ -1,0 +1,64 @@
+{
+  "slug": "capa-tronco",
+  "subject": "Tronco",
+  "videoTitle": "O tronco de Natal que caga presentes 🎁",
+  "promise": "Na Catalunha, crianças batem no Tió até ele soltar os presentes.",
+  "storyboard": "episodes/capa-tronco/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: humor; arquétipo: objeto absurdo",
+      "background": {
+        "kind": "image",
+        "src": "episodes/capa-tronco/broll/ti1.jpg",
+        "focus": [
+          0.45,
+          0.2
+        ],
+        "zoom": 1.0,
+        "look": "vivo"
+      },
+      "lines": [
+        {
+          "text": "TRONCO"
+        },
+        {
+          "text": "FAZ COCÔ"
+        }
+      ],
+      "tag": {
+        "text": "E SAI PRESENTE",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.17,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 235,
+          "textOffset": [
+            0,
+            0.33
+          ],
+          "shade": {
+            "side": "bottom",
+            "strength": 0.6
+          }
+        }
+      }
+    }
+  ]
+}

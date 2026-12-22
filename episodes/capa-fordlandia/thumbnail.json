@@ -1,0 +1,74 @@
+{
+  "slug": "capa-fordlandia",
+  "subject": "Ford",
+  "videoTitle": "Henry Ford construiu uma cidade americana na Amazônia 🌳",
+  "promise": "Fordlândia, no Pará, foi erguida por Henry Ford em 1928 e abandonada.",
+  "storyboard": "episodes/capa-fordlandia/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: surpresa; arquétipo: prova real",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-fordlandia/broll/hf.jpg",
+            "focus": [
+              0.5,
+              0.05
+            ],
+            "zoom": 1.0,
+            "look": "natural"
+          },
+          {
+            "src": "episodes/capa-fordlandia/broll/f1.jpg",
+            "focus": [
+              0.12,
+              0.4
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.52
+      },
+      "lines": [
+        {
+          "text": "CIDADE"
+        },
+        {
+          "text": "DO FORD"
+        }
+      ],
+      "tag": {
+        "text": "NO MEIO DA AMAZÔNIA",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "explorador",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.8,
+              0.985
+            ],
+            "height": 0.18,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 235,
+          "textOffset": [
+            0,
+            0.23
+          ]
+        }
+      }
+    }
+  ]
+}

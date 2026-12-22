@@ -1,0 +1,64 @@
+{
+  "slug": "capa-chester",
+  "subject": "Chester",
+  "videoTitle": "Por décadas ninguém viu o Chester vivo 😱",
+  "promise": "A marca escondeu por décadas a ave que deu origem ao prato de Natal.",
+  "storyboard": "episodes/capa-chester/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: mistério; arquétipo: objeto comum com segredo",
+      "background": {
+        "kind": "image",
+        "src": "episodes/capa-chester/broll/ch1.jpg",
+        "focus": [
+          0.5,
+          0.3
+        ],
+        "zoom": 1.0,
+        "look": "vivo"
+      },
+      "lines": [
+        {
+          "text": "CHESTER"
+        },
+        {
+          "text": "VIVO?"
+        }
+      ],
+      "tag": {
+        "text": "NINGUÉM TINHA VISTO",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "detetive",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.17,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 235,
+          "textOffset": [
+            0,
+            0.325
+          ],
+          "shade": {
+            "side": "bottom",
+            "strength": 0.6
+          }
+        }
+      }
+    }
+  ]
+}

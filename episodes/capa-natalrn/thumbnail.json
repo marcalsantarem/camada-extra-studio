@@ -1,0 +1,74 @@
+{
+  "slug": "capa-natalrn",
+  "subject": "Natal",
+  "videoTitle": "A capital brasileira que faz aniversário no Natal 🎄",
+  "promise": "Natal, no Rio Grande do Norte, foi fundada em 25 de dezembro de 1599.",
+  "storyboard": "episodes/capa-natalrn/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: curiosidade; arquétipo: prova real",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-natalrn/broll/nt1.jpg",
+            "focus": [
+              0.75,
+              0.4
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/capa-natalrn/broll/nt4.jpg",
+            "focus": [
+              0.6,
+              0.4
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.52
+      },
+      "lines": [
+        {
+          "text": "CIDADE"
+        },
+        {
+          "text": "NATAL"
+        }
+      ],
+      "tag": {
+        "text": "NASCEU DIA 25/12",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "explorador",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.2,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 260,
+          "textOffset": [
+            0,
+            0.23
+          ]
+        }
+      }
+    }
+  ]
+}

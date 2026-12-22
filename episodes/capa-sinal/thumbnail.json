@@ -1,0 +1,74 @@
+{
+  "slug": "capa-sinal",
+  "subject": "Sinal do espaço",
+  "videoTitle": "Um sinal de 72 segundos que a ciência nunca explicou 📡",
+  "promise": "O sinal Wow!, captado em 1977, durou 72 segundos e nunca foi explicado.",
+  "storyboard": "episodes/capa-sinal/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: mistério; arquétipo: prova real (o papel original com o Wow!)",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-sinal/broll/wow.jpg",
+            "focus": [
+              0,
+              0.5
+            ],
+            "zoom": 1.0,
+            "look": "natural"
+          },
+          {
+            "src": "episodes/capa-sinal/broll/neb.jpg",
+            "focus": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.52
+      },
+      "lines": [
+        {
+          "text": "SINAL"
+        },
+        {
+          "text": "DO ESPAÇO"
+        }
+      ],
+      "tag": {
+        "text": "NINGUÉM SABE EXPLICAR",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "astronauta",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.2,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 235,
+          "textOffset": [
+            0,
+            0.25
+          ]
+        }
+      }
+    }
+  ]
+}

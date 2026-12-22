@@ -1,0 +1,74 @@
+{
+  "slug": "capa-navio",
+  "subject": "Navio",
+  "videoTitle": "10 pessoas sumiram e o navio seguiu navegando 🚢",
+  "promise": "O Mary Celeste foi achado à deriva em 1872, sem ninguém a bordo.",
+  "storyboard": "episodes/capa-navio/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: mistério; arquétipo: prova real (pintura do navio em 1861)",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-navio/broll/mary.jpg",
+            "focus": [
+              0.52,
+              0.5
+            ],
+            "zoom": 1.0,
+            "look": "natural"
+          },
+          {
+            "src": "episodes/capa-navio/broll/mary.jpg",
+            "focus": [
+              0.5,
+              1.0
+            ],
+            "zoom": 2.6,
+            "look": "frio"
+          }
+        ],
+        "at": 0.56
+      },
+      "lines": [
+        {
+          "text": "NAVIO"
+        },
+        {
+          "text": "SEM NINGUÉM"
+        }
+      ],
+      "tag": {
+        "text": "10 PESSOAS SUMIRAM",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "pirata",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.18,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 235,
+          "textOffset": [
+            0,
+            0.27
+          ]
+        }
+      }
+    }
+  ]
+}
