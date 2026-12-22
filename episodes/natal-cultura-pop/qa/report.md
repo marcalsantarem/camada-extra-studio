@@ -13,3 +13,8 @@ reais e livres, não cenas dos filmes (ver `imagens-para-baixar.md`).
 
 ## Fatos
 78 afirmações com fonte, `check_facts.py --offline` limpo nos 7 capítulos.
+
+## Arquivo final
+- 10:40, 1920×1080, 30 qps, 1,03 GB, −14,0 LUFS, pico −1,7 dBFS; sem trecho preto (> 1 s) nem silêncio (> 1,5 s).
+- Folha de 14 a 20 quadros vista em cada um dos 7 capítulos.
+- Corrigido depois da primeira montagem: a placa "MÊS" (cap. 4) perdia o acento na moldura.
