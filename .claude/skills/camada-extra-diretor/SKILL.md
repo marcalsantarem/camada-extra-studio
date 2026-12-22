@@ -119,6 +119,7 @@ Use 1 gráfico por ideia numérica; nunca dois na mesma faixa de `y` ao mesmo te
 - `hostOverlay`: `{ corner: "bottom-left", hostVariant, movement: "apontando", expression: "curioso", display: "sprite" | "expression" }` — preferencial em relação ao `hybrid_pip` legado para manter o explicador oficial comentando os B-rolls históricos.
 - `label`: `[ CIDADE · ANO ]`. `credit`: copie do manifest (inclui `site`).
 - A linha discreta **"Fonte: site"** sai automaticamente embaixo de cada foto/vídeo (ex.: `Fonte: archive.org`, `Fonte: wikimedia.org`). Em licença CC BY / BY-SA ela também leva autor e licença, como a licença exige. Não escreva fonte em `label`, `graphics` nem carimbos.
+- Imagem que falta e não existe em banco nenhum: peça ao dono do canal com o prompt pronto para o Gemini, sem parar o trabalho (`docs/imagens-gemini.md`).
 
 ## SFX (`sfx[]`)
 

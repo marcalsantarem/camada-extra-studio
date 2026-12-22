@@ -31,7 +31,7 @@ Títulos que funcionam no longo: pergunta concreta ("Por que um avião inteiro s
 
 `episodes/<slug>/thumbnail.json` (schema `src/schema/thumbnail.types.ts`), com `storyboard` apontando para quem tem a cena do herói.
 
-**Vídeo documental** (o padrão), caminho preferido: **foto real do assunto** no fundo (`image`, ou `split` para antes → depois), texto grande, tarja com o assunto e o rosto reagindo com `outline`. Aponte `"storyboard"` para o capítulo 1 (só o selo vem dele). Modelo pronto: `episodes/el-nino/thumbnail.json`.
+**Vídeo documental** (o padrão), caminho preferido: **foto real do assunto** no fundo (`image`, ou `split` para antes → depois), texto grande, tarja com o assunto e o rosto reagindo com `outline`. Aponte `"storyboard"` para o capítulo 1 (só o selo vem dele). Modelo pronto: `episodes/el-nino/thumbnail.json`. Sem foto real que sirva, entregue o prompt para o dono do canal gerar no Gemini: `docs/imagens-gemini.md`.
 
 **Se a capa precisar de herói 3D:** ela usa cenas 3D do motor dos Shorts, que o capítulo documental não tem. Crie `episodes/<slug>/capa-storyboard.json`: um storyboard comum mínimo (`"format": "horizontal"`, uma ou mais cenas `three_3d` com o herói da capa, `narration`/`captions` do capítulo 1) e aponte `"storyboard"` para ele. Ele nunca é renderizado como vídeo. Para a capa combinar com o vídeo: fundo escuro, luz quente de um lado só, foto real do caso como `inset`.
 
