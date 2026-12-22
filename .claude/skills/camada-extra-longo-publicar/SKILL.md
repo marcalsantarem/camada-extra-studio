@@ -5,7 +5,7 @@ description: Etapa final obrigatória de todo VÍDEO LONGO do Camada Extra (7–
 
 # Publicação de vídeo longo — Camada Extra (@camadaextratv)
 
-Usa `scripts/publish_longo.py`, que reaproveita o login, a agenda (mesmos horários: normais **12:00**, **17:00**, **20:30**; **09:00** especial e **15:00** curinga só com `--slot`), a capa e o comentário do `publish_youtube.py` dos Shorts, com metadados de vídeo longo (sem `#Shorts`).
+Usa `scripts/publish_longo.py`, que reaproveita o login, a fila, a capa e o comentário do `publish_youtube.py` dos Shorts, com metadados de vídeo longo (sem `#Shorts`). Agenda sempre no próximo horário **longo** livre da grade: **segunda, quarta e sexta às 11:30** (Brasília).
 
 ## Modo 1 — Obrigatório ao terminar um vídeo longo
 
@@ -27,7 +27,7 @@ Quando `out/<slug>.mp4` (render_longo.ts) estiver pronto e aprovado na QA:
 ## Modo 2 — Envio sob demanda ("publique o longo <slug>")
 
 ```bash
-python3 scripts/publish_longo.py <slug> [--slot especial|curinga] [--no-comment]
+python3 scripts/publish_longo.py <slug> [--no-comment]
 ```
 O script bloqueia reenvio se `publish.json` existir (`--force` só com confirmação). Ao concluir, devolva a URL, o título, a data/hora em Brasília e o estado do comentário.
 
