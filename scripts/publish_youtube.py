@@ -440,6 +440,7 @@ def enviar(youtube, caminho: Path, meta: dict, quando: datetime | None) -> dict:
         "status": {
             "privacyStatus": "private" if quando else "unlisted",
             "selfDeclaredMadeForKids": False,
+            **({"containsSyntheticMedia": True} if meta.get("_ia") else {}),
         },
     }
     if quando:
