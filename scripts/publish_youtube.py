@@ -399,7 +399,8 @@ def aplicar_capa(youtube, video_id: str, capa: Path) -> bool:
     return True
 
 
-def enviar(youtube, caminho: Path, meta: dict, quando: datetime) -> dict:
+def enviar(youtube, caminho: Path, meta: dict, quando: datetime | None) -> dict:
+    """Envia o vídeo: agendado para `quando`, ou não listado (só com o link) quando `quando` é None."""
     corpo = {
         "snippet": {
             "title": meta["title"],
@@ -410,11 +411,12 @@ def enviar(youtube, caminho: Path, meta: dict, quando: datetime) -> dict:
             "defaultAudioLanguage": meta["defaultAudioLanguage"],
         },
         "status": {
-            "privacyStatus": "private",
-            "publishAt": quando.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "privacyStatus": "private" if quando else "unlisted",
             "selfDeclaredMadeForKids": False,
         },
     }
+    if quando:
+        corpo["status"]["publishAt"] = quando.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     media = MediaFileUpload(str(caminho), mimetype="video/mp4", chunksize=4 * 1024 * 1024, resumable=True)
     pedido = youtube.videos().insert(part="snippet,status", body=corpo, media_body=media)
 
@@ -426,14 +428,16 @@ def enviar(youtube, caminho: Path, meta: dict, quando: datetime) -> dict:
 
     video_id = resposta["id"]
     url = f"https://youtu.be/{video_id}"
-    print(f"✔ Publicado e agendado: {url}")
-    print(f"  Fica público em {quando:%d/%m/%Y às %H:%M} (Brasília)")
+    if quando:
+        print(f"✔ Publicado e agendado: {url}")
+        print(f"  Fica público em {quando:%d/%m/%Y às %H:%M} (Brasília)")
+    else:
+        print(f"✔ Enviado como não listado: {url}")
     return {
         "videoId": video_id,
         "url": url,
         "title": meta["title"],
-        "publishAt": corpo["status"]["publishAt"],
-        "publishAtBrasilia": quando.strftime("%Y-%m-%d %H:%M %Z"),
+        **({"publishAt": corpo["status"]["publishAt"], "publishAtBrasilia": quando.strftime("%Y-%m-%d %H:%M %Z")} if quando else {"privacyStatus": "unlisted"}),
         "file": str(caminho.relative_to(ROOT)) if caminho.is_relative_to(ROOT) else str(caminho),
         "uploadedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }

@@ -8,7 +8,7 @@ Usa o mesmo login, fila e comentário do publish_youtube.py (Shorts), nos horár
   - capa 16:9: out/thumbs/<slug>/<variante escolhida>_16x9.jpg (thumbnail.json → "chosen");
   - comentário-pergunta: episodes/<slug>/comentario.txt (postado e conferido, ou pendente).
 
-  python3 scripts/publish_longo.py <slug> [--dry-run] [--no-comment]
+  python3 scripts/publish_longo.py <slug> [--dry-run] [--no-comment] [--unlisted]
   python3 scripts/publish_longo.py <slug> --only-thumbnail [--variant b]
   python3 scripts/publish_longo.py <slug> --only-comment
 
@@ -102,6 +102,7 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--force", action="store_true", help="reenvia mesmo com publish.json existente")
     ap.add_argument("--no-comment", action="store_true")
+    ap.add_argument("--unlisted", action="store_true", help="envia já como não listado (só com o link), sem ocupar horário da grade")
     ap.add_argument("--only-thumbnail", action="store_true")
     ap.add_argument("--variant", help="com --only-thumbnail: aplica outra variante (ex.: b)")
     ap.add_argument("--only-comment", action="store_true")
@@ -151,8 +152,12 @@ def main() -> int:
 
     creds = P.autenticar()
     yt = P.cliente(creds)
-    quando = P.proximo_horario(datetime.now(timezone.utc) + timedelta(minutes=P.MARGEM_MINUTOS), P.agendamentos(yt), "longo")
-    print(f"Horário   : {quando:%d/%m/%Y às %H:%M} (Brasília)")
+    quando = None
+    if a.unlisted:
+        print("Horário   : — (não listado)")
+    else:
+        quando = P.proximo_horario(datetime.now(timezone.utc) + timedelta(minutes=P.MARGEM_MINUTOS), P.agendamentos(yt), "longo")
+        print(f"Horário   : {quando:%d/%m/%Y às %H:%M} (Brasília)")
     reg = P.enviar(yt, video, meta, quando)
     reg["formato"] = "longo"
     if escolhida and P.aplicar_capa(yt, reg["videoId"], escolhida):
