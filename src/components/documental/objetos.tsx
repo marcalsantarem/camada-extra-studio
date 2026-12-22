@@ -71,9 +71,9 @@ const PanelObject: React.FC<{ o: Of<"panel"> }> = ({ o }) => {
   const ok = useFonts();
   const t = useMemo(() => canvasTexture((g, w, h) => {
     g.fillStyle = o.background; g.fillRect(0, 0, w, h);
-    g.strokeStyle = o.color; g.lineWidth = 12; g.strokeRect(12, 12, w - 24, h - 24);
+    if (o.border) { g.strokeStyle = o.color; g.lineWidth = 12; g.strokeRect(12, 12, w - 24, h - 24); }
     g.fillStyle = o.color; g.font = `700 ${o.px}px ${fonts.heading}`; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(o.text, w / 2, h / 2 + o.px * 0.05);
-  }, Math.round(o.width * 256), Math.round(o.height * 256)), [ok, o.text, o.width, o.height, o.px, o.background, o.color]);
+  }, Math.round(o.width * 256), Math.round(o.height * 256)), [ok, o.text, o.width, o.height, o.px, o.background, o.color, o.border]);
   const y = o.post ? 1.4 : o.height / 2;
   return (
     <>

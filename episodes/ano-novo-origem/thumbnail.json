@@ -1,0 +1,177 @@
+{
+  "slug": "ano-novo-origem",
+  "subject": "Ano",
+  "videoTitle": "Quem decidiu que o ano começa em 1º de janeiro?",
+  "promise": "O vídeo mostra o ano de 445 dias de Júlio César e quem pôs o começo do ano em 1º de janeiro.",
+  "storyboard": "episodes/ano-novo-origem-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: absurdo verdadeiro; arquétipo: número impossível com rosto real",
+      "background": {
+        "kind": "image",
+        "src": "episodes/ano-novo-origem/imagens/cesar_capa.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1.0
+      },
+      "lines": [
+        {
+          "text": "445",
+          "scale": 1.5,
+          "color": "accent"
+        },
+        {
+          "text": "DIAS"
+        }
+      ],
+      "tag": {
+        "text": "UM ANO SÓ"
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 175,
+          "maxWidth": 0.42,
+          "badge": false,
+          "shade": {
+            "side": "left",
+            "strength": 0.7
+          },
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.88,
+              1.0
+            ],
+            "outline": "surface",
+            "rotate": 5,
+            "height": 0.42
+          }
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: mistério; arquétipo: dois suspeitos (César × rei menino)",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/ano-novo-origem/imagens/cesar.jpg",
+            "focus": [
+              0.5,
+              0.08
+            ],
+            "zoom": 1.15,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/ano-novo-origem/imagens/carlos.jpg",
+            "focus": [
+              0.5,
+              0.2
+            ],
+            "zoom": 1.15,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.5,
+        "slant": 0.07
+      },
+      "lines": [
+        {
+          "text": "QUEM DECIDIU?",
+          "color": "accent",
+          "box": "ink"
+        }
+      ],
+      "tag": {
+        "text": "O ANO NOVO",
+        "scale": 0.55
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 112,
+          "maxWidth": 0.7,
+          "textOffset": [
+            0,
+            0.27
+          ],
+          "badge": false,
+          "shade": {
+            "side": "bottom",
+            "strength": 0.65
+          },
+          "host": {
+            "variant": "detetive",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.86,
+              1.0
+            ],
+            "outline": "surface",
+            "rotate": 5,
+            "height": 0.42
+          }
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: conflito; arquétipo: caos em pintura (elefantes)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/ano-novo-origem/imagens/zama.jpg",
+        "focus": [
+          0.65,
+          0.3
+        ],
+        "zoom": 1.35
+      },
+      "lines": [
+        {
+          "text": "A GUERRA"
+        },
+        {
+          "text": "DO ANO NOVO",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "153 A.C."
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 128,
+          "maxWidth": 0.6,
+          "badge": false,
+          "shade": {
+            "side": "left",
+            "strength": 0.85
+          },
+          "host": {
+            "variant": "soldado_romano",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.82,
+              1.0
+            ],
+            "outline": "surface",
+            "rotate": 5,
+            "height": 0.52
+          }
+        }
+      }
+    }
+  ]
+}

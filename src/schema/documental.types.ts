@@ -105,7 +105,7 @@ export const MaquetteObject = z.discriminatedUnion("type", [
     flip: z.boolean().default(false),
     lit: z.number().min(0).max(0.6).default(0.18).describe("brilho próprio: 0 = só a luz da cena (silhueta quando ela está apagada)"),
   }),
-  ObjBase.extend({ type: z.literal("panel"), text: z.string().max(28), width: z.number().default(1.4), height: z.number().default(0.44), px: z.number().default(60), background: Color.default("#0F4A2C"), color: Color.default("#F4EFE6"), glow: z.number().default(0.15), post: z.boolean().default(false) }),
+  ObjBase.extend({ type: z.literal("panel"), text: z.string().max(28), width: z.number().default(1.4), height: z.number().default(0.44), px: z.number().default(60), background: Color.default("#0F4A2C"), color: Color.default("#F4EFE6"), glow: z.number().default(0.15), post: z.boolean().default(false), border: z.boolean().default(true).describe("moldura em volta; desligue nas placas pequenas (< 0,6 de largura)") }),
   ObjBase.extend({ type: z.literal("airplane"), scale: z.number().default(1), wheels: z.boolean().default(false) }),
   ObjBase.extend({
     type: z.literal("block"),
