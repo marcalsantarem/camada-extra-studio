@@ -10,3 +10,12 @@ Pergunta central: que histórias existem por trás dos Natais que a gente revê 
 Promessa: um presente num episódio de Natal ajudou The Office a virar um fenômeno.
 Leitor frio (roteiro v3, subagente novo): **8/10**, "nostalgia leve e aconchegante".
 **Espera ver nos primeiros 30 s:** a casa do Kevin, Friends, o Grinch e o trem.
+
+## Capas finais (22/12)
+
+- **a (escolhida) "CADÊ O KEVIN?" + "NATAL DOS ANOS 90"**: a casa de Esqueceram de Mim em maquete. Sem o título, o leitor frio acertou o filme; com o título, foi a escolhida ("uma pergunta, uma casa, um boné, entendida em 1 segundo").
+- b "CIDADE DO GRINCH" + "ESSE NATAL EXISTE!": o cenário real na Universal. A mais surpreendente; vai para o Testar e comparar.
+- c "FRIENDS OU KEVIN?" + "QUAL É SEU NATAL?": sofá do Central Perk × a casa.
+
+A primeira rodada ("VOCÊ LEMBRA?", "É DE VERDADE!", "QUAL O SEU?") foi reprovada: não dizia o assunto.
+O rosto é o curioso, não o chocado: pedido de tom leve, sem susto (o aviso "sem rosto reagindo" é esperado).
