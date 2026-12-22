@@ -1406,9 +1406,9 @@
      "type": "host",
      "variant": "jornalista",
      "position": [
-      -1.75,
+      -2.1,
       0.02,
-      0.3
+      0.1
      ],
      "poses": [
       {
@@ -1431,9 +1431,9 @@
      "type": "host",
      "variant": "aviador",
      "position": [
-      1.75,
+      2.1,
       0.02,
-      0.3
+      0.1
      ],
      "poses": [
       {
@@ -2534,15 +2534,76 @@
      "distance": 3
     },
     {
-     "type": "model",
-     "model": "furn.lampSquareTable",
-     "position": [
-      -0.85,
-      0.83,
-      0.1
+     "type": "block",
+     "size": [
+      0.4,
+      0.32000000000000006,
+      0.4
      ],
-     "height": 0.4,
-     "rotationY": 0
+     "position": [
+      -1.6,
+      0.18000000000000002,
+      0.4
+     ],
+     "color": "#FF5A50"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.064,
+      0.328,
+      0.40800000000000003
+     ],
+     "position": [
+      -1.6,
+      0.18200000000000002,
+      0.4
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.40800000000000003,
+      0.328,
+      0.064
+     ],
+     "position": [
+      -1.6,
+      0.18200000000000002,
+      0.4
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.052000000000000005,
+      0,
+      0
+     ],
+     "position": [
+      -1.6400000000000001,
+      0.37200000000000005,
+      0.4
+     ],
+     "color": "#F4EFE6",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.052000000000000005,
+      0,
+      0
+     ],
+     "position": [
+      -1.56,
+      0.37200000000000005,
+      0.4
+     ],
+     "color": "#F4EFE6",
+     "shape": "sphere"
     }
    ],
    "base": {
@@ -3930,24 +3991,18 @@
   {
    "startMs": 54600,
    "endMs": 58600,
-   "text": "Diversão de verdade",
+   "text": "Neve falsa, guerra real",
    "position": "free",
    "x": 130,
    "y": 80,
-   "size": 40
+   "size": 38
   },
   {
    "startMs": 59900,
    "endMs": 62500,
-   "text": "Quase {n} milhões",
+   "text": "Quase 10 milhões",
    "eyebrow": "Audiência nos EUA",
-   "size": 50,
-   "counter": {
-    "from": 1,
-    "to": 10,
-    "startMs": 60000,
-    "endMs": 61300
-   }
+   "size": 50
   },
   {
    "startMs": 62900,

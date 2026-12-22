@@ -8,7 +8,7 @@
   "variants": [
     {
       "id": "a",
-      "note": "gatilho: nostalgia; arquétipo: lugar reconhecível (a casa de Esqueceram de Mim, em maquete)",
+      "note": "gatilho: nostalgia + pergunta; arquétipo: lugar reconhecível (a casa de Esqueceram de Mim)",
       "background": {
         "kind": "image",
         "src": "episodes/natal-cultura-pop/imagens/capa_casa.png",
@@ -20,10 +20,12 @@
       },
       "lines": [
         {
-          "text": "VOCÊ"
+          "text": "CADÊ O"
         },
         {
-          "text": "LEMBRA?"
+          "text": "KEVIN?",
+          "scale": 1.25,
+          "color": "accent"
         }
       ],
       "tag": {
@@ -32,23 +34,23 @@
       "layouts": {
         "16x9": {
           "anchor": "left",
-          "size": 175,
-          "maxWidth": 0.5,
+          "size": 195,
+          "maxWidth": 0.55,
           "badge": false,
           "textStyle": "flat",
           "shade": {
             "side": "left",
-            "strength": 0.75
+            "strength": 0.25
           },
           "host": {
             "variant": "padrao",
             "display": "expression",
-            "expression": "chocado",
+            "expression": "curioso",
             "at": [
-              0.8,
-              0.86
+              0.87,
+              0.9
             ],
-            "height": 0.56,
+            "height": 0.46,
             "outline": "surface",
             "rotate": 5
           }
@@ -69,35 +71,38 @@
       },
       "lines": [
         {
-          "text": "É DE"
+          "text": "CIDADE DO",
+          "scale": 0.72
         },
         {
-          "text": "VERDADE!"
+          "text": "GRINCH",
+          "scale": 1.25,
+          "color": "accent"
         }
       ],
       "tag": {
-        "text": "O NATAL DO GRINCH"
+        "text": "ESSE NATAL EXISTE!"
       },
       "layouts": {
         "16x9": {
           "anchor": "left",
-          "size": 165,
+          "size": 180,
           "maxWidth": 0.5,
           "badge": false,
           "textStyle": "flat",
           "shade": {
             "side": "left",
-            "strength": 0.75
+            "strength": 0.8
           },
           "host": {
-            "variant": "padrao",
+            "variant": "explorador",
             "display": "expression",
-            "expression": "chocado",
+            "expression": "curioso",
             "at": [
-              0.8,
-              0.86
+              0.87,
+              0.9
             ],
-            "height": 0.56,
+            "height": 0.46,
             "outline": "surface",
             "rotate": 5
           }
@@ -113,10 +118,10 @@
           {
             "src": "episodes/natal-cultura-pop/imagens/sofa.jpg",
             "focus": [
-              0.5,
-              0.55
+              1.0,
+              0.8
             ],
-            "zoom": 1.1,
+            "zoom": 1.25,
             "look": "vivo"
           },
           {
@@ -132,35 +137,36 @@
       },
       "lines": [
         {
-          "text": "QUAL"
+          "text": "FRIENDS"
         },
         {
-          "text": "O SEU?"
+          "text": "OU KEVIN?",
+          "color": "accent"
         }
       ],
       "tag": {
-        "text": "NATAL DOS ANOS 90"
+        "text": "QUAL É SEU NATAL?"
       },
       "layouts": {
         "16x9": {
           "anchor": "left",
-          "size": 165,
+          "size": 150,
           "maxWidth": 0.5,
           "badge": false,
           "textStyle": "flat",
           "shade": {
             "side": "left",
-            "strength": 0.75
+            "strength": 0.4
           },
           "host": {
             "variant": "padrao",
             "display": "expression",
             "expression": "curioso",
             "at": [
-              0.8,
-              0.86
+              0.87,
+              0.9
             ],
-            "height": 0.56,
+            "height": 0.46,
             "outline": "surface",
             "rotate": 5
           }
