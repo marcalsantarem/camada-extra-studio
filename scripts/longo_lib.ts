@@ -16,7 +16,9 @@ export const Longo = z.object({
   titulo: z.string().max(100),
   badge: z.enum(["HISTORIA", "CIENCIA", "MISTERIOS"]),
   /** trilha contínua sob o vídeo inteiro (mixada na junção, com ducking sob a voz). Os capítulos ficam sem bgm. */
-  bgm: z.object({ id: z.enum(["bgm_quirky", "bgm_mystery"]), volume: z.number().min(0).max(1).default(0.16) }).optional(),
+  bgm: z.object({ id: z.enum(["bgm_quirky", "bgm_mystery", "bgm_natal"]), volume: z.number().min(0).max(1).default(0.16) }).optional(),
+  /** faixa de duração pedida para este vídeo, em minutos [mín, máx]. Padrão: 7–10. */
+  duracaoMin: z.tuple([z.number().min(3), z.number().max(20)]).optional(),
   capitulos: z
     .array(
       z.object({

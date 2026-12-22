@@ -33,7 +33,7 @@ Sempre que um episódio/Short terminar de ser renderizado (`out/<slug>.mp4`) e a
    ```bash
    python3 scripts/publish_youtube.py <slug> --title "<Título Escolhido>" --dry-run
    ```
-   *(Se `token.json` não existir no ambiente atual, informe apenas que as credenciais locais do YouTube não estão configuradas nesta máquina e ainda assim entregue o `.mp4` + título.)*
+   *(Se não houver `token.json` nem a variável de ambiente `YOUTUBE_TOKEN_JSON`, informe apenas que as credenciais locais do YouTube não estão configuradas nesta máquina e ainda assim entregue o `.mp4` + título.)*
 3. **Entregue na conversa para o usuário:**
    - Link/caminho clicável do vídeo `.mp4` final (`out/<slug>.mp4`),
    - A **capa escolhida** (`out/thumbs/<slug>/<variante>_<formato>.jpg`) junto do título — capa e título são uma unidade,

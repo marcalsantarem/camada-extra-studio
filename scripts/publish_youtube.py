@@ -16,7 +16,9 @@ Dependências (uma vez):
   pip install google-api-python-client google-auth-oauthlib tzdata
 
 Credenciais (nunca versionar no Git):
-  client_secret.json e token.json na raiz do repositório.
+  client_secret.json e token.json na raiz do repositório; ou, em sessão na nuvem, a variável
+  de ambiente YOUTUBE_TOKEN_JSON com o conteúdo do token.json (texto ou base64). O arquivo tem
+  prioridade; o token da variável nunca é gravado em disco.
 
 Uso:
   python3 scripts/publish_youtube.py <slug_ou_video.mp4> --dry-run
@@ -26,6 +28,7 @@ Uso:
 from __future__ import annotations
 
 import argparse
+import base64
 import json
 import os
 import re
@@ -96,6 +99,7 @@ VIDEOS_CONSULTADOS = 50
 
 CLIENT_SECRET = ROOT / "client_secret.json"
 TOKEN = ROOT / "token.json"
+TOKEN_ENV = "YOUTUBE_TOKEN_JSON"
 SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
     "https://www.googleapis.com/auth/youtube.readonly",
@@ -116,7 +120,30 @@ BADGE_TAGS = {
 }
 
 
+def _credencial_do_ambiente(bruto: str) -> Credentials:
+    """Lê o token da variável de ambiente. As mensagens de erro nunca mostram o conteúdo."""
+    texto = bruto.strip().strip("'").strip()
+    try:
+        if not texto.startswith("{"):
+            texto = base64.b64decode(texto, validate=True).decode("utf-8")
+        creds = Credentials.from_authorized_user_info(json.loads(texto))
+    except (ValueError, AttributeError):
+        raise SystemExit(
+            f"{TOKEN_ENV} não é um token.json válido: cole o conteúdo inteiro do arquivo, em uma linha, ou em base64."
+        ) from None
+    if not creds.valid:
+        try:
+            creds.refresh(Request())
+        except RefreshError:
+            raise SystemExit(
+                f"O token de {TOKEN_ENV} expirou ou foi revogado: gere um token.json novo e atualize a variável."
+            ) from None
+    return creds
+
+
 def autenticar() -> Credentials:
+    if not TOKEN.exists() and os.environ.get(TOKEN_ENV, "").strip():
+        return _credencial_do_ambiente(os.environ[TOKEN_ENV])
     creds: Credentials | None = None
     interativo = bool(os.environ.get("DISPLAY")) or not sys.platform.startswith("linux")
     if TOKEN.exists():
@@ -399,7 +426,8 @@ def aplicar_capa(youtube, video_id: str, capa: Path) -> bool:
     return True
 
 
-def enviar(youtube, caminho: Path, meta: dict, quando: datetime) -> dict:
+def enviar(youtube, caminho: Path, meta: dict, quando: datetime | None) -> dict:
+    """Envia o vídeo: agendado para `quando`, ou não listado (só com o link) quando `quando` é None."""
     corpo = {
         "snippet": {
             "title": meta["title"],
@@ -410,11 +438,12 @@ def enviar(youtube, caminho: Path, meta: dict, quando: datetime) -> dict:
             "defaultAudioLanguage": meta["defaultAudioLanguage"],
         },
         "status": {
-            "privacyStatus": "private",
-            "publishAt": quando.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "privacyStatus": "private" if quando else "unlisted",
             "selfDeclaredMadeForKids": False,
         },
     }
+    if quando:
+        corpo["status"]["publishAt"] = quando.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     media = MediaFileUpload(str(caminho), mimetype="video/mp4", chunksize=4 * 1024 * 1024, resumable=True)
     pedido = youtube.videos().insert(part="snippet,status", body=corpo, media_body=media)
 
@@ -426,14 +455,16 @@ def enviar(youtube, caminho: Path, meta: dict, quando: datetime) -> dict:
 
     video_id = resposta["id"]
     url = f"https://youtu.be/{video_id}"
-    print(f"✔ Publicado e agendado: {url}")
-    print(f"  Fica público em {quando:%d/%m/%Y às %H:%M} (Brasília)")
+    if quando:
+        print(f"✔ Publicado e agendado: {url}")
+        print(f"  Fica público em {quando:%d/%m/%Y às %H:%M} (Brasília)")
+    else:
+        print(f"✔ Enviado como não listado: {url}")
     return {
         "videoId": video_id,
         "url": url,
         "title": meta["title"],
-        "publishAt": corpo["status"]["publishAt"],
-        "publishAtBrasilia": quando.strftime("%Y-%m-%d %H:%M %Z"),
+        **({"publishAt": corpo["status"]["publishAt"], "publishAtBrasilia": quando.strftime("%Y-%m-%d %H:%M %Z")} if quando else {"privacyStatus": "unlisted"}),
         "file": str(caminho.relative_to(ROOT)) if caminho.is_relative_to(ROOT) else str(caminho),
         "uploadedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }

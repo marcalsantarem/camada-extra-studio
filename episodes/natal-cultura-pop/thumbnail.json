@@ -1,0 +1,165 @@
+{
+  "slug": "natal-cultura-pop",
+  "subject": "Natal",
+  "videoTitle": "Os Natais que marcaram os anos 90 e 2000",
+  "promise": "Um passeio leve pelos filmes e episódios de Natal que todo mundo revê, com a história por trás de cada um.",
+  "storyboard": "episodes/natal-cultura-pop-c01/storyboard.json",
+  "chosen": "d",
+  "variants": [
+    {
+      "id": "d",
+      "note": "pedido do dono do canal: a frase da Phoebe que abre o vídeo; gatilho: nostalgia + identificação; arquétipo: lugar reconhecível (o sofá do Central Perk)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/natal-cultura-pop/imagens/sofa.jpg",
+        "focus": [
+          0.6,
+          0.6
+        ],
+        "zoom": 1.0
+      },
+      "lines": [
+        {
+          "text": "FELIZ VÉSPERA"
+        },
+        {
+          "text": "DE VÉSPERA"
+        },
+        {
+          "text": "DE NATAL!",
+          "scale": 1.45,
+          "color": "accent"
+        }
+      ],
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 142,
+          "maxWidth": 0.72,
+          "badge": false,
+          "textStyle": "flat",
+          "shade": {
+            "side": "left",
+            "strength": 0.9
+          },
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "curioso",
+            "at": [
+              0.88,
+              0.93
+            ],
+            "height": 0.42,
+            "outline": "surface",
+            "rotate": 5
+          }
+        }
+      },
+      "famousQuote": "Phoebe, em Friends"
+    },
+    {
+      "id": "a",
+      "note": "gatilho: nostalgia + pergunta; arquétipo: lugar reconhecível (a casa de Esqueceram de Mim)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/natal-cultura-pop/imagens/capa_casa.png",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1.0
+      },
+      "lines": [
+        {
+          "text": "CADÊ O"
+        },
+        {
+          "text": "KEVIN?",
+          "scale": 1.25,
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "NATAL DOS ANOS 90"
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 195,
+          "maxWidth": 0.55,
+          "badge": false,
+          "textStyle": "flat",
+          "shade": {
+            "side": "left",
+            "strength": 0.25
+          },
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "curioso",
+            "at": [
+              0.87,
+              0.9
+            ],
+            "height": 0.46,
+            "outline": "surface",
+            "rotate": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: curiosidade; arquétipo: prova real (o cenário verdadeiro do Grinch)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/natal-cultura-pop/imagens/whoville.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1.1
+      },
+      "lines": [
+        {
+          "text": "CIDADE DO",
+          "scale": 0.72
+        },
+        {
+          "text": "GRINCH",
+          "scale": 1.25,
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "ESSE NATAL EXISTE!"
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 180,
+          "maxWidth": 0.5,
+          "badge": false,
+          "textStyle": "flat",
+          "shade": {
+            "side": "left",
+            "strength": 0.8
+          },
+          "host": {
+            "variant": "explorador",
+            "display": "expression",
+            "expression": "curioso",
+            "at": [
+              0.87,
+              0.9
+            ],
+            "height": 0.46,
+            "outline": "surface",
+            "rotate": 5
+          }
+        }
+      }
+    }
+  ]
+}

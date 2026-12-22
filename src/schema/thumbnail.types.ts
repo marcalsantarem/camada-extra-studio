@@ -181,6 +181,8 @@ export const ThumbVariant = z.object({
   hero: ThumbHero.optional(),
   /** 0–3 palavras no total, divididas em 1–2 linhas. Vazio = capa só com imagem. */
   lines: z.array(ThumbLine).max(3).default([]),
+  /** exceção às 3 palavras, só a pedido do dono do canal: a capa é uma fala famosa inteira (até 7 palavras). Diga de quem é. */
+  famousQuote: z.string().min(5).optional(),
   /** tarja abaixo do texto: em geral é ela que nomeia o assunto ("É O EL NIÑO"). Até 4 palavras. */
   tag: z.object({ text: z.string().min(1), color: BrandColor.default("surface"), box: BrandColor.default("primary"), scale: z.number().min(0.4).max(1.5).default(0.7), rotate: z.number().min(-15).max(15).default(-2) }).optional(),
   /** só quando a IMAGEM sozinha identifica o assunto sem dúvida (ex.: o Titanic afundando): diga por quê. */
@@ -213,7 +215,8 @@ export const ThumbnailFile = z
     const titleWords = new Set(norm(t.videoTitle).split(/\s+/).filter((w) => w.length > 3));
     t.variants.forEach((v, i) => {
       const words = v.lines.flatMap((l) => norm(l.text).split(/\s+/).filter(Boolean));
-      if (words.length > 3) ctx.addIssue({ code: "custom", path: ["variants", i, "lines"], message: `variante ${v.id}: ${words.length} palavras (máx. 3)` });
+      const maxWords = v.famousQuote ? 7 : 3;
+      if (words.length > maxWords) ctx.addIssue({ code: "custom", path: ["variants", i, "lines"], message: `variante ${v.id}: ${words.length} palavras (máx. ${maxWords})` });
       const tag = norm(v.tag?.text ?? "").split(/\s+/).filter(Boolean);
       if (tag.length > 4) ctx.addIssue({ code: "custom", path: ["variants", i, "tag"], message: `variante ${v.id}: tarja com ${tag.length} palavras (máx. 4)` });
       // repetir palavras do título é permitido (a capa funciona sozinha); copiar o título inteiro, não

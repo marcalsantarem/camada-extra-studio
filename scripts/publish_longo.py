@@ -8,7 +8,7 @@ Usa o mesmo login, fila e comentário do publish_youtube.py (Shorts), nos horár
   - capa 16:9: out/thumbs/<slug>/<variante escolhida>_16x9.jpg (thumbnail.json → "chosen");
   - comentário-pergunta: episodes/<slug>/comentario.txt (postado e conferido, ou pendente).
 
-  python3 scripts/publish_longo.py <slug> [--dry-run] [--no-comment]
+  python3 scripts/publish_longo.py <slug> [--dry-run] [--no-comment] [--unlisted]
   python3 scripts/publish_longo.py <slug> --only-thumbnail [--variant b]
   python3 scripts/publish_longo.py <slug> --only-comment
 
@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -39,6 +40,18 @@ def ler(p: Path) -> str:
     return p.read_text(encoding="utf-8").strip() if p.exists() else ""
 
 
+def link_curto(url: str) -> str:
+    """flickr.com/photos/<autor>/<id> → flic.kr/p/<id em base58> (link curto oficial do Flickr)."""
+    m = re.search(r"flickr\.com/photos/[^/]+/(\d+)", url)
+    if not m:
+        return re.sub(r"^https?://(www\.)?", "", url)
+    alfabeto, n, out = "123456789abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ", int(m[1]), ""
+    while n:
+        n, r = divmod(n, 58)
+        out = alfabeto[r] + out
+    return f"flic.kr/p/{out}"
+
+
 def metadados(slug: str) -> dict:
     ep = ROOT / "episodes" / slug
     longo = json.loads(ler(ep / "longo.json"))
@@ -53,6 +66,7 @@ def metadados(slug: str) -> dict:
 
     fontes: list[str] = []
     creditos: list[str] = []
+    compactos: list[str] = []  # autor · licença · link curto (quando os créditos completos não cabem)
     for c in longo["capitulos"]:
         cap = ROOT / "episodes" / c["slug"]
         for f in json.loads(ler(cap / "fatos.json") or "[]"):
@@ -65,14 +79,20 @@ def metadados(slug: str) -> dict:
             linha = " — ".join(x for x in [item.get("title"), item.get("author"), item.get("license"), item.get("url")] if x)
             if linha and linha not in creditos:
                 creditos.append(linha)
+                compactos.append(" · ".join(x for x in [item.get("author"), item.get("license"), link_curto(item.get("url") or "")] if x))
 
-    partes = [abertura, "", "Capítulos:", capitulos]
-    if fontes:
-        partes += ["", "Fontes:", *fontes]
-    if creditos:
-        partes += ["", "Imagens de arquivo:", *creditos]
-    partes += ["", "Inscreva-se no Camada Extra (@camadaextratv) para mais histórias reais.", "", f"#CamadaExtra {HASHTAGS.get(badge, '#Historia')} #Documentario"]
-    descricao = "\n".join(partes)
+    def montar(lista: list[str]) -> str:
+        partes = [abertura, "", "Capítulos:", capitulos]
+        if fontes:
+            partes += ["", "Fontes:", *fontes]
+        if lista:
+            partes += ["", "Imagens de arquivo:", *lista]
+        partes += ["", "Inscreva-se no Camada Extra (@camadaextratv) para mais histórias reais.", "", f"#CamadaExtra {HASHTAGS.get(badge, '#Historia')} #Documentario"]
+        return "\n".join(partes)
+
+    descricao = montar(creditos)
+    if len(descricao) > 5000:
+        descricao = montar(compactos)
     if len(descricao) > 5000:  # limite do YouTube: corta os créditos excedentes, nunca os capítulos
         descricao = descricao[:4950].rsplit("\n", 1)[0] + "\n(créditos completos em assets/CREDITS.md)"
     return {
@@ -102,6 +122,7 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--force", action="store_true", help="reenvia mesmo com publish.json existente")
     ap.add_argument("--no-comment", action="store_true")
+    ap.add_argument("--unlisted", action="store_true", help="envia já como não listado (só com o link), sem ocupar horário da grade")
     ap.add_argument("--only-thumbnail", action="store_true")
     ap.add_argument("--variant", help="com --only-thumbnail: aplica outra variante (ex.: b)")
     ap.add_argument("--only-comment", action="store_true")
@@ -151,8 +172,12 @@ def main() -> int:
 
     creds = P.autenticar()
     yt = P.cliente(creds)
-    quando = P.proximo_horario(datetime.now(timezone.utc) + timedelta(minutes=P.MARGEM_MINUTOS), P.agendamentos(yt), "longo")
-    print(f"Horário   : {quando:%d/%m/%Y às %H:%M} (Brasília)")
+    quando = None
+    if a.unlisted:
+        print("Horário   : — (não listado)")
+    else:
+        quando = P.proximo_horario(datetime.now(timezone.utc) + timedelta(minutes=P.MARGEM_MINUTOS), P.agendamentos(yt), "longo")
+        print(f"Horário   : {quando:%d/%m/%Y às %H:%M} (Brasília)")
     reg = P.enviar(yt, video, meta, quando)
     reg["formato"] = "longo"
     if escolhida and P.aplicar_capa(yt, reg["videoId"], escolhida):

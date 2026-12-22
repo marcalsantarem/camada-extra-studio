@@ -13,7 +13,7 @@ const Bloco: React.FC<{ ms: number; a: number; b: number; eyebrow?: string; text
   const align = center ? "center" : "left";
   return (
     <div style={{ opacity: prog(ms, a, a + 320) * (1 - prog(ms, b - 220, b)), filter: e < 1 ? `blur(${(1 - e) * 5}px)` : undefined }}>
-      {eyebrow && <div style={{ fontFamily: fonts.mono, fontWeight: 600, fontSize: 15, letterSpacing: mix(7, 4, e), color: eyebrowColor, opacity: 0.78, marginBottom: 9, textTransform: "uppercase", textShadow: SOMBRA, textAlign: align }}>{eyebrow}</div>}
+      {eyebrow && <div style={{ fontFamily: fonts.mono, fontWeight: 600, fontSize: 20, letterSpacing: mix(6, 3, e), color: eyebrowColor, opacity: 0.92, marginBottom: 9, textTransform: "uppercase", textShadow: SOMBRA, textAlign: align }}>{eyebrow}</div>}
       <div style={{ fontFamily: fonts.heading, fontWeight: 700, fontSize: size, lineHeight: 1.1, letterSpacing: mix(2.4, 0.4, e), color, textTransform: "uppercase", textShadow: SOMBRA, fontVariantNumeric: "tabular-nums", textAlign: align }}>{text}</div>
     </div>
   );
