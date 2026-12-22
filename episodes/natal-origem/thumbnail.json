@@ -1,0 +1,183 @@
+{
+  "slug": "natal-origem",
+  "subject": "Natal",
+  "videoTitle": "Quem copiou quem: o Natal ou a festa do Sol?",
+  "promise": "O vídeo mostra o livro romano que marca a festa do Sol e o nascimento de Cristo no mesmo dia.",
+  "storyboard": "episodes/natal-origem-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: contradição; arquétipo: isto × aquilo (deus Sol × presépio)",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/natal-origem/imagens/sol_capa.jpg",
+            "focus": [
+              0.5,
+              0.3
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/natal-origem/imagens/natividade_david.jpg",
+            "focus": [
+              0.55,
+              0.7
+            ],
+            "zoom": 1.35,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.5,
+        "slant": 0.07
+      },
+      "lines": [
+        {
+          "text": "NATAL"
+        },
+        {
+          "text": "PAGÃO?",
+          "color": "accent",
+          "box": "ink"
+        }
+      ],
+      "tag": {
+        "text": "25 DE DEZEMBRO",
+        "scale": 0.5
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 138,
+          "maxWidth": 0.5,
+          "textOffset": [
+            0,
+            0.17
+          ],
+          "badge": false,
+          "shade": {
+            "side": "bottom",
+            "strength": 0.6
+          },
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.85,
+              1.0
+            ],
+            "height": 0.42,
+            "outline": "surface",
+            "rotate": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: disputa; arquétipo: prova real (a página do calendário de 354)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/natal-origem/imagens/dezembro.jpg",
+        "focus": [
+          0.45,
+          0.3
+        ],
+        "zoom": 1.1,
+        "duotone": [
+          "#1A0F08",
+          "#F0D9A8"
+        ]
+      },
+      "lines": [
+        {
+          "text": "QUEM"
+        },
+        {
+          "text": "COPIOU?",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "NATAL × SOL"
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 165,
+          "maxWidth": 0.55,
+          "badge": false,
+          "shade": {
+            "side": "left",
+            "strength": 0.85
+          },
+          "host": {
+            "variant": "detetive",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.8,
+              1.0
+            ],
+            "height": 0.55,
+            "outline": "surface",
+            "rotate": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: curiosidade; arquétipo: a festa que veio antes",
+      "background": {
+        "kind": "image",
+        "src": "episodes/natal-origem/imagens/rei_bebe.jpg",
+        "focus": [
+          0.6,
+          0.4
+        ],
+        "zoom": 1.15
+      },
+      "lines": [
+        {
+          "text": "ANTES"
+        },
+        {
+          "text": "DO NATAL",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "ROMA JÁ FAZIA"
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 150,
+          "maxWidth": 0.6,
+          "badge": false,
+          "shade": {
+            "side": "left",
+            "strength": 0.85
+          },
+          "host": {
+            "variant": "soldado_romano",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.8,
+              1.0
+            ],
+            "height": 0.55,
+            "outline": "surface",
+            "rotate": 5
+          }
+        }
+      }
+    }
+  ]
+}

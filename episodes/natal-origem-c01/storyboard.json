@@ -1,0 +1,931 @@
+{
+ "slug": "natal-origem-c01",
+ "title": "A página do ano 354",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 68000,
+ "audio": {
+  "narration": "episodes/natal-origem-c01/audio/narration.mp3",
+  "captions": "episodes/natal-origem-c01/audio/captions.json",
+  "delayMs": 0,
+  "ambience": "episodes/natal-origem-c01/audio/ambiente.wav"
+ },
+ "layers": {
+  "lightAt": [
+   20200,
+   22900,
+   25400,
+   28100
+  ]
+ },
+ "scenes": [
+  {
+   "id": "pagina",
+   "sceneType": "page",
+   "startMs": 0,
+   "endMs": 4850,
+   "image": "episodes/natal-origem-c01/broll/dedicatio.jpg",
+   "credit": {
+    "title": "01 dedicatio354",
+    "author": "Autor desconhecido",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:01_dedicatio354.png"
+   },
+   "camera": [
+    {
+     "atMs": 0,
+     "position": [
+      -0.5,
+      -1.3,
+      3.6
+     ],
+     "target": [
+      0,
+      0.3,
+      0
+     ]
+    },
+    {
+     "atMs": 5150,
+     "position": [
+      0.1,
+      0.1,
+      2.6
+     ],
+     "target": [
+      0,
+      -0.05,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "livro",
+   "sceneType": "page",
+   "startMs": 4850,
+   "endMs": 9250,
+   "image": "episodes/natal-origem-c01/broll/dezembro.jpg",
+   "credit": {
+    "title": "Chronography of 354 Mensis December",
+    "author": "Filocalus",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Chronography_of_354_Mensis_December.png"
+   },
+   "camera": [
+    {
+     "atMs": 4550,
+     "position": [
+      0.9,
+      -0.5,
+      3.3
+     ],
+     "target": [
+      0,
+      -0.1,
+      0
+     ]
+    },
+    {
+     "atMs": 9550,
+     "position": [
+      0.1,
+      0.3,
+      2.3
+     ],
+     "target": [
+      -0.05,
+      0.35,
+      0
+     ]
+    }
+   ],
+   "light": "right"
+  },
+  {
+   "id": "nao_jesus",
+   "sceneType": "photo",
+   "startMs": 9250,
+   "endMs": 11250,
+   "image": "episodes/natal-origem-c01/broll/natividade_david.jpg",
+   "credit": {
+    "title": "The Nativity",
+    "author": "Gerard David",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/436100"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.6,
+    "scale": 1.16
+   },
+   "look": "escuro"
+  },
+  {
+   "id": "invicto",
+   "sceneType": "sheet",
+   "startMs": 11250,
+   "endMs": 14000,
+   "header": [
+    "Calendário de 354",
+    "25 de dezembro"
+   ],
+   "label": "Nascimento do",
+   "characters": [
+    {
+     "text": "I",
+     "atMs": 12500
+    },
+    {
+     "text": "n",
+     "atMs": 12610
+    },
+    {
+     "text": "v",
+     "atMs": 12720
+    },
+    {
+     "text": "i",
+     "atMs": 12830
+    },
+    {
+     "text": "c",
+     "atMs": 12940
+    },
+    {
+     "text": "t",
+     "atMs": 13050
+    },
+    {
+     "text": "o",
+     "atMs": 13160
+    }
+   ],
+   "background": "episodes/natal-origem-c01/broll/dezembro.jpg",
+   "size": 130
+  },
+  {
+   "id": "sol",
+   "sceneType": "photo",
+   "startMs": 14000,
+   "endMs": 15600,
+   "image": "episodes/natal-origem-c01/broll/gema.jpg",
+   "credit": {
+    "title": "Carnelian intaglio: Sol in a quadriga (four-horse chariot)",
+    "author": "Autor desconhecido",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/253814"
+   },
+   "from": {
+    "x": 0.49,
+    "y": 0.47,
+    "scale": 1.7
+   },
+   "to": {
+    "x": 0.49,
+    "y": 0.46,
+    "scale": 2.4
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "pagao",
+   "sceneType": "photo",
+   "startMs": 15600,
+   "endMs": 20050,
+   "image": "episodes/natal-origem-c01/broll/corrida.jpg",
+   "credit": {
+    "title": "Chariot Race",
+    "author": "Jean Léon Gérôme",
+    "source": "Art Institute of Chicago",
+    "license": "CC0",
+    "url": "https://www.artic.edu/artworks/100350"
+   },
+   "from": {
+    "x": 0.4,
+    "y": 0.55,
+    "scale": 1.06
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.5,
+    "scale": 1.24
+   }
+  },
+  {
+   "id": "q1",
+   "sceneType": "photo",
+   "startMs": 20050,
+   "endMs": 22750,
+   "image": "episodes/natal-origem-c01/broll/boneco.jpg",
+   "credit": {
+    "title": "Terracotta statuette",
+    "author": "Autor desconhecido",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/245507"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.42,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "photo",
+   "startMs": 22750,
+   "endMs": 25300,
+   "image": "episodes/natal-origem-c01/broll/sol_busto.jpg",
+   "credit": {
+    "title": "Apollo (detail)",
+    "author": "Hendrick Goltzius",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/340036"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.55,
+    "y": 0.32,
+    "scale": 1.3
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "photo",
+   "startMs": 25300,
+   "endMs": 27900,
+   "image": "episodes/natal-origem-c01/broll/anunciacao.jpg",
+   "credit": {
+    "title": "The Annunciation",
+    "author": "Jean Hey, (the Master of Moulins)",
+    "source": "Art Institute of Chicago",
+    "license": "CC0",
+    "url": "https://www.artic.edu/artworks/16327"
+   },
+   "from": {
+    "x": 0.55,
+    "y": 0.3,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.28,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "promessa",
+   "sceneType": "maquette",
+   "startMs": 27900,
+   "endMs": 33900,
+   "camera": [
+    {
+     "atMs": 27600,
+     "position": [
+      1.6,
+      1.5,
+      7.6
+     ],
+     "target": [
+      1.0,
+      1.15,
+      0
+     ]
+    },
+    {
+     "atMs": 34200,
+     "position": [
+      0.5,
+      1.7,
+      6.4
+     ],
+     "target": [
+      1.0,
+      1.15,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "model",
+     "model": "furn.table",
+     "position": [
+      -1.05,
+      0.02,
+      0
+     ],
+     "height": 0.85,
+     "rotationY": 0.2
+    },
+    {
+     "type": "model",
+     "model": "furn.books",
+     "position": [
+      -1.0,
+      0.88,
+      0
+     ],
+     "height": 0.42,
+     "rotationY": 0.5
+    },
+    {
+     "type": "host",
+     "variant": "detetive",
+     "position": [
+      0.4,
+      0.02,
+      0.5
+     ],
+     "poses": [
+      {
+       "atMs": 0,
+       "pose": "parado"
+      },
+      {
+       "atMs": 30100,
+       "pose": "apontando"
+      }
+     ],
+     "scale": 0.86,
+     "lit": 0.1,
+     "flip": true
+    }
+   ],
+   "base": {
+    "radius": 2.2,
+    "color": "#242A33"
+   },
+   "mood": {
+    "level": [
+     {
+      "atMs": 27700,
+      "value": 0.02
+     },
+     {
+      "atMs": 28500,
+      "value": 1
+     }
+    ],
+    "ambient": 0.24,
+    "beam": 0.22,
+    "focus": [
+     -0.3,
+     1,
+     0
+    ]
+   },
+   "fov": 30,
+   "blur": 1.4,
+   "focusAt": [
+    0,
+    1.1,
+    0
+   ]
+  },
+  {
+   "id": "biblia",
+   "sceneType": "photo",
+   "startMs": 33900,
+   "endMs": 36300,
+   "image": "episodes/natal-origem-c01/broll/biblia.jpg",
+   "credit": {
+    "title": "Manuscript Leaf from a Bible",
+    "author": "Autor desconhecido",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/466281"
+   },
+   "from": {
+    "x": 0.4,
+    "y": 0.25,
+    "scale": 1.6
+   },
+   "to": {
+    "x": 0.45,
+    "y": 0.35,
+    "scale": 1.9
+   },
+   "look": "escuro"
+  },
+  {
+   "id": "belem",
+   "sceneType": "globe",
+   "startMs": 36300,
+   "endMs": 39400,
+   "camera": [
+    {
+     "atMs": 36000,
+     "lon": 25,
+     "lat": 38,
+     "alt": 1.4,
+     "tilt": 0.1
+    },
+    {
+     "atMs": 39700,
+     "lon": 35.2,
+     "lat": 31.8,
+     "alt": 0.3,
+     "tilt": 0.45
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": 100,
+     "lat": 5
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 0,
+     "value": 0.25
+    }
+   ],
+   "exposure": 0.95,
+   "pins": [
+    {
+     "at": [
+      35.2,
+      31.7
+     ],
+     "text": "Belém",
+     "atMs": 37600,
+     "size": 22
+    }
+   ]
+  },
+  {
+   "id": "magos",
+   "sceneType": "photo",
+   "startMs": 39400,
+   "endMs": 42750,
+   "image": "episodes/natal-origem-c01/broll/magos.jpg",
+   "credit": {
+    "title": "The Adoration of the Magi",
+    "author": "Netherlandish (Antwerp Mannerist) Painter",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/437212"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.6,
+    "scale": 1.3
+   }
+  },
+  {
+   "id": "gruta",
+   "sceneType": "photo",
+   "startMs": 42750,
+   "endMs": 48250,
+   "image": "episodes/natal-origem-c01/broll/gruta.jpg",
+   "credit": {
+    "title": "Gruta da Natividade, Belém, c. 1890",
+    "author": "Biblioteca do Congresso (EUA)",
+    "source": "Library of Congress",
+    "license": "No known restrictions",
+    "url": "https://www.loc.gov/item/2002724969/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.62,
+    "scale": 1.3
+   },
+   "look": "escuro"
+  },
+  {
+   "id": "clemente",
+   "sceneType": "globe",
+   "startMs": 48250,
+   "endMs": 53950,
+   "camera": [
+    {
+     "atMs": 47900,
+     "lon": 24,
+     "lat": 36,
+     "alt": 1.2,
+     "tilt": 0.1
+    },
+    {
+     "atMs": 54200,
+     "lon": 29.9,
+     "lat": 31.3,
+     "alt": 0.32,
+     "tilt": 0.45
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": 100,
+     "lat": 0
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 0,
+     "value": 0.2
+    }
+   ],
+   "exposure": 0.95,
+   "countries": [
+    "Egypt"
+   ],
+   "pins": [
+    {
+     "at": [
+      29.92,
+      31.2
+     ],
+     "text": "Alexandria",
+     "atMs": 49900,
+     "size": 22,
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "id": "palpites",
+   "sceneType": "maquette",
+   "startMs": 53950,
+   "endMs": 61200,
+   "camera": [
+    {
+     "atMs": 53650,
+     "position": [
+      -2.4,
+      1.7,
+      7.6
+     ],
+     "target": [
+      0.1,
+      1.15,
+      0
+     ]
+    },
+    {
+     "atMs": 61500,
+     "position": [
+      1.3,
+      1.9,
+      6.8
+     ],
+     "target": [
+      0.1,
+      1.15,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "host",
+     "variant": "cientista",
+     "position": [
+      -1.75,
+      0.02,
+      0.3
+     ],
+     "poses": [
+      {
+       "atMs": 0,
+       "pose": "parado"
+      },
+      {
+       "atMs": 54000,
+       "pose": "apontando"
+      },
+      {
+       "atMs": 58800,
+       "pose": "parado"
+      }
+     ],
+     "scale": 0.86,
+     "lit": 0.16
+    },
+    {
+     "type": "panel",
+     "text": "20 MAIO",
+     "position": [
+      -0.45,
+      0.02,
+      0.1
+     ],
+     "width": 1.25,
+     "height": 0.5,
+     "px": 60,
+     "background": "#0F4A2C",
+     "post": true,
+     "fromMs": 54600
+    },
+    {
+     "type": "panel",
+     "text": "20 ABRIL",
+     "position": [
+      0.85,
+      0.02,
+      0.3
+     ],
+     "width": 1.25,
+     "height": 0.5,
+     "px": 60,
+     "background": "#0F4A2C",
+     "post": true,
+     "fromMs": 56900
+    },
+    {
+     "type": "panel",
+     "text": "21 ABRIL",
+     "position": [
+      2.12,
+      0.02,
+      0.1
+     ],
+     "width": 1.25,
+     "height": 0.5,
+     "px": 60,
+     "background": "#0F4A2C",
+     "post": true,
+     "fromMs": 57800
+    }
+   ],
+   "base": {
+    "radius": 2.9,
+    "color": "#2A313B"
+   },
+   "mood": {
+    "ambient": 0.42,
+    "focus": [
+     0,
+     0.9,
+     0
+    ],
+    "angle": 0.6
+   },
+   "fov": 31,
+   "blur": 1.4
+  },
+  {
+   "id": "sem_dia",
+   "sceneType": "photo",
+   "startMs": 61200,
+   "endMs": 64850,
+   "image": "episodes/natal-origem-c01/broll/natividade_bart.jpg",
+   "credit": {
+    "title": "The Nativity",
+    "author": "Fra Bartolommeo",
+    "source": "Art Institute of Chicago",
+    "license": "CC0",
+    "url": "https://www.artic.edu/artworks/184371"
+   },
+   "from": {
+    "x": 0.45,
+    "y": 0.35,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.75,
+    "scale": 1.35
+   }
+  },
+  {
+   "id": "roma",
+   "sceneType": "photo",
+   "startMs": 64850,
+   "endMs": 68000,
+   "image": "episodes/natal-origem-c01/broll/saturno_1890.jpg",
+   "credit": {
+    "title": "Templo de Saturno e Arco de Septímio Severo, Roma, c. 1890",
+    "author": "Biblioteca do Congresso (EUA)",
+    "source": "Library of Congress",
+    "license": "No known restrictions",
+    "url": "https://www.loc.gov/item/2001700933/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.3,
+    "y": 0.5,
+    "scale": 1.22
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 250,
+   "endMs": 4700,
+   "text": "Ano 354",
+   "eyebrow": "Calendário romano · cópia de 1620",
+   "size": 56
+  },
+  {
+   "startMs": 5900,
+   "endMs": 9150,
+   "text": "25 de dezembro",
+   "eyebrow": "Um aniversário",
+   "size": 48
+  },
+  {
+   "startMs": 9350,
+   "endMs": 11100,
+   "text": "Não é Jesus",
+   "size": 48
+  },
+  {
+   "startMs": 14050,
+   "endMs": 15500,
+   "text": "O deus Sol",
+   "color": "primary",
+   "size": 56
+  },
+  {
+   "startMs": 16500,
+   "endMs": 19950,
+   "text": "Natal pagão?",
+   "size": 56
+  },
+  {
+   "startMs": 20200,
+   "endMs": 22700,
+   "text": "Por que presentes em dezembro?",
+   "position": "top",
+   "size": 36
+  },
+  {
+   "startMs": 22900,
+   "endMs": 25250,
+   "text": "O que o deus Sol faz aqui?",
+   "position": "top",
+   "size": 36
+  },
+  {
+   "startMs": 25420,
+   "endMs": 27850,
+   "text": "E o que março tem a ver?",
+   "position": "top",
+   "size": 36
+  },
+  {
+   "startMs": 28850,
+   "endMs": 33500,
+   "text": "A segunda linha",
+   "eyebrow": "Guarde essa",
+   "eyebrowColor": "accent",
+   "position": "free",
+   "x": 745,
+   "y": 240,
+   "size": 42
+  },
+  {
+   "startMs": 42800,
+   "endMs": 48000,
+   "text": "Nenhuma data",
+   "eyebrow": "Gruta da Natividade, Belém",
+   "size": 48
+  },
+  {
+   "startMs": 48400,
+   "endMs": 53700,
+   "text": "Clemente de Alexandria",
+   "eyebrow": "Por volta do ano 200",
+   "size": 42
+  },
+  {
+   "startMs": 58850,
+   "endMs": 61000,
+   "text": "Dezembro: nada",
+   "color": "primary",
+   "position": "top",
+   "size": 40
+  },
+  {
+   "startMs": 61400,
+   "endMs": 64600,
+   "text": "Sem dia marcado",
+   "size": 46
+  },
+  {
+   "startMs": 65500,
+   "endMs": 67900,
+   "text": "Dezembro, ocupado",
+   "eyebrow": "Templo de Saturno, Roma",
+   "size": 44
+  }
+ ],
+ "sounds": [
+  {
+   "id": "impacto",
+   "atMs": 0
+  },
+  {
+   "id": "passagem",
+   "atMs": 4600
+  },
+  {
+   "id": "clique",
+   "atMs": 12500
+  },
+  {
+   "id": "impacto",
+   "atMs": 13950
+  },
+  {
+   "id": "toque",
+   "atMs": 20200
+  },
+  {
+   "id": "toque",
+   "atMs": 22900
+  },
+  {
+   "id": "toque",
+   "atMs": 25400
+  },
+  {
+   "id": "subida",
+   "atMs": 26400,
+   "durationMs": 1700
+  },
+  {
+   "id": "impacto",
+   "atMs": 28150
+  },
+  {
+   "id": "passagem",
+   "atMs": 36000
+  },
+  {
+   "id": "impacto",
+   "atMs": 42900,
+   "volume": 0.7
+  },
+  {
+   "id": "vento",
+   "atMs": 42900,
+   "durationMs": 5000,
+   "volume": 0.7
+  },
+  {
+   "id": "passagem",
+   "atMs": 48000
+  },
+  {
+   "id": "clique",
+   "atMs": 54600
+  },
+  {
+   "id": "clique",
+   "atMs": 56900
+  },
+  {
+   "id": "clique",
+   "atMs": 57800
+  },
+  {
+   "id": "subida",
+   "atMs": 63200,
+   "durationMs": 1700
+  },
+  {
+   "id": "impacto",
+   "atMs": 65500,
+   "volume": 0.8
+  }
+ ]
+}

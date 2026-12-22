@@ -374,7 +374,8 @@ def aplicar_capa(youtube, video_id: str, capa: Path) -> bool:
     return True
 
 
-def enviar(youtube, caminho: Path, meta: dict, quando: datetime) -> dict:
+def enviar(youtube, caminho: Path, meta: dict, quando: datetime | None) -> dict:
+    """Envia o vídeo: agendado para `quando` ou, com quando=None, como NÃO LISTADO (só quem tem o link vê)."""
     corpo = {
         "snippet": {
             "title": meta["title"],
@@ -385,8 +386,8 @@ def enviar(youtube, caminho: Path, meta: dict, quando: datetime) -> dict:
             "defaultAudioLanguage": meta["defaultAudioLanguage"],
         },
         "status": {
-            "privacyStatus": "private",
-            "publishAt": quando.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            **({"privacyStatus": "private", "publishAt": quando.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+               if quando else {"privacyStatus": "unlisted"}),
             "selfDeclaredMadeForKids": False,
         },
     }
@@ -401,14 +402,17 @@ def enviar(youtube, caminho: Path, meta: dict, quando: datetime) -> dict:
 
     video_id = resposta["id"]
     url = f"https://youtu.be/{video_id}"
-    print(f"✔ Publicado e agendado: {url}")
-    print(f"  Fica público em {quando:%d/%m/%Y às %H:%M} (Brasília)")
+    if quando:
+        print(f"✔ Publicado e agendado: {url}")
+        print(f"  Fica público em {quando:%d/%m/%Y às %H:%M} (Brasília)")
+    else:
+        print(f"✔ Publicado como não listado: {url}")
     return {
         "videoId": video_id,
         "url": url,
         "title": meta["title"],
-        "publishAt": corpo["status"]["publishAt"],
-        "publishAtBrasilia": quando.strftime("%Y-%m-%d %H:%M %Z"),
+        **({"publishAt": corpo["status"]["publishAt"], "publishAtBrasilia": quando.strftime("%Y-%m-%d %H:%M %Z")}
+           if quando else {"privacyStatus": "unlisted"}),
         "file": str(caminho.relative_to(ROOT)) if caminho.is_relative_to(ROOT) else str(caminho),
         "uploadedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }

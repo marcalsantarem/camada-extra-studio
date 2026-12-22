@@ -1,0 +1,1397 @@
+{
+ "slug": "natal-origem-c03",
+ "title": "O aniversário do Sol",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 97650,
+ "audio": {
+  "narration": "episodes/natal-origem-c03/audio/narration.mp3",
+  "captions": "episodes/natal-origem-c03/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/natal-origem-c03/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "alreadyPaid": [
+   1
+  ],
+  "pay": [
+   {
+    "layer": 2,
+    "atMs": 74950
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 2,
+   "title": "O aniversário do Sol"
+  },
+  {
+   "id": "ceu",
+   "sceneType": "photo",
+   "startMs": 2100,
+   "endMs": 5500,
+   "image": "episodes/natal-origem-c03/broll/aurora.jpg",
+   "credit": {
+    "title": "Winter Sunrise, Monadnock",
+    "author": "Abbott H. Thayer",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/12786"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.65,
+    "y": 0.05,
+    "scale": 1.25
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "inverno",
+   "sceneType": "globe",
+   "startMs": 5500,
+   "endMs": 15200,
+   "camera": [
+    {
+     "atMs": 5200,
+     "lon": 5,
+     "lat": 28,
+     "alt": 2.7,
+     "tilt": 0
+    },
+    {
+     "atMs": 15500,
+     "lon": 14,
+     "lat": 52,
+     "alt": 1.7,
+     "tilt": 0.05
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 5200,
+     "lon": -20,
+     "lat": -23.4
+    },
+    {
+     "atMs": 15500,
+     "lon": 120,
+     "lat": -23.4
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 0,
+     "value": 0.3
+    }
+   ],
+   "exposure": 1.2
+  },
+  {
+   "id": "baixo",
+   "sceneType": "maquette",
+   "startMs": 15200,
+   "endMs": 22150,
+   "camera": [
+    {
+     "atMs": 14900,
+     "position": [
+      -1.6,
+      1.3,
+      7.4
+     ],
+     "target": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "atMs": 22450,
+     "position": [
+      1.2,
+      1.5,
+      6.6
+     ],
+     "target": [
+      0,
+      1.2,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "shape": "sphere",
+     "size": [
+      0.34,
+      0,
+      0
+     ],
+     "color": "#FFB03A",
+     "glow": 2.2,
+     "moves": [
+      {
+       "atMs": 14900,
+       "position": [
+        -1.9,
+        2.1,
+        -0.7
+       ]
+      },
+      {
+       "atMs": 16600,
+       "position": [
+        -0.9,
+        1.35,
+        -0.7
+       ]
+      },
+      {
+       "atMs": 18300,
+       "position": [
+        0,
+        0.95,
+        -0.7
+       ]
+      },
+      {
+       "atMs": 19400,
+       "position": [
+        0,
+        0.95,
+        -0.7
+       ]
+      },
+      {
+       "atMs": 20900,
+       "position": [
+        0.9,
+        1.45,
+        -0.7
+       ]
+      },
+      {
+       "atMs": 22600,
+       "position": [
+        1.9,
+        2.3,
+        -0.7
+       ]
+      }
+     ]
+    },
+    {
+     "type": "light",
+     "color": "#FFB35C",
+     "intensity": 9,
+     "distance": 6,
+     "moves": [
+      {
+       "atMs": 14900,
+       "position": [
+        -1.9,
+        2.1,
+        -0.7
+       ]
+      },
+      {
+       "atMs": 16600,
+       "position": [
+        -0.9,
+        1.35,
+        -0.7
+       ]
+      },
+      {
+       "atMs": 18300,
+       "position": [
+        0,
+        0.95,
+        -0.7
+       ]
+      },
+      {
+       "atMs": 19400,
+       "position": [
+        0,
+        0.95,
+        -0.7
+       ]
+      },
+      {
+       "atMs": 20900,
+       "position": [
+        0.9,
+        1.45,
+        -0.7
+       ]
+      },
+      {
+       "atMs": 22600,
+       "position": [
+        1.9,
+        2.3,
+        -0.7
+       ]
+      }
+     ]
+    },
+    {
+     "type": "model",
+     "model": "lp.column",
+     "position": [
+      -2.0,
+      0.02,
+      0.1
+     ],
+     "height": 1.7,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.column",
+     "position": [
+      -1.0,
+      0.02,
+      0.3
+     ],
+     "height": 1.7,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.column",
+     "position": [
+      1.0,
+      0.02,
+      0.3
+     ],
+     "height": 1.7,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.column",
+     "position": [
+      2.0,
+      0.02,
+      0.1
+     ],
+     "height": 1.7,
+     "rotationY": 0
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     5.6,
+     3
+    ],
+    "color": "#3A2F2A"
+   },
+   "mood": {
+    "level": [
+     {
+      "atMs": 14900,
+      "value": 0.5
+     },
+     {
+      "atMs": 18400,
+      "value": 0.08
+     },
+     {
+      "atMs": 22500,
+      "value": 0.8
+     }
+    ],
+    "ambient": 0.35,
+    "background": "#171225",
+    "focus": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "fov": 31,
+   "blur": 1.2
+  },
+  {
+   "id": "nascimento",
+   "sceneType": "photo",
+   "startMs": 22150,
+   "endMs": 26950,
+   "image": "episodes/natal-origem-c03/broll/lairesse.jpg",
+   "credit": {
+    "title": "Apollo and Aurora",
+    "author": "Gerard de Lairesse",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/436843"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.7,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.3,
+    "y": 0.25,
+    "scale": 1.5
+   }
+  },
+  {
+   "id": "aureliano",
+   "sceneType": "photo",
+   "startMs": 26950,
+   "endMs": 31800,
+   "image": "episodes/natal-origem-c03/broll/aureliano.jpg",
+   "credit": {
+    "title": "Aureus (Coin) Portraying Emperor Aurelian",
+    "author": "Ancient Roman",
+    "source": "Art Institute of Chicago",
+    "license": "CC0",
+    "url": "https://www.artic.edu/artworks/5714"
+   },
+   "from": {
+    "x": 0.4,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.27,
+    "y": 0.5,
+    "scale": 1.35
+   }
+  },
+  {
+   "id": "imperio",
+   "sceneType": "globe",
+   "startMs": 31800,
+   "endMs": 39150,
+   "camera": [
+    {
+     "atMs": 31500,
+     "lon": 14,
+     "lat": 42,
+     "alt": 1.5,
+     "tilt": 0.1
+    },
+    {
+     "atMs": 39400,
+     "lon": 20,
+     "lat": 40,
+     "alt": 1.15,
+     "tilt": 0.15
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": 20,
+     "lat": 5
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 0,
+     "value": 0.12
+    }
+   ],
+   "exposure": 1.2,
+   "pins": [
+    {
+     "at": [
+      12.49,
+      41.89
+     ],
+     "text": "Roma",
+     "atMs": 32200,
+     "size": 20
+    },
+    {
+     "at": [
+      38.27,
+      34.55
+     ],
+     "text": "Palmira",
+     "atMs": 35000,
+     "size": 20
+    },
+    {
+     "at": [
+      4.4,
+      48.9
+     ],
+     "text": "Gália",
+     "atMs": 36200,
+     "size": 20,
+     "side": "left"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       12.49,
+       41.89
+      ],
+      [
+       26,
+       40.5
+      ],
+      [
+       38.27,
+       34.55
+      ]
+     ],
+     "startMs": 33800,
+     "endMs": 35000,
+     "color": "#FF5A50"
+    },
+    {
+     "points": [
+      [
+       12.49,
+       41.89
+      ],
+      [
+       8.5,
+       45.5
+      ],
+      [
+       4.4,
+       48.9
+      ]
+     ],
+     "startMs": 35400,
+     "endMs": 36300,
+     "color": "#FF5A50"
+    }
+   ]
+  },
+  {
+   "id": "invicto",
+   "sceneType": "photo",
+   "startMs": 39150,
+   "endMs": 44900,
+   "image": "episodes/natal-origem-c03/broll/solar.jpg",
+   "credit": {
+    "title": "Bronze statuette of a solar deity",
+    "author": "Autor desconhecido",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/249096"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.15,
+    "scale": 1.7
+   }
+  },
+  {
+   "id": "templo",
+   "sceneType": "maquette",
+   "startMs": 44900,
+   "endMs": 53150,
+   "camera": [
+    {
+     "atMs": 44600,
+     "position": [
+      -3.4,
+      1.4,
+      7.4
+     ],
+     "target": [
+      0.1,
+      1.2,
+      0
+     ]
+    },
+    {
+     "atMs": 53450,
+     "position": [
+      1.8,
+      1.9,
+      6.8
+     ],
+     "target": [
+      0.1,
+      1.2,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      4.4,
+      0.2,
+      2.4
+     ],
+     "position": [
+      0,
+      0.12,
+      -0.3
+     ],
+     "color": "#CFC6B4"
+    },
+    {
+     "type": "block",
+     "size": [
+      4.0,
+      0.2,
+      2.1
+     ],
+     "position": [
+      0,
+      0.32,
+      -0.35
+     ],
+     "color": "#CFC6B4"
+    },
+    {
+     "type": "model",
+     "model": "lp.column",
+     "position": [
+      -1.6,
+      0.42,
+      0.45
+     ],
+     "height": 1.5,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.column",
+     "position": [
+      -0.8,
+      0.42,
+      0.45
+     ],
+     "height": 1.5,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.column",
+     "position": [
+      0.8,
+      0.42,
+      0.45
+     ],
+     "height": 1.5,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.column",
+     "position": [
+      1.6,
+      0.42,
+      0.45
+     ],
+     "height": 1.5,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.column",
+     "position": [
+      -1.6,
+      0.42,
+      -1.1
+     ],
+     "height": 1.5,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.column",
+     "position": [
+      1.6,
+      0.42,
+      -1.1
+     ],
+     "height": 1.5,
+     "rotationY": 0
+    },
+    {
+     "type": "block",
+     "size": [
+      3.9,
+      0.22,
+      2.1
+     ],
+     "position": [
+      0,
+      2.02,
+      -0.35
+     ],
+     "color": "#CFC6B4"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.36,
+      0.08,
+      0.36
+     ],
+     "position": [
+      0,
+      1.15,
+      -0.5
+     ],
+     "color": "#FFB03A",
+     "shape": "cylinder",
+     "glow": 0
+    },
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      1.25,
+      -0.5
+     ],
+     "color": "#FFB03A",
+     "shape": "sphere",
+     "glow": 2.0,
+     "fromMs": 46800
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      1.3,
+      0.2
+     ],
+     "color": "#FFB35C",
+     "intensity": 8,
+     "distance": 5,
+     "fromMs": 46800
+    },
+    {
+     "type": "host",
+     "variant": "soldado_romano",
+     "position": [
+      2.35,
+      0.02,
+      1.0
+     ],
+     "poses": [
+      {
+       "atMs": 0,
+       "pose": "parado"
+      },
+      {
+       "atMs": 49800,
+       "pose": "apontando"
+      }
+     ],
+     "scale": 0.62,
+     "lit": 0.16,
+     "flip": true
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6.6,
+     4
+    ],
+    "color": "#3A332A"
+   },
+   "mood": {
+    "key": "#FFC98A",
+    "ambient": 0.45,
+    "focus": [
+     0,
+     0.9,
+     0
+    ],
+    "angle": 0.62,
+    "level": [
+     {
+      "atMs": 44600,
+      "value": 0.3
+     },
+     {
+      "atMs": 46700,
+      "value": 0.3
+     },
+     {
+      "atMs": 47500,
+      "value": 1
+     }
+    ]
+   },
+   "fov": 32,
+   "blur": 1.3,
+   "reconstruction": true
+  },
+  {
+   "id": "festa",
+   "sceneType": "photo",
+   "startMs": 53150,
+   "endMs": 55650,
+   "image": "episodes/natal-origem-c03/broll/rei_bebe.jpg",
+   "credit": {
+    "title": "The King Drinks",
+    "author": "Jacob Jordaens",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/459295"
+   },
+   "from": {
+    "x": 0.6,
+    "y": 0.5,
+    "scale": 1.3
+   },
+   "to": {
+    "x": 0.4,
+    "y": 0.5,
+    "scale": 1.5
+   }
+  },
+  {
+   "id": "emenda",
+   "sceneType": "maquette",
+   "startMs": 55650,
+   "endMs": 60350,
+   "camera": [
+    {
+     "atMs": 55350,
+     "position": [
+      2.2,
+      1.6,
+      7.2
+     ],
+     "target": [
+      0.1,
+      0.85,
+      0
+     ]
+    },
+    {
+     "atMs": 60650,
+     "position": [
+      -0.8,
+      1.6,
+      6.4
+     ],
+     "target": [
+      0.1,
+      0.85,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "model",
+     "model": "furn.loungeSofa",
+     "position": [
+      -0.3,
+      0.02,
+      -0.4
+     ],
+     "height": 0.95,
+     "rotationY": 0
+    },
+    {
+     "type": "host",
+     "variant": "padrao",
+     "position": [
+      -0.35,
+      0.3,
+      0.15
+     ],
+     "poses": [
+      {
+       "atMs": 0,
+       "pose": "segurando"
+      },
+      {
+       "atMs": 57900,
+       "pose": "pulando"
+      }
+     ],
+     "scale": 0.62,
+     "lit": 0.2
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      -1.9,
+      0.02,
+      -0.5
+     ],
+     "height": 1.7,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "furn.tableCoffee",
+     "position": [
+      1.45,
+      0.02,
+      0.5
+     ],
+     "height": 0.42,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.cake",
+     "position": [
+      1.45,
+      0.44,
+      0.5
+     ],
+     "height": 0.35,
+     "rotationY": 0
+    },
+    {
+     "type": "panel",
+     "text": "25 DEZ",
+     "position": [
+      0.95,
+      0.35,
+      -0.7
+     ],
+     "width": 1.0,
+     "height": 0.42,
+     "px": 60,
+     "background": "#0F4A2C",
+     "glow": 0.4,
+     "post": true
+    },
+    {
+     "type": "panel",
+     "text": "1 JAN",
+     "position": [
+      2.1,
+      0.35,
+      -0.5
+     ],
+     "width": 0.9,
+     "height": 0.42,
+     "px": 60,
+     "background": "#8E2B2B",
+     "glow": 0.4,
+     "post": true,
+     "fromMs": 56500
+    },
+    {
+     "type": "light",
+     "position": [
+      -1.7,
+      1.2,
+      0.5
+     ],
+     "color": "#FFB35C",
+     "intensity": 4,
+     "distance": 4
+    }
+   ],
+   "base": {
+    "radius": 2.9,
+    "color": "#33402E"
+   },
+   "mood": {
+    "ambient": 0.45,
+    "focus": [
+     0,
+     0.7,
+     0
+    ]
+   },
+   "fov": 31,
+   "blur": 1.5
+  },
+  {
+   "id": "moeda",
+   "sceneType": "photo",
+   "startMs": 60350,
+   "endMs": 65300,
+   "image": "episodes/natal-origem-c03/broll/raios.jpg",
+   "credit": {
+    "title": "Bronze dupondius of Vespasian",
+    "author": "Autor desconhecido",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/248038"
+   },
+   "from": {
+    "x": 0.49,
+    "y": 0.49,
+    "scale": 1.7
+   },
+   "to": {
+    "x": 0.48,
+    "y": 0.45,
+    "scale": 2.4
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "corrida",
+   "sceneType": "photo",
+   "startMs": 65300,
+   "endMs": 71200,
+   "image": "episodes/natal-origem-c03/broll/corrida.jpg",
+   "credit": {
+    "title": "Chariot Race",
+    "author": "Jean Léon Gérôme",
+    "source": "Art Institute of Chicago",
+    "license": "CC0",
+    "url": "https://www.artic.edu/artworks/100350"
+   },
+   "from": {
+    "x": 0.4,
+    "y": 0.65,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.75,
+    "y": 0.62,
+    "scale": 1.5
+   }
+  },
+  {
+   "id": "lado_sol",
+   "sceneType": "photo",
+   "startMs": 71200,
+   "endMs": 77350,
+   "image": "episodes/natal-origem-c03/broll/gema.jpg",
+   "credit": {
+    "title": "Carnelian intaglio: Sol in a quadriga (four-horse chariot)",
+    "author": "Autor desconhecido",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/253814"
+   },
+   "from": {
+    "x": 0.49,
+    "y": 0.46,
+    "scale": 2.4
+   },
+   "to": {
+    "x": 0.49,
+    "y": 0.47,
+    "scale": 1.5
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "sol_justica",
+   "sceneType": "photo",
+   "startMs": 77350,
+   "endMs": 83050,
+   "image": "episodes/natal-origem-c03/broll/sol_justica.jpg",
+   "credit": {
+    "title": "Sol Justitiae (The Judge)",
+    "author": "Albrecht Dürer",
+    "source": "Art Institute of Chicago",
+    "license": "CC0",
+    "url": "https://www.artic.edu/artworks/28246"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.25,
+    "scale": 1.12
+   },
+   "layout": "card"
+  },
+  {
+   "id": "por_cima",
+   "sceneType": "maquette",
+   "startMs": 83050,
+   "endMs": 89350,
+   "camera": [
+    {
+     "atMs": 82750,
+     "position": [
+      -1.9,
+      1.5,
+      6.6
+     ],
+     "target": [
+      0,
+      1.15,
+      0
+     ]
+    },
+    {
+     "atMs": 89650,
+     "position": [
+      1.1,
+      1.6,
+      5.8
+     ],
+     "target": [
+      0,
+      1.15,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "image",
+     "image": "episodes/natal-origem-c03/broll/sol_face.jpg",
+     "height": 1.9,
+     "position": [
+      0,
+      0.12,
+      -0.35
+     ]
+    },
+    {
+     "type": "image",
+     "image": "episodes/natal-origem-c03/broll/natividade_david.jpg",
+     "height": 1.9,
+     "moves": [
+      {
+       "atMs": 82900,
+       "position": [
+        2.6,
+        0.12,
+        0.1
+       ]
+      },
+      {
+       "atMs": 84200,
+       "position": [
+        2.3,
+        0.12,
+        0.1
+       ]
+      },
+      {
+       "atMs": 86200,
+       "position": [
+        0.5,
+        0.12,
+        0.1
+       ]
+      }
+     ]
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6.2,
+     2.4
+    ],
+    "color": "#242A33"
+   },
+   "mood": {
+    "ambient": 0.4,
+    "focus": [
+     0,
+     1,
+     0
+    ],
+    "angle": 0.62
+   },
+   "fov": 31,
+   "blur": 1.0,
+   "focusAt": [
+    0,
+    1.1,
+    0
+   ],
+   "reconstruction": true
+  },
+  {
+   "id": "pausa",
+   "sceneType": "photo",
+   "startMs": 89350,
+   "endMs": 93250,
+   "image": "episodes/natal-origem-c03/broll/arco_const.jpg",
+   "credit": {
+    "title": "Arco de Constantino, Roma, c. 1890",
+    "author": "Biblioteca do Congresso (EUA)",
+    "source": "Library of Congress",
+    "license": "No known restrictions",
+    "url": "https://www.loc.gov/item/2017660212/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.48,
+    "y": 0.58,
+    "scale": 1.35
+   },
+   "look": "noite"
+  },
+  {
+   "id": "conta",
+   "sceneType": "sheet",
+   "startMs": 93250,
+   "endMs": 97650,
+   "header": [
+    "Outra teoria",
+    "Nenhuma festa pagã"
+   ],
+   "label": "Uma conta",
+   "characters": [
+    {
+     "text": "?",
+     "atMs": 93900
+    },
+    {
+     "text": "+",
+     "atMs": 94800
+    },
+    {
+     "text": "9",
+     "atMs": 95888
+    }
+   ],
+   "background": "episodes/natal-origem-c03/broll/biblia.jpg",
+   "size": 150
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 6800,
+   "endMs": 11100,
+   "text": "Dias mais curtos",
+   "eyebrow": "Dezembro, hemisfério norte",
+   "size": 44
+  },
+  {
+   "startMs": 11350,
+   "endMs": 14900,
+   "text": "Solstício de inverno",
+   "eyebrow": "A noite mais longa",
+   "size": 44
+  },
+  {
+   "startMs": 16450,
+   "endMs": 19200,
+   "text": "25 de dezembro",
+   "eyebrow": "Solstício no calendário romano",
+   "position": "top",
+   "size": 44
+  },
+  {
+   "startMs": 24800,
+   "endMs": 26800,
+   "text": "Nasce o Sol",
+   "size": 50
+  },
+  {
+   "startMs": 27900,
+   "endMs": 31600,
+   "text": "Aureliano",
+   "eyebrow": "Imperador, ano 270",
+   "size": 52
+  },
+  {
+   "startMs": 32050,
+   "endMs": 34800,
+   "text": "Império em pedaços",
+   "size": 42
+  },
+  {
+   "startMs": 37100,
+   "endMs": 38950,
+   "text": "Unido de novo",
+   "eyebrow": "Quatro anos depois",
+   "size": 42
+  },
+  {
+   "startMs": 40950,
+   "endMs": 44700,
+   "text": "Sol Invicto",
+   "eyebrow": "O padroeiro",
+   "size": 60
+  },
+  {
+   "startMs": 45200,
+   "endMs": 49500,
+   "text": "Ano 274",
+   "eyebrow": "Templo novo em Roma",
+   "position": "top",
+   "size": 48
+  },
+  {
+   "startMs": 51100,
+   "endMs": 53000,
+   "text": "25 de dezembro",
+   "eyebrow": "A data mais aceita",
+   "position": "top",
+   "size": 44
+  },
+  {
+   "startMs": 60550,
+   "endMs": 65100,
+   "text": "Coroa de raios",
+   "eyebrow": "Imperador em moeda romana",
+   "size": 46
+  },
+  {
+   "startMs": 68850,
+   "endMs": 71000,
+   "text": "30 corridas",
+   "eyebrow": "Só no dia 25",
+   "size": 52
+  },
+  {
+   "startMs": 73600,
+   "endMs": 77150,
+   "text": "Um deus de luz",
+   "eyebrow": "De um lado",
+   "size": 48
+  },
+  {
+   "startMs": 78000,
+   "endMs": 82800,
+   "text": "Sol da Justiça",
+   "eyebrow": "Do outro: Jesus · Dürer",
+   "size": 46
+  },
+  {
+   "startMs": 86850,
+   "endMs": 89150,
+   "text": "A teoria famosa",
+   "position": "top",
+   "size": 42
+  },
+  {
+   "startMs": 91200,
+   "endMs": 93050,
+   "text": "Existe outra",
+   "color": "primary",
+   "size": 48
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "vento",
+   "atMs": 5600,
+   "durationMs": 9000,
+   "volume": 0.6
+  },
+  {
+   "id": "impacto",
+   "atMs": 11500,
+   "volume": 0.6
+  },
+  {
+   "id": "subida",
+   "atMs": 18300,
+   "durationMs": 1800
+  },
+  {
+   "id": "impacto",
+   "atMs": 27013,
+   "volume": 0.7
+  },
+  {
+   "id": "passagem",
+   "atMs": 33900
+  },
+  {
+   "id": "passagem",
+   "atMs": 35400
+  },
+  {
+   "id": "impacto",
+   "atMs": 41150
+  },
+  {
+   "id": "impacto",
+   "atMs": 46820
+  },
+  {
+   "id": "clique",
+   "atMs": 56500
+  },
+  {
+   "id": "passagem",
+   "atMs": 65100
+  },
+  {
+   "id": "subida",
+   "atMs": 73100,
+   "durationMs": 1700
+  },
+  {
+   "id": "impacto",
+   "atMs": 74950
+  },
+  {
+   "id": "passagem",
+   "atMs": 84200,
+   "durationMs": 1700
+  },
+  {
+   "id": "impacto",
+   "atMs": 86300,
+   "volume": 0.7
+  },
+  {
+   "id": "vento",
+   "atMs": 89400,
+   "durationMs": 3600,
+   "volume": 0.7
+  },
+  {
+   "id": "clique",
+   "atMs": 93900
+  },
+  {
+   "id": "clique",
+   "atMs": 94800
+  },
+  {
+   "id": "impacto",
+   "atMs": 95888
+  }
+ ]
+}
