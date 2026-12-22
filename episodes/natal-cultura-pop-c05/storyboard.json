@@ -35,17 +35,285 @@
   },
   {
    "id": "livro",
-   "sceneType": "photo",
+   "sceneType": "maquette",
    "startMs": 1900,
    "endMs": 5600,
-   "image": "episodes/natal-cultura-pop-c05/broll/grinch_livro.jpg",
-   "credit": {
-    "title": "Children reading The Grinch",
-    "author": "scbailey",
-    "source": "Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Children_reading_The_Grinch.jpg"
+   "camera": [
+    {
+     "atMs": 1600,
+     "position": [
+      -1.8,
+      1.6,
+      6.4
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    },
+    {
+     "atMs": 5900,
+     "position": [
+      0.8,
+      1.4,
+      5.0
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      1.25,
+      1.6,
+      0.22
+     ],
+     "position": [
+      0,
+      0.98,
+      0
+     ],
+     "color": "#B7352E"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.17,
+      1.52,
+      0.24
+     ],
+     "position": [
+      0.05,
+      0.98,
+      -0.01
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.25,
+      1.6,
+      0.03
+     ],
+     "position": [
+      0,
+      0.98,
+      0.13
+     ],
+     "color": "#B7352E"
+    },
+    {
+     "type": "panel",
+     "text": "GRINCH",
+     "width": 1.05,
+     "height": 0.32,
+     "px": 52,
+     "background": "#2E7D32",
+     "position": [
+      0,
+      1.28,
+      0.17
+     ],
+     "glow": 0.45
+    },
+    {
+     "type": "block",
+     "size": [
+      0.24,
+      0.04,
+      0.24
+     ],
+     "position": [
+      0,
+      0.78,
+      0.15
+     ],
+     "color": "#FFD36B",
+     "shape": "cylinder",
+     "tilt": [
+      {
+       "atMs": 1900,
+       "value": 1.5708
+      }
+     ],
+     "rotationY": 1.5708
+    },
+    {
+     "type": "block",
+     "size": [
+      1.6,
+      0.16,
+      0.8
+     ],
+     "position": [
+      0,
+      0.1,
+      0
+     ],
+     "color": "#6B4A2C"
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      1.7,
+      1.3
+     ],
+     "color": "#FFE0B0",
+     "intensity": 8,
+     "distance": 3
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      -1.6,
+      0.02,
+      -0.7
+     ],
+     "height": 1.8,
+     "rotationY": 0
+    },
+    {
+     "type": "light",
+     "position": [
+      -1.5,
+      0.9900000000000001,
+      0.0
+     ],
+     "color": "#FFC46B",
+     "intensity": 5,
+     "distance": 2.6
+    },
+    {
+     "type": "block",
+     "size": [
+      0.09,
+      0,
+      0
+     ],
+     "position": [
+      -1.6,
+      1.86,
+      -0.7
+     ],
+     "color": "#FFD36B",
+     "shape": "sphere",
+     "glow": 1.6
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.336,
+      0.42
+     ],
+     "position": [
+      1.45,
+      0.188,
+      0.1
+     ],
+     "color": "#2E7D4F"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0672,
+      0.3444,
+      0.4284
+     ],
+     "position": [
+      1.45,
+      0.1901,
+      0.1
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4284,
+      0.3444,
+      0.0672
+     ],
+     "position": [
+      1.45,
+      0.1901,
+      0.1
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0546,
+      0,
+      0
+     ],
+     "position": [
+      1.408,
+      0.3896,
+      0.1
+     ],
+     "color": "#F4EFE6",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0546,
+      0,
+      0
+     ],
+     "position": [
+      1.492,
+      0.3896,
+      0.1
+     ],
+     "color": "#F4EFE6",
+     "shape": "sphere"
+    }
+   ],
+   "base": {
+    "radius": 2.4,
+    "color": "#3A3038"
    },
+   "mood": {
+    "key": "#FFCB94",
+    "rim": "#8FA8D8",
+    "background": "#17131A",
+    "level": [
+     {
+      "atMs": 1900,
+      "value": 0.85
+     }
+    ],
+    "ambient": 0.55
+   },
+   "fov": 30,
+   "blur": 1.3
+  },
+  {
+   "id": "carrey",
+   "sceneType": "photo",
+   "startMs": 5600,
+   "endMs": 11300,
+   "image": "episodes/natal-cultura-pop-c05/broll/jimcarrey.jpg",
+   "credit": {
+    "title": "Grauman's Chinese Theatre",
+    "author": "Olivier Bruchez",
+    "source": "Flickr",
+    "license": "CC BY-SA 2.0",
+    "url": "https://www.flickr.com/photos/bruchez/3100300728/"
+   },
+   "look": "contraste",
    "from": {
     "x": 0.5,
     "y": 0.5,
@@ -54,31 +322,7 @@
    "to": {
     "x": 0.5,
     "y": 0.5,
-    "scale": 1.2
-   }
-  },
-  {
-   "id": "carrey",
-   "sceneType": "photo",
-   "startMs": 5600,
-   "endMs": 11300,
-   "image": "episodes/natal-cultura-pop-c05/broll/carrey.jpg",
-   "credit": {
-    "title": "Jim-Carrey-2008",
-    "author": "Noemi Nuñez",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Jim-Carrey-2008.jpg"
-   },
-   "from": {
-    "x": 0.5,
-    "y": 0.4,
-    "scale": 1.04
-   },
-   "to": {
-    "x": 0.5,
-    "y": 0.36,
-    "scale": 1.2
+    "scale": 1.22
    }
   },
   {
@@ -88,11 +332,11 @@
    "endMs": 15700,
    "image": "episodes/natal-cultura-pop-c05/broll/whoville.jpg",
    "credit": {
-    "title": "Grinch set",
-    "author": "Superchilum",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Grinch_set.JPG"
+    "title": "Whoville",
+    "author": "Mot the barber",
+    "source": "Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/hagleitn/2755740316/"
    },
    "look": "vivo",
    "from": {
@@ -113,22 +357,22 @@
    "endMs": 18400,
    "image": "episodes/natal-cultura-pop-c05/broll/bates.jpg",
    "credit": {
-    "title": "View Over Universal Studios Backlot (2562140962)",
-    "author": "Rob Young from United Kingdom",
-    "source": "Wikimedia Commons",
+    "title": "100_7084 Bates Motel",
+    "author": "Rojer",
+    "source": "Flickr",
     "license": "CC BY 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:View_Over_Universal_Studios_Backlot_(2562140962).jpg"
+    "url": "https://www.flickr.com/photos/rojer/5016769552/"
    },
-   "look": "escuro",
+   "layout": "card",
    "from": {
     "x": 0.5,
-    "y": 0.45,
-    "scale": 1.05
+    "y": 0.4,
+    "scale": 1.02
    },
    "to": {
     "x": 0.5,
-    "y": 0.42,
-    "scale": 1.2
+    "y": 0.38,
+    "scale": 1.12
    }
   },
   {
@@ -505,24 +749,24 @@
    "sceneType": "photo",
    "startMs": 22700,
    "endMs": 26100,
-   "image": "episodes/natal-cultura-pop-c05/broll/grinchmas.jpg",
+   "image": "episodes/natal-cultura-pop-c05/broll/grinchmas2.jpg",
    "credit": {
-    "title": "USH Studio Tour Ride- Grinch",
-    "author": "METRO96",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:USH_Studio_Tour_Ride-_Grinch.JPG"
+    "title": "Universal Studios Hollywood",
+    "author": "Roller Coaster Philosophy",
+    "source": "Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/rollercoasterphilosophy/53378127508/"
    },
    "look": "vivo",
    "from": {
     "x": 0.5,
-    "y": 0.5,
+    "y": 0.6,
     "scale": 1.1
    },
    "to": {
-    "x": 0.5,
-    "y": 0.45,
-    "scale": 1.4
+    "x": 0.48,
+    "y": 0.72,
+    "scale": 1.5
    }
   },
   {
@@ -1045,23 +1289,24 @@
    "sceneType": "photo",
    "startMs": 40600,
    "endMs": 42900,
-   "image": "episodes/natal-cultura-pop-c05/broll/grinch_livro.jpg",
+   "image": "episodes/natal-cultura-pop-c05/broll/grinchmas.jpg",
    "credit": {
-    "title": "Children reading The Grinch",
-    "author": "scbailey",
-    "source": "Wikimedia Commons",
+    "title": "Universal Studios Hollywood",
+    "author": "Roller Coaster Philosophy",
+    "source": "Flickr",
     "license": "CC BY 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Children_reading_The_Grinch.jpg"
+    "url": "https://www.flickr.com/photos/rollercoasterphilosophy/53378395110/"
    },
+   "look": "vivo",
    "from": {
     "x": 0.5,
-    "y": 0.4,
-    "scale": 1.3
+    "y": 0.5,
+    "scale": 1.25
    },
    "to": {
     "x": 0.5,
     "y": 0.5,
-    "scale": 1.1
+    "scale": 1.08
    }
   },
   {
@@ -1132,7 +1377,7 @@
      "background": "#F4EFE6",
      "position": [
       0,
-      1.02,
+      1.13,
       -0.1
      ],
      "glow": 0.45,
@@ -1212,23 +1457,23 @@
    "sceneType": "photo",
    "startMs": 49300,
    "endMs": 52900,
-   "image": "episodes/natal-cultura-pop-c05/broll/himym.jpg",
+   "image": "episodes/natal-cultura-pop-c05/broll/nph.jpg",
    "credit": {
-    "title": "How I Met Your Mother cast",
-    "author": "Francis Orante",
-    "source": "Wikimedia Commons",
+    "title": "Kristin Dos Santos & Neil Patrick Harris",
+    "author": "watchwithkristin",
+    "source": "Flickr",
     "license": "CC BY-SA 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:How_I_Met_Your_Mother_cast.jpg"
+    "url": "https://www.flickr.com/photos/watchwithkristin/3234888232/"
    },
    "from": {
-    "x": 0.5,
+    "x": 0.55,
     "y": 0.45,
-    "scale": 1.04
+    "scale": 1.05
    },
    "to": {
-    "x": 0.5,
-    "y": 0.42,
-    "scale": 1.2
+    "x": 0.65,
+    "y": 0.4,
+    "scale": 1.22
    }
   },
   {
@@ -1571,23 +1816,23 @@
    "sceneType": "photo",
    "startMs": 68500,
    "endMs": 70700,
-   "image": "episodes/natal-cultura-pop-c05/broll/himym.jpg",
+   "image": "episodes/natal-cultura-pop-c05/broll/cobie.jpg",
    "credit": {
-    "title": "How I Met Your Mother cast",
-    "author": "Francis Orante",
-    "source": "Wikimedia Commons",
+    "title": "Cobie Smulders",
+    "author": "watchwithkristin",
+    "source": "Flickr",
     "license": "CC BY-SA 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:How_I_Met_Your_Mother_cast.jpg"
+    "url": "https://www.flickr.com/photos/watchwithkristin/3234887936/"
    },
    "from": {
-    "x": 0.62,
+    "x": 0.6,
     "y": 0.42,
-    "scale": 1.3
+    "scale": 1.2
    },
    "to": {
-    "x": 0.4,
+    "x": 0.7,
     "y": 0.42,
-    "scale": 1.4
+    "scale": 1.32
    }
   },
   {
@@ -2084,24 +2329,24 @@
    "sceneType": "photo",
    "startMs": 76300,
    "endMs": 80600,
-   "image": "episodes/natal-cultura-pop-c05/broll/grinchmas.jpg",
+   "image": "episodes/natal-cultura-pop-c05/broll/grinchmas2.jpg",
    "credit": {
-    "title": "USH Studio Tour Ride- Grinch",
-    "author": "METRO96",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:USH_Studio_Tour_Ride-_Grinch.JPG"
+    "title": "Universal Studios Hollywood",
+    "author": "Roller Coaster Philosophy",
+    "source": "Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/rollercoasterphilosophy/53378127508/"
    },
    "look": "vivo",
    "from": {
-    "x": 0.5,
+    "x": 0.4,
     "y": 0.5,
-    "scale": 1.3
+    "scale": 1.05
    },
    "to": {
     "x": 0.5,
     "y": 0.5,
-    "scale": 1.08
+    "scale": 1.18
    }
   },
   {
@@ -2111,17 +2356,17 @@
    "endMs": 86700,
    "image": "episodes/natal-cultura-pop-c05/broll/whoville.jpg",
    "credit": {
-    "title": "Grinch set",
-    "author": "Superchilum",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Grinch_set.JPG"
+    "title": "Whoville",
+    "author": "Mot the barber",
+    "source": "Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/hagleitn/2755740316/"
    },
    "look": "vivo",
    "from": {
-    "x": 0.6,
+    "x": 0.65,
     "y": 0.5,
-    "scale": 1.25
+    "scale": 1.3
    },
    "to": {
     "x": 0.45,
@@ -2134,13 +2379,13 @@
    "sceneType": "photo",
    "startMs": 86700,
    "endMs": 93900,
-   "image": "episodes/natal-cultura-pop-c05/broll/dunder.jpg",
+   "image": "episodes/natal-cultura-pop-c05/broll/estudio.jpg",
    "credit": {
-    "title": "The Office - Dunder Mifflin (48472735581)",
-    "author": "Ajay Suresh from New York, NY, USA",
-    "source": "Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:The_Office_-_Dunder_Mifflin_(48472735581).jpg"
+    "title": "Chandler Valley Studios / Scranton Business Park",
+    "author": "Atomic Taco",
+    "source": "Flickr",
+    "license": "CC BY-SA 2.0",
+    "url": "https://www.flickr.com/photos/atomictaco/8917727444/"
    },
    "from": {
     "x": 0.5,
@@ -2148,9 +2393,9 @@
     "scale": 1.05
    },
    "to": {
-    "x": 0.5,
+    "x": 0.55,
     "y": 0.5,
-    "scale": 1.28
+    "scale": 1.25
    }
   }
  ],
@@ -2166,6 +2411,7 @@
    "startMs": 6300,
    "endMs": 9100,
    "text": "Jim Carrey",
+   "eyebrow": "A assinatura, em Hollywood",
    "size": 50
   },
   {
