@@ -13,9 +13,10 @@ Leitor frio (roteiro v3, subagente novo): **8/10**, "nostalgia leve e aconchegan
 
 ## Capas finais (22/12)
 
-- **a (escolhida) "CADÊ O KEVIN?" + "NATAL DOS ANOS 90"**: a casa de Esqueceram de Mim em maquete. Sem o título, o leitor frio acertou o filme; com o título, foi a escolhida ("uma pergunta, uma casa, um boné, entendida em 1 segundo").
+- **d (escolhida, pedido do dono do canal) "FELIZ VÉSPERA DE VÉSPERA DE NATAL!"**: a frase da Phoebe que abre o vídeo, no sofá do Central Perk. Exceção às 3 palavras (`famousQuote`). Não passou por leitor frio.
+- **a "CADÊ O KEVIN?" + "NATAL DOS ANOS 90"**: a casa de Esqueceram de Mim em maquete. Sem o título, o leitor frio acertou o filme; com o título, foi a escolhida ("uma pergunta, uma casa, um boné, entendida em 1 segundo").
 - b "CIDADE DO GRINCH" + "ESSE NATAL EXISTE!": o cenário real na Universal. A mais surpreendente; vai para o Testar e comparar.
-- c "FRIENDS OU KEVIN?" + "QUAL É SEU NATAL?": sofá do Central Perk × a casa.
+- c (fora do teste: o YouTube aceita 3 capas) "FRIENDS OU KEVIN?" + "QUAL É SEU NATAL?": sofá do Central Perk × a casa.
 
 A primeira rodada ("VOCÊ LEMBRA?", "É DE VERDADE!", "QUAL O SEU?") foi reprovada: não dizia o assunto.
 O rosto é o curioso, não o chocado: pedido de tom leve, sem susto (o aviso "sem rosto reagindo" é esperado).

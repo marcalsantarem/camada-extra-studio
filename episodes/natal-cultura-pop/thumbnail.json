@@ -4,8 +4,60 @@
   "videoTitle": "Os Natais que marcaram os anos 90 e 2000",
   "promise": "Um passeio leve pelos filmes e episódios de Natal que todo mundo revê, com a história por trás de cada um.",
   "storyboard": "episodes/natal-cultura-pop-c01/storyboard.json",
-  "chosen": "a",
+  "chosen": "d",
   "variants": [
+    {
+      "id": "d",
+      "note": "pedido do dono do canal: a frase da Phoebe que abre o vídeo; gatilho: nostalgia + identificação; arquétipo: lugar reconhecível (o sofá do Central Perk)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/natal-cultura-pop/imagens/sofa.jpg",
+        "focus": [
+          0.6,
+          0.6
+        ],
+        "zoom": 1.0
+      },
+      "lines": [
+        {
+          "text": "FELIZ VÉSPERA"
+        },
+        {
+          "text": "DE VÉSPERA"
+        },
+        {
+          "text": "DE NATAL!",
+          "scale": 1.45,
+          "color": "accent"
+        }
+      ],
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 142,
+          "maxWidth": 0.72,
+          "badge": false,
+          "textStyle": "flat",
+          "shade": {
+            "side": "left",
+            "strength": 0.9
+          },
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "curioso",
+            "at": [
+              0.88,
+              0.93
+            ],
+            "height": 0.42,
+            "outline": "surface",
+            "rotate": 5
+          }
+        }
+      },
+      "famousQuote": "Phoebe, em Friends"
+    },
     {
       "id": "a",
       "note": "gatilho: nostalgia + pergunta; arquétipo: lugar reconhecível (a casa de Esqueceram de Mim)",
@@ -96,70 +148,6 @@
           },
           "host": {
             "variant": "explorador",
-            "display": "expression",
-            "expression": "curioso",
-            "at": [
-              0.87,
-              0.9
-            ],
-            "height": 0.46,
-            "outline": "surface",
-            "rotate": 5
-          }
-        }
-      }
-    },
-    {
-      "id": "c",
-      "note": "gatilho: identificação; arquétipo: isto × aquilo (Friends × Esqueceram de Mim)",
-      "background": {
-        "kind": "split",
-        "sides": [
-          {
-            "src": "episodes/natal-cultura-pop/imagens/sofa.jpg",
-            "focus": [
-              1.0,
-              0.8
-            ],
-            "zoom": 1.25,
-            "look": "vivo"
-          },
-          {
-            "src": "episodes/natal-cultura-pop/imagens/capa_casa.png",
-            "focus": [
-              0.68,
-              0.5
-            ],
-            "zoom": 1.0,
-            "look": "vivo"
-          }
-        ]
-      },
-      "lines": [
-        {
-          "text": "FRIENDS"
-        },
-        {
-          "text": "OU KEVIN?",
-          "color": "accent"
-        }
-      ],
-      "tag": {
-        "text": "QUAL É SEU NATAL?"
-      },
-      "layouts": {
-        "16x9": {
-          "anchor": "left",
-          "size": 150,
-          "maxWidth": 0.5,
-          "badge": false,
-          "textStyle": "flat",
-          "shade": {
-            "side": "left",
-            "strength": 0.4
-          },
-          "host": {
-            "variant": "padrao",
             "display": "expression",
             "expression": "curioso",
             "at": [
