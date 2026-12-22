@@ -14,7 +14,7 @@ Vídeos feitos no formato antigo (`"capitulo"`, ex.: `origem-natal`): `formato-c
 ## Fluxo (autônomo, sem perguntar nada até a publicação)
 
 1. **Pré-requisitos** (skill `camada-extra-longo-roteiro`): `episodes/<slug>/longo.json` + `roteiro.md`; em cada `episodes/<slug>-cNN/`: `narration.txt`, `broll_queries.json`, `fatos.json` conferido.
-2. **Imagens:** `python3 scripts/fetch_broll.py <slug>-cNN --from-file` + revisor frio de imagens. A foto conduz este estilo: cada capítulo precisa de **5–8 boas** (paisagem, ≥ 1600 px de largura, uma ideia por foto). Faltou? Globo ou maquete, nunca foto genérica passando por prova.
+2. **Imagens:** `python3 scripts/fetch_broll.py <slug>-cNN --from-file` + revisor frio de imagens. A foto conduz este estilo: cada capítulo precisa de **5–8 boas** (paisagem, ≥ 1600 px de largura, uma ideia por foto). Faltou? Globo ou maquete, nunca foto genérica passando por prova. Se só uma ilustração resolver, peça ao dono do canal com o prompt pronto para o Gemini, sem parar o trabalho (`docs/imagens-gemini.md`).
 3. **Retratos:** `python3 scripts/recorte_retrato.py episodes/<slug>-cNN/broll/<foto>.jpg` (precisa de `pip install "rembg[cpu]"`) e confira o recorte.
 4. **Narração:** `python3 scripts/audio_pipeline.py <slug>-cNN` **sem `--duracao`**. `durationMs` = fala + 600–900 ms.
 5. **Lista de planos** antes do JSON: uma linha por cena com `tempo · tipo · o que se vê · texto na tela · som`. Confira nela a mistura de imagens e onde está a respiração.

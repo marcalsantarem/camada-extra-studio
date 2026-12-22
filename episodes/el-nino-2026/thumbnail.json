@@ -1,0 +1,175 @@
+{
+  "slug": "el-nino-2026",
+  "subject": "El Niño",
+  "videoTitle": "O El Niño mais forte já medido chegou ao Brasil",
+  "promise": "O vídeo mostra o estrago do El Niño de 2026 no Sul e no Sudeste, e por que o dia do auge não é o mais perigoso.",
+  "storyboard": "episodes/el-nino-2026-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: perigo; arquétipo: prova real (avião no aeroporto alagado de Porto Alegre, 2024, fim do último El Niño forte)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/el-nino-2026/imagens/rm2.jpg",
+        "focus": [
+          0.52,
+          0.0
+        ],
+        "zoom": 1.45
+      },
+      "lines": [
+        {
+          "text": "EL NIÑO"
+        }
+      ],
+      "tag": {
+        "text": "MAIS FORTE JÁ MEDIDO",
+        "scale": 0.4
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 225,
+          "maxWidth": 0.94,
+          "badge": false,
+          "textStyle": "flat",
+          "shade": {
+            "side": "top",
+            "strength": 0.6
+          },
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.86,
+              0.93
+            ],
+            "height": 0.5,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "textOffset": [
+            0,
+            -0.18
+          ]
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: contradição; arquétipo: antes → depois",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/el-nino-2026/imagens/seca1.jpg",
+            "focus": [
+              0.4,
+              0.6
+            ],
+            "zoom": 1.1,
+            "look": "seco"
+          },
+          {
+            "src": "episodes/el-nino-2026/imagens/ca2.jpg",
+            "focus": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.1,
+            "look": "natural"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "SECA E"
+        },
+        {
+          "text": "ENCHENTE"
+        }
+      ],
+      "tag": {
+        "text": "O MESMO EL NIÑO",
+        "scale": 0.5
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 165,
+          "maxWidth": 0.6,
+          "badge": false,
+          "textStyle": "flat",
+          "shade": {
+            "side": "left",
+            "strength": 0.5
+          },
+          "host": {
+            "variant": "explorador",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.8,
+              0.86
+            ],
+            "height": 0.58,
+            "outline": "surface",
+            "rotate": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: curiosidade; arquétipo: escala (satélite, junho de 2026)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/el-nino-2026/imagens/underway.jpg",
+        "focus": [
+          0.55,
+          0.5
+        ],
+        "zoom": 1.3
+      },
+      "lines": [
+        {
+          "text": "OLHA O"
+        },
+        {
+          "text": "TAMANHO"
+        }
+      ],
+      "tag": {
+        "text": "EL NIÑO 2026",
+        "scale": 0.55
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 165,
+          "maxWidth": 0.58,
+          "badge": false,
+          "textStyle": "flat",
+          "shade": {
+            "side": "left",
+            "strength": 0.6
+          },
+          "host": {
+            "variant": "detetive",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.8,
+              0.9
+            ],
+            "height": 0.58,
+            "outline": "surface",
+            "rotate": -5
+          }
+        }
+      }
+    }
+  ]
+}

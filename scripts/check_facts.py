@@ -174,6 +174,8 @@ def baixar(url: str, cache: Path, offline: bool) -> str:
         with _get(url) as r:
             bruto = r.read(5_000_000).decode(r.headers.get_content_charset() or "utf-8", "replace")
         bruto = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", bruto)
+        # a legenda de foto (alt) também é texto da página: guarda antes de tirar as marcações
+        bruto = re.sub(r'(?is)<img\b[^>]*?\balt="([^"]+)"[^>]*>', r" \1 ", bruto)
         texto = html.unescape(re.sub(r"(?s)<[^>]+>", " ", bruto))
     f.write_text(texto, encoding="utf-8")
     return texto

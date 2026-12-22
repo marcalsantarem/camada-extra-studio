@@ -38,6 +38,8 @@ Quem vê a capa **sem ler o título** precisa saber, em 1 segundo, **do que é o
 5. **Nada cobre o que importa:** olhos de pessoa, cabeça de bicho e o objeto da prova ficam livres de texto, selo e personagem. Se o selo cobrir um rosto, `badge: false`.
 6. **Confira em 180×320** antes de enviar, e guarde autor, licença e link de cada foto em `creditos.md`.
 
+**Sem foto real que sirva?** Entregue o prompt pronto para o dono do canal gerar no Gemini e enviar: `docs/imagens-gemini.md`.
+
 ---
 
 ## 1. A ciência do clique (o que a pesquisa diz)
