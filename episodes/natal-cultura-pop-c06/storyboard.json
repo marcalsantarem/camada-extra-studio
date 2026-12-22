@@ -304,18 +304,18 @@
      "type": "model",
      "model": "lp.tree_pine",
      "position": [
-      0,
+      -2.2,
       0.02,
       -1.1
      ],
-     "height": 2.0,
+     "height": 1.8,
      "rotationY": 0
     },
     {
      "type": "light",
      "position": [
-      0.1,
-      1.1,
+      -2.1,
+      0.9900000000000001,
       -0.40000000000000013
      ],
      "color": "#FFC46B",
@@ -330,8 +330,46 @@
       0
      ],
      "position": [
+      -2.2,
+      1.86,
+      -1.1
+     ],
+     "color": "#FFD36B",
+     "shape": "sphere",
+     "glow": 1.6
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      2.2,
+      0.02,
+      -1.1
+     ],
+     "height": 1.8,
+     "rotationY": 0
+    },
+    {
+     "type": "light",
+     "position": [
+      2.3000000000000003,
+      0.9900000000000001,
+      -0.40000000000000013
+     ],
+     "color": "#FFC46B",
+     "intensity": 5,
+     "distance": 2.6
+    },
+    {
+     "type": "block",
+     "size": [
+      0.09,
       0,
-      2.06,
+      0
+     ],
+     "position": [
+      2.2,
+      1.86,
       -1.1
      ],
      "color": "#FFD36B",
@@ -563,8 +601,8 @@
      "background": "#8E2B2B",
      "position": [
       0,
-      0.75,
-      0.75
+      1.85,
+      -0.6
      ],
      "glow": 0.45,
      "fromMs": 16600
@@ -2296,13 +2334,13 @@
    "sceneType": "photo",
    "startMs": 59000,
    "endMs": 65100,
-   "image": "episodes/natal-cultura-pop-c06/broll/convencao.jpg",
+   "image": "episodes/natal-cultura-pop-c06/broll/banner.jpg",
    "credit": {
     "title": "Scranton",
     "author": "Joe Shlabotnik",
     "source": "Flickr",
     "license": "CC BY 2.0",
-    "url": "https://www.flickr.com/photos/joeshlabotnik/2860235018/"
+    "url": "https://www.flickr.com/photos/joeshlabotnik/2859403061/"
    },
    "from": {
     "x": 0.5,
@@ -2312,7 +2350,7 @@
    "to": {
     "x": 0.5,
     "y": 0.5,
-    "scale": 1.22
+    "scale": 1.2
    }
   },
   {
@@ -2429,13 +2467,13 @@
      "width": 2.0,
      "height": 0.32,
      "px": 36,
-     "background": "#2F6FB5",
+     "background": "#1D4A7D",
      "position": [
       0,
       1.95,
       -0.02
      ],
-     "glow": 0.45
+     "glow": 0.12
     },
     {
      "type": "block",
@@ -2497,7 +2535,7 @@
       0.95,
       -0.02
      ],
-     "glow": 0.45,
+     "glow": 0.12,
      "fromMs": 75300
     },
     {
@@ -3886,13 +3924,13 @@
    "sceneType": "photo",
    "startMs": 112900,
    "endMs": 115600,
-   "image": "episodes/natal-cultura-pop-c06/broll/banner.jpg",
+   "image": "episodes/natal-cultura-pop-c06/broll/sala.jpg",
    "credit": {
-    "title": "Scranton",
-    "author": "Joe Shlabotnik",
+    "title": "No Flash Needed",
+    "author": "Keith's Awesome Photograms",
     "source": "Flickr",
-    "license": "CC BY 2.0",
-    "url": "https://www.flickr.com/photos/joeshlabotnik/2859403061/"
+    "license": "CC BY-SA 2.0",
+    "url": "https://www.flickr.com/photos/keithfavrephotography/5291801378/"
    },
    "from": {
     "x": 0.5,
@@ -3900,9 +3938,9 @@
     "scale": 1.05
    },
    "to": {
-    "x": 0.5,
+    "x": 0.45,
     "y": 0.5,
-    "scale": 1.22
+    "scale": 1.2
    }
   },
   {
@@ -3910,23 +3948,23 @@
    "sceneType": "photo",
    "startMs": 115600,
    "endMs": 121900,
-   "image": "episodes/natal-cultura-pop-c06/broll/laptop.jpg",
+   "image": "episodes/natal-cultura-pop-c06/broll/ipod.jpg",
    "credit": {
-    "title": "An ipod christmas",
-    "author": "*ejk*",
+    "title": "iPod Video",
+    "author": "e53",
     "source": "Flickr",
     "license": "CC BY-SA 2.0",
-    "url": "https://www.flickr.com/photos/ejk/331001069/"
+    "url": "https://www.flickr.com/photos/e53/63271173/"
    },
    "from": {
-    "x": 0.3,
-    "y": 0.7,
-    "scale": 1.5
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.25
    },
    "to": {
-    "x": 0.4,
-    "y": 0.6,
-    "scale": 1.12
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.06
    }
   }
  ],
@@ -3970,7 +4008,17 @@
    "startMs": 22650,
    "endMs": 23850,
    "text": "Um iPod",
+   "eyebrow": "Lembra do presente?",
    "size": 48
+  },
+  {
+   "startMs": 24600,
+   "endMs": 28000,
+   "text": "Uma luva de cozinha",
+   "position": "free",
+   "x": 130,
+   "y": 80,
+   "size": 42
   },
   {
    "startMs": 35500,
