@@ -654,7 +654,7 @@ export const Storyboard = z
     audio: z.object({
       narration: z.string(),
       captions: z.string(),
-      bgm: z.object({ id: z.enum(["bgm_quirky", "bgm_mystery"]), volume: z.number().min(0).max(1).default(0.25) }).optional(),
+      bgm: z.object({ id: z.enum(["bgm_quirky", "bgm_mystery", "bgm_natal"]), volume: z.number().min(0).max(1).default(0.25) }).optional(),
     }),
     /** Palavras (minúsculas, sem pontuação) destacadas nas legendas. */
     emphasis: z

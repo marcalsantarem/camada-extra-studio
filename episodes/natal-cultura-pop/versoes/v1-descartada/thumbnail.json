@@ -1,0 +1,192 @@
+{
+  "slug": "natal-cultura-pop",
+  "subject": "Natal",
+  "videoTitle": "Tem outro filme escondido em Esqueceram de Mim",
+  "promise": "O vídeo mostra que filme é aquele na TV de Paris, quem é o homem na tela e como um papel esquecido fez dele o clássico do Natal.",
+  "storyboard": "episodes/natal-cultura-pop-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: curiosidade; arquétipo: detalhe escondido (a casa real do filme × o homem do filme na TV)",
+      "subjectInImage": "a tarja traz o nome do filme de Natal, sobre a foto da casa verdadeira",
+      "background": {
+        "kind": "split",
+        "at": 0.5,
+        "sides": [
+          {
+            "src": "episodes/natal-cultura-pop/imagens/casa1.jpg",
+            "focus": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.3,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/natal-cultura-pop/imagens/george.jpg",
+            "focus": [
+              0.5,
+              0.35
+            ],
+            "zoom": 1.2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "QUEM"
+        },
+        {
+          "text": "É ELE?"
+        }
+      ],
+      "tag": {
+        "text": "ESQUECERAM DE MIM",
+        "scale": 0.42
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 170,
+          "maxWidth": 0.5,
+          "badge": false,
+          "textStyle": "flat",
+          "shade": {
+            "side": "left",
+            "strength": 0.55
+          },
+          "host": {
+            "variant": "detetive",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.88,
+              0.8
+            ],
+            "height": 0.42,
+            "outline": "surface",
+            "rotate": 5,
+            "flip": true
+          }
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: contradição; arquétipo: o fracasso que virou clássico",
+      "background": {
+        "kind": "image",
+        "src": "episodes/natal-cultura-pop/imagens/final.jpg",
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "zoom": 1.1
+      },
+      "lines": [
+        {
+          "text": "FOI UM"
+        },
+        {
+          "text": "FRACASSO"
+        }
+      ],
+      "tag": {
+        "text": "O CLÁSSICO DO NATAL",
+        "scale": 0.45
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 140,
+          "maxWidth": 0.5,
+          "badge": false,
+          "textStyle": "flat",
+          "shade": {
+            "side": "left",
+            "strength": 0.55
+          },
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.8,
+              0.95
+            ],
+            "height": 0.42,
+            "outline": "surface",
+            "rotate": 5,
+            "flip": false
+          }
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: reconhecimento; arquétipo: isto × aquilo (1843 × 2000)",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/natal-cultura-pop/imagens/leech_marley.jpg",
+            "focus": [
+              0.5,
+              0.35
+            ],
+            "zoom": 1.1,
+            "look": "seco"
+          },
+          {
+            "src": "episodes/natal-cultura-pop/imagens/whoville.jpg",
+            "focus": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.2,
+            "look": "vivo"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "MESMA"
+        },
+        {
+          "text": "HISTÓRIA"
+        }
+      ],
+      "tag": {
+        "text": "FILMES DE NATAL",
+        "scale": 0.5
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 140,
+          "maxWidth": 0.5,
+          "badge": false,
+          "textStyle": "flat",
+          "shade": {
+            "side": "left",
+            "strength": 0.55
+          },
+          "host": {
+            "variant": "cientista",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.8,
+              0.85
+            ],
+            "height": 0.5,
+            "outline": "surface",
+            "rotate": 5,
+            "flip": false
+          }
+        }
+      }
+    }
+  ]
+}

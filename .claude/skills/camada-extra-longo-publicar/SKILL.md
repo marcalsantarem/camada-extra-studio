@@ -41,4 +41,4 @@ O script bloqueia reenvio se `publish.json` existir (`--force` só com confirma�
 
 ## Segurança
 
-Nunca imprima, copie para o chat nem versione `token.json`, `token_analytics.json` ou `client_secret.json`. Filtre a saída com `grep -v -i "token\|secret"` se precisar mostrar logs.
+Na nuvem, o login vem da variável de ambiente `YOUTUBE_TOKEN_JSON` (configurada pelo dono do canal no ambiente); confira só se ela existe, nunca o valor. Nunca imprima, copie para o chat nem versione `token.json`, `token_analytics.json` ou `client_secret.json`. Filtre a saída com `grep -v -i "token\|secret"` se precisar mostrar logs.
