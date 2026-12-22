@@ -1,11 +1,14 @@
 /**
  * Render de um episódio em um comando: valida o storyboard e renderiza out/<slug>.mp4.
  *   npm run render <slug> [-- --force] [--out caminho.mp4] [--frames 0-90]
+ * Capítulo de vídeo longo no estilo documental ("formato": "documental"): mesma linha de comando; valida com
+ * validate_documental.ts, regera o ambiente sonoro se o storyboard mudou e sai em 1920×1080.
+ *   [--nitidez 1.5] 3D em 1080p nativo (bem mais lento sem placa de vídeo) · [--concurrency 4]
  * --force: renderiza mesmo com erros no validador (avisos nunca bloqueiam).
  * O navegador vem de REMOTION_BROWSER_EXECUTABLE ou, se existir, /opt/pw-browsers/chromium_headless_shell.
  */
 import { spawnSync } from "node:child_process";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, statSync } from "node:fs";
 import { resolve } from "node:path";
 
 const ROOT = resolve(import.meta.dirname, "..");
@@ -26,9 +29,10 @@ if (!existsSync(resolve(ROOT, sbPath))) {
 }
 
 const sb = JSON.parse(readFileSync(resolve(ROOT, sbPath), "utf8"));
+const documental = sb.formato === "documental";
 const curto = sb.formato === "curto" || args.includes("--pilot");
 console.log(`▶ validando ${sbPath}`);
-const v = spawnSync("npx", ["tsx", "scripts/validate_storyboard.ts", sbPath, ...(args.includes("--pilot") ? ["--pilot"] : [])], { cwd: ROOT, encoding: "utf8" });
+const v = spawnSync("npx", ["tsx", documental ? "scripts/validate_documental.ts" : "scripts/validate_storyboard.ts", sbPath, ...(args.includes("--pilot") ? ["--pilot"] : [])], { cwd: ROOT, encoding: "utf8" });
 const lines = (v.stdout + v.stderr).split("\n").filter((l) => l && !l.startsWith("↪"));
 console.log(lines.slice(-12).join("\n"));
 if (v.status !== 0 && !args.includes("--force")) {
@@ -36,13 +40,27 @@ if (v.status !== 0 && !args.includes("--force")) {
   process.exit(1);
 }
 
+if (documental && sb.audio.ambience) {
+  const amb = resolve(ROOT, sb.audio.ambience);
+  const velho = !existsSync(amb) || [sbPath, sb.audio.narration].some((f) => existsSync(resolve(ROOT, f)) && statSync(resolve(ROOT, f)).mtimeMs > statSync(amb).mtimeMs);
+  if (velho) {
+    const py = spawnSync(process.platform === "win32" ? "python" : "python3", ["scripts/som_documental.py", slug], { cwd: ROOT, stdio: "inherit" });
+    if (py.status !== 0) {
+      console.error("✗ não gerou o ambiente sonoro (pip install numpy scipy)");
+      process.exit(1);
+    }
+  }
+}
+
 const browser =
   process.env.REMOTION_BROWSER_EXECUTABLE ?? (existsSync("/opt/pw-browsers/chromium_headless_shell") ? "/opt/pw-browsers/chromium_headless_shell" : undefined);
 const out = opt("--out") ?? `out/${slug}.mp4`;
 const cmd = [
-  "remotion", "render", "src/index.ts", "CamadaExtraShort", out,
-  `--props=${JSON.stringify({ storyboardPath: sbPath })}`,
+  "remotion", "render", "src/index.ts", documental ? "CamadaExtraDocumental" : "CamadaExtraShort", out,
+  `--props=${JSON.stringify({ storyboardPath: sbPath, ...(documental ? { sharpness: Number(opt("--nitidez") ?? 1) } : {}) })}`,
   ...(browser ? [`--browser-executable=${browser}`] : []),
+  ...(documental ? ["--scale=1.5"] : []),
+  ...(opt("--concurrency") ? [`--concurrency=${opt("--concurrency")}`] : []),
   ...(opt("--frames") ? [`--frames=${opt("--frames")}`] : []),
 ];
 console.log(`\n▶ renderizando ${out} (${(sb.durationMs / 1000).toFixed(1)}s)`);

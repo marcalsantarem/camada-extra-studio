@@ -1,6 +1,7 @@
 import { Composition, Still } from "remotion";
 import { Thumbnail, ThumbnailProps, calculateThumbnailMetadata } from "./compositions/Thumbnail";
 import { CamadaExtraShort, CamadaExtraShortProps, calculateShortMetadata } from "./compositions/CamadaExtraShort";
+import { CamadaExtraDocumental, CamadaExtraDocumentalProps, calculateDocumentalMetadata } from "./compositions/CamadaExtraDocumental";
 
 /**
  * Renderizar um episódio:
@@ -19,6 +20,18 @@ export const RemotionRoot: React.FC = () => (
     fps={30}
     width={1080}
     height={1920}
+  />
+  {/* Capítulo de vídeo longo no estilo documental: npm run render <slug>-cNN (o render.ts escolhe a composição pelo "formato") */}
+  <Composition
+    id="CamadaExtraDocumental"
+    component={CamadaExtraDocumental}
+    schema={CamadaExtraDocumentalProps}
+    calculateMetadata={calculateDocumentalMetadata}
+    defaultProps={{ storyboardPath: "episodes/exemplo-documental/storyboard.json", sharpness: 1 }}
+    durationInFrames={30}
+    fps={30}
+    width={1280}
+    height={720}
   />
   {/* Capas: npx tsx scripts/render_thumbnail.ts <slug> */}
   <Still

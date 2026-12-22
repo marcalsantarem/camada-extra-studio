@@ -13,6 +13,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { Storyboard } from "../src/schema/storyboard.types";
+import { Documental } from "../src/schema/documental.types";
 
 const ROOT = resolve(import.meta.dirname, "..");
 const args = process.argv.slice(2);
@@ -33,7 +34,8 @@ const tag = safe ? "_safe" : cego ? "_cego" : "";
 
 const sbPath = `episodes/${slug}/storyboard.json`;
 const raw = JSON.parse(readFileSync(resolve(ROOT, sbPath), "utf8"));
-const sb = Storyboard.parse(raw);
+const documental = raw.formato === "documental";
+const sb = documental ? Documental.parse(raw) : Storyboard.parse(raw);
 const fps = sb.fps;
 
 let times: number[];
@@ -57,7 +59,7 @@ const inputProps = { storyboard: { ...raw, debugSafeZones: safe } };
 const gl = process.platform === "linux" && !existsSync("/dev/dri") ? ("swangle" as const) : ("angle" as const);
 const chromiumOptions = { gl };
 const browserExecutable = process.env.REMOTION_BROWSER_EXECUTABLE ?? null;
-const composition = await selectComposition({ serveUrl, id: "CamadaExtraShort", inputProps, chromiumOptions, browserExecutable });
+const composition = await selectComposition({ serveUrl, id: documental ? "CamadaExtraDocumental" : "CamadaExtraShort", inputProps, chromiumOptions, browserExecutable });
 
 const index: { ms: number; frame: number; scene: string; file: string }[] = [];
 for (const [i, ms] of times.entries()) {
@@ -76,7 +78,7 @@ const labelled = index.map((f, i) => {
   const text = (cego ? `${(f.ms / 1000).toFixed(1)}s` : `${(f.ms / 1000).toFixed(2)}s  ${f.scene}`).replace(/:/g, "\\:");
   execFileSync("ffmpeg", [
     "-nostdin", "-v", "error", "-y", "-i", f.file,
-    "-vf", `scale=360:-2,drawtext=text='${text}':x=8:y=8:fontsize=18:fontcolor=white:box=1:boxcolor=black@0.7:boxborderw=6`,
+    "-vf", `${documental ? "scale=480:-2,pad=iw:ih+30:0:30:0x0D1117" : "scale=360:-2"},drawtext=text='${text}':x=8:y=${documental ? 4 : 8}:fontsize=18:fontcolor=white:box=1:boxcolor=black@0.7:boxborderw=6`,
     out,
   ]);
   return out;

@@ -1,13 +1,13 @@
 ---
 name: camada-extra-longo-roteiro
-description: Escreve roteiros pt-BR de VÍDEO LONGO (7–10 min, 1.050–1.500 palavras, paisagem 16:9) para o canal Camada Extra (@camadaextratv) — gancho frio de 30 s que paga a embalagem, ponte de contexto, 6–8 capítulos de 60–90 s com mini-gancho e cliffhanger cada, novo gancho a cada ~2 min, quebra de padrão a cada 45–60 s, virada no meio, clímax que paga o loop principal e fechamento com callback e tela final — dividido em capítulos que viram episódios <slug>-cNN, com fatos checados (fatos.json + check_facts.py), B-roll com queries e um leitor frio que marca onde largaria o vídeo. Use quando pedirem um vídeo longo, um documentário, um vídeo de 7–10 minutos ou "versão longa" de um tema. NÃO use para Shorts (para Shorts, use camada-extra-roteiro).
+description: Escreve roteiros pt-BR de VÍDEO LONGO (7–10 min, 1.050–1.500 palavras, paisagem 16:9) para o canal Camada Extra (@camadaextratv) — abertura de 3 perguntas + 1 promessa em ~16 s que paga a embalagem, ponte de contexto, 6–8 capítulos de 60–90 s com mini-gancho e cliffhanger cada, novo gancho a cada ~2 min, quebra de padrão a cada 45–60 s, virada no meio, clímax que paga o loop principal e fechamento com callback e tela final — dividido em capítulos que viram episódios <slug>-cNN, com fatos checados (fatos.json + check_facts.py), B-roll com queries e um leitor frio que marca onde largaria o vídeo. Use quando pedirem um vídeo longo, um documentário, um vídeo de 7–10 minutos ou "versão longa" de um tema. NÃO use para Shorts (para Shorts, use camada-extra-roteiro).
 ---
 
 # Roteiro de vídeo longo — Camada Extra
 
 Vídeo longo **não é um Short esticado**. O Short vive de um susto e um loop; o longo vive de **curiosidade renovada**: a pessoa clicou numa promessa e decide a cada minuto se fica. O roteiro é um encadeamento de perguntas, cada uma paga e substituída por outra maior, até a pergunta central ser paga no clímax.
 
-Mesmo estilo do canal (história real, humor visual, explicador 3D, B-roll de arquivo, "camada extra" de contexto), ritmo diferente.
+Mesma alma do canal (história real, humor, personagens, "camada extra" de contexto) em **estilo documental**: foto real, globo e pouco texto contam; as maquetes 3D explicam. Leia `docs/estilo-documental.md` para saber o que a tela consegue mostrar.
 
 ## Entregáveis
 
@@ -58,7 +58,7 @@ Os títulos de capítulo aparecem na barra do player e na descrição: são **cu
 
 | Trecho | Tempo | Função |
 |---|---|---|
-| **Gancho frio** (cap. 1) | 0:00–0:30 | A imagem mais forte do vídeo nos 3 primeiros segundos + a **pergunta central** + a prova de que a promessa da capa é real. Sem saudação, sem "neste vídeo", sem "antes de começar". |
+| **Gancho frio** (cap. 1) | 0:00–0:30 | **3 perguntas + 1 promessa em ~16 s** (abaixo), com a imagem mais forte do vídeo nos 3 primeiros segundos; depois a prova de que a promessa da capa é real. Sem saudação, sem "neste vídeo", sem "antes de começar". |
 | **Ponte de contexto** | 0:30–1:15 | Quem, onde, quando, em 3–4 frases. Termina abrindo o **loop principal** ("e o detalhe que ninguém percebeu estava no papel que ele tinha na mão"). |
 | **Desenvolvimento** (3–5 capítulos) | 1:15–~6:00 | Cada capítulo: **abre com uma pergunta**, entrega **uma descoberta**, fecha com um **gancho** para o próximo. Um capítulo = uma ideia. |
 | **Virada** | ~50–60% | A camada extra: o fato que muda o sentido de tudo o que veio antes. |
@@ -67,12 +67,31 @@ Os títulos de capítulo aparecem na barra do player e na descrição: são **cu
 
 Capítulos de **60–90 s** (mín. 30, máx. 180). Total **7–10 min**: o `validate_longo.ts` cobra.
 
+## A abertura: 3 perguntas + 1 promessa (as camadas)
+
+É a assinatura do vídeo longo: cada pergunta acende uma camada na tela; a promessa acende a última, vermelha.
+
+1. **Fato absurdo** em 1–2 frases curtas ("Um voo de quarenta e oito minutos. Três horas depois, o avião ainda está no ar.").
+2. **Três perguntas**, ≤ 9 palavras cada, da mais óbvia à mais estranha. A terceira parece não ter nada a ver com o assunto ("E o que um jogo do Brasil tem a ver com isso?").
+3. **Uma promessa** que contradiz o que todos acham ("Guarde essa: o culpado que todo mundo apontou nunca foi provado.").
+
+- Cada pergunta é **respondida uma vez**, num capítulo de desenvolvimento, com prova na tela. Registre em `## Camadas` qual capítulo paga qual. A promessa é paga no clímax.
+- Cada pergunta precisa de uma **imagem própria** e possível de achar ou montar.
+- As respostas ficam em ordem (1, 2, 3); a terceira perto da virada.
+
+## Voz do documental
+
+- Frases curtas, presente, tom baixo. ~165 palavras por minuto, **com pausas**: escreva reticências ou uma frase de 2–3 palavras onde a imagem precisa respirar.
+- Fato antes de adjetivo: data, nome, número, objeto. Nada de "incrível", "chocante", "você não vai acreditar".
+- O humor vem da **analogia**, uma por capítulo, seca e curta ("É como errar a saída da estrada, e só descobrir quando acaba a gasolina."). Nunca em cima de morte ou sofrimento.
+- Frases, metáforas e perguntas são nossas: nenhuma sequência de 5+ palavras de vídeo de outro canal.
+
 ## Ofício de retenção do vídeo longo
 
 1. **Gancho frio pago pela embalagem.** Quem clicou viu a capa e o título: os primeiros 10 s confirmam que a promessa existe ("sim, é isso, e é pior do que parece"). Escreva 5–8 ganchos, pontue (surpresa, clareza, imagem, ligação com a capa) e escolha — registre em `## Ganchos`.
 2. **Loops em camadas.** Um loop principal (aberto até 1:15, pago no clímax) + um loop curto por capítulo (aberto no fim de um capítulo, pago no começo/meio do seguinte). Nunca abra um loop que não vai pagar.
 3. **Novo gancho a cada ~2 min** (re-hook): uma frase que renova a pergunta ("e isso ainda não é o mais estranho"). Proibido repetir a mesma fórmula duas vezes no vídeo.
-4. **Quebra de padrão a cada 45–60 s:** marque na coluna "Na tela" quando o formato muda — cena 3D → foto real → gráfico → mapa → explicador falando para a câmera → reconstituição. Duas quebras seguidas do mesmo tipo não contam.
+4. **Quebra de padrão a cada 45–60 s:** marque na coluna "Na tela" quando o formato muda — foto real → globo → documento de perto → maquete → retrato → voo sobre paisagem. Duas quebras seguidas do mesmo tipo não contam.
 5. **Detalhe humano por capítulo:** um nome, uma fala, um medo, um objeto. É o que transforma dado em história.
 6. **Teste do mudo e do "e aí?"** valem como nos Shorts: "Na tela" conta a história sozinha; nenhum fio solto.
 7. **Teste de corte (mais duro que no Short):** toda frase marcada P (paga algo), E (explica o necessário) ou D (diverte). Frase sem marca sai. Em vídeo longo a gordura mata no minuto 3.
@@ -94,24 +113,27 @@ Arco: investigacao · Moldura: nenhuma
 ## Cap. 1 — <título do capítulo> (gancho · 0:00–0:55)
 | Tempo | Texto falado | Na tela | Tipo | Marca |
 |---|---|---|---|---|
-| 0:00 | "…" | foto real: … | BROLL | P |
-| 0:04 | "…" | 3D: explicador no hangar aponta para … | 3D | E |
+| 0:00 | "…" | globo desce até Marabá · texto: 48 MINUTOS | GLOBO | P |
+| 0:04 | "…" | o rio de cima, entardecer; o avião segue | VOO | P |
 Fecha com: "…" (gancho para o cap. 2)
 
 ## Cap. 2 — …
 
+## Camadas (pergunta 1 → cap. N · pergunta 2 → cap. N · pergunta 3 → cap. N · promessa → cap. N)
 ## Ganchos
 ## Fatos
 ## Versões
 ## Gancho de comentário
 ```
-`Tipo`: 3D, BROLL, BROLL+HOST, GRÁFICO, MAPA, HOST (explicador para a câmera), TÍTULO (cartela do capítulo).
+`Tipo` (as cenas do motor): FOTO, RETRATO, VOO (sobre foto de paisagem com horizonte), PÁGINA (documento verdadeiro de perto), GLOBO, MAQUETE (3D, com ou sem personagem), FICHA (documento refeito), TÍTULO (cartela do capítulo).
+Em "Na tela", escreva depois de `texto:` o que aparece escrito: ≤ 5 palavras, um nome, data ou número que a fala menciona, sem repetir a frase.
 
 ## Divisão visual (o diretor detalha)
 
-- B-roll real 25–45% do tempo; cena 3D com o explicador o resto; gráficos por cima quando há dado.
-- Nenhum cenário 3D em mais de 35% do vídeo nem por mais de 90 s seguidos: troque de lugar a cada capítulo ou dois.
-- Cada capítulo abre com uma **cartela** curta (1,5–2 s) com o título do capítulo — vira o marco visual do capítulo.
+- Foto real 35–55% do tempo, globo 10–30%, maquete 20–40%. A foto prova, o globo situa, a maquete explica.
+- Personagem só em maquete: apresentar, apontar ou viver a analogia. Nunca sobre a foto que prova algo.
+- Em `broll_queries.json`, peça **paisagens, lugares, objetos, retratos e documentos** em alta resolução (≥ 1600 px, horizontais): 5–8 por capítulo.
+- Cada capítulo (menos o 1º) abre com uma **cartela** curta (2–2,5 s) com o título do capítulo — vira o marco visual do capítulo.
 
 ## Leitor frio
 
@@ -122,6 +144,7 @@ Prompt em `leitor-frio-longo-prompt.md` (nesta pasta). Sempre um subagente novo,
 - [ ] `embalagem.md` feito antes; o gancho frio confirma a promessa da capa + título nos primeiros 10 s
 - [ ] 3 espinhas lidas pelo leitor frio; escolhida a dele; roteiro com nota ≥ 8 (ou aviso registrado)
 - [ ] 7–10 min (1.050–1.500 palavras); 6–8 capítulos de 60–90 s; títulos de capítulo curiosos e sem spoiler
+- [ ] Abertura com 3 perguntas + 1 promessa em ~16 s; `## Camadas` diz que capítulo paga cada uma; nenhuma fica sem resposta
 - [ ] Loop principal aberto até 1:15 e pago no clímax; cada capítulo abre com pergunta e fecha com gancho
 - [ ] Novo gancho a cada ~2 min (sem repetir fórmula); quebra de padrão a cada 45–60 s marcada em "Na tela"
 - [ ] Virada em ~50–60%; callback ao gancho no fechamento; últimos 20 s limpos para a tela final

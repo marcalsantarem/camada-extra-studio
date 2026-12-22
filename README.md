@@ -36,7 +36,9 @@ Estúdio interativo: `npm run studio`.
 
 Skills próprias (as dos Shorts não mudam): `camada-extra-longo-embalagem` → `camada-extra-longo-roteiro` → `camada-extra-longo-diretor` → `camada-extra-longo-publicar`.
 
-Um longo `<slug>` = `episodes/<slug>/longo.json` (título, badge, trilha contínua, lista de capítulos) + um episódio comum por capítulo, `episodes/<slug>-c01/ … -cNN/` (`"format": "horizontal"`, `"formato": "capitulo"`), para reaproveitar narração, B-roll, validação, prévia e render.
+Um longo `<slug>` = `episodes/<slug>/longo.json` (título, badge, trilha contínua, lista de capítulos) + um episódio comum por capítulo, `episodes/<slug>-c01/ … -cNN/` (`"formato": "documental"`), para reaproveitar narração, B-roll, validação, prévia e render.
+
+Estilo documental (foto real, globo e maquetes 3D com os personagens): `docs/estilo-documental.md`; exemplo em `episodes/exemplo-documental/`. O formato antigo (`"capitulo"`, visual dos Shorts em paisagem) continua funcionando.
 
 | Etapa | Comando | Saída |
 |---|---|---|
@@ -44,7 +46,8 @@ Um longo `<slug>` = `episodes/<slug>/longo.json` (título, badge, trilha contín
 | Roteiro + capítulos | skill `camada-extra-longo-roteiro` + `check_facts.py <slug>-cNN` | `roteiro.md`, `longo.json`, `descricao.md`, `comentario.txt`; por capítulo `narration.txt`, `broll_queries.json`, `fatos.json` |
 | B-roll e narração | `fetch_broll.py <slug>-cNN --from-file` · `audio_pipeline.py <slug>-cNN` | por capítulo |
 | Storyboards | skill `camada-extra-longo-diretor` | `episodes/<slug>-cNN/storyboard.json` |
-| Validação | `npx tsx scripts/validate_longo.ts <slug>` | 7–10 min, variedade de cenários, ritmo, regras por capítulo |
+| Retratos e som | `recorte_retrato.py <foto>` (`pip install "rembg[cpu]"`) · `som_documental.py <slug>-cNN` (`pip install numpy scipy`; o render chama sozinho) | `<foto>_fg.webp`/`_bg.jpg` · `audio/ambiente.wav` |
+| Validação | `npx tsx scripts/validate_longo.ts <slug>` (um capítulo: `validate_documental.ts <slug>-cNN`) | 7–10 min, mistura de imagens, ritmo, camadas, regras por capítulo |
 | Render | `npx tsx scripts/render_longo.ts <slug> [--only c03]` | `out/<slug>.mp4` (trilha com ducking, -14 LUFS) + `episodes/<slug>/capitulos.txt` |
 | Capas 16:9 | `render_thumbnail.ts <slug> --format 16x9` | 3 variantes para o Testar e comparar |
 | Publicação | `python3 scripts/publish_longo.py <slug> [--dry-run]` | descrição com capítulos, fontes e créditos; capa; comentário |
@@ -53,10 +56,10 @@ Um longo `<slug>` = `episodes/<slug>/longo.json` (título, badge, trilha contín
 
 ```
 src/theme/          tokens.ts (paleta, fontes, céus), safeZones.ts
-src/schema/         storyboard.types.ts (Zod) + storyboard.schema.json (npm run schema)
+src/schema/         storyboard.types.ts e documental.types.ts (Zod) + .schema.json (npm run schema)
 src/components/     characters/ (StickBean 3D e 2D, PropWithFace), world/ (céu, câmera, cenários, placas, partículas),
                     broll/ (ArchivalBRollScene, LayerWipeTransition), overlay/ (legendas, selo, safe zones)
-src/compositions/   CamadaExtraShort.tsx
+src/compositions/   CamadaExtraShort.tsx, CamadaExtraDocumental.tsx (vídeo longo; componentes em src/components/documental/)
 scripts/            audio_pipeline.py, fetch_sfx.py, fetch_broll.py, acervo_add.py, openverse_register.py, validate_storyboard.ts, qa_contact_sheet.ts, render.ts
 assets/             brand/, sfx/ (20 SFX CC0), bgm/ (2 trilhas CC0), acervo/ (fotos/filmes do canal, ver acervo_add.py), CREDITS.md
 episodes/<slug>/    roteiro, narração, legendas, B-roll e storyboard de cada vídeo

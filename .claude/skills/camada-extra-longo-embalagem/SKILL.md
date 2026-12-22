@@ -25,17 +25,19 @@ Títulos que funcionam no longo: pergunta concreta ("Por que um avião inteiro s
 
 ## 2. As capas 16:9 (depois que os capítulos existem)
 
-`episodes/<slug>/thumbnail.json` (schema `src/schema/thumbnail.types.ts`), com `storyboard` apontando para o capítulo que tem a cena do herói:
+`episodes/<slug>/thumbnail.json` (schema `src/schema/thumbnail.types.ts`), com `storyboard` apontando para quem tem a cena do herói.
+
+**Vídeo documental** (o padrão): a capa usa cenas 3D do motor dos Shorts, que o capítulo documental não tem. Crie `episodes/<slug>/capa-storyboard.json`: um storyboard comum mínimo (`"format": "horizontal"`, uma ou mais cenas `three_3d` com o herói da capa, `narration`/`captions` do capítulo 1) e aponte `"storyboard"` para ele. Ele nunca é renderizado como vídeo. Para a capa combinar com o vídeo: fundo escuro, luz quente de um lado só, foto real do caso como `inset`.
 
 ```jsonc
 {
   "slug": "<slug>",
-  "storyboard": "episodes/<slug>-c01/storyboard.json",
+  "storyboard": "episodes/<slug>/capa-storyboard.json",
   "videoTitle": "<título escolhido>",
   "promise": "<promessa de embalagem.md>",
   "chosen": "a",
   "variants": [
-    { "id": "a", "note": "gatilho: curiosidade; arquétipo: prova real", "background": {...}, "hero": { "from": "<cena 3D do capítulo>", "atMs": 2400 }, "lines": [...],
+    { "id": "a", "note": "gatilho: curiosidade; arquétipo: prova real", "background": {...}, "hero": { "from": "<cena 3D do capa-storyboard>", "atMs": 2400 }, "lines": [...],
       "layouts": { "16x9": { "anchor": "left", "host": { "display": "expression", "expression": "chocado", "at": [0.2, 0.95], "flip": true }, "inset": {...} } } },
     { "id": "b", ... }, { "id": "c", ... }
   ]

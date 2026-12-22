@@ -1,0 +1,255 @@
+import { z } from "zod";
+import { ARCOS, Credit, HOST_MOVEMENTS, HOST_VARIANTS } from "./storyboard.types";
+
+/**
+ * Storyboard DOCUMENTAL: capítulo de vídeo longo no estilo "documentário com maquetes".
+ * Foto real, globo e texto discreto contam a história; o 3D entra como maquete de museu com o personagem.
+ * Vale só para vídeo longo (episodes/<slug>-cNN/storyboard.json com "formato": "documental").
+ * Todos os tempos são em ms desde o início do capítulo. O quadro de trabalho é 1280×720 (sai em 1920×1080).
+ */
+const Ms = z.number().int().min(0);
+const Vec3 = z.tuple([z.number(), z.number(), z.number()]);
+const LonLat = z.tuple([z.number().min(-180).max(180), z.number().min(-90).max(90)]).describe("[longitude, latitude]");
+const Color = z.string().regex(/^#[0-9A-Fa-f]{6}$/);
+const Faixa = z.tuple([z.number(), z.number()]).describe("[começo, fim] ao longo da cena");
+/** valor que muda no tempo (interpolação suave entre as chaves). */
+const Chaves = z.array(z.object({ atMs: Ms, value: z.number() })).min(1);
+
+export const DOC_VARIANTS = [...HOST_VARIANTS, "piloto"] as const;
+
+const Base = z.object({
+  id: z.string(),
+  startMs: Ms,
+  endMs: Ms,
+  /** mostra "ILUSTRAÇÃO" no canto: obrigatório quando a cena parece um registro do fato (avião na pista, documento refeito). */
+  reconstruction: z.boolean().default(false),
+  note: z.string().optional(),
+});
+
+/** Foto real em tela cheia (ou cartão, para foto vertical), sempre com movimento lento e crédito. */
+const Photo = Base.extend({
+  sceneType: z.literal("photo"),
+  image: z.string(),
+  credit: Credit,
+  layout: z.enum(["full", "card"]).default("full"),
+  from: z.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1), scale: z.number().min(1).max(4) }).default({ x: 0.5, y: 0.5, scale: 1.06 }),
+  to: z.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1), scale: z.number().min(1).max(4) }).default({ x: 0.5, y: 0.5, scale: 1.18 }),
+  rotate: Faixa.default([0, 0]),
+  look: z.enum(["natural", "escuro", "noite", "sepia", "contraste"]).default("natural"),
+});
+
+/** Retrato em duas camadas (pessoa na frente, fundo atrás). Gere os recortes com scripts/recorte_retrato.py. */
+const Portrait = Base.extend({
+  sceneType: z.literal("portrait"),
+  image: z.string().describe("foto original; o motor usa <nome>_fg.webp e <nome>_bg.jpg ao lado dela"),
+  credit: Credit,
+  side: z.enum(["right", "left"]).default("right"),
+});
+
+/** Voo sobre uma foto de paisagem: a imagem é projetada no chão e a câmera avança de verdade. */
+const Flyover = Base.extend({
+  sceneType: z.literal("flyover"),
+  image: z.string(),
+  credit: Credit,
+  horizon: z.number().min(0.02).max(0.6).default(0.2).describe("altura do horizonte na foto, de cima para baixo (0–1)"),
+  forward: z.number().min(0).max(5).default(2.5),
+  sideways: z.number().min(-2).max(2).default(0.5),
+  look: z.enum(["dia", "entardecer"]).default("dia"),
+  airplane: z.boolean().default(false).describe("avião em maquete voando sobre a foto (marque reconstruction)"),
+});
+
+/** Documento/página verdadeira de perto, com luz rasante e foco curto. A página tem 3 unidades de altura, centrada em 0,0. */
+const Page = Base.extend({
+  sceneType: z.literal("page"),
+  image: z.string(),
+  credit: Credit,
+  camera: z.array(z.object({ atMs: Ms, position: Vec3, target: Vec3 })).min(1),
+  light: z.enum(["left", "right"]).default("left"),
+});
+
+/** Globo com dia/noite, nuvens e zoom contínuo. */
+const Globe = Base.extend({
+  sceneType: z.literal("globe"),
+  camera: z
+    .array(z.object({ atMs: Ms, lon: z.number(), lat: z.number(), alt: z.number().min(0.12).max(4).describe("0.25 = estado; 0.5 = país; 1.5 = continente; 3 = Terra inteira"), tilt: z.number().min(0).max(0.8).default(0) }))
+    .min(1),
+  /** onde o Sol está a pino. Longe da região = noite com cidades acesas; mudar ao longo da cena = passagem das horas. */
+  sun: z.array(z.object({ atMs: Ms, lon: z.number(), lat: z.number() })).min(1),
+  clouds: Chaves.default([{ atMs: 0, value: 0.5 }]),
+  exposure: z.number().min(0.3).max(2).default(1.1),
+  countries: z.array(z.string()).default([]).describe("contorno aceso; nomes em inglês de assets/globo/geo.json (ex.: Brazil, Italy)"),
+  brazilDetail: z.boolean().default(false).describe("divisas dos estados e rios do Norte/Nordeste/Centro-Oeste"),
+  routes: z
+    .array(z.object({ points: z.array(LonLat).min(2), startMs: Ms, endMs: Ms, color: Color.default("#FFE9C4"), airplane: z.boolean().default(false), until: z.number().min(0).max(1).default(1) }))
+    .default([]),
+  pins: z.array(z.object({ at: LonLat, text: z.string().max(24), atMs: Ms, untilMs: Ms.optional(), side: z.enum(["left", "right"]).default("right"), color: Color.default("#F4EFE6"), size: z.number().min(14).max(34).default(17) })).default([]),
+});
+
+const ObjBase = z.object({
+  position: Vec3.default([0, 0.02, 0]),
+  rotationY: z.number().default(0),
+  /** trajetória: o objeto vai de chave em chave (substitui position). */
+  moves: z.array(z.object({ atMs: Ms, position: Vec3 })).default([]),
+  fromMs: Ms.optional(),
+  untilMs: Ms.optional(),
+});
+export const MaquetteObject = z.discriminatedUnion("type", [
+  ObjBase.extend({ type: z.literal("model"), model: z.string().describe("id de assets/models/catalog.json"), height: z.number().min(0.05).max(6) }),
+  ObjBase.extend({
+    type: z.literal("host"),
+    variant: z.enum(DOC_VARIANTS),
+    poses: z.array(z.object({ atMs: Ms, pose: z.enum(HOST_MOVEMENTS) })).min(1),
+    scale: z.number().min(0.3).max(1.6).default(1),
+    flip: z.boolean().default(false),
+    lit: z.number().min(0).max(0.6).default(0.18).describe("brilho próprio: 0 = só a luz da cena (silhueta quando ela está apagada)"),
+  }),
+  ObjBase.extend({ type: z.literal("panel"), text: z.string().max(28), width: z.number().default(1.4), height: z.number().default(0.44), px: z.number().default(60), background: Color.default("#0F4A2C"), color: Color.default("#F4EFE6"), glow: z.number().default(0.15), post: z.boolean().default(false) }),
+  ObjBase.extend({ type: z.literal("airplane"), scale: z.number().default(1), wheels: z.boolean().default(false) }),
+  ObjBase.extend({
+    type: z.literal("block"),
+    shape: z.enum(["box", "cylinder", "sphere"]).default("box"),
+    size: Vec3.describe("box: largura, altura, profundidade; cylinder: raio de cima, altura, raio de baixo; sphere: raio, 0, 0"),
+    color: Color.default("#333B47"),
+    glow: z.number().min(0).max(4).default(0),
+    repeat: z.object({ count: z.number().int().min(1).max(60), step: Vec3 }).optional(),
+  }),
+  ObjBase.extend({ type: z.literal("image"), image: z.string(), height: z.number().default(1.6), tilt: z.number().default(0).describe("inclinação para trás, em radianos") }),
+  ObjBase.extend({ type: z.literal("book"), left: z.string(), right: z.string(), scale: z.number().default(0.86), tilt: z.number().default(-0.62) }),
+  ObjBase.extend({ type: z.literal("radar") }),
+  ObjBase.extend({
+    type: z.literal("crowd"),
+    models: z.array(z.string()).min(1).max(4),
+    height: z.number().default(0.6),
+    area: z.tuple([z.number(), z.number()]).describe("largura e profundidade ocupadas (maquete redonda: use o mesmo valor nos dois)"),
+    round: z.boolean().default(false),
+    max: z.number().int().min(2).max(600).default(150),
+    clear: z.number().default(0).describe("raio vazio no centro, para o personagem"),
+    natural: z.boolean().default(true).describe("tons naturais de vegetação"),
+    /** quantos aparecem ao longo do tempo (contagem visual). */
+    count: Chaves.optional(),
+  }),
+  ObjBase.extend({ type: z.literal("light"), color: Color.default("#FFB35C"), intensity: z.number().default(4), distance: z.number().default(4) }),
+]);
+
+/** Maquete de museu: pedestal no escuro, foco de luz, poeira no ar. É onde os personagens vivem. */
+const Maquette = Base.extend({
+  sceneType: z.literal("maquette"),
+  base: z
+    .object({ shape: z.enum(["round", "box"]).default("round"), radius: z.number().default(3.2), size: z.tuple([z.number(), z.number()]).default([6, 3.6]), color: Color.default("#2A313B") })
+    .default({ shape: "round", radius: 3.2, size: [6, 3.6], color: "#2A313B" }),
+  mood: z
+    .object({
+      background: Color.default("#0E131B"),
+      key: Color.default("#FFE2B8"),
+      rim: Color.default("#A9BEDC"),
+      /** intensidade do foco no tempo: 1 = aceso; 0.03 = quase apagado. Acender/apagar é o melhor "efeito" da maquete. */
+      level: Chaves.default([{ atMs: 0, value: 0.9 }]),
+      ambient: z.number().min(0).max(2).default(0.35),
+      beam: z.number().min(0).max(0.6).default(0.18),
+      angle: z.number().min(0.1).max(0.9).default(0.52),
+      focus: Vec3.default([0, 0.6, 0]),
+    })
+    .default({ background: "#0E131B", key: "#FFE2B8", rim: "#A9BEDC", level: [{ atMs: 0, value: 0.9 }], ambient: 0.35, beam: 0.18, angle: 0.52, focus: [0, 0.6, 0] }),
+  camera: z.array(z.object({ atMs: Ms, position: Vec3, target: Vec3 })).min(2).describe("a câmera nunca para: no mínimo 2 chaves cobrindo a cena"),
+  fov: z.number().min(18).max(50).default(32),
+  blur: z.number().min(0).max(4).default(2).describe("desfoque de fundo"),
+  focusAt: Vec3.optional().describe("ponto nítido (padrão: o alvo da câmera)"),
+  objects: z.array(MaquetteObject).min(1),
+});
+
+/** Documento refeito (ficha, plano de voo, telegrama) sobre uma foto escura. Sempre com o selo ILUSTRAÇÃO. */
+const Sheet = Base.extend({
+  sceneType: z.literal("sheet"),
+  reconstruction: z.boolean().default(true),
+  background: z.string().optional().describe("foto real que vira o fundo escuro e desfocado"),
+  header: z.tuple([z.string(), z.string()]),
+  label: z.string().default(""),
+  /** cada caractere aparece no seu tempo (sincronize com a palavra falada). */
+  characters: z.array(z.object({ text: z.string().min(1), atMs: Ms, dimAtMs: Ms.optional(), redAtMs: Ms.optional() })).min(1),
+  size: z.number().min(40).max(180).default(150),
+});
+
+/** Cartela: a pilha de camadas do canal + título do capítulo. Substitui a cartela de capítulo do formato antigo. */
+const TitleCard = Base.extend({
+  sceneType: z.literal("title_card"),
+  layer: z.number().int().min(1).max(4).describe("qual camada acende"),
+  title: z.string().max(40),
+  eyebrow: z.string().optional().describe("padrão: o selo do canal (ex.: [ + HISTÓRIA ])"),
+});
+
+export const DocScene = z.discriminatedUnion("sceneType", [Photo, Portrait, Flyover, Page, Globe, Maquette, Sheet, TitleCard]);
+
+export const DocText = z.object({
+  /** bottom: canto inferior esquerdo (padrão, sobre foto/globo); top: centro no alto (perguntas); free: x,y em pixels de 1280×720. */
+  position: z.enum(["bottom", "top", "free"]).default("bottom"),
+  x: z.number().min(0).max(1280).default(64),
+  y: z.number().min(0).max(720).default(236),
+  eyebrow: z.string().max(36).optional(),
+  /** até ~5 palavras. {n} vira o contador. Sai em caixa alta. */
+  text: z.string().min(1).max(44),
+  counter: z.object({ from: z.number(), to: z.number(), startMs: Ms, endMs: Ms, decimals: z.number().int().min(0).max(2).default(0), format: z.enum(["numero", "ano", "horas"]).default("numero") }).optional(),
+  startMs: Ms,
+  endMs: Ms,
+  size: z.number().min(28).max(72).default(42),
+  color: z.enum(["surface", "primary", "secondary", "accent"]).default("surface"),
+  eyebrowColor: z.enum(["surface", "primary", "secondary", "accent"]).default("surface"),
+  /** carimbo: moldura vermelha inclinada (só veredictos: "nunca provado"). */
+  stamp: z.boolean().default(false),
+});
+
+export const DOC_SOUNDS = ["impacto", "toque", "passagem", "subida", "vento", "motor", "clique", "carimbo"] as const;
+
+export const Documental = z
+  .object({
+    slug: z.string().regex(/^[a-z0-9-]+$/),
+    title: z.string(),
+    format: z.literal("horizontal").default("horizontal"),
+    formato: z.literal("documental"),
+    fps: z.literal(30).default(30),
+    badge: z.enum(["HISTORIA", "CIENCIA", "MISTERIOS"]),
+    arco: z.enum(ARCOS).optional(),
+    durationMs: Ms,
+    audio: z.object({
+      narration: z.string(),
+      captions: z.string(),
+      /** gerado por scripts/som_documental.py (grave contínuo + sounds[], já abaixados sob a voz). */
+      ambience: z.string().optional(),
+    }),
+    /** legenda na tela. Padrão desligado: no longo, a legenda é a do YouTube e o quadro fica limpo. */
+    burnedCaptions: z.boolean().default(false),
+    /**
+     * Assinatura do canal: cada pergunta da abertura acende uma camada (1–3) e a promessa acende a 4ª, vermelha, com "+".
+     * O capítulo que responde uma pergunta "paga" a camada (fica âmbar).
+     */
+    layers: z
+      .object({
+        already: z.number().int().min(0).max(4).default(0).describe("camadas acesas antes deste capítulo"),
+        alreadyPaid: z.array(z.number().int().min(1).max(3)).default([]),
+        lightAt: z.array(Ms).max(4).default([]),
+        pay: z.array(z.object({ layer: z.number().int().min(1).max(3), atMs: Ms })).default([]),
+      })
+      .default({ already: 0, alreadyPaid: [], lightAt: [], pay: [] }),
+    scenes: z.array(DocScene).min(1),
+    texts: z.array(DocText).default([]),
+    sounds: z.array(z.object({ id: z.enum(DOC_SOUNDS), atMs: Ms, durationMs: Ms.optional(), volume: z.number().min(0).max(2).default(1) })).default([]),
+  })
+  .superRefine((sb, ctx) => {
+    sb.scenes.forEach((s, i) => {
+      if (s.endMs <= s.startMs) ctx.addIssue({ code: "custom", path: ["scenes", i], message: `cena ${s.id}: endMs <= startMs` });
+      const prev = sb.scenes[i - 1];
+      if (prev && prev.endMs !== s.startMs) ctx.addIssue({ code: "custom", path: ["scenes", i], message: `cena ${s.id} não começa onde ${prev.id} termina (${prev.endMs} ≠ ${s.startMs})` });
+    });
+    if (sb.scenes[0].startMs !== 0) ctx.addIssue({ code: "custom", path: ["scenes", 0], message: "primeira cena deve começar em 0" });
+    if (sb.scenes[sb.scenes.length - 1].endMs !== sb.durationMs) ctx.addIssue({ code: "custom", path: ["durationMs"], message: "durationMs ≠ fim da última cena" });
+    if (sb.layers.already + sb.layers.lightAt.length > 4) ctx.addIssue({ code: "custom", path: ["layers"], message: "são no máximo 4 camadas" });
+    sb.texts.forEach((t, i) => {
+      if (t.endMs <= t.startMs) ctx.addIssue({ code: "custom", path: ["texts", i], message: `texto "${t.text}": endMs <= startMs` });
+      if (t.text.includes("{n}") !== !!t.counter) ctx.addIssue({ code: "custom", path: ["texts", i], message: `texto "${t.text}": {n} e counter andam juntos` });
+    });
+  });
+
+export type DocumentalSpec = z.output<typeof Documental>;
+export type DocSceneSpec = z.output<typeof DocScene>;
+export type SceneOf<T extends DocSceneSpec["sceneType"]> = Extract<DocSceneSpec, { sceneType: T }>;
+export type MaquetteObjectSpec = z.output<typeof MaquetteObject>;
+export type DocTextSpec = z.output<typeof DocText>;

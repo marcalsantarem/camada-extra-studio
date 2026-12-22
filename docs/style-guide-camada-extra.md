@@ -4,6 +4,8 @@ Ritmo Ricks Clips + B-roll histórico real. Fonte: análise dos 5 vídeos em `re
 
 ---
 
+> Este guia vale para os **Shorts**. O vídeo longo segue `docs/estilo-documental.md`.
+
 ## 1. O que os números mostram
 
 | Vídeo | Duração | Mudanças de enquadramento | Intervalo médio / mediana | Cortes secos | Loudness | Música |

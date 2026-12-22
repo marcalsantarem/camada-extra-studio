@@ -1,8 +1,10 @@
 /**
  * Render de vídeo longo por capítulo + junção.
- *   npx tsx scripts/render_longo.ts <slug> [--only c03] [--refazer] [--sem-juntar] [--force]
+ *   npx tsx scripts/render_longo.ts <slug> [--only c03] [--refazer] [--sem-juntar] [--force] [--nitidez 1.5]
  *
  * 1. valida tudo (validate_longo.ts; --force segue mesmo com erros);
+ * Aceita capítulos "documental" (estilo padrão dos longos novos) e "capitulo" (formato antigo).
+ *
  * 2. renderiza cada capítulo em out/longo/<slug>/<slug>-cNN.mp4 — só os que mudaram desde o último
  *    render (storyboard, narração ou legendas mais novos que o mp4), salvo --refazer;
  * 3. junta na ordem, mixa a trilha contínua do longo.json com ducking sob a voz e normaliza o volume
@@ -58,7 +60,7 @@ for (const c of longo.capitulos) {
     continue;
   }
   console.log(`\n▶ capítulo ${c.slug} — ${c.titulo}`);
-  run("npx", ["tsx", "scripts/render.ts", c.slug, "--out", `out/longo/${slug}/${c.slug}.mp4`, ...(args.includes("--force") ? ["--force"] : [])]);
+  run("npx", ["tsx", "scripts/render.ts", c.slug, "--out", `out/longo/${slug}/${c.slug}.mp4`, ...(args.includes("--force") ? ["--force"] : []), ...(opt("--nitidez") ? ["--nitidez", opt("--nitidez")!] : [])]);
 }
 if (args.includes("--sem-juntar") || so) {
   console.log("\n(sem junção)");

@@ -2,6 +2,16 @@
 
 Registro gerado por `scripts/fetch_broll.py` (e manualmente para modelos .glb/HDRIs).
 
+## Globo (`assets/globo/`)
+
+- `terra.webp`, `noite.webp`: Blue Marble e Black Marble, NASA Earth Observatory. Domínio público (cópias reduzidas dos exemplos do three-globe).
+- `nuvens.webp`: "fair clouds 4k", Tom Patterson (shadedrelief.com), domínio público, via webgl-earth.
+- `brasil-relevo.webp`: relevo calculado a partir dos Terrain Tiles (Mapzen/AWS Open Data; SRTM e GMTED2010, USGS).
+- `geo.json`: fronteiras, países, estados e rios do Natural Earth (domínio público), via world-atlas.
+- `grao.webp` e `assets/characters/sprites/piloto/`: feitos no próprio estúdio.
+
+## Imagens de episódios
+
 | Data | Episódio | Arquivo | Título | Autor | Fonte | Licença | Link |
 |---|---|---|---|---|---|---|---|
 
@@ -84,3 +94,6 @@ Registro gerado por `scripts/fetch_broll.py` (e manualmente para modelos .glb/HD
 | 2026-12-18 | lab-voynich | `episodes/lab-voynich/broll/wilfrid_voynich_2.jpg` | Michael Voynich | ca 1923 Michael Voynich | Wikimedia Commons | Public domain | [link](https://commons.wikimedia.org/wiki/File:Michael_Voynich.jpg) |
 | 2026-12-18 | lab-voynich | `episodes/lab-voynich/broll/beinecke_1.jpg` | Yale-beinecke-library | Autor desconhecido | Wikimedia Commons | Public domain | [link](https://commons.wikimedia.org/wiki/File:Yale-beinecke-library.jpg) |
 | 2026-12-18 | lab-voynich | `episodes/lab-voynich/broll/beinecke_2.jpg` | Beinecke Library interior 2 | No machine-readable author provided.  Ragesoss  assumed (bas | Wikimedia Commons | Public domain | [link](https://commons.wikimedia.org/wiki/File:Beinecke_Library_interior_2.JPG) |
+| 2026-12-22 | exemplo-documental | `episodes/exemplo-documental/broll/amazonia.jpg` | Amazon17 (5641020319) | CIAT | Wikimedia Commons | CC BY-SA 2.0 | [link](https://commons.wikimedia.org/wiki/File:Amazon17_(5641020319).jpg) |
+| 2026-12-22 | exemplo-documental | `episodes/exemplo-documental/broll/radar.jpg` | Air Traffic Control Radar (KSC-03pd3299) | NASA/KSC | NASA | Domínio público | [link](https://images.nasa.gov/details/KSC-03pd3299) |
+| 2026-12-22 | exemplo-documental | `episodes/exemplo-documental/broll/cabine.jpg` | ARC-1986-AC86-0235-5 | NASA/Ames | NASA | Domínio público | [link](https://images.nasa.gov/details/ARC-1986-AC86-0235-5) |

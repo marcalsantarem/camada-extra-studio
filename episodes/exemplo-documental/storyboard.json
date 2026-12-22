@@ -1,0 +1,1682 @@
+{
+ "slug": "exemplo-documental",
+ "title": "Exemplo do estilo documental: abertura do Voo Varig 254",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 43300,
+ "audio": {
+  "narration": "episodes/exemplo-documental/audio/narration.mp3",
+  "captions": "episodes/exemplo-documental/audio/captions.json",
+  "ambience": "episodes/exemplo-documental/audio/ambiente.wav"
+ },
+ "layers": {
+  "lightAt": [
+   5950,
+   8530,
+   10870,
+   14900
+  ]
+ },
+ "scenes": [
+  {
+   "id": "globo_abertura",
+   "sceneType": "globe",
+   "startMs": 0,
+   "endMs": 2620,
+   "camera": [
+    {
+     "atMs": 0,
+     "lon": -24,
+     "lat": 3.4,
+     "alt": 2.6
+    },
+    {
+     "atMs": 2700,
+     "lon": -48.9,
+     "lat": -3.9,
+     "alt": 0.27,
+     "tilt": 0.55
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -108,
+     "lat": 12
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 900,
+     "value": 0.9
+    },
+    {
+     "atMs": 2200,
+     "value": 0.25
+    }
+   ],
+   "exposure": 1.25,
+   "countries": [
+    "Brazil"
+   ],
+   "brazilDetail": true,
+   "routes": [
+    {
+     "points": [
+      [
+       -49.13,
+       -5.37
+      ],
+      [
+       -48.8,
+       -3.4
+      ],
+      [
+       -48.48,
+       -1.38
+      ]
+     ],
+     "startMs": 900,
+     "endMs": 2900,
+     "airplane": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -49.13,
+      -5.37
+     ],
+     "text": "Marabá",
+     "atMs": 1300
+    },
+    {
+     "at": [
+      -48.48,
+      -1.38
+     ],
+     "text": "Belém",
+     "atMs": 1500,
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "id": "ceu",
+   "sceneType": "flyover",
+   "startMs": 2620,
+   "endMs": 5780,
+   "image": "episodes/exemplo-documental/broll/amazonia.jpg",
+   "credit": {
+    "title": "Amazon17 (5641020319)",
+    "author": "CIAT",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Amazon17_(5641020319).jpg"
+   },
+   "horizon": 0.16,
+   "forward": 2.6,
+   "look": "entardecer",
+   "airplane": true,
+   "reconstruction": true
+  },
+  {
+   "id": "cidade",
+   "sceneType": "maquette",
+   "startMs": 5780,
+   "endMs": 8380,
+   "base": {
+    "shape": "round",
+    "radius": 3.2,
+    "color": "#39424E"
+   },
+   "mood": {
+    "level": [
+     {
+      "atMs": 6750,
+      "value": 1
+     },
+     {
+      "atMs": 7900,
+      "value": 0.012
+     }
+    ],
+    "ambient": 0.45
+   },
+   "camera": [
+    {
+     "atMs": 5480,
+     "position": [
+      5.54,
+      3.0,
+      9.04
+     ],
+     "target": [
+      0,
+      0.95,
+      0
+     ]
+    },
+    {
+     "atMs": 8700,
+     "position": [
+      0,
+      4.2,
+      9.4
+     ],
+     "target": [
+      0,
+      0.95,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "model",
+     "model": "lp.building_a",
+     "position": [
+      -1.7,
+      0.02,
+      -0.7
+     ],
+     "height": 1.5,
+     "rotationY": -1.7
+    },
+    {
+     "type": "model",
+     "model": "lp.building_b",
+     "position": [
+      -0.6,
+      0.02,
+      -1.0
+     ],
+     "height": 2.1,
+     "rotationY": -0.6
+    },
+    {
+     "type": "model",
+     "model": "lp.skyscraper_a",
+     "position": [
+      0.6,
+      0.02,
+      -0.9
+     ],
+     "height": 2.5,
+     "rotationY": 0.6
+    },
+    {
+     "type": "model",
+     "model": "lp.building_d",
+     "position": [
+      1.7,
+      0.02,
+      -0.6
+     ],
+     "height": 1.7,
+     "rotationY": 1.7
+    },
+    {
+     "type": "model",
+     "model": "lp.building_e",
+     "position": [
+      -1.2,
+      0.02,
+      0.8
+     ],
+     "height": 1.1,
+     "rotationY": -1.2
+    },
+    {
+     "type": "model",
+     "model": "lp.building_f",
+     "position": [
+      0.1,
+      0.02,
+      0.7
+     ],
+     "height": 1.2,
+     "rotationY": 0.1
+    },
+    {
+     "type": "model",
+     "model": "lp.building_g",
+     "position": [
+      1.3,
+      0.02,
+      0.9
+     ],
+     "height": 1.0,
+     "rotationY": 1.3
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_oak",
+     "position": [
+      -2.4,
+      0.02,
+      0.2
+     ],
+     "height": 0.7
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_oak",
+     "position": [
+      2.5,
+      0.02,
+      0.3
+     ],
+     "height": 0.7
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_oak",
+     "position": [
+      0.7,
+      0.02,
+      1.7
+     ],
+     "height": 0.7
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_oak",
+     "position": [
+      -0.5,
+      0.02,
+      1.8
+     ],
+     "height": 0.7
+    }
+   ],
+   "blur": 2.2,
+   "note": "a luz apaga em 'perde uma cidade'"
+  },
+  {
+   "id": "radar_foto",
+   "sceneType": "photo",
+   "startMs": 8380,
+   "endMs": 9600,
+   "image": "episodes/exemplo-documental/broll/radar.jpg",
+   "credit": {
+    "title": "Air Traffic Control Radar (KSC-03pd3299)",
+    "author": "NASA/KSC",
+    "source": "NASA",
+    "license": "Domínio público",
+    "url": "https://images.nasa.gov/details/KSC-03pd3299",
+    "year": "2003"
+   },
+   "look": "noite",
+   "from": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.16
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.34,
+    "scale": 1.06
+   }
+  },
+  {
+   "id": "radar_mesa",
+   "sceneType": "maquette",
+   "startMs": 9600,
+   "endMs": 10760,
+   "base": {
+    "shape": "round",
+    "radius": 3.2,
+    "color": "#2A313B"
+   },
+   "mood": {
+    "level": [
+     {
+      "atMs": 0,
+      "value": 0.22
+     }
+    ],
+    "ambient": 0.42,
+    "beam": 0.1,
+    "focus": [
+     0,
+     1,
+     0
+    ]
+   },
+   "camera": [
+    {
+     "atMs": 9300,
+     "position": [
+      -2.1,
+      1.65,
+      7.6
+     ],
+     "target": [
+      0.15,
+      1.2,
+      0
+     ]
+    },
+    {
+     "atMs": 11060,
+     "position": [
+      -1.2,
+      1.65,
+      6.9
+     ],
+     "target": [
+      0.15,
+      1.2,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "radar",
+     "position": [
+      0.75,
+      0.02,
+      0
+     ]
+    },
+    {
+     "type": "host",
+     "variant": "padrao",
+     "poses": [
+      {
+       "atMs": 0,
+       "pose": "parado"
+      }
+     ],
+     "position": [
+      -1,
+      0.02,
+      0.35
+     ],
+     "lit": 0.07
+    }
+   ],
+   "fov": 31,
+   "focusAt": [
+    0.7,
+    1.7,
+    0
+   ]
+  },
+  {
+   "id": "jogo",
+   "sceneType": "maquette",
+   "startMs": 10760,
+   "endMs": 13780,
+   "base": {
+    "shape": "box",
+    "size": [
+     5.4,
+     3.6
+    ],
+    "color": "#2F5F2E"
+   },
+   "mood": {},
+   "camera": [
+    {
+     "atMs": 10460,
+     "position": [
+      3.6,
+      2.6,
+      7.2
+     ],
+     "target": [
+      0,
+      0.85,
+      0
+     ]
+    },
+    {
+     "atMs": 14080,
+     "position": [
+      1.2,
+      2.1,
+      6.3
+     ],
+     "target": [
+      0,
+      0.85,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      5.1,
+      0.02,
+      3.3
+     ],
+     "position": [
+      0,
+      0.03,
+      0
+     ],
+     "color": "#2F5F2E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      0.022,
+      3.1
+     ],
+     "position": [
+      0,
+      0.032,
+      0
+     ],
+     "color": "#E9E4DA"
+    },
+    {
+     "type": "block",
+     "size": [
+      4.9,
+      0.022,
+      0.05
+     ],
+     "position": [
+      0,
+      0.032,
+      1.55
+     ],
+     "color": "#E9E4DA"
+    },
+    {
+     "type": "block",
+     "size": [
+      4.9,
+      0.022,
+      0.05
+     ],
+     "position": [
+      0,
+      0.032,
+      -1.55
+     ],
+     "color": "#E9E4DA"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      0.022,
+      3.1
+     ],
+     "position": [
+      2.43,
+      0.032,
+      0
+     ],
+     "color": "#E9E4DA"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      0.022,
+      3.1
+     ],
+     "position": [
+      -2.43,
+      0.032,
+      0
+     ],
+     "color": "#E9E4DA"
+    },
+    {
+     "type": "block",
+     "shape": "cylinder",
+     "size": [
+      0.022,
+      0.6,
+      0.022
+     ],
+     "position": [
+      -2.42,
+      0.33,
+      -0.45
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "block",
+     "shape": "cylinder",
+     "size": [
+      0.022,
+      0.6,
+      0.022
+     ],
+     "position": [
+      -2.42,
+      0.33,
+      0.45
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "block",
+     "shape": "cylinder",
+     "size": [
+      0.022,
+      0.6,
+      0.022
+     ],
+     "position": [
+      2.42,
+      0.33,
+      -0.45
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "block",
+     "shape": "cylinder",
+     "size": [
+      0.022,
+      0.6,
+      0.022
+     ],
+     "position": [
+      2.42,
+      0.33,
+      0.45
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.044,
+      0.044,
+      0.95
+     ],
+     "position": [
+      -2.42,
+      0.63,
+      0
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.044,
+      0.044,
+      0.95
+     ],
+     "position": [
+      2.42,
+      0.63,
+      0
+     ],
+     "color": "#F4EFE6"
+    },
+    {
+     "type": "model",
+     "model": "furn.radio",
+     "position": [
+      0,
+      0.04,
+      -0.25
+     ],
+     "height": 1.1,
+     "rotationY": 0.15
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      0.6,
+      0.6
+     ],
+     "intensity": 3.2,
+     "distance": 2.6
+    },
+    {
+     "type": "block",
+     "shape": "sphere",
+     "size": [
+      0.13,
+      0,
+      0
+     ],
+     "color": "#F4EFE6",
+     "moves": [
+      {
+       "atMs": 10760,
+       "position": [
+        1.5,
+        0.17,
+        0.8
+       ]
+      },
+      {
+       "atMs": 13780,
+       "position": [
+        0.7,
+        0.17,
+        0.8
+       ]
+      }
+     ]
+    }
+   ],
+   "blur": 2.6
+  },
+  {
+   "id": "culpado",
+   "sceneType": "maquette",
+   "startMs": 13780,
+   "endMs": 18450,
+   "base": {
+    "shape": "round",
+    "radius": 1.9,
+    "color": "#242A33"
+   },
+   "mood": {
+    "level": [
+     {
+      "atMs": 14750,
+      "value": 0.02
+     },
+     {
+      "atMs": 15500,
+      "value": 1
+     }
+    ],
+    "ambient": 0.22,
+    "rim": "#E8B48C",
+    "beam": 0.22,
+    "focus": [
+     0,
+     1.1,
+     0
+    ]
+   },
+   "camera": [
+    {
+     "atMs": 13480,
+     "position": [
+      1.5,
+      1.35,
+      8
+     ],
+     "target": [
+      1.05,
+      1.2,
+      0
+     ]
+    },
+    {
+     "atMs": 18750,
+     "position": [
+      0.3,
+      1.65,
+      6.7
+     ],
+     "target": [
+      1.05,
+      1.2,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "host",
+     "variant": "detetive",
+     "poses": [
+      {
+       "atMs": 0,
+       "pose": "parado"
+      },
+      {
+       "atMs": 16700,
+       "pose": "apontando"
+      }
+     ],
+     "scale": 1.08,
+     "lit": 0.1
+    }
+   ],
+   "fov": 29,
+   "blur": 1.6,
+   "focusAt": [
+    0,
+    1.2,
+    0
+   ]
+  },
+  {
+   "id": "pista",
+   "sceneType": "maquette",
+   "startMs": 18450,
+   "endMs": 23800,
+   "base": {
+    "shape": "box",
+    "size": [
+     9.2,
+     4.6
+    ],
+    "color": "#4B432E"
+   },
+   "mood": {
+    "background": "#2A2036",
+    "key": "#FFB077",
+    "rim": "#9FB4F0",
+    "level": [
+     {
+      "atMs": 0,
+      "value": 0.4
+     }
+    ],
+    "ambient": 1.2,
+    "beam": 0.12,
+    "focus": [
+     0.4,
+     0.5,
+     0
+    ]
+   },
+   "camera": [
+    {
+     "atMs": 18150,
+     "position": [
+      -6.4,
+      1.5,
+      7.6
+     ],
+     "target": [
+      0.4,
+      0.95,
+      0
+     ]
+    },
+    {
+     "atMs": 24100,
+     "position": [
+      -1.6,
+      2.5,
+      7.2
+     ],
+     "target": [
+      0.7,
+      0.72,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      9,
+      0.02,
+      1.7
+     ],
+     "position": [
+      0,
+      0.03,
+      0.35
+     ],
+     "color": "#262A31"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.55,
+      0.01,
+      0.06
+     ],
+     "position": [
+      -3.75,
+      0.045,
+      0.35
+     ],
+     "color": "#D8D2C6",
+     "repeat": {
+      "count": 7,
+      "step": [
+       1.25,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "shape": "sphere",
+     "size": [
+      0.026,
+      0,
+      0
+     ],
+     "position": [
+      -4.3,
+      0.07,
+      -0.62
+     ],
+     "color": "#FFE2B8",
+     "glow": 2.4,
+     "repeat": {
+      "count": 15,
+      "step": [
+       0.62,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "shape": "sphere",
+     "size": [
+      0.026,
+      0,
+      0
+     ],
+     "position": [
+      -1.82,
+      0.07,
+      1.32
+     ],
+     "color": "#FFE2B8",
+     "glow": 2.4,
+     "repeat": {
+      "count": 11,
+      "step": [
+       0.62,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "airplane",
+     "wheels": true,
+     "rotationY": -0.34,
+     "moves": [
+      {
+       "atMs": 18450,
+       "position": [
+        0,
+        0.56,
+        0.3
+       ]
+      },
+      {
+       "atMs": 23800,
+       "position": [
+        0.5,
+        0.56,
+        0.3
+       ]
+      }
+     ]
+    },
+    {
+     "type": "model",
+     "model": "lp.hangar",
+     "position": [
+      -3.2,
+      0.02,
+      -1.45
+     ],
+     "height": 1.05
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_palm",
+     "position": [
+      1,
+      0.02,
+      -1.6
+     ],
+     "height": 1.2
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_oak",
+     "position": [
+      1.9,
+      0.02,
+      -1.4
+     ],
+     "height": 1.42
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_palm",
+     "position": [
+      2.8,
+      0.02,
+      -1.7
+     ],
+     "height": 1.64
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_oak",
+     "position": [
+      3.7,
+      0.02,
+      -1.3
+     ],
+     "height": 1.2
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_palm",
+     "position": [
+      0.2,
+      0.02,
+      -1.7
+     ],
+     "height": 1.42
+    },
+    {
+     "type": "light",
+     "position": [
+      -3,
+      1.6,
+      4
+     ],
+     "color": "#FF9A5C",
+     "intensity": 9,
+     "distance": 9
+    },
+    {
+     "type": "host",
+     "variant": "piloto",
+     "poses": [
+      {
+       "atMs": 0,
+       "pose": "parado"
+      },
+      {
+       "atMs": 23200,
+       "pose": "segurando"
+      }
+     ],
+     "position": [
+      2.75,
+      0.04,
+      1.45
+     ],
+     "scale": 0.74,
+     "lit": 0.3
+    }
+   ],
+   "focusAt": [
+    1.4,
+    0.6,
+    0.4
+   ],
+   "reconstruction": true
+  },
+  {
+   "id": "plano_de_voo",
+   "sceneType": "sheet",
+   "startMs": 23800,
+   "endMs": 30500,
+   "background": "episodes/exemplo-documental/broll/cabine.jpg",
+   "header": [
+    "Plano de voo",
+    "Marabá / Belém"
+   ],
+   "label": "Rumo",
+   "characters": [
+    {
+     "text": "0",
+     "atMs": 25450
+    },
+    {
+     "text": "2",
+     "atMs": 26000
+    },
+    {
+     "text": "7",
+     "atMs": 26660
+    },
+    {
+     "text": ",",
+     "atMs": 28650,
+     "redAtMs": 28650
+    },
+    {
+     "text": "0",
+     "atMs": 27360,
+     "dimAtMs": 28500
+    }
+   ]
+  },
+  {
+   "id": "rota_errada",
+   "sceneType": "globe",
+   "startMs": 30500,
+   "endMs": 36400,
+   "camera": [
+    {
+     "atMs": 30200,
+     "lon": -47.9,
+     "lat": -3.5,
+     "alt": 0.24,
+     "tilt": 0.42
+    },
+    {
+     "atMs": 32300,
+     "lon": -48.7,
+     "lat": -3.6,
+     "alt": 0.24,
+     "tilt": 0.42
+    },
+    {
+     "atMs": 36900,
+     "lon": -54.5,
+     "lat": -4.6,
+     "alt": 0.4,
+     "tilt": 0.6
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 32600,
+     "lon": -112,
+     "lat": 6
+    },
+    {
+     "atMs": 36300,
+     "lon": -146,
+     "lat": 6
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 0,
+     "value": 0.3
+    }
+   ],
+   "exposure": 1.5,
+   "countries": [
+    "Brazil"
+   ],
+   "brazilDetail": true,
+   "routes": [
+    {
+     "points": [
+      [
+       -49.13,
+       -5.37
+      ],
+      [
+       -48.8,
+       -3.4
+      ],
+      [
+       -48.48,
+       -1.38
+      ]
+     ],
+     "startMs": 30400,
+     "endMs": 31300,
+     "color": "#7FE3F2"
+    },
+    {
+     "points": [
+      [
+       -49.13,
+       -5.37
+      ],
+      [
+       -54,
+       -5.37
+      ],
+      [
+       -60,
+       -5.37
+      ]
+     ],
+     "startMs": 32950,
+     "endMs": 37200,
+     "color": "#FF5A50",
+     "airplane": true,
+     "until": 0.9
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -49.13,
+      -5.37
+     ],
+     "text": "Marabá",
+     "atMs": 30200
+    },
+    {
+     "at": [
+      -48.48,
+      -1.38
+     ],
+     "text": "Belém",
+     "atMs": 31000,
+     "color": "#7FE3F2",
+     "size": 20
+    }
+   ]
+  },
+  {
+   "id": "estrada",
+   "sceneType": "maquette",
+   "startMs": 36400,
+   "endMs": 40750,
+   "base": {
+    "shape": "box",
+    "size": [
+     10.4,
+     4.4
+    ],
+    "color": "#26311F"
+   },
+   "mood": {
+    "background": "#0A0F1A",
+    "key": "#A8BEE8",
+    "rim": "#6E8AC4",
+    "level": [
+     {
+      "atMs": 0,
+      "value": 0.6
+     }
+    ],
+    "ambient": 1.5,
+    "beam": 0.05,
+    "angle": 0.7,
+    "focus": [
+     0.3,
+     0.4,
+     0
+    ]
+   },
+   "camera": [
+    {
+     "atMs": 36100,
+     "position": [
+      -3.2,
+      1.25,
+      7.4
+     ],
+     "target": [
+      -1.3,
+      0.75,
+      0
+     ]
+    },
+    {
+     "atMs": 41050,
+     "position": [
+      1.2,
+      1.7,
+      6.9
+     ],
+     "target": [
+      1.6,
+      0.75,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      10.2,
+      0.02,
+      1.3
+     ],
+     "position": [
+      0,
+      0.03,
+      0.5
+     ],
+     "color": "#23272E"
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.02,
+      0.9
+     ],
+     "position": [
+      -0.15,
+      0.028,
+      -0.95
+     ],
+     "rotationY": 0.95,
+     "color": "#23272E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.01,
+      0.05
+     ],
+     "position": [
+      -4.5,
+      0.045,
+      0.5
+     ],
+     "color": "#C98A2B",
+     "repeat": {
+      "count": 10,
+      "step": [
+       1,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "panel",
+     "text": "BELÉM ↗",
+     "width": 1.25,
+     "height": 0.44,
+     "px": 56,
+     "post": true,
+     "position": [
+      -0.95,
+      0,
+      -0.35
+     ],
+     "glow": 0.35
+    },
+    {
+     "type": "model",
+     "model": "lp.sedan",
+     "height": 0.52,
+     "rotationY": 1.5708,
+     "moves": [
+      {
+       "atMs": 34800,
+       "position": [
+        -4.9,
+        0.04,
+        0.72
+       ]
+      },
+      {
+       "atMs": 39900,
+       "position": [
+        2.7,
+        0.04,
+        0.72
+       ]
+      }
+     ]
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_fat",
+     "position": [
+      -4.4,
+      0.02,
+      -1.5
+     ],
+     "height": 1.2
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_oak",
+     "position": [
+      -3.4,
+      0.02,
+      -1.3
+     ],
+     "height": 1.42
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_fat",
+     "position": [
+      -2.4,
+      0.02,
+      -1.5
+     ],
+     "height": 1.64
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_oak",
+     "position": [
+      1.4,
+      0.02,
+      -1.4
+     ],
+     "height": 1.2
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_fat",
+     "position": [
+      2.3,
+      0.02,
+      -1.0
+     ],
+     "height": 1.42
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_oak",
+     "position": [
+      3.1,
+      0.02,
+      -1.5
+     ],
+     "height": 1.64
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_fat",
+     "position": [
+      4.1,
+      0.02,
+      -1.1
+     ],
+     "height": 1.2
+    },
+    {
+     "type": "light",
+     "color": "#FFE3B0",
+     "intensity": 5,
+     "distance": 3.4,
+     "moves": [
+      {
+       "atMs": 34800,
+       "position": [
+        -3.9,
+        0.45,
+        0.9
+       ]
+      },
+      {
+       "atMs": 39900,
+       "position": [
+        3.7,
+        0.45,
+        0.9
+       ]
+      }
+     ],
+     "untilMs": 39500
+    },
+    {
+     "type": "host",
+     "variant": "padrao",
+     "poses": [
+      {
+       "atMs": 0,
+       "pose": "em_panico"
+      }
+     ],
+     "fromMs": 39450,
+     "moves": [
+      {
+       "atMs": 39450,
+       "position": [
+        2.3,
+        0.04,
+        1.35
+       ]
+      },
+      {
+       "atMs": 39950,
+       "position": [
+        1.25,
+        0.04,
+        1.35
+       ]
+      }
+     ],
+     "scale": 0.62,
+     "lit": 0.12
+    }
+   ],
+   "fov": 31,
+   "blur": 1.8
+  },
+  {
+   "id": "fim",
+   "sceneType": "title_card",
+   "startMs": 40750,
+   "endMs": 43300,
+   "layer": 1,
+   "title": "1ª camada"
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 120,
+   "endMs": 2400,
+   "text": "48 minutos",
+   "eyebrow": "Voo Varig 254",
+   "size": 56
+  },
+  {
+   "startMs": 2600,
+   "endMs": 5550,
+   "text": "{n}",
+   "eyebrow": "Tempo de voo",
+   "size": 56,
+   "counter": {
+    "from": 48,
+    "to": 180,
+    "startMs": 2700,
+    "endMs": 4400,
+    "format": "horas"
+   }
+  },
+  {
+   "startMs": 5650,
+   "endMs": 8200,
+   "text": "Como se perde uma cidade inteira?",
+   "position": "top",
+   "size": 36
+  },
+  {
+   "startMs": 8380,
+   "endMs": 10380,
+   "text": "Por que ninguém no radar avisou?",
+   "position": "top",
+   "size": 36
+  },
+  {
+   "startMs": 10580,
+   "endMs": 13500,
+   "text": "E o que um jogo do Brasil tem a ver?",
+   "position": "top",
+   "size": 36
+  },
+  {
+   "startMs": 13950,
+   "endMs": 18250,
+   "text": "O culpado que todos apontaram",
+   "eyebrow": "Guarde essa",
+   "eyebrowColor": "accent",
+   "position": "free",
+   "x": 700,
+   "y": 262
+  },
+  {
+   "startMs": 16740,
+   "endMs": 18250,
+   "text": "Nunca provado",
+   "stamp": true,
+   "position": "free",
+   "x": 700,
+   "y": 412,
+   "size": 34
+  },
+  {
+   "startMs": 18420,
+   "endMs": 21350,
+   "text": "3 de setembro",
+   "eyebrow": "Domingo, 1989",
+   "size": 44
+  },
+  {
+   "startMs": 21560,
+   "endMs": 23600,
+   "text": "Marabá",
+   "eyebrow": "Pará",
+   "size": 44
+  },
+  {
+   "startMs": 23950,
+   "endMs": 28250,
+   "text": "Uma leitura",
+   "eyebrow": "Quatro números",
+   "size": 36
+  },
+  {
+   "startMs": 28500,
+   "endMs": 30400,
+   "text": "27 graus",
+   "eyebrow": "A última casa era decimal",
+   "size": 44
+  },
+  {
+   "startMs": 30600,
+   "endMs": 32700,
+   "text": "27° · Norte",
+   "eyebrow": "O rumo certo",
+   "size": 48
+  },
+  {
+   "startMs": 32950,
+   "endMs": 36150,
+   "text": "270° · Oeste",
+   "eyebrow": "O comandante leu",
+   "color": "primary",
+   "size": 48
+  }
+ ],
+ "sounds": [
+  {
+   "id": "impacto",
+   "atMs": 0
+  },
+  {
+   "id": "passagem",
+   "atMs": 2300
+  },
+  {
+   "id": "motor",
+   "atMs": 2400,
+   "durationMs": 3600
+  },
+  {
+   "id": "toque",
+   "atMs": 5700
+  },
+  {
+   "id": "impacto",
+   "atMs": 6750,
+   "volume": 0.7
+  },
+  {
+   "id": "toque",
+   "atMs": 8330
+  },
+  {
+   "id": "toque",
+   "atMs": 10700
+  },
+  {
+   "id": "impacto",
+   "atMs": 13400,
+   "volume": 0.7
+  },
+  {
+   "id": "toque",
+   "atMs": 14800
+  },
+  {
+   "id": "carimbo",
+   "atMs": 16740
+  },
+  {
+   "id": "vento",
+   "atMs": 18400,
+   "durationMs": 5600
+  },
+  {
+   "id": "clique",
+   "atMs": 25450
+  },
+  {
+   "id": "clique",
+   "atMs": 26000
+  },
+  {
+   "id": "clique",
+   "atMs": 26660
+  },
+  {
+   "id": "clique",
+   "atMs": 27360
+  },
+  {
+   "id": "impacto",
+   "atMs": 28650,
+   "volume": 0.7
+  },
+  {
+   "id": "passagem",
+   "atMs": 30100
+  },
+  {
+   "id": "subida",
+   "atMs": 31850,
+   "durationMs": 1350
+  },
+  {
+   "id": "impacto",
+   "atMs": 33200,
+   "volume": 1.2
+  },
+  {
+   "id": "motor",
+   "atMs": 33200,
+   "durationMs": 3300
+  },
+  {
+   "id": "passagem",
+   "atMs": 36100
+  },
+  {
+   "id": "motor",
+   "atMs": 36400,
+   "durationMs": 3200,
+   "volume": 0.8
+  },
+  {
+   "id": "impacto",
+   "atMs": 39700,
+   "volume": 0.8
+  },
+  {
+   "id": "toque",
+   "atMs": 40900
+  }
+ ]
+}
