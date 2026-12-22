@@ -1,0 +1,143 @@
+{
+  "slug": "el-nino",
+  "subject": "El Niño",
+  "videoTitle": "Por que o El Niño faz chover no deserto?",
+  "promise": "O vídeo mostra como o mar quente do Pacífico leva chuva ao deserto, e a história de quem descobriu isso.",
+  "storyboard": "episodes/el-nino-c01/storyboard.json",
+  "chosen": "b",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: perigo; arquétipo: prova real (satélite, junho de 2026)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/el-nino/imagens/underway.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1.25
+      },
+      "lines": [
+        {
+          "text": "EL"
+        },
+        {
+          "text": "NIÑO"
+        }
+      ],
+      "tag": {
+        "text": "ESTÁ AQUI",
+        "scale": 0.45
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 230,
+          "maxWidth": 0.5,
+          "badge": false,
+          "shade": {
+            "side": "left",
+            "strength": 0.9
+          },
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.66,
+              1.0
+            ],
+            "height": 0.42,
+            "outline": "surface",
+            "rotate": -6
+          }
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: contradição; arquétipo: antes → depois. Aplicada no YouTube em 22/12/2026 (aprovada pelo dono do canal)",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/el-nino/imagens/olmos.jpg",
+            "focus": [
+              0.2,
+              0.6
+            ],
+            "zoom": 1.1,
+            "look": "seco"
+          },
+          {
+            "src": "episodes/el-nino/imagens/flor.jpg",
+            "focus": [
+              0.6,
+              0.78
+            ],
+            "zoom": 1.1,
+            "look": "vivo"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "CHOVEU"
+        },
+        {
+          "text": "NO"
+        },
+        {
+          "text": "DESERTO"
+        }
+      ],
+      "tag": {
+        "text": "É O EL NIÑO"
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 150,
+          "maxWidth": 0.5,
+          "badge": false,
+          "textStyle": "flat",
+          "shade": {
+            "side": "left",
+            "strength": 0.5
+          },
+          "host": {
+            "variant": "explorador",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.8,
+              0.82
+            ],
+            "height": 0.6,
+            "outline": "surface",
+            "rotate": 5
+          }
+        },
+        "9x16": {
+          "anchor": "top",
+          "size": 225,
+          "maxWidth": 1,
+          "textStyle": "flat",
+          "host": {
+            "variant": "explorador",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.9
+            ],
+            "height": 0.28,
+            "outline": "surface",
+            "rotate": 5
+          }
+        }
+      }
+    }
+  ]
+}

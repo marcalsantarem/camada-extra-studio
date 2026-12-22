@@ -1,0 +1,71 @@
+{
+  "slug": "capa-formigas",
+  "subject": "Formiga",
+  "videoTitle": "949 ninhos de formiga valem quase R$ 900 mil?! 🐜",
+  "promise": "A PF apreendeu em Guarulhos 949 ninhos de formigas nativas, avaliados pelo Ibama em R$ 892 mil.",
+  "storyboard": "episodes/capa-formigas/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: surpresa; arquétipo: número extremo + prova real",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-formigas/broll/atta.jpg",
+            "focus": [
+              0.74,
+              0.42
+            ],
+            "zoom": 1.45,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/capa-formigas/broll/rai.jpg",
+            "focus": [
+              0.72,
+              0.2
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.5
+      },
+      "lines": [
+        {
+          "text": "R$ 900 MIL"
+        }
+      ],
+      "tag": {
+        "text": "EM NINHOS DE FORMIGA",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.2,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 250,
+          "textOffset": [
+            0,
+            0.235
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -7,13 +7,17 @@ description: Embalagem do VÍDEO LONGO do Camada Extra (7–10 min, paisagem) �
 
 No vídeo longo a embalagem decide **quem entra** (taxa de cliques no início, nas sugestões e na busca) e o gancho frio decide **quem fica**. As duas coisas são uma promessa só: a capa + o título prometem, os primeiros 30 s confirmam, o clímax paga.
 
-A linguagem visual (herói 3D recortado com contorno, fundo dramático, prova real, rosto reagindo, ≤ 3 palavras) é a da skill `camada-extra-capa`, §1–4 — leia lá. Esta skill cobre o que é diferente no vídeo longo.
+A linguagem visual (herói 3D recortado com contorno, fundo dramático, prova real, rosto reagindo, ≤ 3 palavras + tarja) é a da skill `camada-extra-capa`, §0–4 — leia lá.
+
+**A regra nº 1 é a do §0: a capa funciona sozinha.** Sem ler o título, a pessoa sabe o **assunto** e a **anomalia**. "NINGUÉM VIU" foi reprovada no El Niño por não dizer o assunto; "CHOVEU NO DESERTO" + tarja "É O EL NIÑO" foi aprovada.
+
+ Esta skill cobre o que é diferente no vídeo longo.
 
 ## 1. Antes do roteiro: `episodes/<slug>/embalagem.md`
 
 1. **3 pacotes** capa + título, de **gatilhos/arquétipos diferentes** (não variações de cor). Cada pacote:
    - título (≤ 60 caracteres; ≤ 45 é melhor — corta menos nas sugestões);
-   - a capa em 1 frase (a anomalia + o rosto reagindo + até 3 palavras);
+   - a capa em 1 frase (a anomalia + o rosto reagindo + até 3 palavras + a tarja; assunto e anomalia escritos, sem depender do título);
    - gatilho e arquétipo;
    - a **pergunta central** que o vídeo vai responder;
    - a **promessa** (o que o vídeo garante mostrar).
@@ -27,17 +31,20 @@ Títulos que funcionam no longo: pergunta concreta ("Por que um avião inteiro s
 
 `episodes/<slug>/thumbnail.json` (schema `src/schema/thumbnail.types.ts`), com `storyboard` apontando para quem tem a cena do herói.
 
-**Vídeo documental** (o padrão): a capa usa cenas 3D do motor dos Shorts, que o capítulo documental não tem. Crie `episodes/<slug>/capa-storyboard.json`: um storyboard comum mínimo (`"format": "horizontal"`, uma ou mais cenas `three_3d` com o herói da capa, `narration`/`captions` do capítulo 1) e aponte `"storyboard"` para ele. Ele nunca é renderizado como vídeo. Para a capa combinar com o vídeo: fundo escuro, luz quente de um lado só, foto real do caso como `inset`.
+**Vídeo documental** (o padrão), caminho preferido: **foto real do assunto** no fundo (`image`, ou `split` para antes → depois), texto grande, tarja com o assunto e o rosto reagindo com `outline`. Aponte `"storyboard"` para o capítulo 1 (só o selo vem dele). Modelo pronto: `episodes/el-nino/thumbnail.json`.
+
+**Se a capa precisar de herói 3D:** ela usa cenas 3D do motor dos Shorts, que o capítulo documental não tem. Crie `episodes/<slug>/capa-storyboard.json`: um storyboard comum mínimo (`"format": "horizontal"`, uma ou mais cenas `three_3d` com o herói da capa, `narration`/`captions` do capítulo 1) e aponte `"storyboard"` para ele. Ele nunca é renderizado como vídeo. Para a capa combinar com o vídeo: fundo escuro, luz quente de um lado só, foto real do caso como `inset`.
 
 ```jsonc
 {
   "slug": "<slug>",
+  "subject": "<assunto em 1–3 palavras>",   // obrigatório: tem de estar em lines ou tag
   "storyboard": "episodes/<slug>/capa-storyboard.json",
   "videoTitle": "<título escolhido>",
   "promise": "<promessa de embalagem.md>",
   "chosen": "a",
   "variants": [
-    { "id": "a", "note": "gatilho: curiosidade; arquétipo: prova real", "background": {...}, "hero": { "from": "<cena 3D do capa-storyboard>", "atMs": 2400 }, "lines": [...],
+    { "id": "a", "note": "gatilho: curiosidade; arquétipo: prova real", "background": {...}, "hero": { "from": "<cena 3D do capa-storyboard>", "atMs": 2400 }, "lines": [...], "tag": { "text": "<assunto ou anomalia>" },
       "layouts": { "16x9": { "anchor": "left", "host": { "display": "expression", "expression": "chocado", "at": [0.2, 0.95], "flip": true }, "inset": {...} } } },
     { "id": "b", ... }, { "id": "c", ... }
   ]
@@ -49,6 +56,7 @@ Títulos que funcionam no longo: pergunta concreta ("Por que um avião inteiro s
 - Render e checagem:
   ```bash
   REMOTION_BROWSER_EXECUTABLE=/opt/pw-browsers/chromium_headless_shell npx tsx scripts/render_thumbnail.ts <slug> --format 16x9
+  python3 scripts/feed_mock.py <slug> --sem-titulo                  # a capa sozinha diz o assunto?
   python3 scripts/feed_mock.py <slug> --titulos "a=…;b=…;c=…"
   ```
   O render avisa sem rosto reagindo / sem gatilho no `note`; o `feed_mock` monta as 3 como no feed para o revisor frio de capa + título (`camada-extra-qa/revisores-frios.md` §3) confirmar a escolhida.
@@ -75,7 +83,8 @@ Todo vídeo longo ganha **1 Short-teaser** feito com o pipeline normal de Shorts
 ## Checklist
 
 - [ ] `embalagem.md` antes do roteiro: 3 pacotes, escolhido pelo leitor frio (nota ≥ 8), expectativa dos primeiros 30 s registrada
-- [ ] `thumbnail.json` com 3 variantes 16:9 de gatilhos diferentes, `storyboard` do capítulo, rosto reagindo, ≤ 3 palavras
+- [ ] `thumbnail.json` com 3 variantes 16:9 de gatilhos diferentes, `storyboard` do capítulo, rosto reagindo, `subject` definido, ≤ 3 palavras + tarja
+- [ ] **Capa sozinha:** sem o título, o revisor frio acertou o assunto de todas as variantes
 - [ ] Revisor frio de capa + título confirmou a `chosen`
 - [ ] Título ≤ 60 caracteres; `descricao.md` sem spoiler; títulos de capítulo curiosos
 - [ ] Short-teaser planejado (`<slug>-teaser`)

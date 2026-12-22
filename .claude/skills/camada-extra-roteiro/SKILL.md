@@ -61,7 +61,7 @@ Além do formato padrão (65–75s), o canal testa Shorts curtos: **20–45s, 50
 
 ## Embalagem primeiro (capa + título)
 
-Antes de escrever, defina a **embalagem**: título + conceito de capa (gatilho dominante, arquétipo e a anomalia que a imagem mostra), seguindo a skill `camada-extra-capa`.
+Antes de escrever, defina a **embalagem**: título + conceito de capa (gatilho dominante, arquétipo e a anomalia que a imagem mostra), seguindo a skill `camada-extra-capa`. A capa funciona **sozinha**: sem o título, já diz o assunto e a anomalia (§0 de lá).
 - **Vídeo longo: obrigatório antes do roteiro.**
 - **Short:** pelo menos o conceito.
 

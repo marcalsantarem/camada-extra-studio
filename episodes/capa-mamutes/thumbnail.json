@@ -1,0 +1,75 @@
+{
+  "slug": "capa-mamutes",
+  "subject": "Mamutes",
+  "videoTitle": "Ainda existiam MAMUTES quando as pirâmides foram construídas 😱",
+  "promise": "Os últimos mamutes, na ilha de Wrangel, foram contemporâneos da construção das pirâmides.",
+  "storyboard": "episodes/capa-mamutes/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: contradição; arquétipo: isto × aquilo",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-mamutes/broll/mam.jpg",
+            "focus": [
+              0.52,
+              0.5
+            ],
+            "zoom": 1.0,
+            "look": "natural"
+          },
+          {
+            "src": "episodes/capa-mamutes/broll/khufu.jpg",
+            "focus": [
+              0.42,
+              0.75
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.55
+      },
+      "lines": [
+        {
+          "text": "MAMUTES"
+        },
+        {
+          "text": "E PIRÂMIDES"
+        }
+      ],
+      "tag": {
+        "text": "NA MESMA ÉPOCA",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "explorador",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.2,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 235,
+          "textOffset": [
+            0,
+            0.25
+          ],
+          "badge": false
+        }
+      }
+    }
+  ]
+}

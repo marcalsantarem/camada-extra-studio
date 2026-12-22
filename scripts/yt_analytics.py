@@ -149,7 +149,7 @@ def info_episodio(slug: str) -> dict:
         a = re.search(r"arqu[eé]tipo[:\s]+([\w\- ]+)", note, re.I)
         info["capa_gatilho"] = g.group(1).strip().lower() if g else None
         info["capa_arquetipo"] = a.group(1).strip().lower() if a else None
-        info["capa_texto"] = " ".join(l["text"] for l in v.get("lines", []))
+        info["capa_texto"] = " ".join([l["text"] for l in v.get("lines", [])] + ([v["tag"]["text"]] if v.get("tag") else []))
         layouts = [L for L in v.get("layouts", {}).values() if L]
         info["capa_rosto"] = any((L.get("host") or {}).get("display") == "expression" for L in layouts)
     if not longo.exists():

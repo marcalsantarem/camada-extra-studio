@@ -45,6 +45,7 @@ const temReacao = (v: (typeof file.variants)[number]) => {
   const heroOk = chars.some((c) => FORTES.has(c.expression ?? "") || (c.expressions ?? []).some((e) => FORTES.has(e.expression ?? "")));
   return hostOk || heroOk;
 };
+if (!file.subject) console.warn('⚠ thumbnail.json sem "subject": a capa precisa dizer do que é o vídeo sem o título (camada-extra-capa §1)');
 for (const v of file.variants) {
   if (!temReacao(v))
     console.warn(`⚠ variante ${v.id}: sem rosto reagindo (expressão forte no host ou no personagem do herói) — veja camada-extra-capa §4 "Rosto que reage"`);

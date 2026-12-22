@@ -1,0 +1,63 @@
+{
+  "slug": "capa-januario",
+  "subject": "Sangue",
+  "videoTitle": "O sangue do santo NÃO derreteu — e Nápoles entrou em alerta 🩸",
+  "promise": "Em 16/12/2026 o sangue de São Januário não se liquefez na catedral de Nápoles.",
+  "storyboard": "episodes/capa-januario/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: medo; arquétipo: prova real (a ampola, foto de 2022)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/capa-januario/broll/sangue.jpg",
+        "focus": [
+          0.4,
+          0.45
+        ],
+        "zoom": 1.12
+      },
+      "lines": [
+        {
+          "text": "SANGUE"
+        },
+        {
+          "text": "NÃO DERRETEU"
+        }
+      ],
+      "tag": {
+        "text": "SANTO DE NÁPOLES",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.17,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 235,
+          "textOffset": [
+            0,
+            0.365
+          ],
+          "shade": {
+            "side": "bottom",
+            "strength": 0.85
+          }
+        }
+      }
+    }
+  ]
+}

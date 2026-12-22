@@ -1,0 +1,63 @@
+{
+  "slug": "capa-voynich",
+  "subject": "Livro",
+  "videoTitle": "O livro que ninguém no mundo consegue ler",
+  "promise": "O manuscrito Voynich, de cerca de 600 anos, nunca foi decifrado.",
+  "storyboard": "episodes/capa-voynich/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: mistério; arquétipo: prova real (página do manuscrito)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/manuscrito-voynich/broll/voynich_banhos_2.jpg",
+        "focus": [
+          0.5,
+          0.14
+        ],
+        "zoom": 1.75
+      },
+      "lines": [
+        {
+          "text": "NINGUÉM"
+        },
+        {
+          "text": "LÊ ISTO"
+        }
+      ],
+      "tag": {
+        "text": "LIVRO DE 600 ANOS",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.94,
+          "textStyle": "flat",
+          "host": {
+            "variant": "detetive",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.97
+            ],
+            "height": 0.29,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 225,
+          "textOffset": [
+            0,
+            0.13
+          ],
+          "shade": {
+            "side": "top",
+            "strength": 0.15
+          }
+        }
+      }
+    }
+  ]
+}

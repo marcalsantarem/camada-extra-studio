@@ -50,7 +50,9 @@ export const calculateThumbnailMetadata: CalculateMetadataFunction<ThumbnailProp
   const layout = variant.layouts[format];
   if (!layout) throw new Error(`variante ${variant.id} não tem layout ${format}`);
 
-  const sb = Storyboard.parse(await fetch(staticFile(file.storyboard ?? `episodes/${file.slug}/storyboard.json`)).then((r) => r.json()));
+  const cru = await fetch(staticFile(file.storyboard ?? `episodes/${file.slug}/storyboard.json`)).then((r) => r.json());
+  // capítulo documental não tem cena 3D dos Shorts: dele a capa só usa o selo (e o fundo vem de fotos)
+  const sb = cru.formato === "documental" ? { badge: cru.badge as BadgeId, hostVariant: "padrao" as HostVariant, scenes: [] } : Storyboard.parse(cru);
   const resolveScene = (
     src: { from?: string; scene?: unknown; atMs?: number; patch?: Record<string, unknown> },
     cam: ThumbLayout["camera"],
@@ -85,17 +87,20 @@ const extrude = (fs: number) => {
   return Array.from({ length: n }, (_, i) => `${i + 1}px ${Math.round((i + 1) * 1.15)}px 0 ${colors.ink}`).join(", ") + `, 0 ${n * 2}px ${n * 2}px rgba(0,0,0,0.45)`;
 };
 
-const Headline: React.FC<{ lines: ThumbLine[]; layout: ThumbLayout; width: number; height: number; vertical: boolean }> = ({
-  lines,
+const Headline: React.FC<{ lines: ThumbLine[]; tag?: ThumbVariant["tag"]; layout: ThumbLayout; width: number; height: number; vertical: boolean }> = ({
+  lines: textos,
+  tag,
   layout,
   width,
   height,
   vertical,
 }) => {
+  const lines: ThumbLine[] = tag ? [...textos, tag] : textos;
   if (lines.length === 0) return null;
   const maxW = layout.maxWidth * width;
   let size = layout.size ?? (vertical ? 170 : 150);
-  const widest = Math.max(...lines.map((l) => lineWidth(l, size)));
+  // a tarja se ajusta sozinha: um assunto comprido não encolhe o texto principal
+  const widest = Math.max(...(textos.length ? textos : lines).map((l) => lineWidth(l, size)));
   if (widest > maxW) size = Math.max(size * 0.6, (size * maxW) / widest);
   const pad = vertical ? width * 0.07 : width * 0.05;
 
@@ -114,7 +119,8 @@ const Headline: React.FC<{ lines: ThumbLine[]; layout: ThumbLayout; width: numbe
   return (
     <div style={{ position: "absolute", display: "flex", flexDirection: "column", gap: size * 0.08, ...pos, translate: `${layout.textOffset[0] * width}px ${layout.textOffset[1] * height}px` }}>
       {lines.map((l, i) => {
-        const fs = Math.round(size * l.scale);
+        const ehTarja = tag !== undefined && i === lines.length - 1;
+        const fs = Math.round(size * l.scale * (ehTarja ? Math.min(1, maxW / lineWidth(l, size)) : 1));
         return (
           <div
             key={i}
@@ -126,6 +132,7 @@ const Headline: React.FC<{ lines: ThumbLine[]; layout: ThumbLayout; width: numbe
               letterSpacing: -fs * 0.02,
               color: C(l.color),
               whiteSpace: "pre",
+              marginTop: tag && i === lines.length - 1 && i > 0 ? size * 0.16 : 0,
               padding: l.box ? `${fs * 0.06}px ${fs * 0.2}px ${fs * 0.1}px` : 0,
               background: l.box ? C(l.box) : undefined,
               transform: `rotate(${l.rotate ?? (l.box ? (i % 2 ? 1.5 : -1.5) : 0)}deg)`,
@@ -203,8 +210,8 @@ const Host: React.FC<{ spec: NonNullable<ThumbLayout["host"]>; fallback: HostVar
         width: w,
         height: h,
         objectFit: "contain",
-        transform: spec.flip ? "scaleX(-1)" : undefined,
-        filter: "drop-shadow(0 10px 14px rgba(13,17,23,0.6))",
+        transform: `rotate(${spec.rotate}deg)${spec.flip ? " scaleX(-1)" : ""}`,
+        filter: spec.outline ? stickerFilter(Math.min(width, height) * 0.008, C(spec.outline)) : "drop-shadow(0 10px 14px rgba(13,17,23,0.6))",
       }}
     />
   );
@@ -231,6 +238,34 @@ const Badge: React.FC<{ badge: BadgeId; width: number; vertical: boolean }> = ({
       <span style={{ color: colors.primary }}>{badges[badge].slice(0, 3)}</span>
       {badges[badge].slice(3)}
     </div>
+  );
+};
+
+const LOOK = { natural: "contrast(1.08) saturate(1.1)", vivo: "saturate(1.5) contrast(1.08) brightness(1.05)", seco: "sepia(.55) saturate(1.5) contrast(1.15) brightness(.86)", frio: "saturate(.6) contrast(1.15) brightness(.7) hue-rotate(-12deg)" };
+/** antes/depois: duas fotos com divisa inclinada (lado a lado no 16:9, uma sobre a outra no 9:16). */
+const Split: React.FC<{ spec: Extract<ThumbVariant["background"], { kind: "split" }>; vertical: boolean }> = ({ spec, vertical }) => {
+  const p = (v: number) => `${(v * 100).toFixed(2)}%`;
+  const [a, b] = [spec.at + spec.slant, spec.at - spec.slant];
+  const e = 0.006;
+  const corte = vertical ? `polygon(0 0,100% 0,100% ${p(b)},0 ${p(a)})` : `polygon(0 0,${p(a)} 0,${p(b)} 100%,0 100%)`;
+  const faixa = vertical ? `polygon(0 ${p(a - e)},100% ${p(b - e)},100% ${p(b + e)},0 ${p(a + e)})` : `polygon(${p(a - e)} 0,${p(a + e)} 0,${p(b + e)} 100%,${p(b - e)} 100%)`;
+  // cada foto ocupa só a sua metade (com folga para a inclinação), para o foco valer dentro dela
+  const folga = Math.abs(spec.slant);
+  const caixa = (i: number): React.CSSProperties => {
+    const [ini, fim] = i === 0 ? [0, spec.at + folga] : [spec.at - folga, 1];
+    return vertical ? { position: "absolute", left: 0, width: "100%", top: p(ini), height: p(fim - ini), overflow: "hidden" } : { position: "absolute", top: 0, height: "100%", left: p(ini), width: p(fim - ini), overflow: "hidden" };
+  };
+  const foto = (i: 0 | 1) => {
+    const s = spec.sides[i];
+    const f = `${s.focus[0] * 100}% ${s.focus[1] * 100}%`;
+    return <div style={caixa(i)}><Img src={staticFile(s.src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: f, transform: `scale(${s.zoom})`, transformOrigin: f, filter: LOOK[s.look] }} /></div>;
+  };
+  return (
+    <AbsoluteFill>
+      {foto(1)}
+      <AbsoluteFill style={{ clipPath: corte }}>{foto(0)}</AbsoluteFill>
+      <AbsoluteFill style={{ clipPath: faixa, background: colors.surface }} />
+    </AbsoluteFill>
   );
 };
 
@@ -447,6 +482,8 @@ export const Thumbnail: React.FC<ThumbnailProps> = ({ resolved }) => {
               }}
             />
           </>
+        ) : bg.kind === "split" ? (
+          <Split spec={bg} vertical={vertical} />
         ) : bg.kind === "burst" ? (
           <Burst spec={bg} width={width} height={height} />
         ) : null}
@@ -463,7 +500,7 @@ export const Thumbnail: React.FC<ThumbnailProps> = ({ resolved }) => {
       {L.host && <Host spec={L.host} fallback={r.hostVariant} width={width} height={height} />}
       <FxLayer fx={front} width={width} height={height} />
       {L.arrow && <Arrow spec={L.arrow} width={width} height={height} />}
-      <Headline lines={r.variant.lines} layout={L} width={width} height={height} vertical={vertical} />
+      <Headline lines={r.variant.lines} tag={r.variant.tag} layout={L} width={width} height={height} vertical={vertical} />
       {L.badge && <Badge badge={r.badge} width={width} vertical={vertical} />}
       {L.vignette > 0 && (
         <AbsoluteFill style={{ background: `radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,${L.vignette}) 100%)` }} />

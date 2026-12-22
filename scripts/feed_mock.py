@@ -6,7 +6,8 @@ embaralhada, sem nota, gatilho ou nome de variante.
 
     python3 scripts/feed_mock.py <slug> --titulo "Título único"
     python3 scripts/feed_mock.py <slug> --titulos "a=Título A;b=Título B;c=Título C"
-    → out/thumbs/<slug>/feed_cego.jpg + feed_mapa.json
+    python3 scripts/feed_mock.py <slug> --sem-titulo   # teste da capa sozinha: ninguém vê o título
+    → out/thumbs/<slug>/feed_cego.jpg (ou capa_sozinha.jpg) + feed_mapa.json
 """
 import argparse
 import json
@@ -40,14 +41,15 @@ def main():
     ap.add_argument("slug")
     ap.add_argument("--titulo")
     ap.add_argument("--titulos", help='"a=Título;b=Outro"')
+    ap.add_argument("--sem-titulo", action="store_true", help="só as capas: o revisor diz do que é o vídeo")
     a = ap.parse_args()
     thumbs = ROOT / "out/thumbs" / a.slug
     spec = json.loads((ROOT / "episodes" / a.slug / "thumbnail.json").read_text())
     titles = dict(kv.split("=", 1) for kv in (a.titulos or "").split(";") if "=" in kv)
     variants = []
     for v in spec["variants"]:
-        t = titles.get(v["id"], a.titulo)
-        if not t:
+        t = "" if a.sem_titulo else titles.get(v["id"], a.titulo)
+        if not t and not a.sem_titulo:
             raise SystemExit(f"sem título para a variante {v['id']} (use --titulo ou --titulos)")
         variants.append({"id": v["id"], "title": t,
                          "9x16": thumbs / f"{v['id']}_9x16.jpg", "16x9": thumbs / f"{v['id']}_16x9.jpg"})
@@ -69,8 +71,9 @@ def main():
         if v["16x9"].exists():
             sheet.paste(fit(v["16x9"], 168, 94), (x0, y + 70))
             d.multiline_text((x0 + 178, y + 70), "\n".join(textwrap.wrap(v["title"], 22)[:3]), font=font(15), fill=FG, spacing=3)
-            d.text((x0 + 178, y + 140), "Camada Extra", font=font(12, False), fill=MUTED)
-    out = thumbs / "feed_cego.jpg"
+            if not a.sem_titulo:
+                d.text((x0 + 178, y + 140), "Camada Extra", font=font(12, False), fill=MUTED)
+    out = thumbs / ("capa_sozinha.jpg" if a.sem_titulo else "feed_cego.jpg")
     sheet.save(out, quality=90)
     (thumbs / "feed_mapa.json").write_text(json.dumps(
         [{"label": v["label"], "id": v["id"], "title": v["title"]} for v in variants], ensure_ascii=False, indent=1))

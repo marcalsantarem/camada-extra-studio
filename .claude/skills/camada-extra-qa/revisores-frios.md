@@ -77,7 +77,26 @@ Seja direto. Máximo 350 palavras.
 - Cada quadro PERDIDO ou POLUÍDO vira ajuste no storyboard.
 - Corrija, gere a folha cega de novo e chame **outro** revisor se mudou muito. Só então `npm run render`.
 
-## 3. Capa + título: "em qual você clica?"
+## 3. Capa: sozinha e depois com o título
+
+**Passo 1 — a capa sozinha.** Elimina a capa que só faz sentido para quem já viu o vídeo.
+
+```bash
+python3 scripts/feed_mock.py <slug> --sem-titulo
+```
+
+```
+Leia SOMENTE o arquivo <CAMINHO ABSOLUTO DE capa_sozinha.jpg> (é uma imagem):
+capas de vídeo, sem o título. Não abra outros arquivos e não pesquise.
+Para cada uma, em 1 segundo de olhada:
+1. Sobre o que é o vídeo? (o assunto exato; se não der para saber, "não sei")
+2. O que há de estranho ou surpreendente?
+Máximo 100 palavras.
+```
+
+**Como agir:** compare a resposta 1 com o `subject`. "Não sei" ou outro assunto **reprova** a variante: refaça o texto, a tarja ou a imagem (`camada-extra-capa` §0) antes do passo 2.
+
+**Passo 2 — capa + título: "em qual você clica?"** (outro revisor novo)
 
 ```bash
 python3 scripts/feed_mock.py <slug> --titulo "<título>"            # ou --titulos "a=…;b=…;c=…"

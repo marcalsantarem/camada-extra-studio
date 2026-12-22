@@ -3,7 +3,8 @@ import { HostExpression, HostMovement, HostVariant, ThreeScene } from "./storybo
 
 /**
  * Capas do Camada Extra (episodes/<slug>/thumbnail.json).
- * Uma capa = 1 fundo (cena 3D do episódio ou B-roll) + até 3 palavras + elemento direcional opcional.
+ * Uma capa = 1 fundo (cena 3D, B-roll ou antes/depois) + até 3 palavras + tarja com o assunto.
+ * Regra: a capa funciona SOZINHA — quem não lê o título sabe do que é o vídeo (`subject`).
  * Cada variante sai em 16:9 (1280×720, vídeo longo/compartilhamento) e/ou 9:16 (1080×1920, capa de Short).
  */
 const Vec2 = z.tuple([z.number(), z.number()]);
@@ -27,6 +28,14 @@ export const ThumbLine = z.object({
 });
 export type ThumbLine = z.infer<typeof ThumbLine>;
 
+const SplitSide = z.object({
+  src: z.string(),
+  focus: Vec2.default([0.5, 0.5]),
+  zoom: z.number().min(1).max(4).default(1),
+  /** "vivo" = cor forte (o lado da surpresa); "seco" = desbotado e quente; "frio" = azulado e escuro. */
+  look: z.enum(["natural", "vivo", "seco", "frio"]).default("natural"),
+});
+
 export const ThumbBackground = z.discriminatedUnion("kind", [
   z.object({
     kind: z.literal("scene"),
@@ -49,6 +58,14 @@ export const ThumbBackground = z.discriminatedUnion("kind", [
     grayscale: z.boolean().default(false),
     /** duotom: [sombra, luz] (ex.: ["#0D1117", "#06B6D4"]) — deixa o B-roll com cara de marca. */
     duotone: z.tuple([z.string(), z.string()]).optional(),
+  }),
+  z.object({
+    kind: z.literal("split"),
+    /** antes → depois / isto × aquilo: no 16:9 [esquerda, direita]; no 9:16 [cima, baixo]. */
+    sides: z.tuple([SplitSide, SplitSide]),
+    /** posição da divisa (0–1) e inclinação (fração do quadro). */
+    at: z.number().min(0.25).max(0.75).default(0.5),
+    slant: z.number().min(-0.3).max(0.3).default(0.07),
   }),
   z.object({
     kind: z.literal("burst"),
@@ -141,6 +158,9 @@ export const ThumbLayout = z.object({
       /** altura em fração da altura do quadro. */
       height: z.number().min(0.15).max(1).default(0.55),
       flip: z.boolean().default(false),
+      /** contorno de adesivo (separa o personagem de fundo de foto). */
+      outline: BrandColor.optional(),
+      rotate: z.number().min(-30).max(30).default(0),
     })
     .optional(),
   /** selo editorial ([ + HISTÓRIA ]) — mesmo canto em todas as capas da série. */
@@ -161,6 +181,10 @@ export const ThumbVariant = z.object({
   hero: ThumbHero.optional(),
   /** 0–3 palavras no total, divididas em 1–2 linhas. Vazio = capa só com imagem. */
   lines: z.array(ThumbLine).max(3).default([]),
+  /** tarja abaixo do texto: em geral é ela que nomeia o assunto ("É O EL NIÑO"). Até 4 palavras. */
+  tag: z.object({ text: z.string().min(1), color: BrandColor.default("surface"), box: BrandColor.default("primary"), scale: z.number().min(0.4).max(1.5).default(0.7), rotate: z.number().min(-15).max(15).default(-2) }).optional(),
+  /** só quando a IMAGEM sozinha identifica o assunto sem dúvida (ex.: o Titanic afundando): diga por quê. */
+  subjectInImage: z.string().min(12).optional(),
   layouts: z.object({ "16x9": ThumbLayout.optional(), "9x16": ThumbLayout.optional() }),
 });
 export type ThumbVariant = z.infer<typeof ThumbVariant>;
@@ -168,10 +192,12 @@ export type ThumbVariant = z.infer<typeof ThumbVariant>;
 export const ThumbnailFile = z
   .object({
     slug: z.string().regex(/^[a-z0-9-]+$/),
-    /** título que vai junto da capa (a capa MOSTRA, o título CONTA — não repetem). */
+    /** título que vai junto da capa (a capa MOSTRA, o título CONTA — não é cópia). */
     videoTitle: z.string(),
     /** promessa em uma frase (o vídeo precisa entregar). */
     promise: z.string(),
+    /** assunto do vídeo em 1–3 palavras ("El Niño", "Spielberg"): precisa estar escrito em toda variante. */
+    subject: z.string().optional(),
     storyboard: z.string().optional(),
     /** variante escolhida para envio. */
     chosen: z.string().optional(),
@@ -188,9 +214,17 @@ export const ThumbnailFile = z
     t.variants.forEach((v, i) => {
       const words = v.lines.flatMap((l) => norm(l.text).split(/\s+/).filter(Boolean));
       if (words.length > 3) ctx.addIssue({ code: "custom", path: ["variants", i, "lines"], message: `variante ${v.id}: ${words.length} palavras (máx. 3)` });
-      const rep = words.filter((w) => titleWords.has(w));
-      if (rep.length > 0)
-        ctx.addIssue({ code: "custom", path: ["variants", i, "lines"], message: `variante ${v.id}: repete o título (${rep.join(", ")}) — a capa mostra, o título conta` });
+      const tag = norm(v.tag?.text ?? "").split(/\s+/).filter(Boolean);
+      if (tag.length > 4) ctx.addIssue({ code: "custom", path: ["variants", i, "tag"], message: `variante ${v.id}: tarja com ${tag.length} palavras (máx. 4)` });
+      // repetir palavras do título é permitido (a capa funciona sozinha); copiar o título inteiro, não
+      const todas = new Set([...words, ...tag]);
+      if (titleWords.size > 1 && [...titleWords].every((w) => todas.has(w)))
+        ctx.addIssue({ code: "custom", path: ["variants", i, "lines"], message: `variante ${v.id}: copia o título inteiro — a capa mostra, o título conta` });
+      if (t.subject && !v.subjectInImage) {
+        const falta = norm(t.subject).split(/\s+/).filter((w) => w && !todas.has(w));
+        if (falta.length > 0)
+          ctx.addIssue({ code: "custom", path: ["variants", i, "tag"], message: `variante ${v.id}: a capa não diz o assunto "${t.subject}" — ponha em lines ou tag (ou explique em subjectInImage por que a imagem basta)` });
+      }
       if (!v.layouts["16x9"] && !v.layouts["9x16"]) ctx.addIssue({ code: "custom", path: ["variants", i, "layouts"], message: `variante ${v.id}: sem layout` });
     });
     if (t.chosen && !t.variants.some((v) => v.id === t.chosen))
