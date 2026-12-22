@@ -413,6 +413,7 @@ def enviar(youtube, caminho: Path, meta: dict, quando: datetime) -> dict:
             "privacyStatus": "private",
             "publishAt": quando.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "selfDeclaredMadeForKids": False,
+            **({"containsSyntheticMedia": True} if meta.get("_ia") else {}),
         },
     }
     media = MediaFileUpload(str(caminho), mimetype="video/mp4", chunksize=4 * 1024 * 1024, resumable=True)

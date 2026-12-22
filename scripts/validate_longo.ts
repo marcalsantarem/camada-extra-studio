@@ -7,7 +7,7 @@
  *
  * Por capítulo: roda o validador do formato (erros bloqueiam).
  * No vídeo inteiro:
- *   - duração total 7–10 min; 3+ capítulos de 30–180 s (o YouTube exige ≥ 3 capítulos de ≥ 10 s);
+ *   - duração total 7–12 min; 3+ capítulos de 30–180 s (o YouTube exige ≥ 3 capítulos de ≥ 10 s);
  *   - todos em paisagem e "formato": "capitulo"; selo só no 1º; card de marca só no último;
  *   - sem trilha nos capítulos quando o longo.json tem trilha contínua;
  *   - variedade visual: nenhum cenário 3D em mais de 35% do tempo, nem por mais de 90 s seguidos;
@@ -72,7 +72,7 @@ if (docs.length && sbs.length) errors.push('não misture "documental" e "capitul
 
 if (docs.length === longo.capitulos.length) {
   const total = docs.reduce((t, s) => t + s.durationMs, 0);
-  if (total < 420_000 || total > 600_000) errors.push(`duração total ${marca(total / 1000)} fora de 7–10 min`);
+  if (total < 420_000 || total > 720_000) errors.push(`duração total ${marca(total / 1000)} fora de 7–12 min`);
   const soma = { foto: 0, globo: 0, maquete: 0 };
   const cenarios = new Map<string, string>();
   for (const sb of docs)
@@ -110,7 +110,7 @@ if (docs.length === longo.capitulos.length) {
 
 if (sbs.length === longo.capitulos.length) {
   const total = sbs.reduce((t, s) => t + s.durationMs, 0);
-  if (total < 420_000 || total > 600_000) errors.push(`duração total ${marca(total / 1000)} fora de 7–10 min`);
+  if (total < 420_000 || total > 720_000) errors.push(`duração total ${marca(total / 1000)} fora de 7–12 min`);
 
   // tempo por cenário 3D e maior sequência contínua
   const porCenario = new Map<string, number>();

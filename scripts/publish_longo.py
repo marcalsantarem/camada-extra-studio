@@ -8,7 +8,7 @@ Usa o mesmo login, fila e comentário do publish_youtube.py (Shorts), nos horár
   - capa 16:9: out/thumbs/<slug>/<variante escolhida>_16x9.jpg (thumbnail.json → "chosen");
   - comentário-pergunta: episodes/<slug>/comentario.txt (postado e conferido, ou pendente).
 
-  python3 scripts/publish_longo.py <slug> [--dry-run] [--no-comment]
+  python3 scripts/publish_longo.py <slug> [--dry-run] [--no-comment] [--quando "AAAA-MM-DD HH:MM"]
   python3 scripts/publish_longo.py <slug> --only-thumbnail [--variant b]
   python3 scripts/publish_longo.py <slug> --only-comment
 
@@ -53,6 +53,7 @@ def metadados(slug: str) -> dict:
 
     fontes: list[str] = []
     creditos: list[str] = []
+    usa_ia = False
     for c in longo["capitulos"]:
         cap = ROOT / "episodes" / c["slug"]
         for f in json.loads(ler(cap / "fatos.json") or "[]"):
@@ -62,7 +63,10 @@ def metadados(slug: str) -> dict:
         for item in (man.values() if isinstance(man, dict) else man):
             if not isinstance(item, dict):
                 continue
-            linha = " — ".join(x for x in [item.get("title"), item.get("author"), item.get("license"), item.get("url")] if x)
+            ia = "gerada por ia" in (item.get("site") or "").lower()
+            usa_ia = usa_ia or ia
+            campos = [item.get("title"), "imagem gerada por IA (Gemini)"] if ia else [item.get("title"), item.get("author"), item.get("license"), item.get("url")]
+            linha = " — ".join(x for x in campos if x)
             if linha and linha not in creditos:
                 creditos.append(linha)
 
@@ -70,7 +74,7 @@ def metadados(slug: str) -> dict:
     if fontes:
         partes += ["", "Fontes:", *fontes]
     if creditos:
-        partes += ["", "Imagens de arquivo:", *creditos]
+        partes += ["", "Imagens:", *creditos]
     partes += ["", "Inscreva-se no Camada Extra (@camadaextratv) para mais histórias reais.", "", f"#CamadaExtra {HASHTAGS.get(badge, '#Historia')} #Documentario"]
     descricao = "\n".join(partes)
     if len(descricao) > 5000:  # limite do YouTube: corta os créditos excedentes, nunca os capítulos
@@ -82,6 +86,7 @@ def metadados(slug: str) -> dict:
         "tags": TAGS.get(badge, TAGS["HISTORIA"]),
         "defaultLanguage": "pt-BR",
         "defaultAudioLanguage": "pt-BR",
+        "_ia": usa_ia,  # imagem realista gerada por IA: o YouTube exige o aviso de conteúdo sintético
     }
 
 
@@ -105,6 +110,7 @@ def main() -> int:
     ap.add_argument("--only-thumbnail", action="store_true")
     ap.add_argument("--variant", help="com --only-thumbnail: aplica outra variante (ex.: b)")
     ap.add_argument("--only-comment", action="store_true")
+    ap.add_argument("--quando", help='data e hora exatas em Brasília, ex.: "2026-12-30 11:30" (padrão: próximo horário livre)')
     a = ap.parse_args()
 
     ep = ROOT / "episodes" / a.slug
@@ -144,6 +150,7 @@ def main() -> int:
     print(f"Capa      : {escolhida.relative_to(ROOT) if escolhida else '— (sem capa 16:9!)'}")
     if len(todas) > 1:
         print("Testar e comparar (subir no YouTube Studio): " + ", ".join(str(t.relative_to(ROOT)) for t in todas))
+    print(f"Aviso de IA: {'sim' if meta['_ia'] else 'não'}")
     print(f"Comentário: {ler(ep / 'comentario.txt') or '— (sem comentario.txt)'}")
     if a.dry_run:
         print("\n[DRY-RUN] Nada foi enviado. Descrição:\n" + "-" * 50 + f"\n{meta['description']}\n" + "-" * 50)
@@ -151,7 +158,16 @@ def main() -> int:
 
     creds = P.autenticar()
     yt = P.cliente(creds)
-    quando = P.proximo_horario(datetime.now(timezone.utc) + timedelta(minutes=P.MARGEM_MINUTOS), P.agendamentos(yt), "longo")
+    minimo = datetime.now(timezone.utc) + timedelta(minutes=P.MARGEM_MINUTOS)
+    ocupados = P.agendamentos(yt)
+    if a.quando:
+        quando = datetime.strptime(a.quando, "%Y-%m-%d %H:%M").replace(tzinfo=P.FUSO)
+        if quando < minimo:
+            raise SystemExit(f"--quando {a.quando} já passou ou está perto demais.")
+        if quando.astimezone(timezone.utc) in {o.astimezone(timezone.utc) for o in ocupados}:
+            raise SystemExit(f"--quando {a.quando}: já existe um vídeo agendado nesse horário.")
+    else:
+        quando = P.proximo_horario(minimo, ocupados, "longo")
     print(f"Horário   : {quando:%d/%m/%Y às %H:%M} (Brasília)")
     reg = P.enviar(yt, video, meta, quando)
     reg["formato"] = "longo"

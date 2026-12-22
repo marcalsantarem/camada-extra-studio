@@ -13,7 +13,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 
 | Nº | Assunto | Situação | Data |
 |---|---|---|---|
-| 1 | Por que o Brasil vira o ano de branco? | Aprovado | Qua 30/12/2026 |
+| 1 | Por que o Brasil vira o ano de branco? | Agendado (https://youtu.be/z7807UnTTi8) | Qua 30/12/2026 |
 | 2 | Quem decidiu que o ano começa hoje? | Aprovado | Sex 01/01/2027 |
 | 3 | O túnel do Banco Central de Fortaleza | Aprovado | Seg 04/01/2027 (sugerida) |
 | 4 | O ano sem verão | Aprovado | Qua 06/01/2027 (sugerida) |
@@ -25,7 +25,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 ## Fichas
 
 ### 1. Por que o Brasil vira o ano de branco?
-- **Situação:** Aprovado
+- **Situação:** Agendado
 - **Data:** Qua 30/12/2026
 - **Gancho:** O costume vem da umbanda e do candomblé.
 - **Checagem inicial:** Nos anos 1950, o pai de santo Tata Tancredo levou os rituais para a praia de Copacabana.

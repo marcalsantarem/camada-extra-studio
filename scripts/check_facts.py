@@ -31,6 +31,7 @@ import time
 import html
 import json
 import re
+import subprocess
 import sys
 import unicodedata
 import urllib.error
@@ -172,7 +173,14 @@ def baixar(url: str, cache: Path, offline: bool) -> str:
             raise RuntimeError("página da Wikipedia não encontrada")
     else:
         with _get(url) as r:
-            bruto = r.read(5_000_000).decode(r.headers.get_content_charset() or "utf-8", "replace")
+            dados = r.read(20_000_000)
+            charset = r.headers.get_content_charset() or "utf-8"
+        if dados[:5] == b"%PDF-":  # artigo em PDF: precisa do pdftotext (poppler-utils)
+            texto = subprocess.run(["pdftotext", "-", "-"], input=dados, capture_output=True, check=True, timeout=60).stdout.decode("utf-8", "replace")
+            texto = re.sub(r"-\n(?=[a-zà-ú])", "", texto)
+            f.write_text(texto, encoding="utf-8")
+            return texto
+        bruto = dados[:5_000_000].decode(charset, "replace")
         bruto = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", bruto)
         # a legenda de foto (alt) também é texto da página: guarda antes de tirar as marcações
         bruto = re.sub(r'(?is)<img\b[^>]*?\balt="([^"]+)"[^>]*>', r" \1 ", bruto)
