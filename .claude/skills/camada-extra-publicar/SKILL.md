@@ -1,11 +1,23 @@
 ---
 name: camada-extra-publicar
-description: Etapa final obrigatória após gerar/renderizar qualquer vídeo do Camada Extra e comando direto de envio para o YouTube. Ao terminar um vídeo, apresenta na conversa o arquivo .mp4 final, o título escolhido (≤ 100 caracteres) e o próximo horário livre (12h, 17h ou 20h30, Brasília; 9h especial e 15h curinga só quando pedido), e pergunta explicitamente se já deve publicar ou não. Também permite publicar qualquer vídeo sob demanda quando o usuário pede para enviar/publicar passando o nome ou slug (ex.: "envie <slug>", "publique <nome>.mp4").
+description: Etapa final obrigatória após gerar/renderizar qualquer vídeo do Camada Extra e comando direto de envio para o YouTube. Ao terminar um vídeo, apresenta na conversa o arquivo .mp4 final, o título escolhido (≤ 100 caracteres) e o próximo horário livre (grade semanal de Brasília; especial e curinga só quando pedidos), e pergunta explicitamente se já deve publicar ou não. Também permite publicar qualquer vídeo sob demanda quando o usuário pede para enviar/publicar passando o nome ou slug (ex.: "envie <slug>", "publique <nome>.mp4").
 ---
 
 # Publicação no YouTube — Camada Extra (@camadaextratv)
 
-Usa `scripts/publish_youtube.py`, que consulta a fila real do canal e agenda automaticamente no próximo slot livre (normais: **12:00**, **17:00** ou **20:30**, horário de Brasília, com margem mínima de 30 min). Há também o **especial diário (09:00)** e o **curinga diário (15:00)**, que só são usados quando o usuário pedir explicitamente: `--slot especial` ou `--slot curinga`.
+Usa `scripts/publish_youtube.py`, que consulta a fila real do canal e agenda automaticamente no próximo horário livre do tipo pedido, com margem mínima de 30 min. A grade fica em `GRADE_SEMANAL` no script (horário de Brasília):
+
+| Horário | Seg | Ter | Qua | Qui | Sex | Sáb | Dom |
+|---|---|---|---|---|---|---|---|
+| 08:30 | especial | especial | especial | especial | especial | especial | especial |
+| 11:30 | **longo** | normal | **longo** | normal | **longo** | normal | normal |
+| 16:00 | normal | curinga | normal | curinga | normal | normal | curinga |
+| 20:00 | normal | normal | normal | normal | normal | normal | normal |
+
+- **normal**: automático dos Shorts. **longo**: só vídeos longos (`publish_longo.py`).
+- **especial** e **curinga**: Shorts, só quando o usuário pedir explicitamente (`--slot especial` ou `--slot curinga`).
+- **Datas especiais** (lista `DATAS_ESPECIAIS`) usam outra grade: 08:30 especial, 11:30 normal, 15:00 curinga, 17:00 e 20:30 normais; em segunda, quarta ou sexta, 11:30 é longo e 15:00 é normal. Só inclua datas que o usuário indicar.
+- Um vídeo já na fila a até 1h de um horário ocupa esse horário.
 
 ---
 
@@ -45,7 +57,7 @@ Quando o usuário pedir explicitamente para enviar ou publicar um vídeo pelo no
 2. Ao concluir, devolva ao usuário:
    - A URL publicada (`https://youtu.be/<videoId>`),
    - O título enviado,
-   - A data e hora agendada em Brasília (`12:00`, `17:00` ou `20:30`; `09:00`/`15:00` só com `--slot`).
+   - A data e hora agendada em Brasília (a que o script imprimir).
 
 ---
 
