@@ -83,7 +83,7 @@ Arco: investigacao · Moldura: nenhuma
 Pergunta 1 → cap. 2 · pergunta 2 → cap. 3 · pergunta 3 → cap. 6 · promessa → cap. 5
 
 ## Gancho de comentário
-Se a estrada para o passado existisse, para que ano você iria? 🐎
+Pegou a estrada para o ano passado: o que você faria diferente lá? 🐎
 
 ## Fatos
 Um `fatos.json` por capítulo, com fonte e trecho. Pontos que o roteiro trata com cuidado:

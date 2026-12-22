@@ -79,4 +79,4 @@ Título: "Quem decidiu que o ano começa em 1º de janeiro?"
 | 7:44 | E pensar que o empurrão veio de um muro... que nem chegou a ficar pronto. | ruína da muralha, imagem calma, tela limpa |
 
 ## Comentário fixado do canal
-Se a estrada para o passado existisse, para que ano você iria? 🐎
+Pegou a estrada para o ano passado: o que você faria diferente lá? 🐎
