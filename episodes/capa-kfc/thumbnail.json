@@ -1,0 +1,74 @@
+{
+  "slug": "capa-kfc",
+  "subject": "Japão",
+  "videoTitle": "No Japão, a ceia de Natal é KFC 🍗",
+  "promise": "A campanha de 1974 transformou frango frito na ceia de Natal japonesa.",
+  "storyboard": "episodes/capa-kfc/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: surpresa; arquétipo: prova real (o coronel Sanders)",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-kfc/broll/kf2.jpg",
+            "focus": [
+              0.4,
+              0.1
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/capa-kfc/broll/kf1.jpg",
+            "focus": [
+              0.4,
+              0.5
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.52
+      },
+      "lines": [
+        {
+          "text": "FRANGO"
+        },
+        {
+          "text": "FRITO"
+        }
+      ],
+      "tag": {
+        "text": "CEIA NO JAPÃO",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.2,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 250,
+          "textOffset": [
+            0,
+            0.23
+          ]
+        }
+      }
+    }
+  ]
+}

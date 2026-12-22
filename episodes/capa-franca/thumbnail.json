@@ -1,0 +1,74 @@
+{
+  "slug": "capa-franca",
+  "subject": "França",
+  "videoTitle": "A maior fronteira da França é com o BRASIL 🇧🇷",
+  "promise": "A Guiana Francesa é território francês e tem cerca de 730 km de fronteira com o Amapá.",
+  "storyboard": "episodes/capa-franca/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: contradição; arquétipo: isto × aquilo",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-franca/broll/eif.jpg",
+            "focus": [
+              0.5,
+              0.12
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/capa-franca/broll/o6.jpg",
+            "focus": [
+              0.85,
+              0.5
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.52
+      },
+      "lines": [
+        {
+          "text": "FRANÇA FAZ"
+        },
+        {
+          "text": "FRONTEIRA"
+        }
+      ],
+      "tag": {
+        "text": "COM O BRASIL",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "explorador",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.3,
+              0.985
+            ],
+            "height": 0.19,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 225,
+          "textOffset": [
+            0,
+            0.23
+          ]
+        }
+      }
+    }
+  ]
+}

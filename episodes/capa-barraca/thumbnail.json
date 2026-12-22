@@ -1,0 +1,64 @@
+{
+  "slug": "capa-barraca",
+  "subject": "Barraca",
+  "videoTitle": "Cortaram a barraca por dentro e fugiram a -25°C ❄️",
+  "promise": "Em 1959, nove esquiadores cortaram a própria barraca e fugiram na neve.",
+  "storyboard": "episodes/capa-barraca/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: medo; arquétipo: prova real (a barraca encontrada em 1959)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/capa-barraca/broll/dy1.jpg",
+        "focus": [
+          0.85,
+          0.5
+        ],
+        "zoom": 1.0,
+        "look": "natural"
+      },
+      "lines": [
+        {
+          "text": "BARRACA"
+        },
+        {
+          "text": "RASGADA"
+        }
+      ],
+      "tag": {
+        "text": "POR QUEM ESTAVA DENTRO",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "detetive",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.16,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 225,
+          "textOffset": [
+            0,
+            0.33
+          ],
+          "shade": {
+            "side": "bottom",
+            "strength": 0.6
+          }
+        }
+      }
+    }
+  ]
+}

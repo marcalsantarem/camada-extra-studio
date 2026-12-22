@@ -1,0 +1,75 @@
+{
+  "slug": "capa-napoleao",
+  "subject": "Napoleão",
+  "videoTitle": "Napoleão perdeu uma batalha para COELHOS 🐰",
+  "promise": "Numa caçada em 1807, Napoleão foi cercado por coelhos e recuou.",
+  "storyboard": "episodes/capa-napoleao/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: absurdo; arquétipo: isto × aquilo",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-napoleao/broll/nap.jpg",
+            "focus": [
+              0.56,
+              0.13
+            ],
+            "zoom": 1.75,
+            "look": "natural"
+          },
+          {
+            "src": "episodes/capa-napoleao/broll/coelho2.jpg",
+            "focus": [
+              0.45,
+              0
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.47
+      },
+      "lines": [
+        {
+          "text": "NAPOLEÃO"
+        },
+        {
+          "text": "PERDEU"
+        }
+      ],
+      "tag": {
+        "text": "PARA COELHOS",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "soldado_guerra",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.8,
+              0.985
+            ],
+            "height": 0.17,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 205,
+          "badge": false,
+          "textOffset": [
+            0,
+            0.035
+          ]
+        }
+      }
+    }
+  ]
+}

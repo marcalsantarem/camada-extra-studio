@@ -1,0 +1,74 @@
+{
+  "slug": "capa-romanos",
+  "subject": "Romanos",
+  "videoTitle": "Romanos branqueavam os dentes com URINA 😬",
+  "promise": "Romanos usavam urina, rica em amônia, para clarear os dentes e lavar roupa.",
+  "storyboard": "episodes/capa-romanos/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: nojo; arquétipo: prova real (retrato de Pompeia e latrina de Óstia)",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-romanos/broll/r1.jpg",
+            "focus": [
+              0.5,
+              0.42
+            ],
+            "zoom": 1.15,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/capa-romanos/broll/r2.jpg",
+            "focus": [
+              0.35,
+              0.5
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.52
+      },
+      "lines": [
+        {
+          "text": "URINA"
+        },
+        {
+          "text": "NOS DENTES"
+        }
+      ],
+      "tag": {
+        "text": "COSTUME DOS ROMANOS",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "soldado_romano",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.2,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 235,
+          "textOffset": [
+            0,
+            0.23
+          ]
+        }
+      }
+    }
+  ]
+}

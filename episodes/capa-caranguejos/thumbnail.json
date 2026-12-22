@@ -1,0 +1,74 @@
+{
+  "slug": "capa-caranguejos",
+  "subject": "Ilha",
+  "videoTitle": "O Natal em que a ilha ficou vermelha 🦀",
+  "promise": "Milhões de caranguejos-vermelhos cruzam a Ilha Christmas rumo ao mar.",
+  "storyboard": "episodes/capa-caranguejos/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: assombro; arquétipo: escala absurda",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-caranguejos/broll/cr1.jpg",
+            "focus": [
+              0.5,
+              0.4
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/capa-caranguejos/broll/cr2.jpg",
+            "focus": [
+              0.35,
+              0.6
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.52
+      },
+      "lines": [
+        {
+          "text": "MILHÕES DE"
+        },
+        {
+          "text": "CARANGUEJOS"
+        }
+      ],
+      "tag": {
+        "text": "INVADEM UMA ILHA",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "explorador",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.83,
+              0.985
+            ],
+            "height": 0.16,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 215,
+          "textOffset": [
+            0,
+            0.23
+          ]
+        }
+      }
+    }
+  ]
+}

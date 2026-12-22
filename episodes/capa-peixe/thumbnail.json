@@ -1,0 +1,74 @@
+{
+  "slug": "capa-peixe",
+  "subject": "Peixe",
+  "videoTitle": "O peixe que dorme enterrado esperando a chuva 🐟",
+  "promise": "O peixe pulmonado se enterra na lama seca e respira até a chuva voltar.",
+  "storyboard": "episodes/capa-peixe/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: assombro; arquétipo: objeto absurdo",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-peixe/broll/pin.jpg",
+            "focus": [
+              0.45,
+              0.5
+            ],
+            "zoom": 1.1,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/capa-peixe/broll/mud2.jpg",
+            "focus": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.52
+      },
+      "lines": [
+        {
+          "text": "PEIXE"
+        },
+        {
+          "text": "ENTERRADO"
+        }
+      ],
+      "tag": {
+        "text": "VIVO SEM ÁGUA",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "explorador",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.2,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 235,
+          "textOffset": [
+            0,
+            0.23
+          ]
+        }
+      }
+    }
+  ]
+}

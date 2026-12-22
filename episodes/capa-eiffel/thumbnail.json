@@ -1,0 +1,59 @@
+{
+  "slug": "capa-eiffel",
+  "subject": "Torre Eiffel",
+  "videoTitle": "A Torre Eiffel fica MAIS ALTA no verão 🗼",
+  "promise": "O calor dilata o ferro e a torre cresce alguns centímetros.",
+  "storyboard": "episodes/capa-eiffel/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: surpresa; arquétipo: prova real",
+      "background": {
+        "kind": "image",
+        "src": "episodes/capa-eiffel/broll/eif.jpg",
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "zoom": 1.0
+      },
+      "lines": [
+        {
+          "text": "TORRE EIFFEL"
+        },
+        {
+          "text": "CRESCE"
+        }
+      ],
+      "tag": {
+        "text": "TODO VERÃO",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.2,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 235,
+          "textOffset": [
+            0,
+            0.3
+          ]
+        }
+      }
+    }
+  ]
+}

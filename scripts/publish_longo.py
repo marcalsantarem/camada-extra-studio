@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Publicação agendada de vídeo LONGO (7–10 min, paisagem) no YouTube (@camadaextratv).
 
-Usa o mesmo login, agenda e comentário do publish_youtube.py (Shorts), com metadados de vídeo longo:
+Usa o mesmo login, fila e comentário do publish_youtube.py (Shorts), nos horários "longo" da grade, com metadados de vídeo longo:
   - título: episodes/<slug>/longo.json → "titulo";
   - descrição: episodes/<slug>/descricao.md (abertura sem spoiler) + capítulos (capitulos.txt,
     gerado pelo render_longo.ts) + fontes (fatos.json dos capítulos) + créditos do B-roll + hashtags;
   - capa 16:9: out/thumbs/<slug>/<variante escolhida>_16x9.jpg (thumbnail.json → "chosen");
   - comentário-pergunta: episodes/<slug>/comentario.txt (postado e conferido, ou pendente).
 
-  python3 scripts/publish_longo.py <slug> [--dry-run] [--slot normal|especial|curinga] [--unlisted] [--no-comment]
+  python3 scripts/publish_longo.py <slug> [--dry-run] [--unlisted] [--no-comment]
   python3 scripts/publish_longo.py <slug> --only-thumbnail [--variant b]
   python3 scripts/publish_longo.py <slug> --only-comment
 
@@ -102,7 +102,6 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("slug")
     ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("--slot", choices=list(P.HORARIOS), default="normal")
     ap.add_argument("--unlisted", action="store_true", help="publica já como não listado (sem agendar): só quem tem o link vê")
     ap.add_argument("--force", action="store_true", help="reenvia mesmo com publish.json existente")
     ap.add_argument("--no-comment", action="store_true")
@@ -155,7 +154,7 @@ def main() -> int:
 
     creds = P.autenticar()
     yt = P.cliente(creds)
-    quando = None if a.unlisted else P.proximo_horario(datetime.now(timezone.utc) + timedelta(minutes=P.MARGEM_MINUTOS), P.agendamentos(yt), a.slot)
+    quando = None if a.unlisted else P.proximo_horario(datetime.now(timezone.utc) + timedelta(minutes=P.MARGEM_MINUTOS), P.agendamentos(yt), "longo")
     print(f"Horário   : {quando:%d/%m/%Y às %H:%M} (Brasília)" if quando else "Publicação: não listado (só com o link)")
     reg = P.enviar(yt, video, meta, quando)
     reg["formato"] = "longo"

@@ -1,0 +1,74 @@
+{
+  "slug": "capa-rudolph",
+  "subject": "Rudolph",
+  "videoTitle": "Rudolph foi inventado por uma loja pra vender no Natal 🦌",
+  "promise": "A Montgomery Ward criou Rudolph em 1939 para um livrinho de brinde.",
+  "storyboard": "episodes/capa-rudolph/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: revelação; arquétipo: prova real (desenho de 1948 e a loja)",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-rudolph/broll/rud2.jpg",
+            "focus": [
+              0.62,
+              0.4
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/capa-rudolph/broll/ward.jpg",
+            "focus": [
+              0.35,
+              0.5
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.52
+      },
+      "lines": [
+        {
+          "text": "RUDOLPH É"
+        },
+        {
+          "text": "PROPAGANDA"
+        }
+      ],
+      "tag": {
+        "text": "CRIADO POR UMA LOJA",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.19,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 220,
+          "textOffset": [
+            0,
+            0.23
+          ]
+        }
+      }
+    }
+  ]
+}

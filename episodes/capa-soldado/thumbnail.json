@@ -1,0 +1,64 @@
+{
+  "slug": "capa-soldado",
+  "subject": "Guerra",
+  "videoTitle": "Ele lutou a guerra por 29 anos DEPOIS dela acabar 😱",
+  "promise": "Hiroo Onoda só se rendeu em 1974, 29 anos depois do fim da Segunda Guerra.",
+  "storyboard": "episodes/capa-soldado/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: assombro; arquétipo: prova real (Onoda jovem e na rendição, 1974)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/capa-soldado/broll/ono3.jpg",
+        "focus": [
+          0.5,
+          0.1
+        ],
+        "zoom": 1.0
+      },
+      "lines": [
+        {
+          "text": "29 ANOS"
+        },
+        {
+          "text": "LUTANDO"
+        }
+      ],
+      "tag": {
+        "text": "A GUERRA TINHA ACABADO",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "soldado_guerra",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.99
+            ],
+            "height": 0.15,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 205,
+          "textOffset": [
+            0,
+            0.355
+          ],
+          "badge": false,
+          "shade": {
+            "side": "bottom",
+            "strength": 0.7
+          }
+        }
+      }
+    }
+  ]
+}

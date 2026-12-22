@@ -1,0 +1,74 @@
+{
+  "slug": "capa-noitefeliz",
+  "subject": "Noite Feliz",
+  "videoTitle": "Noite Feliz estreou com um violão na véspera de Natal 🎸",
+  "promise": "A canção estreou em 24 de dezembro de 1818, em Oberndorf, com um violão.",
+  "storyboard": "episodes/capa-noitefeliz/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: curiosidade; arquétipo: prova real (a capela de Oberndorf)",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-noitefeliz/broll/cap.jpg",
+            "focus": [
+              0.5,
+              0.3
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/capa-noitefeliz/broll/gui2.jpg",
+            "focus": [
+              0.5,
+              0.72
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.52
+      },
+      "lines": [
+        {
+          "text": "NOITE"
+        },
+        {
+          "text": "FELIZ"
+        }
+      ],
+      "tag": {
+        "text": "ESTREOU NUM VIOLÃO",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.82,
+              0.985
+            ],
+            "height": 0.17,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 260,
+          "textOffset": [
+            0,
+            0.23
+          ]
+        }
+      }
+    }
+  ]
+}

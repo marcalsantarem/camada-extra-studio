@@ -1,0 +1,64 @@
+{
+  "slug": "capa-basquete",
+  "subject": "Basquete",
+  "videoTitle": "Basquete nasceu com cesta de pêssego e placar de 1 a 0 🏀",
+  "promise": "James Naismith pendurou cestos de pêssego em 1891.",
+  "storyboard": "episodes/capa-basquete/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: surpresa; arquétipo: prova real (o inventor com a bola e o cesto)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/capa-basquete/broll/nai.jpg",
+        "focus": [
+          0.5,
+          0.3
+        ],
+        "zoom": 1.0
+      },
+      "lines": [
+        {
+          "text": "BASQUETE"
+        },
+        {
+          "text": "NASCEU ASSIM"
+        }
+      ],
+      "tag": {
+        "text": "COM CESTO DE PÊSSEGO",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.99
+            ],
+            "height": 0.16,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 235,
+          "textOffset": [
+            0,
+            0.4
+          ],
+          "badge": false,
+          "shade": {
+            "side": "bottom",
+            "strength": 0.6
+          }
+        }
+      }
+    }
+  ]
+}

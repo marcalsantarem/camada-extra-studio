@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Publicação agendada de Shorts no YouTube (@camadaextratv) — slots normais 12h, 17h e 20h30 (Brasília);
-especial diário (9h) e curinga diário (15h) só com --slot.
+"""Publicação agendada de Shorts no YouTube (@camadaextratv) — horários da
+GRADE_SEMANAL (Brasília); especial e curinga só com --slot.
 
 O script:
   1. Resolve o vídeo a partir de um <slug> (out/<slug>.mp4) ou caminho/nome de arquivo .mp4.
   2. Monta título (≤ 100 chars), descrição com créditos de B-roll, tags e categoria a partir
      de episodes/<slug>/storyboard.json (quando existir), permitindo sobrescrever via CLI.
-  3. Consulta a fila do canal (youtube.readonly) e calcula o próximo horário livre (7h ou 18h).
+  3. Consulta a fila do canal (youtube.readonly) e calcula o próximo horário livre da grade.
   4. Envia como privado agendado (publishAt) em blocos de 4 MB e registra em publish.json.
   5. Aplica a capa (thumbnails.set) de out/thumbs/<slug>/ quando existir — 9:16 para Shorts,
      16:9 para vídeo longo (gerada por scripts/render_thumbnail.ts). Falha na capa não
@@ -30,7 +30,7 @@ import json
 import os
 import re
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -66,12 +66,30 @@ except ImportError:  # pragma: no cover
     _RequestsHttp = None
 
 ROOT = Path(__file__).resolve().parent.parent
-# horários (Brasília) em que os vídeos ficam públicos, por tipo
-HORARIOS = {
-    "especial": [(9, 0)],   # especial diário — só com --slot especial
-    "normal": [(12, 0), (17, 0), (20, 30)],  # padrão do agendamento automático
-    "curinga": [(15, 0)],   # curinga diário — só com --slot curinga
+# Grade semanal (Brasília): horário → tipo de vídeo em cada dia, de segunda a domingo.
+# "normal" é o automático dos Shorts; "longo", o dos vídeos longos (publish_longo.py);
+# "especial" e "curinga" são Shorts que só entram com --slot.
+E, N, C, L = "especial", "normal", "curinga", "longo"
+GRADE_SEMANAL = {
+    #          seg ter qua qui sex sáb dom
+    (8, 30):  (E,  E,  E,  E,  E,  E,  E),
+    (11, 30): (L,  N,  L,  N,  L,  N,  N),
+    (16, 0):  (N,  C,  N,  C,  N,  N,  C),
+    (20, 0):  (N,  N,  N,  N,  N,  N,  N),
 }
+# Grade que substitui a semanal nos dias listados em DATAS_ESPECIAIS.
+GRADE_DATAS_ESPECIAIS = {
+    #          seg ter qua qui sex sáb dom
+    (8, 30):  (E,  E,  E,  E,  E,  E,  E),
+    (11, 30): (L,  N,  L,  N,  L,  N,  N),
+    (15, 0):  (N,  C,  N,  C,  N,  C,  C),
+    (17, 0):  (N,  N,  N,  N,  N,  N,  N),
+    (20, 30): (N,  N,  N,  N,  N,  N,  N),
+}
+DATAS_ESPECIAIS: set[str] = {"12-24", "12-25", "12-31", "01-01"}  # "AAAA-MM-DD" (só aquele ano) ou "MM-DD" (todo ano)
+SLOTS_SHORTS = (N, E, C)
+# Vídeo na fila a até 1h de um horário ocupa esse horário (ex.: agendado às 12:00 na grade antiga ocupa 11:30).
+DISTANCIA_MINIMA = timedelta(minutes=60)
 FUSO = ZoneInfo("America/Sao_Paulo")
 MARGEM_MINUTOS = 30
 VIDEOS_CONSULTADOS = 50
@@ -316,15 +334,22 @@ def agendamentos(youtube) -> set[datetime]:
     return ocupados
 
 
+def horarios_do_dia(dia: date, slot: str) -> list[tuple[int, int]]:
+    """Horários do tipo 'slot' nesse dia, pela grade semanal ou pela de datas especiais."""
+    especial = dia.isoformat() in DATAS_ESPECIAIS or f"{dia:%m-%d}" in DATAS_ESPECIAIS
+    grade = GRADE_DATAS_ESPECIAIS if especial else GRADE_SEMANAL
+    return sorted(hora for hora, tipos in grade.items() if tipos[dia.weekday()] == slot)
+
+
 def proximo_horario(depois_de: datetime, ocupados: set[datetime] | None = None, slot: str = "normal") -> datetime:
-    """Primeiro horário do tipo 'slot' em HORARIOS depois de 'depois_de' que não esteja ocupado."""
+    """Primeiro horário livre do tipo 'slot' na grade depois de 'depois_de'."""
     base = depois_de.astimezone(FUSO)
     ocupados = ocupados or set()
     dia = base.date()
     for _ in range(366):
-        for h, m in sorted(HORARIOS[slot]):
+        for h, m in horarios_do_dia(dia, slot):
             candidato = datetime(dia.year, dia.month, dia.day, h, m, tzinfo=FUSO)
-            if candidato > base and candidato not in ocupados:
+            if candidato > base and all(abs(candidato - o) > DISTANCIA_MINIMA for o in ocupados):
                 return candidato
         dia += timedelta(days=1)
     raise RuntimeError("Não achei horário livre.")
@@ -424,8 +449,8 @@ def main() -> int:
     ap.add_argument("--title", help="sobrescreve o título escolhido (máx. 100 caracteres)")
     ap.add_argument("--description", help="sobrescreve a descrição completa")
     ap.add_argument("--dry-run", action="store_true", help="simula metadados e próximo horário sem enviar o vídeo")
-    ap.add_argument("--slot", choices=list(HORARIOS), default="normal",
-                    help="tipo de horário: normal (12h, 17h, 20h30 — padrão), especial (9h) ou curinga (15h)")
+    ap.add_argument("--slot", choices=SLOTS_SHORTS, default="normal",
+                    help="tipo de horário: normal (padrão), especial ou curinga — ver GRADE_SEMANAL")
     ap.add_argument("--force", action="store_true", help="permite reenviar mesmo se episodes/<slug>/publish.json já existir")
     ap.add_argument("--thumbnail", default="auto", help="auto (padrão: out/thumbs/<slug>/), none, ou caminho de um .jpg")
     ap.add_argument("--only-thumbnail", action="store_true", help="só aplica a capa ao vídeo já registrado em publish.json")

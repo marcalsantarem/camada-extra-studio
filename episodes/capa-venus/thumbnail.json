@@ -1,0 +1,59 @@
+{
+  "slug": "capa-venus",
+  "subject": "Vênus",
+  "videoTitle": "Em Vênus, o aniversário chega antes do giro terminar 🪐",
+  "promise": "Vênus leva 225 dias para dar a volta no Sol e 243 para girar em torno de si.",
+  "storyboard": "episodes/capa-venus/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: contradição; arquétipo: objeto absurdo",
+      "background": {
+        "kind": "image",
+        "src": "episodes/capa-venus/broll/PIA00104.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1.0
+      },
+      "lines": [
+        {
+          "text": "ANO"
+        },
+        {
+          "text": "EM VÊNUS"
+        }
+      ],
+      "tag": {
+        "text": "ACABA ANTES DO DIA",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "astronauta",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.97
+            ],
+            "height": 0.27,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 250,
+          "textOffset": [
+            0,
+            0.06
+          ]
+        }
+      }
+    }
+  ]
+}

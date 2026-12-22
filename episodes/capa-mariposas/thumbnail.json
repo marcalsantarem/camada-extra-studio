@@ -1,0 +1,74 @@
+{
+  "slug": "capa-mariposas",
+  "subject": "Mariposas",
+  "videoTitle": "As mariposas acasalavam sempre às 22h no escuro 🦋",
+  "promise": "Mesmo no escuro total, as mariposas mantinham o horário.",
+  "storyboard": "episodes/capa-mariposas/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: mistério; arquétipo: objeto comum com segredo",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/capa-mariposas/broll/mo2.jpg",
+            "focus": [
+              0.5,
+              0.4
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/capa-mariposas/broll/mo4.jpg",
+            "focus": [
+              0.5,
+              0.6
+            ],
+            "zoom": 1.0,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.52
+      },
+      "lines": [
+        {
+          "text": "SEMPRE"
+        },
+        {
+          "text": "ÀS 22H"
+        }
+      ],
+      "tag": {
+        "text": "MARIPOSAS TÊM RELÓGIO",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "detetive",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.2,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 255,
+          "textOffset": [
+            0,
+            0.23
+          ]
+        }
+      }
+    }
+  ]
+}

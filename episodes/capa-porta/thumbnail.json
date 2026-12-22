@@ -1,0 +1,59 @@
+{
+  "slug": "capa-porta",
+  "subject": "Porta do inferno",
+  "videoTitle": "A porta do inferno que ninguém consegue apagar 🔥",
+  "promise": "A cratera de Darvaza, no Turcomenistão, queima há décadas.",
+  "storyboard": "episodes/capa-porta/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: medo; arquétipo: prova real (a cratera à noite)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/capa-porta/broll/porta.jpg",
+        "focus": [
+          0.56,
+          0.5
+        ],
+        "zoom": 1.0
+      },
+      "lines": [
+        {
+          "text": "PORTA"
+        },
+        {
+          "text": "DO INFERNO"
+        }
+      ],
+      "tag": {
+        "text": "ARDE HÁ DÉCADAS",
+        "scale": 0.6
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.96,
+          "textStyle": "flat",
+          "host": {
+            "variant": "explorador",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.985
+            ],
+            "height": 0.22,
+            "outline": "surface",
+            "rotate": 5
+          },
+          "size": 235,
+          "textOffset": [
+            0,
+            0.04
+          ]
+        }
+      }
+    }
+  ]
+}
