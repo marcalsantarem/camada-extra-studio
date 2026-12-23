@@ -16,10 +16,10 @@ import { inOut, mix, outCubic, prog } from "../lib/globo";
 import type { SceneOf } from "../schema/documental.types";
 import { colors, fonts } from "../theme/tokens";
 
-type Props = { caps?: Caption[] };
+export type Props = { caps?: Caption[] };
 /** `ver` recebe t (ms desde o começo da cena) e ms (tempo do vídeo) */
 type Cena = { de: number; ver: (t: number, ms: number) => ReactNode };
-type Som = [arquivo: string, emMs: number, volume?: number];
+export type Som = [arquivo: string, emMs: number, volume?: number];
 
 export const legendasDe = (slug: string): CalculateMetadataFunction<Props> => async () => ({ props: { caps: await fetch(staticFile(`episodes/${slug}/audio/captions.json`)).then((r) => (r.ok ? r.json() : [])) } });
 
@@ -48,15 +48,15 @@ const Terra: React.FC<{ camera: ChaveGlobo[]; sol: [number, number]; rotas?: { p
 );
 
 /** posiciona o bloco: y do centro, em px */
-const Em: React.FC<{ x?: number; y: number; children: ReactNode }> = ({ x, y, children }) => <div style={{ position: "absolute", left: x ?? "50%", top: y, transform: "translate(-50%,-50%)" }}>{children}</div>;
+export const Em: React.FC<{ x?: number; y: number; children: ReactNode }> = ({ x, y, children }) => <div style={{ position: "absolute", left: x ?? "50%", top: y, transform: "translate(-50%,-50%)" }}>{children}</div>;
 /** número grande com legenda, contando até `ate` */
-const Placar: React.FC<{ t: number; ate: number; durMs: number; rotulo: string; prefixo?: string; sufixo?: string; corpo?: number; cor?: string }> = ({ t, ate, durMs, rotulo, prefixo = "", sufixo = "", corpo = 110, cor = colors.surface }) => (
+export const Placar: React.FC<{ t: number; ate: number; durMs: number; rotulo: string; prefixo?: string; sufixo?: string; corpo?: number; cor?: string }> = ({ t, ate, durMs, rotulo, prefixo = "", sufixo = "", corpo = 110, cor = colors.surface }) => (
   <div style={{ textAlign: "center", opacity: prog(t, 0, 250), textShadow: "0 4px 24px rgba(0,0,0,.8)" }}>
     <div style={{ ...titulo, fontSize: corpo, lineHeight: 1, letterSpacing: -2, color: cor, whiteSpace: "nowrap" }}>{prefixo}{num(ate * inOut(prog(t, 0, durMs)))}{sufixo}</div>
     <div style={{ fontFamily: fonts.mono, fontWeight: 600, fontSize: corpo * 0.24, letterSpacing: 1.5, color: colors.surface, opacity: 0.85, marginTop: 12, textTransform: "uppercase", whiteSpace: "nowrap" }}>{rotulo}</div>
   </div>
 );
-const Assinatura: React.FC<{ t: number; tamanho: number }> = ({ t, tamanho }) => (
+export const Assinatura: React.FC<{ t: number; tamanho: number }> = ({ t, tamanho }) => (
   <Ondas t={t + 900}>
     <Centro>
       <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 34 }}>
@@ -66,7 +66,7 @@ const Assinatura: React.FC<{ t: number; tamanho: number }> = ({ t, tamanho }) =>
     </Centro>
   </Ondas>
 );
-const icone = (d: string, cor: string = colors.surface, tam = 130) => <svg width={tam} height={tam} viewBox="0 0 24 24" fill="none" stroke={cor} strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round"><path d={d} /></svg>;
+export const icone = (d: string, cor: string = colors.surface, tam = 130) => <svg width={tam} height={tam} viewBox="0 0 24 24" fill="none" stroke={cor} strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round"><path d={d} /></svg>;
 const RELOGIO = "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3.5 2";
 
 /* ================= RETRATO · 60 s ================= */

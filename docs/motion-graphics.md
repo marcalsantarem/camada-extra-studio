@@ -106,3 +106,5 @@ Cuidados:
 - `Falha`, `Fita` e `Tubo` cansam: no máximo 2 s de efeito forte.
 - Números de `ProximaPalavra` e `RedeNeural` são ilustrativos.
 - Peças de largura fixa encolhem sozinhas em tela estreita (`cabendo`, em `motion.tsx`). No Short, prefira passar `largura` menor e `corpo` maior.
+
+Exemplos em Short (41 s): `MotionZanzibar`, `MotionFarol`, `MotionEliza` e `MotionInvasores`, em `src/compositions/MotionShorts.tsx`. A voz sai de `python3 scripts/audio_pipeline.py motion-<nome> --duracao 41`.
