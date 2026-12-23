@@ -40,6 +40,7 @@ Vídeos feitos no formato antigo (`"capitulo"`, ex.: `origem-natal`): `formato-c
 - **Capítulo 1:** abre direto na imagem mais forte (globo, voo ou foto), sem cartela. As 3 perguntas em `top`, cada uma com **uma imagem própria** e acendendo sua camada; a promessa com um personagem na luz de interrogatório. Tudo em ~16 s.
 - **Demais:** abrem com `title_card` de 2–2,5 s. Depois: situar (globo/foto) → provar (foto/documento) → explicar (maquete) → fechar no gancho, em imagem que combine com o começo do próximo.
 - **Uma maquete principal por capítulo**, voltando com outro ângulo e outra luz; não repita a mesma maquete em capítulos diferentes.
+- **Motion graphics** (`docs/motion-graphics.md`, parâmetros em `docs/motion-catalogo.md`): 1–3 momentos por capítulo, até ~25% do vídeo, para o que foto não mostra: linha do tempo, comparação, conta, mapa com rota ou território, documento refeito. Rabisco, seta e carimbo por cima da foto real vão em `overlays`. Passagem especial (`enter`) só nas viradas, 1 ou 2 por capítulo; o resto continua no cruzamento calmo.
 - **Uma analogia com humor por capítulo**, sempre em maquete e curta (3–5 s).
 - **Pagamento:** a camada paga (`layers.pay`) cai na palavra da resposta, sobre a prova real, com `impacto`.
 - **Último capítulo:** `title_card` com `layer: 4` antes da revelação da promessa. Nos últimos 20 s, imagem calma e sem texto no centro e à direita (tela final do YouTube).
@@ -47,7 +48,7 @@ Vídeos feitos no formato antigo (`"capitulo"`, ex.: `origem-natal`): `formato-c
 ## Antes de entregar
 
 - [ ] Todos os capítulos em `"formato": "documental"`, mesmo `badge` e `arco`, sem música própria
-- [ ] Foto 35–55%, globo 10–30%, maquete 20–40% no vídeo inteiro
+- [ ] Foto 35–55%, globo 10–30%, maquete 20–40%, motion até 25% no vídeo inteiro
 - [ ] Personagem só em maquete; `reconstruction` em tudo que é refeito; crédito em toda foto
 - [ ] Textos ≤ ~5 palavras, entrando antes da voz, com 150–250 ms de vazio entre eles e sem repetir a fala
 - [ ] 4 camadas acesas na abertura; cada pergunta paga uma vez; a promessa paga no clímax

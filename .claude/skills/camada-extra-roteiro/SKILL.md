@@ -168,6 +168,7 @@ O personagem de `assets/characters/` é o apresentador do canal. Nos Shorts ele 
 - **PÁGINA**: documento verdadeiro de perto.
 - **GLOBO**: onde, rota, distância.
 - **MAQUETE**: a conta, o mecanismo, a comparação engraçada. Escreva qual é **o objeto** que carrega a ideia e o que muda nele quando a palavra é falada.
+- **MOTION**: o que é movimento, número ou tela: horas e anos passando, "x em cada y", comparação de tamanho, mapa com rota, documento refeito, conversa com IA, código, jogo. Escolha a peça na tabela de `docs/motion-graphics.md` e escreva o nome dela na linha. Tecnologia, IA, games e curiosidade com número podem ser **Short de motion** (60% ou mais em peças, sem foto obrigatória); os fatos continuam conferidos do mesmo jeito.
 - **Texto no alto:** até ~5 palavras; nome, data ou número. **Regra Facts First:** tudo o que aparece escrito está em `## Fatos` com fonte.
 
 ## Formato do `roteiro.md`
@@ -195,7 +196,7 @@ Candidatos: … / …
 **Escolhido (vai para `comentario.txt`):** "…? 🐜"
 ```
 
-- **Tipo**: `FOTO`, `PÁGINA`, `GLOBO` ou `MAQUETE`.
+- **Tipo**: `FOTO`, `PÁGINA`, `GLOBO`, `MAQUETE` ou `MOTION` (com o nome da peça).
 - **Visual**: o que se vê e o que se move (objeto principal, ponto de interesse da foto, trajeto no globo, `variant` + `pose`).
 - **Som**: `impacto`, `toque`, `passagem`, `subida`, `vento`, `motor`, `clique`, `carimbo`. Trilha: `bgm_quirky` (curioso) ou `bgm_mystery` (suspense). Os efeitos cômicos do estilo antigo não entram.
 - **Imagem (query)**: termos em inglês/francês/português e no idioma original do assunto (nome + lugar + ano; nome do fotógrafo ajuda). Cada linha de FOTO ou PÁGINA vira um item em `broll_queries.json`.
@@ -256,7 +257,7 @@ Erro de data, número ou nome derruba a credibilidade nos comentários. Por isso
 - [ ] 3 versões de ângulos diferentes lidas pelo leitor frio; escolha dele aplicada com as correções, registrada em `## Versões`
 - [ ] Nenhuma pergunta ao usuário no caminho
 - [ ] 75–130 palavras e 30–50 s (até 190 e 75 s só se a história pedir), conferido na `narration.txt`
-- [ ] Tudo cabe no estilo documental vertical: cada linha é FOTO, PÁGINA, GLOBO ou MAQUETE; personagem só em maquete
+- [ ] Tudo cabe no estilo documental vertical: cada linha é FOTO, PÁGINA, GLOBO, MAQUETE ou MOTION; personagem só em maquete
 - [ ] `arco` escolhido pelo assunto (não o mesmo dos 3 últimos episódios); `moldura` `nenhuma`, salvo se passar no teste da moldura (`molduraMotivo` escrito)
 - [ ] `## Ganchos` com 5–8 candidatos de mecanismos diferentes, nota e escolhido; gancho em 3 camadas (imagem + texto na tela + fala)
 - [ ] Loop aberto até ~5s e pago no final (sem isca)

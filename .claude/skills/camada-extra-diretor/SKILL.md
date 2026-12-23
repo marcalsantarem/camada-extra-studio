@@ -10,6 +10,8 @@ Todo Short novo usa o **mesmo estilo do vídeo longo**: escuro, calmo, com cara 
 **Referências (assista à folha e leia o código antes de montar):**
 - `episodes/ano-novo-origem/build_shorts.py` monta os dois Shorts aprovados pelo dono do canal: `ano-novo-origem-previa` (explicação, 79% maquete) e `ano-novo-origem-ponte` (viagem, foto + globo + maquete).
 - `docs/estilo-documental.md`, seção "Shorts": medidas da tela, texto, ritmo, som.
+- `episodes/exemplo-motion/build.py`: Short só com motion graphics. Os quatro aprovados pelo dono do canal (`MotionZanzibar`, `MotionFarol`, `MotionEliza`, `MotionInvasores`) estão em `src/compositions/MotionShorts.tsx`.
+- `docs/motion-graphics.md`: quando usar cada uma das peças de motion e como montar; `docs/motion-catalogo.md`: parâmetros.
 - Campos e limites: `src/schema/documental.types.ts`. Peças prontas: `scripts/doc_kit.py`.
 
 As referências fixam o **estilo** (luz, texto, ritmo, acabamento), não a montagem: cada Short tem maquetes, imagens e ordem próprias, tiradas do assunto.
@@ -34,8 +36,18 @@ As referências fixam o **estilo** (luz, texto, ritmo, acabamento), não a monta
 | `c.pag` | documento verdadeiro de perto | câmera a ~1,5 da página |
 | `c.globo` | onde, rota, distância | `alt` ~1,5× maior que no longo; rótulo 26–34 px; `side="left"` se faltar espaço à direita |
 | `c.maq` | explicar, encenar, fazer a conta | ver abaixo |
+| `c.motion` | tempo, dinheiro, comparação, mapa animado, documento, tela, jogo, IA, código | ver "Motion graphics" |
+| `c.sobre` | circular, apontar ou carimbar uma foto ou globo | um por cena |
 
 `portrait`, `flyover`, `sheet`, `title_card` e a pilha de camadas são só do vídeo longo (o validador barra).
+
+**Motion graphics**
+- **Escolha o caminho antes de montar.** *Documental:* foto, globo e maquete conduzem, com 2–4 momentos de motion. *Motion:* 60% ou mais em peças, com `legenda="falado"`; bom para tecnologia, IA, games, curiosidades com número e histórias sem imagem boa.
+- **A peça vem da fala.** Procure na tabela de `docs/motion-graphics.md` o que a frase diz (horas passando → `Relogio`; "x em cada y" → `Gente`). Peça sem relação com a frase sai.
+- **Sincronize na palavra:** `c.r("palavra")` dentro das peças.
+- **Varie:** nenhuma peça principal duas vezes no mesmo Short nem nos 3 últimos. Passagens especiais (`entra=`) de 3 a 6 tipos, sempre com som.
+- **Área livre:** conteúdo entre 330 e 1.000 px de altura (y de 0,3 a 0,78). Texto dentro da peça com 30 px ou mais: nas de largura fixa, passe `largura` menor e `corpo` maior.
+- `Jornal`, `Trecho`, `Dossie` e `Visor` levam `reconstruction=True`. Jogo, marca e personagem de terceiros nunca são redesenhados.
 
 **Maquete na vertical**
 - **Empilhe, não enfileire:** meses em 3×4, placas uma sobre a outra, balança alta. Largura útil ~3 unidades a 9–10 de distância, com `fov` 38–40.
@@ -63,7 +75,8 @@ As referências fixam o **estilo** (luz, texto, ritmo, acabamento), não a monta
 **Evidência antes de dizer "pronto":** render sem erro, duração e volume conferidos, folha do `.mp4` olhada nesta rodada. O que não foi verificado é dito.
 
 - [ ] `"formato": "documental"`, `"format": "vertical"`; validador sem erros
-- [ ] Pelo menos uma foto ou filme real como prova, com crédito; maquete até ~70%
+- [ ] Pelo menos uma foto ou filme real como prova, com crédito (dispensado no Short de motion, com fatos conferidos); maquete até ~70%
+- [ ] Cada peça de motion mostra o que a frase diz, cabe no quadro e entra na palavra certa
 - [ ] Personagem só em maquete, inteiro no quadro, sem placa nem legenda por cima
 - [ ] Primeiro quadro entrega o gancho sozinho; final volta à abertura
 - [ ] Revisor frio do vídeo mudo entendeu a história (nota ≥ 8 ou aviso na entrega)

@@ -1,4 +1,5 @@
 import { z } from "zod";
+import catalogo from "./motion.catalogo.json";
 import { ARCOS, Credit, HOST_MOVEMENTS, HOST_VARIANTS } from "./storyboard.types";
 
 /**
@@ -19,10 +20,15 @@ const Chaves = z.array(z.object({ atMs: Ms, value: z.number() })).min(1);
 
 export const DOC_VARIANTS = [...HOST_VARIANTS, "piloto"] as const;
 
+/** passagem de uma cena para a outra; sem "enter", as duas se cruzam como sempre. `cobre:*` tampa a tela com formas no meio da troca. */
+export const PASSAGENS = ["chicote", "zoom", "giro", "falha", "tinta", "blocos", "cobre:liquido", "cobre:faixas", "cobre:diagonal", "cobre:quadrados", "cobre:circulos", "cobre:iris", "cobre:leque", "cobre:queima"] as const;
+const Entrada = z.object({ type: z.enum(PASSAGENS), durationMs: z.number().int().min(300).max(1600).optional().describe("padrão: 520; cobre:* 960. O meio cai no startMs da cena"), colors: z.array(Color).min(1).max(4).optional().describe("cores das formas de cobre:*") });
+
 const Base = z.object({
   id: z.string(),
   startMs: Ms,
   endMs: Ms,
+  enter: Entrada.optional(),
   /** mostra "ILUSTRAÇÃO" no canto: obrigatório quando a cena parece um registro do fato (avião na pista, documento refeito). */
   reconstruction: z.boolean().default(false),
   note: z.string().optional(),
@@ -184,7 +190,30 @@ const TitleCard = Base.extend({
   eyebrow: z.string().optional().describe("padrão: o selo do canal (ex.: [ + HISTÓRIA ])"),
 });
 
-export const DocScene = z.discriminatedUnion("sceneType", [Photo, Portrait, Flyover, Page, Globe, Maquette, Sheet, TitleCard]);
+export const PECAS = Object.keys(catalogo) as [string, ...string[]];
+/**
+ * Uma peça da biblioteca de motion graphics. Nomes e parâmetros: docs/motion-catalogo.md (gerado do código).
+ * ATENÇÃO: dentro de `props`, todo tempo (emMs, atMs, marcaMs…) conta a partir da ENTRADA DA PEÇA, não do início do vídeo.
+ * Onde a peça pede conteúdo ou função, use um objeto com "$" (ver docs/motion-graphics.md, "No storyboard").
+ */
+export const Peca = z.object({
+  piece: z.enum(PECAS),
+  props: z.record(z.string(), z.any()).default({}),
+  /** centro da peça no quadro (0–1). Peça de tela cheia ignora, a não ser que mude do padrão. */
+  x: z.number().min(-0.5).max(1.5).default(0.5),
+  y: z.number().min(-0.5).max(1.5).default(0.5),
+  scale: z.number().min(0.1).max(5).default(1),
+});
+/** Cena inteira de motion graphics: camadas desenhadas em ordem, a última por cima. */
+const Motion = Base.extend({
+  sceneType: z.literal("motion"),
+  background: z.enum(["escuro", "papel", "losangos", "nenhum"]).default("escuro").describe("some atrás das peças de tela cheia"),
+  layers: z.array(Peca.extend({ fromMs: Ms.default(0), untilMs: Ms.optional() })).min(1).describe("fromMs/untilMs contam a partir do começo da cena"),
+});
+/** Peça solta por cima das cenas (rabisco numa foto, seta, carimbo, tarjas de cinema). Tempos em ms do vídeo. */
+const Sobreposta = Peca.extend({ startMs: Ms, endMs: Ms });
+
+export const DocScene = z.discriminatedUnion("sceneType", [Photo, Portrait, Flyover, Page, Globe, Maquette, Sheet, TitleCard, Motion]);
 
 export const DocText = z.object({
   /** bottom: canto inferior esquerdo (padrão, sobre foto/globo); top: centro no alto (perguntas); free: x,y em pixels de 1280×720. */
@@ -232,6 +261,8 @@ export const Documental = z
     }),
     /** legenda na tela. Padrão desligado: no longo, a legenda é a do YouTube e o quadro fica limpo. */
     burnedCaptions: z.boolean().default(false),
+    /** estilo da legenda queimada. "falado": frases grandes no alto, palavra por palavra (dispensa texts em "top"). */
+    captionStyle: z.enum(["padrao", "falado"]).default("padrao"),
     /** palavras coloridas na legenda queimada. */
     emphasis: z.array(z.object({ word: z.string(), color: z.enum(["primary", "accent"]) })).default([]),
     /**
@@ -248,6 +279,9 @@ export const Documental = z
       .default({ already: 0, alreadyPaid: [], lightAt: [], pay: [] }),
     scenes: z.array(DocScene).min(1),
     texts: z.array(DocText).default([]),
+    overlays: z.array(Sobreposta).default([]),
+    /** efeitos gravados de assets/sfx (nome sem .mp3), somados aos sounds sintéticos. */
+    sfx: z.array(z.object({ file: z.string(), atMs: Ms, volume: z.number().min(0).max(1).default(0.25) })).default([]),
     sounds: z.array(z.object({ id: z.enum(DOC_SOUNDS), atMs: Ms, durationMs: Ms.optional(), volume: z.number().min(0).max(2).default(1) })).default([]),
   })
   .superRefine((sb, ctx) => {
@@ -259,6 +293,7 @@ export const Documental = z
     if (sb.scenes[0].startMs !== 0) ctx.addIssue({ code: "custom", path: ["scenes", 0], message: "primeira cena deve começar em 0" });
     if (sb.scenes[sb.scenes.length - 1].endMs !== sb.durationMs) ctx.addIssue({ code: "custom", path: ["durationMs"], message: "durationMs ≠ fim da última cena" });
     if (sb.layers.already + sb.layers.lightAt.length > 4) ctx.addIssue({ code: "custom", path: ["layers"], message: "são no máximo 4 camadas" });
+    sb.overlays.forEach((o, i) => { if (o.endMs <= o.startMs) ctx.addIssue({ code: "custom", path: ["overlays", i], message: `${o.piece}: endMs <= startMs` }); });
     sb.texts.forEach((t, i) => {
       if (t.endMs <= t.startMs) ctx.addIssue({ code: "custom", path: ["texts", i], message: `texto "${t.text}": endMs <= startMs` });
       if (t.text.includes("{n}") !== !!t.counter) ctx.addIssue({ code: "custom", path: ["texts", i], message: `texto "${t.text}": {n} e counter andam juntos` });
@@ -269,6 +304,7 @@ export type DocumentalSpec = z.output<typeof Documental>;
 export type DocSceneSpec = z.output<typeof DocScene>;
 export type SceneOf<T extends DocSceneSpec["sceneType"]> = Extract<DocSceneSpec, { sceneType: T }>;
 export type MaquetteObjectSpec = z.output<typeof MaquetteObject>;
+export type PecaSpec = z.output<typeof Peca>;
 export type DocTextSpec = z.output<typeof DocText>;
 
 /** quadro de trabalho em pixels */

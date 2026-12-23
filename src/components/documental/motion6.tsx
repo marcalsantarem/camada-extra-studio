@@ -14,6 +14,7 @@ const digita = (s: string, t: number, de: number, msLetra: number) => s.slice(0,
 const resto = (a: number, n: number) => ((a % n) + n) % n;
 
 /* ---------- programação ---------- */
+/** janela de aplicativo vazia, para pôr qualquer conteúdo dentro */
 const JanelaCru: React.FC<{ t: number; titulo: string; largura: number; altura: number; children: ReactNode }> = ({ t, titulo: ti, largura, altura, children }) => <div style={{ width: largura, height: altura, borderRadius: 18, background: JANELA, border: "1.5px solid #2C3546", boxShadow: "0 40px 90px rgba(0,0,0,.6)", overflow: "hidden", transform: `scale(${mix(0.9, 1, outBack(prog(t, 0, 380), 1))})`, opacity: prog(t, 0, 200) }}><div style={{ height: 52, background: "#1A212E", display: "flex", alignItems: "center", gap: 11, padding: "0 22px" }}>{["#FF5F57", "#FEBC2E", "#28C840"].map((c) => <span key={c} style={{ width: 16, height: 16, borderRadius: 9, background: c }} />)}<span style={{ ...MONO, fontSize: 20, color: "#93A0B4", marginLeft: 16 }}>{ti}</span></div><div style={{ position: "relative", height: altura - 52, overflow: "hidden" }}>{children}</div></div>;
 
 const RE = /(\/\/.*|#.*)|("[^"]*"?|'[^']*'?)|\b(const|let|function|return|if|else|for|while|import|from|def|class|new|true|false|in|and|not|async|await)\b|\b(\d+(?:\.\d+)?)\b|(\w+)(?=\()/g;

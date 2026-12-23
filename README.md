@@ -63,11 +63,12 @@ src/theme/          tokens.ts (paleta, fontes, céus), safeZones.ts
 src/schema/         storyboard.types.ts e documental.types.ts (Zod) + .schema.json (npm run schema)
 src/components/     characters/ (StickBean 3D e 2D, PropWithFace), world/ (céu, câmera, cenários, placas, partículas),
                     broll/ (ArchivalBRollScene, LayerWipeTransition), overlay/ (legendas, selo, safe zones)
-src/compositions/   CamadaExtraDocumental.tsx (Shorts e longos; componentes em src/components/documental/), CamadaExtraShort.tsx (estilo antigo)
+src/compositions/   CamadaExtraDocumental.tsx (Shorts e longos; componentes em src/components/documental/, biblioteca de motion em biblioteca.tsx), CamadaExtraShort.tsx (estilo antigo)
 scripts/            audio_pipeline.py, fetch_sfx.py, fetch_broll.py, acervo_add.py, openverse_register.py, validate_storyboard.ts, qa_contact_sheet.ts, render.ts
 assets/             brand/, sfx/ (20 SFX CC0), bgm/ (2 trilhas CC0), acervo/ (fotos/filmes do canal, ver acervo_add.py), CREDITS.md
 episodes/<slug>/    roteiro, narração, legendas, B-roll e storyboard de cada vídeo
-docs/               estilo-documental.md (visual do canal), style-guide-camada-extra.md (narrativa; visual antigo) + análise das referências
+docs/               estilo-documental.md (visual do canal), style-guide-camada-extra.md (narrativa; visual antigo) + análise das referências;
+                    motion-graphics.md (biblioteca de motion: quando usar) e motion-catalogo.md (parâmetros, gerado)
 .claude/skills/     skills externas (threejs-*, rea-video, watch, shot-director) e próprias (camada-extra-*)
 ```
 

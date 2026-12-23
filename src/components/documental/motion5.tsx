@@ -174,6 +174,7 @@ export const Passagem: React.FC<{ t: number; durMs?: number; tipo: "chicote" | "
 
 /* ---------- jogos (arte própria: nenhum personagem ou marca de terceiros) ---------- */
 const COR: Record<string, string> = { K: "#15131F", B: "#F7F3EA", R: "#EF4444", D: "#2B4C7E", Y: "#FFC93C", O: "#D98A1F", G: "#3DB55D", V: "#1F7A45", M: "#8A4B2A", C: "#6BD3FF", W: "#FFFFFF", P: "#B85CFF" };
+/** desenho em pixels a partir de linhas de texto; letras = cores (G verde, Y amarelo, C ciano, R vermelho, W branco, K preto, B creme, P roxo; ponto = vazio) */
 export const Pixel: React.FC<{ mapa: string[]; px: number; style?: CSSProperties }> = ({ mapa, px, style }) => <svg width={mapa[0].length * px} height={mapa.length * px} viewBox={`0 0 ${mapa[0].length} ${mapa.length}`} shapeRendering="crispEdges" style={style}>{mapa.flatMap((l, y) => [...l].map((c, x) => COR[c] && <rect key={`${x}-${y}`} x={x} y={y} width={1.03} height={1.03} fill={COR[c]} />))}</svg>;
 const CORPO = ["...KKKKKK...", "..KBBBBBBK..", ".KBBBBBBBBK.", ".KBBBBKBKBK.", ".KBBBBKBKBK.", ".KBBBBBBBBK.", "..KBBBBBBK..", "..KRRRRRRK..", ".KRRRRRRRRK.", "..KDDDDDDK.."];
 const PERNAS = [["..KDDKKDDK..", "..KK....KK.."], ["...KDDDDK...", "...KKKKK...."], [".KDDK..KDDK.", ".KK.....KK.."], ["...KDDDDK...", "....KKKKK..."]];

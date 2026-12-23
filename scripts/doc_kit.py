@@ -56,6 +56,18 @@ def muralha(n, raio, t0=0, dt=0, h=.5, falta=(), **k):
     return out
 
 
+# ---- motion graphics (docs/motion-graphics.md; nomes e parâmetros em docs/motion-catalogo.md)
+def P(peca, x=.5, y=.5, s=1, ini=0, fim=None, **props):
+    """peça da biblioteca. Tempos em props contam da ENTRADA DA PEÇA; `ini`/`fim` (quando ela entra e sai), do começo da cena: use c.r("palavra")"""
+    return dict(piece=peca, props=props, x=x, y=y, scale=s, **({"fromMs": int(ini)} if ini else {}), **({"untilMs": int(fim)} if fim else {}))
+def boneco(v="padrao", pose="parado", altura=400, flip=False): return {"$": "boneco", "variant": v, "pose": pose, "altura": altura, "flip": flip}
+def txt(t, corpo=48, cor="#F4EFE6"): return {"$": "texto", "texto": t, "corpo": corpo, "cor": cor}
+def fundo(cor): return {"$": "cor", "cor": cor}
+def grupo(*itens): return {"$": "camadas", "itens": list(itens)}
+def caminho(*k): return {"$": "caminho", "chaves": [dict(atMs=int(a), valor=v) for a, v in k]}
+def valor(*k): return {"$": "valor", "chaves": [dict(atMs=int(a), valor=v) for a, v in k]}
+
+
 def _n(p): return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", p.lower()).encode("ascii", "ignore").decode())
 
 
@@ -65,10 +77,10 @@ class Short:
     Imagens: as do inventário do Short (broll/manifest.json), pelo nome do arquivo sem extensão.
     Short tirado de um vídeo longo: longo="<slug do longo>" usa episodes/<longo>/imagens + creditos.json.
     """
-    def __init__(s, slug, titulo, arco, badge="HISTORIA", emphasis=(), bgm="bgm_quirky", volume=.13, longo=None):
+    def __init__(s, slug, titulo, arco, badge="HISTORIA", emphasis=(), bgm="bgm_quirky", volume=.13, longo=None, legenda="padrao"):
         s.slug, s.titulo, s.arco, s.badge, s.emphasis, s.longo = slug, titulo, arco, badge, emphasis, longo
         s.bgm = dict(id=bgm, volume=volume)
-        s.sc, s.tx, s.so, s.usadas = [], [], [], {}
+        s.sc, s.tx, s.so, s.usadas, s.sobre_, s.sfx, s.legenda = [], [], [], {}, [], [], legenda
         s.p = f"episodes/{slug}/"
         s.fala = json.loads((ROOT / s.p / "audio/captions.json").read_text())
         if longo and (ROOT / f"episodes/{longo}/creditos.json").exists():
@@ -84,7 +96,12 @@ class Short:
         if len(achadas) < n: raise SystemExit(f'{s.slug}: "{palavra}" ({n}ª vez) não está em captions.json')
         return achadas[n - 1]["endMs" if fim else "startMs"]
     def ini(s): return s.sc[-1]["endMs"] if s.sc else 0
-    def add(s, i, b, tipo, **k): s.sc.append(dict(id=i, sceneType=tipo, startMs=s.ini(), endMs=b, **k))
+    def r(s, palavra, n=1, fim=False):
+        """igual a t(), mas contado do começo da cena que está sendo montada (para os tempos dentro das peças)"""
+        return s.t(palavra, n, fim) - s.ini()
+    def add(s, i, b, tipo, entra=None, **k):
+        if entra: k["enter"] = dict(type=entra) if isinstance(entra, str) else entra
+        s.sc.append(dict(id=i, sceneType=tipo, startMs=s.ini(), endMs=b, **k))
     def _img(s, f):
         if f not in s.fotos: raise SystemExit(f'{s.slug}: imagem "{f}" não está no inventário ({", ".join(s.fotos) or "vazio"})')
         s.usadas[f] = s.fotos[f]
@@ -100,10 +117,21 @@ class Short:
     def maq(s, i, b, p, q, t, objs, base=None, mood=None, u=None, **k):
         """maquete: a câmera vai de p a q olhando de t para u"""
         s.add(i, b, "maquette", camera=cam(s.ini(), b, p, q, t, u), objects=objs, **({"base": base} if base else {}), **({"mood": mood} if mood else {}), **k)
+    def figura(s, f, x=.5, y=.5, zoom=1):
+        """foto do inventário para usar dentro de uma peça (vai com o crédito)"""
+        d = s._img(f)
+        return {"$": "foto", "src": d["image"], "credit": d["credit"], "x": x, "y": y, "zoom": zoom}
+    def motion(s, i, b, *camadas, fundo="escuro", **k):
+        """cena de motion graphics: camadas P(...) em ordem, a última por cima"""
+        s.add(i, b, "motion", background=fundo, layers=list(camadas), **k)
+    def sobre(s, a, b, peca):
+        """peça P(...) por cima das cenas, de a até b (ms do vídeo)"""
+        s.sobre_.append(dict({k: v for k, v in peca.items() if k not in ("fromMs", "untilMs")}, startMs=int(a), endMs=int(b)))
+    def efeito(s, arquivo, ms, volume=.25): s.sfx.append(dict(file=arquivo, atMs=max(0, int(ms)), volume=volume))
     def salva(s):
         sb = dict(slug=s.slug, title=s.titulo, formato="documental", format="vertical", **({"longo": s.longo} if s.longo else {}), badge=s.badge, arco=s.arco, durationMs=s.sc[-1]["endMs"],
                   audio=dict(narration=s.p + "audio/narration.mp3", captions=s.p + "audio/captions.json", ambience=s.p + "audio/ambiente.wav"),
-                  bgm=s.bgm, burnedCaptions=True, emphasis=[dict(word=w, color=c) for w, c in s.emphasis], scenes=s.sc, texts=s.tx, sounds=s.so)
+                  bgm=s.bgm, burnedCaptions=True, emphasis=[dict(word=w, color=c) for w, c in s.emphasis], scenes=s.sc, texts=s.tx, sounds=s.so, **({"captionStyle": s.legenda} if s.legenda != "padrao" else {}), **({"overlays": s.sobre_} if s.sobre_ else {}), **({"sfx": s.sfx} if s.sfx else {}))
         if s.herdadas:  # no Short independente o manifesto é o do inventário (fetch_broll.py): não mexer
             (ROOT / s.p / "broll").mkdir(exist_ok=True)
             (ROOT / s.p / "broll/manifest.json").write_text(json.dumps({f"{f}.jpg": c for f, c in s.usadas.items()}, ensure_ascii=False, indent=1) + "\n")

@@ -75,13 +75,14 @@ if (docs.length && sbs.length) errors.push('não misture "documental" e "capitul
 if (docs.length === longo.capitulos.length) {
   const total = docs.reduce((t, s) => t + s.durationMs, 0);
   if (total < faixa[0] * 60_000 || total > faixa[1] * 60_000) errors.push(`duração total ${marca(total / 1000)} fora de ${faixa[0]}–${faixa[1]} min`);
-  const soma = { foto: 0, globo: 0, maquete: 0 };
+  const soma = { foto: 0, globo: 0, maquete: 0, motion: 0 };
   const cenarios = new Map<string, string>();
   for (const sb of docs)
     for (const s of sb.scenes) {
       const d = s.endMs - s.startMs;
       if (["photo", "portrait", "flyover", "page"].includes(s.sceneType)) soma.foto += d;
       if (s.sceneType === "globe") soma.globo += d;
+      if (s.sceneType === "motion") soma.motion += d;
       if (s.sceneType === "maquette") {
         soma.maquete += d;
         // mesma maquete em dois capítulos cansa: o conjunto de objetos identifica a cena
@@ -95,6 +96,7 @@ if (docs.length === longo.capitulos.length) {
   if (p(soma.foto) < 35) warnings.push(`foto real em ${p(soma.foto)}% do vídeo (meta 35–55%)`);
   if (p(soma.maquete) > 40) warnings.push(`maquetes em ${p(soma.maquete)}% do vídeo (meta 20–40%): o 3D apoia, não conduz`);
   if (p(soma.globo) > 35) warnings.push(`globo em ${p(soma.globo)}% do vídeo (meta 10–30%)`);
+  if (p(soma.motion) > 25) warnings.push(`motion graphics em ${p(soma.motion)}% do vídeo (meta até 25%): entram para explicar e dar ritmo, a foto conduz`);
   // camadas: 3 perguntas + 1 promessa na abertura; cada pergunta é paga uma vez; o estado passa de capítulo em capítulo
   let acesas = 0;
   let pagas: number[] = [];
@@ -107,7 +109,7 @@ if (docs.length === longo.capitulos.length) {
     if (i > 0 && sb.scenes[0].sceneType !== "title_card") warnings.push(`${sb.slug}: abra o capítulo com a cartela (title_card)`);
   });
   for (const n of [1, 2, 3]) if (pagas.filter((x) => x === n).length !== 1) errors.push(`a pergunta ${n} precisa ser paga em exatamente um capítulo (layers.pay)`);
-  console.log(`Longo documental ${slug}: ${docs.length} capítulos, ${marca(total / 1000)}, foto ${p(soma.foto)}% · globo ${p(soma.globo)}% · maquete ${p(soma.maquete)}%`);
+  console.log(`Longo documental ${slug}: ${docs.length} capítulos, ${marca(total / 1000)}, foto ${p(soma.foto)}% · globo ${p(soma.globo)}% · maquete ${p(soma.maquete)}% · motion ${p(soma.motion)}%`);
 }
 
 if (sbs.length === longo.capitulos.length) {

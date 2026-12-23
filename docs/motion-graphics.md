@@ -1,5 +1,41 @@
 # Motion graphics 2D reutilizáveis
 
+## No storyboard
+
+A biblioteca faz parte do formato documental (Short e vídeo longo). Este arquivo diz **quando** usar cada peça; os **parâmetros** de todas estão em `motion-catalogo.md` (gerado do código por `npm run schema`). Exemplo completo: `episodes/exemplo-motion/build.py`.
+
+| Recurso | No JSON | No kit (`scripts/doc_kit.py`) |
+|---|---|---|
+| Cena inteira de motion | `sceneType: "motion"`, `background`, `layers[]` | `c.motion("id", fim, P("Relogio", de=540, ate=600, durMs=1200), fundo="escuro")` |
+| Peça por cima de foto, globo ou maquete | `overlays[]` | `c.sobre(inicio, fim, P("Rabisco", x=.5, y=.4, largura=300, altura=200))` |
+| Passagem entre cenas | `enter: { type }` na cena que entra | `entra="chicote"` em `c.foto`, `c.globo`, `c.maq` ou `c.motion` |
+| Texto falado grande no alto | `captionStyle: "falado"` | `Short(..., legenda="falado")` |
+| Efeito gravado (`assets/sfx`) | `sfx[]` | `c.efeito("ding_idea", ms, .25)` |
+
+**Tempos.** Dentro de `props`, tudo conta da **entrada da peça**, não do início do vídeo. No kit, `c.r("palavra")` dá o tempo da palavra contado do começo da cena. Peça que entra depois (`ini=`, `fromMs`): desconte esse valor.
+
+**Conteúdo dentro de uma peça** (tela do `Celular`, foto do `Jornal`, lados da `Balanca`):
+
+| Objeto | Kit |
+|---|---|
+| `{"$":"foto","src","credit","x","y","zoom"}` | `c.figura("nome_no_inventario")` |
+| `{"$":"boneco","variant","pose","altura","flip"}` | `boneco("detetive", "apontando", 500)` |
+| `{"$":"texto","texto","corpo","cor"}` | `txt("SORTE", 32)` |
+| `{"$":"cor","cor"}` | `fundo("#12303A")` |
+| `{"$":"camadas","itens":[peças]}` | `grupo(P(...), P(...))` |
+| `{"$":"caminho","chaves":[{"atMs","valor"}]}` onde o catálogo pede **caminho** (`onde`, `cortes`, `vivos`) | `caminho((0, [300, 300]), (1500, [900, 400]))` |
+| `{"$":"valor","chaves":[...]}` para um número comum que muda no tempo (`Falha.forca`) | `valor((0, 0), (500, .9))` |
+
+**Passagens:** `chicote`, `zoom`, `giro`, `falha`, `tinta`, `blocos` e `cobre:` + `liquido`, `faixas`, `diagonal`, `quadrados`, `circulos`, `iris`, `leque`, `queima`. O meio cai no começo da cena. Com globo ou maquete, só `chicote` ou `cobre:*` (as outras pesam no render).
+
+**Regras**
+- `Jornal`, `Trecho`, `Dossie`, `Visor`, `GraficoPapel` e `GraficoMercado` parecem registro verdadeiro: `reconstruction: true` é obrigatório.
+- Foto dentro de peça leva crédito, como qualquer foto. Personagem continua fora de foto real que serve de prova.
+- `docs/motion-catalogo.md`, `motion.catalogo.json` e os schemas nunca são editados à mão.
+- **Peça nova:** escreva em `motionN.tsx` com um comentário `/** */`, ponha em `TELA_CHEIA` ou `SOLTAS` (`biblioteca.tsx`) e rode `npm run schema`.
+
+## As peças
+
 Peças em `src/components/documental/motion.tsx` e `motion2.tsx`. O movimento foi estudado em 40 referências do Pinterest (parte da segunda leva só como imagem parada); desenho, cores e fontes são do canal. Não copiar logotipos, marcas nem arte das referências.
 
 Amostra em vídeo de todas:
@@ -58,7 +94,7 @@ Exemplos completos: `MotionMinuto` (retrato, 60 s) e `MotionCabo` (paisagem, 120
 
 **Limites:** números dos gráficos `GraficoPapel` e `GraficoMercado` são cenário: a linha não representa dados. Para dado real, use valores e fonte verdadeiros. Marque a cena como `"reconstruction": true`.
 
-**Ainda não ligadas ao storyboard:** hoje só se usam em código React. O `sceneType` correspondente não existe em `documental.types.ts`.
+**Ligadas ao storyboard:** veja "No storyboard", abaixo.
 
 ## Terceira leva: papel, tempo, mapas, transições e comparações
 
@@ -106,5 +142,7 @@ Cuidados:
 - `Falha`, `Fita` e `Tubo` cansam: no máximo 2 s de efeito forte.
 - Números de `ProximaPalavra` e `RedeNeural` são ilustrativos.
 - Peças de largura fixa encolhem sozinhas em tela estreita (`cabendo`, em `motion.tsx`). No Short, prefira passar `largura` menor e `corpo` maior.
+
+Cenas desenhadas para os Shorts aprovados (`motion7.tsx`): `Navios`, `Palacio`, `Coroa`, `Xicara`, `Farol`, `Chuva`, `CapaChuva`, `Fosforo`, `Porta`, `Provavel`, `Invasao`.
 
 Exemplos em Short (41 s): `MotionZanzibar`, `MotionFarol`, `MotionEliza` e `MotionInvasores`, em `src/compositions/MotionShorts.tsx`. A voz sai de `python3 scripts/audio_pipeline.py motion-<nome> --duracao 41`.

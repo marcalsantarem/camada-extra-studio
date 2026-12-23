@@ -125,12 +125,12 @@ Fecha com: "…" (gancho para o cap. 2)
 ## Versões
 ## Gancho de comentário
 ```
-`Tipo` (as cenas do motor): FOTO, RETRATO, VOO (sobre foto de paisagem com horizonte), PÁGINA (documento verdadeiro de perto), GLOBO, MAQUETE (3D, com ou sem personagem), FICHA (documento refeito), TÍTULO (cartela do capítulo).
+`Tipo` (as cenas do motor): FOTO, RETRATO, VOO (sobre foto de paisagem com horizonte), PÁGINA (documento verdadeiro de perto), GLOBO, MAQUETE (3D, com ou sem personagem), MOTION (peça de `docs/motion-graphics.md`, com o nome dela), FICHA (documento refeito), TÍTULO (cartela do capítulo).
 Em "Na tela", escreva depois de `texto:` o que aparece escrito: ≤ 5 palavras, um nome, data ou número que a fala menciona, sem repetir a frase.
 
 ## Divisão visual (o diretor detalha)
 
-- Foto real 35–55% do tempo, globo 10–30%, maquete 20–40%. A foto prova, o globo situa, a maquete explica.
+- Foto real 35–55% do tempo, globo 10–30%, maquete 20–40%, motion graphics até 25%. A foto prova, o globo situa, a maquete explica.
 - Personagem só em maquete: apresentar, apontar ou viver a analogia. Nunca sobre a foto que prova algo.
 - Em `broll_queries.json`, peça **paisagens, lugares, objetos, retratos e documentos** em alta resolução (≥ 1600 px, horizontais): 5–8 por capítulo.
 - Cada capítulo (menos o 1º) abre com uma **cartela** curta (2–2,5 s) com o título do capítulo — vira o marco visual do capítulo.

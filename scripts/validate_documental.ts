@@ -10,6 +10,7 @@ import * as THREE from "three";
 import geo from "../assets/globo/geo.json";
 import { globeCamera, lonLat, mix3, project, span, type V3 } from "../src/lib/globo";
 import { modelIds } from "../src/lib/modelCatalog";
+import { conferePeca, pecasUsadas } from "./motion_tipos";
 import { Documental, type DocSceneSpec, type DocTextSpec, quadro } from "../src/schema/documental.types";
 
 const ROOT = resolve(import.meta.dirname, "..");
@@ -58,6 +59,16 @@ for (const s of sb.scenes) {
     }
 }
 
+// peças de motion graphics: nome, parâmetros, arquivos e efeitos gravados
+for (const s of sb.scenes)
+  if (s.sceneType === "motion")
+    s.layers.forEach((c, i) => {
+      errors.push(...conferePeca(c, `cena ${s.id}, camada ${i + 1}:`));
+      if (c.fromMs >= s.endMs - s.startMs) errors.push(`cena ${s.id}: ${c.piece} entra (fromMs ${c.fromMs}) depois do fim da cena; fromMs conta do começo da cena`);
+    });
+for (const o of sb.overlays) errors.push(...conferePeca(o, `overlay em ${s1(o.startMs)}:`));
+for (const x of sb.sfx) arquivo(`assets/sfx/${x.file}.mp3`, `efeito em ${s1(x.atMs)}`);
+
 // 2) reconstrução tem de ser identificada; prova é prova
 for (const s of sb.scenes) {
   if (s.sceneType === "sheet" && !s.reconstruction) errors.push(`cena ${s.id}: documento refeito precisa de "reconstruction": true (selo ILUSTRAÇÃO)`);
@@ -65,19 +76,36 @@ for (const s of sb.scenes) {
   if (s.sceneType === "maquette" && s.objects.some((o) => o.type === "airplane") && !s.reconstruction) warnings.push(`cena ${s.id}: maquete com avião parece registro do fato; use "reconstruction": true`);
 }
 
+const PARECE_REAL = ["Jornal", "Trecho", "Dossie", "Visor", "GraficoPapel", "GraficoMercado"];
+for (const s of sb.scenes) {
+  const p = s.sceneType === "motion" && !s.reconstruction ? pecasUsadas(s.layers).find((x) => PARECE_REAL.includes(x)) : undefined;
+  if (p) errors.push(`cena ${s.id}: ${p} parece registro verdadeiro; ponha "reconstruction": true (selo ILUSTRAÇÃO)`);
+}
+sb.scenes.forEach((s, i) => {
+  if (!s.enter) return;
+  if (!i) return void warnings.push(`cena ${s.id}: "enter" na primeira cena não faz nada`);
+  const d = s.enter.durationMs ?? (s.enter.type.startsWith("cobre:") ? 960 : 520), ant = sb.scenes[i - 1];
+  if (d > Math.min(s.endMs - s.startMs, ant.endMs - ant.startMs)) errors.push(`cena ${s.id}: a passagem (${d} ms) é maior que uma das cenas`);
+  if (!s.enter.type.startsWith("cobre:") && [s, ant].some((x) => ["globe", "maquette", "flyover", "page"].includes(x.sceneType)) && s.enter.type !== "chicote") warnings.push(`cena ${s.id}: "${s.enter.type}" com 3D desenha a cena mais de uma vez e pesa no render; prefira "chicote" ou "cobre:*"`);
+});
+const especiais = sb.scenes.filter((s) => s.enter).length;
+if (especiais > 3 && new Set(sb.scenes.flatMap((s) => (s.enter ? [s.enter.type] : []))).size === 1) warnings.push("todas as passagens são iguais; varie");
+if (sb.captionStyle === "falado" && !sb.burnedCaptions) errors.push('"captionStyle": "falado" precisa de "burnedCaptions": true');
+if (sb.captionStyle === "falado" && sb.texts.some((t) => t.position === "top")) errors.push('com "captionStyle": "falado" o alto da tela é da legenda: tire os texts em "top"');
+
 // 3) ritmo: imagem trocando, câmera viva, cenas sem pressa
 const dur = (s: DocSceneSpec) => s.endMs - s.startMs;
 for (const s of sb.scenes) {
-  if (dur(s) < 1000) errors.push(`cena ${s.id}: ${s1(dur(s))}, menos que a passagem entre cenas permite (mín. 1 s)`);
+  if (dur(s) < (s.enter ? 700 : 1000)) errors.push(`cena ${s.id}: ${s1(dur(s))}, menos que a passagem entre cenas permite (mín. 1 s)`);
   else if (dur(s) > 13_000) warnings.push(`cena ${s.id}: ${s1(dur(s))} na mesma imagem (máx. 13 s, e com o texto mudando)`);
-  else if (dur(s) > 6500 && !sb.texts.some((t) => t.startMs > s.startMs + 1200 && t.startMs < s.endMs - 800)) warnings.push(`cena ${s.id}: ${s1(dur(s))} sem nenhuma mudança de texto; corte a cena ou troque o texto no meio`);
+  else if (dur(s) > 6500 && s.sceneType !== "motion" && !sb.texts.some((t) => t.startMs > s.startMs + 1200 && t.startMs < s.endMs - 800)) warnings.push(`cena ${s.id}: ${s1(dur(s))} sem nenhuma mudança de texto; corte a cena ou troque o texto no meio`);
   if (s.sceneType === "maquette") {
     const [a, b] = [s.camera[0], s.camera[s.camera.length - 1]];
     if (a.atMs > s.startMs || b.atMs < s.endMs) warnings.push(`cena ${s.id}: a câmera para antes do fim (chaves de ${s1(a.atMs)} a ${s1(b.atMs)}, cena de ${s1(s.startMs)} a ${s1(s.endMs)}); estique ~300 ms para cada lado`);
     if (Math.hypot(...a.position.map((v, i) => v - b.position[i])) < 0.25) warnings.push(`cena ${s.id}: câmera quase parada`);
   }
 }
-const tipo = { photo: "foto", portrait: "foto", flyover: "foto", page: "foto", globe: "globo", maquette: "maquete", sheet: "documento", title_card: "cartela" } as const;
+const tipo = { photo: "foto", portrait: "foto", flyover: "foto", page: "foto", globe: "globo", maquette: "maquete", sheet: "documento", title_card: "cartela", motion: "motion" } as const;
 const tempo: Record<string, number> = {};
 for (const s of sb.scenes) tempo[tipo[s.sceneType]] = (tempo[tipo[s.sceneType]] ?? 0) + dur(s);
 const pct = (k: string) => Math.round(((tempo[k] ?? 0) / sb.durationMs) * 100);
@@ -132,8 +160,8 @@ if (vertical) {
   if (sb.durationMs > 75_000 || sb.durationMs < 20_000) errors.push(`Short com ${s1(sb.durationMs)}; o limite é 20–75 s (meta 30–50 s)`);
   else if (sb.durationMs > 60_000) warnings.push(`Short com ${s1(sb.durationMs)}; a meta é 30–50 s`);
   if (sb.durationMs / sb.scenes.length > 4500) warnings.push(`cenas longas para Short (média ${s1(sb.durationMs / sb.scenes.length)}); a meta é ~3–3,5 s`);
-  for (const s of sb.scenes) if (["title_card", "sheet", "portrait", "flyover"].includes(s.sceneType)) errors.push(`cena ${s.id}: na vertical, use só photo, page, globe e maquette (${s.sceneType} é do vídeo longo)`);
-  if (!sb.scenes.some((s) => s.sceneType === "photo" || s.sceneType === "page")) errors.push("Short sem nenhuma foto real: a prova é parte do estilo");
+  for (const s of sb.scenes) if (["title_card", "sheet", "portrait", "flyover"].includes(s.sceneType)) errors.push(`cena ${s.id}: na vertical, use só photo, page, globe, maquette e motion (${s.sceneType} é do vídeo longo)`);
+  if (!sb.scenes.some((s) => s.sceneType === "photo" || s.sceneType === "page")) (pct("motion") >= 60 ? warnings : errors).push(`Short sem nenhuma foto real: a prova é parte do estilo${pct("motion") >= 60 ? " (aceito em Short de motion graphics, se os fatos estiverem conferidos)" : ""}`);
   if (sb.layers.already || sb.layers.lightAt.length) errors.push("a pilha de camadas é do vídeo longo; no Short, tire layers");
 
   // o que o inventário não achou não pode virar cena sem plano B
@@ -199,7 +227,7 @@ sb.layers.pay.forEach((p) => {
   if (p.layer > sb.layers.already + sb.layers.lightAt.length) errors.push(`camada ${p.layer} é paga sem ter sido acesa`);
 });
 
-console.log(`Documental ${sb.slug}: ${s1(sb.durationMs)}, ${sb.scenes.length} cenas (média ${s1(sb.durationMs / sb.scenes.length)}), foto ${pct("foto")}% · globo ${pct("globo")}% · maquete ${pct("maquete")}%, ${sb.texts.length} textos`);
+console.log(`Documental ${sb.slug}: ${s1(sb.durationMs)}, ${sb.scenes.length} cenas (média ${s1(sb.durationMs / sb.scenes.length)}), foto ${pct("foto")}% · globo ${pct("globo")}% · maquete ${pct("maquete")}% · motion ${pct("motion")}%, ${sb.texts.length} textos`);
 for (const w of warnings) console.log(`⚠ ${w}`);
 for (const e of errors) console.log(`✗ ${e}`);
 console.log(errors.length ? `\n✗ ${errors.length} erro(s)` : `\n✔ válido (${warnings.length} aviso(s))`);

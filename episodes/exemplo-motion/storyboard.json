@@ -1,0 +1,727 @@
+{
+ "slug": "exemplo-motion",
+ "title": "O defeito que virou regra dos games",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 41000,
+ "audio": {
+  "narration": "episodes/exemplo-motion/audio/narration.mp3",
+  "captions": "episodes/exemplo-motion/audio/captions.json",
+  "ambience": "episodes/exemplo-motion/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.1
+ },
+ "burnedCaptions": true,
+ "emphasis": [
+  {
+   "word": "videogames",
+   "color": "accent"
+  },
+  {
+   "word": "defeito",
+   "color": "accent"
+  },
+  {
+   "word": "Japão",
+   "color": "accent"
+  },
+  {
+   "word": "invasores",
+   "color": "accent"
+  },
+  {
+   "word": "máquina",
+   "color": "accent"
+  },
+  {
+   "word": "lento",
+   "color": "accent"
+  },
+  {
+   "word": "destruído",
+   "color": "accent"
+  },
+  {
+   "word": "rápido",
+   "color": "accent"
+  },
+  {
+   "word": "velocidade",
+   "color": "accent"
+  },
+  {
+   "word": "deixou",
+   "color": "accent"
+  },
+  {
+   "word": "difícil",
+   "color": "accent"
+  },
+  {
+   "word": "último",
+   "color": "accent"
+  },
+  {
+   "word": "febre",
+   "color": "accent"
+  },
+  {
+   "word": "dificuldade",
+   "color": "accent"
+  },
+  {
+   "word": "melhor",
+   "color": "accent"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "gancho",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 3267,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Falha",
+     "props": {
+      "forca": {
+       "$": "valor",
+       "chaves": [
+        {
+         "atMs": 0,
+         "valor": 0.3
+        },
+        {
+         "atMs": 400,
+         "valor": 0
+        },
+        {
+         "atMs": 2227,
+         "valor": 0
+        },
+        {
+         "atMs": 2287,
+         "valor": 0.9
+        },
+        {
+         "atMs": 3087,
+         "valor": 0
+        }
+       ]
+      },
+      "children": {
+       "$": "camadas",
+       "itens": [
+        {
+         "piece": "Invasao",
+         "props": {
+          "vivos": {
+           "$": "caminho",
+           "chaves": [
+            {
+             "atMs": 0,
+             "valor": 24
+            }
+           ]
+          },
+          "base": 2.4,
+          "mostra": false
+         },
+         "x": 0.5,
+         "y": 0.5,
+         "scale": 1
+        }
+       ]
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "japao",
+   "sceneType": "motion",
+   "startMs": 3267,
+   "endMs": 5898,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Mapa",
+     "props": {
+      "tema": "digital",
+      "inclina": 44,
+      "camera": [
+       {
+        "atMs": 0,
+        "lon": 120,
+        "lat": 28,
+        "graus": 70
+       },
+       {
+        "atMs": 1300,
+        "lon": 137,
+        "lat": 35,
+        "graus": 25
+       }
+      ],
+      "territorios": [
+       {
+        "paises": [
+         "Japan"
+        ],
+        "origem": [
+         139.7,
+         35.7
+        ],
+        "emMs": 500,
+        "durMs": 900
+       }
+      ],
+      "pinos": [
+       {
+        "em": [
+         139.7,
+         35.7
+        ],
+        "texto": "JAPÃO",
+        "sub": "1978",
+        "emMs": 850
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "blocos"
+   }
+  },
+  {
+   "id": "cria",
+   "sceneType": "motion",
+   "startMs": 5898,
+   "endMs": 9175,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Pixel",
+     "props": {
+      "mapa": [
+       "GG......GG",
+       ".GGGGGGGG.",
+       ".GGWWWWGG.",
+       ".GGWKKWGG.",
+       ".GGWWWWGG.",
+       "..GGGGGG..",
+       "..GG..GG.."
+      ],
+      "px": 56
+     },
+     "x": 0.5,
+     "y": 0.54,
+     "scale": 1
+    },
+    {
+     "piece": "Brasas",
+     "props": {
+      "cor": "61,220,132"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "maquina",
+   "sceneType": "motion",
+   "startMs": 9175,
+   "endMs": 11230,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "VistaExplodida",
+     "props": {
+      "tamanho": 330,
+      "vao": 125,
+      "abreMs": 150,
+      "camadas": [
+       {
+        "rotulo": "Caixa",
+        "cor": "#8A4B2A"
+       },
+       {
+        "rotulo": "Memória",
+        "cor": "#F59E0B"
+       },
+       {
+        "rotulo": "Placa",
+        "cor": "#15803D"
+       },
+       {
+        "rotulo": "Tela",
+        "cor": "#06B6D4"
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.54,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "fraco",
+   "sceneType": "motion",
+   "startMs": 11230,
+   "endMs": 13327,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Placa",
+     "props": {
+      "texto": "CPU",
+      "cor": "#EF4444"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "lento",
+   "sceneType": "motion",
+   "startMs": 13327,
+   "endMs": 15878,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Invasao",
+     "props": {
+      "vivos": {
+       "$": "caminho",
+       "chaves": [
+        {
+         "atMs": 0,
+         "valor": 36
+        }
+       ]
+      },
+      "base": 0.55
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "blocos"
+   }
+  },
+  {
+   "id": "rapido",
+   "sceneType": "motion",
+   "startMs": 15878,
+   "endMs": 19708,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Invasao",
+     "props": {
+      "vivos": {
+       "$": "caminho",
+       "chaves": [
+        {
+         "atMs": 0,
+         "valor": 36
+        },
+        {
+         "atMs": 1042,
+         "valor": 36
+        },
+        {
+         "atMs": 2892,
+         "valor": 5
+        }
+       ]
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "balanca",
+   "sceneType": "motion",
+   "startMs": 19708,
+   "endMs": 22561,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Balanca",
+     "props": {
+      "largura": 680,
+      "pesos": [
+       {
+        "atMs": 100,
+        "peso": -0.7
+       },
+       {
+        "atMs": 1300,
+        "peso": 0.9
+       }
+      ],
+      "esquerda": {
+       "$": "camadas",
+       "itens": [
+        {
+         "piece": "Pixel",
+         "props": {
+          "mapa": [
+           "GG......GG",
+           ".GGGGGGGG.",
+           ".GGWWWWGG.",
+           ".GGWKKWGG.",
+           ".GGWWWWGG.",
+           "..GGGGGG..",
+           "..GG..GG.."
+          ],
+          "px": 9
+         },
+         "x": 0,
+         "y": 0,
+         "scale": 1
+        }
+       ]
+      },
+      "direita": {
+       "$": "camadas",
+       "itens": [
+        {
+         "piece": "Heroi",
+         "props": {
+          "px": 8
+         },
+         "x": 0,
+         "y": 0,
+         "scale": 1
+        }
+       ]
+      }
+     },
+     "x": 0.5,
+     "y": 0.57,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "giro"
+   }
+  },
+  {
+   "id": "escolha",
+   "sceneType": "motion",
+   "startMs": 22561,
+   "endMs": 26867,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "MenuJogo",
+     "props": {
+      "opcoes": [
+       "CONSERTAR",
+       "DEIXAR"
+      ],
+      "escolha": 1,
+      "passoMs": 3336,
+      "corpo": 92
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "falha"
+   }
+  },
+  {
+   "id": "dificil",
+   "sceneType": "motion",
+   "startMs": 26867,
+   "endMs": 29971,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Barras3D",
+     "props": {
+      "altura": 420,
+      "dados": [
+       {
+        "v": 1,
+        "rotulo": "",
+        "texto": "★"
+       },
+       {
+        "v": 2,
+        "rotulo": "",
+        "texto": "★★"
+       },
+       {
+        "v": 4,
+        "rotulo": "",
+        "texto": "★★★"
+       },
+       {
+        "v": 7,
+        "rotulo": "",
+        "texto": "★★★★"
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.57,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:quadrados"
+   }
+  },
+  {
+   "id": "ultimo",
+   "sceneType": "motion",
+   "startMs": 29971,
+   "endMs": 32260,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Invasao",
+     "props": {
+      "vivos": {
+       "$": "caminho",
+       "chaves": [
+        {
+         "atMs": 0,
+         "valor": 1
+        }
+       ]
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "febre",
+   "sceneType": "motion",
+   "startMs": 32260,
+   "endMs": 33994,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Tubo",
+     "props": {
+      "children": {
+       "$": "camadas",
+       "itens": [
+        {
+         "piece": "TituloRetro",
+         "props": {
+          "texto": "FEBRE",
+          "corpo": 190
+         },
+         "x": 0.5,
+         "y": 0.5,
+         "scale": 1
+        }
+       ]
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "falha"
+   }
+  },
+  {
+   "id": "hoje",
+   "sceneType": "motion",
+   "startMs": 33994,
+   "endMs": 37743,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FaseCorrida",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "blocos"
+   }
+  },
+  {
+   "id": "fim",
+   "sceneType": "motion",
+   "startMs": 37743,
+   "endMs": 41000,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Invasao",
+     "props": {
+      "vivos": {
+       "$": "caminho",
+       "chaves": [
+        {
+         "atMs": 0,
+         "valor": 24
+        }
+       ]
+      },
+      "base": 2.4,
+      "mostra": false
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "Conquista",
+     "props": {
+      "titulo": "CONQUISTA",
+      "texto": "Defeito virou ideia"
+     },
+     "x": 0.5,
+     "y": 0.56,
+     "scale": 1,
+     "fromMs": 300
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal",
+    "colors": [
+     "#F59E0B",
+     "#EF4444"
+    ]
+   }
+  }
+ ],
+ "texts": [],
+ "sounds": [],
+ "captionStyle": "falado",
+ "sfx": [
+  {
+   "file": "whoosh_fast",
+   "atMs": 3097,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 5728,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 9005,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 11060,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 13157,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 15708,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 19538,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 22391,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 26697,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 29801,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 32090,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 33824,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 37573,
+   "volume": 0.18
+  },
+  {
+   "file": "record_scratch",
+   "atMs": 2287,
+   "volume": 0.3
+  },
+  {
+   "file": "ding_idea",
+   "atMs": 26197,
+   "volume": 0.25
+  },
+  {
+   "file": "crowd_gasp",
+   "atMs": 31139,
+   "volume": 0.2
+  }
+ ]
+}
