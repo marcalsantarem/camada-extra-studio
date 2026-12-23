@@ -9,7 +9,7 @@ arco: investigacao · moldura: nenhuma
 
 ## Narração
 
-O Sol tinha data para apagar: dezoito de julho de 1816. Um cientista italiano fez a previsão, e os jornais espalharam. E dava para acreditar. Naquele ano, o Sol andava fraco e vermelho. Tão fraco que dava para ver as manchas dele a olho nu. Em Gante, na atual Bélgica, uma cavalaria toca as cornetas no meio de um temporal. E tem gente que cai de joelhos na rua, achando que é a trombeta do Apocalipse. Imagine a cara do corneteiro. Chega o dia dezoito. E o Sol... nasce. Mal-humorado, mas nasce. As manchas? Sempre estiveram lá. O Sol estava ótimo. Sujo estava o céu. Era a névoa de um vulcão, que tinha explodido um ano antes, do outro lado do mundo.
+O Sol tinha data para apagar: dezoito de julho de 1816. Um cientista na Itália fez a previsão, e o medo correu a Europa. E dava para acreditar. Naquele ano, o Sol andava fraco e vermelho. Tão fraco que dava para ver as manchas dele a olho nu. Em Gante, na atual Bélgica, uma cavalaria toca as cornetas no meio de um temporal. E tem gente que cai de joelhos na rua, achando que é a trombeta do Apocalipse. Imagine a cara do corneteiro. Chega o dia dezoito. E o Sol... nasce. Mal-humorado, mas nasce. As manchas? Coisa normal do Sol. O Sol estava ótimo. Sujo estava o céu. Era a névoa de um vulcão, que tinha explodido um ano antes, do outro lado do mundo.
 
 ## Ganchos
 1. "O Sol tinha data para apagar: dezoito de julho de 1816." (número + absurdo; escolhido)
