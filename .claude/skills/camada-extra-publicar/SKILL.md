@@ -1,6 +1,6 @@
 ---
 name: camada-extra-publicar
-description: Etapa final obrigatória após gerar/renderizar qualquer vídeo do Camada Extra e comando direto de envio para o YouTube. Ao terminar um vídeo, apresenta na conversa o arquivo .mp4 final, o título escolhido (≤ 100 caracteres) e o próximo horário livre (grade semanal de Brasília; especial e curinga só quando pedidos), e pergunta explicitamente se já deve publicar ou não. Também permite publicar qualquer vídeo sob demanda quando o usuário pede para enviar/publicar passando o nome ou slug (ex.: "envie <slug>", "publique <nome>.mp4").
+description: Etapa final obrigatória após gerar/renderizar qualquer vídeo do Camada Extra e comando direto de envio para o YouTube. Ao terminar um vídeo, apresenta na conversa o arquivo .mp4 final, o título escolhido (≤ 100 caracteres) e o próximo horário livre (grade semanal de Brasília; especial e curinga só quando pedidos; prévia e vd-longo para Shorts tirados de um vídeo longo), e pergunta explicitamente se já deve publicar ou não. Também permite publicar qualquer vídeo sob demanda quando o usuário pede para enviar/publicar passando o nome ou slug (ex.: "envie <slug>", "publique <nome>.mp4").
 ---
 
 # Publicação no YouTube — Camada Extra (@camadaextratv)
@@ -12,11 +12,19 @@ Usa `scripts/publish_youtube.py`, que consulta a fila real do canal e agenda aut
 | 08:30 | especial | especial | especial | especial | especial | especial | especial |
 | 11:30 | **longo** | normal | **longo** | normal | **longo** | normal | normal |
 | 16:00 | normal | curinga | normal | curinga | normal | normal | curinga |
-| 20:00 | normal | normal | normal | normal | normal | normal | normal |
+| 19:30 | normal | normal | normal | normal | normal | normal | normal |
+| 22:00 | vd-longo | prévia | vd-longo | prévia | vd-longo | normal | prévia |
+
+Vale a partir de **28/12/2026**; antes disso o script usa a grade anterior (20:00 no lugar de 19:30 e 22:00).
 
 - **normal**: automático dos Shorts. **longo**: só vídeos longos (`publish_longo.py`).
 - **especial** e **curinga**: Shorts, só quando o usuário pedir explicitamente (`--slot especial` ou `--slot curinga`).
-- **Datas especiais** (lista `DATAS_ESPECIAIS`; hoje 24/12, 25/12, 31/12 e 01/01, todo ano) usam outra grade: 08:30 especial, 11:30 normal, 15:00 curinga, 17:00 e 20:30 normais; em segunda, quarta ou sexta, 11:30 é longo e 15:00 é normal. Só inclua datas que o usuário indicar.
+- **prévia** e **vd-longo**: Shorts com conteúdo de um vídeo longo. A prévia sai na véspera; o vd-longo, no primeiro horário livre depois da estreia (normalmente na mesma noite). O longo precisa já estar agendado:
+  ```bash
+  python3 scripts/publish_youtube.py <slug-do-short> --slot previa --longo <slug-do-longo>
+  python3 scripts/publish_youtube.py <slug-do-short> --slot vd-longo --longo <slug-do-longo>
+  ```
+- **Datas especiais** (lista `DATAS_ESPECIAIS`; hoje 24/12, 25/12, 31/12 e 01/01, todo ano) usam outra grade: 08:30 especial, 11:30 normal, 15:00 curinga, 17:00 normal e 20:30 como a linha das 22:00 (vd-longo, prévia ou normal, conforme o dia); em segunda, quarta ou sexta, 11:30 é longo e 15:00 é normal. Só inclua datas que o usuário indicar.
 - Um vídeo já na fila a até 1h de um horário ocupa esse horário.
 
 ---

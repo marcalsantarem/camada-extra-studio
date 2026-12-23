@@ -27,7 +27,7 @@ Requisitos: Node 18+, Python 3.10+, FFmpeg. O render 3D usa WebGL via ANGLE/Swif
 | 6. Prévia | `npm run qa:sheet -- <slug> [--safe]` | `out/qa/<slug>/contact_sheet.jpg` |
 | 7. Render | `npm run render <slug>` (valida antes e confere a duração) | MP4 1080x1920 30fps em `out/<slug>.mp4` |
 | 8. QA | skill `camada-extra-qa` | `episodes/<slug>/qa/report.md` |
-| 9. Publicação | skill `camada-extra-publicar` / `python3 scripts/publish_youtube.py <slug>` | agendamento pela grade semanal (`GRADE_SEMANAL` no script; especial e curinga com `--slot`; longos seg/qua/sex 11h30) + `episodes/<slug>/publish.json` |
+| 9. Publicação | skill `camada-extra-publicar` / `python3 scripts/publish_youtube.py <slug>` | agendamento pela grade semanal (`GRADE_SEMANAL` no script; especial e curinga com `--slot`; prévia e vd-longo com `--slot` + `--longo <slug>`; longos seg/qua/sex 11h30) + `episodes/<slug>/publish.json` |
 | 10. Aprendizados | `python3 scripts/yt_analytics.py` (semanal) | `docs/aprendizados.md`, `episodes/<slug>/metricas.json` |
 
 Imagem que não existe em banco nenhum: o projeto entrega o prompt e o dono do canal gera no Gemini (`docs/imagens-gemini.md`).
