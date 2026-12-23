@@ -9,3 +9,7 @@ Promessa: ligar o vulcão ao monstro, com prova.
 
 Escolhido: **A**. "Criou" virou "inspirou" (o vulcão não escreveu o livro) e a neve entrou na capa, a pedido do leitor.
 Nos primeiros 30 s o espectador espera ver a explosão com lugar e data, a neve fora de época do outro lado do mundo e a ligação com Frankenstein, com sinal de que é história real.
+
+## Revisão das capas prontas
+- Capa sozinha: as três dizem o assunto ("o ano sem verão").
+- Capa + título, dois leitores frios: o primeiro escolheu C (3/3; A e B 2/3), o segundo escolheu **A** (3/3; B e C 2/3), já com o texto maior e a C sem bonecos. Fica **A**; B e C entram no Testar e comparar.
