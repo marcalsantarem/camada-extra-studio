@@ -122,7 +122,7 @@ Foram cento e dezenove condenações. A maior pena, de cento e setenta anos, foi
 
 E o dinheiro? Em 2020, o Banco Central disse que só quinze por cento tinha voltado para o caixa dele. A Justiça, contando tudo que foi apreendido, fala em trinta e cinco. Em qualquer conta, a maior parte nunca voltou. E, segundo os investigadores, uma fatia foi parar no crime organizado.
 
-A polícia aprendeu. No ano seguinte, em Porto Alegre, vinte e seis pessoas cavavam outro túnel, na direção de dois bancos. Dessa vez, a Polícia Federal acompanhava a obra... e estava esperando.
+A polícia aprendeu. Já em 2006, em Porto Alegre, vinte e seis pessoas cavavam outro túnel, na direção de dois bancos. Dessa vez, a Polícia Federal acompanhava a obra... e estava esperando.
 
 E a casa, na Rua 25 de Março, continua lá. Em 2025, uma jovem de dezenove anos, que passa na frente dela todo dia, ouviu essa história pela primeira vez. E fez só uma pergunta: conseguiram prender eles?
 
