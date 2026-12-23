@@ -3,7 +3,7 @@
 
 O publish_youtube.py chama isto sozinho depois de agendar. O nome é a data e a hora do agendamento
 em Brasília: 20261229-2200.mp4, 20261229-2200.jpg (capa) e 20261229-2200.json (título, descrição,
-tags, horário e link). Vídeo longo não vai para o Drive.
+pergunta-gancho do comentário, tags, horário e link). Vídeo longo não vai para o Drive.
 
   python3 scripts/drive_envio.py <slug>        envia, ou acerta o nome e a capa se algo mudou
   python3 scripts/drive_envio.py --pendentes   tenta de novo os que ficaram pendentes
@@ -102,7 +102,7 @@ def _envia(s, arquivo: Path, nome: str, tipo: str, fid: str | None) -> dict:
         return _ok(s.put(r.headers["Location"], data=f, headers={"Content-Type": tipo}, timeout=600))
 
 
-def texto_do_short(registro: dict) -> str | None:
+def texto_do_short(registro: dict, pergunta: str | None = None) -> str | None:
     """Conteúdo do .json que acompanha o vídeo. None se o registro não tem a descrição (envio antigo)."""
     if not registro.get("description"):
         return None
@@ -110,16 +110,17 @@ def texto_do_short(registro: dict) -> str | None:
     return json.dumps({
         "titulo": registro["title"],
         "descricao": registro["description"],
+        **({"perguntaGancho": pergunta} if pergunta else {}),
         "tags": registro.get("tags", []),
         "agendadoPara": quando.isoformat(),
         "youtube": registro["url"],
     }, ensure_ascii=False, indent=2) + "\n"
 
 
-def sincronizar(registro: dict) -> dict:
+def sincronizar(registro: dict, pergunta: str | None = None) -> dict:
     """Deixa o vídeo, a capa e o .json na pasta com o nome do agendamento."""
     with tempfile.TemporaryDirectory() as tmp:
-        texto = texto_do_short(registro)
+        texto = texto_do_short(registro, pergunta)
         if texto:
             (Path(tmp) / "short.json").write_text(texto, encoding="utf-8")
         return _sincronizar(registro, Path(tmp) / "short.json" if texto else None)
@@ -166,8 +167,12 @@ def aplicar(slug: str) -> bool:
         print(f"Drive: '{slug}' é vídeo longo, não vai para a pasta.")
         return True
     registro = json.loads(p.read_text(encoding="utf-8"))
+    com = p.parent / "comentario.txt"
+    pergunta = com.read_text(encoding="utf-8").strip() if com.exists() else None
+    if not pergunta:
+        print(f"⚠ Drive: '{slug}' sem comentario.txt, o .json vai sem a pergunta-gancho.")
     try:
-        registro["drive"] = sincronizar(registro)
+        registro["drive"] = sincronizar(registro, pergunta)
         print(f"✔ Drive: {registro['drive']['nome']} (vídeo{', capa' if 'capa' in registro['drive'] else ', SEM capa'}{', título e descrição' if 'texto' in registro['drive'] else ', SEM título e descrição'})")
     except Exception as e:  # noqa: BLE001
         registro["drive"] = {**(registro.get("drive") or {}), "status": "pendente", "motivo": str(e)[:300]}
