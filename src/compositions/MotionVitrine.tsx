@@ -1,5 +1,7 @@
 import { AbsoluteFill, Sequence, useCurrentFrame, useVideoConfig } from "remotion";
 import { AnelConfirma, Calendario, Carrossel, CartaoData, Celular, Centro, Chave, Contador, Espera, Estouro, FundoEscuro, GraficoMercado, GraficoPapel, Relogio, Seta } from "../components/documental/motion";
+import { AnelBrilho, Baloes, Batimento, BordaViva, BotaoEnvio, CaboDeLuz, CartoesNumero, Cometa, Contagem, Equacoes, Espectro, Etapas, Faixa, GloboDigital, ListaRiscada, Olho, Ondas, Pilula, Planetas, Radar, Rolagem, Velocidade } from "../components/documental/motion2";
+import { prog } from "../lib/globo";
 import { colors, fonts } from "../theme/tokens";
 
 /** Amostra de cada peça de components/documental/motion.tsx: npx remotion render src/index.ts MotionVitrine out/motion-vitrine.mp4 --scale 1.5 */
@@ -33,6 +35,29 @@ const PECAS: Peca[] = [
   { nome: "Estouro", ms: 2400, ver: (t) => noEscuro(<Estouro t={t} />) },
   { nome: "Carrossel", ms: 5900, ver: (t) => noEscuro(<Carrossel t={t} itens={ITENS} />) },
   { nome: "Celular", ms: 4000, ver: (t) => noEscuro(<Celular t={t} durMs={4000}><Tela /></Celular>) },
+  { nome: "GloboDigital (órbitas)", ms: 2800, ver: (t) => noEscuro(<GloboDigital t={t} orbitas={5} giro={24} />) },
+  { nome: "GloboDigital (rede)", ms: 2800, ver: (t) => noEscuro(<GloboDigital t={t} rede />) },
+  { nome: "GloboDigital (rotas)", ms: 2800, ver: (t) => noEscuro(<GloboDigital t={t} giro={2} rotas={[{ de: [-46.6, -23.5], ate: [-9.1, 38.7], emMs: 300 }, { de: [-46.6, -23.5], ate: [-74, 40.7], emMs: 700 }]} marcas={[{ em: [-46.6, -23.5], emMs: 200 }]} />) },
+  { nome: "Radar", ms: 3200, ver: (t) => noEscuro(<Radar t={t} alvos={[{ ang: 60, dist: 0.5, rotulo: "ALVO" }, { ang: 210, dist: 0.7 }]} />) },
+  { nome: "Batimento", ms: 4000, ver: (t) => noEscuro(<Batimento t={t} forca={(q) => 1 - prog(q, 2600, 3000)} />) },
+  { nome: "Olho", ms: 2200, ver: (t) => noEscuro(<Olho t={t} pisca={[900, 1500]} />) },
+  { nome: "Contagem", ms: 4000, ver: (t) => noEscuro(<Contagem t={t} numeros={["3", "2", "1", "JÁ"]} em={[0, 1000, 2000, 3000]} />) },
+  { nome: "Rolagem", ms: 2800, ver: (t) => noEscuro(<Rolagem t={t} valores={[1, 2, 3]} em={[0, 800, 1600]} rotulo="dias" />) },
+  { nome: "CartoesNumero", ms: 2600, ver: (t) => noEscuro(<CartoesNumero t={t} itens={["1", "2", "3"]} em={[100, 500, 900]} rotulo="motivos" />) },
+  { nome: "AnelBrilho", ms: 2800, ver: (t) => noEscuro(<AnelBrilho t={t} ate={74} durMs={1900} rotulo="da água" />) },
+  { nome: "BordaViva", ms: 2800, ver: (t) => noEscuro(<BordaViva t={t} largura={640} altura={300}><span style={{ fontFamily: fonts.heading, fontWeight: 700, fontSize: 56, color: colors.surface }}>Detalhe final</span></BordaViva>) },
+  { nome: "Cometa", ms: 2600, ver: (t) => noEscuro(<Cometa t={t} onde={(u) => [640 + Math.sin(u / 420) * 440, 360 + Math.sin(u / 210) * 170]} />) },
+  { nome: "CaboDeLuz", ms: 3000, ver: (t) => noEscuro(<CaboDeLuz t={t} />) },
+  { nome: "Velocidade", ms: 2400, ver: (t) => noEscuro(<Velocidade t={t}><span style={{ fontFamily: fonts.heading, fontWeight: 700, fontSize: 130, color: colors.surface }}>300 km/h</span></Velocidade>) },
+  { nome: "Planetas", ms: 4200, ver: (t) => <Planetas t={t} durMs={4200} /> },
+  { nome: "Etapas", ms: 3200, ver: (t) => noEscuro(<Etapas t={t} titulo="COMO FUNCIONA" passos={["1", "2", "3"].map((n, i) => ({ rotulo: `passo ${n}`, emMs: 700 + i * 600, conteudo: <span style={{ fontSize: 100 }}>{n}</span> }))} />) },
+  { nome: "Equacoes", ms: 2800, ver: (t) => <Equacoes t={t} /> },
+  { nome: "ListaRiscada", ms: 3000, ver: (t) => noEscuro(<ListaRiscada t={t} itens={[{ texto: "Sorte", emMs: 0, riscaMs: 1100 }, { texto: "Magia", emMs: 250, riscaMs: 1500 }, { texto: "Ciência", emMs: 500 }]} />) },
+  { nome: "Baloes", ms: 2800, ver: (t) => noEscuro(<Baloes t={t} itens={[{ texto: "Você sabia?", lado: "e", emMs: 100 }, { texto: "Não!", lado: "d", emMs: 800 }, { texto: "Então olha isso", lado: "e", emMs: 1400 }]} />) },
+  { nome: "BotaoEnvio", ms: 3400, ver: (t) => noEscuro(<BotaoEnvio t={t} clicaMs={1000} fimMs={2400} />) },
+  { nome: "Pilula + Ondas", ms: 2600, ver: (t) => <Ondas t={t + 600}><Centro><Pilula t={t} icone={<span style={{ fontFamily: fonts.heading, fontWeight: 700, fontSize: 54, color: colors.primary }}>+</span>} texto="Camada Extra" /></Centro></Ondas> },
+  { nome: "Faixa", ms: 2800, ver: (t) => noEscuro(<Faixa t={t} titulo="Fortaleza" sub="Ceará" saiMs={2200} />) },
+  { nome: "Espectro", ms: 2200, ver: (t) => noEscuro(<Espectro t={t} />) },
   { nome: "Espera", ms: 2600, ver: (t) => noEscuro(<Espera t={t} />) },
 ];
 const FPS = 30;

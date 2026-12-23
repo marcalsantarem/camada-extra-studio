@@ -1,6 +1,6 @@
 # Motion graphics 2D reutilizáveis
 
-Peças em `src/components/documental/motion.tsx`. O movimento foi estudado em 15 referências do Pinterest; desenho, cores e fontes são do canal. Não copiar logotipos, marcas nem arte das referências.
+Peças em `src/components/documental/motion.tsx` e `motion2.tsx`. O movimento foi estudado em 40 referências do Pinterest (parte da segunda leva só como imagem parada); desenho, cores e fontes são do canal. Não copiar logotipos, marcas nem arte das referências.
 
 Amostra em vídeo de todas:
 
@@ -25,6 +25,36 @@ Todas recebem `t` = ms desde a entrada (`ms - s.startMs`) e são determinística
 | `Carrossel` | comparar opções ou suspeitos | na troca os vizinhos se recolhem, depois abrem |
 | `Celular` | mensagem, notícia, vídeo | qualquer conteúdo de 360×780 na tela |
 | `Espera` | suspense, demora | 16 barras com cauda |
+
+Segunda leva (`motion2.tsx`):
+
+| Peça | Usar quando a fala diz | O que faz o movimento funcionar |
+|---|---|---|
+| `GloboDigital` | tecnologia, internet, mundo inteiro | Terra de pontos; `orbitas`, `rede`, `rotas` e `marcas` ligam camadas |
+| `Radar` | busca, vigilância, ameaça por perto | o alvo só acende quando o feixe passa |
+| `Batimento` | coração, vida, algo morrendo (`forca` → 0) | a ponta chega à direita e o traço passa a correr |
+| `Olho` | ver, piscar, vigiar | pisca nos instantes de `pisca` |
+| `Contagem` | 3, 2, 1 | número cai desfocado, círculo varre, fio de luz corta |
+| `Rolagem` | placar que troca de valor | corpo amassa enquanto o número rola |
+| `CartoesNumero` | "três motivos", "três semanas" | cartões viram um por vez, em leque |
+| `AnelBrilho` | porcentagem | a aura colorida cresce com o arco |
+| `BordaViva` | destacar uma frase | ponto de luz corre pela moldura |
+| `Cometa` | luz, energia, viagem | qualquer trajetória `onde(t)`; o rastro sai dela |
+| `CaboDeLuz` | internet, fibra, "por dentro" | camadas recuam e a luz aparece correndo |
+| `Velocidade` | rapidez | riscos passam para trás, o objeto quase não sai do lugar |
+| `Planetas` | espaço, Sol, órbita | a câmera passa pelos planetas (cenário, sem escala) |
+| `Etapas` | "funciona assim: primeiro…" | a linha chega antes do cartão |
+| `Equacoes` | "faça a conta" | fórmulas vêm ao encontro da câmera, a conta fica nítida |
+| `ListaRiscada` | descartar hipóteses | risco, depois ×; a que sobra ganha ✓ |
+| `Baloes` | conversa | estufa a partir do rabicho |
+| `BotaoEnvio` | enviar, baixar, concluir | botão → bolinha → barra com % → ✓ |
+| `Pilula` | nome, assunto, selo | cai como ícone e abre inclinada |
+| `Faixa` | nome de lugar ou pessoa | bolhas comem a ponta |
+| `Espectro` | voz, som, telégrafo (`morse`) | duas ondas multiplicadas |
+| `Ondas` | abertura e fechamento | círculos saindo do centro |
+| `TextoFalado` | texto principal da tela | cada palavra entra no instante da fala, lida de `captions.json` |
+
+Exemplos completos: `MotionMinuto` (retrato, 60 s) e `MotionCabo` (paisagem, 120 s), em `src/compositions/MotionVideos.tsx`. A voz é gerada antes com `scripts/audio_pipeline.py` (comando no topo do arquivo).
 
 **Limites:** números dos gráficos `GraficoPapel` e `GraficoMercado` são cenário: a linha não representa dados. Para dado real, use valores e fonte verdadeiros. Marque a cena como `"reconstruction": true`.
 

@@ -55,7 +55,7 @@ export const Textos: React.FC<{ texts: DocTextSpec[] }> = ({ texts }) => {
 
 /* ---------- assinatura: a pilha de camadas ---------- */
 const NUNCA = 1e9;
-const Pilha: React.FC<{ lit: number[]; paid: number[]; ms: number; size: number }> = ({ lit, paid, ms, size }) => (
+export const Pilha: React.FC<{ lit: number[]; paid: number[]; ms: number; size: number }> = ({ lit, paid, ms, size }) => (
   <svg width={size} height={size * 1.12} viewBox="0 0 100 112" style={{ overflow: "visible", display: "block" }}>
     {[0, 1, 2, 3].map((i) => {
       const at = lit[i] ?? NUNCA;

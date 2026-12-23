@@ -12,10 +12,10 @@ import { colors, fonts } from "../../theme/tokens";
 
 type XY = [number, number];
 const D = Math.PI / 180;
-const titulo: CSSProperties = { fontFamily: fonts.heading, fontWeight: 700, fontVariantNumeric: "tabular-nums" };
-const num = (v: number) => Math.round(v).toLocaleString("pt-BR");
+export const titulo: CSSProperties = { fontFamily: fonts.heading, fontWeight: 700, fontVariantNumeric: "tabular-nums" };
+export const num = (v: number) => Math.round(v).toLocaleString("pt-BR");
 /** passa um pouco do alvo e volta */
-const outBack = (x: number, forca = 1.7) => {
+export const outBack = (x: number, forca = 1.7) => {
   const k = Math.min(1, Math.max(0, x)) - 1;
   return 1 + (forca + 1) * k ** 3 + forca * k ** 2;
 };

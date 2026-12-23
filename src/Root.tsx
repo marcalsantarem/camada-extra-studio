@@ -2,6 +2,7 @@ import { Composition, Still } from "remotion";
 import { Thumbnail, ThumbnailProps, calculateThumbnailMetadata } from "./compositions/Thumbnail";
 import { CamadaExtraShort, CamadaExtraShortProps, calculateShortMetadata } from "./compositions/CamadaExtraShort";
 import { CamadaExtraDocumental, CamadaExtraDocumentalProps, calculateDocumentalMetadata } from "./compositions/CamadaExtraDocumental";
+import { legendasDe, MotionCabo, MotionMinuto } from "./compositions/MotionVideos";
 import { MotionVitrine, VITRINE } from "./compositions/MotionVitrine";
 
 /**
@@ -36,6 +37,8 @@ export const RemotionRoot: React.FC = () => (
   />
   {/* Amostra dos motion graphics 2D (docs/motion-graphics.md) */}
   <Composition id="MotionVitrine" component={MotionVitrine} {...VITRINE} />
+  <Composition id="MotionMinuto" component={MotionMinuto} calculateMetadata={legendasDe("motion-minuto")} defaultProps={{}} durationInFrames={1800} fps={30} width={720} height={1280} />
+  <Composition id="MotionCabo" component={MotionCabo} calculateMetadata={legendasDe("motion-cabo")} defaultProps={{}} durationInFrames={3600} fps={30} width={1280} height={720} />
   {/* Capas: npx tsx scripts/render_thumbnail.ts <slug> */}
   <Still
     id="Thumbnail"
