@@ -36,12 +36,12 @@
    "endMs": 8200,
    "image": "episodes/ano-sem-verao-c04/broll/pinatubo.jpg",
    "credit": {
-    "title": "pinatubo",
-    "author": "?",
-    "source": "?",
-    "license": "?",
-    "url": "https://example.com",
-    "year": ""
+    "title": "Erupção do vulcão Sarychev vista do espaço",
+    "source": "NASA",
+    "license": "Domínio público",
+    "url": "https://images.nasa.gov/details/iss020e009048",
+    "author": "Tripulação da Expedição 20",
+    "year": "2009"
    },
    "from": {
     "x": 0.5,
@@ -16431,17 +16431,17 @@
    "sceneType": "photo",
    "startMs": 30300,
    "endMs": 35100,
-   "image": "episodes/ano-sem-verao-c04/broll/turner.jpg",
+   "image": "episodes/ano-sem-verao-c04/broll/turner_aic.jpg",
    "credit": {
-    "title": "turner",
-    "author": "?",
-    "source": "?",
-    "license": "?",
-    "url": "https://example.com",
-    "year": ""
+    "title": "Pôr do sol e nascer da lua",
+    "author": "J. M. W. Turner",
+    "source": "Art Institute of Chicago",
+    "license": "CC0",
+    "url": "https://www.artic.edu/artworks/29385",
+    "year": "1832"
    },
    "from": {
-    "x": 0.35,
+    "x": 0.4,
     "y": 0.45,
     "scale": 1.05
    },
@@ -16458,12 +16458,12 @@
    "endMs": 40200,
    "image": "episodes/ano-sem-verao-c04/broll/dois_homens.jpg",
    "credit": {
-    "title": "dois_homens",
-    "author": "?",
-    "source": "?",
-    "license": "?",
-    "url": "https://example.com",
-    "year": ""
+    "title": "Dois homens contemplando a lua",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/438417",
+    "author": "Caspar David Friedrich",
+    "year": "c. 1825–30"
    },
    "from": {
     "x": 0.5,
@@ -17116,28 +17116,86 @@
   },
   {
    "id": "mapa",
-   "sceneType": "photo",
+   "sceneType": "globe",
    "startMs": 55100,
+   "endMs": 60300,
+   "camera": [
+    {
+     "atMs": 54800,
+     "lon": -60,
+     "lat": 38,
+     "alt": 1.7,
+     "tilt": 0.05
+    },
+    {
+     "atMs": 60600,
+     "lon": -15,
+     "lat": 45,
+     "alt": 1.35,
+     "tilt": 0.05
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -20,
+     "lat": 15
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 54900,
+     "value": 0.5
+    }
+   ],
+   "exposure": 1.1
+  },
+  {
+   "id": "europa",
+   "sceneType": "globe",
+   "startMs": 60300,
    "endMs": 65600,
-   "image": "episodes/ano-sem-verao-c04/broll/mapa1816.jpg",
-   "credit": {
-    "title": "mapa1816",
-    "author": "?",
-    "source": "?",
-    "license": "?",
-    "url": "https://example.com",
-    "year": ""
-   },
-   "from": {
-    "x": 0.45,
-    "y": 0.5,
-    "scale": 1.05
-   },
-   "to": {
-    "x": 0.5,
-    "y": 0.5,
-    "scale": 1.45
-   }
+   "camera": [
+    {
+     "atMs": 60000,
+     "lon": -15,
+     "lat": 45,
+     "alt": 1.35,
+     "tilt": 0.05
+    },
+    {
+     "atMs": 65900,
+     "lon": 9,
+     "lat": 47.5,
+     "alt": 0.62,
+     "tilt": 0.12
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": 0,
+     "lat": 20
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 59900,
+     "value": 0.5
+    },
+    {
+     "atMs": 64900,
+     "value": 0.8
+    }
+   ],
+   "exposure": 1.05,
+   "countries": [
+    "France",
+    "Switzerland",
+    "Germany",
+    "United Kingdom",
+    "Austria"
+   ]
   },
   {
    "id": "espalha",

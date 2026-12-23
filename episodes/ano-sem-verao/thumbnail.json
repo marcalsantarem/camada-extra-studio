@@ -1,0 +1,169 @@
+{
+ "slug": "ano-sem-verao",
+ "subject": "O ano sem verão",
+ "videoTitle": "O vulcão que apagou o verão e inspirou Frankenstein",
+ "promise": "Ligar um vulcão da Indonésia ao verão que sumiu e ao monstro mais famoso dos livros, com prova.",
+ "storyboard": "episodes/ano-sem-verao-c01/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: curiosidade; arquétipo: dois opostos juntos (vulcão, neve e o monstro)",
+   "background": {
+    "kind": "image",
+    "src": "episodes/ano-sem-verao/imagens/capa_a.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "VULCÃO"
+    },
+    {
+     "text": "FEZ ISSO",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "O ANO SEM VERÃO"
+   },
+   "layouts": {
+    "16x9": {
+     "anchor": "left",
+     "size": 112,
+     "maxWidth": 0.4,
+     "textOffset": [
+      0,
+      -0.12
+     ],
+     "badge": false,
+     "shade": {
+      "side": "left",
+      "strength": 0.55
+     },
+     "host": {
+      "variant": "padrao",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.13,
+       1.0
+      ],
+      "height": 0.42,
+      "outline": "surface",
+      "rotate": -4
+     }
+    }
+   }
+  },
+  {
+   "id": "b",
+   "note": "gatilho: contradição; arquétipo: neve na lavoura verde",
+   "background": {
+    "kind": "image",
+    "src": "episodes/ano-sem-verao/imagens/capa_b.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "NEVE"
+    },
+    {
+     "text": "EM JUNHO",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "O ANO SEM VERÃO"
+   },
+   "layouts": {
+    "16x9": {
+     "anchor": "left",
+     "size": 140,
+     "maxWidth": 0.6,
+     "textOffset": [
+      0,
+      -0.12
+     ],
+     "badge": false,
+     "shade": {
+      "side": "left",
+      "strength": 0.45
+     },
+     "host": {
+      "variant": "padrao",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.13,
+       1.0
+      ],
+      "height": 0.4,
+      "outline": "surface",
+      "rotate": -4
+     }
+    }
+   }
+  },
+  {
+   "id": "c",
+   "note": "gatilho: mistério; arquétipo: sol com defeito",
+   "background": {
+    "kind": "image",
+    "src": "episodes/ano-sem-verao/imagens/capa_c.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "O SOL"
+    },
+    {
+     "text": "FALHOU",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "O ANO SEM VERÃO"
+   },
+   "layouts": {
+    "16x9": {
+     "anchor": "left",
+     "size": 140,
+     "maxWidth": 0.5,
+     "textOffset": [
+      0,
+      -0.12
+     ],
+     "badge": false,
+     "shade": {
+      "side": "left",
+      "strength": 0.4
+     },
+     "host": {
+      "variant": "padrao",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.13,
+       1.0
+      ],
+      "height": 0.36,
+      "outline": "surface",
+      "rotate": -4
+     }
+    }
+   }
+  }
+ ]
+}
