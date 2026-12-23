@@ -7,7 +7,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 EP = "ano-sem-verao"
 IMG = ROOT / f"episodes/{EP}/imagens"
-CRED = json.loads((ROOT / f"episodes/{EP}/creditos.json").read_text())
+CRED_F = json.loads((ROOT / f"episodes/{EP}/creditos.json").read_text())
+class _Cred(dict):
+    def __missing__(s, f): print("✖ imagem sem crédito:", f); return dict(title=f, author="?", source="?", license="?", url="https://example.com", year="")
+CRED = _Cred(CRED_F)
 BR, RED = "#F2EFE8", "#FF5A50"
 PELE = ["#5A3A28", "#8A5A3C", "#3E281C", "#B9835C"]
 D = 0
@@ -36,6 +39,7 @@ class Cap:
     def foto(s, i, b, f, de, ate, **x):
         pass
         s.add(i, k(b), "photo", image=s.img(f), credit=CRED[f], **{"from": dict(x=de[0], y=de[1], scale=de[2]), "to": dict(x=ate[0], y=ate[1], scale=ate[2])}, **x)
+    def retrato(s, i, b, f, side="right"): s.add(i, k(b), "portrait", image=s.img(f), credit=CRED[f], side=side)
     def pagina(s, i, b, f, p, q, t, u):
         a = s.ini(); s.add(i, k(b), "page", image=s.img(f), credit=CRED[f], camera=[dict(atMs=max(0, a - 300), position=p, target=t), dict(atMs=k(b) + 300, position=q, target=u)])
     def globo(s, i, b, camera, sol, **x): s.add(i, k(b), "globe", camera=camera, sun=[dict(atMs=0, lon=sol[0], lat=sol[1])], **x)
@@ -51,7 +55,9 @@ class Cap:
                   layers=s.layers, scenes=s.sc, texts=s.tx, sounds=s.so)
         (out / "storyboard.json").write_text(json.dumps(sb, ensure_ascii=False, indent=1) + "\n")
         (out / "broll/manifest.json").write_text(json.dumps({f + ".jpg": dict(c, file=f"{s.p}broll/{f}.jpg") for f, c in s.usadas.items()}, ensure_ascii=False, indent=1) + "\n")
-        for f in s.usadas: (out / "broll" / f"{f}.jpg").write_bytes((IMG / f"{f}.jpg").read_bytes())
+        for f in s.usadas:
+            for nome in (f"{f}.jpg", f"{f}_fg.webp", f"{f}_bg.jpg"):
+                if (IMG / nome).exists(): (out / "broll" / nome).write_bytes((IMG / nome).read_bytes())
 
 
 # ---------------------------------------------------------------- peças
@@ -158,15 +164,16 @@ def milho(nx, nz, dx=.42, dz=.5, x=0, z=0, y=.02, h=.62, cor="#5E9A3C", neve=Non
     o = []; X = x - (nx - 1) * dx / 2
     for j in range(nz):
         zz = z - (nz - 1) * dz / 2 + j * dz; r = dict(repeat=dict(count=nx, step=[dx, 0, 0]))
-        o += [cil(.018, h, .025, [X, y + h / 2, zz], cor, **r), *[bloco([.26, .02, .05], [X, y + h * q, zz], cor, tilt=[dict(atMs=0, value=t)], **r) for q, t in ((.45, .55), (.65, -.55), (.85, .4))], cil(.035, .16, .035, [X + .05, y + h * .72, zz + .03], "#E8C24A", **r)]
+        o += [cil(.018, h, .025, [X, y + h / 2, zz], cor, **r), *[cil(a, h * .3, .012, [X, y + h * q, zz], cor, **r) for q, a in ((.42, .1), (.68, .12), (.98, .08))], cil(.035, .16, .035, [X + .05, y + h * .72, zz + .03], "#E8C24A", **r)]
         if neve is not None: o += ate([bloco([.24, .03, .07], [X, y + h * .9, zz], "#F4F7FB", **r), bola(.05, [X, y + h, zz], "#F4F7FB", **r)], neve)
     return o
-def soldados(n, x0, z, dx=.62, cor="#A8322B", *ch):
-    """fileira de casacas vermelhas (sem rosto), com chapéu e mosquete"""
+def soldados(n, x0, z, dx=.62, cor="#A8322B", *ch, espada=False):
+    """fileira de fardas (sem rosto), com chapéu e mosquete ou espada erguida"""
     o = []
     for i in range(n):
         x = x0 + i * dx
-        p = [cil(.12, .34, .15, [x, .5, z], cor), cil(.075, .34, .09, [x - .06, .19, z], "#E9E4D8"), cil(.075, .34, .09, [x + .06, .19, z], "#E9E4D8"), bola(.1, [x, .77, z], PELE[i % 4]), cil(.085, .17, .1, [x, .92, z], "#15171B"), bloco([.03, .78, .03], [x + .17, .62, z + .02], "#5A3A22"), bloco([.012, .2, .012], [x + .17, 1.1, z + .02], "#C9CFD6")]
+        arma = [bloco([.035, .62, .02], [x - .24, .98, z + .1], "#DDE4EC", glow=.35), bloco([.14, .03, .04], [x - .24, .67, z + .1], "#E2B84A"), bloco([.2, .07, .07], [x - .17, .6, z + .06], cor)] if espada else [bloco([.03, .78, .03], [x + .17, .62, z + .02], "#5A3A22"), bloco([.012, .2, .012], [x + .17, 1.1, z + .02], "#C9CFD6")]
+        p = [cil(.12, .34, .15, [x, .5, z], cor), cil(.075, .34, .09, [x - .06, .19, z], "#E9E4D8"), cil(.075, .34, .09, [x + .06, .19, z], "#E9E4D8"), bola(.1, [x, .77, z], PELE[i % 4]), cil(.085, .17, .1, [x, .92, z], "#15171B"), *arma]
         o += anda(p, *ch) if ch else p
     return o
 def lareira(x=0, z=-1.2, a=1):
@@ -178,15 +185,16 @@ def salao(jan=True):
 def cadeira(x, z, r=0, cor="#3F5A47"):
     return [bloco([.6, .3, .55], [x, .27, z], cor), bloco([.6, .75, .12], [x, .55, z - .26], cor), *[bloco([.1, .3, .5], [x + d, .5, z], cor) for d in (-.3, .3)]]
 def sentado(x, z, cor, pele=0, cabelo="#2A1A12", e=1.0, vestido=False):
-    o = [cil(.12 * e, .46 * e, (.24 if vestido else .16) * e, [x, .62 * e, z + .02], cor), bola(.13 * e, [x, .98 * e, z + .04], "#E3B895"), bola(.135 * e, [x, 1.02 * e, z - .02], cabelo)]
+    o = [cil(.12 * e, .46 * e, (.24 if vestido else .16) * e, [x, .62 * e, z + .02], cor), bola(.13 * e, [x, .98 * e, z + .04], "#E3B895"), bola(.135 * e, [x, 1.03 * e, z - .025], cabelo), *[bola(.017 * e, [x + d * e, .97 * e, z + .165 * e], "#1A130E") for d in (-.045, .045)]]
     return o + ([cil(.18 * e, .3 * e, .32 * e, [x, .3 * e, z + .26], cor)] if vestido else [bloco([.13 * e, .12 * e, .4 * e], [x + d * e, .44 * e, z + .22], "#23262C") for d in (-.09, .09)])
 def sol(x=0, y=1.6, z=0, r=.85, cor="#FF8A3D", glow=1.1, manchas=True, **a):
     m = [(-.3, .22, .1), (-.14, .28, .06), (.3, -.1, .12), (.42, -.2, .05), (.05, -.42, .07), (-.45, -.18, .05)]
     return [bola(r, [x, y, z], cor, glow=glow, **a)] + ([bola(q * r, [x + a_ * r, y + b * r, z + r * math.sqrt(max(0, 1 - a_ * a_ - b * b)) * .95], "#2A0D06", **a) for a_, b, q in m] if manchas else [])
-def monstro(x, z, e=1.0, r=0, cor="#30363F", pele="#8FA37E"):
-    """a criatura: alta, ombros largos, sem copiar o visual do cinema (sem parafusos, cabelo comprido)"""
-    p = [bloco([.62, .8, .34], [0, 1.18, 0], cor), bloco([.74, .16, .36], [0, 1.52, 0], cor), *[bloco([.2, .78, .24], [d, .41, 0], "#1F242B") for d in (-.17, .17)], *[bloco([.15, .82, .18], [d, 1.12, .02], cor) for d in (-.42, .42)], *[bola(.09, [d, .68, .04], pele) for d in (-.42, .42)],
-         bloco([.3, .36, .28], [0, 1.82, .02], pele), bloco([.36, .14, .34], [0, 2.02, -.01], "#15100C"), *[bloco([.07, .42, .3], [d, 1.82, -.03], "#15100C") for d in (-.18, .18)], *[bola(.03, [d, 1.85, .17], "#FFE27A", glow=1.6) for d in (-.07, .07)]]
+def monstro(x, z, e=1.0, r=0, cor="#3B434E", pele="#CDBF86"):
+    """a criatura do livro: alta, pele amarelada, cabelo preto comprido, casaco remendado. Olhos apagados: ela não nasce má"""
+    p = [cil(.27, .95, .4, [0, 1.12, 0], cor), bola(.3, [0, 1.52, 0], cor), *[cil(.1, .62, .12, [d, .36, 0], "#1F242B") for d in (-.16, .16)], *[cil(.09, .85, .08, [d, 1.13, .04], cor) for d in (-.4, .4)], *[bola(.1, [d, .68, .06], pele) for d in (-.4, .4)],
+         cil(.1, .14, .1, [0, 1.77, 0], pele), bola(.2, [0, 1.95, .03], pele), bola(.21, [0, 2.01, -.04], "#15100C"), *[cil(.07, .46, .05, [d, 1.83, -.02], "#15100C") for d in (-.17, .17)], *[bola(.024, [d, 1.95, .218], "#1A130E") for d in (-.07, .07)], bloco([.12, .012, .02], [.02, 2.07, .2], "#7A3B2E"), bloco([.09, .014, .02], [0, 1.85, .2], "#6B4A3A"),
+         bloco([.2, .2, .03], [.12, 1.2, .3], "#5A4A3E"), bloco([.16, .22, .03], [-.14, .85, .35], "#4A5A6B")]
     return [dict(i, size=[v * e for v in i["size"]], position=[x + i["position"][0] * e, .02 + i["position"][1] * e, z + i["position"][2] * e]) for i in p]
 def porta(x, z=-.9, cor="#6B4630", luz=True):
     return [bloco([1.9, 2.3, .16], [x, 1.17, z], "#8F8678"), bloco([.9, 1.7, .08], [x, .87, z + .08], cor), bola(.04, [x + .32, .85, z + .15], "#D9B45A"), *([bloco([.42, .42, .05], [x + .68, 1.45, z + .09], "#FFB765", glow=1.3)] if luz else [])]
@@ -195,7 +203,16 @@ def barco(x, z, n=6, e=1.0, vela=False):
     for i in range(n): o += [cil(.06, .3, .11, [-.75 + i * 1.5 / max(1, n - 1), .5, .06 * (-1) ** i], ["#C9B48A", "#7E3B32", "#3F5A6B", "#E2DCCB"][i % 4]), bola(.075, [-.75 + i * 1.5 / max(1, n - 1), .72, .06 * (-1) ** i], "#E3B895")]
     if vela: o += [cil(.03, 1.7, .03, [0, 1.15, 0], "#5A3A26"), bloco([1.1, 1.0, .03], [.1, 1.4, 0], "#EFE8D6")]
     return [dict(i, size=[v * e for v in i["size"]], position=[x + i["position"][0] * e, .02 + i["position"][1] * e, z + i["position"][2] * e]) for i in o]
-AGUA = lambda w=7.4, d=4.4, c="#1F4F6E": [bloco([w, .06, d], [0, .05, 0], c, glow=.12), *[bloco([.7, .008, .03], [-3 + (i * 1.37) % 6.2, .085, -1.8 + (i * .77) % 3.6], "#7CA9C4") for i in range(14)]]
+AGUA = lambda w=7.4, d=4.4, c="#2A6F96": [bloco([w, .06, d], [0, .05, 0], c, glow=.3), *[bloco([.7, .008, .03], [-3 + (i * 1.37) % 6.2, .085, -1.8 + (i * .77) % 3.6], "#7CA9C4") for i in range(14)]]
 FOGO = dict(key="#FFB27A", rim="#FF6A3A", background="#120807", ambient=.35, angle=.8)
 SALAO = dict(key="#FFC88F", rim="#6E8AC4", background="#0C0A0C", ambient=.5, angle=.8)
 CINZA = dict(key="#D8D2C8", rim="#8E9AA8", background="#15171A", ambient=.8, angle=.8)
+
+def massa(x0, z0, linhas, col, dx, dz, t0=None, passo=.25, cores=("#C9B48A", "#7E3B32", "#D9D2C0", "#3F5A6B"), e=.6, ate_=None):
+    """multidão de bonecos em fileiras; com t0, as fileiras chegam uma a uma"""
+    o = []
+    for l in range(linhas):
+        for c_ in range(4):
+            q = len(range(c_, col, 4)); f = fila(x0 + c_ * dx + (.5 * dx if l % 2 else 0), z0 + l * dz, q, 4 * dx, cores[(c_ + l) % len(cores)], c_ + l, e * (1 - .06 * (c_ % 3)))
+            o += ate(f, None if t0 is None else t0 + l * passo, ate_)
+    return o
