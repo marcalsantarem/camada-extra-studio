@@ -36,7 +36,7 @@ Sempre que um episódio/Short terminar de ser renderizado (`out/<slug>.mp4`) e a
 1. **Defina o título escolhido** (≤ 100 caracteres):
    - Curto, direto, fiel aos fatos de `roteiro.md`, com gancho de curiosidade sem clickbait mentiroso.
    - Evite prefixos burocráticos ou sufixos como `(piloto)`.
-1b. **Capa:** se ainda não existir `episodes/<slug>/thumbnail.json`, crie a capa com a skill `camada-extra-capa` (renderiza em `out/thumbs/<slug>/`). O script aplica sozinho a variante `chosen` (9:16 em Shorts, 16:9 em vídeo longo); `--thumbnail none` envia sem capa.
+1b. **Capa:** se ainda não existir `episodes/<slug>/thumbnail.json`, crie a capa com a skill `camada-extra-capa` (renderiza em `out/thumbs/<slug>/`). O script aplica sozinho a variante `chosen` (9:16 em Shorts, 16:9 em vídeo longo); `--thumbnail none` envia sem capa. Ele espera o YouTube terminar de processar antes de aplicar (até 15 min; rode em segundo plano): capa aplicada antes disso é aceita, mas some.
 2. **Simule a publicação com `--dry-run`** (somente leitura, não envia nada):
    ```bash
    python3 scripts/publish_youtube.py <slug> --title "<Título Escolhido>" --dry-run

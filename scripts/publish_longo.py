@@ -198,6 +198,8 @@ def main() -> int:
         print(f"Horário   : {quando:%d/%m/%Y às %H:%M} (Brasília)")
     reg = P.enviar(yt, video, meta, quando)
     reg["formato"] = "longo"
+    # antes da espera da capa: uma interrupção não pode perder o registro do envio
+    reg_p.write_text(json.dumps(reg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if escolhida and P.aplicar_capa(yt, reg["videoId"], escolhida):
         reg["thumbnail"] = str(escolhida.relative_to(ROOT))
     if not a.no_comment:

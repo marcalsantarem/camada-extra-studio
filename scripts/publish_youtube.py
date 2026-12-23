@@ -35,6 +35,7 @@ import json
 import os
 import re
 import sys
+import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -106,6 +107,7 @@ DISTANCIA_MINIMA = timedelta(minutes=60)
 FUSO = ZoneInfo("America/Sao_Paulo")
 MARGEM_MINUTOS = 30
 VIDEOS_CONSULTADOS = 50
+ESPERA_CAPA_S = 15 * 60  # máximo de espera pelo processamento antes de aplicar a capa
 
 CLIENT_SECRET = ROOT / "client_secret.json"
 TOKEN = ROOT / "token.json"
@@ -458,17 +460,38 @@ def resolve_thumbnail(slug: str | None, escolha: str | None) -> Path | None:
     return None
 
 
+def esperar_processamento(youtube, video_id: str) -> bool:
+    """Capa aplicada antes de o YouTube terminar de processar é aceita, mas pode sumir (vira um quadro automático)."""
+    limite, avisou = time.monotonic() + ESPERA_CAPA_S, False
+    while True:
+        try:
+            itens = youtube.videos().list(part="processingDetails", id=video_id).execute().get("items", [])
+            if itens and itens[0].get("processingDetails", {}).get("processingStatus") == "succeeded":
+                return True
+        except Exception as e:  # noqa: BLE001 — falha passageira da consulta: tenta de novo até o limite
+            print(f"⚠ Consulta do processamento falhou: {str(e)[:120]}")
+        if time.monotonic() >= limite:
+            return False
+        if not avisou:
+            print("Esperando o YouTube processar o vídeo para aplicar a capa...")
+            avisou = True
+        time.sleep(10)
+
+
 def aplicar_capa(youtube, video_id: str, capa: Path) -> bool:
     tamanho = capa.stat().st_size
     if tamanho > 2 * 1024 * 1024:
         print(f"⚠ Capa com {tamanho // 1024} KB (> 2 MB): reexporte em JPG menor.")
         return False
+    processado = esperar_processamento(youtube, video_id)
     try:
         youtube.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(capa), mimetype="image/jpeg")).execute()
     except Exception as e:  # noqa: BLE001 — capa é opcional, não derruba a publicação
         print(f"⚠ Capa não aplicada ({capa.name}): {e}")
         return False
     print(f"✔ Capa aplicada: {capa.relative_to(ROOT) if capa.is_relative_to(ROOT) else capa}")
+    if not processado:
+        print("⚠ O vídeo ainda estava processando e a capa pode sumir: reaplique mais tarde com --only-thumbnail.")
     return True
 
 
@@ -621,6 +644,8 @@ def main() -> int:
         return 0
 
     result = enviar(youtube, video_path, meta, quando)
+    if pub_record:  # antes da espera da capa: uma interrupção não pode perder o registro do envio
+        pub_record.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if capa and aplicar_capa(youtube, result["videoId"], capa):
         result["thumbnail"] = str(capa.relative_to(ROOT)) if capa.is_relative_to(ROOT) else str(capa)
     if slug and not args.no_comment:
