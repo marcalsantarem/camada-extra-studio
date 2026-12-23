@@ -44,7 +44,9 @@ export const Textos: React.FC<{ texts: DocTextSpec[] }> = ({ texts }) => {
           ? t.position === "top" ? { left: 40, right: 40, top: 140 } : t.position === "bottom" ? { left: 40, bottom: 470, width: 570 } : { left: t.x, top: t.y, width: 680 - t.x }
           : t.position === "top" ? { left: 0, right: 0, top: 56 } : t.position === "bottom" ? { left: 64, bottom: 58, width: 900 } : { left: t.x, top: t.y, width: Math.min(620, 1240 - t.x) };
         return (
-          <div key={i} style={{ position: "absolute", ...pos }}>
+          <div key={i} style={{ position: "absolute", isolation: "isolate", ...pos }}>
+            {/* sombra larga atrás do texto de baixo: neve, mapa claro e papel não engolem mais a letra */}
+            {!vertical && t.position === "bottom" && <div style={{ position: "absolute", left: -64, bottom: -58, width: 900, height: 300, background: "radial-gradient(ellipse 100% 100% at 0% 100%, rgba(5,7,11,.82), rgba(5,7,11,.5) 45%, rgba(5,7,11,0) 100%)", opacity: prog(ms, t.startMs, t.startMs + 320) * (1 - prog(ms, t.endMs - 220, t.endMs)), zIndex: -1 }} />}
             <Bloco ms={ms} a={t.startMs} b={t.endMs} eyebrow={t.eyebrow} text={valor(t, ms)} size={t.size} color={t.color === "primary" ? "#FF6A60" : colors[t.color]} eyebrowColor={colors[t.eyebrowColor]} center={t.position === "top"} />
           </div>
         );
