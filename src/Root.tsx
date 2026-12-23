@@ -2,6 +2,7 @@ import { Composition, Still } from "remotion";
 import { Thumbnail, ThumbnailProps, calculateThumbnailMetadata } from "./compositions/Thumbnail";
 import { CamadaExtraShort, CamadaExtraShortProps, calculateShortMetadata } from "./compositions/CamadaExtraShort";
 import { CamadaExtraDocumental, CamadaExtraDocumentalProps, calculateDocumentalMetadata } from "./compositions/CamadaExtraDocumental";
+import { MotionVitrine, VITRINE } from "./compositions/MotionVitrine";
 
 /**
  * Renderizar um episódio:
@@ -33,6 +34,8 @@ export const RemotionRoot: React.FC = () => (
     width={1280}
     height={720}
   />
+  {/* Amostra dos motion graphics 2D (docs/motion-graphics.md) */}
+  <Composition id="MotionVitrine" component={MotionVitrine} {...VITRINE} />
   {/* Capas: npx tsx scripts/render_thumbnail.ts <slug> */}
   <Still
     id="Thumbnail"
