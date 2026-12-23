@@ -4,7 +4,7 @@ Ritmo Ricks Clips + B-roll histórico real. Fonte: análise dos 5 vídeos em `re
 
 ---
 
-> Este guia vale para os **Shorts**. O vídeo longo segue `docs/estilo-documental.md`.
+> **Visual aposentado.** Shorts e vídeos longos seguem `docs/estilo-documental.md`. Daqui continuam valendo a **estrutura narrativa** (seção 2: gancho, escalada, virada, punchline em loop) e a voz em −14 LUFS. As seções 3 a 6 (cenas 3D, gags, B-roll intercalado, efeitos cômicos) descrevem o estilo antigo, só para episódios que já existiam.
 
 ## 1. O que os números mostram
 

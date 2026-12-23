@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { AbsoluteFill, Img, staticFile } from "remotion";
+import { AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile, useVideoConfig } from "remotion";
 import * as THREE from "three";
 import { mix, mix3, prog, span, type V3 } from "../../lib/globo";
 import { sourceLine } from "../../lib/sourceSite";
@@ -35,6 +35,17 @@ const LOOK: Record<SceneOf<"photo">["look"], { filter: string; grade?: string }>
   contraste: { filter: "contrast(1.75) brightness(.92) saturate(.62) sepia(.18)" },
 };
 
+/** foto, ou o filme do inventário tocando desde a entrada da cena */
+const Imagem: React.FC<{ s: SceneOf<"photo">; style: React.CSSProperties }> = ({ s, style }) => {
+  const { fps } = useVideoConfig();
+  if (!s.video) return <Img src={staticFile(s.image)} style={style} />;
+  return (
+    <Sequence from={Math.max(0, Math.round(((s.startMs - 300) / 1000) * fps))} layout="none">
+      <OffthreadVideo src={staticFile(s.video.src)} muted trimBefore={Math.round(s.video.fromSec * fps)} playbackRate={s.video.playbackRate} style={style} />
+    </Sequence>
+  );
+};
+
 export const PhotoScene: React.FC<{ s: SceneOf<"photo"> }> = ({ s }) => {
   const k = useK(s);
   const { filter, grade } = LOOK[s.look];
@@ -42,15 +53,16 @@ export const PhotoScene: React.FC<{ s: SceneOf<"photo"> }> = ({ s }) => {
   const y = mix(s.from.y, s.to.y, k) * 100;
   const z = mix(s.from.scale, s.to.scale, k);
   const src = staticFile(s.image);
+  const vertical = useVertical();
   return (
     <AbsoluteFill style={{ background: PRETO, overflow: "hidden" }}>
       {s.layout === "full" ? (
-        <Img src={src} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: `${x}% ${y}%`, transform: `scale(${z}) rotate(${mix(s.rotate[0], s.rotate[1], k)}deg)`, transformOrigin: `${x}% ${y}%`, filter }} />
+        <Imagem s={s} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: `${x}% ${y}%`, transform: `scale(${z}) rotate(${mix(s.rotate[0], s.rotate[1], k)}deg)`, transformOrigin: `${x}% ${y}%`, filter }} />
       ) : (
         <>
           <Img src={src} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", transform: `scale(${1.2 + 0.08 * k})`, filter: "blur(26px) brightness(.34) saturate(.7)" }} />
-          <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "flex-end", paddingRight: 150 }}>
-            <Img src={src} style={{ height: 590, maxWidth: 620, objectFit: "contain", transform: `scale(${mix(1, 1.05, k)}) rotate(${mix(-0.6, 0.4, k)}deg)`, boxShadow: "0 40px 90px rgba(0,0,0,.75)", filter: "contrast(1.08) brightness(.92)" }} />
+          <div style={{ position: "absolute", display: "flex", alignItems: "center", ...(vertical ? { left: 0, right: 0, top: 270, height: 570, justifyContent: "center" } : { inset: 0, justifyContent: "flex-end", paddingRight: 150 }) }}>
+            <Imagem s={s} style={{ ...(vertical ? { maxHeight: 560, maxWidth: 650 } : { height: 590, maxWidth: 620 }), objectFit: "contain", transform: `scale(${mix(1, 1.05, k)}) rotate(${mix(-0.6, 0.4, k)}deg)`, boxShadow: "0 40px 90px rgba(0,0,0,.75)", filter: "contrast(1.08) brightness(.92)" }} />
           </div>
         </>
       )}

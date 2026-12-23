@@ -1,13 +1,13 @@
 ---
 name: camada-extra-roteiro
-description: Escreve roteiros pt-BR de 65–75s (165–190 palavras) ou curtos de 20–45s para o canal Camada Extra (@camadaextratv) na curva Ricks Clips — gancho absurdo, história com gags visuais, virada "Camada Extra" com contexto histórico/científico e punchline em loop, com ofício de retenção (vários ganchos pontuados, loop aberto, teste do mudo, teste de corte, promessa paga, motivo de compartilhar) — já marcando quais trechos são cena 3D/2D e quais pedem B-roll histórico real, com queries de busca e IDs de SFX. Escreve 3 versões de ângulos diferentes e um leitor frio (subagente sem contexto) escolhe a melhor, sem pedir aprovação a ninguém. Use quando pedirem um roteiro, uma pauta ou um episódio novo do Camada Extra, ou para revisar o ritmo de um roteiro.
+description: Escreve roteiros pt-BR de Shorts (30–50s, 75–130 palavras; até 75s quando a história pede) para o canal Camada Extra (@camadaextratv), pensados para o estilo DOCUMENTAL VERTICAL (foto e filme reais, globo e maquetes com o personagem) — gancho absurdo, uma ideia que vira objeto na tela, virada "Camada Extra" com contexto histórico/científico e punchline em loop, com ofício de retenção (vários ganchos pontuados, loop aberto, teste do mudo, teste de corte, promessa paga, motivo de compartilhar) — já marcando o que é foto, globo ou maquete, com queries de busca e sons. Escreve 3 versões de ângulos diferentes e um leitor frio (subagente sem contexto) escolhe a melhor, sem pedir aprovação a ninguém. Use quando pedirem um roteiro, uma pauta ou um episódio novo do Camada Extra, ou para revisar o ritmo de um roteiro.
 ---
 
 # Roteiro Camada Extra
 
 Você escreve como **um amigo brilhante contando uma história real inacreditável na mesa do café**: eletrizante, espirituoso, curioso e direto. Português do Brasil, frases curtas, presente do indicativo.
 
-Antes de escrever, leia `docs/style-guide-camada-extra.md` (seções 2, 4 e 5). Ele vem da análise das 5 referências em `references/`.
+Antes de escrever, leia `docs/estilo-documental.md` (seção "Shorts") para saber o que a tela mostra, e as narrações de referência em `episodes/ano-novo-origem-previa/` e `episodes/ano-novo-origem-ponte/`.
 
 ## Entregáveis (em `episodes/<slug>/`)
 
@@ -30,7 +30,7 @@ O pedido chega assim: "Faça um vídeo sobre X. Gancho: Y." Daí em diante **nin
 
 0. **Aprendizados e embalagem.** Leia `docs/aprendizados.md` (gerado por `scripts/yt_analytics.py` com os dados reais do canal): os ganchos que mais seguraram e os que mais perderam nos 3 primeiros segundos, e o que rendeu por arco, moldura e capa. Use os melhores como referência de mecanismo (nunca copie a frase) e evite os padrões dos piores. Depois faça a embalagem (`embalagem.md`, skill `camada-extra-capa` §5 passo 0): as 3 versões abaixo pagam a promessa do pacote escolhido; se a pesquisa não sustentar a promessa, troque o pacote antes de escrever.
 1. **Pesquisa (recon).** Levante os fatos com fonte (`## Fatos`), o desfecho de cada evento e o que é consenso × disputa. Rode o inventário das imagens do assunto (`broll_queries.json` com os itens centrais → `fetch_broll.py`) e veja `candidatas.jpg`: as versões só se apoiam no que existe.
-2. **3 versões de ângulos diferentes.** Elas mudam o **caminho**, não as palavras: outro `arco`, outra virada (o fato que surpreende), outra punchline, outra gag principal. Ex.: uma `investigacao` (as pistas e quem tentou decifrar), uma `fim_primeiro` (começa pelo que a ciência já descobriu), uma `contagem` (3 teorias). Moldura só se passar no teste da moldura. Cada uma completa: título, gancho, texto falado final, uma linha "Na tela" por frase e o seu **gancho de comentário** (a pergunta que o canal postaria), dentro da duração. Ganchos, teste do mudo, "e aí?" e corte valem para cada versão.
+2. **3 versões de ângulos diferentes.** Elas mudam o **caminho**, não as palavras: outro `arco`, outra virada (o fato que surpreende), outra punchline, outro objeto na maquete. Ex.: uma `investigacao` (as pistas e quem tentou decifrar), uma `fim_primeiro` (começa pelo que a ciência já descobriu), uma `contagem` (3 teorias). Moldura só se passar no teste da moldura. Cada uma completa: título, gancho, texto falado final, uma linha "Na tela" por frase e o seu **gancho de comentário** (a pergunta que o canal postaria), dentro da duração. Ganchos, teste do mudo, "e aí?" e corte valem para cada versão.
 3. **Leitor frio.** Monte `versoes/para-leitor.md` (só o que o espectador vê e ouve, ordem embaralhada X/Y/Z) e chame **um subagente novo** com `leitor-frio-prompt.md` (nesta pasta). Salve a resposta em `versoes/leitor-frio.md`.
 4. **A escolha do leitor vale.** Você só passa para a segunda colocada se a escolhida quebrar uma regra dura: fato errado, imagem essencial `faltando` sem plano B, `arco` igual ao dos 3 últimos episódios, moldura sem motivo real no assunto. Diga o motivo.
 5. **Aplique as correções** do leitor na vencedora: todo "e aí?" e toda frase confusa são resolvidos (fechando o fio com o fato ou cortando a frase); onde ele deslizaria, a frase muda. Pode trazer uma frase boa de outra versão.
@@ -39,12 +39,16 @@ O pedido chega assim: "Faça um vídeo sobre X. Gancho: Y." Daí em diante **nin
 
 Sem ferramenta de subagente, faça a leitura você mesmo seguindo o prompt à risca, sem olhar `## Fatos`, e anote em `## Versões` que a leitura não foi independente.
 
-## Curva obrigatória (65–75s, 165–190 palavras ≈ 2,5 palavras/s)
+## Duração: 30–50 s (75–130 palavras)
+
+É o padrão dos Shorts no estilo documental, a ~2,6 palavras/s. Escolha a menor duração em que a história fica completa. Até 75 s (190 palavras) só quando o assunto não cabe em menos. A curva abaixo é proporcional: GANCHO (0–3 s) → 2–4 batidas de história e prova → VIRADA → PUNCHLINE em loop.
+
+## Curva (tempos da versão longa, 65–75 s; no padrão, comprima)
 
 | Bloco | Tempo | Palavras | Função |
 |---|---|---|---|
 | GANCHO | 0–4s | 8–14 | 1 frase absurda e verdadeira. A imagem literal da frase aparece nos primeiros 2s. Sem "Você sabia". |
-| HISTÓRIA | 4–42s | 90–105 | Contexto rápido ("Acontece que…", "Sabe por quê?") + a situação piorando em degraus, com **2–3 gags visuais** (placa, caixote com texto, objeto com rosto, reação exagerada). Diálogo curto embutido na narração. |
+| HISTÓRIA | 4–42s | 90–105 | Contexto rápido ("Acontece que…", "Sabe por quê?") + a situação piorando em degraus, com **uma ideia que vira objeto na tela** (a parede dos meses que se numera sozinha, a estrada com a placa "ANO PASSADO") e uma comparação engraçada e curta com a vida de quem assiste ("Igual a você, entre o Natal e o ano novo: que dia é hoje?"). |
 | VIRADA | 42–62s | 45–55 | Pergunta curta que para tudo ("Espera… ensaiado?"), depois o **nome do fenômeno ou fato** e a explicação clara com contexto histórico/científico real (datas, números, nomes). |
 | PUNCHLINE | 62–70s | 15–22 | Frase seca, irônica ou um dilema, que **reconecta com o gancho** (loop). |
 
@@ -54,10 +58,6 @@ Regras de escrita:
 - Uma ideia por frase. Frases de 4–12 palavras. Pontuação marca o ritmo (a vírgula vira pausa curta na voz).
 - Evite palavras com pronúncia ruim no TTS (siglas estrangeiras, nomes franceses): escreva foneticamente na `narration.txt` se precisar ("Santos Dumont", "Bagatéle").
 - Selo do episódio: `HISTORIA`, `CIENCIA` ou `MISTERIOS`.
-
-## Formato curto (20–45s)
-
-Além do formato padrão (65–75s), o canal testa Shorts curtos: **20–45s, 50–110 palavras**, marcados com `"formato": "curto"` no storyboard (o validador cobra 20–45s em vez de 65–80s). A mesma curva, comprimida: GANCHO (0–3s) → 2–4 batidas de história/prova → VIRADA → PUNCHLINE em loop. Hipótese em teste: vídeos curtos são assistidos até o fim mais vezes; vídeos de 50–60s somam mais visualizações. Escolha a duração pela história (a menor duração em que ela fica completa), não o contrário.
 
 ## Embalagem primeiro (capa + título)
 
@@ -109,13 +109,13 @@ Todo episódio nasce com um **gancho de comentário** planejado no roteiro, não
 - A postagem do comentário é etapa da publicação (skill `camada-extra-publicar`): comentário planejado e não postado é entrega incompleta.
 
 ### Analisando referências (vídeos que deram certo)
-Use só o que foi visto (quadros, transcrição); nomeie o que falta. Para cada elemento (gancho, ritmo, gag, gráfico, final), pergunte: **"se eu tirar isso, ainda funciona?"**. O que não pode sair é a alavanca (normalmente 1–2: o gancho e o gatilho de compartilhamento). Um vídeo viral sozinho é anedota: procure o padrão em vários. Aplique a alavanca ao nosso tema, nunca copie o vídeo.
+Use só o que foi visto (quadros, transcrição); nomeie o que falta. Para cada elemento (gancho, ritmo, objeto, texto, final), pergunte: **"se eu tirar isso, ainda funciona?"**. O que não pode sair é a alavanca (normalmente 1–2: o gancho e o gatilho de compartilhamento). Um vídeo viral sozinho é anedota: procure o padrão em vários. Aplique a alavanca ao nosso tema, nunca copie o vídeo.
 
 ## Arco e moldura: mesmo estilo, montagens diferentes
 
-A curva acima é a **lógica** (prender → contar → surpreender → fechar). Ela **não** é uma ordem fixa de cenas. Todo episódio declara no storyboard duas coisas separadas:
-- **`arco`** (obrigatório): a ordem em que a história é contada.
-- **`moldura`** (opcional, quase sempre `nenhuma`): uma fantasia por cima do arco.
+A curva acima é a **lógica** (prender → contar → surpreender → fechar). Ela **não** é uma ordem fixa de cenas. Todo episódio declara duas coisas separadas:
+- **`arco`** (obrigatório, também no storyboard): a ordem em que a história é contada.
+- **`moldura`** (só no `roteiro.md`; quase sempre `nenhuma`): uma fantasia por cima do arco.
 
 Nunca use o storyboard de outro episódio como molde.
 
@@ -123,66 +123,63 @@ Nunca use o storyboard de outro episódio como molde.
 
 | `arco` | Como funciona | Abre com | Fecha com | Bom para |
 |---|---|---|---|---|
-| `cronologico` | gancho → história em ordem com gags → prova → virada → punchline | o gancho literal | a punchline que volta ao gancho | eventos com começo, meio e fim |
+| `cronologico` | gancho → história em ordem → prova → virada → punchline | o gancho literal | a punchline que volta ao gancho | eventos com começo, meio e fim |
 | `fim_primeiro` | começa pelo resultado absurdo, "como chegamos aqui?", e volta no tempo | o desfecho | o momento que explica o início | acidentes, fracassos, finais estranhos |
-| `prova_primeiro` | abre na foto/documento real ("isso aconteceu"), depois reconstrói em 3D | `archival_broll` em tela cheia | a foto de novo, agora entendida | quando existe uma imagem forte de verdade |
+| `prova_primeiro` | abre na foto/documento real ("isso aconteceu"), depois explica na maquete | foto real em tela cheia | a foto de novo, agora entendida | quando existe uma imagem forte de verdade |
 | `investigacao` | pergunta → pistas em ordem → o que se sabe × o que não se sabe | a pergunta sem resposta | a peça que faltava (ou a honestidade de que falta) | mistérios, enigmas, casos abertos |
 | `contagem` | lista ou contagem ("3 tentativas de…"), números grandes em tela | o item 1 (ou o maior) | o item mais absurdo | vários casos do mesmo tipo |
 | `comparacao` | dois momentos ou duas coisas lado a lado | o "antes" (ou o lado A) | o contraste revelado | antes × depois, mito × fato |
 
-**O arco vem do assunto.** Pergunte: "qual é o jeito mais claro de contar ESTE fato?" As 3 versões do roteirista usam **3 arcos diferentes**, e o leitor frio escolhe. O validador só avisa se os 3 últimos episódios e este usarem o mesmo arco.
+**O arco vem do assunto.** Pergunte: "qual é o jeito mais claro de contar ESTE fato?" As 3 versões do roteirista usam **3 arcos diferentes**, e o leitor frio escolhe.
 
 ### Moldura: só se o assunto tem isso de verdade
 
 | `moldura` | O que é | Só quando… | Nunca quando… |
 |---|---|---|---|
 | `nenhuma` | o padrão: o host conta, sem fantasia | sempre que nenhuma das outras passar no teste | — |
-| `transmissao` | narrado como jogo, corrida ou telejornal: placar (`scoreboard`), rounds, replay | existe **disputa real com lados e resultado** (corrida espacial, recorde, eleição, competição, guerra de patentes) | é só "pessoas tentaram e falharam" (ex.: Voynich não é um jogo "humanidade × livro") |
+| `transmissao` | narrado como jogo, corrida ou telejornal: placar em maquete, rounds, replay | existe **disputa real com lados e resultado** (corrida espacial, recorde, eleição, competição, guerra de patentes) | é só "pessoas tentaram e falharam" (ex.: Voynich não é um jogo "humanidade × livro") |
 | `dossie` | documentos com carimbos, destaques, pistas | é **crime, processo, espionagem ou documento real** | o "documento" seria inventado |
 | `dialogo` | dois personagens discutindo; a narração vira falas | há **duas partes reais em conflito** (cientista × cientista, país × país) | um dos lados é inventado só para ter diálogo |
 
-**Teste da moldura:** escreva em uma frase o fato do assunto que justifica a moldura (`molduraMotivo` no storyboard). Se precisar de "é como se…", a moldura é forçada: use `nenhuma`. A moldura **nunca** entra por variedade.
+**Teste da moldura:** escreva em uma frase o fato do assunto que justifica a moldura (registre no `roteiro.md`). Se precisar de "é como se…", a moldura é forçada: use `nenhuma`. A moldura **nunca** entra por variedade.
 
-Um elemento do fato não é moldura. Na Varig 254, o jogo Brasil × Chile faz parte da história: estádio e rádio aparecem, mas a moldura é `nenhuma`, porque o vídeo não é narrado como uma partida. O validador avisa quando há `scoreboard` sem moldura `transmissao`, ou moldura sem `molduraMotivo`.
+Um elemento do fato não é moldura. Na Varig 254, o jogo Brasil × Chile faz parte da história: estádio e rádio aparecem, mas a moldura é `nenhuma`, porque o vídeo não é narrado como uma partida.
 
 ### Variedade vem da montagem, não da fantasia
 
 De um episódio para o outro, varie:
 - **o arco** (não repita o mesmo 4 vezes seguidas);
 - **onde entra a primeira foto real** (início, meio, fim);
-- **a gag principal** (placa que vira, objeto com rosto, reação, contagem, split…);
-- **o final** (pôr do sol + placa + brilho é UMA opção, não o padrão);
-- **atmosfera** (`day`, `sunset`, `night`, `storm`) e **cenário** (bioma).
-
-O validador compara com os episódios recentes e avisa quando a montagem fica parecida demais.
+- **a maquete principal** (o objeto que carrega a ideia): nunca a mesma de um Short recente;
+- **o final** (volta à maquete da abertura, à foto agora entendida, à pergunta);
+- **a mistura** (Short de explicação pede maquete; de viagem ou lugar, foto e globo).
 
 > **Legado:** storyboards antigos com `estrutura` continuam válidos. A tradução é: `classica` → `cronologico`, `antes_depois` → `comparacao`, `transmissao` → `cronologico` + moldura `transmissao`, `dossie` → `investigacao` + moldura `dossie`, `dialogo` → `cronologico` + moldura `dialogo`; os demais têm o mesmo nome.
 
-## Explicador Oficial (Host Recorrente) — Diretriz Obrigatória
+## Personagem
 
-- O personagem oficial em `assets/characters/` é o **apresentador/explicador** do Camada Extra: sempre a mesma pessoa, conduzindo a narrativa em 3D e comentando/apontando no canto dos B-rolls (`hostOverlay`).
-- **Escolha o `hostVariant` do episódio** (declare no cabeçalho do `roteiro.md`):
-  - `padrao` (boné e colete `#EF4444`): **default obrigatório** quando o tema não se encaixa em figurino específico, além de aberturas, ganchos gerais, viradas "Camada Extra" e encerramentos.
-  - Temáticos: `explorador` (história/geografia/arqueologia), `cientista` (ciência/física/química/biologia), `pirata` (marítima/navegação), `jornalista` (história contemporânea/investigação/Brasil), `aviador` (aviação/invenções/Santos-Dumont), `astronauta` (espaço/astronomia/sci-fi), `soldado_romano` (história antiga/Roma), `soldado_guerra` (guerras modernas/1ª e 2ª Guerra; `segurando` = binóculo), `tanque_guerra` (blindados/batalhas; sprite é o personagem num tanque: `andando`=avançando, `correndo`=acelerando, `segurando`=disparando), `detetive` (mistérios/casos não resolvidos).
-- **Figurantes/NPCs** usam o rig genérico `stickbean` **sem** boné/colete do explicador, para o público sempre reconhecer quem é o host do canal.
-- Em cada batida do roteiro onde o explicador aparece, marque explicitamente `hostVariant`, `expression` (`neutro`, `curioso`, `chocado`, `furioso`, `desconfiado`, `suando_frio`) e `movement` (`parado`, `andando`, `correndo`, `pulando`, `apontando`, `segurando`, `em_panico`, `caindo`).
+O personagem de `assets/characters/` é o apresentador do canal. Nos Shorts ele vive **só dentro da maquete**, pequeno, num canto, reagindo: nunca por cima de foto real.
+- `variant` do episódio (declare no cabeçalho): `padrao` quando nada combinar; `explorador`, `cientista`, `pirata`, `jornalista`, `aviador`, `astronauta`, `soldado_romano`, `soldado_guerra`, `tanque_guerra`, `detetive`.
+- `pose`: `parado`, `andando`, `correndo`, `pulando`, `apontando`, `segurando`, `em_panico`, `caindo`.
 
-## Divisão visual: 60–70% cena 3D/2D, 30–40% B-roll + Motion Graphics
+## Divisão visual: foto prova, globo situa, maquete explica
 
-- **3D/2D** (`three_3d`): ação, humor, dramatização, física. Explicador oficial (`species: "host"`) + figurantes (`stickbean`) ou animais (`emu`, `pigeon`, `gila`).
-- **B-roll** (`archival_broll`): prova real com `highlights` (`box`, `marker`, `spotlight`, `lens`, `circle`) e `hostOverlay` opcional (explicador `apontando` ou `curioso` no canto seguro reagindo à foto histórica). 1,5–3,5s por foto, no máximo 2 seguidas.
-- **Motion Graphics (`camada-extra-motion`)**: indique na coluna `Visual` quando um dado, processo ou contraste pedir `flow_nodes`, `before_after`, `chart_morph`, `pattern_grid`, `layer_stack`, `volume`, `mix_bar` ou `stat`. **Regra Facts First:** todo número, data ou percentual em tela precisa estar listado na seção `## Fatos` com fonte verificável (nada inventado ou arredondado).
+- **FOTO** (foto ou filme real em tela cheia): prova, lugar, pessoa, objeto. Ao menos uma por Short. Peça imagens altas ou que aguentem o corte vertical (≥ 1.400 px de altura).
+- **PÁGINA**: documento verdadeiro de perto.
+- **GLOBO**: onde, rota, distância.
+- **MAQUETE**: a conta, o mecanismo, a comparação engraçada. Escreva qual é **o objeto** que carrega a ideia e o que muda nele quando a palavra é falada.
+- **Texto no alto:** até ~5 palavras; nome, data ou número. **Regra Facts First:** tudo o que aparece escrito está em `## Fatos` com fonte.
 
 ## Formato do `roteiro.md`
 
 ```markdown
 # <Título> — [ + HISTÓRIA ]
-slug: <slug> · hostVariant: aviador · arco: cronologico · moldura: nenhuma · duração alvo: 70s · palavras: 178
+slug: <slug> · variant: padrao · arco: investigacao · moldura: nenhuma · duração alvo: 40s · palavras: 99
 
-| # | Bloco | Texto falado | Função | Na tela (mudo) | Tipo | Visual (hostVariant / expression / movement + motion) | SFX | B-roll (query) |
+| # | Bloco | Texto falado | Função | Na tela (mudo) | Tipo | Visual | Som | Imagem (query) |
 |---|---|---|---|---|---|---|---|---|
-| 1 | GANCHO | Em 1906, um brasileiro voou em Paris… e os franceses não acreditaram. | P | "PARIS · 1906" + carimbo "NINGUÉM ACREDITOU" | BROLL+HOST | Foto do 14-bis (destaque `circle`) + host `padrao` (`chocado`, `apontando`) no canto | camera_click, record_scratch | `Santos-Dumont 14-bis Bagatelle 1906` |
-| 2 | HISTÓRIA | Acontece que… | E | `layer_stack` | 3D | Campo de Bagatelle, host `aviador` (`curioso`, `andando`) | whoosh_fast, crowd_gasp | — |
+| 1 | GANCHO | Dezembro quer dizer dez. Então por que ele é o mês doze? | P | "= 10" ao lado de "MÊS 12" | MAQUETE | Placa DEZEMBRO num pedestal; `padrao` `em_panico` | impacto | — |
+| 2 | HISTÓRIA | Na Roma antiga, começava em março. | E | "Março: mês 1" / Marte, deus da guerra | FOTO | Cabeça de Marte em mármore, aproximação lenta | passagem | `marble head of Mars` |
 
 ## Ganchos
 | Candidato | Mecanismo | Nota (0–12) |
@@ -198,10 +195,10 @@ Candidatos: … / …
 **Escolhido (vai para `comentario.txt`):** "…? 🐜"
 ```
 
-- **Tipo**: `3D`, `BROLL`, `BROLL+HOST` (com `hostOverlay`) ou `PIP`.
-- **Visual**: o que a câmera mostra (plano + `hostVariant` + `expression` + `movement` + gag + gráfico de `camada-extra-motion`). Pense no `shot-director`: tamanho de plano, movimento, ponto de vista.
-- **SFX**: apenas IDs de `assets/sfx/manifest.json`: `whoosh_fast`, `whoosh_heavy`, `pop_in`, `pop_out`, `slide_whistle_up`, `boing`, `ding_idea`, `record_scratch`, `vine_boom_soft`, `sweat_drop`, `crowd_gasp`, `cash_register`, `crash_car`, `wood_splinter`, `cannon_boom`, `fire_ignite`, `metal_clang`, `camera_click`, `sub_bass_drop`, `tension_riser`, `stamp_hit`, `tape_rewind`, `fuel_pour`, `cash_tick`. Trilha: `bgm_quirky` (humor/escalada) ou `bgm_mystery` (suspense).
-- **B-roll (query)**: termos em inglês/francês/português e no idioma original do assunto (nome + lugar + ano; nome do fotógrafo ajuda). Cada linha com B-roll vira um item em `broll_queries.json`.
+- **Tipo**: `FOTO`, `PÁGINA`, `GLOBO` ou `MAQUETE`.
+- **Visual**: o que se vê e o que se move (objeto principal, ponto de interesse da foto, trajeto no globo, `variant` + `pose`).
+- **Som**: `impacto`, `toque`, `passagem`, `subida`, `vento`, `motor`, `clique`, `carimbo`. Trilha: `bgm_quirky` (curioso) ou `bgm_mystery` (suspense). Os efeitos cômicos do estilo antigo não entram.
+- **Imagem (query)**: termos em inglês/francês/português e no idioma original do assunto (nome + lugar + ano; nome do fotógrafo ajuda). Cada linha de FOTO ou PÁGINA vira um item em `broll_queries.json`.
 
 ## `broll_queries.json`
 
@@ -214,7 +211,7 @@ Candidatos: … / …
   "alt": ["山口彊", "Yamaguchi hibakusha Nagasaki 1945"],
   "count": 2,
   "essential": true,
-  "planoB": "sem foto: a cena passa a ser o host em 3D contando, com carimbo 'SOBREVIVEU 2X' e o mapa Hiroshima → Nagasaki (flow_nodes); a frase 'olha a cara dele' sai do texto"
+  "planoB": "sem foto: a cena vira o globo com a rota Hiroshima → Nagasaki e o texto 'SOBREVIVEU 2X'; a frase 'olha a cara dele' sai do texto"
 }]
 ```
 
@@ -230,12 +227,12 @@ Candidatos: … / …
 
 Quando uma imagem real não existe, a cena **muda de direção**. Ela não ganha um substituto. Na ordem de preferência:
 
-1. **Mostrar outra coisa que a frase também diz**: a consequência, o lugar, a data, o número. Por exemplo, "Yamaguchi sobreviveu às duas bombas" vira o mapa Hiroshima → Nagasaki com "3 DIAS" e o carimbo "SOBREVIVEU 2X".
-2. **Host conta em 3D**: o explicador reage, com cenário do bioma certo, `graphics` com o nome e a data (cartela, `title_card`, `stat`), e gag visual.
+1. **Mostrar outra coisa que a frase também diz**: a consequência, o lugar, a data, o número. Por exemplo, "Yamaguchi sobreviveu às duas bombas" vira o globo com a rota Hiroshima → Nagasaki, "3 DIAS" e "SOBREVIVEU 2X".
+2. **Maquete explica**: o objeto da história em cima do pedestal, com o personagem reagindo e placas com o nome e a data.
 3. **Foto real de contexto que o inventário achou**: a cidade, o objeto, o evento. Só se ela serve à frase e não finge ser o que falta. Nunca use a foto de outra pessoa como se fosse a pessoa citada.
 4. **Reescrever a frase**: se o texto pede a imagem ("olha a cara dele", "essa é a carta"), troque a frase antes de gerar a narração.
 
-**Proibido como plano B:** totem, bloco, silhueta, boneco genérico ou placa com o nome no lugar da pessoa ou do objeto; foto de banco de imagens representando alguém real; imagem aleatória "parecida". O `validate_storyboard` dá **erro** quando a narração cita um item `faltando` e a cena mostra um substituto desses.
+**Proibido como plano B:** totem, bloco, silhueta, boneco genérico ou placa com o nome no lugar da pessoa ou do objeto; foto de banco de imagens representando alguém real; imagem aleatória "parecida". O validador lista todo item essencial `faltando` para você confirmar que a cena mudou.
 
 ## Checagem de fatos (precisão)
 
@@ -258,8 +255,8 @@ Erro de data, número ou nome derruba a credibilidade nos comentários. Por isso
 
 - [ ] 3 versões de ângulos diferentes lidas pelo leitor frio; escolha dele aplicada com as correções, registrada em `## Versões`
 - [ ] Nenhuma pergunta ao usuário no caminho
-- [ ] 165–190 palavras e 65–75s (formato padrão) **ou** 50–110 palavras e 20–45s (formato curto), conferido na `narration.txt`
-- [ ] `hostVariant` definido (`padrao` se não combinar com figurino temático) + `expression` e `movement` explícitos em cada cena do explicador
+- [ ] 75–130 palavras e 30–50 s (até 190 e 75 s só se a história pedir), conferido na `narration.txt`
+- [ ] Tudo cabe no estilo documental vertical: cada linha é FOTO, PÁGINA, GLOBO ou MAQUETE; personagem só em maquete
 - [ ] `arco` escolhido pelo assunto (não o mesmo dos 3 últimos episódios); `moldura` `nenhuma`, salvo se passar no teste da moldura (`molduraMotivo` escrito)
 - [ ] `## Ganchos` com 5–8 candidatos de mecanismos diferentes, nota e escolhido; gancho em 3 camadas (imagem + texto na tela + fala)
 - [ ] Loop aberto até ~5s e pago no final (sem isca)
@@ -268,13 +265,13 @@ Erro de data, número ou nome derruba a credibilidade nos comentários. Por isso
 - [ ] Teste de corte: toda frase marcada P, E ou D
 - [ ] `## Por que compartilhar` preenchido
 - [ ] `## Gancho de comentário` com candidatos, escolhido e nota do leitor frio sobre a pergunta (meta ≥ 8); texto exato salvo em `comentario.txt`
-- [ ] 2–3 gags visuais com texto em prop ou motion graphic expressivo (`camada-extra-motion`)
+- [ ] Uma ideia que vira objeto na maquete e uma comparação engraçada curta
 - [ ] `embalagem.md` feito antes do roteiro; o roteiro paga a promessa da capa + título escolhidos
 - [ ] `docs/aprendizados.md` lido (quando existir); gancho escolhido com mecanismo dos que seguraram, não dos que perderam
 - [ ] Seção `## Fatos` com fonte verificável para todos os nomes, datas e números
 - [ ] `fatos.json` completo; `check_facts.py` sem ✖ nem ⚠; revisor frio de fatos sem apontamentos pendentes
 - [ ] Pergunta de virada + nome do fenômeno + explicação com fato verificável
-- [ ] 30–40% do tempo em BROLL / BROLL+HOST, cada foto com query (`subject`, `kind`, `alt`)
+- [ ] Ao menos uma prova real (foto, filme ou documento), cada uma com query (`subject`, `kind`, `alt`)
 - [ ] Inventário rodado antes da narração; todo item essencial tem `planoB`, e o que veio `faltando` já está redirigido no roteiro
 - [ ] Punchline que fecha o loop com o gancho
-- [ ] SFX só com IDs válidos
+- [ ] Sons só com os nomes da lista

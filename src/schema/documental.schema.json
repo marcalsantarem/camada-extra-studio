@@ -13,11 +13,39 @@
     "format": {
       "default": "horizontal",
       "type": "string",
-      "const": "horizontal"
+      "enum": [
+        "horizontal",
+        "vertical"
+      ]
     },
     "formato": {
       "type": "string",
       "const": "documental"
+    },
+    "longo": {
+      "type": "string"
+    },
+    "bgm": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "enum": [
+            "bgm_quirky",
+            "bgm_mystery",
+            "bgm_natal"
+          ]
+        },
+        "volume": {
+          "default": 0.16,
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "id"
+      ]
     },
     "fps": {
       "default": 30,
@@ -75,6 +103,29 @@
     "burnedCaptions": {
       "default": false,
       "type": "boolean"
+    },
+    "emphasis": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "word": {
+            "type": "string"
+          },
+          "color": {
+            "type": "string",
+            "enum": [
+              "primary",
+              "accent"
+            ]
+          }
+        },
+        "required": [
+          "word",
+          "color"
+        ]
+      }
     },
     "layers": {
       "default": {
@@ -204,6 +255,28 @@
                   "source",
                   "license",
                   "url"
+                ]
+              },
+              "video": {
+                "type": "object",
+                "properties": {
+                  "src": {
+                    "type": "string"
+                  },
+                  "fromSec": {
+                    "default": 0,
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "playbackRate": {
+                    "default": 1,
+                    "type": "number",
+                    "minimum": 0.25,
+                    "maximum": 2
+                  }
+                },
+                "required": [
+                  "src"
                 ]
               },
               "layout": {
@@ -1607,6 +1680,11 @@
                         "post": {
                           "default": false,
                           "type": "boolean"
+                        },
+                        "border": {
+                          "default": true,
+                          "description": "moldura em volta; desligue nas placas pequenas (< 0,6 de largura)",
+                          "type": "boolean"
                         }
                       },
                       "required": [
@@ -2857,7 +2935,7 @@
             "default": 236,
             "type": "number",
             "minimum": 0,
-            "maximum": 720
+            "maximum": 1280
           },
           "eyebrow": {
             "type": "string",
@@ -2924,7 +3002,7 @@
             "default": 42,
             "type": "number",
             "minimum": 28,
-            "maximum": 72
+            "maximum": 130
           },
           "color": {
             "default": "surface",

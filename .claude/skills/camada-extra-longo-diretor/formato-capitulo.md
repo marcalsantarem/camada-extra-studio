@@ -2,7 +2,7 @@
 
 Só para refazer vídeos que já nasceram assim (ex.: `origem-natal`) ou quando o usuário pedir o visual dos Shorts em paisagem. Vídeo novo usa o formato documental (`SKILL.md`). Um vídeo não mistura os dois.
 
-O motor é o dos Shorts (mesmo schema, cenas 3D, B-roll, gráficos e SFX; referência na skill `camada-extra-diretor`). O fluxo e os comandos são os mesmos do `SKILL.md`; o storyboard do capítulo é:
+O motor é o dos Shorts (mesmo schema, cenas 3D, B-roll, gráficos e SFX; referência em `camada-extra-diretor/estilo-antigo.md`). O fluxo e os comandos são os mesmos do `SKILL.md`; o storyboard do capítulo é:
 
 ```jsonc
 {

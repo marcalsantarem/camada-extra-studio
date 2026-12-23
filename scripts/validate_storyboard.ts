@@ -1,9 +1,12 @@
 /**
- * Valida um storyboard.json do Camada Extra: schema Zod + regras editoriais do guia de estilo.
+ * Valida um storyboard no ESTILO ANTIGO dos Shorts (cenas 3D) ou capítulo "capitulo": schema Zod + regras editoriais.
+ * Storyboard "documental" (o padrão atual) é repassado a validate_documental.ts. Short novo no estilo antigo dá erro:
+ * só passam os de scripts/shorts_estilo_antigo.json ou com --estilo-antigo (pedido explícito do dono do canal).
  *   npx tsx scripts/validate_storyboard.ts episodes/<slug>/storyboard.json [--pilot]
  * --pilot: não cobra a duração (pilotos/testes). Vídeos curtos de verdade usam "formato": "curto" (20–45s).
  * Sai com código 1 se houver ERROS; AVISOS não bloqueiam.
  */
+import { spawnSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { resolve } from "node:path";
 import { ARCOS, ESTRUTURA_LEGADA, Storyboard, type StoryboardSpec } from "../src/schema/storyboard.types";
@@ -24,6 +27,12 @@ if (!file) {
 const errors: string[] = [];
 const warnings: string[] = [];
 const raw = JSON.parse(readFileSync(resolve(ROOT, file), "utf8"));
+if (raw.formato === "documental") process.exit(spawnSync("npx", ["tsx", "scripts/validate_documental.ts", file], { cwd: ROOT, stdio: "inherit" }).status ?? 1);
+const liberados: string[] = JSON.parse(readFileSync(resolve(ROOT, "scripts/shorts_estilo_antigo.json"), "utf8"));
+if ((raw.format ?? "vertical") === "vertical" && file.endsWith("storyboard.json") && !file.endsWith("capa-storyboard.json") && !liberados.includes(raw.slug) && !process.argv.includes("--estilo-antigo")) {
+  console.error('✗ Short no estilo antigo (cenas 3D). O padrão do canal é o documental vertical: "formato": "documental", "format": "vertical" (skill camada-extra-diretor; referência em episodes/ano-novo-origem/build_shorts.py).');
+  process.exit(1);
+}
 const parsed = Storyboard.safeParse(raw);
 if (!parsed.success) {
   for (const i of parsed.error.issues) console.error(`✗ schema ${i.path.join(".")}: ${i.message}`);

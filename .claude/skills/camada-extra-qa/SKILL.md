@@ -1,6 +1,6 @@
 ---
 name: camada-extra-qa
-description: Agente Crítico do Camada Extra. Audita um episódio renderizado (folha de contato via Remotion + o .mp4 assistido com a skill watch): clipping 3D, posição e sombra dos personagens 2D, qualidade e crédito dos B-rolls, contraste e safe zones das legendas, sincronia de voz/SFX e ritmo. Devolve uma lista acionável [timestamp | cena | problema | ajuste exato]. Use após renderizar um episódio ou piloto, ou quando pedirem revisão/QA de um vídeo do canal.
+description: Agente Crítico do Camada Extra. Audita um episódio renderizado (folha de contato via Remotion + o .mp4 assistido com a skill watch): enquadramento e luz das maquetes, personagem, qualidade e crédito das fotos, contraste e safe zones de textos e legendas, sincronia de voz e som, ritmo e fidelidade ao estilo documental. Devolve uma lista acionável [timestamp | cena | problema | ajuste exato]. Use após renderizar um episódio ou piloto, ou quando pedirem revisão/QA de um vídeo do canal.
 ---
 
 # Agente Crítico — QA Camada Extra
@@ -13,7 +13,7 @@ Você é exigente e concreto. Nada de "melhorar o ritmo": cada problema vira um 
 
 ```bash
 export REMOTION_BROWSER_EXECUTABLE=...   # só se o ambiente não baixar o Chrome Headless Shell
-npx tsx scripts/validate_storyboard.ts episodes/<slug>/storyboard.json [--pilot]
+npm run validate -- episodes/<slug>/storyboard.json                # escolhe o validador pelo formato
 npx tsx scripts/qa_contact_sheet.ts <slug> --every 1000            # out/qa/<slug>/contact_sheet.jpg
 npx tsx scripts/qa_contact_sheet.ts <slug> --every 2000 --safe     # mesma grade com as safe zones pintadas
 ```
@@ -36,6 +36,22 @@ ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,pix_fmt
 ```
 
 ## 2. Auditoria (cheque tudo)
+
+**Shorts e longos no estilo documental** (o padrão). Compare com as referências `ano-novo-origem-previa` e `ano-novo-origem-ponte`: posto ao lado delas, o vídeo parece do mesmo canal?
+
+| Área | O que procurar | Ajuste típico |
+|---|---|---|
+| **Estilo** | cenário de desenho, céu colorido, personagem sobre foto real, efeito sonoro cômico | trocar a cena por foto, globo ou maquete no pedestal |
+| **Maquete** | personagem ou placa cortados, câmera parada, objeto ilegível no celular, escuro demais | afastar a câmera (`p`, `q`), empilhar objetos, `mood.ambient` 0.45–0.55, `luz` |
+| **Foto e filme** | pixelada no corte vertical, assunto fora do quadro, título sobre rosto, sem crédito, sem relação com a frase | `x,y` de `de`/`ate`, `layout="card"`, texto em outro lugar, outra imagem |
+| **Globo** | rótulo cortado ou sobre a legenda, mapa sem nenhum rótulo por mais de 1 s | `alt`, `lon/lat`, `side`, `atMs` do rótulo mais cedo |
+| **Texto no alto** | mais de ~5 palavras, repete a legenda, encosta em placa, entra depois da fala | encurtar, trocar por nome/data/número, `startMs` 100–250 ms antes |
+| **Legenda** | cobre número, placa ou rosto (faixa de 850 a 940 px) | subir a maquete ou mudar o alvo da câmera |
+| **Gancho e final** | primeiro quadro não mostra a contradição; final não volta à abertura | mostrar tudo no quadro 0; repetir a maquete da abertura |
+| **Áudio** | fora de −14 LUFS ±1, trilha alta, som antes da imagem | `bgm.volume` 0.10–0.16, `sounds[].atMs` |
+| **Ritmo** | cena > 6 s sem mudança, mesma maquete por mais de 12 s sem troca de ângulo | dividir a cena, novo ângulo, foto no meio |
+
+A tabela abaixo é do **estilo antigo** (cenas 3D), só para episódios que já existiam nele.
 
 | Área | O que procurar | Ajuste típico |
 |---|---|---|

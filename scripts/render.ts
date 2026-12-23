@@ -3,7 +3,7 @@
  *   npm run render <slug> [-- --force] [--out caminho.mp4] [--frames 0-90]
  * Capítulo de vídeo longo no estilo documental ("formato": "documental"): mesma linha de comando; valida com
  * validate_documental.ts, regera o ambiente sonoro se o storyboard mudou e sai em 1920×1080.
- * Short derivado ("format": "vertical" + "documental"): sai em 1080×1920, com a trilha do storyboard mixada.
+ * Short (o padrão: "documental" + "format": "vertical"): sai em 1080×1920, com a trilha do storyboard mixada.
  *   [--nitidez 1.5] 3D em 1080p nativo (bem mais lento sem placa de vídeo) · [--concurrency 4]
  * --force: renderiza mesmo com erros no validador (avisos nunca bloqueiam).
  * O navegador vem de REMOTION_BROWSER_EXECUTABLE ou, se existir, /opt/pw-browsers/chromium_headless_shell.
@@ -34,7 +34,7 @@ const sb = JSON.parse(readFileSync(resolve(ROOT, sbPath), "utf8"));
 const documental = sb.formato === "documental";
 const curto = sb.formato === "curto" || args.includes("--pilot");
 console.log(`▶ validando ${sbPath}`);
-const v = spawnSync("npx", ["tsx", documental ? "scripts/validate_documental.ts" : "scripts/validate_storyboard.ts", sbPath, ...(args.includes("--pilot") ? ["--pilot"] : [])], { cwd: ROOT, encoding: "utf8" });
+const v = spawnSync("npx", ["tsx", documental ? "scripts/validate_documental.ts" : "scripts/validate_storyboard.ts", sbPath, ...["--pilot", "--estilo-antigo"].filter((k) => args.includes(k))], { cwd: ROOT, encoding: "utf8" });
 const lines = (v.stdout + v.stderr).split("\n").filter((l) => l && !l.startsWith("↪"));
 console.log(lines.slice(-12).join("\n"));
 if (v.status !== 0 && !args.includes("--force")) {
@@ -57,7 +57,7 @@ if (documental && sb.audio.ambience) {
 const browser =
   process.env.REMOTION_BROWSER_EXECUTABLE ?? (existsSync("/opt/pw-browsers/chromium_headless_shell") ? "/opt/pw-browsers/chromium_headless_shell" : undefined);
 const out = opt("--out") ?? `out/${slug}.mp4`;
-// Short derivado: a trilha entra depois do render (no longo, ela entra na junção dos capítulos)
+// Short: a trilha entra depois do render (no longo, ela entra na junção dos capítulos)
 const short = documental && sb.format === "vertical";
 const bruto = short ? out.replace(/\.mp4$/, ".sem-trilha.mp4") : out;
 const cmd = [

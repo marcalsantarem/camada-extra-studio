@@ -1,36 +1,18 @@
 #!/usr/bin/env python3
-"""Monta os storyboards dos Shorts derivados do vídeo do dia 1º (python3 episodes/ano-novo-origem/build_shorts.py).
+"""Shorts derivados do vídeo do dia 1º e REFERÊNCIA do estilo dos Shorts (python3 episodes/ano-novo-origem/build_shorts.py).
 Mesmas imagens, maquetes e créditos do longo; enquadramento vertical 720×1280. Tempos = captions.json de cada Short."""
-import json
+import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
+from doc_kit import *
 
-# peças do longo (ajudantes, cores, lugares), sem montar os capítulos
-_fonte = Path(__file__).with_name("build_storyboards.py").read_text().split("\n# 1 -----")[0]
-exec(compile(_fonte, "build_storyboards.py", "exec"))
-
-
-class Short(Cap):
-    def __init__(s, nome, titulo, emphasis, bgm):
-        s.n, s.d, s.titulo, s.nome, s.emphasis, s.bgm = nome, 0, titulo, nome, emphasis, bgm
-        s.sc, s.tx, s.so, s.usadas = [], [], [], {}
-        s.p = f"episodes/{SLUG}-{nome}/"
-    def img(s, f): s.usadas[f] = CRED[f]; return f"episodes/{SLUG}/imagens/{f}.jpg"
-    def salva(s):
-        for x in s.sc:
-            for k in x.get("camera", []): k["atMs"] = max(0, k["atMs"])
-        sb = dict(slug=f"{SLUG}-{s.nome}", title=s.titulo, formato="documental", format="vertical", longo=SLUG, badge="HISTORIA", arco="investigacao", durationMs=s.sc[-1]["endMs"],
-                  audio=dict(narration=s.p + "audio/narration.mp3", captions=s.p + "audio/captions.json", ambience=s.p + "audio/ambiente.wav"),
-                  bgm=s.bgm, burnedCaptions=True, emphasis=[dict(word=w, color=c) for w, c in s.emphasis], scenes=s.sc, texts=s.tx, sounds=s.so)
-        (ROOT / s.p / "broll").mkdir(exist_ok=True)
-        (ROOT / s.p / "broll/manifest.json").write_text(json.dumps({f"{f}.jpg": dict(c, file=f"episodes/{SLUG}/imagens/{f}.jpg") for f, c in s.usadas.items()}, ensure_ascii=False, indent=1) + "\n")
-        novo, arq = json.dumps(sb, ensure_ascii=False, indent=1).replace(str(A0), "0") + "\n", ROOT / s.p / "storyboard.json"
-        if not arq.exists() or arq.read_text() != novo: arq.write_text(novo)
-
-
-def topo(a, b, t, **k): return T(a, b, t, position="top", **k)
+LONGO = "ano-novo-origem"
+MES = "JAN FEV MAR ABR MAI JUN JUL AGO SET OUT NOV DEZ".split()
+VENEZA, FLOR, PISA, PARIS = [12.33, 45.44], [11.25, 43.77], [10.4, 43.72], [2.35, 48.86]
+ALDEIA = lambda: [o for x, z, h, r in [(-.8, -.3, .42, .2), (-.15, -.75, .5, -.1), (.55, -.4, .4, .3), (.9, .25, .38, -.3), (.1, .1, .55, .1), (-.55, .5, .36, -.2)] for o in casa(x, z, h, r=r)]
 
 # ================================================================== prévia: dezembro quer dizer dez
-c = Short("previa", "Por que dezembro quer dizer DEZ?", [("dez", "accent"), ("doze", "primary"), ("março", "accent"), ("muro", "primary"), ("sessenta", "accent")], dict(id="bgm_quirky", volume=.13))
+c = Short(LONGO + "-previa", "Por que dezembro quer dizer DEZ?", longo=LONGO, arco="investigacao", emphasis=[("dez", "accent"), ("doze", "primary"), ("março", "accent"), ("muro", "primary"), ("sessenta", "accent")])
 SEM = dict(shape="box", size=[4.4, 2.2], color=CHAO)
 # a parede dos meses: 4 linhas × 3 colunas, nome em cima e o número contado de março embaixo
 GX = lambda i: -1.08 + (i % 3) * 1.08
@@ -67,7 +49,7 @@ c.so = [S("impacto", 0, volume=.8), S("impacto", 3134), S("clique", 5700), S("pa
 c.salva()
 
 # ================================================================== depois do longo: a estrada para o ano passado
-c = Short("ponte", "Dava para ir a cavalo até o ano passado", [("passado", "primary"), ("1244", "primary"), ("1245", "accent"), ("1246", "accent"), ("não", "accent"), ("catorze", "accent")], dict(id="bgm_quirky", volume=.13))
+c = Short(LONGO + "-ponte", "Dava para ir a cavalo até o ano passado", longo=LONGO, arco="investigacao", emphasis=[("passado", "primary"), ("1244", "primary"), ("1245", "accent"), ("1246", "accent"), ("não", "accent"), ("catorze", "accent")])
 def estrada(ano, t0=None, extra=()):
     return [bloco([1.5, .03, 5.0], [-.2, .04, 0], "#7A6648"), *[bloco([.08, .01, .4], [-.2, .065, -2.0 + i * .8], "#CDBE9C") for i in range(6)], modelo("lp.tree_oak", [-1.75, .02, -1.2], 2.1), modelo("lp.tree_pine", [1.75, .02, -1.6], 2.4), modelo("lp.rock_small", [1.5, .02, .9], .3),
             cil(.06, 2.3, .07, [.75, 1.15, -.4], "#5A3E22"), placa("ANO PASSADO", [.1, 2.25, -.3], 2.5, .62, 90, VERDE, glow=.45), placa(ano, [.1, 1.5, -.3], 1.5, .66, 130, "#0D1117", glow=.7, **({"fromMs": t0} if t0 else {})), *extra]
@@ -95,4 +77,3 @@ c.tx = [T(2850, 4250, "Cavaleiro de c. 1250", x=40, y=985, size=36), topo(4500, 
         topo(28359, 29850, "Vira na Páscoa", eyebrow="França", size=54), ANO(30050, 32150, "1244", "Ano na França", color="primary"), topo(35450, 36950, "Viagem inventada", size=50), topo(37150, 38750, "Regras de verdade", eyebrow="Calendário do século 13", size=50), topo(39000, 41000, "Cada lugar, um ano novo", size=44), topo(41400, 43400, "14 anos", eyebrow="Carlos IX, rei da França", size=80), topo(43600, 45400, "1º de janeiro", eyebrow="A ordem de 1564", size=56), topo(45700, 48600, "Por que janeiro?", eyebrow="Vídeo completo no canal", size=56)]
 c.so = [S("impacto", 1641), S("passagem", 2700), S("passagem", 4300), S("impacto", 8085, volume=.7), S("passagem", 10450), S("impacto", 16230), S("impacto", 18261, volume=.6), S("passagem", 20100), S("impacto", 24843), S("passagem", 26900, durationMs=1900), S("impacto", 30050), *[S("clique", 32300 + i * 330) for i in range(4)], S("toque", 37275), S("impacto", 41816, volume=.8), S("carimbo", 47031)]
 c.salva()
-print("2 Shorts")

@@ -1,6 +1,6 @@
 ---
 name: camada-extra-longo-embalagem
-description: Embalagem do VÍDEO LONGO do Camada Extra (7–10 min, paisagem) — feita ANTES do roteiro e fechada depois do render — 3 pacotes capa 16:9 + título escolhidos por leitor frio (embalagem.md), as 3 capas 16:9 de gatilhos diferentes para o Testar e comparar do YouTube (thumbnail.json com storyboard de um capítulo), título ≤ 60 caracteres, descrição com abertura sem spoiler + capítulos com marcação de tempo + fontes + créditos, títulos de capítulo curiosos e o Short-teaser que leva para o vídeo longo. Use ao planejar um vídeo longo (antes do roteiro), ao terminar o render de um longo, ou para refazer a capa/título de um longo publicado. NÃO use para Shorts (para Shorts, use camada-extra-capa).
+description: Embalagem do VÍDEO LONGO do Camada Extra (7–10 min, paisagem) — feita ANTES do roteiro e fechada depois do render — 3 pacotes capa 16:9 + título escolhidos por leitor frio (embalagem.md), as 3 capas 16:9 de gatilhos diferentes para o Testar e comparar do YouTube (thumbnail.json com storyboard de um capítulo), título ≤ 60 caracteres, descrição com abertura sem spoiler + capítulos com marcação de tempo + fontes + créditos, títulos de capítulo curiosos e os dois Shorts (prévia e Short do longo) que levam para o vídeo longo. Use ao planejar um vídeo longo (antes do roteiro), ao terminar o render de um longo, ou para refazer a capa/título de um longo publicado. NÃO use para Shorts (para Shorts, use camada-extra-capa).
 ---
 
 # Embalagem do vídeo longo — Camada Extra
@@ -67,13 +67,18 @@ Títulos que funcionam no longo: pergunta concreta ("Por que um avião inteiro s
 - **Capítulos:** os títulos vêm do `longo.json` (≤ 40 caracteres, curiosos, sem spoiler); o `render_longo.ts` calcula os tempos e escreve `capitulos.txt` (começa em 00:00; o YouTube pede ≥ 3 capítulos de ≥ 10 s).
 - O `publish_longo.py` monta a descrição final: abertura + capítulos + fontes (`fatos.json`) + créditos do B-roll + hashtags (`#CamadaExtra #Historia #Documentario`).
 
-## 4. O Short-teaser (leva o público do Short para o longo)
+## 4. Os dois Shorts do vídeo longo
 
-Todo vídeo longo ganha **1 Short-teaser** feito com o pipeline normal de Shorts (skills `camada-extra-roteiro` → `camada-extra-diretor`, sem nenhuma mudança), num episódio próprio `<slug>-teaser`:
-- **Formato curto (20–45 s)**: o gancho frio do longo reescrito para vertical, terminando numa pergunta aberta — **não** conte o clímax.
-- Reaproveita narração/imagens do capítulo 1 quando couber, mas a montagem é vertical (refaça o storyboard em `"format": "vertical"`).
-- Publique depois que o longo estiver público. No YouTube Studio, edite o Short e escolha o longo em **Vídeo relacionado** (a API não faz isso): o link aparece no próprio Short.
-- O comentário-pergunta do teaser segue a regra dos Shorts.
+Todo vídeo longo ganha **2 Shorts**, produzidos junto com ele, no mesmo estilo e com as mesmas imagens, maquetes e fatos:
+
+| Short | Vai ao ar | O que conta |
+|---|---|---|
+| **Prévia** (`<slug>-previa`) | noite anterior (`--slot previa`) | um pedaço curioso do assunto, completo em si; termina com a data do vídeo longo |
+| **Short do longo** (`<slug>-…`) | noite do mesmo dia (`--slot vd-longo`) | outro pedaço, com gancho e entrega próprios; termina com a pergunta que o longo responde |
+
+- Cada um **funciona sozinho** e nenhum conta a resposta central do longo. Não é recorte: roteiro (skill `camada-extra-roteiro`, 3 versões + leitor frio) e narração próprios.
+- Montagem: skill `camada-extra-diretor`, com `longo="<slug>"` no kit. Referência: `episodes/ano-novo-origem/build_shorts.py`. Regras: `docs/estilo-documental.md`, "Short tirado de um vídeo longo".
+- Publicação: `python3 scripts/publish_youtube.py <short> --slot previa|vd-longo --longo <slug>` (só com confirmação). Lembre o usuário de escolher o longo em **Vídeo relacionado** no YouTube Studio (a API não faz isso).
 
 ## 5. Depois de publicado
 
@@ -87,4 +92,4 @@ Todo vídeo longo ganha **1 Short-teaser** feito com o pipeline normal de Shorts
 - [ ] **Capa sozinha:** sem o título, o revisor frio acertou o assunto de todas as variantes
 - [ ] Revisor frio de capa + título confirmou a `chosen`
 - [ ] Título ≤ 60 caracteres; `descricao.md` sem spoiler; títulos de capítulo curiosos
-- [ ] Short-teaser planejado (`<slug>-teaser`)
+- [ ] Prévia e Short do longo planejados (§4)

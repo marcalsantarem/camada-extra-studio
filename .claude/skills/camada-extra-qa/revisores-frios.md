@@ -73,7 +73,7 @@ Seja direto. Máximo 350 palavras.
 ```
 
 **Como agir:** compare a HISTÓRIA dele com o roteiro.
-- O que ele não contou e deveria (a virada, o desfecho, o nome do assunto) falta na tela: entra em `graphics`, `stamps` ou `labels` no tempo certo.
+- O que ele não contou e deveria (a virada, o desfecho, o nome do assunto) falta na tela: entra como texto no alto ou placa na maquete, no tempo certo.
 - Cada quadro PERDIDO ou POLUÍDO vira ajuste no storyboard.
 - Corrija, gere a folha cega de novo e chame **outro** revisor se mudou muito. Só então `npm run render`.
 

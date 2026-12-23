@@ -1,8 +1,8 @@
-# Estilo documental — vídeo longo (`"formato": "documental"`)
+# Estilo documental — o visual do canal (`"formato": "documental"`)
 
-Padrão visual dos vídeos longos do Camada Extra: **documentário escuro e calmo, contado com foto real, globo e pouco texto; o 3D e os personagens do canal entram como maquetes de museu.** Não vale para Shorts.
+Padrão visual do Camada Extra, nos vídeos longos **e nos Shorts**: **documentário escuro e calmo, contado com foto real, globo e pouco texto; o 3D e os personagens do canal entram como maquetes de museu.** As seções 1 a 8 descrevem o vídeo longo; o que muda na vertical está em "Shorts", no fim.
 
-Exemplo vivo: `episodes/exemplo-documental/storyboard.json` (43 s, abertura do Varig 254). Copie as cenas dele antes de inventar uma do zero.
+Exemplo vivo do longo: `episodes/exemplo-documental/storyboard.json` (43 s, abertura do Varig 254). Copie as cenas dele antes de inventar uma do zero.
 
 Os números vêm da medição de um canal documental de referência. Aproveitamos a gramática (ritmo, luz, texto), nunca frases, imagens, mapas ou músicas dele.
 
@@ -84,13 +84,30 @@ Pedestal no escuro, um foco de luz, poeira no ar. Objetos: `host`, `model` (`ass
 
 Sem placa de vídeo sai ~2 quadros/s: **~2 h para 8 minutos** (cenas de foto são mais rápidas). O `render_longo.ts` só refaz o capítulo que mudou. `--nitidez 1.5` deixa o 3D em 1080p nativo, bem mais lento; use só com placa de vídeo.
 
-## Short derivado (vertical)
+## Shorts (vertical)
 
-Short tirado de um vídeo longo, com as mesmas imagens, maquetes e fatos, mas roteiro e narração próprios: gancho e entrega dele, sem contar a resposta central do longo. Modelo: `episodes/ano-novo-origem/build_shorts.py` (prévia e ponte).
+**Padrão oficial de todos os Shorts do canal.** Mesma gramática do longo, em pé e mais rápida. Referências aprovadas: `ano-novo-origem-previa` e `ano-novo-origem-ponte` (`episodes/ano-novo-origem/build_shorts.py`). Passo a passo: skill `camada-extra-diretor`. Peças: `scripts/doc_kit.py`.
 
-- `"formato": "documental"`, `"format": "vertical"`, `"longo": "<slug do longo>"` (põe o link do longo na descrição), `"burnedCaptions": true`, `emphasis` (palavras coloridas) e `bgm` (trilha própria, mixada no render).
-- Quadro de trabalho 720×1280, sai em 1080×1920. Cenas: `photo`, `page`, `globe` e `maquette`. Sem entrada e saída em preto; trocas mais secas.
-- A legenda fica a 70% da altura: nada importante entre 850 e 940 px. Texto `top` entra a 140 px; à direita e no rodapé ficam os botões do app.
-- Maquete larga não cabe: empilhe (meses em 3×4, placas uma sobre a outra), câmera mais longe, `fov` ~38–40. Personagem a pelo menos 1 unidade da borda.
-- O texto final chama o longo. Na prévia, que sai antes dele, diga a data ("Vídeo completo · 1º de janeiro"), nunca "no canal".
+| | Vídeo longo | Short |
+|---|---|---|
+| Quadro de trabalho → saída | 1280×720 → 1920×1080 | 720×1280 → 1080×1920 |
+| Cenas | todas | `photo` (foto ou filme), `page`, `globe`, `maquette` |
+| Cena média | 4–7 s | 3–3,5 s; troca mais seca (240 ms) |
+| Começo e fim | do preto e para o preto | direto na imagem, final emenda no começo |
+| Legenda | a do YouTube | queimada (`burnedCaptions`), com `emphasis` |
+| Texto | rodapé esquerdo, 36–56 px | no alto, 44–62 px; número sozinho 80–110 |
+| Mistura | foto 35–55%, globo 10–30%, maquete 20–40% | livre conforme o assunto: ao menos 1 prova real, maquete até ~70% |
+| Trilha | `longo.json` | `bgm` do storyboard, mixada no render |
+| Camadas | sim | não |
+
+**Mapa da tela (720×1280):** crédito da foto em 108 px · texto do alto a partir de 140 px · área da imagem de 260 a 850 · legenda de 850 a 940 · abaixo de 1.050 e nos ~107 px da direita ficam os botões do app.
+
+**Maquete:** largura útil ~3 unidades. Empilhe (meses em 3×4, placas uma sobre a outra), câmera a 9–14, `fov` 38–40. Personagem com escala 0,5–0,8.
+
+### Short tirado de um vídeo longo
+
+Roteiro e narração próprios, com gancho e entrega dele, usando as imagens, maquetes e fatos do longo (`"longo": "<slug>"`, que põe o link na descrição). Não conta a resposta central do longo.
+
+- **Dois por longo:** a **prévia** (noite anterior) e o **Short do longo** (noite do mesmo dia). Produza junto com o longo.
+- O texto final chama o longo. Na prévia, que sai antes dele, diga a data ("Vídeo completo · 1º de janeiro"), nunca "no canal" nem "amanhã".
 - Agenda: `publish_youtube.py <slug> --slot previa|vd-longo --longo <slug do longo>`. O "Vídeo relacionado" é ligado à mão no YouTube Studio.

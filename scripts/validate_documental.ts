@@ -1,13 +1,14 @@
 /**
- * Valida um capítulo no formato documental (vídeo longo): esquema Zod + regras do estilo.
- *   npx tsx scripts/validate_documental.ts <slug>-cNN | episodes/<slug>-cNN/storyboard.json
+ * Valida o formato documental (Short vertical ou capítulo de vídeo longo): esquema Zod + regras do estilo.
+ *   npx tsx scripts/validate_documental.ts <slug> | <slug>-cNN | episodes/<slug>-cNN/storyboard.json
  * Sai com código 1 se houver ERROS; AVISOS não bloqueiam. Os limites vêm da medição do estilo de referência
  * (docs/estilo-documental.md).
  */
 import { existsSync, readFileSync } from "node:fs";
-import { resolve } from "node:path";
+import { basename, dirname, resolve } from "node:path";
+import * as THREE from "three";
 import geo from "../assets/globo/geo.json";
-import { globeCamera, lonLat, project } from "../src/lib/globo";
+import { globeCamera, lonLat, mix3, project, span, type V3 } from "../src/lib/globo";
 import { modelIds } from "../src/lib/modelCatalog";
 import { Documental, type DocSceneSpec, type DocTextSpec, quadro } from "../src/schema/documental.types";
 
@@ -42,6 +43,7 @@ const paises = new Set(Object.keys(geo.paises));
 for (const s of sb.scenes) {
   const id = `cena ${s.id}`;
   if ("image" in s) arquivo(s.image, id);
+  if (s.sceneType === "photo" && s.video) arquivo(s.video.src, id);
   if (s.sceneType === "sheet" && s.background) arquivo(s.background, id);
   if (s.sceneType === "portrait")
     for (const suf of ["_fg.webp", "_bg.jpg"]) arquivo(s.image.replace(/\.[a-z]+$/i, "") + suf, id, ` (rode python3 scripts/recorte_retrato.py ${s.image})`);
@@ -79,7 +81,8 @@ const tipo = { photo: "foto", portrait: "foto", flyover: "foto", page: "foto", g
 const tempo: Record<string, number> = {};
 for (const s of sb.scenes) tempo[tipo[s.sceneType]] = (tempo[tipo[s.sceneType]] ?? 0) + dur(s);
 const pct = (k: string) => Math.round(((tempo[k] ?? 0) / sb.durationMs) * 100);
-if (pct("maquete") > 60) warnings.push(`maquetes em ${pct("maquete")}% do capítulo: o 3D está virando o vídeo; a meta é até ~45% (mais foto e globo)`);
+// no Short a maquete carrega mais: a tela é pequena e a história é uma só (as referências têm 25% e 79%)
+if (pct("maquete") > (vertical ? 80 : 60)) warnings.push(`maquetes em ${pct("maquete")}% do vídeo: o 3D está virando o vídeo; a meta é até ~${vertical ? 70 : 45}% (mais foto e globo)`);
 let seguidas = 0;
 for (const s of sb.scenes) {
   seguidas = ["maquete", "documento"].includes(tipo[s.sceneType]) ? seguidas + 1 : 0;
@@ -121,13 +124,75 @@ for (const s of sb.scenes)
       }
     }
 
-// 5) Short derivado: legenda queimada, duração e ligação com o longo
+// 5) Short: legenda queimada, ritmo, inventário e enquadramento da maquete em 720×1280
 if (vertical) {
   if (!sb.burnedCaptions) errors.push('Short sem legenda: use "burnedCaptions": true');
-  if (!sb.longo) errors.push('Short derivado sem "longo": informe o slug do vídeo longo');
-  if (sb.durationMs > 60_000 || sb.durationMs < 20_000) warnings.push(`Short com ${s1(sb.durationMs)}; a meta é 30–50 s`);
-  if (sb.scenes.some((s) => s.sceneType === "title_card" || s.sceneType === "sheet" || s.sceneType === "portrait" || s.sceneType === "flyover")) errors.push("na vertical, use só photo, page, globe e maquette");
+  if (!sb.arco) errors.push('Short sem "arco" (skill camada-extra-roteiro)');
+  if (!sb.bgm) warnings.push('Short sem trilha: ponha "bgm"');
+  if (sb.durationMs > 75_000 || sb.durationMs < 20_000) errors.push(`Short com ${s1(sb.durationMs)}; o limite é 20–75 s (meta 30–50 s)`);
+  else if (sb.durationMs > 60_000) warnings.push(`Short com ${s1(sb.durationMs)}; a meta é 30–50 s`);
+  if (sb.durationMs / sb.scenes.length > 4500) warnings.push(`cenas longas para Short (média ${s1(sb.durationMs / sb.scenes.length)}); a meta é ~3–3,5 s`);
+  for (const s of sb.scenes) if (["title_card", "sheet", "portrait", "flyover"].includes(s.sceneType)) errors.push(`cena ${s.id}: na vertical, use só photo, page, globe e maquette (${s.sceneType} é do vídeo longo)`);
+  if (!sb.scenes.some((s) => s.sceneType === "photo" || s.sceneType === "page")) errors.push("Short sem nenhuma foto real: a prova é parte do estilo");
+  if (sb.layers.already || sb.layers.lightAt.length) errors.push("a pilha de camadas é do vídeo longo; no Short, tire layers");
+
+  // o que o inventário não achou não pode virar cena sem plano B
+  const pasta = resolve(ROOT, dirname(file), "broll");
+  const ler = (f: string) => (existsSync(resolve(pasta, f)) ? JSON.parse(readFileSync(resolve(pasta, f), "utf8")) : null);
+  const manifesto = ler("manifest.json") as Record<string, { url: string; clipSec?: number }> | null;
+  const itens = Object.entries((ler("report.json")?.items ?? {}) as Record<string, { subject: string; status: string; essential: boolean; planoB?: string }>);
+  for (const [id, it] of itens) if (it.status === "faltando" && it.essential) warnings.push(`"${it.subject}" (${id}) não foi encontrado: confirme que a cena seguiu o plano B (${it.planoB || "não definido"})`);
+  if (!manifesto) warnings.push("sem broll/manifest.json: rode python3 scripts/fetch_broll.py <slug> --from-file antes de montar");
+  for (const s of sb.scenes) {
+    if (s.sceneType !== "photo" && s.sceneType !== "page") continue;
+    const m = manifesto?.[basename(s.image)];
+    if (manifesto && !m) warnings.push(`cena ${s.id}: ${basename(s.image)} não veio do inventário; procedência não conferida`);
+    else if (m && m.url !== s.credit.url) errors.push(`cena ${s.id}: crédito diferente do inventário para ${basename(s.image)}`);
+    if (s.sceneType === "photo" && s.video && m?.clipSec && (dur(s) / 1000 + 0.6) * s.video.playbackRate + s.video.fromSec > m.clipSec) warnings.push(`cena ${s.id}: o filme tem ${m.clipSec}s e acaba antes da cena`);
+  }
+
+  // quem está na maquete cabe no quadro e não briga com o título nem com a legenda (faixa de 850 a 940 px)
+  for (const s of sb.scenes) {
+    if (s.sceneType !== "maquette") continue;
+    const visto = new Set<string>();
+    const avisa = (chave: string, msg: string) => void (visto.has(chave) || (visto.add(chave), warnings.push(`cena ${s.id}: ${msg}`)));
+    for (const f of [0.12, 0.5, 0.88]) {
+      const ms = s.startMs + f * dur(s);
+      const { a, b, t } = span(s.camera, ms, s.camera.length === 2 ? (x) => x : undefined);
+      const cam = new THREE.PerspectiveCamera(s.fov, W / H, 0.1, 200);
+      cam.position.set(...mix3(a.position, b.position, t));
+      cam.lookAt(...mix3(a.target, b.target, t));
+      cam.updateMatrixWorld();
+      const px = (p: V3) => {
+        const v = new THREE.Vector3(...p).project(cam);
+        return { x: ((v.x + 1) / 2) * W, y: ((1 - v.y) / 2) * H };
+      };
+      const titulo = sb.texts.find((x) => x.position === "top" && ms >= x.startMs && ms < x.endMs);
+      const fimTitulo = titulo ? 140 + (titulo.eyebrow ? 36 : 0) + titulo.size : 0;
+      for (const o of s.objects) {
+        if (ms < (o.fromMs ?? 0) || ms >= (o.untilMs ?? Infinity)) continue;
+        const k = o.moves.length ? span(o.moves, ms) : null;
+        const [x, y, z] = k ? mix3(k.a.position, k.b.position, k.t) : o.position;
+        if (o.type === "host") {
+          const [pe, topo] = [px([x, y, z]), px([x, y + 2 * o.scale, z])];
+          const meia = (pe.y - topo.y) * 0.2;
+          if (pe.x - meia < -8 || pe.x + meia > W + 8) avisa("host", `personagem cortado na borda ${pe.x < W / 2 ? "esquerda" : "direita"} (${s1(ms)}); traga para o centro ou afaste a câmera`);
+          if (pe.y > 1060) avisa("pes", `pés do personagem atrás dos botões do app (${s1(ms)})`);
+          if (titulo && topo.y < fimTitulo) avisa("titulo", `o título "${titulo.text}" cobre a cabeça do personagem (${s1(ms)})`);
+        }
+        if (o.type === "panel" && o.text) {
+          const cy = y + (o.post ? 1.4 : o.height / 2); // a posição da placa é a base dela
+          const [e, d] = [px([x - o.width / 2, cy, z]), px([x + o.width / 2, cy, z])];
+          const [c1, c2] = [px([x, cy + o.height / 2, z]).y, px([x, cy - o.height / 2, z]).y];
+          if (e.x < -4 || d.x > W + 4) avisa(`p${o.text}`, `placa "${o.text}" cortada na borda (${s1(ms)})`);
+          if ((c1 + c2) / 2 > 845 && (c1 + c2) / 2 < 935) avisa(`l${o.text}`, `a legenda cobre a placa "${o.text}" (${s1(ms)}); suba a maquete`);
+          if (titulo && c1 < fimTitulo - 6 && c2 > 140) avisa(`t${o.text}`, `o título "${titulo.text}" encosta na placa "${o.text}" (${s1(ms)})`);
+        }
+      }
+    }
+  }
 }
+for (const t of sb.texts) if (vertical && t.position === "top" && t.text.length * t.size * 0.58 > 640) warnings.push(`texto "${t.text}": não cabe em uma linha com ${t.size}px`);
 
 // 6) assinatura
 sb.layers.pay.forEach((p) => {

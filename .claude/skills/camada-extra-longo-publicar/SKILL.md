@@ -36,7 +36,7 @@ O script bloqueia reenvio se `publish.json` existir (`--force` só com confirma�
 - **Testar e comparar** (a API não faz): peça ao usuário para subir as capas `b` e `c` em YouTube Studio → Editar vídeo → Miniatura → Testar e comparar. O script lista os arquivos.
 - **Comentário-pergunta:** postado e conferido logo após o upload ou marcado como pendente (vídeo ainda agendado, ou token sem `youtube.force-ssl`). Depois que ficar público: `python3 scripts/publish_longo.py <slug> --only-comment` (ou `python3 scripts/publish_youtube.py --pending-comments`, que cobre Shorts e longos).
 - **Trocar a capa** depois: `python3 scripts/publish_longo.py <slug> --only-thumbnail --variant b` (ação externa: só com confirmação).
-- **Short-teaser** (`<slug>-teaser`, skill `camada-extra-longo-embalagem` §4): publique com o fluxo normal dos Shorts depois que o longo estiver público, e lembre o usuário de ligar o **Vídeo relacionado** no Studio.
+- **Prévia e Short do longo** (skill `camada-extra-longo-embalagem` §4): `publish_youtube.py <short> --slot previa|vd-longo --longo <slug>`, e lembre o usuário de ligar o **Vídeo relacionado** no Studio.
 - **Tela final:** os elementos de tela final (próximo vídeo + inscrever) são configurados no YouTube Studio; o vídeo já deixa os últimos 20 s limpos para eles.
 
 ## Segurança

@@ -2,10 +2,10 @@ import { z } from "zod";
 import { ARCOS, Credit, HOST_MOVEMENTS, HOST_VARIANTS } from "./storyboard.types";
 
 /**
- * Storyboard DOCUMENTAL: capítulo de vídeo longo no estilo "documentário com maquetes".
+ * Storyboard DOCUMENTAL: Short ou capítulo de vídeo longo no estilo "documentário com maquetes".
  * Foto real, globo e texto discreto contam a história; o 3D entra como maquete de museu com o personagem.
  * Vídeo longo: episodes/<slug>-cNN/storyboard.json com "formato": "documental".
- * Short derivado de um longo: o mesmo formato com "format": "vertical" (docs/estilo-documental.md, "Short derivado").
+ * Short (padrão do canal): o mesmo formato com "format": "vertical" (docs/estilo-documental.md, "Shorts").
  * Todos os tempos são em ms desde o início do vídeo. O quadro de trabalho é 1280×720 (sai em 1920×1080);
  * na vertical, 720×1280 (sai em 1080×1920).
  */
@@ -33,6 +33,8 @@ const Photo = Base.extend({
   sceneType: z.literal("photo"),
   image: z.string(),
   credit: Credit,
+  /** filme real no lugar da foto (mp4 do inventário); image continua sendo o pôster. */
+  video: z.object({ src: z.string(), fromSec: z.number().min(0).default(0), playbackRate: z.number().min(0.25).max(2).default(1) }).optional(),
   layout: z.enum(["full", "card"]).default("full"),
   from: z.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1), scale: z.number().min(1).max(4) }).default({ x: 0.5, y: 0.5, scale: 1.06 }),
   to: z.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1), scale: z.number().min(1).max(4) }).default({ x: 0.5, y: 0.5, scale: 1.18 }),
@@ -212,7 +214,7 @@ export const Documental = z
     title: z.string(),
     format: z.enum(["horizontal", "vertical"]).default("horizontal"),
     formato: z.literal("documental"),
-    /** Short derivado: slug do vídeo longo de onde ele saiu (o link entra na descrição). */
+    /** só no Short tirado de um vídeo longo: slug do longo (o link entra na descrição). */
     longo: z.string().optional(),
     /** trilha com ducking, só no Short (no longo, a trilha é a do longo.json). */
     bgm: Bgm.optional(),

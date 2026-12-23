@@ -1,6 +1,6 @@
 # camada-extra-studio
 
-Pipeline de Shorts/TikToks do **Camada Extra** (@camadaextratv): personagens 2D em cenários 3D estilizados + B-roll histórico real, com Remotion, React Three Fiber, narração gratuita e QA automatizado.
+Pipeline de Shorts e vídeos longos do **Camada Extra** (@camadaextratv) em estilo **documental**: foto e filme reais, globo e maquetes 3D com o personagem do canal, com Remotion, React Three Fiber, narração gratuita e QA automatizado.
 
 ## Instalação
 
@@ -14,15 +14,17 @@ cp .env.example .env.local   # preencha FREESOUND_API_KEY, WIKIMEDIA_CONTACT…
 
 Requisitos: Node 18+, Python 3.10+, FFmpeg. O render 3D usa WebGL via ANGLE/SwiftShader (funciona sem GPU).
 
-## Fluxo de um episódio
+## Fluxo de um Short
+
+Todo Short usa o estilo documental vertical (`docs/estilo-documental.md`, "Shorts"). Referência: `episodes/ano-novo-origem/build_shorts.py`. O estilo antigo (cenas 3D) está aposentado: o validador recusa Short novo nele.
 
 | Passo | Comando / skill | Saída |
 |---|---|---|
 | 0. Embalagem | skill `camada-extra-capa` §5 passo 0 (antes do roteiro) | `episodes/<slug>/embalagem.md` (capa + título + promessa) |
 | 1. Roteiro | skill `camada-extra-roteiro` + `python3 scripts/check_facts.py <slug>` | `episodes/<slug>/roteiro.md`, `narration.txt`, `broll_queries.json`, `fatos.json` |
 | 2. Inventário de imagens | `python3 scripts/fetch_broll.py <slug> --from-file` (antes da narração) | `broll/*.jpg`/`*.mp4`, `broll/report.json`, `broll/candidatas.jpg`, `broll/manifest.json`, `assets/CREDITS.md` |
-| 3. Narração | `python3 scripts/audio_pipeline.py <slug> [--duracao 30]` | `audio/narration.mp3` (-14 LUFS), `audio/captions.json` |
-| 4. Storyboard | skill `camada-extra-diretor` | `storyboard.json` |
+| 3. Narração | `python3 scripts/audio_pipeline.py <slug> --duracao 40` | `audio/narration.mp3` (-14 LUFS), `audio/captions.json` |
+| 4. Storyboard | skill `camada-extra-diretor`: `episodes/<slug>/build.py` com `scripts/doc_kit.py` | `storyboard.json` |
 | 5. Validação | `npm run validate -- episodes/<slug>/storyboard.json` | erros/avisos editoriais |
 | 6. Prévia | `npm run qa:sheet -- <slug> [--safe]` | `out/qa/<slug>/contact_sheet.jpg` |
 | 7. Render | `npm run render <slug>` (valida antes e confere a duração) | MP4 1080x1920 30fps em `out/<slug>.mp4` |
@@ -36,7 +38,7 @@ Estúdio interativo: `npm run studio`.
 
 ## Vídeo longo (7–10 min, paisagem 16:9)
 
-Skills próprias (as dos Shorts não mudam): `camada-extra-longo-embalagem` → `camada-extra-longo-roteiro` → `camada-extra-longo-diretor` → `camada-extra-longo-publicar`.
+Skills próprias: `camada-extra-longo-embalagem` → `camada-extra-longo-roteiro` → `camada-extra-longo-diretor` → `camada-extra-longo-publicar`.
 
 Um longo `<slug>` = `episodes/<slug>/longo.json` (título, badge, trilha contínua, lista de capítulos) + um episódio comum por capítulo, `episodes/<slug>-c01/ … -cNN/` (`"formato": "documental"`), para reaproveitar narração, B-roll, validação, prévia e render.
 
@@ -61,11 +63,11 @@ src/theme/          tokens.ts (paleta, fontes, céus), safeZones.ts
 src/schema/         storyboard.types.ts e documental.types.ts (Zod) + .schema.json (npm run schema)
 src/components/     characters/ (StickBean 3D e 2D, PropWithFace), world/ (céu, câmera, cenários, placas, partículas),
                     broll/ (ArchivalBRollScene, LayerWipeTransition), overlay/ (legendas, selo, safe zones)
-src/compositions/   CamadaExtraShort.tsx, CamadaExtraDocumental.tsx (vídeo longo; componentes em src/components/documental/)
+src/compositions/   CamadaExtraDocumental.tsx (Shorts e longos; componentes em src/components/documental/), CamadaExtraShort.tsx (estilo antigo)
 scripts/            audio_pipeline.py, fetch_sfx.py, fetch_broll.py, acervo_add.py, openverse_register.py, validate_storyboard.ts, qa_contact_sheet.ts, render.ts
 assets/             brand/, sfx/ (20 SFX CC0), bgm/ (2 trilhas CC0), acervo/ (fotos/filmes do canal, ver acervo_add.py), CREDITS.md
 episodes/<slug>/    roteiro, narração, legendas, B-roll e storyboard de cada vídeo
-docs/               style-guide-camada-extra.md + análise das referências
+docs/               estilo-documental.md (visual do canal), style-guide-camada-extra.md (narrativa; visual antigo) + análise das referências
 .claude/skills/     skills externas (threejs-*, rea-video, watch, shot-director) e próprias (camada-extra-*)
 ```
 
@@ -77,4 +79,4 @@ docs/               style-guide-camada-extra.md + análise das referências
 
 ## Episódio de teste
 
-`episodes/smoke-test/` é um teste de 8s que exercita todos os componentes. Serve de exemplo de storyboard e de teste de regressão.
+`episodes/smoke-test/` é um teste de 8s que exercita todos os componentes. É do estilo antigo: serve de teste de regressão, não de modelo.
