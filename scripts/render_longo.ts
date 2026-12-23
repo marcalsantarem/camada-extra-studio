@@ -14,7 +14,7 @@
 import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, statSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { ROOT, lerLongo, marca } from "./longo_lib";
+import { ROOT, lerLongo, marca, mixaTrilha } from "./longo_lib";
 
 const args = process.argv.slice(2);
 const slug = args.find((a) => !a.startsWith("--") && !/^c\d{2}$/.test(a));
@@ -80,19 +80,7 @@ run("ffmpeg", ["-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", l
 
 const out = resolve(ROOT, "out", `${slug}.mp4`);
 const total = dur(junto);
-if (longo.bgm) {
-  // trilha em loop; comprimida pela voz (sidechain) para abrir espaço; entra e sai em fade
-  const bgm = resolve(ROOT, "assets/bgm", `${longo.bgm.id}.mp3`);
-  const fc =
-    `[0:a]asplit=2[voz][chave];` +
-    `[1:a]volume=${longo.bgm.volume},afade=t=in:d=2,afade=t=out:st=${Math.max(0, total - 4).toFixed(2)}:d=4[trilha];` +
-    `[trilha][chave]sidechaincompress=threshold=0.02:ratio=10:attack=15:release=450[abaixada];` +
-    `[voz][abaixada]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]`;
-  run("ffmpeg", ["-y", "-loglevel", "error", "-i", junto, "-stream_loop", "-1", "-i", bgm, "-filter_complex", fc,
-    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", out]);
-} else {
-  run("ffmpeg", ["-y", "-loglevel", "error", "-i", junto, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", out]);
-}
+mixaTrilha(junto, out, total, longo.bgm);
 
 // marcações de capítulo (YouTube: começa em 00:00, ≥ 3 capítulos, cada um ≥ 10 s)
 let t = 0;

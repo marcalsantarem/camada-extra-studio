@@ -3,13 +3,15 @@
  *   npm run render <slug> [-- --force] [--out caminho.mp4] [--frames 0-90]
  * Capítulo de vídeo longo no estilo documental ("formato": "documental"): mesma linha de comando; valida com
  * validate_documental.ts, regera o ambiente sonoro se o storyboard mudou e sai em 1920×1080.
+ * Short derivado ("format": "vertical" + "documental"): sai em 1080×1920, com a trilha do storyboard mixada.
  *   [--nitidez 1.5] 3D em 1080p nativo (bem mais lento sem placa de vídeo) · [--concurrency 4]
  * --force: renderiza mesmo com erros no validador (avisos nunca bloqueiam).
  * O navegador vem de REMOTION_BROWSER_EXECUTABLE ou, se existir, /opt/pw-browsers/chromium_headless_shell.
  */
 import { spawnSync } from "node:child_process";
-import { existsSync, readFileSync, statSync } from "node:fs";
+import { existsSync, readFileSync, rmSync, statSync } from "node:fs";
 import { resolve } from "node:path";
+import { mixaTrilha } from "./longo_lib";
 
 const ROOT = resolve(import.meta.dirname, "..");
 const args = process.argv.slice(2);
@@ -55,8 +57,11 @@ if (documental && sb.audio.ambience) {
 const browser =
   process.env.REMOTION_BROWSER_EXECUTABLE ?? (existsSync("/opt/pw-browsers/chromium_headless_shell") ? "/opt/pw-browsers/chromium_headless_shell" : undefined);
 const out = opt("--out") ?? `out/${slug}.mp4`;
+// Short derivado: a trilha entra depois do render (no longo, ela entra na junção dos capítulos)
+const short = documental && sb.format === "vertical";
+const bruto = short ? out.replace(/\.mp4$/, ".sem-trilha.mp4") : out;
 const cmd = [
-  "remotion", "render", "src/index.ts", documental ? "CamadaExtraDocumental" : "CamadaExtraShort", out,
+  "remotion", "render", "src/index.ts", documental ? "CamadaExtraDocumental" : "CamadaExtraShort", bruto,
   `--props=${JSON.stringify({ storyboardPath: sbPath, ...(documental ? { sharpness: Number(opt("--nitidez") ?? 1) } : {}) })}`,
   ...(browser ? [`--browser-executable=${browser}`] : []),
   ...(documental ? ["--scale=1.5"] : []),
@@ -66,11 +71,15 @@ const cmd = [
 console.log(`\n▶ renderizando ${out} (${(sb.durationMs / 1000).toFixed(1)}s)`);
 const r = spawnSync("npx", cmd, { cwd: ROOT, stdio: "inherit" });
 if (r.status !== 0) process.exit(r.status ?? 1);
-const probe = spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out], { cwd: ROOT, encoding: "utf8" });
+const probe = spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", bruto], { cwd: ROOT, encoding: "utf8" });
 const secs = parseFloat(probe.stdout);
 const want = sb.durationMs / 1000;
 if (!opt("--frames") && Math.abs(secs - want) > 0.2) {
   console.error(`✗ o arquivo tem ${secs.toFixed(2)}s, mas o storyboard pede ${want.toFixed(2)}s`);
   process.exit(1);
+}
+if (short) {
+  mixaTrilha(resolve(ROOT, bruto), resolve(ROOT, out), secs, sb.bgm);
+  rmSync(resolve(ROOT, bruto));
 }
 console.log(`✔ ${out}  ${secs.toFixed(2)}s`);

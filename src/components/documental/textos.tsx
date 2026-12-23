@@ -3,7 +3,7 @@ import { inOut, mix, outCubic, prog } from "../../lib/globo";
 import type { DocTextSpec, DocumentalSpec, SceneOf } from "../../schema/documental.types";
 import { badges, colors, fonts } from "../../theme/tokens";
 import { Img } from "remotion";
-import { useMs } from "./palco";
+import { useMs, useVertical } from "./palco";
 
 const SOMBRA = "0 0 22px rgba(0,0,0,.75), 0 2px 6px rgba(0,0,0,.65)";
 
@@ -11,9 +11,10 @@ const SOMBRA = "0 0 22px rgba(0,0,0,.75), 0 2px 6px rgba(0,0,0,.65)";
 const Bloco: React.FC<{ ms: number; a: number; b: number; eyebrow?: string; text: string; size: number; color: string; eyebrowColor: string; center?: boolean }> = ({ ms, a, b, eyebrow, text, size, color, eyebrowColor, center }) => {
   const e = outCubic((ms - a) / 900);
   const align = center ? "center" : "left";
+  const vertical = useVertical();
   return (
     <div style={{ opacity: prog(ms, a, a + 320) * (1 - prog(ms, b - 220, b)), filter: e < 1 ? `blur(${(1 - e) * 5}px)` : undefined }}>
-      {eyebrow && <div style={{ fontFamily: fonts.mono, fontWeight: 600, fontSize: 20, letterSpacing: mix(6, 3, e), color: eyebrowColor, opacity: 0.92, marginBottom: 9, textTransform: "uppercase", textShadow: SOMBRA, textAlign: align }}>{eyebrow}</div>}
+      {eyebrow && <div style={{ fontFamily: fonts.mono, fontWeight: 600, fontSize: vertical ? 25 : 20, letterSpacing: mix(6, vertical ? 1.5 : 3, e), color: eyebrowColor, opacity: 0.92, marginBottom: 9, textTransform: "uppercase", textShadow: SOMBRA, textAlign: align }}>{eyebrow}</div>}
       <div style={{ fontFamily: fonts.heading, fontWeight: 700, fontSize: size, lineHeight: 1.1, letterSpacing: mix(2.4, 0.4, e), color, textTransform: "uppercase", textShadow: SOMBRA, fontVariantNumeric: "tabular-nums", textAlign: align }}>{text}</div>
     </div>
   );
@@ -32,13 +33,16 @@ const valor = (t: DocTextSpec, ms: number) => {
 
 export const Textos: React.FC<{ texts: DocTextSpec[] }> = ({ texts }) => {
   const ms = useMs();
+  const vertical = useVertical();
   return (
     <>
       {texts.filter((t) => ms >= t.startMs && ms < t.endMs).map((t, i) => {
         if (t.stamp)
           return <div key={i} style={{ position: "absolute", left: t.x, top: t.y, opacity: prog(ms, t.startMs, t.startMs + 120) * (1 - prog(ms, t.endMs - 200, t.endMs)), transform: `scale(${mix(1.22, 1, outCubic((ms - t.startMs) / 240))}) rotate(-2deg)`, transformOrigin: "left center", fontFamily: fonts.heading, fontWeight: 700, fontSize: t.size, letterSpacing: 1, textTransform: "uppercase", color: colors.primary, border: `3px solid ${colors.primary}`, padding: "5px 14px" }}>{t.text}</div>;
-        const pos: React.CSSProperties =
-          t.position === "top" ? { left: 0, right: 0, top: 56 } : t.position === "bottom" ? { left: 64, bottom: 58, width: 900 } : { left: t.x, top: t.y, width: Math.min(620, 1240 - t.x) };
+        // vertical: dentro das safe zones do Shorts; o rodapé fica logo acima da legenda (70% da altura)
+        const pos: React.CSSProperties = vertical
+          ? t.position === "top" ? { left: 40, right: 40, top: 140 } : t.position === "bottom" ? { left: 40, bottom: 470, width: 570 } : { left: t.x, top: t.y, width: 680 - t.x }
+          : t.position === "top" ? { left: 0, right: 0, top: 56 } : t.position === "bottom" ? { left: 64, bottom: 58, width: 900 } : { left: t.x, top: t.y, width: Math.min(620, 1240 - t.x) };
         return (
           <div key={i} style={{ position: "absolute", ...pos }}>
             <Bloco ms={ms} a={t.startMs} b={t.endMs} eyebrow={t.eyebrow} text={valor(t, ms)} size={t.size} color={t.color === "primary" ? "#FF6A60" : colors[t.color]} eyebrowColor={colors[t.eyebrowColor]} center={t.position === "top"} />
@@ -132,7 +136,7 @@ export const SheetScene: React.FC<{ s: SceneOf<"sheet"> }> = ({ s }) => {
   );
 };
 
-export const Ilustracao: React.FC = () => <div style={{ position: "absolute", right: 28, bottom: 20, fontFamily: fonts.mono, fontWeight: 600, fontSize: 11, letterSpacing: 2, color: colors.surface, opacity: 0.45 }}>ILUSTRAÇÃO</div>;
+export const Ilustracao: React.FC = () => <div style={{ position: "absolute", ...(useVertical() ? { left: 40, top: 108 } : { right: 28, bottom: 20 }), fontFamily: fonts.mono, fontWeight: 600, fontSize: 11, letterSpacing: 2, color: colors.surface, opacity: 0.45 }}>ILUSTRAÇÃO</div>;
 
 /** grão de filme: junta foto, globo e maquete na mesma imagem */
 export const Grao: React.FC = () => {

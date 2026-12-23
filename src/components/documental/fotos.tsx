@@ -7,21 +7,23 @@ import type { SceneOf } from "../../schema/documental.types";
 import type { Credit } from "../../schema/storyboard.types";
 import { colors, fonts } from "../../theme/tokens";
 import { Aviao } from "./objetos";
-import { aspectOf, useMs, useTexture, View } from "./palco";
+import { aspectOf, useMs, useTexture, useVertical, View } from "./palco";
 
 const PRETO = "#05070B";
 /** movimento da cena, com folga para continuar durante a passagem de uma cena para outra */
 const useK = (s: { startMs: number; endMs: number }) => prog(useMs(), s.startMs - 300, s.endMs + 300);
 
 /** escurece rodapé e bordas: o texto fica legível sem caixa */
-const Sombra: React.FC<{ k: number }> = ({ k }) => (
+const Sombra: React.FC<{ k: number }> = ({ k }) => useVertical() ? (
+  <AbsoluteFill style={{ background: "linear-gradient(to top, rgba(5,7,11,.8) 0%, rgba(5,7,11,.45) 30%, rgba(5,7,11,0) 52%), linear-gradient(to bottom, rgba(5,7,11,.82) 0%, rgba(5,7,11,.55) 18%, rgba(5,7,11,0) 34%)" }} />
+) : (
   <>
     <AbsoluteFill style={{ background: "linear-gradient(to top, rgba(5,7,11,.82) 0%, rgba(5,7,11,.34) 24%, rgba(5,7,11,0) 46%), linear-gradient(to bottom, rgba(5,7,11,.5) 0%, rgba(5,7,11,0) 16%)" }} />
     <AbsoluteFill style={{ background: `radial-gradient(ellipse 85% 90% at ${mix(42, 58, k)}% 46%, rgba(5,7,11,0) 40%, rgba(5,7,11,.62) 100%)` }} />
   </>
 );
 const Credito: React.FC<{ c: Credit }> = ({ c }) => (
-  <div style={{ position: "absolute", left: 28, top: 22, fontFamily: fonts.mono, fontWeight: 600, fontSize: 13, color: colors.surface, opacity: 0.6, textShadow: "0 0 5px #000,0 1px 3px #000" }}>{sourceLine(c)}</div>
+  <div style={{ position: "absolute", ...(useVertical() ? { left: 40, top: 108 } : { left: 28, top: 22 }), fontFamily: fonts.mono, fontWeight: 600, fontSize: 13, color: colors.surface, opacity: 0.6, textShadow: "0 0 5px #000,0 1px 3px #000" }}>{sourceLine(c)}</div>
 );
 
 const LOOK: Record<SceneOf<"photo">["look"], { filter: string; grade?: string }> = {

@@ -6,7 +6,9 @@
  */
 import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
+import { spawnSync } from "node:child_process";
 import { z } from "zod";
+import { Bgm } from "../src/schema/documental.types";
 
 export const ROOT = resolve(import.meta.dirname, "..");
 
@@ -16,7 +18,7 @@ export const Longo = z.object({
   titulo: z.string().max(100),
   badge: z.enum(["HISTORIA", "CIENCIA", "MISTERIOS"]),
   /** trilha contínua sob o vídeo inteiro (mixada na junção, com ducking sob a voz). Os capítulos ficam sem bgm. */
-  bgm: z.object({ id: z.enum(["bgm_quirky", "bgm_mystery", "bgm_natal"]), volume: z.number().min(0).max(1).default(0.16) }).optional(),
+  bgm: Bgm.optional(),
   /** faixa de duração pedida para este vídeo, em minutos [mín, máx]. Padrão: 7–10. */
   duracaoMin: z.tuple([z.number().min(3), z.number().max(20)]).optional(),
   capitulos: z
@@ -55,3 +57,18 @@ export const marca = (s: number) => {
   const ss = String(t % 60).padStart(2, "0");
   return h ? `${h}:${String(m).padStart(2, "0")}:${ss}` : `${String(m).padStart(2, "0")}:${ss}`;
 };
+
+/** mixa a trilha em loop, abaixada pela voz (sidechain), e normaliza em -14 LUFS; o vídeo não é recodificado. */
+export function mixaTrilha(entrada: string, saida: string, segundos: number, bgm?: z.infer<typeof Bgm>) {
+  const audio = ["-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000"];
+  const args = bgm
+    ? ["-stream_loop", "-1", "-i", resolve(ROOT, "assets/bgm", `${bgm.id}.mp3`), "-filter_complex",
+        `[0:a]asplit=2[voz][chave];` +
+        `[1:a]volume=${bgm.volume},afade=t=in:d=2,afade=t=out:st=${Math.max(0, segundos - 4).toFixed(2)}:d=4[trilha];` +
+        `[trilha][chave]sidechaincompress=threshold=0.02:ratio=10:attack=15:release=450[abaixada];` +
+        `[voz][abaixada]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]`,
+        "-map", "0:v", "-map", "[a]", ...audio, "-shortest"]
+    : ["-af", "loudnorm=I=-14:TP=-1.5:LRA=11", ...audio];
+  const r = spawnSync("ffmpeg", ["-y", "-loglevel", "error", "-i", entrada, ...args, saida], { cwd: ROOT, stdio: "inherit" });
+  if (r.status !== 0) throw new Error("ffmpeg falhou na mixagem da trilha");
+}

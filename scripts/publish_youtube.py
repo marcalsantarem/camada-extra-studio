@@ -285,16 +285,32 @@ def clean_title(raw: str) -> str:
     return t[:97].rstrip() + "..."
 
 
+def link_do_longo(longo: str | None) -> list[str]:
+    """Short derivado: linha da descrição com o vídeo longo de onde ele saiu (se já foi enviado)."""
+    pub = ROOT / "episodes" / longo / "publish.json" if longo else None
+    if not pub or not pub.exists():
+        return []
+    dados = json.loads(pub.read_text(encoding="utf-8"))
+    if not dados.get("url"):
+        return []
+    # a prévia sai antes do longo: a data explica o link que ainda não abre
+    ao_ar = dados.get("publishAt")
+    dia = f" ({datetime.fromisoformat(ao_ar.replace('Z', '+00:00')).astimezone(FUSO):%d/%m/%Y})" if ao_ar else ""
+    return [f"Vídeo completo{dia}: {dados['url']}", ""]
+
+
 def build_metadata(video_path: Path, slug: str | None, title_override: str | None, desc_override: str | None) -> dict:
     """Monta título, descrição, tags e categoria a partir do storyboard (se existir)."""
     title = title_override
     badge = "HISTORIA"
+    completo: list[str] = []
 
     if slug:
         sb_path = ROOT / "episodes" / slug / "storyboard.json"
         if sb_path.exists():
             sb = json.loads(sb_path.read_text(encoding="utf-8"))
             badge = sb.get("badge", "HISTORIA")
+            completo = link_do_longo(sb.get("longo"))
             if not title:
                 title = sb.get("title") or slug.replace("-", " ").capitalize()
 
@@ -311,6 +327,7 @@ def build_metadata(video_path: Path, slug: str | None, title_override: str | Non
         description = "\n".join([
             title,
             "",
+            *completo,
             "Acompanhe o Camada Extra (@camadaextratv) para mais histórias reais e curiosidades.",
             "",
             hashtags,

@@ -1,0 +1,63 @@
+{
+  "slug": "ano-novo-origem-ponte",
+  "subject": "Ano passado",
+  "videoTitle": "Dava para ir a cavalo até o ano passado",
+  "promise": "Em 1245, cada cidade virava o ano numa data: viajar era mudar de ano.",
+  "storyboard": "episodes/ano-novo-origem-ponte/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: absurdo verdadeiro; arquétipo: objeto da época",
+      "background": {
+        "kind": "image",
+        "src": "episodes/ano-novo-origem/imagens/cavaleiro.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1.0
+      },
+      "lines": [
+        {
+          "text": "ANO"
+        },
+        {
+          "text": "PASSADO",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "IDA A CAVALO"
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "bottom",
+          "size": 200,
+          "maxWidth": 0.96,
+          "textOffset": [
+            0,
+            -0.03
+          ],
+          "shade": {
+            "side": "bottom",
+            "strength": 0.8
+          },
+          "host": {
+            "variant": "explorador",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.2,
+              0.2
+            ],
+            "height": 0.17,
+            "outline": "surface",
+            "rotate": -5
+          },
+          "badge": false
+        }
+      }
+    }
+  ]
+}

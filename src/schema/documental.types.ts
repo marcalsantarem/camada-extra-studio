@@ -4,8 +4,10 @@ import { ARCOS, Credit, HOST_MOVEMENTS, HOST_VARIANTS } from "./storyboard.types
 /**
  * Storyboard DOCUMENTAL: capítulo de vídeo longo no estilo "documentário com maquetes".
  * Foto real, globo e texto discreto contam a história; o 3D entra como maquete de museu com o personagem.
- * Vale só para vídeo longo (episodes/<slug>-cNN/storyboard.json com "formato": "documental").
- * Todos os tempos são em ms desde o início do capítulo. O quadro de trabalho é 1280×720 (sai em 1920×1080).
+ * Vídeo longo: episodes/<slug>-cNN/storyboard.json com "formato": "documental".
+ * Short derivado de um longo: o mesmo formato com "format": "vertical" (docs/estilo-documental.md, "Short derivado").
+ * Todos os tempos são em ms desde o início do vídeo. O quadro de trabalho é 1280×720 (sai em 1920×1080);
+ * na vertical, 720×1280 (sai em 1080×1920).
  */
 const Ms = z.number().int().min(0);
 const Vec3 = z.tuple([z.number(), z.number(), z.number()]);
@@ -186,19 +188,21 @@ export const DocText = z.object({
   /** bottom: canto inferior esquerdo (padrão, sobre foto/globo); top: centro no alto (perguntas); free: x,y em pixels de 1280×720. */
   position: z.enum(["bottom", "top", "free"]).default("bottom"),
   x: z.number().min(0).max(1280).default(64),
-  y: z.number().min(0).max(720).default(236),
+  y: z.number().min(0).max(1280).default(236),
   eyebrow: z.string().max(36).optional(),
   /** até ~5 palavras. {n} vira o contador. Sai em caixa alta. */
   text: z.string().min(1).max(44),
   counter: z.object({ from: z.number(), to: z.number(), startMs: Ms, endMs: Ms, decimals: z.number().int().min(0).max(2).default(0), format: z.enum(["numero", "ano", "horas"]).default("numero") }).optional(),
   startMs: Ms,
   endMs: Ms,
-  size: z.number().min(28).max(72).default(42),
+  size: z.number().min(28).max(130).default(42),
   color: z.enum(["surface", "primary", "secondary", "accent"]).default("surface"),
   eyebrowColor: z.enum(["surface", "primary", "secondary", "accent"]).default("surface"),
   /** carimbo: moldura vermelha inclinada (só veredictos: "nunca provado"). */
   stamp: z.boolean().default(false),
 });
+
+export const Bgm = z.object({ id: z.enum(["bgm_quirky", "bgm_mystery", "bgm_natal"]), volume: z.number().min(0).max(1).default(0.16) });
 
 export const DOC_SOUNDS = ["impacto", "toque", "passagem", "subida", "vento", "motor", "clique", "carimbo"] as const;
 
@@ -206,8 +210,12 @@ export const Documental = z
   .object({
     slug: z.string().regex(/^[a-z0-9-]+$/),
     title: z.string(),
-    format: z.literal("horizontal").default("horizontal"),
+    format: z.enum(["horizontal", "vertical"]).default("horizontal"),
     formato: z.literal("documental"),
+    /** Short derivado: slug do vídeo longo de onde ele saiu (o link entra na descrição). */
+    longo: z.string().optional(),
+    /** trilha com ducking, só no Short (no longo, a trilha é a do longo.json). */
+    bgm: Bgm.optional(),
     fps: z.literal(30).default(30),
     badge: z.enum(["HISTORIA", "CIENCIA", "MISTERIOS"]),
     arco: z.enum(ARCOS).optional(),
@@ -222,6 +230,8 @@ export const Documental = z
     }),
     /** legenda na tela. Padrão desligado: no longo, a legenda é a do YouTube e o quadro fica limpo. */
     burnedCaptions: z.boolean().default(false),
+    /** palavras coloridas na legenda queimada. */
+    emphasis: z.array(z.object({ word: z.string(), color: z.enum(["primary", "accent"]) })).default([]),
     /**
      * Assinatura do canal: cada pergunta da abertura acende uma camada (1–3) e a promessa acende a 4ª, vermelha, com "+".
      * O capítulo que responde uma pergunta "paga" a camada (fica âmbar).
@@ -258,3 +268,6 @@ export type DocSceneSpec = z.output<typeof DocScene>;
 export type SceneOf<T extends DocSceneSpec["sceneType"]> = Extract<DocSceneSpec, { sceneType: T }>;
 export type MaquetteObjectSpec = z.output<typeof MaquetteObject>;
 export type DocTextSpec = z.output<typeof DocText>;
+
+/** quadro de trabalho em pixels */
+export const quadro = (sb: Pick<DocumentalSpec, "format">) => (sb.format === "vertical" ? { width: 720, height: 1280 } : { width: 1280, height: 720 });

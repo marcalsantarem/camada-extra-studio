@@ -83,3 +83,14 @@ Pedestal no escuro, um foco de luz, poeira no ar. Objetos: `host`, `model` (`ass
 ## 8. Custo
 
 Sem placa de vídeo sai ~2 quadros/s: **~2 h para 8 minutos** (cenas de foto são mais rápidas). O `render_longo.ts` só refaz o capítulo que mudou. `--nitidez 1.5` deixa o 3D em 1080p nativo, bem mais lento; use só com placa de vídeo.
+
+## Short derivado (vertical)
+
+Short tirado de um vídeo longo, com as mesmas imagens, maquetes e fatos, mas roteiro e narração próprios: gancho e entrega dele, sem contar a resposta central do longo. Modelo: `episodes/ano-novo-origem/build_shorts.py` (prévia e ponte).
+
+- `"formato": "documental"`, `"format": "vertical"`, `"longo": "<slug do longo>"` (põe o link do longo na descrição), `"burnedCaptions": true`, `emphasis` (palavras coloridas) e `bgm` (trilha própria, mixada no render).
+- Quadro de trabalho 720×1280, sai em 1080×1920. Cenas: `photo`, `page`, `globe` e `maquette`. Sem entrada e saída em preto; trocas mais secas.
+- A legenda fica a 70% da altura: nada importante entre 850 e 940 px. Texto `top` entra a 140 px; à direita e no rodapé ficam os botões do app.
+- Maquete larga não cabe: empilhe (meses em 3×4, placas uma sobre a outra), câmera mais longe, `fov` ~38–40. Personagem a pelo menos 1 unidade da borda.
+- O texto final chama o longo. Na prévia, que sai antes dele, diga a data ("Vídeo completo · 1º de janeiro"), nunca "no canal".
+- Agenda: `publish_youtube.py <slug> --slot previa|vd-longo --longo <slug do longo>`. O "Vídeo relacionado" é ligado à mão no YouTube Studio.

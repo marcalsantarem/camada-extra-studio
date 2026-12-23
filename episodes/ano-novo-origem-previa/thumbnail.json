@@ -1,0 +1,58 @@
+{
+  "slug": "ano-novo-origem-previa",
+  "subject": "Dezembro",
+  "videoTitle": "Por que dezembro quer dizer DEZ?",
+  "promise": "Dezembro quer dizer dez porque o ano romano começava em março.",
+  "storyboard": "episodes/ano-novo-origem-previa/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: curiosidade; arquétipo: conta que não fecha",
+      "background": {
+        "kind": "burst",
+        "center": [
+          0.5,
+          0.76
+        ]
+      },
+      "lines": [
+        {
+          "text": "12",
+          "scale": 1.7
+        },
+        {
+          "text": "= 10?",
+          "color": "accent",
+          "scale": 1.15
+        }
+      ],
+      "tag": {
+        "text": "DEZEMBRO"
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "size": 235,
+          "maxWidth": 0.94,
+          "textOffset": [
+            0,
+            0.02
+          ],
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.97
+            ],
+            "height": 0.33,
+            "outline": "surface",
+            "rotate": 4
+          }
+        }
+      }
+    }
+  ]
+}

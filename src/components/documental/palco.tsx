@@ -13,6 +13,9 @@ export const Sharpness = createContext(1);
 /** tempo do capítulo em ms */
 export const useMs = () => (useCurrentFrame() / useVideoConfig().fps) * 1000;
 
+/** Short derivado (720×1280) */
+export const useVertical = () => { const { width, height } = useVideoConfig(); return height > width; };
+
 const cache = new Map<string, Promise<THREE.Texture>>();
 export function useTexture(file: string | undefined) {
   const [t, setT] = useState<THREE.Texture | null>(null);

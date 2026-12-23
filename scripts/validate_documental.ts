@@ -9,7 +9,7 @@ import { resolve } from "node:path";
 import geo from "../assets/globo/geo.json";
 import { globeCamera, lonLat, project } from "../src/lib/globo";
 import { modelIds } from "../src/lib/modelCatalog";
-import { Documental, type DocSceneSpec, type DocTextSpec } from "../src/schema/documental.types";
+import { Documental, type DocSceneSpec, type DocTextSpec, quadro } from "../src/schema/documental.types";
 
 const ROOT = resolve(import.meta.dirname, "..");
 const arg = process.argv[2];
@@ -26,6 +26,8 @@ if (!parsed.success) {
   process.exit(1);
 }
 const sb = parsed.data;
+const vertical = sb.format === "vertical";
+const { width: W, height: H } = quadro(sb);
 const s1 = (ms: number) => `${(ms / 1000).toFixed(1)}s`;
 const arquivo = (p: string, onde: string, dica = "") => {
   if (!existsSync(resolve(ROOT, p))) errors.push(`${onde}: não existe ${p}${dica}`);
@@ -92,7 +94,7 @@ for (const t of ordenados) {
   const palavras = `${t.eyebrow ?? ""} ${t.text}`.trim().split(/\s+/).length;
   if (d < Math.max(900, palavras * 230)) warnings.push(`texto "${t.text}" (${s1(t.startMs)}): ${s1(d)} é pouco para ${palavras} palavras`);
   if (t.text.split(/\s+/).length > 8) warnings.push(`texto "${t.text}": use até ~5 palavras`);
-  if (t.position === "bottom" && /\?$/.test(t.text) === false && t.size > 60) warnings.push(`texto "${t.text}": ${t.size}px é grande para o estilo (36–56)`);
+  if (t.position === "bottom" && /\?$/.test(t.text) === false && t.size > (vertical ? 110 : 60)) warnings.push(`texto "${t.text}": ${t.size}px é grande para o estilo (36–56)`);
 }
 for (const pos of ["bottom", "top"] as const) {
   const l = ordenados.filter((t) => t.position === pos && !t.stamp);
@@ -109,17 +111,25 @@ for (const s of sb.scenes)
       const ms = Math.min(Math.max(meio(t), s.startMs), s.endMs);
       const cam = globeCamera(s.camera, ms);
       const larg = Math.max(t.text.length * t.size * 0.66, (t.eyebrow ?? "").length * 13);
-      const cx = { x0: t.position === "bottom" ? 64 : t.x, y0: t.position === "bottom" ? 720 - 58 - t.size - 34 : t.y };
+      const cx = { x0: t.position === "bottom" ? 64 : t.x, y0: t.position === "bottom" ? H - (vertical ? 470 : 58) - t.size - 34 : t.y };
       for (const p of s.pins.filter((q) => ms >= q.atMs && ms < (q.untilMs ?? Infinity))) {
-        const q = project(cam, lonLat(p.at[0], p.at[1], 1.004), 1280, 720);
+        const q = project(cam, lonLat(p.at[0], p.at[1], 1.004), W, H);
         const lw = p.text.length * p.size * 0.72 + 26;
         const [a, b] = p.side === "right" ? [q.x - 8, q.x + lw] : [q.x - lw, q.x + 8];
         if (b > cx.x0 && a < cx.x0 + larg && q.y + p.size > cx.y0 && q.y - p.size < cx.y0 + t.size + 34) warnings.push(`globo ${s.id}: o rótulo "${p.text}" encosta no texto "${t.text}" em ${s1(ms)}`);
-        else if (p.atMs < s.endMs && (q.x < 10 || q.x > 1270 || q.y < 10 || q.y > 710)) warnings.push(`globo ${s.id}: "${p.text}" fora do quadro em ${s1(ms)}`);
+        else if (p.atMs < s.endMs && (Math.min(a, b) < 10 || Math.max(a, b) > W - 10 || q.y < 10 || q.y > H - 10)) warnings.push(`globo ${s.id}: "${p.text}" fora do quadro em ${s1(ms)}`);
       }
     }
 
-// 5) assinatura
+// 5) Short derivado: legenda queimada, duração e ligação com o longo
+if (vertical) {
+  if (!sb.burnedCaptions) errors.push('Short sem legenda: use "burnedCaptions": true');
+  if (!sb.longo) errors.push('Short derivado sem "longo": informe o slug do vídeo longo');
+  if (sb.durationMs > 60_000 || sb.durationMs < 20_000) warnings.push(`Short com ${s1(sb.durationMs)}; a meta é 30–50 s`);
+  if (sb.scenes.some((s) => s.sceneType === "title_card" || s.sceneType === "sheet" || s.sceneType === "portrait" || s.sceneType === "flyover")) errors.push("na vertical, use só photo, page, globe e maquette");
+}
+
+// 6) assinatura
 sb.layers.pay.forEach((p) => {
   if (p.layer > sb.layers.already + sb.layers.lightAt.length) errors.push(`camada ${p.layer} é paga sem ter sido acesa`);
 });
