@@ -1,0 +1,51 @@
+{
+ "items": {
+  "frontispicio": {
+   "subject": "Frankenstein 1831 frontispiece",
+   "kind": "obra",
+   "query": "Frankenstein 1831 frontispiece Holst Chevalier",
+   "essential": true,
+   "status": "faltando",
+   "video": false,
+   "verificado": false,
+   "fontesSemResposta": [
+    "met",
+    "wikimedia",
+    "openverse"
+   ],
+   "files": [],
+   "confidence": [],
+   "tried": [
+    {
+     "fonte": "acervo",
+     "resultados": 1,
+     "relevantes": 0
+    },
+    {
+     "fonte": "met",
+     "erro": "HTTPError: 410 Client Error: Gone for url: https://collectionapi.metmuseum.org/public/collection/v1/search?q=Frankenstein+1831+fron"
+    },
+    {
+     "fonte": "aic",
+     "resultados": 15,
+     "relevantes": 0
+    },
+    {
+     "fonte": "wikimedia",
+     "erro": "HTTPError: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&list=searc"
+    },
+    {
+     "fonte": "wikidata",
+     "resultados": 0,
+     "relevantes": 0
+    },
+    {
+     "fonte": "openverse",
+     "erro": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Frankenstein+1831+frontispiece+Holst"
+    }
+   ],
+   "planoB": "maquete ou globo"
+  }
+ },
+ "generatedAt": "2026-12-23T19:10:01"
+}
