@@ -89,8 +89,8 @@ Regras:
 
 ## Cópia no Google Drive (todo Short; vídeo longo não)
 
-Depois de agendar, o `publish_youtube.py` copia sozinho o vídeo e a capa para a pasta `camada-extra/videos` do Drive do usuário (`scripts/drive_envio.py`). O nome é a data e a hora do agendamento em Brasília: `20261229-2200.mp4` e `20261229-2200.jpg`. O resultado fica em `publish.json` (`drive`). Diga na entrega se a cópia foi feita ou ficou pendente.
-- `python3 scripts/drive_envio.py <slug>` — envia, ou acerta o nome e a capa. **Rode sempre que mudar o horário** de um Short já agendado (atualize antes o `publishAt` em `publish.json`). A troca de capa com `--only-thumbnail` já atualiza o Drive.
+Depois de agendar, o `publish_youtube.py` copia sozinho o vídeo, a capa e um `.json` com título e descrição para a pasta `camada-extra/videos` do Drive do usuário (`scripts/drive_envio.py`). O nome é a data e a hora do agendamento em Brasília: `20261229-2200.mp4`, `20261229-2200.jpg` e `20261229-2200.json` (`titulo`, `descricao`, `tags`, `agendadoPara`, `youtube`; sai do `publish.json`). O resultado fica em `publish.json` (`drive`). Diga na entrega se a cópia foi feita ou ficou pendente.
+- `python3 scripts/drive_envio.py <slug>` — envia, ou acerta o nome e a capa. **Rode sempre que mudar o horário** de um Short já agendado (atualize antes o `publishAt` em `publish.json`). Se mudar o título ou a descrição no YouTube, atualize `title`/`description` em `publish.json` e rode também. A troca de capa com `--only-thumbnail` já atualiza o Drive.
 - `python3 scripts/drive_envio.py --pendentes` — tenta de novo os que falharam. Falha no Drive nunca desfaz o agendamento.
 - `--no-drive` ao publicar pula a etapa.
 - Nunca substitui um arquivo da pasta que não tenha sido enviado por nós: avisa e deixa pendente.
