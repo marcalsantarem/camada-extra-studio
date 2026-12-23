@@ -1,0 +1,61 @@
+{
+ "slug": "ano-de-branco-velas",
+ "subject": "Réveillon",
+ "videoTitle": "O jornal que teve medo de fogo na praia",
+ "promise": "Em 1952, um jornal viu risco de incêndio nas velas dos umbandistas em Copacabana.",
+ "storyboard": "episodes/ano-de-branco-velas/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: absurdo; arquétipo: objeto pequeno, medo grande (quadro da maquete do vídeo)",
+   "background": {
+    "kind": "image",
+    "src": "episodes/ano-de-branco/imagens/capa_vela.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0
+   },
+   "lines": [
+    {
+     "text": "MEDO DE"
+    },
+    {
+     "text": "VELA?",
+     "color": "primary",
+     "scale": 1.35
+    }
+   ],
+   "tag": {
+    "text": "RÉVEILLON DE 1952",
+    "scale": 0.5
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "size": 200,
+     "maxWidth": 0.94,
+     "textStyle": "flat",
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "jornalista",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.32,
+       0.97
+      ],
+      "height": 0.32,
+      "outline": "surface",
+      "rotate": -4
+     }
+    }
+   }
+  }
+ ]
+}
