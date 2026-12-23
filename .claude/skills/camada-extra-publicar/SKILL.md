@@ -87,7 +87,18 @@ Regras:
 
 ---
 
+## Cópia no Google Drive (todo Short; vídeo longo não)
+
+Depois de agendar, o `publish_youtube.py` copia sozinho o vídeo e a capa para a pasta `camada-extra/videos` do Drive do usuário (`scripts/drive_envio.py`). O nome é a data e a hora do agendamento em Brasília: `20261229-2200.mp4` e `20261229-2200.jpg`. O resultado fica em `publish.json` (`drive`). Diga na entrega se a cópia foi feita ou ficou pendente.
+- `python3 scripts/drive_envio.py <slug>` — envia, ou acerta o nome e a capa. **Rode sempre que mudar o horário** de um Short já agendado (atualize antes o `publishAt` em `publish.json`). A troca de capa com `--only-thumbnail` já atualiza o Drive.
+- `python3 scripts/drive_envio.py --pendentes` — tenta de novo os que falharam. Falha no Drive nunca desfaz o agendamento.
+- `--no-drive` ao publicar pula a etapa.
+- Nunca substitui um arquivo da pasta que não tenha sido enviado por nós: avisa e deixa pendente.
+- **Sem acesso ao Drive na sessão:** rode `--autorizar`, mande o link ao usuário (a conta dona da pasta), e passe o endereço `http://localhost/?...` que ele colar para `--codigo "<endereço>"`. Para valer em toda sessão, a credencial pode ficar na variável de ambiente `DRIVE_TOKEN_JSON`, que só o usuário cadastra. O conector do Drive não serve: recusa arquivos acima de uns 7 MB.
+
+---
+
 ## Regras de segurança
 
-- `client_secret.json` e `token.json` ficam **somente locais** (ignorados no `.gitignore`). Nunca imprima, copie para o chat nem versione tokens ou segredos.
+- `client_secret.json`, `token.json` e `token_drive.json` ficam **somente locais** (ignorados no `.gitignore`). Nunca imprima, copie para o chat nem versione tokens ou segredos.
 - Se `token.json` expirar/revogar em ambiente sem navegador, avise o usuário para renovar o `token.json` localmente.

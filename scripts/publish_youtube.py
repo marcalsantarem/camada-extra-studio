@@ -11,6 +11,8 @@ O script:
   5. Aplica a capa (thumbnails.set) de out/thumbs/<slug>/ quando existir — 9:16 para Shorts,
      16:9 para vídeo longo (gerada por scripts/render_thumbnail.ts). Falha na capa não
      desfaz o envio: só avisa (capa em Shorts depende da elegibilidade do canal).
+  6. Copia o vídeo e a capa para o Google Drive do canal (scripts/drive_envio.py), com a data e a
+     hora do agendamento no nome. Falha aqui também não desfaz o envio: fica pendente.
 
 Dependências (uma vez):
   pip install google-api-python-client google-auth-oauthlib tzdata
@@ -44,6 +46,8 @@ from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
 from googleapiclient.http import MediaFileUpload
+
+import drive_envio
 
 try:  # ambiente com proxy HTTP (ex.: VM): httplib2 não atravessa o proxy
     import google_auth_httplib2
@@ -529,6 +533,7 @@ def main() -> int:
     ap.add_argument("--pending-comments", action="store_true",
                     help="posta os comentários pendentes de todos os episódios cujo vídeo já está público")
     ap.add_argument("--no-comment", action="store_true", help="não posta o comentário-pergunta ao publicar")
+    ap.add_argument("--no-drive", action="store_true", help="não copia o vídeo e a capa para o Google Drive")
     args = ap.parse_args()
     if not args.target and not args.pending_comments:
         ap.error("informe o slug/arquivo (ou use --pending-comments)")
@@ -578,6 +583,8 @@ def main() -> int:
         if aplicar_capa(youtube, registro["videoId"], capa):
             registro["thumbnail"] = str(capa.relative_to(ROOT)) if capa.is_relative_to(ROOT) else str(capa)
             pub_record.write_text(json.dumps(registro, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            if registro.get("drive"):
+                drive_envio.aplicar(slug)
         return 0
 
     video_path, slug = resolve_video_and_slug(args.target)
@@ -621,6 +628,8 @@ def main() -> int:
     if pub_record:
         pub_record.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"✔ Registro salvo em {pub_record.relative_to(ROOT)}")
+        if not args.no_drive:
+            drive_envio.aplicar(slug)
     return 0
 
 
