@@ -11,7 +11,7 @@ O script:
   5. Aplica a capa (thumbnails.set) de out/thumbs/<slug>/ quando existir — 9:16 para Shorts,
      16:9 para vídeo longo (gerada por scripts/render_thumbnail.ts). Falha na capa não
      desfaz o envio: só avisa (capa em Shorts depende da elegibilidade do canal).
-  6. Copia o vídeo e a capa para o Google Drive do canal (scripts/drive_envio.py), com a data e a
+  6. Copia o vídeo, a capa e um .json com título e descrição para o Google Drive do canal (scripts/drive_envio.py), com a data e a
      hora do agendamento no nome. Falha aqui também não desfaz o envio: fica pendente.
 
 Dependências (uma vez):
@@ -534,6 +534,8 @@ def enviar(youtube, caminho: Path, meta: dict, quando: datetime | None) -> dict:
         "videoId": video_id,
         "url": url,
         "title": meta["title"],
+        "description": meta["description"],
+        "tags": meta["tags"],
         **({"publishAt": corpo["status"]["publishAt"], "publishAtBrasilia": quando.strftime("%Y-%m-%d %H:%M %Z")} if quando else {"privacyStatus": "unlisted"}),
         "file": str(caminho.relative_to(ROOT)) if caminho.is_relative_to(ROOT) else str(caminho),
         "uploadedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -556,7 +558,7 @@ def main() -> int:
     ap.add_argument("--pending-comments", action="store_true",
                     help="posta os comentários pendentes de todos os episódios cujo vídeo já está público")
     ap.add_argument("--no-comment", action="store_true", help="não posta o comentário-pergunta ao publicar")
-    ap.add_argument("--no-drive", action="store_true", help="não copia o vídeo e a capa para o Google Drive")
+    ap.add_argument("--no-drive", action="store_true", help="não copia o vídeo, a capa e o .json para o Google Drive")
     args = ap.parse_args()
     if not args.target and not args.pending_comments:
         ap.error("informe o slug/arquivo (ou use --pending-comments)")

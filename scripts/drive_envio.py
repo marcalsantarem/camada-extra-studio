@@ -2,7 +2,8 @@
 """Cópia dos Shorts agendados para a pasta camada-extra/videos do Google Drive do canal.
 
 O publish_youtube.py chama isto sozinho depois de agendar. O nome é a data e a hora do agendamento
-em Brasília: 20261229-2200.mp4 e 20261229-2200.jpg (capa). Vídeo longo não vai para o Drive.
+em Brasília: 20261229-2200.mp4, 20261229-2200.jpg (capa) e 20261229-2200.json (título, descrição,
+tags, horário e link). Vídeo longo não vai para o Drive.
 
   python3 scripts/drive_envio.py <slug>        envia, ou acerta o nome e a capa se algo mudou
   python3 scripts/drive_envio.py --pendentes   tenta de novo os que ficaram pendentes
@@ -17,6 +18,7 @@ import argparse
 import hashlib
 import json
 import os
+import tempfile
 from datetime import datetime
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
@@ -100,15 +102,40 @@ def _envia(s, arquivo: Path, nome: str, tipo: str, fid: str | None) -> dict:
         return _ok(s.put(r.headers["Location"], data=f, headers={"Content-Type": tipo}, timeout=600))
 
 
+def texto_do_short(registro: dict) -> str | None:
+    """Conteúdo do .json que acompanha o vídeo. None se o registro não tem a descrição (envio antigo)."""
+    if not registro.get("description"):
+        return None
+    quando = datetime.fromisoformat(registro["publishAt"].replace("Z", "+00:00")).astimezone(FUSO)
+    return json.dumps({
+        "titulo": registro["title"],
+        "descricao": registro["description"],
+        "tags": registro.get("tags", []),
+        "agendadoPara": quando.isoformat(),
+        "youtube": registro["url"],
+    }, ensure_ascii=False, indent=2) + "\n"
+
+
 def sincronizar(registro: dict) -> dict:
-    """Deixa o vídeo e a capa na pasta com o nome do agendamento. Devolve o que vai em publish.json["drive"]."""
+    """Deixa o vídeo, a capa e o .json na pasta com o nome do agendamento."""
+    with tempfile.TemporaryDirectory() as tmp:
+        texto = texto_do_short(registro)
+        if texto:
+            (Path(tmp) / "short.json").write_text(texto, encoding="utf-8")
+        return _sincronizar(registro, Path(tmp) / "short.json" if texto else None)
+
+
+def _sincronizar(registro: dict, texto: Path | None) -> dict:
+    """Deixa os arquivos na pasta com o nome do agendamento. Devolve o que vai em publish.json["drive"]."""
     base = f"{datetime.fromisoformat(registro['publishAt'].replace('Z', '+00:00')).astimezone(FUSO):%Y%m%d-%H%M}"
     antes, s = registro.get("drive") or {}, sessao()
     lista = _ok(s.get(API, params={"q": f"'{PASTA}' in parents and trashed=false", "fields": "files(id,name,md5Checksum)", "pageSize": 1000}))["files"]
     por_id, por_nome = {f["id"]: f for f in lista}, {f["name"]: f for f in lista}
     ids = {}
-    for chave, campo, ext, tipo in (("video", "file", "mp4", "video/mp4"), ("capa", "thumbnail", "jpg", "image/jpeg")):
-        nome, local = f"{base}.{ext}", ROOT / registro[campo] if registro.get(campo) else None
+    locais = {c: ROOT / registro[c] if registro.get(c) else None for c in ("file", "thumbnail")}
+    for chave, local, ext, tipo in (("video", locais["file"], "mp4", "video/mp4"), ("capa", locais["thumbnail"], "jpg", "image/jpeg"),
+                                    ("texto", texto, "json", "application/json")):
+        nome = f"{base}.{ext}"
         local = local if local and local.exists() else None
         nosso, homonimo = por_id.get(antes.get(chave)), por_nome.get(nome)
         if homonimo and (not nosso or homonimo["id"] != nosso["id"]):
@@ -117,8 +144,8 @@ def sincronizar(registro: dict) -> dict:
             nosso = homonimo
         if not nosso and not local:
             if chave == "video":
-                raise RuntimeError(f"o arquivo {registro.get(campo)} não está nesta máquina")
-            continue  # Short sem capa própria
+                raise RuntimeError(f"o arquivo {registro.get('file')} não está nesta máquina")
+            continue  # Short sem capa própria ou sem descrição no registro
         if not nosso or (local and nosso["md5Checksum"] != _md5(local)):
             nosso = _envia(s, local, nome, tipo, nosso and nosso["id"])
             if nosso["md5Checksum"] != _md5(local):
@@ -141,7 +168,7 @@ def aplicar(slug: str) -> bool:
     registro = json.loads(p.read_text(encoding="utf-8"))
     try:
         registro["drive"] = sincronizar(registro)
-        print(f"✔ Drive: {registro['drive']['nome']} (vídeo{' e capa' if 'capa' in registro['drive'] else ', sem capa'})")
+        print(f"✔ Drive: {registro['drive']['nome']} (vídeo{', capa' if 'capa' in registro['drive'] else ', SEM capa'}{', título e descrição' if 'texto' in registro['drive'] else ', SEM título e descrição'})")
     except Exception as e:  # noqa: BLE001
         registro["drive"] = {**(registro.get("drive") or {}), "status": "pendente", "motivo": str(e)[:300]}
         print(f"⚠ Drive pendente: {str(e)[:300]}\n  Rode depois: python3 scripts/drive_envio.py {slug}")
