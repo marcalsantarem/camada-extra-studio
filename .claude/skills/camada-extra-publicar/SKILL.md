@@ -24,7 +24,7 @@ Vale a partir de **28/12/2026**; antes disso o script usa a grade anterior (20:0
   python3 scripts/publish_youtube.py <slug-do-short> --slot previa --longo <slug-do-longo>
   python3 scripts/publish_youtube.py <slug-do-short> --slot vd-longo --longo <slug-do-longo>
   ```
-- **Datas especiais** (lista `DATAS_ESPECIAIS`; hoje 24/12, 25/12, 31/12 e 01/01, todo ano) usam outra grade: 08:30 especial, 11:30 normal, 15:00 curinga, 17:00 normal e 20:30 como a linha das 22:00 (vd-longo, prévia ou normal, conforme o dia); em segunda, quarta ou sexta, 11:30 é longo e 15:00 é normal. Só inclua datas que o usuário indicar.
+- **Não há grade de datas especiais:** a tabela acima vale todos os dias, feriados e réveillon inclusive (a fonte é a planilha do usuário).
 - Um vídeo já na fila a até 1h de um horário ocupa esse horário.
 
 ---

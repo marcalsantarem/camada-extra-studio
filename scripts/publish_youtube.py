@@ -82,23 +82,20 @@ GRADE_SEMANAL = {
     (19, 30): (N,  N,  N,  N,  N,  N,  N),
     (22, 0):  (V,  P,  V,  P,  V,  N,  P),
 }
-# Grade que substitui a semanal nos dias listados em DATAS_ESPECIAIS.
-GRADE_DATAS_ESPECIAIS = {
-    #          seg ter qua qui sex sáb dom
-    (8, 30):  (E,  E,  E,  E,  E,  E,  E),
-    (11, 30): (L,  N,  L,  N,  L,  N,  N),
-    (15, 0):  (N,  C,  N,  C,  N,  C,  C),
-    (17, 0):  (N,  N,  N,  N,  N,  N,  N),
-    (20, 30): (V,  P,  V,  P,  V,  N,  P),
-}
-# As duas grades acima valem deste dia em diante; antes dele, valem as anteriores (podem ser apagadas depois).
+# A grade acima vale todos os dias, feriados inclusive, deste dia em diante.
+# Antes dele valem as anteriores, com horários próprios em 24 e 25/12 (podem ser apagadas depois).
 INICIO_GRADE_NOVA = date(2026, 12, 28)
 GRADE_SEMANAL_ANTERIOR = {
     **{h: tipos for h, tipos in GRADE_SEMANAL.items() if h not in {(19, 30), (22, 0)}},
     (20, 0): (N,) * 7,
 }
-GRADE_DATAS_ESPECIAIS_ANTERIOR = {**GRADE_DATAS_ESPECIAIS, (20, 30): (N,) * 7}
-DATAS_ESPECIAIS: set[str] = {"12-24", "12-25", "12-31", "01-01"}  # "AAAA-MM-DD" (só aquele ano) ou "MM-DD" (todo ano)
+GRADE_NATAL_ANTERIOR = {
+    (8, 30):  (E,) * 7,
+    (11, 30): (L,  N,  L,  N,  L,  N,  N),
+    (15, 0):  (N,  C,  N,  C,  N,  C,  C),
+    (17, 0):  (N,) * 7,
+    (20, 30): (N,) * 7,
+}
 SLOTS_SHORTS = (N, E, C, P, V)
 # Vídeo na fila a até 1h de um horário ocupa esse horário (ex.: agendado às 12:00 na grade antiga ocupa 11:30).
 DISTANCIA_MINIMA = timedelta(minutes=60)
@@ -388,12 +385,11 @@ def agendamentos(youtube) -> set[datetime]:
 
 
 def horarios_do_dia(dia: date, slot: str) -> list[tuple[int, int]]:
-    """Horários do tipo 'slot' nesse dia, pela grade semanal ou pela de datas especiais."""
-    especial = dia.isoformat() in DATAS_ESPECIAIS or f"{dia:%m-%d}" in DATAS_ESPECIAIS
+    """Horários do tipo 'slot' nesse dia, pela grade semanal."""
     if dia >= INICIO_GRADE_NOVA:
-        grade = GRADE_DATAS_ESPECIAIS if especial else GRADE_SEMANAL
+        grade = GRADE_SEMANAL
     else:
-        grade = GRADE_DATAS_ESPECIAIS_ANTERIOR if especial else GRADE_SEMANAL_ANTERIOR
+        grade = GRADE_NATAL_ANTERIOR if (dia.month, dia.day) in {(12, 24), (12, 25)} else GRADE_SEMANAL_ANTERIOR
     return sorted(hora for hora, tipos in grade.items() if tipos[dia.weekday()] == slot)
 
 
