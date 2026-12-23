@@ -1,6 +1,6 @@
 # Banco de assuntos dos vídeos longos
 
-Lugar único para guardar os temas do canal. Atualizado em 22/12/2026.
+Lugar único para guardar os temas do canal. Atualizado em 23/12/2026.
 
 - **Nada daqui começa a ser produzido sem o pedido do dono do canal.**
 - A checagem é só inicial, feita por busca. Antes do roteiro, abrir as fontes e confirmar cada fato.
@@ -14,7 +14,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | Nº | Assunto | Situação | Data |
 |---|---|---|---|
 | 1 | Por que o Brasil vira o ano de branco? | Agendado (https://youtu.be/z7807UnTTi8) | Qua 30/12/2026 |
-| 2 | Quem decidiu que o ano começa hoje? | Aprovado | Sex 01/01/2027 |
+| 2 | Quem decidiu que o ano começa em 1º de janeiro? | Agendado (https://youtu.be/y6fYJP1uKSc) | Sex 01/01/2027 |
 | 3 | O túnel do Banco Central de Fortaleza | Aprovado | Seg 04/01/2027 (sugerida) |
 | 4 | O ano sem verão | Aprovado | Qua 06/01/2027 (sugerida) |
 | 5 | O homem que vendeu a Torre Eiffel | Aprovado | Sex 08/01/2027 (sugerida) |
@@ -35,12 +35,12 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
   - https://www.brasildefato.com.br/2023/12/29/reveillon-no-rio-saiba-a-historia-da-festa-que-comecou-com-a-umbanda/
   - https://pantheon.ufrj.br/bitstream/11422/712/1/DEpelbaum.pdf (dissertação da UFRJ, não lida)
 
-### 2. Quem decidiu que o ano começa hoje?
-- **Situação:** Aprovado
+### 2. Quem decidiu que o ano começa em 1º de janeiro?
+- **Situação:** Agendado (`ano-novo-origem`)
 - **Data:** Sex 01/01/2027
 - **Gancho:** O ano romano começava em março.
 - **Checagem inicial:** Os cônsules romanos passaram a assumir em 1º de janeiro em 153 a.C.; Júlio César reformou o calendário. A Inglaterra manteve o ano novo em 25 de março até 1752.
-- **Falta confirmar / cuidados:** O ano de 445 dias (46 a.C.) e Samoa, que pulou o dia 30/12/2011 (trecho possível), são de memória.
+- **Falta confirmar / cuidados:** O ano de 445 dias e Samoa foram confirmados na produção. A piada de Cícero e a viagem de 1245 só foram confirmadas por resultados de busca. Falta postar o comentário fixado depois que o vídeo ficar público.
 - **Fontes:**
   - https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why
   - https://www.livescience.com/32913-why-does-the-new-year-start-on-january-1st.html
@@ -105,11 +105,11 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
   - https://www.gardnermuseum.org/theft
   - https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum
 
-## Já em produção ou agendados (em 22/12/2026)
+## Já em produção ou agendados (em 23/12/2026)
 
 | Data | Vídeo | Situação |
 |---|---|---|
-| Qua 23/12/2026 | Natal na cultura pop (`natal-cultura-pop`) | em produção em outra sessão |
+| Qua 23/12/2026 | Os Natais que marcaram os anos 90 e 2000 (`natal-cultura-pop`) | agendado |
 | Sex 25/12/2026 | Quem copiou quem: o Natal ou a festa do Sol? (`natal-origem`) | agendado |
 | Seg 28/12/2026 | O El Niño mais forte já medido chegou ao Brasil | agendado |
 
