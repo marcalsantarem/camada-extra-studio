@@ -59,3 +59,50 @@ Exemplos completos: `MotionMinuto` (retrato, 60 s) e `MotionCabo` (paisagem, 120
 **Limites:** números dos gráficos `GraficoPapel` e `GraficoMercado` são cenário: a linha não representa dados. Para dado real, use valores e fonte verdadeiros. Marque a cena como `"reconstruction": true`.
 
 **Ainda não ligadas ao storyboard:** hoje só se usam em código React. O `sceneType` correspondente não existe em `documental.types.ts`.
+
+## Terceira leva: papel, tempo, mapas, transições e comparações
+
+Arquivos: `motion3.tsx` e `motion4.tsx`. Amostra: `MotionVitrine3` (e `MotionVitrine3V`, em pé).
+
+| Peça | Quando usar | O que faz funcionar |
+|---|---|---|
+| `Jornal` | notícia de época | câmera chega em 2–3 paradas; marca-texto e círculo entram na palavra falada. É ilustração, nunca "recorte autêntico" |
+| `Trecho` | frase de documento | o resto desfoca enquanto a frase é marcada |
+| `Rabisco`, `Marcado`, `Carimbo` | apontar um detalhe | um por cena |
+| `Investigacao`, `FotoImpressa` | juntar pistas | cada pista cai na fala; os fios só depois de todas |
+| `Dossie` | apresentar pessoa ou caso | tarja cobre depois de o valor aparecer; carimbo por último |
+| `FotoViva` | dar vida a foto parada | fundo e frente em velocidades diferentes |
+| `ContagemFilme` | abrir arquivo antigo | 3 s bastam |
+| `LinhaDoTempo` | 2–4 datas distantes | segura no ano e corre só no fim |
+| `ArcoDoTempo`, `AnoGigante` | eras; capítulo novo | uma foto em cor por vez |
+| `Passos`, `Ampulheta` | sequência; prazo acabando | acende na fala |
+| `Mapa` | onde, rota, expansão, ataque | temas `antigo`, `digital`, `satelite`; `inclina` deita o mapa; `territorios`, `rotas`, `pinos`, `ataques`. Fronteiras são as de hoje: avisar ou evitar ao falar do passado |
+| `Transicao` | trocar de cena cobrindo a tela | 8 tipos; trocar a cena na metade |
+| `CompararTamanho` | alturas reais | a câmera se afasta quando chega o maior |
+| `AntesDepois`, `Balanca`, `Gente` | contraste; dois lados; "x em cada y" | conferir o número antes |
+| `Lupa`, `VistaExplodida`, `Profundidade` | detalhe; por dentro; descer | em `Profundidade` o número é real, a distância na tela não |
+| `Arvore` | antepassados (dobra a cada geração) | uma geração por batida |
+| `SistemaSolar` | situar um planeta | fora de escala |
+| `TocarPausar`, `Capsulas`, `Busca`, `Fios`, `FundoLosangos` | interface, dados simples, pergunta, fundos | apoio, nunca protagonista |
+
+## Quarta leva: cinema, mistério, jogos, tecnologia, IA e programação
+
+Arquivos: `motion5.tsx` e `motion6.tsx`. Amostra: `MotionVitrine4` (e `MotionVitrine4V`, em pé).
+
+| Tema | Peças |
+|---|---|
+| Cinema | `TituloTrailer`, `TituloAreia`, `Nevoa`, `Brasas`, `Tarjas`, `VazaLuz`, `Vertigem`, `Tambor`, `MuroTexto` |
+| Passagens entre duas cenas | `Passagem`: chicote, zoom, giro, falha, tinta, blocos |
+| Mistério | `Lanterna`, `Suspeitos`, `MapaTesouro`, `Visor` (filmadora ou vigilância) |
+| Época e tela | `Fita`, `Tubo`, `Falha`, `TituloRetro` |
+| Jogos | `FaseCorrida`, `Heroi`, `Pixel`, `Conquista`, `FaseConcluida`, `MenuJogo`, `FalaRPG`, `Duelo`, `Recordes`, `Carregando` |
+| Programação | `Editor`, `Terminal`, `ChuvaCodigo`, `Decifra`, `Fluxo`, `RamosGit`, `CascataErros` |
+| IA | `RedeNeural`, `ConversaIA`, `ProximaPalavra`, `Robozinho` |
+| Tecnologia | `Placa`, `Servidores`, `RelevoPontos`, `AnelHud`, `Barras3D` |
+| Ciência | `BuracoNegro`, `Tunel`, `DNA`, `Neuronios` |
+
+Cuidados:
+- Arte de jogos é própria. Nunca redesenhar personagem, fase ou marca de um jogo real.
+- `Falha`, `Fita` e `Tubo` cansam: no máximo 2 s de efeito forte.
+- Números de `ProximaPalavra` e `RedeNeural` são ilustrativos.
+- Peças de largura fixa encolhem sozinhas em tela estreita (`cabendo`, em `motion.tsx`). No Short, prefira passar `largura` menor e `corpo` maior.

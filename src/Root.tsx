@@ -3,6 +3,8 @@ import { Thumbnail, ThumbnailProps, calculateThumbnailMetadata } from "./composi
 import { CamadaExtraShort, CamadaExtraShortProps, calculateShortMetadata } from "./compositions/CamadaExtraShort";
 import { CamadaExtraDocumental, CamadaExtraDocumentalProps, calculateDocumentalMetadata } from "./compositions/CamadaExtraDocumental";
 import { legendasDe, MotionCabo, MotionMinuto } from "./compositions/MotionVideos";
+import { MotionVitrine4, VITRINE4 } from "./compositions/MotionVitrine4";
+import { MotionVitrine3, VITRINE3 } from "./compositions/MotionVitrine3";
 import { MotionVitrine, VITRINE } from "./compositions/MotionVitrine";
 
 /**
@@ -37,6 +39,10 @@ export const RemotionRoot: React.FC = () => (
   />
   {/* Amostra dos motion graphics 2D (docs/motion-graphics.md) */}
   <Composition id="MotionVitrine" component={MotionVitrine} {...VITRINE} />
+  <Composition id="MotionVitrine3" component={MotionVitrine3} durationInFrames={VITRINE3} fps={30} width={1280} height={720} />
+  <Composition id="MotionVitrine4" component={MotionVitrine4} durationInFrames={VITRINE4} fps={30} width={1280} height={720} />
+  <Composition id="MotionVitrine3V" component={MotionVitrine3} durationInFrames={VITRINE3} fps={30} width={720} height={1280} />
+  <Composition id="MotionVitrine4V" component={MotionVitrine4} durationInFrames={VITRINE4} fps={30} width={720} height={1280} />
   <Composition id="MotionMinuto" component={MotionMinuto} calculateMetadata={legendasDe("motion-minuto")} defaultProps={{}} durationInFrames={1800} fps={30} width={720} height={1280} />
   <Composition id="MotionCabo" component={MotionCabo} calculateMetadata={legendasDe("motion-cabo")} defaultProps={{}} durationInFrames={3600} fps={30} width={1280} height={720} />
   {/* Capas: npx tsx scripts/render_thumbnail.ts <slug> */}

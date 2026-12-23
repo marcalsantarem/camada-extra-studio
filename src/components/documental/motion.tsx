@@ -6,7 +6,7 @@
  * <Relogio t={ms - s.startMs} de={600} ate={930} durMs={4000} />
  */
 import type { CSSProperties, ReactNode } from "react";
-import { AbsoluteFill, random } from "remotion";
+import { AbsoluteFill, random, useVideoConfig } from "remotion";
 import { inOut, mix, outCubic, prog } from "../../lib/globo";
 import { colors, fonts } from "../../theme/tokens";
 
@@ -393,4 +393,10 @@ export const Carrossel: React.FC<{ t: number; itens: { rotulo: string; conteudo:
       })}
     </div>
   );
+};
+
+/** peça de largura fixa que encolhe sozinha quando a tela é mais estreita (Short) */
+export const cabendo = <P extends object>(Peca: React.FC<P>, largura: (p: P) => number): React.FC<P> => function Cabendo(p: P) {
+  const { width: w } = useVideoConfig();
+  return <div style={{ zoom: Math.min(1, (w * 0.93) / largura(p)) }}><Peca {...p} /></div>;
 };
