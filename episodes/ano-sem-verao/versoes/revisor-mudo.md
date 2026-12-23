@@ -9,6 +9,6 @@
 | Cap. 5 | 7 | 7,5 | 7,5 | 7 (não atingiu a meta) |
 | Cap. 6 | 7 | 7,5 | **8** | |
 | Cap. 7 | 7,5 | 7 | 7,5 | **8** |
-| Cap. 8 | espera imagens | | | |
+| Cap. 8 | 7 | | | |
 | Short prévia | 7 | 7 | 7 | 7 (não atingiu a meta) |
 | Short do Sol | **8** | | 8 | |
