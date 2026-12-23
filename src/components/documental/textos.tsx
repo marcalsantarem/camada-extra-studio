@@ -5,7 +5,7 @@ import { badges, colors, fonts } from "../../theme/tokens";
 import { Img } from "remotion";
 import { useMs, useVertical } from "./palco";
 
-const SOMBRA = "0 0 22px rgba(0,0,0,.75), 0 2px 6px rgba(0,0,0,.65)";
+const SOMBRA = "0 0 14px rgba(0,0,0,.85), 0 0 44px rgba(0,0,0,.7), 0 2px 6px rgba(0,0,0,.7)";
 
 /** texto discreto: linha fina em cima, frase curta em caixa alta; entra com foco e espaçamento que assenta */
 const Bloco: React.FC<{ ms: number; a: number; b: number; eyebrow?: string; text: string; size: number; color: string; eyebrowColor: string; center?: boolean }> = ({ ms, a, b, eyebrow, text, size, color, eyebrowColor, center }) => {
@@ -14,7 +14,7 @@ const Bloco: React.FC<{ ms: number; a: number; b: number; eyebrow?: string; text
   const vertical = useVertical();
   return (
     <div style={{ opacity: prog(ms, a, a + 320) * (1 - prog(ms, b - 220, b)), filter: e < 1 ? `blur(${(1 - e) * 5}px)` : undefined }}>
-      {eyebrow && <div style={{ fontFamily: fonts.mono, fontWeight: 600, fontSize: vertical ? 25 : 20, letterSpacing: mix(6, vertical ? 1.5 : 3, e), color: eyebrowColor, opacity: 0.92, marginBottom: 9, textTransform: "uppercase", textShadow: SOMBRA, textAlign: align }}>{eyebrow}</div>}
+      {eyebrow && <div style={{ fontFamily: fonts.mono, fontWeight: 600, fontSize: vertical ? 27 : 25, letterSpacing: mix(6, vertical ? 1.5 : 3, e), color: eyebrowColor, opacity: 0.92, marginBottom: 9, textTransform: "uppercase", textShadow: SOMBRA, textAlign: align }}>{eyebrow}</div>}
       <div style={{ fontFamily: fonts.heading, fontWeight: 700, fontSize: size, lineHeight: 1.1, letterSpacing: mix(2.4, 0.4, e), color, textTransform: "uppercase", textShadow: SOMBRA, fontVariantNumeric: "tabular-nums", textAlign: align }}>{text}</div>
     </div>
   );

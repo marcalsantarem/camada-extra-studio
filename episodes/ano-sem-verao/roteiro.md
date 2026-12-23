@@ -84,7 +84,7 @@ E havia o sol. Fraco, avermelhado, atrás de uma névoa seca que nem vento nem c
 
 As manchas sempre existiram. O que mudou foi o filtro na frente. Só que ninguém sabia do filtro. Então culparam as manchas. O sol estava com defeito.
 
-Na Itália, um cientista fez a previsão: o sol ia se apagar em dezoito de julho. Os jornais espalharam. Em Gante, na Bélgica de hoje, uma cavalaria tocou as cornetas durante um temporal. E teve gente que caiu de joelhos na rua, achando que era a trombeta do Apocalipse.
+Na Itália, um cientista fez a previsão: o sol ia se apagar em dezoito de julho. O medo correu a Europa. Em Gante, na Bélgica de hoje, uma cavalaria tocou as cornetas durante um temporal. E teve gente que caiu de joelhos na rua, achando que era a trombeta do Apocalipse.
 
 O dia dezoito chegou. O sol nasceu. Mal-humorado, mas nasceu.
 

@@ -16,7 +16,22 @@ PELE = ["#5A3A28", "#8A5A3C", "#3E281C", "#B9835C"]
 D = 0
 
 
-def k(s): return max(0, int(round(s * 1000)) + D)
+MAPA = None  # [(antes_ms, depois_ms)]: quando a narração é regravada, os tempos do build seguem as palavras
+def remapa(slug):
+    """liga os tempos escritos no build (narração v1) à narração atual, palavra por palavra"""
+    global MAPA
+    import difflib, re
+    ep = Path(__file__).resolve().parents[1] / slug; v1 = ep / "versoes_captions_v1.json"
+    if not v1.exists(): MAPA = None; return
+    a, b = (json.loads(f.read_text()) for f in (v1, ep / "audio/captions.json")); w = lambda c: [re.sub(r"\W", "", x["text"].lower()) for x in c]
+    MAPA = [(0, 0)] + [(a[m.a + i][q], b[m.b + i][q]) for m in difflib.SequenceMatcher(None, w(a), w(b), False).get_matching_blocks() for i in range(m.size) for q in ("startMs", "endMs")]
+    MAPA.append((a[-1]["endMs"] + 60000, b[-1]["endMs"] + 60000))
+def segue(ms):
+    if not MAPA: return ms
+    for (x0, y0), (x1, y1) in zip(MAPA, MAPA[1:]):
+        if x0 <= ms <= x1: return y0 + (y1 - y0) * (ms - x0) / max(1, x1 - x0)
+    return ms
+def k(s): return max(0, int(round(segue(s * 1000))) + D)
 def lv(*p): return [dict(atMs=k(a), value=v) for a, v in p]
 def T(a, b, t, **x): return dict(startMs=k(a), endMs=k(b), text=t, **x)
 def S(i, a, **x): return dict(id=i, atMs=k(a), **x)
@@ -27,6 +42,7 @@ def pin(at, t, a, **x): return dict(at=at, text=t, atMs=k(a), **{"size": 20, **x
 class Cap:
     def __init__(s, n, delay, fim, layers):
         global D
+        remapa(f"{EP}-c{n:02d}")
         D = delay; s.n, s.d, s.layers, s.fim = n, delay, layers, k(fim)
         s.sc, s.tx, s.so, s.usadas = [], [], [], {}
         s.p = f"episodes/{EP}-c{n:02d}/"
@@ -44,7 +60,7 @@ class Cap:
         a = s.ini(); s.add(i, k(b), "page", image=s.img(f), credit=CRED[f], camera=[dict(atMs=max(0, a - 300), position=p, target=t), dict(atMs=k(b) + 300, position=q, target=u)])
     def globo(s, i, b, camera, sol, **x): s.add(i, k(b), "globe", camera=camera, sun=[dict(atMs=0, lon=sol[0], lat=sol[1])], **x)
     def maq(s, i, b, p, q, t, objs, base=None, mood=None, u=None, **x):
-        a = s.ini(); e = k(b)
+        a = s.ini(); e = k(b); mood = claro(mood)
         s.add(i, e, "maquette", camera=[dict(atMs=max(0, a - 300), position=p, target=t), dict(atMs=e + 300, position=q, target=u or t)], objects=objs, **({"base": base} if base else {}), **({"mood": mood} if mood else {}), **x)
     def salva(s):
         out = ROOT / s.p; (out / "broll").mkdir(parents=True, exist_ok=True)
@@ -98,6 +114,10 @@ def casa(x, z, e=1.0, cor="#E9E2D3", luz=True):
 NOITE = dict(key="#A8BEE8", rim="#6E8AC4", background="#0A0F1A", ambient=1.3, angle=.75)
 QUENTE = dict(key="#FFD9A8", rim="#9FB4F0", background="#120F14", ambient=.55, angle=.7)
 PB = dict(shape="box", size=[7.6, 4.8], color="#3A3427")
+def claro(m):
+    """revisores acharam as maquetes escuras: fundo e luz ambiente sobem juntos"""
+    m = dict(m or {}); h = m.get("background", "#0E131B"); m["background"] = "#" + "".join(f"{min(255, int(int(h[j:j + 2], 16) * 1.9 + 8)):02X}" for j in (1, 3, 5))
+    m["ambient"] = round(min(2, m.get("ambient", .35) * 1.35 + .25), 2); return m
 def bx(w, d, c="#2A313B"): return dict(shape="box", size=[w, d], color=c)
 def lz(v, x, y, z, i=4, d=4, c="#FFB35C", **a): return dict(type="light", position=[x, y, z], color=c, intensity=i, distance=d, **a)
 def giro(a, b, x=2.05, y=1.2, z=.4):  # giroflex: vermelho e azul alternando

@@ -786,8 +786,8 @@
    "mood": {
     "key": "#FFE9C8",
     "rim": "#A9BEDC",
-    "background": "#161B22",
-    "ambient": 0.6,
+    "background": "#313B48",
+    "ambient": 1.06,
     "angle": 0.75,
     "level": [
      {
@@ -16325,8 +16325,8 @@
    "mood": {
     "key": "#FFE9C8",
     "rim": "#A9BEDC",
-    "background": "#161B22",
-    "ambient": 0.6,
+    "background": "#313B48",
+    "ambient": 1.06,
     "angle": 0.75,
     "level": [
      {
@@ -16456,14 +16456,14 @@
    "sceneType": "photo",
    "startMs": 35100,
    "endMs": 40200,
-   "image": "episodes/ano-sem-verao-c04/broll/dois_homens.jpg",
+   "image": "episodes/ano-sem-verao-c04/broll/catskills.jpg",
    "credit": {
-    "title": "Dois homens contemplando a lua",
-    "source": "The Met",
+    "title": "Névoa ao entardecer, Catskills",
+    "author": "Sanford Gifford",
+    "source": "Art Institute of Chicago",
     "license": "CC0",
-    "url": "https://www.metmuseum.org/art/collection/search/438417",
-    "author": "Caspar David Friedrich",
-    "year": "c. 1825–30"
+    "url": "https://www.artic.edu/artworks/71971",
+    "year": "1861"
    },
    "from": {
     "x": 0.5,
@@ -16474,7 +16474,8 @@
     "x": 0.5,
     "y": 0.45,
     "scale": 1.2
-   }
+   },
+   "look": "vivo"
   },
   {
    "id": "limbo",
@@ -16633,7 +16634,7 @@
       1.15,
       0
      ],
-     "color": "#235877",
+     "color": "#6DB4E4",
      "shape": "sphere",
      "glow": 0.08,
      "fromMs": 47900
@@ -16650,7 +16651,7 @@
       1.4049999999999998,
       0.4676661068540247
      ],
-     "color": "#3F6338",
+     "color": "#6FA05A",
      "shape": "sphere",
      "fromMs": 47900
     },
@@ -16666,7 +16667,7 @@
       1.2349999999999999,
       0.49084611386869514
      ],
-     "color": "#3F6338",
+     "color": "#6FA05A",
      "shape": "sphere",
      "fromMs": 47900
     },
@@ -16682,7 +16683,7 @@
       0.8099999999999998,
       0.4822841874870044
      ],
-     "color": "#3F6338",
+     "color": "#6FA05A",
      "shape": "sphere",
      "fromMs": 47900
     },
@@ -16698,7 +16699,7 @@
       1.677,
       0.4101130117418856
      ],
-     "color": "#3F6338",
+     "color": "#6FA05A",
      "shape": "sphere",
      "fromMs": 47900
     },
@@ -16896,7 +16897,9 @@
       "atMs": 48300,
       "value": 0.75
      }
-    ]
+    ],
+    "background": "#222C3B",
+    "ambient": 0.72
    },
    "fov": 32,
    "blur": 1.1
@@ -17109,46 +17112,37 @@
       "atMs": 49900,
       "value": 0.9
      }
-    ]
+    ],
+    "background": "#222C3B",
+    "ambient": 0.72
    },
    "fov": 30,
    "blur": 1.2
   },
   {
    "id": "mapa",
-   "sceneType": "globe",
+   "sceneType": "photo",
    "startMs": 55100,
    "endMs": 60300,
-   "camera": [
-    {
-     "atMs": 54800,
-     "lon": -60,
-     "lat": 38,
-     "alt": 1.7,
-     "tilt": 0.05
-    },
-    {
-     "atMs": 60600,
-     "lon": -15,
-     "lat": 45,
-     "alt": 1.35,
-     "tilt": 0.05
-    }
-   ],
-   "sun": [
-    {
-     "atMs": 0,
-     "lon": -20,
-     "lat": 15
-    }
-   ],
-   "clouds": [
-    {
-     "atMs": 54900,
-     "value": 0.5
-    }
-   ],
-   "exposure": 1.1
+   "image": "episodes/ano-sem-verao-c04/broll/monet_neve.jpg",
+   "credit": {
+    "title": "Montes de trigo, neve ao entardecer",
+    "author": "Claude Monet",
+    "source": "Art Institute of Chicago",
+    "license": "CC0",
+    "url": "https://www.artic.edu/artworks/81545",
+    "year": "1891"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.45,
+    "y": 0.5,
+    "scale": 1.25
+   }
   },
   {
    "id": "europa",
@@ -17775,8 +17769,8 @@
    "mood": {
     "key": "#FFE9C8",
     "rim": "#A9BEDC",
-    "background": "#161B22",
-    "ambient": 0.6,
+    "background": "#313B48",
+    "ambient": 1.06,
     "angle": 0.75,
     "level": [
      {
@@ -17871,10 +17865,11 @@
    "size": 54
   },
   {
-   "startMs": 48300,
+   "startMs": 46300,
    "endMs": 49800,
-   "text": "Ninguém pediu",
-   "size": 42
+   "text": "Insulfilme no planeta",
+   "eyebrow": "Barra parte da luz",
+   "size": 44
   },
   {
    "startMs": 51300,
@@ -17887,6 +17882,7 @@
    "startMs": 56300,
    "endMs": 60800,
    "text": "Média engana",
+   "eyebrow": "Aqui nada, ali geada",
    "size": 44
   },
   {
@@ -17894,8 +17890,13 @@
    "endMs": 65300,
    "text": "Verão mais frio",
    "eyebrow": "Europa, 1816",
-   "eyebrowColor": "secondary",
    "size": 50
+  },
+  {
+   "startMs": 65700,
+   "endMs": 68100,
+   "text": "Meses para se espalhar",
+   "size": 42
   },
   {
    "startMs": 68300,

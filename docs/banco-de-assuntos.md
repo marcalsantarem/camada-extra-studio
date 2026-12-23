@@ -16,7 +16,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 1 | Por que o Brasil vira o ano de branco? | Agendado (https://youtu.be/z7807UnTTi8) | Qua 30/12/2026 |
 | 2 | Quem decidiu que o ano começa em 1º de janeiro? | Agendado (https://youtu.be/y6fYJP1uKSc) | Sex 01/01/2027 |
 | 3 | O túnel do Banco Central de Fortaleza | Aprovado | Seg 04/01/2027 (sugerida) |
-| 4 | O ano sem verão | Roteiro pronto, aguardando aprovação (`ano-sem-verao`) | Qua 06/01/2027 (sugerida) |
+| 4 | O ano sem verão | Em produção: roteiro aprovado, montagem (`ano-sem-verao`) | Qua 06/01/2027 (sugerida) |
 | 5 | O homem que vendeu a Torre Eiffel | Aprovado | Sex 08/01/2027 (sugerida) |
 | 6 | Quem roubou a Jules Rimet? | Aprovado | Seg 11/01/2027 (sugerida) |
 | 7 | A epidemia de dança | Aprovado | Qua 13/01/2027 (sugerida) |
@@ -56,7 +56,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
   - https://diariodonordeste.verdesmares.com.br/seguranca/furto-ao-banco-central-em-fortaleza-o-crime-que-entrou-para-a-historia-completa-20-anos-relembre-1.3677472
 
 ### 4. O ano sem verão
-- **Situação:** Roteiro pronto, aguardando aprovação (`ano-sem-verao`)
+- **Situação:** Em produção: roteiro aprovado, montagem (`ano-sem-verao`)
 - **Data:** Qua 06/01/2027 (sugerida)
 - **Gancho:** Um vulcão na Indonésia fez nevar em junho nos Estados Unidos.
 - **Checagem inicial:** O Tambora entrou em erupção em abril de 1815. Nevou na Nova Inglaterra em 6 de junho de 1816, e as colheitas se perderam. Mary Shelley começou *Frankenstein* naquele verão frio, na Suíça.
