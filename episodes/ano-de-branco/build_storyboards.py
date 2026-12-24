@@ -42,7 +42,7 @@ c.maq("promessa", 29.6, [1.8, 1.5, 7.8], [.6, 1.6, 6.8], [.9, 1.2, 0], [placa("P
 c.motion("resposta", 34.9, P("Baloes", .5, .45, 1.5, largura=640, corpo=44, itens=[dict(texto="Por que você está de branco?", lado="e", emMs=c.r(29.9)), dict(texto="Ué... é paz!", lado="d", emMs=c.r(32.4))]), fundo="losangos")
 c.motion("camadas", 38.9, P("VistaExplodida", .5, .54, 1.25, tamanho=300, abreMs=c.r(36.2), camadas=[dict(rotulo="?", cor="#B3261E"), dict(rotulo="?", cor="#8E5A1C"), dict(rotulo="?", cor="#2B4A6B"), dict(rotulo="PAZ", cor="#F2EFE8")]))
 c.foto("tambor", 40.3, "axe", (.62, .55, 1.25), (.3, .5, 1.45))
-c.foto("flor", 41.9, "flores", (.45, .6, 1.05), (.48, .56, 1.18))
+c.foto("flor", 41.9, "flores", (.4, .3, 1.03), (.36, .3, 1.16))
 c.maq("batida", 43.8, [-2.8, 1.3, 6.2], [-1.8, 1.3, 5.6], [.2, .7, 0], BATIDA(41.6, 44.2), bx(7, 4, "#2A2620"), dict(NOITE, level=lv((41, .6)), focus=[0, .4, 0]), fov=32, blur=1.3, reconstruction=True)
 tata(c, "sambista", 46.8, [.35, -.3, 2.3], [.1, .3, 1.85], [0, .1, 0], [0, .45, 0])
 c.motion("volta", 52.2, P("Calendario", .5, .5, 1.35, folhas=["2026", "2000", "1980", "1950", "1900", "1850", "1800", "1750", "1700", "1650"], durMs=c.r(51.4), faixa="ANO"))
@@ -112,7 +112,7 @@ RODA = [i for j in range(11) for i in pessoa(2.05 * math.cos(math.pi * (.98 + j 
 c.maq("iniciacao", 39.0, [-1.8, 2.3, 6.8], [1.2, 1.8, 5.6], [0, .6, 0], [*casa(0, -2.2, 1.5), *RODA, *anda(pessoa(0, -.9, "#FFFFFF", 0, 1.35, turb=True), (30.6, 0, 0, -.3), (34.6, 0, 0, 1.2)), lz(0, 0, 2, 1, 4)], rd(3.3, "#4A3828"), dict(QUENTE, beam=.25, level=lv((27, .6), (33, .7), (35.4, 1.3))), fov=32, blur=1.4, reconstruction=True)
 c.foto("mar", 43.7, "festa", (.5, .55, 1.03), (.55, .48, 1.2))
 c.foto("oferenda", 50.0, "oferenda", (.35, .6, 1.3), (.5, .5, 1.1))
-c.foto("flor", 52.2, "flores", (.45, .6, 1.3), (.5, .5, 1.1))
+c.foto("flor", 52.2, "flores", (.36, .3, 1.25), (.42, .35, 1.08))
 SETE = [onda(1.5 - j * .42, 0, 7.0, .1) for j in range(7)]
 PULA = [dict(i, moves=[dict(atMs=k(52.6 + n * .42 / 1.0), position=[i["position"][0], i["position"][1] + (.3 if n % 2 else 0), i["position"][2] - (n // 2) * .42]) for n in range(15)]) for i in pessoa(0, 1.75, BR, 0, 1.25, .09)]
 c.maq("ondas", 59.7, [-2.6, 1.9, 6.0], [1.3, 1.7, 5.4], [0, .5, .3], [bloco([7.4, .06, 1.0], [0, .05, 2.1], "#C9AE7C"), bloco([7.4, .05, 3.9], [0, .045, -.35], "#174F73"), *SETE, *PULA, lz(0, 0, 1.6, 1.8, 4, 5)], PB, dict(NOITE, level=lv((52, 1.0))), fov=33, blur=1.3)
