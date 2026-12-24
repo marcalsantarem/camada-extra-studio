@@ -1,6 +1,6 @@
 # Banco de assuntos dos vídeos longos
 
-Lugar único para guardar os temas do canal. Atualizado em 23/12/2026.
+Lugar único para guardar os temas do canal. Atualizado em 24/12/2026.
 
 - **Nada daqui começa a ser produzido sem o pedido do dono do canal.**
 - A checagem é só inicial, feita por busca. Antes do roteiro, abrir as fontes e confirmar cada fato.
@@ -13,14 +13,18 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 
 | Nº | Assunto | Situação | Data |
 |---|---|---|---|
-| 1 | Por que o Brasil vira o ano de branco? | Agendado (https://youtu.be/z7807UnTTi8) | Qua 30/12/2026 |
-| 2 | Quem decidiu que o ano começa em 1º de janeiro? | Agendado (https://youtu.be/y6fYJP1uKSc) | Sex 01/01/2027 |
-| 3 | O túnel do Banco Central de Fortaleza | Aprovado | Seg 04/01/2027 (sugerida) |
-| 4 | O ano sem verão | Aprovado | Qua 06/01/2027 (sugerida) |
+| 1 | Por que o Brasil vira o ano de branco? | Agendado, refeito (https://youtu.be/J8iYfW0EU0U) | Qua 30/12/2026 |
+| 2 | Quem decidiu que o ano começa em 1º de janeiro? | Refazendo (render em andamento) | Sex 01/01/2027 |
+| 3 | O túnel do Banco Central de Fortaleza | Produção autorizada, agendar ao ficar pronto | Seg 04/01/2027 |
+| 4 | O ano sem verão | Produção autorizada, agendar ao ficar pronto | Qua 06/01/2027 |
 | 5 | O homem que vendeu a Torre Eiffel | Aprovado | Sex 08/01/2027 (sugerida) |
 | 6 | Quem roubou a Jules Rimet? | Aprovado | Seg 11/01/2027 (sugerida) |
 | 7 | A epidemia de dança | Aprovado | Qua 13/01/2027 (sugerida) |
 | 8 | O roubo do museu Gardner | Aprovado | Sex 15/01/2027 (sugerida) |
+| 9 | A guerra dos consoles: como Nintendo, Sega e Sony disputaram o mundo | Aprovado | Seg 18/01/2027 (sugerida) |
+| 10 | A humanidade lançou uma mensagem ao espaço. Onde ela está agora? | Aprovado | Qua 20/01/2027 (sugerida) |
+| 11 | Os maiores mistérios do Egito Antigo que ainda intrigam os pesquisadores | Aprovado | Sex 22/01/2027 (sugerida) |
+| 12 | A Biblioteca de Alexandria: perdemos o conhecimento do mundo antigo? | Aprovado | Seg 25/01/2027 (sugerida) |
 
 ## Fichas
 
@@ -104,6 +108,46 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 - **Fontes:**
   - https://www.gardnermuseum.org/theft
   - https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum
+
+### 9. A guerra dos consoles: como Nintendo, Sega e Sony disputaram o mundo
+- **Situação:** Aprovado
+- **Data:** Seg 18/01/2027 (sugerida)
+- **Gancho:** A Sony anunciou um console com a Nintendo; no dia seguinte, a Nintendo apareceu com outra parceira.
+- **Checagem inicial:** CES de junho de 1991: a Nintendo revelou o acordo com a Philips. A Sony seguiu sozinha e lançou o PlayStation no Japão em 1994 e no resto do mundo em 1995.
+- **Falta confirmar / cuidados:** As fontes divergem sobre o fim da parceria: há quem diga que as duas continuaram negociando depois de 1991. A conversa Sony–Sega vem do relato de Tom Kalinske. Incluir o Brasil (Sega e Tectoy: ainda não pesquisado). Cuidado com direitos: evitar imagens e músicas dos jogos.
+- **Fontes:**
+  - https://www.trustedreviews.com/opinion/the-story-of-the-snes-playstation-2934807
+  - https://www.videogameschronicle.com/features/psones-betrayal-and-revenge-story/
+
+### 10. A humanidade lançou uma mensagem ao espaço. Onde ela está agora?
+- **Situação:** Aprovado
+- **Data:** Qua 20/01/2027 (sugerida)
+- **Gancho:** A Voyager 1 acabou de chegar a um dia-luz da Terra, levando o Disco de Ouro.
+- **Checagem inicial:** Em 18/11/2026 a Voyager 1 passou de 25,9 bilhões de km (um dia-luz). A mensagem de Arecibo, enviada por rádio em 16/11/1974 rumo ao aglomerado M13, já viajou cerca de 52 anos-luz de uns 25 mil.
+- **Falta confirmar / cuidados:** Decidir se o centro é o Disco de Ouro, Arecibo ou os dois. Conferir o estado atual da Voyager 1 na semana da produção (há relato de pausa no envio de dados) e atualizar a distância. A distância de M13 varia de 22 a 25 mil anos-luz.
+- **Fontes:**
+  - https://nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth
+  - https://en.wikipedia.org/wiki/Arecibo_message
+
+### 11. Os maiores mistérios do Egito Antigo que ainda intrigam os pesquisadores
+- **Situação:** Aprovado
+- **Data:** Sex 22/01/2027 (sugerida)
+- **Gancho:** Há um vazio de pelo menos 30 metros dentro da Grande Pirâmide, e ninguém sabe para que serve.
+- **Checagem inicial:** O vazio foi achado com múons e divulgado em 2017 (ScanPyramids). As tumbas de Nefertiti e de Cleópatra seguem sem localização confirmada.
+- **Falta confirmar / cuidados:** As fontes da busca são de divulgação: abrir os artigos do ScanPyramids e checar novidades de 2025–2026. Escolher 3 ou 4 mistérios, não uma lista longa. Nada de alienígenas como hipótese séria.
+- **Fontes:**
+  - https://www.sciencefocus.com/science/unsolved-pyramid-mystery
+  - https://www.discovermagazine.com/from-nefertiti-to-cleopatra-ancient-egypt-s-biggest-mysteries-have-yet-to-be-solved-49601
+
+### 12. A Biblioteca de Alexandria: perdemos o conhecimento do mundo antigo?
+- **Situação:** Aprovado
+- **Data:** Seg 25/01/2027 (sugerida)
+- **Gancho:** O incêndio que apagou o saber do mundo pode não ter acontecido como contam.
+- **Checagem inicial:** Os historiadores tendem a um declínio de séculos, não a um único fogo. No incêndio de César (48 a.C.) podem ter queimado armazéns do porto. Estrabão esteve na cidade por volta de 20 a.C.
+- **Falta confirmar / cuidados:** Número de rolos e culpados são disputados. A história da queima pelos muçulmanos é tida como ficção: tratar com cuidado. O Serapeu (391) era uma biblioteca menor.
+- **Fontes:**
+  - https://www.worldhistory.org/article/207/the-destruction-of-the-great-library-of-alexandria/
+  - https://www.nationalgeographic.com/history/article/who-burned-library-of-alexandria-egypt
 
 ## Já em produção ou agendados (em 23/12/2026)
 
