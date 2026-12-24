@@ -4,6 +4,10 @@ import { z } from "zod";
 import { DynamicCaptions, useCaptions } from "../components/overlay/DynamicCaptions";
 import { FlyoverScene, PageScene, PhotoScene, PortraitScene } from "../components/documental/fotos";
 import { GlobeScene } from "../components/documental/globo";
+import { MotionScene, Sobrepostas } from "../components/documental/biblioteca";
+import { TextoFalado } from "../components/documental/motion2";
+import { type TipoTransicao, Transicao } from "../components/documental/motion4";
+import { Passagem } from "../components/documental/motion5";
 import { MaquetteScene } from "../components/documental/MaquetteScene";
 import { Sharpness, useMs } from "../components/documental/palco";
 import { Camadas, Grao, Ilustracao, SheetScene, Textos, TitleCardScene } from "../components/documental/textos";
@@ -44,12 +48,45 @@ const Cena: React.FC<{ s: DocSceneSpec; badge: DocumentalSpec["badge"] }> = ({ s
     case "maquette": return <MaquetteScene s={s} />;
     case "sheet": return <SheetScene s={s} />;
     case "title_card": return <TitleCardScene s={s} badge={badge} />;
+    case "motion": return <MotionScene s={s} />;
   }
 };
 
-const Legendas: React.FC<{ path: string; emphasis: DocumentalSpec["emphasis"] }> = ({ path, emphasis }) => {
-  const captions: Caption[] | null = useCaptions(path);
-  return captions ? <DynamicCaptions captions={captions} emphasis={emphasis} /> : null;
+const Legendas: React.FC<{ sb: DocumentalSpec }> = ({ sb }) => {
+  const captions: Caption[] | null = useCaptions(sb.audio.captions);
+  const ms = useMs();
+  if (!captions) return null;
+  if (sb.captionStyle === "padrao") return <DynamicCaptions captions={captions} emphasis={sb.emphasis} />;
+  const vertical = sb.format === "vertical";
+  return (
+    <AbsoluteFill style={{ background: `linear-gradient(rgba(5,7,11,.86), rgba(5,7,11,.62) ${vertical ? 21 : 18}%, transparent ${vertical ? 33 : 34}%)` }}>
+      <div style={{ position: "absolute", left: 40, right: 40, top: vertical ? 150 : 48, display: "flex", justifyContent: "center" }}>
+        <TextoFalado ms={ms} caps={captions} destaque={sb.emphasis.map((e) => e.word)} corpo={vertical ? 58 : 50} max={vertical ? 6 : 9} largura={vertical ? 640 : 1100} />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const Quadro: React.FC<{ s: DocSceneSpec; badge: DocumentalSpec["badge"] }> = ({ s, badge }) => <AbsoluteFill><Cena s={s} badge={badge} />{s.reconstruction && <Ilustracao />}</AbsoluteFill>;
+export const duracaoEntrada = (e: NonNullable<DocSceneSpec["enter"]>) => e.durationMs ?? (e.type.startsWith("cobre:") ? 960 : 520);
+
+/** cenas em sequência: cruzamento padrão, ou a passagem pedida em `enter` */
+const Cenas: React.FC<{ sb: DocumentalSpec; ms: number; X: number }> = ({ sb, ms, X }) => {
+  const j = sb.scenes.findIndex((s, i) => i > 0 && s.enter && Math.abs(ms - s.startMs) < duracaoEntrada(s.enter) / 2);
+  const passa = j > 0 ? { s: sb.scenes[j], e: sb.scenes[j].enter!, d: duracaoEntrada(sb.scenes[j].enter!), t: ms - sb.scenes[j].startMs + duracaoEntrada(sb.scenes[j].enter!) / 2 } : null;
+  if (passa && !passa.e.type.startsWith("cobre:"))
+    return <Passagem t={passa.t} durMs={passa.d} tipo={passa.e.type as React.ComponentProps<typeof Passagem>["tipo"]} de={<Quadro s={sb.scenes[j - 1]} badge={sb.badge} />} para={<Quadro s={passa.s} badge={sb.badge} />} />;
+  return (
+    <>
+      {sb.scenes.map((s, i) => {
+        const prox = sb.scenes[i + 1];
+        if (ms < s.startMs - (s.enter ? 0 : X) || (prox && ms >= s.endMs + (prox.enter ? 0 : X))) return null;
+        const o = i === 0 || s.enter ? 1 : interpolate(ms, [s.startMs - X, s.startMs + X], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+        return <AbsoluteFill key={s.id} style={{ opacity: o }}><Quadro s={s} badge={sb.badge} /></AbsoluteFill>;
+      })}
+      {passa && <Transicao t={passa.t} durMs={passa.d} tipo={passa.e.type.slice(6) as TipoTransicao} cores={passa.e.colors} />}
+    </>
+  );
 };
 
 export const CamadaExtraDocumental: React.FC<Props> = ({ storyboard, sharpness = 1 }) => {
@@ -60,12 +97,8 @@ export const CamadaExtraDocumental: React.FC<Props> = ({ storyboard, sharpness =
   return (
     <Sharpness.Provider value={sharpness}>
       <AbsoluteFill style={{ background: "#05070B" }}>
-        {sb.scenes.map((s, i) => {
-          const ultima = i === sb.scenes.length - 1;
-          if (ms < s.startMs - X || (!ultima && ms >= s.endMs + X)) return null;
-          const o = i === 0 ? 1 : interpolate(ms, [s.startMs - X, s.startMs + X], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-          return <AbsoluteFill key={s.id} style={{ opacity: o }}><Cena s={s} badge={sb.badge} />{s.reconstruction && <Ilustracao />}</AbsoluteFill>;
-        })}
+        <Cenas sb={sb} ms={ms} X={X} />
+        <Sobrepostas itens={sb.overlays} />
         <Textos texts={sb.texts} />
         <Camadas layers={sb.layers} scenes={sb.scenes} />
         <Grao />
@@ -73,8 +106,9 @@ export const CamadaExtraDocumental: React.FC<Props> = ({ storyboard, sharpness =
         {!short && <AbsoluteFill style={{ background: "#000", opacity: Math.max(interpolate(ms, [0, 260], [0.7, 0], { extrapolateRight: "clamp" }), interpolate(ms, [sb.durationMs - 420, sb.durationMs - 40], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })) }} />}
         <Sequence from={msToFrames(sb.audio.delayMs, sb.fps)} layout="none">
           <Audio src={staticFile(sb.audio.narration)} />
-          {sb.burnedCaptions && <Legendas path={sb.audio.captions} emphasis={sb.emphasis} />}
+          {sb.burnedCaptions && <Legendas sb={sb} />}
         </Sequence>
+        {sb.sfx.map((x, i) => <Sequence key={i} from={msToFrames(x.atMs, sb.fps)} layout="none"><Audio src={staticFile(`assets/sfx/${x.file}.mp3`)} volume={x.volume} /></Sequence>)}
         {sb.audio.ambience && <Audio src={staticFile(sb.audio.ambience)} />}
       </AbsoluteFill>
     </Sharpness.Provider>

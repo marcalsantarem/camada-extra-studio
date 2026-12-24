@@ -35,6 +35,7 @@ Tempos em ms desde o início do capítulo; cada cena começa onde a anterior ter
 | `maquette` | explicar, encenar, analogia | §3 |
 | `sheet` | documento refeito | cada caractere no tempo da palavra falada; `redAtMs` no detalhe que importa |
 | `title_card` | abrir capítulo | `layer` = a camada (pergunta) que o capítulo trabalha |
+| `motion` | conta, comparação, linha do tempo, mapa animado, tela de computador, jogo | peças de `docs/motion-graphics.md`; no longo, até ~25% do vídeo. Também entram por cima de foto e globo (`overlays`) e nas trocas (`enter`) |
 
 ## 3. Maquete
 
@@ -91,12 +92,12 @@ Sem placa de vídeo sai ~2 quadros/s: **~2 h para 8 minutos** (cenas de foto sã
 | | Vídeo longo | Short |
 |---|---|---|
 | Quadro de trabalho → saída | 1280×720 → 1920×1080 | 720×1280 → 1080×1920 |
-| Cenas | todas | `photo` (foto ou filme), `page`, `globe`, `maquette` |
+| Cenas | todas | `photo` (foto ou filme), `page`, `globe`, `maquette`, `motion` |
 | Cena média | 4–7 s | 3–3,5 s; troca mais seca (240 ms) |
 | Começo e fim | do preto e para o preto | direto na imagem, final emenda no começo |
 | Legenda | a do YouTube | queimada (`burnedCaptions`), com `emphasis` |
 | Texto | rodapé esquerdo, 36–56 px | no alto, 44–62 px; número sozinho 80–110 |
-| Mistura | foto 35–55%, globo 10–30%, maquete 20–40% | livre conforme o assunto: ao menos 1 prova real, maquete até ~70% |
+| Mistura | foto 35–55%, globo 10–30%, maquete 20–40% | livre conforme o assunto: ao menos 1 prova real, maquete até ~70%; ou Short de motion (60% ou mais), que pode ficar sem foto |
 | Trilha | `longo.json` | `bgm` do storyboard, mixada no render |
 | Camadas | sim | não |
 

@@ -46,6 +46,7 @@ ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,pix_fmt
 | **Foto e filme** | pixelada no corte vertical, assunto fora do quadro, título sobre rosto, sem crédito, sem relação com a frase | `x,y` de `de`/`ate`, `layout="card"`, texto em outro lugar, outra imagem |
 | **Globo** | rótulo cortado ou sobre a legenda, mapa sem nenhum rótulo por mais de 1 s | `alt`, `lon/lat`, `side`, `atMs` do rótulo mais cedo |
 | **Texto no alto** | mais de ~5 palavras, repete a legenda, encosta em placa, entra depois da fala | encurtar, trocar por nome/data/número, `startMs` 100–250 ms antes |
+| **Motion** (`sceneType: "motion"`, `overlays`, `enter`) | peça cortada na borda, texto interno com menos de ~30 px, entrada fora da palavra, peça que não mostra o que a frase diz, número ilustrativo lido como dado, mesma peça ou passagem repetida | `x`, `y`, `scale`, `largura`/`corpo` menor ou maior; `c.r("palavra")`; `reconstruction`; trocar a peça (`docs/motion-graphics.md`) |
 | **Legenda** | cobre número, placa ou rosto (faixa de 850 a 940 px) | subir a maquete ou mudar o alvo da câmera |
 | **Gancho e final** | primeiro quadro não mostra a contradição; final não volta à abertura | mostrar tudo no quadro 0; repetir a maquete da abertura |
 | **Áudio** | fora de −14 LUFS ±1, trilha alta, som antes da imagem | `bgm.volume` 0.10–0.16, `sounds[].atMs` |

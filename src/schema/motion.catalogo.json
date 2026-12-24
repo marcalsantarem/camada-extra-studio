@@ -1,0 +1,3309 @@
+{
+ "GraficoPapel": {
+  "tela": true,
+  "desc": "gráfico em papel: linha principal, linhas-fantasma em outras velocidades e porcentagem correndo",
+  "props": {
+   "ate": {
+    "k": "numero"
+   },
+   "durMs": {
+    "k": "numero"
+   },
+   "prefixo": {
+    "k": "texto",
+    "opcional": true
+   },
+   "sufixo": {
+    "k": "texto",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "GraficoMercado": {
+  "tela": true,
+  "desc": "painel de bolsa: barras que sobem, linha brilhante com seta e cotações flutuando em profundidades diferentes",
+  "props": {
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "ruidoTexto": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Seta": {
+  "tela": true,
+  "desc": "seta de luz desenhada de `de` até `ate`; `curva` = quanto ela arqueia (px, sinal escolhe o lado). Serve sobre foto.",
+  "props": {
+   "de": {
+    "k": "tupla",
+    "de": [
+     {
+      "k": "numero"
+     },
+     {
+      "k": "numero"
+     }
+    ]
+   },
+   "ate": {
+    "k": "tupla",
+    "de": [
+     {
+      "k": "numero"
+     },
+     {
+      "k": "numero"
+     }
+    ]
+   },
+   "curva": {
+    "k": "numero",
+    "opcional": true
+   },
+   "desenhaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "saiEmMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "espessura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Cometa": {
+  "tela": true,
+  "desc": "bola de luz com rastro; `onde(t)` dá a posição em px a cada instante",
+  "props": {
+   "onde": {
+    "k": "caminho",
+    "de": {
+     "k": "tupla",
+     "de": [
+      {
+       "k": "numero"
+      },
+      {
+       "k": "numero"
+      }
+     ]
+    }
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "raio": {
+    "k": "numero",
+    "opcional": true
+   },
+   "rastroMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Velocidade": {
+  "tela": true,
+  "desc": "qualquer coisa em alta velocidade: riscos passam para trás e o objeto vibra",
+  "props": {
+   "children": {
+    "k": "conteudo"
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Ondas": {
+  "tela": true,
+  "desc": "fundo de círculos: ondas saindo do centro e dois discos nos cantos",
+  "props": {
+   "children": {
+    "k": "conteudo",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Planetas": {
+  "tela": true,
+  "desc": "planetas em fila: a câmera anda e os mais próximos passam maiores. Cenário, sem escala real.",
+  "props": {
+   "durMs": {
+    "k": "numero"
+   },
+   "children": {
+    "k": "conteudo",
+    "opcional": true
+   }
+  }
+ },
+ "Equacoes": {
+  "tela": true,
+  "desc": "quadro de fórmulas vindo ao encontro da câmera; `children` = a conta que importa, nítida no meio",
+  "props": {
+   "children": {
+    "k": "conteudo",
+    "opcional": true
+   }
+  }
+ },
+ "Jornal": {
+  "tela": true,
+  "desc": "página de jornal com câmera: `camera` em px da página (900×1240), zoom 1 = página quase inteira. É ilustração: não apresentar como recorte autêntico.",
+  "props": {
+   "manchete": {
+    "k": "texto"
+   },
+   "nome": {
+    "k": "texto",
+    "opcional": true
+   },
+   "data": {
+    "k": "texto",
+    "opcional": true
+   },
+   "linhaFina": {
+    "k": "texto",
+    "opcional": true
+   },
+   "marcaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "circulaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "foto": {
+    "k": "conteudo",
+    "opcional": true
+   },
+   "camera": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "atMs": {
+       "k": "numero"
+      },
+      "x": {
+       "k": "numero"
+      },
+      "y": {
+       "k": "numero"
+      },
+      "zoom": {
+       "k": "numero"
+      },
+      "giro": {
+       "k": "numero",
+       "opcional": true
+      }
+     }
+    },
+    "opcional": true
+   }
+  }
+ },
+ "Trecho": {
+  "tela": true,
+  "desc": "trecho de documento: a frase fica nítida e marcada, o resto desfoca",
+  "props": {
+   "antes": {
+    "k": "texto"
+   },
+   "frase": {
+    "k": "texto"
+   },
+   "depois": {
+    "k": "texto"
+   },
+   "marcaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Investigacao": {
+  "tela": true,
+  "desc": "quadro de investigação: as pistas são jogadas na mesa e um fio vermelho as liga (x, y = alfinete, em px do quadro)",
+  "props": {
+   "pistas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "x": {
+       "k": "numero"
+      },
+      "y": {
+       "k": "numero"
+      },
+      "giro": {
+       "k": "numero",
+       "opcional": true
+      },
+      "emMs": {
+       "k": "numero"
+      },
+      "conteudo": {
+       "k": "conteudo"
+      }
+     }
+    }
+   },
+   "fios": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "de": {
+       "k": "numero"
+      },
+      "ate": {
+       "k": "numero"
+      },
+      "emMs": {
+       "k": "numero"
+      }
+     }
+    },
+    "opcional": true
+   },
+   "children": {
+    "k": "conteudo",
+    "opcional": true
+   }
+  }
+ },
+ "Dossie": {
+  "tela": true,
+  "desc": "ficha secreta datilografada; `tarja` cobre o valor com caneta preta",
+  "props": {
+   "codigo": {
+    "k": "texto"
+   },
+   "linhas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "rotulo": {
+       "k": "texto"
+      },
+      "valor": {
+       "k": "texto"
+      },
+      "tarja": {
+       "k": "sim_nao",
+       "opcional": true
+      }
+     }
+    }
+   },
+   "foto": {
+    "k": "conteudo",
+    "opcional": true
+   },
+   "carimbo": {
+    "k": "texto",
+    "opcional": true
+   },
+   "carimboMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "FotoViva": {
+  "tela": true,
+  "desc": "foto antiga com profundidade: fundo e frente em velocidades diferentes, poeira e vinheta",
+  "props": {
+   "fundo": {
+    "k": "conteudo"
+   },
+   "frente": {
+    "k": "conteudo",
+    "opcional": true
+   },
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "antiga": {
+    "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "ContagemFilme": {
+  "tela": true,
+  "desc": "contagem de rolo de filme, com perfurações, ponteiro varrendo e queimado",
+  "props": {
+   "de": {
+    "k": "numero",
+    "opcional": true
+   },
+   "passoMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "LinhaDoTempo": {
+  "tela": true,
+  "desc": "régua de anos: `paradas` diz em que instante cada ano chega ao centro; o cartão abre na parada",
+  "props": {
+   "paradas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "ano": {
+       "k": "numero"
+      },
+      "emMs": {
+       "k": "numero"
+      },
+      "titulo": {
+       "k": "texto"
+      },
+      "texto": {
+       "k": "texto",
+       "opcional": true
+      }
+     }
+    }
+   },
+   "pxPorAno": {
+    "k": "numero",
+    "opcional": true
+   },
+   "passo": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "ArcoDoTempo": {
+  "tela": true,
+  "desc": "épocas num arco que gira; a foto do centro ganha cor",
+  "props": {
+   "epocas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "valor": {
+       "k": "texto"
+      },
+      "unidade": {
+       "k": "texto",
+       "opcional": true
+      },
+      "titulo": {
+       "k": "texto"
+      },
+      "foto": {
+       "k": "conteudo"
+      },
+      "emMs": {
+       "k": "numero"
+      }
+     }
+    }
+   }
+  }
+ },
+ "AnoGigante": {
+  "tela": true,
+  "desc": "ano gigante ao fundo, foto e frase: capítulo novo",
+  "props": {
+   "ano": {
+    "k": "texto"
+   },
+   "frase": {
+    "k": "texto"
+   },
+   "foto": {
+    "k": "conteudo"
+   }
+  }
+ },
+ "Mapa": {
+  "tela": true,
+  "desc": "mapa plano com câmera (`graus` = largura visível em graus de longitude). `territorios` crescem a partir de `origem`; nomes de país em inglês, como em geo.json. Fronteiras são as de hoje. `ataques` são as setas largas de movimento de tropa. `inclina` deita o mapa (graus) e os pinos ficam em pé.",
+  "props": {
+   "tema": {
+    "k": "opcao",
+    "valores": [
+     "antigo",
+     "digital",
+     "satelite"
+    ],
+    "opcional": true
+   },
+   "camera": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "atMs": {
+       "k": "numero"
+      },
+      "lon": {
+       "k": "numero"
+      },
+      "lat": {
+       "k": "numero"
+      },
+      "graus": {
+       "k": "numero"
+      }
+     }
+    }
+   },
+   "inclina": {
+    "k": "numero",
+    "opcional": true
+   },
+   "territorios": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "paises": {
+       "k": "lista",
+       "de": {
+        "k": "texto"
+       }
+      },
+      "emMs": {
+       "k": "numero"
+      },
+      "durMs": {
+       "k": "numero",
+       "opcional": true
+      },
+      "somemMs": {
+       "k": "numero",
+       "opcional": true
+      },
+      "cor": {
+       "k": "texto",
+       "opcional": true
+      },
+      "origem": {
+       "k": "tupla",
+       "de": [
+        {
+         "k": "numero"
+        },
+        {
+         "k": "numero"
+        }
+       ]
+      }
+     }
+    },
+    "opcional": true
+   },
+   "rotas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "de": {
+       "k": "tupla",
+       "de": [
+        {
+         "k": "numero"
+        },
+        {
+         "k": "numero"
+        }
+       ]
+      },
+      "ate": {
+       "k": "tupla",
+       "de": [
+        {
+         "k": "numero"
+        },
+        {
+         "k": "numero"
+        }
+       ]
+      },
+      "curva": {
+       "k": "numero",
+       "opcional": true
+      },
+      "emMs": {
+       "k": "numero"
+      },
+      "durMs": {
+       "k": "numero",
+       "opcional": true
+      },
+      "icone": {
+       "k": "opcao",
+       "valores": [
+        "navio",
+        "aviao"
+       ],
+       "opcional": true
+      }
+     }
+    },
+    "opcional": true
+   },
+   "pinos": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "em": {
+       "k": "tupla",
+       "de": [
+        {
+         "k": "numero"
+        },
+        {
+         "k": "numero"
+        }
+       ]
+      },
+      "texto": {
+       "k": "texto"
+      },
+      "sub": {
+       "k": "texto",
+       "opcional": true
+      },
+      "emMs": {
+       "k": "numero"
+      },
+      "somemMs": {
+       "k": "numero",
+       "opcional": true
+      }
+     }
+    },
+    "opcional": true
+   },
+   "ano": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "atMs": {
+       "k": "numero"
+      },
+      "ano": {
+       "k": "numero"
+      }
+     }
+    },
+    "opcional": true
+   },
+   "ataques": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "de": {
+       "k": "tupla",
+       "de": [
+        {
+         "k": "numero"
+        },
+        {
+         "k": "numero"
+        }
+       ]
+      },
+      "ate": {
+       "k": "tupla",
+       "de": [
+        {
+         "k": "numero"
+        },
+        {
+         "k": "numero"
+        }
+       ]
+      },
+      "emMs": {
+       "k": "numero"
+      },
+      "cor": {
+       "k": "texto",
+       "opcional": true
+      },
+      "curva": {
+       "k": "numero",
+       "opcional": true
+      }
+     }
+    },
+    "opcional": true
+   },
+   "nuvens": {
+    "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "AntesDepois": {
+  "tela": true,
+  "desc": "antes e depois (ou várias camadas): `cortes[i]` diz onde, de 0 a 1, a camada i dá lugar à i+1",
+  "props": {
+   "camadas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "conteudo": {
+       "k": "conteudo"
+      },
+      "rotulo": {
+       "k": "texto",
+       "opcional": true
+      }
+     }
+    }
+   },
+   "cortes": {
+    "k": "lista",
+    "de": {
+     "k": "caminho",
+     "de": {
+      "k": "numero"
+     }
+    }
+   }
+  }
+ },
+ "CompararTamanho": {
+  "tela": true,
+  "desc": "alturas reais lado a lado: a câmera se afasta quando chega algo maior",
+  "props": {
+   "itens": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "nome": {
+       "k": "texto"
+      },
+      "metros": {
+       "k": "numero"
+      },
+      "forma": {
+       "k": "opcao",
+       "valores": [
+        "pessoa",
+        "cristo",
+        "torre",
+        "eiffel",
+        "arranhaceu",
+        "bloco"
+       ]
+      },
+      "emMs": {
+       "k": "numero"
+      },
+      "cor": {
+       "k": "texto",
+       "opcional": true
+      }
+     }
+    }
+   }
+  }
+ },
+ "Lupa": {
+  "tela": true,
+  "desc": "lente passeando sobre a cena; `onde(t)` = centro em px",
+  "props": {
+   "children": {
+    "k": "conteudo"
+   },
+   "onde": {
+    "k": "caminho",
+    "de": {
+     "k": "tupla",
+     "de": [
+      {
+       "k": "numero"
+      },
+      {
+       "k": "numero"
+      }
+     ]
+    }
+   },
+   "zoom": {
+    "k": "numero",
+    "opcional": true
+   },
+   "raio": {
+    "k": "numero",
+    "opcional": true
+   },
+   "apaga": {
+    "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "Profundidade": {
+  "tela": true,
+  "desc": "descida com medidor. O número é real; a distância na tela não está em escala.",
+  "props": {
+   "paradas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "metros": {
+       "k": "numero"
+      },
+      "rotulo": {
+       "k": "texto"
+      },
+      "emMs": {
+       "k": "numero"
+      },
+      "conteudo": {
+       "k": "conteudo",
+       "opcional": true
+      }
+     }
+    }
+   },
+   "meio": {
+    "k": "opcao",
+    "valores": [
+     "agua",
+     "terra"
+    ],
+    "opcional": true
+   }
+  }
+ },
+ "SistemaSolar": {
+  "tela": true,
+  "desc": "sistema solar visto de lado, com câmera se aproximando. Cenário: tamanhos e distâncias não estão em escala.",
+  "props": {
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "destaque": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "FundoLosangos": {
+  "tela": true,
+  "desc": "fundo de losangos flutuando em camadas",
+  "props": {
+   "children": {
+    "k": "conteudo",
+    "opcional": true
+   },
+   "claro": {
+    "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "Brasas": {
+  "tela": true,
+  "desc": "brasas subindo: pôr por cima de qualquer cena",
+  "props": {
+   "qtd": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Nevoa": {
+  "tela": true,
+  "desc": "névoa escura que respira, para fundo de título",
+  "props": {
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "children": {
+    "k": "conteudo",
+    "opcional": true
+   }
+  }
+ },
+ "TituloTrailer": {
+  "tela": true,
+  "desc": "título de trailer: letras saem do escuro, o espaço abre devagar e um fio de luz atravessa",
+  "props": {
+   "texto": {
+    "k": "texto"
+   },
+   "sub": {
+    "k": "texto",
+    "opcional": true
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   },
+   "saiMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "TituloAreia": {
+  "tela": true,
+  "desc": "palavra que se forma de grãos soprados (e se desfaz a partir de `saiMs`)",
+  "props": {
+   "texto": {
+    "k": "texto"
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   },
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "saiMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Lanterna": {
+  "tela": true,
+  "desc": "facho de lanterna revelando a cena; `onde(t)` em px",
+  "props": {
+   "children": {
+    "k": "conteudo"
+   },
+   "onde": {
+    "k": "caminho",
+    "de": {
+     "k": "tupla",
+     "de": [
+      {
+       "k": "numero"
+      },
+      {
+       "k": "numero"
+      }
+     ]
+    }
+   },
+   "raio": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Suspeitos": {
+  "tela": true,
+  "desc": "silhuetas que entram de trás da luz vermelha; `alvo` acende uma delas",
+  "props": {
+   "qtd": {
+    "k": "numero",
+    "opcional": true
+   },
+   "alvo": {
+    "k": "numero",
+    "opcional": true
+   },
+   "alvoMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "texto": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "MapaTesouro": {
+  "tela": true,
+  "desc": "mapa do tesouro inventado: tracejado percorre os pontos e o X é riscado no fim",
+  "props": {
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "pontos": {
+    "k": "lista",
+    "de": {
+     "k": "tupla",
+     "de": [
+      {
+       "k": "numero"
+      },
+      {
+       "k": "numero"
+      }
+     ]
+    },
+    "opcional": true
+   }
+  }
+ },
+ "Vertigem": {
+  "tela": true,
+  "desc": "\"vertigem\": o fundo corre para longe enquanto a pessoa fica do mesmo tamanho",
+  "props": {
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "fundo": {
+    "k": "conteudo"
+   },
+   "frente": {
+    "k": "conteudo"
+   }
+  }
+ },
+ "VazaLuz": {
+  "tela": true,
+  "desc": "vazamento de luz de filme, por cima da cena",
+  "props": {
+   "forca": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Tarjas": {
+  "tela": true,
+  "desc": "tarjas de cinema que fecham o quadro",
+  "props": {
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "saiMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "MuroTexto": {
+  "tela": true,
+  "desc": "parede de texto correndo em faixas, com uma linha acesa",
+  "props": {
+   "texto": {
+    "k": "texto"
+   },
+   "linhas": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "TituloRetro": {
+  "tela": true,
+  "desc": "abertura anos 80: grade correndo, sol listrado e título cromado",
+  "props": {
+   "texto": {
+    "k": "texto"
+   },
+   "sub": {
+    "k": "texto",
+    "opcional": true
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Falha": {
+  "tela": true,
+  "desc": "imagem quebrando: cópias deslocadas em fatias e canais separados. `forca` 0–1",
+  "props": {
+   "forca": {
+    "k": "numero"
+   },
+   "children": {
+    "k": "conteudo"
+   }
+  }
+ },
+ "Fita": {
+  "tela": true,
+  "desc": "fita antiga por cima da cena: linhas, faixa de rastreio e letreiro do aparelho",
+  "props": {
+   "estado": {
+    "k": "texto",
+    "opcional": true
+   },
+   "canto": {
+    "k": "texto",
+    "opcional": true
+   },
+   "children": {
+    "k": "conteudo",
+    "opcional": true
+   }
+  }
+ },
+ "Tubo": {
+  "tela": true,
+  "desc": "televisor de tubo: liga num risco, desliga num ponto (`desligaMs`)",
+  "props": {
+   "children": {
+    "k": "conteudo"
+   },
+   "desligaMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Visor": {
+  "tela": true,
+  "desc": "visor de câmera ou vigilância; `caixas` (frações da tela) marcam o que foi \"detectado\"",
+  "props": {
+   "children": {
+    "k": "conteudo",
+    "opcional": true
+   },
+   "modo": {
+    "k": "opcao",
+    "valores": [
+     "filmadora",
+     "vigilancia"
+    ],
+    "opcional": true
+   },
+   "nome": {
+    "k": "texto",
+    "opcional": true
+   },
+   "hora": {
+    "k": "texto",
+    "opcional": true
+   },
+   "caixas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "x": {
+       "k": "numero"
+      },
+      "y": {
+       "k": "numero"
+      },
+      "w": {
+       "k": "numero"
+      },
+      "h": {
+       "k": "numero"
+      },
+      "rotulo": {
+       "k": "texto"
+      },
+      "emMs": {
+       "k": "numero"
+      },
+      "cor": {
+       "k": "texto",
+       "opcional": true
+      }
+     }
+    },
+    "opcional": true
+   }
+  }
+ },
+ "FaseCorrida": {
+  "tela": true,
+  "desc": "fase de rolagem lateral: o herói corre, pula os obstáculos sozinho e pega moedas; placar em cima",
+  "props": {
+   "vidas": {
+    "k": "numero",
+    "opcional": true
+   },
+   "mundo": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "MenuJogo": {
+  "tela": true,
+  "desc": "menu de jogo: a seta desce até a escolha e a linha pisca",
+  "props": {
+   "opcoes": {
+    "k": "lista",
+    "de": {
+     "k": "texto"
+    }
+   },
+   "escolha": {
+    "k": "numero"
+   },
+   "passoMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Duelo": {
+  "tela": true,
+  "desc": "duelo: os lados entram batendo e a barra de vida cai nos golpes",
+  "props": {
+   "a": {
+    "k": "objeto",
+    "campos": {
+     "nome": {
+      "k": "texto"
+     },
+     "arte": {
+      "k": "conteudo"
+     },
+     "cor": {
+      "k": "texto",
+      "opcional": true
+     }
+    }
+   },
+   "b": {
+    "k": "objeto",
+    "campos": {
+     "nome": {
+      "k": "texto"
+     },
+     "arte": {
+      "k": "conteudo"
+     },
+     "cor": {
+      "k": "texto",
+      "opcional": true
+     }
+    }
+   },
+   "golpes": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "emMs": {
+       "k": "numero"
+      },
+      "em": {
+       "k": "opcao",
+       "valores": [
+        "a",
+        "b"
+       ]
+      },
+      "dano": {
+       "k": "numero"
+      }
+     }
+    },
+    "opcional": true
+   }
+  }
+ },
+ "ChuvaCodigo": {
+  "tela": true,
+  "desc": "chuva de caracteres em fuga, com o centro livre para um texto",
+  "props": {
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "children": {
+    "k": "conteudo",
+    "opcional": true
+   }
+  }
+ },
+ "CascataErros": {
+  "tela": true,
+  "desc": "avisos de erro se multiplicando em cascata",
+  "props": {
+   "texto": {
+    "k": "texto",
+    "opcional": true
+   },
+   "titulo": {
+    "k": "texto",
+    "opcional": true
+   },
+   "qtd": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Placa": {
+  "tela": true,
+  "desc": "placa de circuito vista de cima: trilhas crescem do chip e pulsos correm nelas",
+  "props": {
+   "texto": {
+    "k": "texto",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "children": {
+    "k": "conteudo",
+    "opcional": true
+   }
+  }
+ },
+ "Servidores": {
+  "tela": true,
+  "desc": "corredor de servidores; `falha` apaga e avermelha uma torre",
+  "props": {
+   "falha": {
+    "k": "objeto",
+    "campos": {
+     "torre": {
+      "k": "numero"
+     },
+     "emMs": {
+      "k": "numero"
+     }
+    },
+    "opcional": true
+   }
+  }
+ },
+ "RelevoPontos": {
+  "tela": true,
+  "desc": "relevo de pontos em perspectiva: ondas, dados, som ou \"paisagem digital\"",
+  "props": {
+   "cor": {
+    "k": "tupla",
+    "de": [
+     {
+      "k": "numero"
+     },
+     {
+      "k": "numero"
+     },
+     {
+      "k": "numero"
+     }
+    ],
+    "opcional": true
+   },
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "BuracoNegro": {
+  "tela": true,
+  "desc": "buraco negro com disco de gás; a parte de trás aparece dobrada por cima. Ilustração.",
+  "props": {
+   "giro": {
+    "k": "numero",
+    "opcional": true
+   },
+   "children": {
+    "k": "conteudo",
+    "opcional": true
+   }
+  }
+ },
+ "Tunel": {
+  "tela": true,
+  "desc": "túnel de luz (viagem no tempo, velocidade, dentro da rede)",
+  "props": {
+   "matiz": {
+    "k": "numero",
+    "opcional": true
+   },
+   "vel": {
+    "k": "numero",
+    "opcional": true
+   },
+   "children": {
+    "k": "conteudo",
+    "opcional": true
+   }
+  }
+ },
+ "Neuronios": {
+  "tela": true,
+  "desc": "neurônios ligados por ramos; um impulso percorre a rede e acende cada um",
+  "props": {
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "children": {
+    "k": "conteudo",
+    "opcional": true
+   }
+  }
+ },
+ "Navios": {
+  "tela": true,
+  "desc": "cinco navios em fila; `fogo` = instantes dos disparos (ms da cena)",
+  "props": {
+   "fogo": {
+    "k": "lista",
+    "de": {
+     "k": "numero"
+    },
+    "opcional": true
+   }
+  }
+ },
+ "Chuva": {
+  "tela": true,
+  "desc": "chuva inclinada, transparente: ponha por cima de outra peça",
+  "props": {
+   "qtd": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Farol": {
+  "tela": true,
+  "desc": "farol na rocha; `luz` 0–1; `gente` = opacidade dos três faroleiros",
+  "props": {
+   "luz": {
+    "k": "numero"
+   },
+   "gente": {
+    "k": "lista",
+    "de": {
+     "k": "numero"
+    },
+    "opcional": true
+   },
+   "children": {
+    "k": "conteudo",
+    "opcional": true
+   }
+  }
+ },
+ "Fosforo": {
+  "tela": true,
+  "desc": "tela de computador antigo, letras verdes sendo digitadas; cada linha é [quem fala, texto, emMs]",
+  "props": {
+   "linhas": {
+    "k": "lista",
+    "de": {
+     "k": "tupla",
+     "de": [
+      {
+       "k": "texto"
+      },
+      {
+       "k": "texto"
+      },
+      {
+       "k": "numero"
+      }
+     ]
+    }
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Porta": {
+  "tela": true,
+  "desc": "sala com um computador aceso; a porta fecha e aparece um aviso",
+  "props": {
+   "aviso": {
+    "k": "texto",
+    "opcional": true
+   },
+   "tela": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Invasao": {
+  "tela": true,
+  "desc": "invasão em pixels: `vivos(t)` = quantos restam; quanto menos, mais rápido o bando anda",
+  "props": {
+   "vivos": {
+    "k": "caminho",
+    "de": {
+     "k": "numero"
+    }
+   },
+   "base": {
+    "k": "numero",
+    "opcional": true
+   },
+   "mostra": {
+    "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "Espera": {
+  "tela": false,
+  "desc": "espera: barras acesas em rodízio, com cauda",
+  "props": {
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "barras": {
+    "k": "numero",
+    "opcional": true
+   },
+   "voltaMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Relogio": {
+  "tela": false,
+  "desc": "relógio de parede com as horas correndo; de/ate em minutos do dia. A luz passeia e a sombra dos ponteiros acompanha.",
+  "props": {
+   "de": {
+    "k": "numero"
+   },
+   "ate": {
+    "k": "numero"
+   },
+   "durMs": {
+    "k": "numero"
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Calendario": {
+  "tela": false,
+  "desc": "calendário de parede: as folhas caem, disparam no meio e freiam no último valor",
+  "props": {
+   "folhas": {
+    "k": "lista",
+    "de": {
+     "k": "um_de",
+     "de": [
+      {
+       "k": "texto"
+      },
+      {
+       "k": "numero"
+      }
+     ]
+    }
+   },
+   "durMs": {
+    "k": "numero"
+   },
+   "faixa": {
+    "k": "texto",
+    "opcional": true
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "CartaoData": {
+  "tela": false,
+  "desc": "data que se monta: palavras → cartão → dia; com `eventos`, o cartão escurece e vira agenda",
+  "props": {
+   "semana": {
+    "k": "texto"
+   },
+   "dia": {
+    "k": "texto"
+   },
+   "mes": {
+    "k": "texto"
+   },
+   "eventos": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "titulo": {
+       "k": "texto"
+      },
+      "hora": {
+       "k": "texto"
+      },
+      "cor": {
+       "k": "texto",
+       "opcional": true
+      }
+     }
+    },
+    "opcional": true
+   },
+   "abreMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Contador": {
+  "tela": false,
+  "desc": "número que sobe com barra de progresso, num painel que gira devagar diante da câmera",
+  "props": {
+   "valor": {
+    "k": "numero"
+   },
+   "rotulo": {
+    "k": "texto",
+    "opcional": true
+   },
+   "durMs": {
+    "k": "numero"
+   },
+   "secundarios": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "icone": {
+       "k": "opcao",
+       "valores": [
+        "pessoa",
+        "curtir",
+        "comentar"
+       ]
+      },
+      "valor": {
+       "k": "numero"
+      }
+     }
+    },
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "AnelConfirma": {
+  "tela": false,
+  "desc": "anel que completa, enche de cor e solta o ✓",
+  "props": {
+   "durMs": {
+    "k": "numero"
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Chave": {
+  "tela": false,
+  "desc": "chave liga/desliga: o botão encolhe ao toque, desliza e solta. `trocas` = instantes em que muda de estado",
+  "props": {
+   "trocas": {
+    "k": "lista",
+    "de": {
+     "k": "numero"
+    }
+   },
+   "ligada": {
+    "k": "sim_nao",
+    "opcional": true
+   },
+   "icones": {
+    "k": "sim_nao",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Estouro": {
+  "tela": false,
+  "desc": "ícone de contorno que estoura: bolha → anel → ícone cheio com salto → faíscas. `forma` = path em volta de 0,0 (~44 de altura)",
+  "props": {
+   "tocaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "forma": {
+    "k": "texto",
+    "opcional": true
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "faisca": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Celular": {
+  "tela": false,
+  "desc": "aparelho genérico com qualquer conteúdo na tela (360×780); entra subindo e gira devagar",
+  "props": {
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "children": {
+    "k": "conteudo",
+    "opcional": true
+   },
+   "giro": {
+    "k": "tupla",
+    "de": [
+     {
+      "k": "numero"
+     },
+     {
+      "k": "numero"
+     }
+    ],
+    "opcional": true
+   },
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Carrossel": {
+  "tela": false,
+  "desc": "cartões em fila: o do centro cresce e acende, os vizinhos ficam atrás e apagados. Volta ao começo no fim.",
+  "props": {
+   "itens": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "rotulo": {
+       "k": "texto"
+      },
+      "conteudo": {
+       "k": "conteudo"
+      }
+     }
+    }
+   },
+   "pausaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "trocaMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "GloboDigital": {
+  "tela": false,
+  "desc": "Terra de pontos girando. `orbitas` = anéis em volta; `rede` = constelação ligando cidades; `rotas` = arcos com pulso; `marcas` = pontos que acendem",
+  "props": {
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "lon": {
+    "k": "numero",
+    "opcional": true
+   },
+   "lat": {
+    "k": "numero",
+    "opcional": true
+   },
+   "giro": {
+    "k": "numero",
+    "opcional": true
+   },
+   "orbitas": {
+    "k": "numero",
+    "opcional": true
+   },
+   "rede": {
+    "k": "sim_nao",
+    "opcional": true
+   },
+   "rotas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "de": {
+       "k": "tupla",
+       "de": [
+        {
+         "k": "numero"
+        },
+        {
+         "k": "numero"
+        }
+       ]
+      },
+      "ate": {
+       "k": "tupla",
+       "de": [
+        {
+         "k": "numero"
+        },
+        {
+         "k": "numero"
+        }
+       ]
+      },
+      "emMs": {
+       "k": "numero"
+      },
+      "durMs": {
+       "k": "numero",
+       "opcional": true
+      }
+     }
+    },
+    "opcional": true
+   },
+   "marcas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "em": {
+       "k": "tupla",
+       "de": [
+        {
+         "k": "numero"
+        },
+        {
+         "k": "numero"
+        }
+       ]
+      },
+      "emMs": {
+       "k": "numero"
+      },
+      "somemMs": {
+       "k": "numero",
+       "opcional": true
+      }
+     }
+    },
+    "opcional": true
+   },
+   "corMarca": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Radar": {
+  "tela": false,
+  "desc": "radar: o feixe gira e cada alvo acende quando ele passa. ang em graus (0 = norte), dist 0–1",
+  "props": {
+   "alvos": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "ang": {
+       "k": "numero"
+      },
+      "dist": {
+       "k": "numero"
+      },
+      "rotulo": {
+       "k": "texto",
+       "opcional": true
+      },
+      "aPartirMs": {
+       "k": "numero",
+       "opcional": true
+      }
+     }
+    },
+    "opcional": true
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "voltaMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Batimento": {
+  "tela": false,
+  "desc": "batimento cardíaco; `forca` = altura da batida ao longo do tempo (0 = linha reta)",
+  "props": {
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "bpm": {
+    "k": "numero",
+    "opcional": true
+   },
+   "forca": {
+    "k": "caminho",
+    "de": {
+     "k": "numero"
+    },
+    "opcional": true
+   }
+  }
+ },
+ "Olho": {
+  "tela": false,
+  "desc": "olho que pisca nos instantes de `pisca`",
+  "props": {
+   "pisca": {
+    "k": "lista",
+    "de": {
+     "k": "numero"
+    }
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Contagem": {
+  "tela": false,
+  "desc": "contagem de cinema: número enorme, círculo varrendo e fio de luz. `em` = instante de cada número",
+  "props": {
+   "numeros": {
+    "k": "lista",
+    "de": {
+     "k": "texto"
+    }
+   },
+   "em": {
+    "k": "lista",
+    "de": {
+     "k": "numero"
+    }
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Rolagem": {
+  "tela": false,
+  "desc": "ficha que rola de um valor para o outro, com o corpo amassando no tranco",
+  "props": {
+   "valores": {
+    "k": "lista",
+    "de": {
+     "k": "um_de",
+     "de": [
+      {
+       "k": "texto"
+      },
+      {
+       "k": "numero"
+      }
+     ]
+    }
+   },
+   "em": {
+    "k": "lista",
+    "de": {
+     "k": "numero"
+    }
+   },
+   "rotulo": {
+    "k": "texto",
+    "opcional": true
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "CartoesNumero": {
+  "tela": false,
+  "desc": "três cartões de vidro que viram, um por vez",
+  "props": {
+   "itens": {
+    "k": "lista",
+    "de": {
+     "k": "texto"
+    }
+   },
+   "em": {
+    "k": "lista",
+    "de": {
+     "k": "numero"
+    }
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "rotulo": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "AnelBrilho": {
+  "tela": false,
+  "desc": "porcentagem com aura colorida que acompanha o arco",
+  "props": {
+   "ate": {
+    "k": "numero"
+   },
+   "durMs": {
+    "k": "numero"
+   },
+   "sufixo": {
+    "k": "texto",
+    "opcional": true
+   },
+   "rotulo": {
+    "k": "texto",
+    "opcional": true
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "BordaViva": {
+  "tela": false,
+  "desc": "moldura com um ponto de luz correndo pela borda",
+  "props": {
+   "largura": {
+    "k": "numero"
+   },
+   "altura": {
+    "k": "numero"
+   },
+   "children": {
+    "k": "conteudo",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "voltaMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "CaboDeLuz": {
+  "tela": false,
+  "desc": "cabo cortado: camadas em volta de fios de vidro, com pulsos de luz correndo por dentro",
+  "props": {
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "abreMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Etapas": {
+  "tela": false,
+  "desc": "título ligado a passos que acendem um a um (na vertical, um embaixo do outro)",
+  "props": {
+   "titulo": {
+    "k": "texto"
+   },
+   "passos": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "rotulo": {
+       "k": "texto"
+      },
+      "conteudo": {
+       "k": "conteudo"
+      },
+      "emMs": {
+       "k": "numero"
+      }
+     }
+    }
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "ListaRiscada": {
+  "tela": false,
+  "desc": "itens que entram e são riscados; `riscaMs` vazio = fica valendo (✓)",
+  "props": {
+   "itens": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "texto": {
+       "k": "texto"
+      },
+      "emMs": {
+       "k": "numero"
+      },
+      "riscaMs": {
+       "k": "numero",
+       "opcional": true
+      }
+     }
+    }
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Baloes": {
+  "tela": false,
+  "desc": "balões de conversa que estufam a partir do rabicho",
+  "props": {
+   "itens": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "texto": {
+       "k": "texto"
+      },
+      "lado": {
+       "k": "opcao",
+       "valores": [
+        "e",
+        "d"
+       ]
+      },
+      "emMs": {
+       "k": "numero"
+      }
+     }
+    }
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "BotaoEnvio": {
+  "tela": false,
+  "desc": "botão → bolinha → barra com etiqueta de % → ✓, com o cursor clicando",
+  "props": {
+   "clicaMs": {
+    "k": "numero"
+   },
+   "fimMs": {
+    "k": "numero"
+   },
+   "rotulo": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Pilula": {
+  "tela": false,
+  "desc": "ícone cai, a pílula se abre inclinada, assenta e revela o texto",
+  "props": {
+   "icone": {
+    "k": "conteudo"
+   },
+   "texto": {
+    "k": "texto"
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Faixa": {
+  "tela": false,
+  "desc": "tarja com bolhas comendo a ponta; entra e sai pela esquerda",
+  "props": {
+   "titulo": {
+    "k": "texto"
+   },
+   "sub": {
+    "k": "texto",
+    "opcional": true
+   },
+   "saiMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Espectro": {
+  "tela": false,
+  "desc": "barras de voz ou de telégrafo",
+  "props": {
+   "barras": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "morse": {
+    "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "Rabisco": {
+  "tela": false,
+  "desc": "círculo ou seta feitos à caneta",
+  "props": {
+   "tipo": {
+    "k": "opcao",
+    "valores": [
+     "circulo",
+     "sublinhado",
+     "seta"
+    ],
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero"
+   },
+   "altura": {
+    "k": "numero"
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Carimbo": {
+  "tela": false,
+  "desc": "carimbo que desce, bate e treme",
+  "props": {
+   "texto": {
+    "k": "texto"
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   },
+   "giro": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "FotoImpressa": {
+  "tela": false,
+  "desc": "foto impressa, com fita ou alfinete",
+  "props": {
+   "children": {
+    "k": "conteudo"
+   },
+   "largura": {
+    "k": "numero"
+   },
+   "altura": {
+    "k": "numero"
+   },
+   "legenda": {
+    "k": "texto",
+    "opcional": true
+   },
+   "presa": {
+    "k": "opcao",
+    "valores": [
+     "fita",
+     "alfinete",
+     "nada"
+    ],
+    "opcional": true
+   }
+  }
+ },
+ "Passos": {
+  "tela": false,
+  "desc": "passos na vertical: a linha enche e cada ponto acende",
+  "props": {
+   "itens": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "texto": {
+       "k": "texto"
+      },
+      "emMs": {
+       "k": "numero"
+      }
+     }
+    }
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Ampulheta": {
+  "tela": false,
+  "desc": "ampulheta: a areia desce em `durMs` e depois ela vira",
+  "props": {
+   "durMs": {
+    "k": "numero"
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Balanca": {
+  "tela": false,
+  "desc": "balança de dois pratos; `peso` > 0 desce o lado direito",
+  "props": {
+   "esquerda": {
+    "k": "conteudo"
+   },
+   "direita": {
+    "k": "conteudo"
+   },
+   "pesos": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "atMs": {
+       "k": "numero"
+      },
+      "peso": {
+       "k": "numero"
+      }
+     }
+    }
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Gente": {
+  "tela": false,
+  "desc": "\"x em cada y\": bonecos que acendem um a um",
+  "props": {
+   "total": {
+    "k": "numero"
+   },
+   "acesos": {
+    "k": "numero"
+   },
+   "colunas": {
+    "k": "numero"
+   },
+   "acendeMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "VistaExplodida": {
+  "tela": false,
+  "desc": "objeto que se desmonta em camadas; a de índice 0 é a de baixo",
+  "props": {
+   "camadas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "rotulo": {
+       "k": "texto"
+      },
+      "cor": {
+       "k": "texto"
+      },
+      "conteudo": {
+       "k": "conteudo",
+       "opcional": true
+      }
+     }
+    }
+   },
+   "abreMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "vao": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Arvore": {
+  "tela": false,
+  "desc": "árvore de antepassados que dobra a cada geração",
+  "props": {
+   "geracoes": {
+    "k": "numero",
+    "opcional": true
+   },
+   "passoMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "TocarPausar": {
+  "tela": false,
+  "desc": "play que gira e vira pause; `trocas` = instantes",
+  "props": {
+   "trocas": {
+    "k": "lista",
+    "de": {
+     "k": "numero"
+    }
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Capsulas": {
+  "tela": false,
+  "desc": "cápsulas que pulsam e assentam como barras; valores de 0 a 1",
+  "props": {
+   "valores": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "v": {
+       "k": "numero"
+      },
+      "rotulo": {
+       "k": "texto",
+       "opcional": true
+      },
+      "cor": {
+       "k": "texto",
+       "opcional": true
+      }
+     }
+    }
+   },
+   "assentaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Busca": {
+  "tela": false,
+  "desc": "campo de busca com borda colorida girando e o texto sendo digitado",
+  "props": {
+   "texto": {
+    "k": "texto"
+   },
+   "digitaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Fios": {
+  "tela": false,
+  "desc": "figura de fios que se tece girando; `pontas` muda o desenho",
+  "props": {
+   "pontas": {
+    "k": "numero",
+    "opcional": true
+   },
+   "salto": {
+    "k": "numero",
+    "opcional": true
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Tambor": {
+  "tela": false,
+  "desc": "palavras num tambor: a do centro acende",
+  "props": {
+   "palavras": {
+    "k": "lista",
+    "de": {
+     "k": "texto"
+    }
+   },
+   "passoMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Pixel": {
+  "tela": false,
+  "desc": "desenho em pixels a partir de linhas de texto; letras = cores (G verde, Y amarelo, C ciano, R vermelho, W branco, K preto, B creme, P roxo; ponto = vazio)",
+  "props": {
+   "mapa": {
+    "k": "lista",
+    "de": {
+     "k": "texto"
+    }
+   },
+   "px": {
+    "k": "numero"
+   },
+   "style": {
+    "k": "estilo",
+    "opcional": true
+   }
+  }
+ },
+ "Heroi": {
+  "tela": false,
+  "desc": "herói de pixels andando (ou no ar)",
+  "props": {
+   "px": {
+    "k": "numero",
+    "opcional": true
+   },
+   "pulando": {
+    "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "Conquista": {
+  "tela": false,
+  "desc": "aviso de conquista: medalha rola, a faixa abre e brilha",
+  "props": {
+   "titulo": {
+    "k": "texto"
+   },
+   "texto": {
+    "k": "texto"
+   },
+   "pontos": {
+    "k": "texto",
+    "opcional": true
+   },
+   "saiMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "FaseConcluida": {
+  "tela": false,
+  "desc": "resultado: estrelas batem, pontos correm",
+  "props": {
+   "titulo": {
+    "k": "texto",
+    "opcional": true
+   },
+   "pontos": {
+    "k": "numero"
+   },
+   "estrelas": {
+    "k": "numero",
+    "opcional": true
+   },
+   "rotulo": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "FalaRPG": {
+  "tela": false,
+  "desc": "caixa de fala de RPG com letra a letra",
+  "props": {
+   "nome": {
+    "k": "texto"
+   },
+   "texto": {
+    "k": "texto"
+   },
+   "retrato": {
+    "k": "conteudo",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Recordes": {
+  "tela": false,
+  "desc": "placar de recordes: linhas entram e a nova sobe para o lugar dela",
+  "props": {
+   "linhas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "nome": {
+       "k": "texto"
+      },
+      "pontos": {
+       "k": "numero"
+      }
+     }
+    }
+   },
+   "novo": {
+    "k": "objeto",
+    "campos": {
+     "nome": {
+      "k": "texto"
+     },
+     "pontos": {
+      "k": "numero"
+     }
+    }
+   },
+   "sobeMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Carregando": {
+  "tela": false,
+  "desc": "barra \"carregando\" em blocos, que engasga antes do fim",
+  "props": {
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "texto": {
+    "k": "texto",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Janela": {
+  "tela": false,
+  "desc": "janela de aplicativo vazia, para pôr qualquer conteúdo dentro",
+  "props": {
+   "titulo": {
+    "k": "texto"
+   },
+   "largura": {
+    "k": "numero"
+   },
+   "altura": {
+    "k": "numero"
+   },
+   "children": {
+    "k": "conteudo"
+   }
+  }
+ },
+ "Editor": {
+  "tela": false,
+  "desc": "editor digitando código colorido; `erro` sublinha a linha e mostra o balão",
+  "props": {
+   "codigo": {
+    "k": "texto"
+   },
+   "arquivo": {
+    "k": "texto",
+    "opcional": true
+   },
+   "msLetra": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   },
+   "erro": {
+    "k": "objeto",
+    "campos": {
+     "linha": {
+      "k": "numero"
+     },
+     "emMs": {
+      "k": "numero"
+     },
+     "texto": {
+      "k": "texto"
+     }
+    },
+    "opcional": true
+   },
+   "destaca": {
+    "k": "objeto",
+    "campos": {
+     "linha": {
+      "k": "numero"
+     },
+     "emMs": {
+      "k": "numero"
+     }
+    },
+    "opcional": true
+   }
+  }
+ },
+ "Terminal": {
+  "tela": false,
+  "desc": "terminal: comandos (\"$ …\") são digitados, respostas aparecem de uma vez; ✓ sai verde e ✕ vermelho",
+  "props": {
+   "linhas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "texto": {
+       "k": "texto"
+      },
+      "emMs": {
+       "k": "numero"
+      }
+     }
+    }
+   },
+   "titulo": {
+    "k": "texto",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Decifra": {
+  "tela": false,
+  "desc": "texto que se decifra da esquerda para a direita",
+  "props": {
+   "texto": {
+    "k": "texto"
+   },
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Fluxo": {
+  "tela": false,
+  "desc": "fluxo de blocos ligados (automação, algoritmo, causa e efeito); um pulso corre em cada ligação. x, y em px do centro do bloco",
+  "props": {
+   "nos": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "id": {
+       "k": "texto"
+      },
+      "x": {
+       "k": "numero"
+      },
+      "y": {
+       "k": "numero"
+      },
+      "texto": {
+       "k": "texto"
+      },
+      "emMs": {
+       "k": "numero"
+      },
+      "cor": {
+       "k": "texto",
+       "opcional": true
+      },
+      "icone": {
+       "k": "texto",
+       "opcional": true
+      }
+     }
+    }
+   },
+   "ligacoes": {
+    "k": "lista",
+    "de": {
+     "k": "tupla",
+     "de": [
+      {
+       "k": "texto"
+      },
+      {
+       "k": "texto"
+      }
+     ]
+    }
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "RamosGit": {
+  "tela": false,
+  "desc": "ramos do Git: a linha avança, um ramo sai e volta",
+  "props": {
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "commits": {
+    "k": "lista",
+    "de": {
+     "k": "texto"
+    },
+    "opcional": true
+   },
+   "ramo": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "RedeNeural": {
+  "tela": false,
+  "desc": "rede neural: camadas acendem em onda, da entrada para a saída; `saida` rotula os nós finais (o de maior valor vence)",
+  "props": {
+   "camadas": {
+    "k": "lista",
+    "de": {
+     "k": "numero"
+    },
+    "opcional": true
+   },
+   "entrada": {
+    "k": "texto",
+    "opcional": true
+   },
+   "saida": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "rotulo": {
+       "k": "texto"
+      },
+      "v": {
+       "k": "numero"
+      }
+     }
+    },
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "passoMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "ConversaIA": {
+  "tela": false,
+  "desc": "conversa com IA: pergunta sobe, três pontos pensam, resposta sai em pedaços",
+  "props": {
+   "pergunta": {
+    "k": "texto"
+   },
+   "resposta": {
+    "k": "texto"
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "nome": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "ProximaPalavra": {
+  "tela": false,
+  "desc": "como um modelo de texto escreve: a próxima palavra sai da lista de chances. Os números são ilustrativos.",
+  "props": {
+   "frase": {
+    "k": "texto"
+   },
+   "opcoes": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "palavra": {
+       "k": "texto"
+      },
+      "v": {
+       "k": "numero"
+      }
+     }
+    }
+   },
+   "escolheMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Robozinho": {
+  "tela": false,
+  "desc": "robô do canal: rosto simples com estados",
+  "props": {
+   "estado": {
+    "k": "opcao",
+    "valores": [
+     "normal",
+     "pensando",
+     "falando",
+     "feliz",
+     "erro"
+    ],
+    "opcional": true
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "AnelHud": {
+  "tela": false,
+  "desc": "mira circular de interface futurista, com valor no centro",
+  "props": {
+   "valor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "rotulo": {
+    "k": "texto",
+    "opcional": true
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Barras3D": {
+  "tela": false,
+  "desc": "colunas em volume, vistas em diagonal",
+  "props": {
+   "dados": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "v": {
+       "k": "numero"
+      },
+      "rotulo": {
+       "k": "texto"
+      },
+      "texto": {
+       "k": "texto",
+       "opcional": true
+      },
+      "cor": {
+       "k": "texto",
+       "opcional": true
+      }
+     }
+    }
+   },
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "DNA": {
+  "tela": false,
+  "desc": "dupla hélice girando; `troca` acende um degrau",
+  "props": {
+   "comprimento": {
+    "k": "numero",
+    "opcional": true
+   },
+   "troca": {
+    "k": "objeto",
+    "campos": {
+     "degrau": {
+      "k": "numero"
+     },
+     "emMs": {
+      "k": "numero"
+     }
+    },
+    "opcional": true
+   }
+  }
+ },
+ "Xicara": {
+  "tela": false,
+  "desc": "xícara de café fumegando",
+  "props": {
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Palacio": {
+  "tela": false,
+  "desc": "palácio inventado; `cai` 0–1 desmorona, `bandeira` 0–1 derruba o mastro",
+  "props": {
+   "cai": {
+    "k": "numero",
+    "opcional": true
+   },
+   "bandeira": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Coroa": {
+  "tela": false,
+  "desc": "coroa dourada simples",
+  "props": {
+   "largura": {
+    "k": "numero"
+   }
+  }
+ },
+ "CapaChuva": {
+  "tela": false,
+  "desc": "capa de chuva amarela num cabide",
+  "props": {
+   "largura": {
+    "k": "numero"
+   }
+  }
+ },
+ "Provavel": {
+  "tela": false,
+  "desc": "próxima palavra mais provável, em tamanho de Short (porcentagens ilustrativas)",
+  "props": {
+   "frase": {
+    "k": "texto"
+   },
+   "opcoes": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "palavra": {
+       "k": "texto"
+      },
+      "v": {
+       "k": "numero"
+      }
+     }
+    }
+   },
+   "escolheMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ }
+}

@@ -22,7 +22,7 @@ const Sombra: React.FC<{ k: number }> = ({ k }) => useVertical() ? (
     <AbsoluteFill style={{ background: `radial-gradient(ellipse 85% 90% at ${mix(42, 58, k)}% 46%, rgba(5,7,11,0) 40%, rgba(5,7,11,.62) 100%)` }} />
   </>
 );
-const Credito: React.FC<{ c: Credit }> = ({ c }) => (
+export const Credito: React.FC<{ c: Credit }> = ({ c }) => (
   <div style={{ position: "absolute", ...(useVertical() ? { left: 40, top: 108 } : { left: 28, top: 22 }), fontFamily: fonts.mono, fontWeight: 600, fontSize: 13, color: colors.surface, opacity: 0.6, textShadow: "0 0 5px #000,0 1px 3px #000" }}>{sourceLine(c)}</div>
 );
 

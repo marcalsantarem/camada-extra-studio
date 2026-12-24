@@ -1,11 +1,11 @@
 ---
 name: camada-extra-motion
-description: (ESTILO ANTIGO dos Shorts; o padrão atual, documental, não usa estes gráficos) Guia de direção e engenharia de motion graphics 2D para o Camada Extra (Remotion + React/SVG/Canvas). Define quando usar os 12 primitives do schema (incluindo flow_nodes, before_after, chart_morph, pattern_grid, layer_stack e destaques lens/circle no B-roll) e como construir novos gráficos determinísticos respeitando docs/motion-spec-camada-extra.md. Use só para corrigir gráficos de um episódio antigo em MotionGraphics.tsx.
+description: (ESTILO ANTIGO dos Shorts; para motion graphics no padrão atual use docs/motion-graphics.md e as skills de diretor) Guia de direção e engenharia de motion graphics 2D para o Camada Extra (Remotion + React/SVG/Canvas). Define quando usar os 12 primitives do schema (incluindo flow_nodes, before_after, chart_morph, pattern_grid, layer_stack e destaques lens/circle no B-roll) e como construir novos gráficos determinísticos respeitando docs/motion-spec-camada-extra.md. Use só para corrigir gráficos de um episódio antigo em MotionGraphics.tsx.
 ---
 
 # Motion Graphics — Camada Extra
 
-> **Estilo antigo.** Os Shorts agora são documentais (`camada-extra-diretor`): conta, contraste e processo viram **maquete** (placas, blocos numerados, balança, rota no globo). Este guia vale só para episódios já existentes no estilo antigo.
+> **Estilo antigo.** Os Shorts agora são documentais (`camada-extra-diretor`): conta, contraste e processo viram **maquete** ou peça da biblioteca nova (`docs/motion-graphics.md`). Este guia vale só para episódios já existentes no estilo antigo.
 
 Adaptação curada das técnicas de `charlie947/motion-graphics-skills` (`vox-explainer`, `motion-effects`, `animated-chart`) para o motor **Remotion** (`useCurrentFrame`, `ms` absolutos, cortes de 1,5–3,5s).
 
