@@ -1,0 +1,182 @@
+{
+  "slug": "ano-de-branco",
+  "subject": "Réveillon",
+  "videoTitle": "Por que o Brasil vira o ano de branco?",
+  "promise": "O vídeo mostra de onde veio a roupa branca do réveillon e o segundo sentido que ela tem no terreiro.",
+  "storyboard": "episodes/ano-de-branco-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: curiosidade; arquétipo: isto × aquilo (festa de Iemanjá em Salvador, 2008 × fogos em Copacabana)",
+      "background": {
+        "kind": "split",
+        "at": 0.56,
+        "slant": 0.08,
+        "sides": [
+          {
+            "src": "episodes/ano-de-branco/imagens/copa8.jpg",
+            "focus": [
+              0.45,
+              0.35
+            ],
+            "zoom": 1.1,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/ano-de-branco/imagens/festa.jpg",
+            "focus": [
+              0.26,
+              0.55
+            ],
+            "zoom": 1.25,
+            "look": "vivo"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "POR QUE"
+        },
+        {
+          "text": "BRANCO?",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "RÉVEILLON",
+        "scale": 0.5
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 165,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.2,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.95
+            ],
+            "height": 0.4,
+            "rotate": -5
+          },
+          "textOffset": [
+            0,
+            -0.14
+          ]
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: contradição; arquétipo: prova real (estátua de Oxalá)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/ano-de-branco/imagens/oxala.jpg",
+        "focus": [
+          0.12,
+          0.3
+        ],
+        "zoom": 1.45
+      },
+      "lines": [
+        {
+          "text": "NÃO É"
+        },
+        {
+          "text": "MODA",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "BRANCO NO RÉVEILLON",
+        "scale": 0.42
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 190,
+          "maxWidth": 0.6,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.2,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
+            "expression": "chocado",
+            "at": [
+              0.88,
+              0.97
+            ],
+            "height": 0.42,
+            "rotate": 5
+          },
+          "textOffset": [
+            0,
+            -0.06
+          ]
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: identificação; arquétipo: objeto (fogos de Copacabana, 2024)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/ano-de-branco/imagens/copa9.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1.1
+      },
+      "lines": [
+        {
+          "text": "TODOS DE"
+        },
+        {
+          "text": "BRANCO?",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "RÉVEILLON",
+        "scale": 0.5
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 185,
+          "maxWidth": 0.8,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.2,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
+            "expression": "suando_frio",
+            "at": [
+              0.84,
+              0.97
+            ],
+            "height": 0.55,
+            "rotate": -5
+          },
+          "textOffset": [
+            0,
+            -0.05
+          ]
+        }
+      }
+    }
+  ]
+}
