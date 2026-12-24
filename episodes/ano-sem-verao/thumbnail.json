@@ -1,0 +1,198 @@
+{
+  "slug": "ano-sem-verao",
+  "subject": "1816",
+  "videoTitle": "1816: o ano em que o verão não veio",
+  "promise": "O vídeo mostra a neve em junho, a data do fim do mundo, a noite do Frankenstein e o culpado que agiu um ano antes.",
+  "storyboard": "episodes/ano-sem-verao-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: anomalia; arquétipo: antes × depois (milharal verde × milharal na neve)",
+      "background": {
+        "kind": "split",
+        "at": 0.5,
+        "slant": 0.08,
+        "sides": [
+          {
+            "src": "episodes/ano-sem-verao/imagens/milho.jpg",
+            "focus": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.1,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/ano-sem-verao/imagens/milhoneve.jpg",
+            "focus": [
+              0.5,
+              0.55
+            ],
+            "zoom": 1.2,
+            "look": "vivo"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "NEVE NO"
+        },
+        {
+          "text": "VERÃO",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "1816",
+        "scale": 0.6
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 185,
+          "maxWidth": 0.66,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.2,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
+            "expression": "chocado",
+            "at": [
+              0.88,
+              0.97
+            ],
+            "height": 0.4,
+            "rotate": -5
+          },
+          "textOffset": [
+            0,
+            -0.08
+          ]
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: mistério; arquétipo: prova real (Sol fraco com manchas visto através de fumaça)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/ano-sem-verao/imagens/fumaca.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1.2
+      },
+      "lines": [
+        {
+          "text": "CADÊ"
+        },
+        {
+          "text": "O SOL?",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "ANO SEM VERÃO",
+        "scale": 0.5
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 190,
+          "maxWidth": 0.6,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.2,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
+            "expression": "chocado",
+            "at": [
+              0.88,
+              0.97
+            ],
+            "height": 0.42,
+            "rotate": 5
+          },
+          "textOffset": [
+            0,
+            -0.06
+          ]
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: ligação absurda; arquétipo: culpado inesperado (gravura do Frankenstein, 1831)",
+      "background": {
+        "kind": "split",
+        "at": 0.55,
+        "slant": 0.08,
+        "sides": [
+          {
+            "src": "episodes/ano-sem-verao/imagens/orage.jpg",
+            "focus": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.1,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/ano-sem-verao/imagens/frank.jpg",
+            "focus": [
+              0.5,
+              0.6
+            ],
+            "zoom": 1.1,
+            "look": "vivo"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "CULPA DO"
+        },
+        {
+          "text": "CLIMA",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "FRANKENSTEIN",
+        "scale": 0.5
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 175,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.2,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
+            "expression": "suando_frio",
+            "at": [
+              0.84,
+              0.97
+            ],
+            "height": 0.55,
+            "rotate": -5
+          },
+          "textOffset": [
+            0,
+            -0.05
+          ]
+        }
+      }
+    }
+  ]
+}
