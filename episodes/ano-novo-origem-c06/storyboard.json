@@ -909,7 +909,7 @@
     {
      "piece": "Celular",
      "props": {
-      "altura": 600,
+      "altura": 640,
       "durMs": 5000,
       "giro": [
        -14,
@@ -930,16 +930,16 @@
           "durMs": 3500,
           "faixa": "JANEIRO"
          },
-         "x": 0.5,
-         "y": 0.5,
-         "scale": 0.62
+         "x": 0.14,
+         "y": 0.54,
+         "scale": 0.75
         }
        ]
       }
      },
      "x": 0.5,
-     "y": 0.52,
-     "scale": 0.9
+     "y": 0.54,
+     "scale": 1
     }
    ]
   },
@@ -1027,7 +1027,7 @@
      "props": {
       "antes": "Amanhã nasce a constelação da Lira.",
       "frase": "Sim, por decreto.",
-      "depois": "Resposta de Cícero, segundo Plutarco",
+      "depois": "(Cícero, contado por Plutarco)",
       "marcaMs": 700,
       "corpo": 54,
       "largura": 900
@@ -1097,15 +1097,20 @@
    "background": "escuro",
    "layers": [
     {
-     "piece": "CartaoData",
+     "piece": "Calendario",
      "props": {
-      "semana": "44 a.C.",
-      "dia": "15",
-      "mes": "MARÇO"
+      "folhas": [
+       "12",
+       "13",
+       "14",
+       "15"
+      ],
+      "durMs": 1200,
+      "faixa": "MARÇO"
      },
      "x": 0.5,
-     "y": 0.5,
-     "scale": 1.4
+     "y": 0.6,
+     "scale": 1.2
     }
    ]
   },
