@@ -1,0 +1,1859 @@
+{
+ "slug": "super-el-nino-c05",
+ "title": "O trânsito do céu",
+ "formato": "documental",
+ "badge": "CIENCIA",
+ "arco": "investigacao",
+ "durationMs": 85800,
+ "audio": {
+  "narration": "episodes/super-el-nino-c05/audio/narration.mp3",
+  "captions": "episodes/super-el-nino-c05/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/super-el-nino-c05/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "pay": [
+   {
+    "layer": 1,
+    "atMs": 58200
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 1,
+   "title": "O trânsito do céu"
+  },
+  {
+   "id": "altura",
+   "sceneType": "motion",
+   "startMs": 2100,
+   "endMs": 9800,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Barras3D",
+     "props": {
+      "altura": 300,
+      "dados": [
+       {
+        "v": 0.9,
+        "rotulo": "Everest",
+        "texto": "9 km",
+        "cor": "#6F7E92"
+       },
+       {
+        "v": 1.2,
+        "rotulo": "o rio de vento",
+        "texto": "12 km",
+        "cor": "#7FE3F2"
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.56,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "jato",
+   "sceneType": "globe",
+   "startMs": 9800,
+   "endMs": 19600,
+   "camera": [
+    {
+     "atMs": 9700,
+     "lon": -75,
+     "lat": -25,
+     "alt": 1.3,
+     "tilt": 0.1
+    },
+    {
+     "atMs": 19900,
+     "lon": -52,
+     "lat": -27,
+     "alt": 0.8,
+     "tilt": 0.25
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -60,
+     "lat": -20
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 1900,
+     "value": 0.3
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -52,
+      -31
+     ],
+     "text": "Sul do Brasil",
+     "atMs": 10900,
+     "size": 21
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -100,
+       -22
+      ],
+      [
+       -80,
+       -28
+      ],
+      [
+       -60,
+       -27
+      ],
+      [
+       -40,
+       -30
+      ]
+     ],
+     "startMs": 10100,
+     "endMs": 13100,
+     "color": "#7FE3F2"
+    },
+    {
+     "points": [
+      [
+       -100,
+       -24
+      ],
+      [
+       -80,
+       -30
+      ],
+      [
+       -60,
+       -29
+      ],
+      [
+       -40,
+       -32
+      ]
+     ],
+     "startMs": 14100,
+     "endMs": 16500,
+     "color": "#7FE3F2"
+    },
+    {
+     "points": [
+      [
+       -100,
+       -20
+      ],
+      [
+       -80,
+       -26
+      ],
+      [
+       -60,
+       -25
+      ],
+      [
+       -40,
+       -28
+      ]
+     ],
+     "startMs": 17100,
+     "endMs": 19100,
+     "color": "#7FE3F2"
+    }
+   ]
+  },
+  {
+   "id": "tempestade",
+   "sceneType": "photo",
+   "startMs": 19600,
+   "endMs": 25300,
+   "image": "episodes/super-el-nino-c05/broll/raio_rg.jpg",
+   "credit": {
+    "title": "Raio em temporal na cidade do Rio Grande",
+    "author": "Ronaldo Morgado Segundo",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Raio_em_temporal_na_cidade_do_Rio_Grande.jpg",
+    "year": "2017"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.45,
+    "y": 0.4,
+    "scale": 1.3
+   }
+  },
+  {
+   "id": "transito",
+   "sceneType": "maquette",
+   "startMs": 25300,
+   "endMs": 34600,
+   "camera": [
+    {
+     "atMs": 25000,
+     "position": [
+      -2.4,
+      2.1,
+      7.8
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    {
+     "atMs": 34900,
+     "position": [
+      1.0,
+      1.9,
+      6.6
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      6.6,
+      0.06,
+      1.9
+     ],
+     "position": [
+      0,
+      0.03,
+      0.1
+     ],
+     "color": "#1B2028"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.02,
+      0.06
+     ],
+     "position": [
+      -2.8,
+      0.07,
+      0.1
+     ],
+     "color": "#E8D48A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.02,
+      0.06
+     ],
+     "position": [
+      -1.9999999999999998,
+      0.07,
+      0.1
+     ],
+     "color": "#E8D48A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.02,
+      0.06
+     ],
+     "position": [
+      -1.1999999999999997,
+      0.07,
+      0.1
+     ],
+     "color": "#E8D48A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.02,
+      0.06
+     ],
+     "position": [
+      -0.39999999999999947,
+      0.07,
+      0.1
+     ],
+     "color": "#E8D48A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.02,
+      0.06
+     ],
+     "position": [
+      0.40000000000000036,
+      0.07,
+      0.1
+     ],
+     "color": "#E8D48A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.02,
+      0.06
+     ],
+     "position": [
+      1.2000000000000002,
+      0.07,
+      0.1
+     ],
+     "color": "#E8D48A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.02,
+      0.06
+     ],
+     "position": [
+      2.000000000000001,
+      0.07,
+      0.1
+     ],
+     "color": "#E8D48A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.02,
+      0.06
+     ],
+     "position": [
+      2.8000000000000007,
+      0.07,
+      0.1
+     ],
+     "color": "#E8D48A"
+    },
+    {
+     "type": "model",
+     "model": "lp.sedan",
+     "position": [
+      -2.5,
+      0.06,
+      0.55
+     ],
+     "height": 0.42,
+     "rotationY": 1.5707963267948966,
+     "moves": [
+      {
+       "atMs": 25300,
+       "position": [
+        -4.9,
+        0.06,
+        0.55
+       ]
+      },
+      {
+       "atMs": 27700,
+       "position": [
+        -2.5,
+        0.06,
+        0.55
+       ]
+      }
+     ]
+    },
+    {
+     "type": "model",
+     "model": "lp.van",
+     "position": [
+      -1.55,
+      0.06,
+      0.55
+     ],
+     "height": 0.42,
+     "rotationY": 1.5707963267948966,
+     "moves": [
+      {
+       "atMs": 25300,
+       "position": [
+        -3.95,
+        0.06,
+        0.55
+       ]
+      },
+      {
+       "atMs": 27950,
+       "position": [
+        -1.55,
+        0.06,
+        0.55
+       ]
+      }
+     ]
+    },
+    {
+     "type": "model",
+     "model": "lp.suv",
+     "position": [
+      -0.6,
+      0.06,
+      0.55
+     ],
+     "height": 0.42,
+     "rotationY": 1.5707963267948966,
+     "moves": [
+      {
+       "atMs": 25300,
+       "position": [
+        -3.0,
+        0.06,
+        0.55
+       ]
+      },
+      {
+       "atMs": 28200,
+       "position": [
+        -0.6,
+        0.06,
+        0.55
+       ]
+      }
+     ]
+    },
+    {
+     "type": "model",
+     "model": "lp.taxi",
+     "position": [
+      -2.2,
+      0.06,
+      -0.35
+     ],
+     "height": 0.42,
+     "rotationY": 1.5707963267948966,
+     "moves": [
+      {
+       "atMs": 25300,
+       "position": [
+        -4.6,
+        0.06,
+        -0.35
+       ]
+      },
+      {
+       "atMs": 28450,
+       "position": [
+        -2.2,
+        0.06,
+        -0.35
+       ]
+      }
+     ]
+    },
+    {
+     "type": "model",
+     "model": "lp.hatchback_sports",
+     "position": [
+      -1.2,
+      0.06,
+      -0.35
+     ],
+     "height": 0.42,
+     "rotationY": 1.5707963267948966,
+     "moves": [
+      {
+       "atMs": 25300,
+       "position": [
+        -3.5999999999999996,
+        0.06,
+        -0.35
+       ]
+      },
+      {
+       "atMs": 28700,
+       "position": [
+        -1.2,
+        0.06,
+        -0.35
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12,
+      0.9,
+      1.7
+     ],
+     "position": [
+      0.55,
+      0.5,
+      0.1
+     ],
+     "color": "#E0322B",
+     "glow": 0.5
+    },
+    {
+     "type": "panel",
+     "text": "JATO",
+     "position": [
+      0.95,
+      0.8,
+      -0.6
+     ],
+     "width": 1.2,
+     "height": 0.5,
+     "px": 72,
+     "background": "#1D4E73",
+     "border": true,
+     "glow": 0.5,
+     "post": true
+    },
+    {
+     "type": "host",
+     "variant": "aviador",
+     "position": [
+      1.6,
+      0.02,
+      0.7
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "parado"
+      },
+      {
+       "atMs": 25700,
+       "pose": "apontando"
+      }
+     ],
+     "scale": 0.78,
+     "lit": 0.18,
+     "flip": true
+    },
+    {
+     "type": "block",
+     "size": [
+      0.29700000000000004,
+      0,
+      0
+     ],
+     "position": [
+      -2.162,
+      1.55,
+      0.1
+     ],
+     "color": "#8FA6C4",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.396,
+      0,
+      0
+     ],
+     "position": [
+      -1.81,
+      1.693,
+      0.1
+     ],
+     "color": "#8FA6C4",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.341,
+      0,
+      0
+     ],
+     "position": [
+      -1.392,
+      1.605,
+      0.1
+     ],
+     "color": "#8FA6C4",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22000000000000003,
+      0,
+      0
+     ],
+     "position": [
+      -1.0949999999999998,
+      1.495,
+      0.1
+     ],
+     "color": "#8FA6C4",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.24300000000000002,
+      0,
+      0
+     ],
+     "position": [
+      -0.878,
+      1.7,
+      0
+     ],
+     "color": "#7F93B0",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.324,
+      0,
+      0
+     ],
+     "position": [
+      -0.59,
+      1.817,
+      0
+     ],
+     "color": "#7F93B0",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.279,
+      0,
+      0
+     ],
+     "position": [
+      -0.24799999999999994,
+      1.7449999999999999,
+      0
+     ],
+     "color": "#7F93B0",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.18000000000000002,
+      0,
+      0
+     ],
+     "position": [
+      -0.004999999999999949,
+      1.655,
+      0
+     ],
+     "color": "#7F93B0",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.018,
+      0.2,
+      0.018
+     ],
+     "position": [
+      -2.1100000000000003,
+      1.15,
+      0.2
+     ],
+     "color": "#7FD0F2",
+     "shape": "cylinder",
+     "glow": 1.0,
+     "fromMs": 29900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.018,
+      0.2,
+      0.018
+     ],
+     "position": [
+      -1.9400000000000002,
+      1.0299999999999998,
+      0.30000000000000004
+     ],
+     "color": "#7FD0F2",
+     "shape": "cylinder",
+     "glow": 1.0,
+     "fromMs": 29900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.018,
+      0.2,
+      0.018
+     ],
+     "position": [
+      -1.77,
+      0.9099999999999999,
+      0.2
+     ],
+     "color": "#7FD0F2",
+     "shape": "cylinder",
+     "glow": 1.0,
+     "fromMs": 29900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.018,
+      0.2,
+      0.018
+     ],
+     "position": [
+      -1.6,
+      1.15,
+      0.30000000000000004
+     ],
+     "color": "#7FD0F2",
+     "shape": "cylinder",
+     "glow": 1.0,
+     "fromMs": 29900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.018,
+      0.2,
+      0.018
+     ],
+     "position": [
+      -1.4300000000000002,
+      1.0299999999999998,
+      0.2
+     ],
+     "color": "#7FD0F2",
+     "shape": "cylinder",
+     "glow": 1.0,
+     "fromMs": 29900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.018,
+      0.2,
+      0.018
+     ],
+     "position": [
+      -1.26,
+      0.9099999999999999,
+      0.30000000000000004
+     ],
+     "color": "#7FD0F2",
+     "shape": "cylinder",
+     "glow": 1.0,
+     "fromMs": 29900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.018,
+      0.2,
+      0.018
+     ],
+     "position": [
+      -1.09,
+      1.15,
+      0.2
+     ],
+     "color": "#7FD0F2",
+     "shape": "cylinder",
+     "glow": 1.0,
+     "fromMs": 29900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.018,
+      0.2,
+      0.018
+     ],
+     "position": [
+      -0.925,
+      1.3,
+      0.2
+     ],
+     "color": "#7FD0F2",
+     "shape": "cylinder",
+     "glow": 1.0,
+     "fromMs": 29900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.018,
+      0.2,
+      0.018
+     ],
+     "position": [
+      -0.755,
+      1.1800000000000002,
+      0.30000000000000004
+     ],
+     "color": "#7FD0F2",
+     "shape": "cylinder",
+     "glow": 1.0,
+     "fromMs": 29900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.018,
+      0.2,
+      0.018
+     ],
+     "position": [
+      -0.585,
+      1.06,
+      0.2
+     ],
+     "color": "#7FD0F2",
+     "shape": "cylinder",
+     "glow": 1.0,
+     "fromMs": 29900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.018,
+      0.2,
+      0.018
+     ],
+     "position": [
+      -0.415,
+      1.3,
+      0.30000000000000004
+     ],
+     "color": "#7FD0F2",
+     "shape": "cylinder",
+     "glow": 1.0,
+     "fromMs": 29900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.018,
+      0.2,
+      0.018
+     ],
+     "position": [
+      -0.245,
+      1.1800000000000002,
+      0.2
+     ],
+     "color": "#7FD0F2",
+     "shape": "cylinder",
+     "glow": 1.0,
+     "fromMs": 29900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.018,
+      0.2,
+      0.018
+     ],
+     "position": [
+      -0.07499999999999996,
+      1.06,
+      0.30000000000000004
+     ],
+     "color": "#7FD0F2",
+     "shape": "cylinder",
+     "glow": 1.0,
+     "fromMs": 29900
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     7.0,
+     3.2
+    ],
+    "color": "#2E3A2E"
+   },
+   "mood": {
+    "ambient": 0.45,
+    "focus": [
+     0,
+     0.8,
+     0
+    ],
+    "angle": 0.66
+   },
+   "fov": 32,
+   "blur": 1.1
+  },
+  {
+   "id": "amazonia",
+   "sceneType": "globe",
+   "startMs": 34600,
+   "endMs": 41300,
+   "camera": [
+    {
+     "atMs": 34400,
+     "lon": -62,
+     "lat": -5,
+     "alt": 1.0,
+     "tilt": 0.15
+    },
+    {
+     "atMs": 41500,
+     "lon": -63,
+     "lat": -12,
+     "alt": 0.85,
+     "tilt": 0.2
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -60,
+     "lat": -10
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 1900,
+     "value": 0.35
+    }
+   ],
+   "brazilDetail": true,
+   "pins": [
+    {
+     "at": [
+      -62,
+      -4
+     ],
+     "text": "Amazônia",
+     "atMs": 38700,
+     "size": 21,
+     "side": "left"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -60,
+       -4
+      ],
+      [
+       -65,
+       -11
+      ],
+      [
+       -63,
+       -18
+      ]
+     ],
+     "startMs": 38900,
+     "endMs": 41100,
+     "color": "#7FE3A2"
+    }
+   ]
+  },
+  {
+   "id": "andes",
+   "sceneType": "photo",
+   "startMs": 41300,
+   "endMs": 43900,
+   "image": "episodes/super-el-nino-c05/broll/iss058e006004.jpg",
+   "credit": {
+    "title": "Argentina, Chile e os Andes, da Estação Espacial",
+    "author": "NASA",
+    "source": "NASA Images",
+    "license": "Public domain",
+    "url": "https://images.nasa.gov/details/iss058e006004",
+    "year": "2019"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.6,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.7,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "mangueira",
+   "sceneType": "globe",
+   "startMs": 43900,
+   "endMs": 51300,
+   "camera": [
+    {
+     "atMs": 43700,
+     "lon": -61,
+     "lat": -16,
+     "alt": 0.95,
+     "tilt": 0.2
+    },
+    {
+     "atMs": 51500,
+     "lon": -56,
+     "lat": -24,
+     "alt": 0.7,
+     "tilt": 0.3
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -60,
+     "lat": -10
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 1900,
+     "value": 0.35
+    }
+   ],
+   "brazilDetail": true,
+   "pins": [
+    {
+     "at": [
+      -54,
+      -28
+     ],
+     "text": "Sul",
+     "atMs": 45100,
+     "size": 21
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -60,
+       -4
+      ],
+      [
+       -65,
+       -11
+      ],
+      [
+       -63,
+       -18
+      ],
+      [
+       -58,
+       -24
+      ],
+      [
+       -53,
+       -28
+      ]
+     ],
+     "startMs": 43900,
+     "endMs": 46500,
+     "color": "#7FE3A2"
+    },
+    {
+     "points": [
+      [
+       -58,
+       -4
+      ],
+      [
+       -63,
+       -11
+      ],
+      [
+       -61,
+       -18
+      ],
+      [
+       -56,
+       -24
+      ],
+      [
+       -51,
+       -28
+      ]
+     ],
+     "startMs": 46900,
+     "endMs": 50100,
+     "color": "#7FE3A2"
+    }
+   ]
+  },
+  {
+   "id": "etapas",
+   "sceneType": "motion",
+   "startMs": 51300,
+   "endMs": 57900,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Etapas",
+     "props": {
+      "titulo": "A RECEITA",
+      "passos": [
+       {
+        "rotulo": "vento em cima",
+        "emMs": 300,
+        "conteudo": {
+         "$": "camadas",
+         "itens": [
+          {
+           "piece": "FotoImpressa",
+           "props": {
+            "largura": 216,
+            "altura": 140,
+            "presa": "nada",
+            "children": {
+             "$": "foto",
+             "src": "episodes/super-el-nino-c05/broll/iss074e0573450.jpg",
+             "credit": {
+              "title": "Sistema de nuvens no Pacífico Sul, visto da Estação Espacial",
+              "author": "NASA",
+              "source": "NASA",
+              "license": "Domínio público",
+              "url": "https://images.nasa.gov/details/iss074e0573450",
+              "year": "2026"
+             },
+             "x": 0.5,
+             "y": 0.5,
+             "zoom": 1
+            }
+           },
+           "x": 0.103125,
+           "y": 0.19722222222222222,
+           "scale": 1
+          }
+         ]
+        }
+       },
+       {
+        "rotulo": "água embaixo",
+        "emMs": 2200,
+        "conteudo": {
+         "$": "camadas",
+         "itens": [
+          {
+           "piece": "FotoImpressa",
+           "props": {
+            "largura": 216,
+            "altura": 140,
+            "presa": "nada",
+            "children": {
+             "$": "foto",
+             "src": "episodes/super-el-nino-c05/broll/iss058e006004.jpg",
+             "credit": {
+              "title": "Argentina, Chile e os Andes, da Estação Espacial",
+              "author": "NASA",
+              "source": "NASA Images",
+              "license": "Public domain",
+              "url": "https://images.nasa.gov/details/iss058e006004",
+              "year": "2019"
+             },
+             "x": 0.6,
+             "y": 0.7,
+             "zoom": 1
+            }
+           },
+           "x": 0.103125,
+           "y": 0.19722222222222222,
+           "scale": 1
+          }
+         ]
+        }
+       },
+       {
+        "rotulo": "frente parada",
+        "emMs": 4600,
+        "conteudo": {
+         "$": "camadas",
+         "itens": [
+          {
+           "piece": "FotoImpressa",
+           "props": {
+            "largura": 216,
+            "altura": 140,
+            "presa": "nada",
+            "children": {
+             "$": "foto",
+             "src": "episodes/super-el-nino-c05/broll/rajada.jpg",
+             "credit": {
+              "title": "Frente de rajada 04-10-2023 2",
+              "author": "Erik dos Santos",
+              "source": "Wikimedia Commons",
+              "license": "CC0",
+              "url": "https://commons.wikimedia.org/wiki/File:Frente_de_rajada_04-10-2023_2.jpg",
+              "year": "2023"
+             },
+             "x": 0.5,
+             "y": 0.4,
+             "zoom": 1
+            }
+           },
+           "x": 0.103125,
+           "y": 0.19722222222222222,
+           "scale": 1
+          }
+         ]
+        }
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.05
+    }
+   ]
+  },
+  {
+   "id": "rua",
+   "sceneType": "photo",
+   "startMs": 57900,
+   "endMs": 61900,
+   "image": "episodes/super-el-nino-c05/broll/abc_resgate.jpg",
+   "credit": {
+    "title": "Chuvas no ABC (46630025224)",
+    "author": "Governo do Estado de São Paulo",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chuvas_no_ABC_(46630025224).jpg",
+    "year": "2019"
+   },
+   "from": {
+    "x": 0.45,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.35,
+    "y": 0.5,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "trava",
+   "sceneType": "photo",
+   "startMs": 61900,
+   "endMs": 66100,
+   "image": "episodes/super-el-nino-c05/broll/transito.jpg",
+   "credit": {
+    "title": "Avenida Paulista em uma dia movimentado de Julho de 2025",
+    "author": "Boaventuravinicius",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Avenida_Paulista_em_uma_dia_movimentado_de_Julho_de_2025.jpg",
+    "year": "2025"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.7,
+    "scale": 1.4
+   }
+  },
+  {
+   "id": "lama",
+   "sceneType": "photo",
+   "startMs": 66100,
+   "endMs": 68100,
+   "image": "episodes/super-el-nino-c05/broll/abc_lama.jpg",
+   "credit": {
+    "title": "Chuvas no ABC (46630026204)",
+    "author": "Governo do Estado de São Paulo",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chuvas_no_ABC_(46630026204).jpg",
+    "year": "2019"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.2
+   }
+  },
+  {
+   "id": "conta",
+   "sceneType": "motion",
+   "startMs": 68100,
+   "endMs": 71600,
+   "background": "papel",
+   "layers": [
+    {
+     "piece": "ListaRiscada",
+     "props": {
+      "largura": 640,
+      "itens": [
+       {
+        "texto": "Um pouco mais, todo dia",
+        "emMs": 200,
+        "riscaMs": 2400
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.3
+    }
+   ]
+  },
+  {
+   "id": "torneira",
+   "sceneType": "maquette",
+   "startMs": 71600,
+   "endMs": 80100,
+   "camera": [
+    {
+     "atMs": 71300,
+     "position": [
+      -1.9,
+      1.7,
+      6.4
+     ],
+     "target": [
+      0,
+      0.95,
+      0
+     ]
+    },
+    {
+     "atMs": 80400,
+     "position": [
+      1.1,
+      1.5,
+      5.4
+     ],
+     "target": [
+      0,
+      0.95,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.09,
+      1.6,
+      0.09
+     ],
+     "position": [
+      -0.9,
+      0.82,
+      0
+     ],
+     "color": "#AEB6C2",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.2,
+      0.16,
+      0.16
+     ],
+     "position": [
+      -0.4,
+      1.6,
+      0
+     ],
+     "color": "#AEB6C2"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.3,
+      0.07
+     ],
+     "position": [
+      0.12,
+      1.47,
+      0
+     ],
+     "color": "#AEB6C2",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.08,
+      0.08
+     ],
+     "position": [
+      -0.4,
+      1.78,
+      0
+     ],
+     "color": "#D8301F"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      0,
+      0
+     ],
+     "position": [
+      0.12,
+      1.2,
+      0
+     ],
+     "color": "#7FD0F2",
+     "shape": "sphere",
+     "glow": 1.2,
+     "moves": [
+      {
+       "atMs": 75100,
+       "position": [
+        0.12,
+        1.3,
+        0
+       ]
+      },
+      {
+       "atMs": 75600,
+       "position": [
+        0.12,
+        0.1,
+        0
+       ]
+      }
+     ],
+     "fromMs": 75100,
+     "untilMs": 75650
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      0,
+      0
+     ],
+     "position": [
+      0.12,
+      1.2,
+      0
+     ],
+     "color": "#7FD0F2",
+     "shape": "sphere",
+     "glow": 1.2,
+     "moves": [
+      {
+       "atMs": 76100,
+       "position": [
+        0.12,
+        1.3,
+        0
+       ]
+      },
+      {
+       "atMs": 76600,
+       "position": [
+        0.12,
+        0.1,
+        0
+       ]
+      }
+     ],
+     "fromMs": 76100,
+     "untilMs": 76650
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      0,
+      0
+     ],
+     "position": [
+      0.12,
+      1.2,
+      0
+     ],
+     "color": "#7FD0F2",
+     "shape": "sphere",
+     "glow": 1.2,
+     "moves": [
+      {
+       "atMs": 77100,
+       "position": [
+        0.12,
+        1.3,
+        0
+       ]
+      },
+      {
+       "atMs": 77600,
+       "position": [
+        0.12,
+        0.1,
+        0
+       ]
+      }
+     ],
+     "fromMs": 77100,
+     "untilMs": 77650
+    },
+    {
+     "type": "block",
+     "size": [
+      0.13,
+      1.3,
+      0.24
+     ],
+     "position": [
+      0.12,
+      0.68,
+      0
+     ],
+     "color": "#7FD0F2",
+     "shape": "cylinder",
+     "glow": 0.6,
+     "fromMs": 78600
+    },
+    {
+     "type": "block",
+     "size": [
+      1.3,
+      0.06,
+      1.3
+     ],
+     "position": [
+      0.3,
+      0.06,
+      0.2
+     ],
+     "color": "#2F7FB5",
+     "shape": "cylinder",
+     "glow": 0.4,
+     "fromMs": 78800
+    },
+    {
+     "type": "model",
+     "model": "lp.building_a",
+     "position": [
+      0.95,
+      0.02,
+      0.55
+     ],
+     "height": 0.5,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.building_c",
+     "position": [
+      1.35,
+      0.02,
+      0.1
+     ],
+     "height": 0.6,
+     "rotationY": 0
+    },
+    {
+     "type": "host",
+     "variant": "cientista",
+     "position": [
+      -1.65,
+      0.02,
+      0.5
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "apontando"
+      },
+      {
+       "atMs": 78600,
+       "pose": "em_panico"
+      }
+     ],
+     "scale": 0.76,
+     "lit": 0.18
+    }
+   ],
+   "base": {
+    "radius": 2.3,
+    "color": "#2A313B"
+   },
+   "mood": {
+    "ambient": 0.42,
+    "focus": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "fov": 31,
+   "blur": 1.3
+  },
+  {
+   "id": "gigante",
+   "sceneType": "photo",
+   "startMs": 80100,
+   "endMs": 85800,
+   "image": "episodes/super-el-nino-c05/broll/underway.jpg",
+   "credit": {
+    "title": "El Niño Is Underway (1228049 - lrg)",
+    "author": "NASA Earth Observatory/Lauren Dauphin",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:El_Ni%C3%B1o_Is_Underway_%281228049_-_lrg%29.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.55,
+    "y": 0.52,
+    "scale": 1.6
+   },
+   "look": "vivo"
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 2300,
+   "endMs": 6700,
+   "text": "Lá em cima",
+   "position": "top",
+   "size": 42
+  },
+  {
+   "startMs": 8100,
+   "endMs": 9700,
+   "text": "Jato subtropical",
+   "position": "top",
+   "color": "secondary",
+   "size": 40
+  },
+  {
+   "startMs": 13900,
+   "endMs": 19300,
+   "text": "O calor engorda o jato",
+   "size": 44
+  },
+  {
+   "startMs": 21800,
+   "endMs": 25100,
+   "text": "Alimenta a tempestade",
+   "eyebrow": "Rio Grande (RS)",
+   "size": 44
+  },
+  {
+   "startMs": 25900,
+   "endMs": 29500,
+   "text": "Segura a frente fria",
+   "size": 42
+  },
+  {
+   "startMs": 30100,
+   "endMs": 34300,
+   "text": "Chove no mesmo lugar",
+   "size": 42
+  },
+  {
+   "startMs": 35100,
+   "endMs": 38100,
+   "text": "Falta a água",
+   "size": 46
+  },
+  {
+   "startMs": 38900,
+   "endMs": 41100,
+   "text": "Outro corredor de vento",
+   "size": 42
+  },
+  {
+   "startMs": 45100,
+   "endMs": 47900,
+   "text": "Uma mangueira",
+   "color": "secondary",
+   "size": 48
+  },
+  {
+   "startMs": 48300,
+   "endMs": 51100,
+   "text": "E ela ganha força",
+   "size": 46
+  },
+  {
+   "startMs": 58300,
+   "endMs": 61700,
+   "text": "Assim ele alaga a sua rua",
+   "eyebrow": "ABC paulista · foto de 2019",
+   "color": "secondary",
+   "size": 42
+  },
+  {
+   "startMs": 62300,
+   "endMs": 65900,
+   "text": "O trânsito do céu",
+   "eyebrow": "São Paulo · foto de 2025",
+   "size": 46
+  },
+  {
+   "startMs": 72000,
+   "endMs": 76700,
+   "text": "Paulo Nobre",
+   "eyebrow": "Climatologista, Inpe",
+   "position": "top",
+   "size": 42
+  },
+  {
+   "startMs": 78500,
+   "endMs": 79900,
+   "text": "Abriu a torneira",
+   "position": "top",
+   "size": 42
+  },
+  {
+   "startMs": 82500,
+   "endMs": 85500,
+   "text": "Gigante quanto?",
+   "eyebrow": "Mapa da Nasa, 2026",
+   "size": 50
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "impacto",
+   "atMs": 4900,
+   "volume": 0.7
+  },
+  {
+   "id": "vento",
+   "atMs": 9900,
+   "durationMs": 9500
+  },
+  {
+   "id": "impacto",
+   "atMs": 21800,
+   "volume": 0.8
+  },
+  {
+   "id": "clique",
+   "atMs": 27700
+  },
+  {
+   "id": "impacto",
+   "atMs": 29900,
+   "volume": 0.7
+  },
+  {
+   "id": "vento",
+   "atMs": 38900,
+   "durationMs": 11000,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 51600
+  },
+  {
+   "id": "clique",
+   "atMs": 53500
+  },
+  {
+   "id": "clique",
+   "atMs": 55900
+  },
+  {
+   "id": "subida",
+   "atMs": 56500,
+   "durationMs": 1600
+  },
+  {
+   "id": "impacto",
+   "atMs": 58200
+  },
+  {
+   "id": "impacto",
+   "atMs": 64000,
+   "volume": 0.7
+  },
+  {
+   "id": "clique",
+   "atMs": 70500
+  },
+  {
+   "id": "clique",
+   "atMs": 75600
+  },
+  {
+   "id": "clique",
+   "atMs": 76600
+  },
+  {
+   "id": "impacto",
+   "atMs": 78600
+  },
+  {
+   "id": "impacto",
+   "atMs": 82800
+  }
+ ],
+ "overlays": [],
+ "sfx": []
+}

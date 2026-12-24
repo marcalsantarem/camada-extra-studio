@@ -1,0 +1,972 @@
+{
+ "slug": "super-el-nino-c01",
+ "title": "Quatro estados na mesma segunda",
+ "formato": "documental",
+ "badge": "CIENCIA",
+ "arco": "investigacao",
+ "durationMs": 55100,
+ "audio": {
+  "narration": "episodes/super-el-nino-c01/audio/narration.mp3",
+  "captions": "episodes/super-el-nino-c01/audio/captions.json",
+  "delayMs": 0,
+  "ambience": "episodes/super-el-nino-c01/audio/ambiente.wav"
+ },
+ "layers": {
+  "lightAt": [
+   27500,
+   30400,
+   33000,
+   35900
+  ]
+ },
+ "scenes": [
+  {
+   "id": "igreja",
+   "sceneType": "photo",
+   "startMs": 0,
+   "endMs": 3000,
+   "image": "episodes/super-el-nino-c01/broll/eldo_igreja.jpg",
+   "credit": {
+    "title": "RETRATOS DA ENCHENTE EM ELDORADO (VILA ITAPEÚNA) - IGREJA (6066002841)",
+    "author": "Jônatas Cunha",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:RETRATOS_DA_ENCHENTE_EM_ELDORADO_(VILA_ITAPE%C3%9ANA)_-_IGREJA_(6066002841).jpg",
+    "year": "2011"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.22
+   }
+  },
+  {
+   "id": "rio",
+   "sceneType": "photo",
+   "startMs": 3000,
+   "endMs": 9300,
+   "image": "episodes/super-el-nino-c01/broll/eldo_agua.jpg",
+   "credit": {
+    "title": "RETRATOS DA ENCHENTE EM ELDORADO (VILA ITAPEÚNA) - ENTRADA DA VILA ITAPEÚNA (6066558316)",
+    "author": "Jônatas Cunha",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:RETRATOS_DA_ENCHENTE_EM_ELDORADO_(VILA_ITAPE%C3%9ANA)_-_ENTRADA_DA_VILA_ITAPE%C3%9ANA_(6066558316).jpg",
+    "year": "2011"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.6,
+    "scale": 1.3
+   }
+  },
+  {
+   "id": "familias",
+   "sceneType": "photo",
+   "startMs": 9300,
+   "endMs": 12800,
+   "image": "episodes/super-el-nino-c01/broll/eldo_gente.jpg",
+   "credit": {
+    "title": "RETRATOS DA ENCHENTE EM ELDORADO (VILA ITAPEÚNA) - DESOLAÇÃO (6070802165)",
+    "author": "Jônatas Cunha",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:RETRATOS_DA_ENCHENTE_EM_ELDORADO_(VILA_ITAPE%C3%9ANA)_-_DESOLA%C3%87%C3%83O_(6070802165).jpg"
+   },
+   "from": {
+    "x": 0.45,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.55,
+    "y": 0.6,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "quatro",
+   "sceneType": "motion",
+   "startMs": 12800,
+   "endMs": 22600,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Mapa",
+     "props": {
+      "tema": "satelite",
+      "inclina": 26,
+      "camera": [
+       {
+        "atMs": 0,
+        "lon": -49,
+        "lat": -24,
+        "graus": 24
+       },
+       {
+        "atMs": 9500,
+        "lon": -51,
+        "lat": -27,
+        "graus": 27
+       }
+      ],
+      "pinos": [
+       {
+        "em": [
+         -48.1,
+         -24.5
+        ],
+        "texto": "São Paulo",
+        "emMs": 150
+       },
+       {
+        "em": [
+         -52.9,
+         -25.2
+        ],
+        "texto": "Paraná",
+        "emMs": 1900
+       },
+       {
+        "em": [
+         -50.4,
+         -27.2
+        ],
+        "texto": "Santa Catarina",
+        "emMs": 3500
+       },
+       {
+        "em": [
+         -53.2,
+         -29.7
+        ],
+        "texto": "Rio Grande do Sul",
+        "emMs": 5400
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "pacifico",
+   "sceneType": "globe",
+   "startMs": 22600,
+   "endMs": 27400,
+   "camera": [
+    {
+     "atMs": 22400,
+     "lon": -52,
+     "lat": -24,
+     "alt": 0.9,
+     "tilt": 0.1
+    },
+    {
+     "atMs": 24500,
+     "lon": -90,
+     "lat": -14,
+     "alt": 1.8,
+     "tilt": 0.05
+    },
+    {
+     "atMs": 27600,
+     "lon": -140,
+     "lat": -2,
+     "alt": 2.2,
+     "tilt": 0
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -110,
+     "lat": -15
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 0,
+     "value": 0.35
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "photo",
+   "startMs": 27400,
+   "endMs": 30300,
+   "image": "episodes/super-el-nino-c01/broll/abc_bote.jpg",
+   "credit": {
+    "title": "Chuvas no ABC (46438204955)",
+    "author": "Governo do Estado de São Paulo",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chuvas_no_ABC_(46438204955).jpg",
+    "year": "2019"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.55,
+    "y": 0.25,
+    "scale": 1.3
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "photo",
+   "startMs": 30300,
+   "endMs": 32900,
+   "image": "episodes/super-el-nino-c01/broll/underway.jpg",
+   "credit": {
+    "title": "El Niño Is Underway (1228049 - lrg)",
+    "author": "NASA Earth Observatory/Lauren Dauphin",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:El_Ni%C3%B1o_Is_Underway_%281228049_-_lrg%29.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.15
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "q3",
+   "sceneType": "maquette",
+   "startMs": 32900,
+   "endMs": 35700,
+   "camera": [
+    {
+     "atMs": 32600,
+     "position": [
+      -1.2,
+      1.3,
+      4.6
+     ],
+     "target": [
+      0,
+      0.75,
+      0
+     ]
+    },
+    {
+     "atMs": 36000,
+     "position": [
+      0.6,
+      1.3,
+      3.9
+     ],
+     "target": [
+      0,
+      0.75,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      2.0,
+      0.5,
+      1.0
+     ],
+     "position": [
+      0,
+      0.27,
+      0
+     ],
+     "color": "#6B4A2C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.16,
+      0,
+      0
+     ],
+     "position": [
+      -0.6,
+      0.664,
+      0.2
+     ],
+     "color": "#D8301F",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      0.05,
+      0.08
+     ],
+     "position": [
+      -0.6,
+      0.8160000000000001,
+      0.2
+     ],
+     "color": "#2E7D3A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.16,
+      0,
+      0
+     ],
+     "position": [
+      -0.25,
+      0.664,
+      0.3
+     ],
+     "color": "#D8301F",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      0.05,
+      0.08
+     ],
+     "position": [
+      -0.25,
+      0.8160000000000001,
+      0.3
+     ],
+     "color": "#2E7D3A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.16,
+      0,
+      0
+     ],
+     "position": [
+      0.12,
+      0.664,
+      0.22
+     ],
+     "color": "#D8301F",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      0.05,
+      0.08
+     ],
+     "position": [
+      0.12,
+      0.8160000000000001,
+      0.22
+     ],
+     "color": "#2E7D3A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.16,
+      0,
+      0
+     ],
+     "position": [
+      0.48,
+      0.664,
+      0.3
+     ],
+     "color": "#D8301F",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      0.05,
+      0.08
+     ],
+     "position": [
+      0.48,
+      0.8160000000000001,
+      0.3
+     ],
+     "color": "#2E7D3A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.16,
+      0,
+      0
+     ],
+     "position": [
+      -0.42,
+      0.664,
+      -0.1
+     ],
+     "color": "#D8301F",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      0.05,
+      0.08
+     ],
+     "position": [
+      -0.42,
+      0.8160000000000001,
+      -0.1
+     ],
+     "color": "#2E7D3A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.16,
+      0,
+      0
+     ],
+     "position": [
+      -0.05,
+      0.664,
+      -0.08
+     ],
+     "color": "#D8301F",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      0.05,
+      0.08
+     ],
+     "position": [
+      -0.05,
+      0.8160000000000001,
+      -0.08
+     ],
+     "color": "#2E7D3A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.16,
+      0,
+      0
+     ],
+     "position": [
+      0.32,
+      0.664,
+      -0.1
+     ],
+     "color": "#D8301F",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      0.05,
+      0.08
+     ],
+     "position": [
+      0.32,
+      0.8160000000000001,
+      -0.1
+     ],
+     "color": "#2E7D3A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.16,
+      0,
+      0
+     ],
+     "position": [
+      -0.2,
+      0.9440000000000001,
+      0.1
+     ],
+     "color": "#D8301F",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      0.05,
+      0.08
+     ],
+     "position": [
+      -0.2,
+      1.096,
+      0.1
+     ],
+     "color": "#2E7D3A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.16,
+      0,
+      0
+     ],
+     "position": [
+      0.14,
+      0.9440000000000001,
+      0.1
+     ],
+     "color": "#D8301F",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      0.05,
+      0.08
+     ],
+     "position": [
+      0.14,
+      1.096,
+      0.1
+     ],
+     "color": "#2E7D3A",
+     "shape": "cylinder"
+    }
+   ],
+   "base": {
+    "radius": 1.9,
+    "color": "#2E3A2E"
+   },
+   "mood": {
+    "ambient": 0.4,
+    "focus": [
+     0,
+     0.7,
+     0
+    ]
+   },
+   "fov": 30,
+   "blur": 1.6
+  },
+  {
+   "id": "promessa",
+   "sceneType": "maquette",
+   "startMs": 35700,
+   "endMs": 40900,
+   "camera": [
+    {
+     "atMs": 35400,
+     "position": [
+      1.6,
+      1.5,
+      7.4
+     ],
+     "target": [
+      0.8,
+      1.1,
+      0
+     ]
+    },
+    {
+     "atMs": 41200,
+     "position": [
+      0.5,
+      1.7,
+      6.2
+     ],
+     "target": [
+      0.8,
+      1.1,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "panel",
+     "text": "AUGE",
+     "position": [
+      -0.75,
+      1.0,
+      0
+     ],
+     "width": 1.3,
+     "height": 0.7,
+     "px": 101,
+     "background": "#8E2B2B",
+     "border": true,
+     "glow": 0.3,
+     "post": true
+    },
+    {
+     "type": "host",
+     "variant": "detetive",
+     "position": [
+      0.55,
+      0.02,
+      0.4
+     ],
+     "poses": [
+      {
+       "atMs": 0,
+       "pose": "parado"
+      },
+      {
+       "atMs": 37200,
+       "pose": "apontando"
+      }
+     ],
+     "scale": 0.86,
+     "lit": 0.1,
+     "flip": true
+    }
+   ],
+   "base": {
+    "radius": 2.2,
+    "color": "#242A33"
+   },
+   "mood": {
+    "level": [
+     {
+      "atMs": 35600,
+      "value": 0.02
+     },
+     {
+      "atMs": 36000,
+      "value": 1
+     }
+    ],
+    "ambient": 0.24,
+    "beam": 0.22,
+    "focus": [
+     -0.2,
+     1,
+     0
+    ]
+   },
+   "fov": 30,
+   "blur": 1.4,
+   "focusAt": [
+    0,
+    1.1,
+    0
+   ]
+  },
+  {
+   "id": "titulo",
+   "sceneType": "motion",
+   "startMs": 40900,
+   "endMs": 46400,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "TituloTrailer",
+     "props": {
+      "texto": "SUPER EL NIÑO",
+      "sub": "2026",
+      "corpo": 120
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "Chuva",
+     "props": {
+      "qtd": 70
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "viagem",
+   "sceneType": "globe",
+   "startMs": 46400,
+   "endMs": 52300,
+   "camera": [
+    {
+     "atMs": 46300,
+     "lon": -50,
+     "lat": -24,
+     "alt": 1.0,
+     "tilt": 0.1
+    },
+    {
+     "atMs": 49000,
+     "lon": -64,
+     "lat": -16,
+     "alt": 1.5,
+     "tilt": 0.1
+    },
+    {
+     "atMs": 52500,
+     "lon": -79,
+     "lat": -6,
+     "alt": 0.55,
+     "tilt": 0.3
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -60,
+     "lat": -10
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 0,
+     "value": 0.25
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -46.6,
+      -23.5
+     ],
+     "text": "Sudeste",
+     "atMs": 46600,
+     "size": 21,
+     "untilMs": 49000
+    },
+    {
+     "at": [
+      -80,
+      -5.5
+     ],
+     "text": "Peru",
+     "atMs": 50400,
+     "size": 21,
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "id": "deserto",
+   "sceneType": "photo",
+   "startMs": 52300,
+   "endMs": 55100,
+   "image": "episodes/super-el-nino-c01/broll/olmos2.jpg",
+   "credit": {
+    "title": "Desert al Districte d'Olmos des de la Panamericana Norte02",
+    "author": "Pitxiquin",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Desert_al_Districte_d%27Olmos_des_de_la_Panamericana_Norte02.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.6,
+    "scale": 1.25
+   },
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 250,
+   "endMs": 2900,
+   "text": "14 dez 2026",
+   "eyebrow": "Eldorado (SP) · foto: 2011",
+   "size": 56
+  },
+  {
+   "startMs": 3200,
+   "endMs": 9000,
+   "text": "O rio subiu 9 metros",
+   "eyebrow": "Vale do Ribeira · foto de 2011",
+   "size": 46
+  },
+  {
+   "startMs": 9600,
+   "endMs": 12600,
+   "text": "54 famílias",
+   "eyebrow": "Foto: 2011",
+   "size": 52
+  },
+  {
+   "startMs": 20200,
+   "endMs": 22400,
+   "text": "Quatro estados",
+   "position": "top",
+   "size": 44
+  },
+  {
+   "startMs": 24400,
+   "endMs": 27100,
+   "text": "Oceano Pacífico",
+   "size": 48
+  },
+  {
+   "startMs": 27500,
+   "endMs": 30200,
+   "text": "Como um mar alaga a sua rua?",
+   "position": "top",
+   "size": 36
+  },
+  {
+   "startMs": 30400,
+   "endMs": 32800,
+   "text": "O mais forte da história?",
+   "position": "top",
+   "size": 36
+  },
+  {
+   "startMs": 33000,
+   "endMs": 35500,
+   "text": "E o tomate?",
+   "position": "top",
+   "size": 40
+  },
+  {
+   "startMs": 37000,
+   "endMs": 40700,
+   "text": "Não é o pior dia?",
+   "eyebrow": "Guarde essa",
+   "eyebrowColor": "accent",
+   "position": "free",
+   "x": 760,
+   "y": 230,
+   "size": 40
+  },
+  {
+   "startMs": 52600,
+   "endMs": 54900,
+   "text": "Quase nunca chove",
+   "eyebrow": "Norte do Peru",
+   "size": 46
+  }
+ ],
+ "sounds": [
+  {
+   "id": "impacto",
+   "atMs": 0
+  },
+  {
+   "id": "vento",
+   "atMs": 200,
+   "durationMs": 8000,
+   "volume": 0.7
+  },
+  {
+   "id": "impacto",
+   "atMs": 6300,
+   "volume": 0.7
+  },
+  {
+   "id": "clique",
+   "atMs": 13000
+  },
+  {
+   "id": "clique",
+   "atMs": 14700
+  },
+  {
+   "id": "clique",
+   "atMs": 16300
+  },
+  {
+   "id": "clique",
+   "atMs": 18200
+  },
+  {
+   "id": "impacto",
+   "atMs": 20200,
+   "volume": 0.7
+  },
+  {
+   "id": "toque",
+   "atMs": 27500
+  },
+  {
+   "id": "toque",
+   "atMs": 30400
+  },
+  {
+   "id": "toque",
+   "atMs": 33000
+  },
+  {
+   "id": "subida",
+   "atMs": 34200,
+   "durationMs": 1600
+  },
+  {
+   "id": "impacto",
+   "atMs": 35900
+  },
+  {
+   "id": "impacto",
+   "atMs": 41200
+  },
+  {
+   "id": "passagem",
+   "atMs": 49000
+  },
+  {
+   "id": "passagem",
+   "atMs": 12550,
+   "volume": 0.8
+  },
+  {
+   "id": "passagem",
+   "atMs": 52050,
+   "volume": 0.8
+  }
+ ],
+ "overlays": [],
+ "sfx": []
+}
