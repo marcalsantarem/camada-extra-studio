@@ -28,7 +28,7 @@ def CAMPO(neve=None):  # chão que fica branco
 def FAZENDA(neve=None):
     o = [bloco([1.3, .85, 1.0], [-1.7, .46, -.7], "#8E3B2E"), cil(.02, .55, 1.0, [-1.7, 1.15, -.7], "#5B2A22"), bloco([.34, .56, .04], [-1.7, .33, -.18], "#F0E2C4"), modelo("lp.tree_oak", [1.9, .02, -1.0], 1.7), modelo("lp.tree_pine", [2.5, .02, -.6], 1.5)]
     return o + ([cil(.02, .46, .86, [-1.7, 1.24, -.7], NEVE, **({"fromMs": k(neve)} if neve else {}))] if neve is not None else [])
-def RODA(x, z, r=.27): return [bola(.045, [x + r * math.cos(i * math.tau / 14), .3 + r * math.sin(i * math.tau / 14), z], "#2E2018") for i in range(14)] + [bola(.08, [x, .3, z], "#5A3E28"), bloco([2 * r, .035, .03], [x, .3, z], "#4A3022"), bloco([.035, 2 * r, .03], [x, .3, z], "#4A3022")]
+def RODA(x, z, r=.27): return [bola(.045, [x + r * math.cos(i * math.tau / 24), .3 + r * math.sin(i * math.tau / 24), z], "#2E2018") for i in range(24)] + [bola(.08, [x, .3, z], "#5A3E28"), bloco([2 * r, .035, .03], [x, .3, z], "#4A3022"), bloco([.035, 2 * r, .03], [x, .3, z], "#4A3022")]
 def CARROCA(): return [bloco([1.5, .38, .8], [0, .6, 0], "#7A5236"), *[bloco([1.44, h, w], [0, y, 0], "#D8CFBC") for w, h, y in ((.86, .34, .96), (.74, .16, 1.2), (.52, .1, 1.32))], *[o for x in (-.5, .5) for z in (-.5, .5) for o in RODA(x, z)]]
 def FLOCOS(a, b, n=26, cor="#FFFFFF", alto=2.6, sem=1, r=.022):
     g = random.Random(sem); o = []
@@ -108,7 +108,7 @@ c.foto("colheu", 48.0, "arado", (.45, .5, 1.05), (.55, .5, 1.25))
 c.motion("quarto", 51.7, P("AnelBrilho", .5, .5, 1.4, ate=25, durMs=1500, sufixo="%", rotulo="do milho"))
 c.foto("some", 54.2, "weymouth", (.4, .5, 1.05), (.6, .45, 1.2))
 c.foto("sol", 58.7, "solhang", (.5, .5, 1.05), (.5, .5, 1.4), look="vivo")
-c.tx = [T(3.9, 5.3, "7 de junho", size=52), T(5.7, 9.6, "Edward Holyoke", eyebrow="O médico do diário", size=46), T(15.1, 17.8, "30 cm", eyebrow="De gelo", size=60), T(20.5, 24.1, "Perdeu quase tudo", eyebrow="Maio", size=46), T(24.8, 27.6, "Segunda tentativa", size=44), T(42.9, 45.2, "Já vai?", position="top", size=46), T(52.0, 54.0, "Quem levou?", size=46), T(56.4, 58.5, "Ali em cima", size=48)]
+c.tx = [T(3.9, 5.3, "7 de junho", size=52), T(5.7, 9.6, "Edward Holyoke", eyebrow="O médico do diário", size=46), T(15.1, 17.8, "30 cm", eyebrow="De gelo", size=60), T(20.5, 24.1, "Perdeu quase tudo", eyebrow="Maio", size=46), T(24.8, 27.6, "Segunda tentativa", size=44), T(43.0, 45.2, "Já vai?", size=46), T(52.0, 54.0, "Quem levou?", size=46), T(56.4, 58.5, "Ali em cima", size=48)]
 c.so += [S("vento", 10.0, durationMs=4500, volume=.6), S("impacto", 15.1, volume=.6), S("clique", 19.8), S("impacto", 20.4, volume=.5), S("vento", 27.0, durationMs=2500, volume=.7), S("impacto", 27.9, volume=.7), *[S("clique", a) for a in (30.2, 31.0, 31.9)], S("impacto", 36.1, volume=.6), S("impacto", 39.3), S("toque", 42.7), S("passagem", 43.6), S("subida", 55.5, durationMs=1700), S("impacto", 57.3)]
 c.salva()
 
@@ -126,7 +126,7 @@ c.foto("normais", 44.7, "fumaca2", (.5, .5, 1.05), (.5, .45, 1.25))
 c.motion("maio", 48.2, P("Calendario", .5, .56, 1.25, folhas=["MAR", "ABR", "MAI"], durMs=1500, faixa="1816"))
 c.motion("ver", 52.7, P("Lupa", children=c.fig("fumaca", .5, .5, 1.15), onde=caminho((0, [260, 520]), (1600, [560, 330]), (2600, [640, 360]), (4500, [660, 350])), zoom=2.1, raio=190))
 c.maq("caminho", 61.4, [-3.6, 1.7, 6.4], [-2.4, 1.5, 6.0], [.1, 1.0, 0], [SOL(-2.1, 1.2, 0, .5, "#FFC04A", 3.2), bola(.42, [2.1, 1.1, 0], "#2F6FB0"), *[bola(r, [2.1 + a, 1.1 + b, d], "#4C8A45") for r, a, b, d in ((.2, -.12, .16, .26), (.16, .16, -.1, .3), (.12, -.2, -.18, .25))], placa("SOL", [-2.1, .4, .3], .9, .36, 70, TINTA, glow=.5), placa("TERRA", [2.1, .4, .3], .9, .36, 70, TINTA, glow=.5),
-      *[bloco([.08, 1.9, .34], [0, 3.4, -.5 + i * .34], "#A9A39A", moves=[dict(atMs=k(56.0 + i * .12), position=[0, 3.6, -.5 + i * .34]), dict(atMs=k(57.6 + i * .12), position=[0, 1.05, -.5 + i * .34])]) for i in range(4)], EXPL([-.95, .02, .9], (0, "parado"), (56.0, "apontando")), luz([-1.4, 1.4, .8], "#FFC060", 6, 4)], bx(6.0, 2.6), CLARO, fov=31, blur=1.0)
+      *[bloco([.08, 1.9, .34], [0, 3.4, -.5 + i * .34], "#A9A39A", moves=[dict(atMs=k(56.0 + i * .12), position=[0, 3.6, -.5 + i * .34]), dict(atMs=k(57.6 + i * .12), position=[0, 1.05, -.5 + i * .34])]) for i in range(4)], EXPL([-.95, .02, .9], (0, "parado"), (56.0, "apontando")), luz([-1.6, 1.9, -.6], "#FFC060", 3, 4)], bx(6.0, 2.6), CLARO, fov=31, blur=1.0)
 c.foto("panico", 64.3, "martin", (.6, .5, 1.3), (.45, .5, 1.05))
 c.motion("anuncio", 67.6, P("Jornal", manchete="O SOL VAI SE APAGAR", nome="O Correio", data="Verão de 1816", linhaFina="Profecia assusta a Europa"), reconstruction=True)
 c.motion("data", 69.8, P("Calendario", .5, .56, 1.3, folhas=["16", "17", "18"], durMs=1100, faixa="JULHO"))
@@ -144,7 +144,7 @@ c.maq("reza", 25.0, [2.6, 1.7, 6.0], [.4, 1.4, 4.9], [0, .7, 0], [*povo(3, 8, .5
 c.foto("frio", 28.8, "weymouth", (.55, .5, 1.05), (.4, .5, 1.25), look="escuro")
 c.foto("chove", 30.6, "mammatus", (.5, .5, 1.05), (.5, .5, 1.2))
 c.foto("brasa", 33.6, "solverm", (.5, .5, 1.5), (.5, .5, 1.1), look="vivo")
-c.maq("duasvezes", 38.7, [-1.8, 1.4, 5.6], [.2, 1.4, 4.7], [.1, .9, 0], [placa("JULHO", [.95, 1.62, -.4], 1.1, .32, 70, VM, glow=.5), placa("17", [.95, .98, -.4], 1.1, .9, 170, "#EFE8D8", color="#15181E"), host("padrao", [-.7, .02, .2], (0, "parado"), (35.8, "em_panico"), scale=.95, lit=.2), luz([.4, 1.8, .9], "#FFC27A", 5, 4)], rd(2.3), QUENTE, fov=32, blur=1.3)
+c.maq("duasvezes", 38.7, [-1.8, 1.4, 5.6], [.2, 1.4, 4.7], [.1, .9, 0], [placa("17 JUL", [.95, 1.2, -.4], 1.5, .7, 110, "#EFE8D8", color="#15181E"), host("padrao", [-.7, .02, .2], (0, "parado"), (35.8, "em_panico"), scale=.95, lit=.2), luz([.4, 1.8, .9], "#FFC27A", 5, 4)], rd(2.3), QUENTE, fov=32, blur=1.3)
 c.maq("dia18", 46.2, [-1.2, 1.4, 7.0], [1.0, 1.4, 6.6], [0, 1.1, 0], [*ALDEIA("#BFB6A6"), SOL(0, 0, 0, .38, "#FFC04A", 3.4, moves=[dict(atMs=k(39.9 + i * .52), position=[-3.0 + i * .6, .25 + 2.3 * math.sin(math.pi * i / 10), -1.6]) for i in range(11)]), modelo("lp.tree_oak", [2.4, .02, -.4], 1.4), modelo("lp.tree_pine", [-2.5, .02, .1], 1.4)], bx(6.4, 3.4, GRAMA), dict(CLARO, background="#4A6C88"), fov=31, blur=1.0, reconstruction=True)
 c.foto("acabou", 50.5, "lago", (.4, .5, 1.05), (.6, .5, 1.2))
 c.globo("suica", 53.4, gc((50, 9, 45, .8, .1), (53.6, 6.6, 46.4, .32, .25)), (15, 15), clouds=lv((0, .3)), exposure=1.0, pins=[pin(GENEBRA, "Genebra", 51.2)])
