@@ -12,6 +12,8 @@ Guarde essa: o culpado já tinha agido um ano antes. Do outro lado do planeta. E
 Mil oitocentos e dezesseis ficou conhecido como o ano sem verão. As pessoas viram o estrago. Tentaram adivinhar a causa. E erraram feio.
 Então vamos fazer o que ninguém conseguiu naquela época. Seguir as pistas. A primeira tem trinta centímetros... e está pendurada num telhado.
 
+Na tela: neve (photo) · norte (globe) · cidade (photo) · porta (maquette) · q_sol (photo) · q_fim (photo) · q_frank (photo) · promessa (motion) · cem (motion) · ano (motion) · estrago (photo) · erraram (motion) · pistas (motion) · telhado (photo)
+
 ## Cap. 2 — Gelo ao meio-dia (contexto)
 
 Nova Inglaterra, nordeste dos Estados Unidos. Sete de junho. Um médico chamado Edward Holyoke anota o tempo, como sempre faz. Só que hoje ele escreve: chão congelado, rajadas de neve o dia todo. E pingentes de gelo de trinta centímetros. Na sombra, ao meio-dia.
@@ -20,6 +22,8 @@ Teve geada em junho, em julho e em agosto.
 E o pior é que o calor aparecia. Num dia, trinta e cinco graus. Poucas horas depois, quase zero. É o amigo que confirma presença, chega, e vai embora antes do bolo.
 Quem replantou colheu quase nada. Do milho que sobrou, só um quarto prestava para comer.
 Mas um verão não some sozinho. E quem olhava para cima começou a notar uma coisa errada... no Sol.
+
+Na tela: cartela (title_card) · ne (globe) · medico (photo) · diario (motion) · pingentes (photo) · meiodia (motion) · maio (photo) · replanta (maquette) · meses (motion) · queda (motion) · amigo (maquette) · colheu (photo) · quarto (motion) · some (photo) · sol (photo)
 
 ## Cap. 3 — O primeiro suspeito (desenvolvimento)
 
@@ -31,6 +35,8 @@ Só que tem um furo nessa história. As manchas são normais. O Sol sempre teve,
 Ou seja: o problema não estava no Sol. Estava no caminho. Alguma coisa, lá no alto, tinha virado uma cortina.
 Mas explica isso para uma Europa em pânico. Porque alguém acabou de anunciar quando o Sol vai apagar. Com dia marcado.
 
+Na tela: cartela (title_card) · nevoa (photo) · comum (photo) · seca (motion) · vermelho (photo) · manchas (photo) · aviso (motion) · conta (motion) · doente (maquette) · normais (photo) · maio (motion) · ver (motion) · caminho (maquette) · panico (photo) · anuncio (motion) · data (motion)
+
 ## Cap. 4 — Dezoito de julho (desenvolvimento)
 
 A previsão vem da Itália. Um estudioso, de quem quase ninguém guardou o nome, avisa: no dia dezoito de julho de 1816, o Sol se apaga. E o mundo acaba junto.
@@ -39,6 +45,8 @@ E dá para entender. Fazia frio em julho. Chovia sem parar. O Sol parecia uma br
 Chega o dia dezoito. O Sol nasce. Cruza o céu. E se põe... na hora de sempre.
 O mundo não acabou. Mas o verão também não voltou.
 E, na mesma época, num canto da Suíça, houve um dia tão escuro que as galinhas foram dormir ao meio-dia. As pessoas acenderam velas, como se fosse meia-noite. Quem contou isso foi um poeta famoso. Ele estava preso em casa. E não estava sozinho.
+
+Na tela: cartela (title_card) · italia (globe) · apaga (maquette) · video (motion) · jornal (motion) · reza (maquette) · frio (photo) · chove (photo) · brasa (photo) · duasvezes (maquette) · dia18 (maquette) · acabou (photo) · suica (globe) · galinhas (maquette) · velas (photo) · poeta (photo) · preso (photo)
 
 ## Cap. 5 — A casa do lago (desenvolvimento)
 
@@ -50,6 +58,8 @@ Aí, numa noite, a conversa vai longe. E se desse para devolver a vida a um corp
 Nasceu ali o Frankenstein. Do mesmo desafio saiu também o primeiro vampiro moderno, escrito pelo médico. Dois monstros, uma chuva só.
 Só que o monstro de verdade, naquele ano, estava do lado de fora. E ele tinha fome.
 
+Na tela: cartela (title_card) · lagoc (photo) · byron (photo) · casa (photo) · chuva (photo) · amigos (motion) · mary (photo) · tres (motion) · leem (maquette) · menos (maquette) · pergunta (motion) · licao (photo) · corpo (motion) · naodorme (photo) · visao (photo) · nasceu (photo) · vampiro (photo) · dois (photo) · fora (photo)
+
 ## Cap. 6 — O preço da aveia (desenvolvimento)
 
 Nos Estados Unidos, a aveia salta de doze centavos para noventa e dois. Aveia era o combustível da época: quem comia era o cavalo. Imagine o litro da gasolina de seis reais ir para quarenta e seis.
@@ -59,6 +69,8 @@ Repare no mapa. Estados Unidos. Irlanda. Suíça. Na China, neve no verão. Na �
 Que culpado alcança o mundo todo... sem ninguém ver?
 Para achar, a gente precisa parar de olhar para 1816. A pista que falta é um barulho. E ele tinha tocado um ano antes.
 
+Na tela: cartela (title_card) · aveia (motion) · cavalo (photo) · gasolina (motion) · guerra (photo) · padaria (maquette) · irlanda (photo) · malas (maquette) · oeste (photo) · mapa (globe) · tamanho (motion) · planeta (globe) · quem (motion) · volta (motion) · barulho (motion)
+
 ## Cap. 7 — A batalha que não existia (virada)
 
 Ilha de Java, na atual Indonésia. Cinco de abril de 1815. Ao anoitecer, tiros de canhão.
@@ -67,6 +79,8 @@ A tropa não acha batalha nenhuma. Os barcos não acham navio. No dia seguinte..
 Cinco dias depois, o barulho volta. Muito pior. Desta vez, ouvem até na ilha de Sumatra, a mais de dois mil e seiscentos quilômetros dali. É uma explosão em Porto Alegre, e o susto em Aracaju.
 Não era canhão. Era uma montanha.
 E, enquanto o mundo procurava tiros, ela já estava começando a jogar no céu a cortina que ia apagar o verão. Um ano antes. E quase ninguém, em Nova York ou em Genebra, tinha ouvido falar dela.
+
+Na tela: cartela (title_card) · java (globe) · tiros (maquette) · ingleses (photo) · tropa (maquette) · barcos (photo) · nada (motion) · cinza (maquette) · cinco (motion) · sumatra (globe) · brasil (globe) · montanha (maquette) · cortina (photo) · antes (photo) · ninguem (globe)
 
 ## Cap. 8 — O culpado (climax)
 
@@ -79,6 +93,8 @@ E foi aqui que o verão sumiu. As cinzas pesadas caíram. Mas um gás com enxofr
 O planeta esfriou, em média, só meio grau e pouco. Parece nada. Mas a Europa teve o verão mais frio em mais de dois séculos.
 A névoa seca. O Sol vermelho. A neve em junho. Era tudo o mesmo véu.
 
+Na tela: cartela (title_card) · tambora (photo) · alta (maquette) · noite (maquette) · redemoinho (maquette) · avalanche (photo) · terco (maquette) · buraco (photo) · maior (photo) · povo (maquette) · lingua (motion) · mortos (motion) · fomepos (photo) · aqui (photo) · veu (maquette) · voltamundo (globe) · meio (motion) · europa (photo) · l_nevoa (photo) · l_sol (photo) · l_neve (photo) · l_veu (photo)
+
 ## Cap. 9 — Quem juntou as pistas (fechamento)
 
 E por que ninguém percebeu? Porque a notícia viajava de navio. Quem viu a montanha explodir não viu a neve. Quem viu a neve nunca ouviu falar da montanha.
@@ -90,6 +106,8 @@ E o verão? Voltou. Aos poucos, o véu foi caindo. E o céu limpou, sem avisar, 
 Volte para aquela manhã de junho. O agricultor olha a neve em cima do milho, e procura o culpado no céu. No Sol. No fim do mundo.
 Ele nunca ia adivinhar que o verão dele tinha sido levado por uma montanha... do outro lado do planeta.
 E você? Se acordasse com neve em pleno verão, em quem ia botar a culpa? E, se quiser ver outro clima que virou de cabeça para baixo, o vídeo do El Niño está aqui no canal.
+
+Na tela: cartela (title_card) · navio (globe) · viu (motion) · hump (motion) · anos (motion) · groen (photo) · camada (photo) · pico (photo) · pina (photo) · pinb (photo) · pinveu (photo) · pe (globe) · seca (photo) · revolucao (photo) · prova (motion) · voltou (photo) · limpou (photo) · manha (maquette) · procura (photo) · montanha (photo) · fim (maquette) · tela_final (photo)
 
 ## Camadas
 Pergunta 1 (o Sol com manchas) → cap. 3 · pergunta 2 (a data do fim do mundo) → cap. 4 · pergunta 3 (o Frankenstein) → cap. 5 · promessa (o culpado de um ano antes) → cap. 8
@@ -146,7 +164,7 @@ Três espinhas em `versoes/espinhas.md`; o leitor frio escolheu a Y (investigaç
 - c08: Cratera de 6 (seis) quilômetros — https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora
 - c08: Maior erupção observada da história registrada — https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora
 - c08: A língua do povo de Tambora se perdeu; restaram palavras anotadas — https://en.wikipedia.org/wiki/Mount_Tambora
-- c08: Pelo menos 71 (setenta e um) mil mortos, a maioria por fome e doença; as contas divergem — https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora
+- c08: Pelo menos 71 (setenta e um) mil mortos (71000), a maioria por fome e doença; as contas divergem — https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora
 - c08: A coluna passou de 40 (quarenta) quilômetros — https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora
 - c08: Partículas finas ficaram de meses a anos no ar — https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora
 - c08: Queda média de 0,4 a 0,7 grau — https://en.wikipedia.org/wiki/Year_Without_a_Summer
@@ -159,4 +177,4 @@ Três espinhas em `versoes/espinhas.md`; o leitor frio escolheu a Y (investigaç
 - c09: El Niño: vídeo do próprio canal, 28/12/2026 — https://en.wikipedia.org/wiki/Year_Without_a_Summer
 
 ## Gancho de comentário
-(a definir)
+Você abre a janela em pleno janeiro e tá nevando. Qual a primeira palavra que sai? (pode censurar 😂)

@@ -1,0 +1,1025 @@
+{
+ "slug": "ano-sem-verao-c03",
+ "title": "O primeiro suspeito",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 71700,
+ "audio": {
+  "narration": "episodes/ano-sem-verao-c03/audio/narration.mp3",
+  "captions": "episodes/ano-sem-verao-c03/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/ano-sem-verao-c03/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "pay": [
+   {
+    "layer": 1,
+    "atMs": 57900
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 2,
+   "title": "O primeiro suspeito"
+  },
+  {
+   "id": "nevoa",
+   "sceneType": "photo",
+   "startMs": 2100,
+   "endMs": 8000,
+   "image": "episodes/ano-sem-verao-c03/broll/fumaca2.jpg",
+   "credit": {
+    "title": "The Sun and sunspots seen through wildfire smoke and trees (53132838256)",
+    "author": "Yellowstone National Park (NPS)",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Sun_and_sunspots_seen_through_wildfire_smoke_and_trees_%2853132838256%29.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "comum",
+   "sceneType": "photo",
+   "startMs": 8000,
+   "endMs": 11000,
+   "image": "episodes/ano-sem-verao-c03/broll/lucerna.jpg",
+   "credit": {
+    "title": "View of Lucerne",
+    "author": "Joseph Mallord William Turner",
+    "source": "Art Institute of Chicago",
+    "license": "CC0",
+    "url": "https://www.artic.edu/artworks/11442",
+    "year": "1840/41"
+   },
+   "from": {
+    "x": 0.4,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.5,
+    "scale": 1.2
+   }
+  },
+  {
+   "id": "seca",
+   "sceneType": "motion",
+   "startMs": 11000,
+   "endMs": 16600,
+   "background": "papel",
+   "layers": [
+    {
+     "piece": "ListaRiscada",
+     "props": {
+      "largura": 560,
+      "itens": [
+       {
+        "texto": "Chuva limpa?",
+        "emMs": 400,
+        "riscaMs": 2900
+       },
+       {
+        "texto": "Vento leva?",
+        "emMs": 1200,
+        "riscaMs": 4800
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.5
+    }
+   ]
+  },
+  {
+   "id": "vermelho",
+   "sceneType": "photo",
+   "startMs": 16600,
+   "endMs": 21700,
+   "image": "episodes/ano-sem-verao-c03/broll/solverm.jpg",
+   "credit": {
+    "title": "Red sun - Goleta, CA",
+    "author": "Glenn Beltz",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Red_sun_-_Goleta%2C_CA.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.4
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "manchas",
+   "sceneType": "photo",
+   "startMs": 21700,
+   "endMs": 26700,
+   "image": "episodes/ano-sem-verao-c03/broll/fumaca.jpg",
+   "credit": {
+    "title": "The Sun and sunspots seen through wildfire smoke (53132837966)",
+    "author": "Yellowstone National Park (NPS)",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Sun_and_sunspots_seen_through_wildfire_smoke_%2853132837966%29.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.2
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.75
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "aviso",
+   "sceneType": "motion",
+   "startMs": 26700,
+   "endMs": 32800,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Olho",
+     "props": {
+      "pisca": [
+       900,
+       2600,
+       4300
+      ],
+      "cor": "#FF5A50"
+     },
+     "x": 0.5,
+     "y": 0.44,
+     "scale": 1.25
+    }
+   ]
+  },
+  {
+   "id": "conta",
+   "sceneType": "motion",
+   "startMs": 32800,
+   "endMs": 38600,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Fluxo",
+     "props": {
+      "largura": 860,
+      "altura": 220,
+      "nos": [
+       {
+        "id": "a",
+        "x": 130,
+        "y": 110,
+        "texto": "Manchas",
+        "emMs": 300
+       },
+       {
+        "id": "b",
+        "x": 430,
+        "y": 110,
+        "texto": "Frio",
+        "emMs": 1400
+       },
+       {
+        "id": "c",
+        "x": 730,
+        "y": 110,
+        "texto": "Caso fechado",
+        "emMs": 3900,
+        "cor": "#E9B949"
+       }
+      ],
+      "ligacoes": [
+       [
+        "a",
+        "b"
+       ],
+       [
+        "b",
+        "c"
+       ]
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.45
+    }
+   ]
+  },
+  {
+   "id": "doente",
+   "sceneType": "maquette",
+   "startMs": 38600,
+   "endMs": 43000,
+   "camera": [
+    {
+     "atMs": 38300,
+     "position": [
+      -1.8,
+      1.7,
+      5.2
+     ],
+     "target": [
+      0,
+      0.7,
+      0
+     ]
+    },
+    {
+     "atMs": 43300,
+     "position": [
+      0.8,
+      1.5,
+      4.2
+     ],
+     "target": [
+      0,
+      0.7,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "model",
+     "model": "furn.bedDouble",
+     "position": [
+      0,
+      0.02,
+      -0.2
+     ],
+     "height": 0.95,
+     "rotationY": 0
+    },
+    {
+     "type": "block",
+     "size": [
+      0.36,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      0.95,
+      -0.45
+     ],
+     "color": "#FF8A3C",
+     "shape": "sphere",
+     "glow": 2.2
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.04,
+      0.03
+     ],
+     "position": [
+      0.32,
+      1.0,
+      -0.05
+     ],
+     "color": "#F4F4F4",
+     "rotationY": 0.5
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      0,
+      0
+     ],
+     "position": [
+      0.55,
+      1.0,
+      0.1
+     ],
+     "color": "#D3342B",
+     "shape": "sphere"
+    },
+    {
+     "type": "model",
+     "model": "furn.cabinetBedDrawerTable",
+     "position": [
+      1.35,
+      0.02,
+      -0.5
+     ],
+     "height": 0.5,
+     "rotationY": 0
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.2,
+      0.06
+     ],
+     "position": [
+      1.35,
+      0.64,
+      -0.5
+     ],
+     "color": "#CFE6F5",
+     "shape": "cylinder"
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      1.5,
+      0.8
+     ],
+     "color": "#FFB36A",
+     "intensity": 5,
+     "distance": 4
+    }
+   ],
+   "base": {
+    "radius": 2.4,
+    "color": "#2A313B"
+   },
+   "mood": {
+    "key": "#FFD9A8",
+    "rim": "#9FB4F0",
+    "background": "#120F14",
+    "ambient": 0.55,
+    "angle": 0.7
+   },
+   "fov": 32,
+   "blur": 1.3
+  },
+  {
+   "id": "normais",
+   "sceneType": "photo",
+   "startMs": 43000,
+   "endMs": 46600,
+   "image": "episodes/ano-sem-verao-c03/broll/fumaca.jpg",
+   "credit": {
+    "title": "The Sun and sunspots seen through wildfire smoke (53132837966)",
+    "author": "Yellowstone National Park (NPS)",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Sun_and_sunspots_seen_through_wildfire_smoke_%2853132837966%29.jpg"
+   },
+   "from": {
+    "x": 0.52,
+    "y": 0.5,
+    "scale": 2.6
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 2.2
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "maio",
+   "sceneType": "motion",
+   "startMs": 46600,
+   "endMs": 50100,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Calendario",
+     "props": {
+      "folhas": [
+       "MAR",
+       "ABR",
+       "MAI"
+      ],
+      "durMs": 1500,
+      "faixa": "1816"
+     },
+     "x": 0.5,
+     "y": 0.56,
+     "scale": 1.25
+    }
+   ]
+  },
+  {
+   "id": "ver",
+   "sceneType": "motion",
+   "startMs": 50100,
+   "endMs": 54600,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Lupa",
+     "props": {
+      "children": {
+       "$": "foto",
+       "src": "episodes/ano-sem-verao-c03/broll/fumaca.jpg",
+       "credit": {
+        "title": "The Sun and sunspots seen through wildfire smoke (53132837966)",
+        "author": "Yellowstone National Park (NPS)",
+        "source": "Wikimedia Commons",
+        "license": "Domínio público",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Sun_and_sunspots_seen_through_wildfire_smoke_%2853132837966%29.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.15
+      },
+      "onde": {
+       "$": "caminho",
+       "chaves": [
+        {
+         "atMs": 0,
+         "valor": [
+          260,
+          520
+         ]
+        },
+        {
+         "atMs": 1600,
+         "valor": [
+          560,
+          330
+         ]
+        },
+        {
+         "atMs": 2600,
+         "valor": [
+          640,
+          360
+         ]
+        },
+        {
+         "atMs": 4500,
+         "valor": [
+          660,
+          350
+         ]
+        }
+       ]
+      },
+      "zoom": 2.1,
+      "raio": 190
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "caminho",
+   "sceneType": "maquette",
+   "startMs": 54600,
+   "endMs": 63300,
+   "camera": [
+    {
+     "atMs": 54300,
+     "position": [
+      -3.6,
+      1.7,
+      6.4
+     ],
+     "target": [
+      0.1,
+      1.0,
+      0
+     ]
+    },
+    {
+     "atMs": 63600,
+     "position": [
+      -2.4,
+      1.5,
+      6.0
+     ],
+     "target": [
+      0.1,
+      1.0,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0,
+      0
+     ],
+     "position": [
+      -2.1,
+      1.2,
+      0
+     ],
+     "color": "#FFC04A",
+     "shape": "sphere",
+     "glow": 3.2
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0,
+      0
+     ],
+     "position": [
+      2.1,
+      1.1,
+      0
+     ],
+     "color": "#2F6FB0",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2,
+      0,
+      0
+     ],
+     "position": [
+      1.98,
+      1.26,
+      0.26
+     ],
+     "color": "#4C8A45",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.16,
+      0,
+      0
+     ],
+     "position": [
+      2.2600000000000002,
+      1.0,
+      0.3
+     ],
+     "color": "#4C8A45",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12,
+      0,
+      0
+     ],
+     "position": [
+      1.9000000000000001,
+      0.9200000000000002,
+      0.25
+     ],
+     "color": "#4C8A45",
+     "shape": "sphere"
+    },
+    {
+     "type": "panel",
+     "text": "SOL",
+     "position": [
+      -2.1,
+      0.4,
+      0.3
+     ],
+     "width": 0.9,
+     "height": 0.36,
+     "px": 38,
+     "background": "#0D1117",
+     "border": true,
+     "glow": 0.5
+    },
+    {
+     "type": "panel",
+     "text": "TERRA",
+     "position": [
+      2.1,
+      0.4,
+      0.3
+     ],
+     "width": 0.9,
+     "height": 0.36,
+     "px": 38,
+     "background": "#0D1117",
+     "border": true,
+     "glow": 0.5
+    },
+    {
+     "type": "block",
+     "size": [
+      0.08,
+      1.9,
+      0.34
+     ],
+     "position": [
+      0,
+      3.4,
+      -0.5
+     ],
+     "color": "#A9A39A",
+     "moves": [
+      {
+       "atMs": 57900,
+       "position": [
+        0,
+        3.6,
+        -0.5
+       ]
+      },
+      {
+       "atMs": 59500,
+       "position": [
+        0,
+        1.05,
+        -0.5
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.08,
+      1.9,
+      0.34
+     ],
+     "position": [
+      0,
+      3.4,
+      -0.15999999999999998
+     ],
+     "color": "#A9A39A",
+     "moves": [
+      {
+       "atMs": 58020,
+       "position": [
+        0,
+        3.6,
+        -0.15999999999999998
+       ]
+      },
+      {
+       "atMs": 59620,
+       "position": [
+        0,
+        1.05,
+        -0.15999999999999998
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.08,
+      1.9,
+      0.34
+     ],
+     "position": [
+      0,
+      3.4,
+      0.18000000000000005
+     ],
+     "color": "#A9A39A",
+     "moves": [
+      {
+       "atMs": 58140,
+       "position": [
+        0,
+        3.6,
+        0.18000000000000005
+       ]
+      },
+      {
+       "atMs": 59740,
+       "position": [
+        0,
+        1.05,
+        0.18000000000000005
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.08,
+      1.9,
+      0.34
+     ],
+     "position": [
+      0,
+      3.4,
+      0.52
+     ],
+     "color": "#A9A39A",
+     "moves": [
+      {
+       "atMs": 58260,
+       "position": [
+        0,
+        3.6,
+        0.52
+       ]
+      },
+      {
+       "atMs": 59860,
+       "position": [
+        0,
+        1.05,
+        0.52
+       ]
+      }
+     ]
+    },
+    {
+     "type": "host",
+     "variant": "explorador",
+     "position": [
+      -0.95,
+      0.02,
+      0.9
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "parado"
+      },
+      {
+       "atMs": 57900,
+       "pose": "apontando"
+      }
+     ],
+     "scale": 0.82,
+     "lit": 0.14
+    },
+    {
+     "type": "light",
+     "position": [
+      -1.6,
+      1.9,
+      -0.6
+     ],
+     "color": "#FFC060",
+     "intensity": 3,
+     "distance": 4
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6.0,
+     2.6
+    ],
+    "color": "#2A313B"
+   },
+   "mood": {
+    "ambient": 0.5,
+    "beam": 0.12,
+    "focus": [
+     0,
+     0.5,
+     0
+    ],
+    "angle": 0.66
+   },
+   "fov": 31,
+   "blur": 1.0
+  },
+  {
+   "id": "panico",
+   "sceneType": "photo",
+   "startMs": 63300,
+   "endMs": 66200,
+   "image": "episodes/ano-sem-verao-c03/broll/martin.jpg",
+   "credit": {
+    "title": "John Martin - The Great Day of His Wrath - Google Art Project",
+    "author": "John Martin, c. 1851",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:John_Martin_-_The_Great_Day_of_His_Wrath_-_Google_Art_Project.jpg"
+   },
+   "from": {
+    "x": 0.6,
+    "y": 0.5,
+    "scale": 1.3
+   },
+   "to": {
+    "x": 0.45,
+    "y": 0.5,
+    "scale": 1.05
+   }
+  },
+  {
+   "id": "anuncio",
+   "sceneType": "motion",
+   "startMs": 66200,
+   "endMs": 69500,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Jornal",
+     "props": {
+      "manchete": "O SOL VAI SE APAGAR",
+      "nome": "O Correio",
+      "data": "Verão de 1816",
+      "linhaFina": "Profecia assusta a Europa"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "reconstruction": true
+  },
+  {
+   "id": "data",
+   "sceneType": "motion",
+   "startMs": 69500,
+   "endMs": 71700,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Calendario",
+     "props": {
+      "folhas": [
+       "16",
+       "17",
+       "18"
+      ],
+      "durMs": 1100,
+      "faixa": "JULHO"
+     },
+     "x": 0.5,
+     "y": 0.56,
+     "scale": 1.3
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 5100,
+   "endMs": 7800,
+   "text": "Névoa seca",
+   "eyebrow": "Leste dos Estados Unidos",
+   "size": 52
+  },
+  {
+   "startMs": 19600,
+   "endMs": 21500,
+   "text": "Vermelho e fraco",
+   "size": 46
+  },
+  {
+   "startMs": 22300,
+   "endMs": 26400,
+   "text": "Manchas",
+   "eyebrow": "Sem telescópio",
+   "size": 56
+  },
+  {
+   "startMs": 27800,
+   "endMs": 32500,
+   "text": "Nunca olhe para o Sol",
+   "size": 44,
+   "color": "secondary"
+  },
+  {
+   "startMs": 38900,
+   "endMs": 40500,
+   "text": "O Sol pegou gripe?",
+   "position": "top",
+   "size": 40
+  },
+  {
+   "startMs": 43400,
+   "endMs": 46300,
+   "text": "Sempre existiram",
+   "size": 46
+  },
+  {
+   "startMs": 47100,
+   "endMs": 49800,
+   "text": "Quase nenhuma",
+   "size": 46
+  },
+  {
+   "startMs": 59900,
+   "endMs": 63000,
+   "text": "Uma cortina",
+   "position": "top",
+   "size": 50,
+   "color": "primary"
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "vento",
+   "atMs": 2100,
+   "durationMs": 5500,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 13900
+  },
+  {
+   "id": "clique",
+   "atMs": 15800
+  },
+  {
+   "id": "impacto",
+   "atMs": 19300,
+   "volume": 0.6
+  },
+  {
+   "id": "subida",
+   "atMs": 20500,
+   "durationMs": 1700
+  },
+  {
+   "id": "impacto",
+   "atMs": 22300
+  },
+  {
+   "id": "toque",
+   "atMs": 27800
+  },
+  {
+   "id": "toque",
+   "atMs": 33100
+  },
+  {
+   "id": "toque",
+   "atMs": 34200
+  },
+  {
+   "id": "toque",
+   "atMs": 36700
+  },
+  {
+   "id": "clique",
+   "atMs": 47300
+  },
+  {
+   "id": "subida",
+   "atMs": 56300,
+   "durationMs": 1700
+  },
+  {
+   "id": "impacto",
+   "atMs": 59500
+  },
+  {
+   "id": "impacto",
+   "atMs": 66400
+  },
+  {
+   "id": "clique",
+   "atMs": 69800
+  },
+  {
+   "id": "impacto",
+   "atMs": 70700
+  }
+ ],
+ "overlays": [],
+ "sfx": []
+}
