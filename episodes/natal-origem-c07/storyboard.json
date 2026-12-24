@@ -1,0 +1,842 @@
+{
+ "slug": "natal-origem-c07",
+ "title": "O bispo da janela",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 105800,
+ "audio": {
+  "narration": "episodes/natal-origem-c07/audio/narration.mp3",
+  "captions": "episodes/natal-origem-c07/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/natal-origem-c07/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "alreadyPaid": [
+   1,
+   2
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 2,
+   "title": "O bispo da janela"
+  },
+  {
+   "id": "suspeito",
+   "sceneType": "motion",
+   "startMs": 2100,
+   "endMs": 6400,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Suspeitos",
+     "props": {
+      "qtd": 5,
+      "alvo": 2,
+      "alvoMs": 2700,
+      "texto": "O SUSPEITO"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "janela",
+   "sceneType": "photo",
+   "startMs": 6400,
+   "endMs": 10900,
+   "image": "episodes/natal-origem-c07/broll/dotes.jpg",
+   "credit": {
+    "title": "Saint Nicholas Providing Dowries",
+    "author": "Bicci di Lorenzo",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/435668",
+    "year": "1433–35"
+   },
+   "from": {
+    "x": 0.2,
+    "y": 0.4,
+    "scale": 1.8
+   },
+   "to": {
+    "x": 0.24,
+    "y": 0.4,
+    "scale": 2.3
+   }
+  },
+  {
+   "id": "mira",
+   "sceneType": "globe",
+   "startMs": 10900,
+   "endMs": 16700,
+   "camera": [
+    {
+     "atMs": 10600,
+     "lon": 22,
+     "lat": 38,
+     "alt": 1.0,
+     "tilt": 0.1
+    },
+    {
+     "atMs": 16900,
+     "lon": 30,
+     "lat": 36.4,
+     "alt": 0.3,
+     "tilt": 0.45
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": 90,
+     "lat": 5
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 1900,
+     "value": 0.15
+    }
+   ],
+   "countries": [
+    "Turkey"
+   ],
+   "pins": [
+    {
+     "at": [
+      29.98,
+      36.24
+     ],
+     "text": "Mira",
+     "atMs": 12900,
+     "size": 24
+    }
+   ]
+  },
+  {
+   "id": "dote",
+   "sceneType": "photo",
+   "startMs": 16700,
+   "endMs": 24300,
+   "image": "episodes/natal-origem-c07/broll/dotes.jpg",
+   "credit": {
+    "title": "Saint Nicholas Providing Dowries",
+    "author": "Bicci di Lorenzo",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/435668",
+    "year": "1433–35"
+   },
+   "from": {
+    "x": 0.65,
+    "y": 0.6,
+    "scale": 1.5
+   },
+   "to": {
+    "x": 0.35,
+    "y": 0.5,
+    "scale": 1.15
+   }
+  },
+  {
+   "id": "sacos",
+   "sceneType": "photo",
+   "startMs": 24300,
+   "endMs": 29900,
+   "image": "episodes/natal-origem-c07/broll/gentile.jpg",
+   "credit": {
+    "title": "São Nicolau e o dote das três moças",
+    "author": "Gentile da Fabriano",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Gentile_da_Fabriano_063.jpg",
+    "year": "c. 1425"
+   },
+   "from": {
+    "x": 0.35,
+    "y": 0.3,
+    "scale": 1.2
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.6,
+    "scale": 1.4
+   }
+  },
+  {
+   "id": "tumulo",
+   "sceneType": "photo",
+   "startMs": 29900,
+   "endMs": 36500,
+   "image": "episodes/natal-origem-c07/broll/tumulo.jpg",
+   "credit": {
+    "title": "Sarcófago de São Nicolau, Mira",
+    "author": "Sjoehest",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Grab_Nikolaus.jpg",
+    "year": "2004"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "santo",
+   "sceneType": "photo",
+   "startMs": 36500,
+   "endMs": 40000,
+   "image": "episodes/natal-origem-c07/broll/anna.jpg",
+   "credit": {
+    "title": "São Nicolau, Grandes Horas de Ana da Bretanha",
+    "author": "Jean Bourdichon",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Saint_Nicolas_Heures_d%27Anne_de_Bretagne.jpg",
+    "year": "c. 1505"
+   },
+   "from": {
+    "x": 0.55,
+    "y": 0.25,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.55,
+    "y": 0.2,
+    "scale": 1.35
+   }
+  },
+  {
+   "id": "dia6",
+   "sceneType": "motion",
+   "startMs": 40000,
+   "endMs": 43000,
+   "background": "papel",
+   "layers": [
+    {
+     "piece": "CartaoData",
+     "props": {
+      "semana": "Dia",
+      "dia": "6",
+      "mes": "Dez",
+      "abreMs": 900
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.1
+    }
+   ]
+  },
+  {
+   "id": "criancas",
+   "sceneType": "photo",
+   "startMs": 43000,
+   "endMs": 46500,
+   "image": "episodes/natal-origem-c07/broll/steen.jpg",
+   "credit": {
+    "title": "A festa de São Nicolau",
+    "author": "Jan Steen",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Jan_Steen_%E2%80%93_Het_Sint-Nicolaasfeest_(2).jpg",
+    "year": "c. 1665"
+   },
+   "from": {
+    "x": 0.4,
+    "y": 0.6,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.62,
+    "scale": 1.3
+   }
+  },
+  {
+   "id": "lutero",
+   "sceneType": "photo",
+   "startMs": 46500,
+   "endMs": 52200,
+   "image": "episodes/natal-origem-c07/broll/lutero_met.jpg",
+   "credit": {
+    "title": "Martin Luther (1483–1546)",
+    "author": "Lucas Cranach the Elder",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/436047",
+    "year": "probably 1532"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.25,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.22,
+    "scale": 1.25
+   },
+   "enter": {
+    "type": "cobre:faixas"
+   }
+  },
+  {
+   "id": "vespera",
+   "sceneType": "photo",
+   "startMs": 52200,
+   "endMs": 56800,
+   "image": "episodes/natal-origem-c07/broll/pastor_noite.jpg",
+   "credit": {
+    "title": "Ovelhas à noite, Palestina, c. 1920",
+    "author": "Biblioteca do Congresso (EUA)",
+    "source": "Library of Congress",
+    "license": "No known restrictions",
+    "url": "https://www.loc.gov/item/2019693713/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "menino",
+   "sceneType": "photo",
+   "startMs": 56800,
+   "endMs": 59600,
+   "image": "episodes/natal-origem-c07/broll/natividade_bart.jpg",
+   "credit": {
+    "title": "The Nativity",
+    "author": "Fra Bartolommeo",
+    "source": "Art Institute of Chicago",
+    "license": "CC0",
+    "url": "https://www.artic.edu/artworks/184371"
+   },
+   "from": {
+    "x": 0.45,
+    "y": 0.85,
+    "scale": 1.5
+   },
+   "to": {
+    "x": 0.45,
+    "y": 0.88,
+    "scale": 1.8
+   }
+  },
+  {
+   "id": "demitido",
+   "sceneType": "photo",
+   "startMs": 59600,
+   "endMs": 64000,
+   "image": "episodes/natal-origem-c07/broll/nicolau_icone.jpg",
+   "credit": {
+    "title": "São Nicolau, ícone do Sinai",
+    "author": "Autor desconhecido",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:St_Nicholas_Icon_Sinai_13th_century.jpg",
+    "year": "século 13"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.2,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.2,
+    "scale": 1.2
+   }
+  },
+  {
+   "id": "america",
+   "sceneType": "motion",
+   "startMs": 64000,
+   "endMs": 73200,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Mapa",
+     "props": {
+      "tema": "antigo",
+      "nuvens": true,
+      "camera": [
+       {
+        "atMs": 0,
+        "lon": 0,
+        "lat": 49,
+        "graus": 44
+       },
+       {
+        "atMs": 4400,
+        "lon": -30,
+        "lat": 44,
+        "graus": 118
+       }
+      ],
+      "rotas": [
+       {
+        "de": [
+         4.9,
+         52.4
+        ],
+        "ate": [
+         -74,
+         40.7
+        ],
+        "curva": -0.16,
+        "emMs": 2300,
+        "durMs": 2800,
+        "icone": "navio"
+       }
+      ],
+      "pinos": [
+       {
+        "em": [
+         4.9,
+         52.4
+        ],
+        "texto": "Holanda",
+        "sub": "Sinterklaas",
+        "emMs": 500
+       },
+       {
+        "em": [
+         -74,
+         40.7
+        ],
+        "texto": "Nova York",
+        "sub": "Santa Claus",
+        "emMs": 6300
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "tinta"
+   }
+  },
+  {
+   "id": "renas",
+   "sceneType": "photo",
+   "startMs": 73200,
+   "endMs": 77500,
+   "image": "episodes/natal-origem-c07/broll/rena1821.jpg",
+   "credit": {
+    "title": "Old Santeclaus with Much Delight",
+    "author": "Autor desconhecido",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Children%27s_friend._Number_III._A_New-Year%27s_present,_to_the_little_ones_from_five_to_twelve._Part_III_(1821),_page_1.jpg",
+    "year": "1821"
+   },
+   "from": {
+    "x": 0.4,
+    "y": 0.55,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.45,
+    "y": 0.6,
+    "scale": 1.4
+   }
+  },
+  {
+   "id": "guerra",
+   "sceneType": "photo",
+   "startMs": 77500,
+   "endMs": 84000,
+   "image": "episodes/natal-origem-c07/broll/nast1863.jpg",
+   "credit": {
+    "title": "Santa Claus in Camp, Harper's Weekly",
+    "author": "Thomas Nast",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Santa_Claus_1863_Harpers.png",
+    "year": "1863"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.75,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.55,
+    "y": 0.55,
+    "scale": 1.6
+   }
+  },
+  {
+   "id": "vermelho",
+   "sceneType": "motion",
+   "startMs": 84000,
+   "endMs": 90900,
+   "background": "losangos",
+   "layers": [
+    {
+     "piece": "ListaRiscada",
+     "props": {
+      "largura": 620,
+      "itens": [
+       {
+        "texto": "Ideia da Coca-Cola",
+        "emMs": 300,
+        "riscaMs": 2500
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.3
+    }
+   ]
+  },
+  {
+   "id": "puck",
+   "sceneType": "photo",
+   "startMs": 90900,
+   "endMs": 94900,
+   "image": "episodes/natal-origem-c07/broll/puck.jpg",
+   "credit": {
+    "title": "Puck, capa de Natal",
+    "author": "Frank A. Nankivell",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Santa1902PuckCover.jpg",
+    "year": "1902"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 1.35
+   }
+  },
+  {
+   "id": "veredito",
+   "sceneType": "motion",
+   "startMs": 94900,
+   "endMs": 100300,
+   "background": "papel",
+   "layers": [
+    {
+     "piece": "FotoImpressa",
+     "props": {
+      "largura": 400,
+      "altura": 460,
+      "presa": "alfinete",
+      "children": {
+       "$": "foto",
+       "src": "episodes/natal-origem-c07/broll/nicolau_icone.jpg",
+       "credit": {
+        "title": "São Nicolau, ícone do Sinai",
+        "author": "Autor desconhecido",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:St_Nicholas_Icon_Sinai_13th_century.jpg",
+        "year": "século 13"
+       },
+       "x": 0.5,
+       "y": 0.15,
+       "zoom": 1
+      },
+      "legenda": "Nicolau de Mira"
+     },
+     "x": 0.5,
+     "y": 0.48,
+     "scale": 1
+    },
+    {
+     "piece": "Carimbo",
+     "props": {
+      "texto": "LIBERADO",
+      "cor": "#1E8A4C",
+      "corpo": 92
+     },
+     "x": 0.66,
+     "y": 0.62,
+     "scale": 1,
+     "fromMs": 3400
+    }
+   ]
+  },
+  {
+   "id": "puritano",
+   "sceneType": "photo",
+   "startMs": 100300,
+   "endMs": 105800,
+   "image": "episodes/natal-origem-c07/broll/puritano.jpg",
+   "credit": {
+    "title": "The Puritan",
+    "author": "Augustus Saint-Gaudens",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/12015",
+    "year": "1883–86, cast 1899 or after"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.02,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.04,
+    "scale": 1.4
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 6700,
+   "endMs": 10700,
+   "text": "Ouro pela janela",
+   "eyebrow": "Pintura de 1433",
+   "size": 46
+  },
+  {
+   "startMs": 12300,
+   "endMs": 16500,
+   "text": "Nicolau de Mira",
+   "eyebrow": "Bispo, século 4",
+   "size": 46
+  },
+  {
+   "startMs": 17100,
+   "endMs": 20100,
+   "text": "Três filhas, nenhum dote",
+   "size": 42
+  },
+  {
+   "startMs": 20500,
+   "endMs": 24100,
+   "text": "A primeira noite",
+   "size": 44
+  },
+  {
+   "startMs": 27300,
+   "endMs": 29700,
+   "text": "Três sacos",
+   "size": 48
+  },
+  {
+   "startMs": 30300,
+   "endMs": 33100,
+   "text": "Túmulo atribuído a ele",
+   "eyebrow": "Mira, Turquia",
+   "size": 42
+  },
+  {
+   "startMs": 33400,
+   "endMs": 36300,
+   "text": "Quase nada se sabe",
+   "size": 44
+  },
+  {
+   "startMs": 37500,
+   "endMs": 39800,
+   "text": "Presente escondido",
+   "size": 44
+  },
+  {
+   "startMs": 43400,
+   "endMs": 46300,
+   "text": "Dia de São Nicolau",
+   "eyebrow": "Quadro de Jan Steen, c. 1665",
+   "size": 42
+  },
+  {
+   "startMs": 48300,
+   "endMs": 52000,
+   "text": "Martinho Lutero",
+   "eyebrow": "Século 16",
+   "size": 48
+  },
+  {
+   "startMs": 54300,
+   "endMs": 56600,
+   "text": "24 de dezembro",
+   "eyebrow": "Muda o dia",
+   "size": 46
+  },
+  {
+   "startMs": 57300,
+   "endMs": 59400,
+   "text": "Novo entregador",
+   "size": 46
+  },
+  {
+   "startMs": 73900,
+   "endMs": 77300,
+   "text": "Um trenó e uma rena",
+   "eyebrow": "Livro infantil, 1821",
+   "size": 42
+  },
+  {
+   "startMs": 78900,
+   "endMs": 83800,
+   "text": "Papai Noel na guerra",
+   "eyebrow": "Harper's Weekly, 1863",
+   "size": 42
+  },
+  {
+   "startMs": 87900,
+   "endMs": 90700,
+   "text": "Anúncio famoso: anos 30",
+   "position": "bottom",
+   "size": 38
+  },
+  {
+   "startMs": 91400,
+   "endMs": 94700,
+   "text": "1902",
+   "eyebrow": "Revista Puck",
+   "size": 56
+  },
+  {
+   "startMs": 100900,
+   "endMs": 103700,
+   "text": "Pagão demais?",
+   "eyebrow": "O Puritano, estátua",
+   "size": 44
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "impacto",
+   "atMs": 4900,
+   "volume": 0.8
+  },
+  {
+   "id": "clique",
+   "atMs": 8000
+  },
+  {
+   "id": "clique",
+   "atMs": 9300
+  },
+  {
+   "id": "impacto",
+   "atMs": 12900,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 22100
+  },
+  {
+   "id": "clique",
+   "atMs": 24900
+  },
+  {
+   "id": "clique",
+   "atMs": 26300
+  },
+  {
+   "id": "impacto",
+   "atMs": 40700,
+   "volume": 0.6
+  },
+  {
+   "id": "carimbo",
+   "atMs": 60300
+  },
+  {
+   "id": "vento",
+   "atMs": 66300,
+   "durationMs": 4000,
+   "volume": 0.7
+  },
+  {
+   "id": "impacto",
+   "atMs": 70500,
+   "volume": 0.7
+  },
+  {
+   "id": "impacto",
+   "atMs": 86600,
+   "volume": 0.7
+  },
+  {
+   "id": "impacto",
+   "atMs": 91900,
+   "volume": 0.8
+  },
+  {
+   "id": "carimbo",
+   "atMs": 98400
+  },
+  {
+   "id": "subida",
+   "atMs": 102500,
+   "durationMs": 1500
+  },
+  {
+   "id": "impacto",
+   "atMs": 104300
+  },
+  {
+   "id": "passagem",
+   "atMs": 46250,
+   "volume": 0.8
+  },
+  {
+   "id": "passagem",
+   "atMs": 63750,
+   "volume": 0.8
+  }
+ ],
+ "overlays": [
+  {
+   "piece": "Carimbo",
+   "props": {
+    "texto": "DEMITIDO",
+    "cor": "#FFF3E0",
+    "corpo": 96
+   },
+   "x": 0.5,
+   "y": 0.55,
+   "scale": 1,
+   "startMs": 60200,
+   "endMs": 63600
+  }
+ ],
+ "sfx": []
+}

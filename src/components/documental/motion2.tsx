@@ -190,7 +190,7 @@ export const Rolagem: React.FC<{ t: number; valores: (string | number)[]; em: nu
   const face = (v: string | number, y: number) => <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", transform: `translateY(${y}%)`, filter: m > 0.05 ? `blur(${m * 6}px)` : undefined }}>{v}</div>;
   return (
     <div style={{ textAlign: "center" }}>
-      <div style={{ ...titulo, position: "relative", width: tamanho, height: tamanho, borderRadius: tamanho * 0.23, overflow: "hidden", background: `linear-gradient(160deg, ${cor}, color-mix(in srgb, ${cor} 50%, #0D1117))`, color: colors.surface, fontSize: tamanho * 0.62, boxShadow: `0 30px 70px rgba(0,0,0,.55), 0 0 60px ${cor}55`, transform: `scale(${outBack(prog(t, 0, 420))}) scale(${1 - m * 0.05}, ${1 + m * 0.08}) rotate(${m * (i % 2 ? 4 : -4)}deg)` }}>
+      <div style={{ ...titulo, position: "relative", width: tamanho, height: tamanho, borderRadius: tamanho * 0.23, overflow: "hidden", background: `linear-gradient(160deg, ${cor}, color-mix(in srgb, ${cor} 50%, #0D1117))`, color: colors.surface, fontSize: Math.min(tamanho * 0.62, (tamanho * 1.25) / Math.max(...valores.map((v) => String(v).length))), boxShadow: `0 30px 70px rgba(0,0,0,.55), 0 0 60px ${cor}55`, transform: `scale(${outBack(prog(t, 0, 420))}) scale(${1 - m * 0.05}, ${1 + m * 0.08}) rotate(${m * (i % 2 ? 4 : -4)}deg)` }}>
         {i > 0 && k < 1 && face(valores[i - 1], k * 100)}{face(valores[i], i ? (k - 1) * 100 : 0)}
       </div>
       {rotulo && <div style={{ ...titulo, marginTop: 24, whiteSpace: "nowrap", fontSize: Math.max(34, tamanho * 0.15), color: colors.surface, opacity: prog(t, 250, 550) }}>{rotulo}</div>}
@@ -204,7 +204,7 @@ export const CartoesNumero: React.FC<{ t: number; itens: string[]; em: number[];
     <div style={{ display: "flex", gap: largura * 0.2, perspective: 900 }}>
       {itens.map((n, i) => {
         const k = outBack(prog(t, em[i], em[i] + 460), 1.3);
-        return <div key={i} style={{ ...titulo, width: largura, height: largura * 1.18, borderRadius: 20, display: "flex", alignItems: "center", justifyContent: "center", fontSize: largura * 0.66, color: colors.surface, opacity: prog(t, em[i], em[i] + 160), background: "linear-gradient(165deg, rgba(120,190,215,.62), rgba(20,48,66,.75))", border: "2px solid rgba(207,246,255,.55)", boxShadow: "0 26px 50px rgba(0,0,0,.5), 0 0 34px rgba(6,182,212,.35)", transform: `rotateY(${(i - (itens.length - 1) / 2) * 24 + (1 - k) * 110}deg)` }}>{n}</div>;
+        return <div key={i} style={{ ...titulo, width: largura, height: largura * 1.18, borderRadius: 20, display: "flex", alignItems: "center", justifyContent: "center", whiteSpace: "pre-line", lineHeight: 1.05, fontSize: Math.min(largura * 0.66, (largura * 1.3) / Math.max(...itens.flatMap((x) => x.split("\n")).map((x) => x.length))), color: colors.surface, opacity: prog(t, em[i], em[i] + 160), background: "linear-gradient(165deg, rgba(120,190,215,.62), rgba(20,48,66,.75))", border: "2px solid rgba(207,246,255,.55)", boxShadow: "0 26px 50px rgba(0,0,0,.5), 0 0 34px rgba(6,182,212,.35)", transform: `rotateY(${(i - (itens.length - 1) / 2) * 24 + (1 - k) * 110}deg)` }}>{n}</div>;
       })}
     </div>
     {rotulo && <div style={{ ...titulo, marginTop: 30, fontSize: 38, color: colors.surface, opacity: prog(t, em[0], em[0] + 400) }}>{rotulo}</div>}

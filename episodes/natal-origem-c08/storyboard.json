@@ -1,0 +1,1745 @@
+{
+ "slug": "natal-origem-c08",
+ "title": "O Natal proibido",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 85700,
+ "audio": {
+  "narration": "episodes/natal-origem-c08/audio/narration.mp3",
+  "captions": "episodes/natal-origem-c08/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/natal-origem-c08/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "alreadyPaid": [
+   1,
+   2
+  ],
+  "pay": [
+   {
+    "layer": 3,
+    "atMs": 61000
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 3,
+   "title": "O Natal proibido"
+  },
+  {
+   "id": "ano1647",
+   "sceneType": "motion",
+   "startMs": 2100,
+   "endMs": 7300,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "AnoGigante",
+     "props": {
+      "ano": "1647",
+      "frase": "O Parlamento inglês contra o Natal",
+      "foto": {
+       "$": "foto",
+       "src": "episodes/natal-origem-c08/broll/cromwell_met.jpg",
+       "credit": {
+        "title": "Oliver Cromwell",
+        "author": "Jan van de Velde IV",
+        "source": "The Met",
+        "license": "CC0",
+        "url": "https://www.metmuseum.org/art/collection/search/359624",
+        "year": "after 1653"
+       },
+       "x": 0.5,
+       "y": 0.3,
+       "zoom": 1.1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "puritanos",
+   "sceneType": "photo",
+   "startMs": 7300,
+   "endMs": 12900,
+   "image": "episodes/natal-origem-c08/broll/cromwell_met.jpg",
+   "credit": {
+    "title": "Oliver Cromwell",
+    "author": "Jan van de Velde IV",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/359624",
+    "year": "after 1653"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.25,
+    "scale": 1.3
+   },
+   "look": "contraste"
+  },
+  {
+   "id": "procura",
+   "sceneType": "motion",
+   "startMs": 12900,
+   "endMs": 18200,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Lupa",
+     "props": {
+      "children": {
+       "$": "foto",
+       "src": "episodes/natal-origem-c08/broll/biblia.jpg",
+       "credit": {
+        "title": "Manuscript Leaf from a Bible",
+        "author": "Autor desconhecido",
+        "source": "The Met",
+        "license": "CC0",
+        "url": "https://www.metmuseum.org/art/collection/search/466281"
+       },
+       "x": 0.45,
+       "y": 0.3,
+       "zoom": 1.5
+      },
+      "onde": {
+       "$": "caminho",
+       "chaves": [
+        {
+         "atMs": 0,
+         "valor": [
+          300,
+          250
+         ]
+        },
+        {
+         "atMs": 1500,
+         "valor": [
+          900,
+          300
+         ]
+        },
+        {
+         "atMs": 2900,
+         "valor": [
+          420,
+          480
+         ]
+        },
+        {
+         "atMs": 4300,
+         "valor": [
+          820,
+          420
+         ]
+        },
+        {
+         "atMs": 5400,
+         "valor": [
+          640,
+          360
+         ]
+        }
+       ]
+      },
+      "zoom": 1.9,
+      "raio": 150
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "sentenca",
+   "sceneType": "motion",
+   "startMs": 18200,
+   "endMs": 24500,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Trecho",
+     "props": {
+      "antes": "Decide-se que a festa do Natal é",
+      "frase": "sem nenhuma base na Bíblia",
+      "depois": "e fica trocada por um dia de jejum.",
+      "marcaMs": 2200,
+      "corpo": 56,
+      "largura": 940
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "reconstruction": true
+  },
+  {
+   "id": "reu",
+   "sceneType": "photo",
+   "startMs": 24500,
+   "endMs": 28800,
+   "image": "episodes/natal-origem-c08/broll/tryal.jpg",
+   "credit": {
+    "title": "The Tryal of Old Father Christmas",
+    "author": "Josiah King",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:FatherChristmastrial.jpg",
+    "year": "1687"
+   },
+   "from": {
+    "x": 0.4,
+    "y": 0.1,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.35,
+    "y": 0.1,
+    "scale": 1.3
+   },
+   "look": "contraste"
+  },
+  {
+   "id": "ceia",
+   "sceneType": "maquette",
+   "startMs": 28800,
+   "endMs": 32000,
+   "camera": [
+    {
+     "atMs": 28500,
+     "position": [
+      -1.9,
+      1.7,
+      6.2
+     ],
+     "target": [
+      0,
+      0.85,
+      0
+     ]
+    },
+    {
+     "atMs": 32300,
+     "position": [
+      1.0,
+      1.6,
+      5.2
+     ],
+     "target": [
+      0,
+      0.85,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "model",
+     "model": "furn.table",
+     "position": [
+      0,
+      0.02,
+      0.1
+     ],
+     "height": 0.78,
+     "rotationY": 0
+    },
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0.04,
+      0.28
+     ],
+     "position": [
+      -0.3,
+      0.83,
+      0.2
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.46,
+      0.02,
+      0.3
+     ],
+     "position": [
+      0.42,
+      0.82,
+      0.25
+     ],
+     "color": "#F2EFE8"
+    },
+    {
+     "type": "panel",
+     "text": "CONTA",
+     "position": [
+      0.42,
+      0.86,
+      0.2
+     ],
+     "width": 0.5,
+     "height": 0.3,
+     "px": 35,
+     "background": "#8E2B2B",
+     "border": false,
+     "glow": 0.5
+    },
+    {
+     "type": "host",
+     "variant": "padrao",
+     "position": [
+      -1.35,
+      0.02,
+      -0.2
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "parado"
+      },
+      {
+       "atMs": 30300,
+       "pose": "em_panico"
+      }
+     ],
+     "scale": 0.76,
+     "lit": 0.18
+    },
+    {
+     "type": "host",
+     "variant": "jornalista",
+     "position": [
+      1.45,
+      0.02,
+      -0.3
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "segurando"
+      }
+     ],
+     "scale": 0.76,
+     "lit": 0.14,
+     "flip": true
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      1.7,
+      0.8
+     ],
+     "color": "#FFB35C",
+     "intensity": 5,
+     "distance": 4
+    }
+   ],
+   "base": {
+    "radius": 2.6,
+    "color": "#3A2A1E"
+   },
+   "mood": {
+    "ambient": 0.42,
+    "focus": [
+     0,
+     0.8,
+     0
+    ],
+    "angle": 0.6
+   },
+   "fov": 31,
+   "blur": 1.3
+  },
+  {
+   "id": "cantuaria",
+   "sceneType": "globe",
+   "startMs": 32000,
+   "endMs": 40200,
+   "camera": [
+    {
+     "atMs": 31700,
+     "lon": -2,
+     "lat": 53,
+     "alt": 0.7,
+     "tilt": 0.1
+    },
+    {
+     "atMs": 40500,
+     "lon": 1.08,
+     "lat": 51.3,
+     "alt": 0.2,
+     "tilt": 0.4
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -120,
+     "lat": -10
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 1900,
+     "value": 0.2
+    }
+   ],
+   "exposure": 1.3,
+   "countries": [
+    "United Kingdom"
+   ],
+   "pins": [
+    {
+     "at": [
+      1.08,
+      51.28
+     ],
+     "text": "Cantuária",
+     "atMs": 35900,
+     "size": 24
+    }
+   ]
+  },
+  {
+   "id": "azevinho",
+   "sceneType": "maquette",
+   "startMs": 40200,
+   "endMs": 46000,
+   "camera": [
+    {
+     "atMs": 39900,
+     "position": [
+      -2.6,
+      1.5,
+      7.0
+     ],
+     "target": [
+      0,
+      0.95,
+      0
+     ]
+    },
+    {
+     "atMs": 46300,
+     "position": [
+      1.4,
+      1.4,
+      5.8
+     ],
+     "target": [
+      0,
+      0.95,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      1.0,
+      1.7,
+      0.5
+     ],
+     "position": [
+      -1.6,
+      0.87,
+      -0.6
+     ],
+     "color": "#B9A58A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.55,
+      1.1,
+      0.06
+     ],
+     "position": [
+      -1.6,
+      0.57,
+      -0.33
+     ],
+     "color": "#5A3A24"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      -1.6,
+      1.1,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      -1.4585867258689615,
+      1.0532088886237958,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      -1.3833422943373144,
+      0.9347296355333863,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      -1.4094744111674236,
+      0.8000000000000003,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      -1.524755568468353,
+      0.7120614758428185,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      -1.6752444315316473,
+      0.7120614758428185,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      -1.7905255888325766,
+      0.8,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      -1.8166577056626858,
+      0.9347296355333861,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      -1.7414132741310389,
+      1.0532088886237958,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.035,
+      0,
+      0
+     ],
+     "position": [
+      -1.6,
+      1.1,
+      -0.2
+     ],
+     "color": "#E0322B",
+     "shape": "sphere",
+     "glow": 1.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.035,
+      0,
+      0
+     ],
+     "position": [
+      -1.4100939393372478,
+      0.7990307790800285,
+      -0.2
+     ],
+     "color": "#E0322B",
+     "shape": "sphere",
+     "glow": 1.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.035,
+      0,
+      0
+     ],
+     "position": [
+      -1.7917466699309894,
+      0.8019478357318601,
+      -0.2
+     ],
+     "color": "#E0322B",
+     "shape": "sphere",
+     "glow": 1.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0,
+      0.5,
+      0.75
+     ],
+     "position": [
+      -1.6,
+      1.95,
+      -0.6
+     ],
+     "color": "#7A4632",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.0,
+      1.7,
+      0.5
+     ],
+     "position": [
+      -0.1,
+      0.87,
+      -0.6
+     ],
+     "color": "#B9A58A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.55,
+      1.1,
+      0.06
+     ],
+     "position": [
+      -0.1,
+      0.57,
+      -0.33
+     ],
+     "color": "#5A3A24"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      -0.1,
+      1.1,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      0.041413274131038624,
+      1.0532088886237958,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      0.11665770566268577,
+      0.9347296355333863,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      0.0905255888325765,
+      0.8000000000000003,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      -0.024755568468352848,
+      0.7120614758428185,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      -0.1752444315316471,
+      0.7120614758428185,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      -0.29052558883257645,
+      0.8,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      -0.3166577056626858,
+      0.9347296355333861,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      -0.24141327413103872,
+      1.0532088886237958,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.035,
+      0,
+      0
+     ],
+     "position": [
+      -0.1,
+      1.1,
+      -0.2
+     ],
+     "color": "#E0322B",
+     "shape": "sphere",
+     "glow": 1.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.035,
+      0,
+      0
+     ],
+     "position": [
+      0.08990606066275222,
+      0.7990307790800285,
+      -0.2
+     ],
+     "color": "#E0322B",
+     "shape": "sphere",
+     "glow": 1.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.035,
+      0,
+      0
+     ],
+     "position": [
+      -0.2917466699309894,
+      0.8019478357318601,
+      -0.2
+     ],
+     "color": "#E0322B",
+     "shape": "sphere",
+     "glow": 1.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0,
+      0.5,
+      0.75
+     ],
+     "position": [
+      -0.1,
+      1.95,
+      -0.6
+     ],
+     "color": "#7A4632",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.0,
+      1.7,
+      0.5
+     ],
+     "position": [
+      1.4,
+      0.87,
+      -0.6
+     ],
+     "color": "#B9A58A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.55,
+      1.1,
+      0.06
+     ],
+     "position": [
+      1.4,
+      0.57,
+      -0.33
+     ],
+     "color": "#5A3A24"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      1.4,
+      1.1,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      1.5414132741310385,
+      1.0532088886237958,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      1.6166577056626856,
+      0.9347296355333863,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      1.5905255888325764,
+      0.8000000000000003,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      1.475244431531647,
+      0.7120614758428185,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      1.3247555684683527,
+      0.7120614758428185,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      1.2094744111674234,
+      0.8,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      1.1833422943373142,
+      0.9347296355333861,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0,
+      0
+     ],
+     "position": [
+      1.2585867258689611,
+      1.0532088886237958,
+      -0.27
+     ],
+     "color": "#2E7D3A",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.035,
+      0,
+      0
+     ],
+     "position": [
+      1.4,
+      1.1,
+      -0.2
+     ],
+     "color": "#E0322B",
+     "shape": "sphere",
+     "glow": 1.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.035,
+      0,
+      0
+     ],
+     "position": [
+      1.5899060606627522,
+      0.7990307790800285,
+      -0.2
+     ],
+     "color": "#E0322B",
+     "shape": "sphere",
+     "glow": 1.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.035,
+      0,
+      0
+     ],
+     "position": [
+      1.2082533300690106,
+      0.8019478357318601,
+      -0.2
+     ],
+     "color": "#E0322B",
+     "shape": "sphere",
+     "glow": 1.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0,
+      0.5,
+      0.75
+     ],
+     "position": [
+      1.4,
+      1.95,
+      -0.6
+     ],
+     "color": "#7A4632",
+     "shape": "cylinder"
+    },
+    {
+     "type": "model",
+     "model": "lp.blocky_a",
+     "position": [
+      -1.1,
+      0.02,
+      0.7
+     ],
+     "height": 0.85,
+     "rotationY": 0.3
+    },
+    {
+     "type": "model",
+     "model": "lp.blocky_c",
+     "position": [
+      -0.4,
+      0.02,
+      0.95
+     ],
+     "height": 0.85,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.blocky_f",
+     "position": [
+      0.45,
+      0.02,
+      0.75
+     ],
+     "height": 0.85,
+     "rotationY": -0.2
+    },
+    {
+     "type": "model",
+     "model": "lp.blocky_b",
+     "position": [
+      1.1,
+      0.02,
+      1.0
+     ],
+     "height": 0.85,
+     "rotationY": -0.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      0.7,
+      0.02
+     ],
+     "position": [
+      -0.85,
+      0.75,
+      0.85
+     ],
+     "color": "#6B4A2C",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      0.7,
+      0.02
+     ],
+     "position": [
+      0.7,
+      0.75,
+      0.9
+     ],
+     "color": "#6B4A2C",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0,
+      0
+     ],
+     "position": [
+      -0.85,
+      1.14,
+      0.85
+     ],
+     "color": "#FFB03A",
+     "shape": "sphere",
+     "glow": 2.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0,
+      0
+     ],
+     "position": [
+      0.7,
+      1.14,
+      0.9
+     ],
+     "color": "#FFB03A",
+     "shape": "sphere",
+     "glow": 2.4
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      1.3,
+      1.3
+     ],
+     "color": "#FF9A3C",
+     "intensity": 6,
+     "distance": 5
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     5.6,
+     3.6
+    ],
+    "color": "#33302A"
+   },
+   "mood": {
+    "ambient": 0.45,
+    "key": "#A8BEE8",
+    "background": "#0A0F1A",
+    "focus": [
+     0,
+     0.8,
+     0
+    ],
+    "angle": 0.65
+   },
+   "fov": 32,
+   "blur": 1.3,
+   "reconstruction": true
+  },
+  {
+   "id": "carlos",
+   "sceneType": "photo",
+   "startMs": 46000,
+   "endMs": 51200,
+   "image": "episodes/natal-origem-c08/broll/hollar_c2.jpg",
+   "credit": {
+    "title": "Charles II",
+    "author": "Wenceslaus Hollar",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/360641",
+    "year": "1649"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.1,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.12,
+    "scale": 1.25
+   },
+   "look": "sepia"
+  },
+  {
+   "id": "boston",
+   "sceneType": "globe",
+   "startMs": 51200,
+   "endMs": 58300,
+   "camera": [
+    {
+     "atMs": 50900,
+     "lon": -20,
+     "lat": 46,
+     "alt": 1.6,
+     "tilt": 0.05
+    },
+    {
+     "atMs": 55900,
+     "lon": -66,
+     "lat": 43,
+     "alt": 0.7,
+     "tilt": 0.2
+    },
+    {
+     "atMs": 58600,
+     "lon": -71,
+     "lat": 42.3,
+     "alt": 0.3,
+     "tilt": 0.4
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -20,
+     "lat": 5
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 1900,
+     "value": 0.2
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -71.06,
+      42.36
+     ],
+     "text": "Boston",
+     "atMs": 55700,
+     "size": 24
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -4,
+       50
+      ],
+      [
+       -35,
+       50
+      ],
+      [
+       -71,
+       42.4
+      ]
+     ],
+     "startMs": 51700,
+     "endMs": 55500,
+     "color": "#FFC46B"
+    }
+   ]
+  },
+  {
+   "id": "xelins",
+   "sceneType": "photo",
+   "startMs": 58300,
+   "endMs": 63900,
+   "image": "episodes/natal-origem-c08/broll/moeda_crom.jpg",
+   "credit": {
+    "title": "Oliver Cromwell (Protector 1653–58)",
+    "author": "Autor desconhecido",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/188485",
+    "year": "1658"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.48,
+    "scale": 1.6
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "anos",
+   "sceneType": "motion",
+   "startMs": 63900,
+   "endMs": 67100,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "LinhaDoTempo",
+     "props": {
+      "paradas": [
+       {
+        "ano": 1659,
+        "emMs": 100,
+        "titulo": "Natal vira multa"
+       },
+       {
+        "ano": 1681,
+        "emMs": 1500,
+        "titulo": "A lei cai"
+       }
+      ],
+      "passo": 10,
+      "cor": "#E9B949"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "internet",
+   "sceneType": "motion",
+   "startMs": 67100,
+   "endMs": 73400,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Celular",
+     "props": {
+      "altura": 640,
+      "durMs": 6300,
+      "children": {
+       "$": "camadas",
+       "itens": [
+        {
+         "piece": "Baloes",
+         "props": {
+          "largura": 320,
+          "corpo": 26,
+          "itens": [
+           {
+            "texto": "Natal é festa pagã!",
+            "lado": "e",
+            "emMs": 600
+           },
+           {
+            "texto": "Quem te disse isso?",
+            "lado": "d",
+            "emMs": 2000
+           },
+           {
+            "texto": "A internet",
+            "lado": "e",
+            "emMs": 3600
+           }
+          ]
+         },
+         "x": 0.14,
+         "y": 0.5,
+         "scale": 1
+        }
+       ]
+      }
+     },
+     "x": 0.5,
+     "y": 0.56,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "cristaos",
+   "sceneType": "photo",
+   "startMs": 73400,
+   "endMs": 79000,
+   "image": "episodes/natal-origem-c08/broll/igreja_noite.jpg",
+   "credit": {
+    "title": "Interior of a Gothic Church at Night",
+    "author": "Pieter Neeffs the Elder",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/437188"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.2
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.5
+   },
+   "look": "escuro"
+  },
+  {
+   "id": "volta",
+   "sceneType": "page",
+   "startMs": 79000,
+   "endMs": 85700,
+   "image": "episodes/natal-origem-c08/broll/dedicatio.jpg",
+   "credit": {
+    "title": "01 dedicatio354",
+    "author": "Autor desconhecido",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:01_dedicatio354.png"
+   },
+   "camera": [
+    {
+     "atMs": 78700,
+     "position": [
+      0.9,
+      0.5,
+      3.4
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "atMs": 86000,
+     "position": [
+      0.2,
+      -0.2,
+      2.3
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "light": "right"
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 8400,
+   "endMs": 12700,
+   "text": "Só o que está na Bíblia",
+   "eyebrow": "Os puritanos · retrato de Cromwell",
+   "size": 42
+  },
+  {
+   "startMs": 16300,
+   "endMs": 18000,
+   "text": "Nenhuma data",
+   "position": "bottom",
+   "color": "primary",
+   "size": 46
+  },
+  {
+   "startMs": 24700,
+   "endMs": 28600,
+   "text": "Natal proibido",
+   "eyebrow": "O julgamento do Velho Natal, 1687",
+   "color": "primary",
+   "size": 52
+  },
+  {
+   "startMs": 34200,
+   "endMs": 39800,
+   "text": "O povo não aceitou",
+   "eyebrow": "Inglaterra, 1647",
+   "size": 44
+  },
+  {
+   "startMs": 43300,
+   "endMs": 45800,
+   "text": "Rebelião decorada",
+   "position": "top",
+   "size": 42
+  },
+  {
+   "startMs": 47500,
+   "endMs": 51000,
+   "text": "1660: a volta do rei",
+   "eyebrow": "Carlos II, gravura de 1649",
+   "size": 42
+  },
+  {
+   "startMs": 56300,
+   "endMs": 58100,
+   "text": "1659",
+   "size": 56
+  },
+  {
+   "startMs": 60700,
+   "endMs": 63700,
+   "text": "Multa: 5 xelins",
+   "eyebrow": "Por comemorar o Natal",
+   "color": "secondary",
+   "size": 50
+  },
+  {
+   "startMs": 74100,
+   "endMs": 76300,
+   "text": "Quase 400 anos",
+   "size": 48
+  },
+  {
+   "startMs": 76600,
+   "endMs": 78800,
+   "text": "Proibido por cristãos",
+   "size": 44
+  },
+  {
+   "startMs": 81500,
+   "endMs": 85300,
+   "text": "Falta a prova",
+   "size": 48
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "impacto",
+   "atMs": 4800
+  },
+  {
+   "id": "passagem",
+   "atMs": 12900
+  },
+  {
+   "id": "impacto",
+   "atMs": 17200,
+   "volume": 0.7
+  },
+  {
+   "id": "clique",
+   "atMs": 20400
+  },
+  {
+   "id": "carimbo",
+   "atMs": 24700
+  },
+  {
+   "id": "impacto",
+   "atMs": 27600,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 30400
+  },
+  {
+   "id": "impacto",
+   "atMs": 32500,
+   "volume": 0.7
+  },
+  {
+   "id": "impacto",
+   "atMs": 43300,
+   "volume": 0.7
+  },
+  {
+   "id": "impacto",
+   "atMs": 47500,
+   "volume": 0.6
+  },
+  {
+   "id": "passagem",
+   "atMs": 51700,
+   "durationMs": 1900
+  },
+  {
+   "id": "subida",
+   "atMs": 59100,
+   "durationMs": 1700
+  },
+  {
+   "id": "impacto",
+   "atMs": 61000
+  },
+  {
+   "id": "clique",
+   "atMs": 67800
+  },
+  {
+   "id": "clique",
+   "atMs": 69200
+  },
+  {
+   "id": "clique",
+   "atMs": 70800
+  },
+  {
+   "id": "impacto",
+   "atMs": 77600,
+   "volume": 0.8
+  },
+  {
+   "id": "subida",
+   "atMs": 82900,
+   "durationMs": 1700
+  },
+  {
+   "id": "passagem",
+   "atMs": 66850,
+   "volume": 0.8
+  }
+ ],
+ "overlays": [],
+ "sfx": [
+  {
+   "file": "cash_register",
+   "atMs": 61100,
+   "volume": 0.2
+  },
+  {
+   "file": "crowd_gasp",
+   "atMs": 32700,
+   "volume": 0.15
+  }
+ ]
+}

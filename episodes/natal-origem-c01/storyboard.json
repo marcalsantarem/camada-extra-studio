@@ -4,7 +4,7 @@
  "formato": "documental",
  "badge": "HISTORIA",
  "arco": "investigacao",
- "durationMs": 68000,
+ "durationMs": 67700,
  "audio": {
   "narration": "episodes/natal-origem-c01/audio/narration.mp3",
   "captions": "episodes/natal-origem-c01/audio/captions.json",
@@ -14,9 +14,9 @@
  "layers": {
   "lightAt": [
    20200,
-   22900,
-   25400,
-   28100
+   23000,
+   25700,
+   28400
   ]
  },
  "scenes": [
@@ -24,7 +24,7 @@
    "id": "pagina",
    "sceneType": "page",
    "startMs": 0,
-   "endMs": 4850,
+   "endMs": 4800,
    "image": "episodes/natal-origem-c01/broll/dedicatio.jpg",
    "credit": {
     "title": "01 dedicatio354",
@@ -48,7 +48,7 @@
      ]
     },
     {
-     "atMs": 5150,
+     "atMs": 5100,
      "position": [
       0.1,
       0.1,
@@ -65,8 +65,8 @@
   {
    "id": "livro",
    "sceneType": "page",
-   "startMs": 4850,
-   "endMs": 9250,
+   "startMs": 4800,
+   "endMs": 9200,
    "image": "episodes/natal-origem-c01/broll/dezembro.jpg",
    "credit": {
     "title": "Chronography of 354 Mensis December",
@@ -77,7 +77,7 @@
    },
    "camera": [
     {
-     "atMs": 4550,
+     "atMs": 4500,
      "position": [
       0.9,
       -0.5,
@@ -90,7 +90,7 @@
      ]
     },
     {
-     "atMs": 9550,
+     "atMs": 9500,
      "position": [
       0.1,
       0.3,
@@ -108,8 +108,8 @@
   {
    "id": "nao_jesus",
    "sceneType": "photo",
-   "startMs": 9250,
-   "endMs": 11250,
+   "startMs": 9200,
+   "endMs": 11600,
    "image": "episodes/natal-origem-c01/broll/natividade_david.jpg",
    "credit": {
     "title": "The Nativity",
@@ -125,59 +125,40 @@
    },
    "to": {
     "x": 0.5,
-    "y": 0.6,
-    "scale": 1.16
+    "y": 0.62,
+    "scale": 1.2
    },
    "look": "escuro"
   },
   {
    "id": "invicto",
-   "sceneType": "sheet",
-   "startMs": 11250,
-   "endMs": 14000,
-   "header": [
-    "Calendário de 354",
-    "25 de dezembro"
-   ],
-   "label": "Nascimento do",
-   "characters": [
+   "sceneType": "motion",
+   "startMs": 11600,
+   "endMs": 14200,
+   "background": "escuro",
+   "layers": [
     {
-     "text": "I",
-     "atMs": 12500
-    },
-    {
-     "text": "n",
-     "atMs": 12610
-    },
-    {
-     "text": "v",
-     "atMs": 12720
-    },
-    {
-     "text": "i",
-     "atMs": 12830
-    },
-    {
-     "text": "c",
-     "atMs": 12940
-    },
-    {
-     "text": "t",
-     "atMs": 13050
-    },
-    {
-     "text": "o",
-     "atMs": 13160
+     "piece": "Trecho",
+     "props": {
+      "antes": "25 de dezembro:",
+      "frase": "nascimento do Invicto",
+      "depois": "jogos ordenados, trinta corridas.",
+      "marcaMs": 800,
+      "corpo": 60,
+      "largura": 900
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
     }
    ],
-   "background": "episodes/natal-origem-c01/broll/dezembro.jpg",
-   "size": 130
+   "reconstruction": true
   },
   {
    "id": "sol",
    "sceneType": "photo",
-   "startMs": 14000,
-   "endMs": 15600,
+   "startMs": 14200,
+   "endMs": 15500,
    "image": "episodes/natal-origem-c01/broll/gema.jpg",
    "credit": {
     "title": "Carnelian intaglio: Sol in a quadriga (four-horse chariot)",
@@ -196,37 +177,92 @@
     "y": 0.46,
     "scale": 2.4
    },
-   "look": "vivo"
+   "look": "vivo",
+   "enter": {
+    "type": "chicote"
+   }
   },
   {
    "id": "pagao",
-   "sceneType": "photo",
-   "startMs": 15600,
-   "endMs": 20050,
-   "image": "episodes/natal-origem-c01/broll/corrida.jpg",
-   "credit": {
-    "title": "Chariot Race",
-    "author": "Jean Léon Gérôme",
-    "source": "Art Institute of Chicago",
-    "license": "CC0",
-    "url": "https://www.artic.edu/artworks/100350"
-   },
-   "from": {
-    "x": 0.4,
-    "y": 0.55,
-    "scale": 1.06
-   },
-   "to": {
-    "x": 0.6,
-    "y": 0.5,
-    "scale": 1.24
-   }
+   "sceneType": "motion",
+   "startMs": 15500,
+   "endMs": 20200,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "AntesDepois",
+     "props": {
+      "camadas": [
+       {
+        "conteudo": {
+         "$": "foto",
+         "src": "episodes/natal-origem-c01/broll/sol_capa.jpg",
+         "credit": {
+          "title": "Apollo (detail)",
+          "author": "Hendrick Goltzius",
+          "source": "The Met",
+          "license": "CC0",
+          "url": "https://www.metmuseum.org/art/collection/search/340036"
+         },
+         "x": 0.5,
+         "y": 0.28,
+         "zoom": 1
+        },
+        "rotulo": "SOL"
+       },
+       {
+        "conteudo": {
+         "$": "foto",
+         "src": "episodes/natal-origem-c01/broll/natividade_david.jpg",
+         "credit": {
+          "title": "The Nativity",
+          "author": "Gerard David",
+          "source": "The Met",
+          "license": "CC0",
+          "url": "https://www.metmuseum.org/art/collection/search/436100"
+         },
+         "x": 0.5,
+         "y": 0.62,
+         "zoom": 1.25
+        },
+        "rotulo": "NATAL"
+       }
+      ],
+      "cortes": [
+       {
+        "$": "caminho",
+        "chaves": [
+         {
+          "atMs": 0,
+          "valor": 1
+         },
+         {
+          "atMs": 1500,
+          "valor": 0.52
+         },
+         {
+          "atMs": 3000,
+          "valor": 0.56
+         },
+         {
+          "atMs": 4700,
+          "valor": 0.46
+         }
+        ]
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
   },
   {
    "id": "q1",
    "sceneType": "photo",
-   "startMs": 20050,
-   "endMs": 22750,
+   "startMs": 20200,
+   "endMs": 22900,
    "image": "episodes/natal-origem-c01/broll/boneco.jpg",
    "credit": {
     "title": "Terracotta statuette",
@@ -237,20 +273,20 @@
    },
    "from": {
     "x": 0.5,
-    "y": 0.42,
+    "y": 0.2,
     "scale": 1.05
    },
    "to": {
     "x": 0.5,
-    "y": 0.4,
-    "scale": 1.25
+    "y": 0.15,
+    "scale": 1.2
    }
   },
   {
    "id": "q2",
    "sceneType": "photo",
-   "startMs": 22750,
-   "endMs": 25300,
+   "startMs": 22900,
+   "endMs": 25500,
    "image": "episodes/natal-origem-c01/broll/sol_busto.jpg",
    "credit": {
     "title": "Apollo (detail)",
@@ -273,35 +309,37 @@
   {
    "id": "q3",
    "sceneType": "photo",
-   "startMs": 25300,
-   "endMs": 27900,
-   "image": "episodes/natal-origem-c01/broll/anunciacao.jpg",
+   "startMs": 25500,
+   "endMs": 28300,
+   "image": "episodes/natal-origem-c01/broll/tryal.jpg",
    "credit": {
-    "title": "The Annunciation",
-    "author": "Jean Hey, (the Master of Moulins)",
-    "source": "Art Institute of Chicago",
-    "license": "CC0",
-    "url": "https://www.artic.edu/artworks/16327"
+    "title": "The Tryal of Old Father Christmas",
+    "author": "Josiah King",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:FatherChristmastrial.jpg",
+    "year": "1687"
    },
    "from": {
-    "x": 0.55,
-    "y": 0.3,
+    "x": 0.45,
+    "y": 0.05,
     "scale": 1.05
    },
    "to": {
-    "x": 0.6,
-    "y": 0.28,
-    "scale": 1.25
-   }
+    "x": 0.35,
+    "y": 0.08,
+    "scale": 1.3
+   },
+   "look": "contraste"
   },
   {
    "id": "promessa",
    "sceneType": "maquette",
-   "startMs": 27900,
-   "endMs": 33900,
+   "startMs": 28300,
+   "endMs": 33700,
    "camera": [
     {
-     "atMs": 27600,
+     "atMs": 28000,
      "position": [
       1.6,
       1.5,
@@ -314,7 +352,7 @@
      ]
     },
     {
-     "atMs": 34200,
+     "atMs": 34000,
      "position": [
       0.5,
       1.7,
@@ -364,7 +402,7 @@
        "pose": "parado"
       },
       {
-       "atMs": 30100,
+       "atMs": 30000,
        "pose": "apontando"
       }
      ],
@@ -380,11 +418,11 @@
    "mood": {
     "level": [
      {
-      "atMs": 27700,
+      "atMs": 28100,
       "value": 0.02
      },
      {
-      "atMs": 28500,
+      "atMs": 28800,
       "value": 1
      }
     ],
@@ -407,8 +445,8 @@
   {
    "id": "biblia",
    "sceneType": "photo",
-   "startMs": 33900,
-   "endMs": 36300,
+   "startMs": 33700,
+   "endMs": 35900,
    "image": "episodes/natal-origem-c01/broll/biblia.jpg",
    "credit": {
     "title": "Manuscript Leaf from a Bible",
@@ -432,18 +470,18 @@
   {
    "id": "belem",
    "sceneType": "globe",
-   "startMs": 36300,
-   "endMs": 39400,
+   "startMs": 35900,
+   "endMs": 39100,
    "camera": [
     {
-     "atMs": 36000,
+     "atMs": 35600,
      "lon": 25,
      "lat": 38,
      "alt": 1.4,
      "tilt": 0.1
     },
     {
-     "atMs": 39700,
+     "atMs": 39400,
      "lon": 35.2,
      "lat": 31.8,
      "alt": 0.3,
@@ -471,16 +509,16 @@
       31.7
      ],
      "text": "Belém",
-     "atMs": 37600,
-     "size": 22
+     "atMs": 37400,
+     "size": 21
     }
    ]
   },
   {
    "id": "magos",
    "sceneType": "photo",
-   "startMs": 39400,
-   "endMs": 42750,
+   "startMs": 39100,
+   "endMs": 42500,
    "image": "episodes/natal-origem-c01/broll/magos.jpg",
    "credit": {
     "title": "The Adoration of the Magi",
@@ -503,8 +541,8 @@
   {
    "id": "gruta",
    "sceneType": "photo",
-   "startMs": 42750,
-   "endMs": 48250,
+   "startMs": 42500,
+   "endMs": 44400,
    "image": "episodes/natal-origem-c01/broll/gruta.jpg",
    "credit": {
     "title": "Gruta da Natividade, Belém, c. 1890",
@@ -520,26 +558,61 @@
    },
    "to": {
     "x": 0.5,
-    "y": 0.62,
-    "scale": 1.3
+    "y": 0.6,
+    "scale": 1.2
    },
    "look": "escuro"
   },
   {
+   "id": "sem_data",
+   "sceneType": "motion",
+   "startMs": 44400,
+   "endMs": 48300,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "ListaRiscada",
+     "props": {
+      "largura": 560,
+      "itens": [
+       {
+        "texto": "O dia",
+        "emMs": 0,
+        "riscaMs": 300
+       },
+       {
+        "texto": "O mês",
+        "emMs": 250,
+        "riscaMs": 1200
+       },
+       {
+        "texto": "A estação do ano",
+        "emMs": 500,
+        "riscaMs": 2300
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.25
+    }
+   ]
+  },
+  {
    "id": "clemente",
    "sceneType": "globe",
-   "startMs": 48250,
-   "endMs": 53950,
+   "startMs": 48300,
+   "endMs": 53700,
    "camera": [
     {
-     "atMs": 47900,
+     "atMs": 48000,
      "lon": 24,
      "lat": 36,
      "alt": 1.2,
      "tilt": 0.1
     },
     {
-     "atMs": 54200,
+     "atMs": 54000,
      "lon": 29.9,
      "lat": 31.3,
      "alt": 0.32,
@@ -570,138 +643,46 @@
       31.2
      ],
      "text": "Alexandria",
-     "atMs": 49900,
-     "size": 22,
+     "atMs": 50100,
+     "size": 21,
      "side": "left"
     }
    ]
   },
   {
    "id": "palpites",
-   "sceneType": "maquette",
-   "startMs": 53950,
-   "endMs": 61200,
-   "camera": [
+   "sceneType": "motion",
+   "startMs": 53700,
+   "endMs": 61400,
+   "background": "escuro",
+   "layers": [
     {
-     "atMs": 53650,
-     "position": [
-      -2.4,
-      1.7,
-      7.6
-     ],
-     "target": [
-      0.1,
-      1.15,
-      0
-     ]
-    },
-    {
-     "atMs": 61500,
-     "position": [
-      1.3,
-      1.9,
-      6.8
-     ],
-     "target": [
-      0.1,
-      1.15,
-      0
-     ]
+     "piece": "CartoesNumero",
+     "props": {
+      "largura": 250,
+      "itens": [
+       "20\nMAI",
+       "20\nABR",
+       "21\nABR"
+      ],
+      "em": [
+       600,
+       2600,
+       3200
+      ],
+      "rotulo": "palpites do ano 200"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.15
     }
-   ],
-   "objects": [
-    {
-     "type": "host",
-     "variant": "cientista",
-     "position": [
-      -1.75,
-      0.02,
-      0.3
-     ],
-     "poses": [
-      {
-       "atMs": 0,
-       "pose": "parado"
-      },
-      {
-       "atMs": 54000,
-       "pose": "apontando"
-      },
-      {
-       "atMs": 58800,
-       "pose": "parado"
-      }
-     ],
-     "scale": 0.86,
-     "lit": 0.16
-    },
-    {
-     "type": "panel",
-     "text": "20 MAIO",
-     "position": [
-      -0.45,
-      0.02,
-      0.1
-     ],
-     "width": 1.25,
-     "height": 0.5,
-     "px": 60,
-     "background": "#0F4A2C",
-     "post": true,
-     "fromMs": 54600
-    },
-    {
-     "type": "panel",
-     "text": "20 ABRIL",
-     "position": [
-      0.85,
-      0.02,
-      0.3
-     ],
-     "width": 1.25,
-     "height": 0.5,
-     "px": 60,
-     "background": "#0F4A2C",
-     "post": true,
-     "fromMs": 56900
-    },
-    {
-     "type": "panel",
-     "text": "21 ABRIL",
-     "position": [
-      2.12,
-      0.02,
-      0.1
-     ],
-     "width": 1.25,
-     "height": 0.5,
-     "px": 60,
-     "background": "#0F4A2C",
-     "post": true,
-     "fromMs": 57800
-    }
-   ],
-   "base": {
-    "radius": 2.9,
-    "color": "#2A313B"
-   },
-   "mood": {
-    "ambient": 0.42,
-    "focus": [
-     0,
-     0.9,
-     0
-    ],
-    "angle": 0.6
-   },
-   "fov": 31,
-   "blur": 1.4
+   ]
   },
   {
    "id": "sem_dia",
    "sceneType": "photo",
-   "startMs": 61200,
-   "endMs": 64850,
+   "startMs": 61400,
+   "endMs": 64400,
    "image": "episodes/natal-origem-c01/broll/natividade_bart.jpg",
    "credit": {
     "title": "The Nativity",
@@ -718,14 +699,14 @@
    "to": {
     "x": 0.5,
     "y": 0.75,
-    "scale": 1.35
+    "scale": 1.3
    }
   },
   {
    "id": "roma",
    "sceneType": "photo",
-   "startMs": 64850,
-   "endMs": 68000,
+   "startMs": 64400,
+   "endMs": 67700,
    "image": "episodes/natal-origem-c01/broll/saturno_1890.jpg",
    "credit": {
     "title": "Templo de Saturno e Arco de Septímio Severo, Roma, c. 1890",
@@ -749,36 +730,23 @@
  "texts": [
   {
    "startMs": 250,
-   "endMs": 4700,
+   "endMs": 4600,
    "text": "Ano 354",
    "eyebrow": "Calendário romano · cópia de 1620",
    "size": 56
   },
   {
    "startMs": 5900,
-   "endMs": 9150,
+   "endMs": 9000,
    "text": "25 de dezembro",
    "eyebrow": "Um aniversário",
    "size": 48
   },
   {
-   "startMs": 9350,
-   "endMs": 11100,
+   "startMs": 9500,
+   "endMs": 11400,
    "text": "Não é Jesus",
    "size": 48
-  },
-  {
-   "startMs": 14050,
-   "endMs": 15500,
-   "text": "O deus Sol",
-   "color": "primary",
-   "size": 56
-  },
-  {
-   "startMs": 16500,
-   "endMs": 19950,
-   "text": "Natal pagão?",
-   "size": 56
   },
   {
    "startMs": 20200,
@@ -788,22 +756,22 @@
    "size": 36
   },
   {
-   "startMs": 22900,
-   "endMs": 25250,
+   "startMs": 23000,
+   "endMs": 25300,
    "text": "O que o deus Sol faz aqui?",
    "position": "top",
    "size": 36
   },
   {
-   "startMs": 25420,
-   "endMs": 27850,
-   "text": "E o que março tem a ver?",
+   "startMs": 25700,
+   "endMs": 28100,
+   "text": "Natal com multa?",
    "position": "top",
-   "size": 36
+   "size": 38
   },
   {
-   "startMs": 28850,
-   "endMs": 33500,
+   "startMs": 28900,
+   "endMs": 33400,
    "text": "A segunda linha",
    "eyebrow": "Guarde essa",
    "eyebrowColor": "accent",
@@ -813,36 +781,35 @@
    "size": 42
   },
   {
-   "startMs": 42800,
-   "endMs": 48000,
+   "startMs": 42600,
+   "endMs": 44300,
    "text": "Nenhuma data",
-   "eyebrow": "Gruta da Natividade, Belém",
    "size": 48
   },
   {
-   "startMs": 48400,
-   "endMs": 53700,
+   "startMs": 48800,
+   "endMs": 53500,
    "text": "Clemente de Alexandria",
    "eyebrow": "Por volta do ano 200",
    "size": 42
   },
   {
-   "startMs": 58850,
-   "endMs": 61000,
+   "startMs": 58300,
+   "endMs": 61100,
    "text": "Dezembro: nada",
    "color": "primary",
-   "position": "top",
-   "size": 40
+   "position": "bottom",
+   "size": 44
   },
   {
-   "startMs": 61400,
-   "endMs": 64600,
+   "startMs": 61600,
+   "endMs": 64200,
    "text": "Sem dia marcado",
    "size": 46
   },
   {
-   "startMs": 65500,
-   "endMs": 67900,
+   "startMs": 65200,
+   "endMs": 67500,
    "text": "Dezembro, ocupado",
    "eyebrow": "Templo de Saturno, Roma",
    "size": 44
@@ -858,12 +825,12 @@
    "atMs": 4600
   },
   {
-   "id": "clique",
-   "atMs": 12500
+   "id": "impacto",
+   "atMs": 12600
   },
   {
    "id": "impacto",
-   "atMs": 13950
+   "atMs": 14400
   },
   {
    "id": "toque",
@@ -871,61 +838,70 @@
   },
   {
    "id": "toque",
-   "atMs": 22900
+   "atMs": 23000
   },
   {
    "id": "toque",
-   "atMs": 25400
+   "atMs": 25700
   },
   {
    "id": "subida",
-   "atMs": 26400,
+   "atMs": 26600,
    "durationMs": 1700
   },
   {
    "id": "impacto",
-   "atMs": 28150
+   "atMs": 28400
   },
   {
    "id": "passagem",
-   "atMs": 36000
+   "atMs": 35600
   },
   {
    "id": "impacto",
-   "atMs": 42900,
+   "atMs": 42700,
    "volume": 0.7
-  },
-  {
-   "id": "vento",
-   "atMs": 42900,
-   "durationMs": 5000,
-   "volume": 0.7
-  },
-  {
-   "id": "passagem",
-   "atMs": 48000
   },
   {
    "id": "clique",
-   "atMs": 54600
+   "atMs": 44700
+  },
+  {
+   "id": "clique",
+   "atMs": 45600
+  },
+  {
+   "id": "clique",
+   "atMs": 46700
+  },
+  {
+   "id": "clique",
+   "atMs": 54300
+  },
+  {
+   "id": "clique",
+   "atMs": 56300
   },
   {
    "id": "clique",
    "atMs": 56900
   },
   {
-   "id": "clique",
-   "atMs": 57800
-  },
-  {
    "id": "subida",
-   "atMs": 63200,
+   "atMs": 62900,
    "durationMs": 1700
   },
   {
    "id": "impacto",
-   "atMs": 65500,
+   "atMs": 65200,
+   "volume": 0.8
+  },
+  {
+   "id": "passagem",
+   "atMs": 13950,
    "volume": 0.8
   }
- ]
+ ],
+ "overlays": [],
+ "sfx": []
 }

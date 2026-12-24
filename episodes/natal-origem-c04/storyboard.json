@@ -4,7 +4,7 @@
  "formato": "documental",
  "badge": "HISTORIA",
  "arco": "investigacao",
- "durationMs": 93850,
+ "durationMs": 94200,
  "audio": {
   "narration": "episodes/natal-origem-c04/audio/narration.mp3",
   "captions": "episodes/natal-origem-c04/audio/captions.json",
@@ -16,12 +16,6 @@
   "alreadyPaid": [
    1,
    2
-  ],
-  "pay": [
-   {
-    "layer": 3,
-    "atMs": 62000
-   }
   ]
  },
  "scenes": [
@@ -37,7 +31,7 @@
    "id": "papiro",
    "sceneType": "photo",
    "startMs": 2100,
-   "endMs": 7750,
+   "endMs": 7800,
    "image": "episodes/natal-origem-c04/broll/papiro.jpg",
    "credit": {
     "title": "Fragment of the Gospel of St. John 2:11-22",
@@ -61,8 +55,8 @@
   {
    "id": "morte",
    "sceneType": "photo",
-   "startMs": 7750,
-   "endMs": 12250,
+   "startMs": 7800,
+   "endMs": 12200,
    "image": "episodes/natal-origem-c04/broll/crucif_ang.jpg",
    "credit": {
     "title": "The Crucifixion",
@@ -85,8 +79,8 @@
   {
    "id": "marco",
    "sceneType": "photo",
-   "startMs": 12250,
-   "endMs": 17200,
+   "startMs": 12200,
+   "endMs": 17100,
    "image": "episodes/natal-origem-c04/broll/crucificacao.jpg",
    "credit": {
     "title": "The Crucifixion",
@@ -110,8 +104,8 @@
   {
    "id": "equinocio",
    "sceneType": "globe",
-   "startMs": 17200,
-   "endMs": 21800,
+   "startMs": 17100,
+   "endMs": 21900,
    "camera": [
     {
      "atMs": 16900,
@@ -121,7 +115,7 @@
      "tilt": 0
     },
     {
-     "atMs": 22100,
+     "atMs": 22200,
      "lon": 14,
      "lat": 22,
      "alt": 2.2,
@@ -135,93 +129,173 @@
      "lat": 0
     },
     {
-     "atMs": 22100,
+     "atMs": 22200,
      "lon": -75,
      "lat": 0
     }
    ],
    "clouds": [
     {
-     "atMs": 0,
+     "atMs": 1900,
      "value": 0.25
     }
    ],
    "exposure": 1.2
   },
   {
-   "id": "africano",
-   "sceneType": "photo",
-   "startMs": 21800,
-   "endMs": 27750,
-   "image": "episodes/natal-origem-c04/broll/biblia.jpg",
-   "credit": {
-    "title": "Manuscript Leaf from a Bible",
-    "author": "Autor desconhecido",
-    "source": "The Met",
-    "license": "CC0",
-    "url": "https://www.metmuseum.org/art/collection/search/466281"
-   },
-   "from": {
-    "x": 0.7,
-    "y": 0.8,
-    "scale": 1.5
-   },
-   "to": {
-    "x": 0.4,
-    "y": 0.6,
-    "scale": 1.75
-   },
-   "look": "sepia"
+   "id": "etapas",
+   "sceneType": "motion",
+   "startMs": 21900,
+   "endMs": 32000,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Etapas",
+     "props": {
+      "titulo": "25 DE MARÇO",
+      "passos": [
+       {
+        "rotulo": "a morte",
+        "emMs": 1200,
+        "conteudo": {
+         "$": "camadas",
+         "itens": [
+          {
+           "piece": "FotoImpressa",
+           "props": {
+            "largura": 216,
+            "altura": 140,
+            "presa": "nada",
+            "children": {
+             "$": "foto",
+             "src": "episodes/natal-origem-c04/broll/crucif_ang.jpg",
+             "credit": {
+              "title": "The Crucifixion",
+              "author": "Fra Angelico (Guido di Pietro)",
+              "source": "The Met",
+              "license": "CC0",
+              "url": "https://www.metmuseum.org/art/collection/search/437007"
+             },
+             "x": 0.5,
+             "y": 0.1,
+             "zoom": 1.3
+            }
+           },
+           "x": 0.103125,
+           "y": 0.19722222222222222,
+           "scale": 1
+          }
+         ]
+        }
+       },
+       {
+        "rotulo": "a criação",
+        "emMs": 6200,
+        "conteudo": {
+         "$": "camadas",
+         "itens": [
+          {
+           "piece": "FotoImpressa",
+           "props": {
+            "largura": 216,
+            "altura": 140,
+            "presa": "nada",
+            "children": {
+             "$": "foto",
+             "src": "episodes/natal-origem-c04/broll/orion.jpg",
+             "credit": {
+              "title": "Blind Orion Searching for the Rising Sun",
+              "author": "Nicolas Poussin",
+              "source": "The Met",
+              "license": "CC0",
+              "url": "https://www.metmuseum.org/art/collection/search/437326"
+             },
+             "x": 0.7,
+             "y": 0.25,
+             "zoom": 1.6
+            }
+           },
+           "x": 0.103125,
+           "y": 0.19722222222222222,
+           "scale": 1
+          }
+         ]
+        }
+       },
+       {
+        "rotulo": "a concepção",
+        "emMs": 8100,
+        "conteudo": {
+         "$": "camadas",
+         "itens": [
+          {
+           "piece": "FotoImpressa",
+           "props": {
+            "largura": 216,
+            "altura": 140,
+            "presa": "nada",
+            "children": {
+             "$": "foto",
+             "src": "episodes/natal-origem-c04/broll/anunciacao.jpg",
+             "credit": {
+              "title": "The Annunciation",
+              "author": "Jean Hey, (the Master of Moulins)",
+              "source": "Art Institute of Chicago",
+              "license": "CC0",
+              "url": "https://www.artic.edu/artworks/16327"
+             },
+             "x": 0.55,
+             "y": 0.3,
+             "zoom": 1.2
+            }
+           },
+           "x": 0.103125,
+           "y": 0.19722222222222222,
+           "scale": 1
+          }
+         ]
+        }
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.05
+    }
+   ]
   },
   {
-   "id": "criacao",
-   "sceneType": "globe",
-   "startMs": 27750,
-   "endMs": 31850,
-   "camera": [
-    {
-     "atMs": 27500,
-     "lon": -30,
-     "lat": 10,
-     "alt": 3.6,
-     "tilt": 0
-    },
-    {
-     "atMs": 32100,
-     "lon": 20,
-     "lat": 20,
-     "alt": 2.4,
-     "tilt": 0
-    }
-   ],
-   "sun": [
-    {
-     "atMs": 27500,
-     "lon": 170,
-     "lat": 5
-    },
-    {
-     "atMs": 32100,
-     "lon": 70,
-     "lat": 5
-    }
-   ],
-   "clouds": [
-    {
-     "atMs": 0,
-     "value": 0.5
-    }
-   ],
-   "exposure": 1.3
+   "id": "perfeita",
+   "sceneType": "photo",
+   "startMs": 32000,
+   "endMs": 36500,
+   "image": "episodes/natal-origem-c04/broll/ceia_orley.jpg",
+   "credit": {
+    "title": "The Last Supper",
+    "author": "Bernard van Orley",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/459205"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.15
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.42,
+    "scale": 1.4
+   }
   },
   {
    "id": "volta",
    "sceneType": "maquette",
-   "startMs": 31850,
-   "endMs": 42250,
+   "startMs": 36500,
+   "endMs": 44900,
    "camera": [
     {
-     "atMs": 31550,
+     "atMs": 36200,
      "position": [
       -2.0,
       3.6,
@@ -234,7 +308,7 @@
      ]
     },
     {
-     "atMs": 42550,
+     "atMs": 45200,
      "position": [
       1.6,
       3.0,
@@ -290,7 +364,7 @@
      "glow": 2.2,
      "moves": [
       {
-       "atMs": 32200,
+       "atMs": 36500,
        "position": [
         0.0,
         0.24,
@@ -298,7 +372,7 @@
        ]
       },
       {
-       "atMs": 32445,
+       "atMs": 36767,
        "position": [
         0.4529333289294113,
         0.24,
@@ -306,7 +380,7 @@
        ]
       },
       {
-       "atMs": 32691,
+       "atMs": 37033,
        "position": [
         0.8749999999999999,
         0.24,
@@ -314,7 +388,7 @@
        ]
       },
       {
-       "atMs": 32937,
+       "atMs": 37300,
        "position": [
         1.237436867076458,
         0.24,
@@ -322,7 +396,7 @@
        ]
       },
       {
-       "atMs": 33183,
+       "atMs": 37567,
        "position": [
         1.5155444566227676,
         0.24,
@@ -330,7 +404,7 @@
        ]
       },
       {
-       "atMs": 33429,
+       "atMs": 37833,
        "position": [
         1.6903701960058695,
         0.24,
@@ -338,7 +412,7 @@
        ]
       },
       {
-       "atMs": 33675,
+       "atMs": 38100,
        "position": [
         1.75,
         0.24,
@@ -346,7 +420,7 @@
        ]
       },
       {
-       "atMs": 33920,
+       "atMs": 38367,
        "position": [
         1.6903701960058695,
         0.24,
@@ -354,7 +428,7 @@
        ]
       },
       {
-       "atMs": 34166,
+       "atMs": 38633,
        "position": [
         1.5155444566227678,
         0.24,
@@ -362,7 +436,7 @@
        ]
       },
       {
-       "atMs": 34412,
+       "atMs": 38900,
        "position": [
         1.2374368670764582,
         0.24,
@@ -370,7 +444,7 @@
        ]
       },
       {
-       "atMs": 34658,
+       "atMs": 39167,
        "position": [
         0.8749999999999999,
         0.24,
@@ -378,7 +452,7 @@
        ]
       },
       {
-       "atMs": 34904,
+       "atMs": 39433,
        "position": [
         0.4529333289294118,
         0.24,
@@ -386,7 +460,7 @@
        ]
       },
       {
-       "atMs": 35150,
+       "atMs": 39700,
        "position": [
         2.143131898507868e-16,
         0.24,
@@ -394,7 +468,7 @@
        ]
       },
       {
-       "atMs": 35395,
+       "atMs": 39967,
        "position": [
         -0.4529333289294114,
         0.24,
@@ -402,7 +476,7 @@
        ]
       },
       {
-       "atMs": 35641,
+       "atMs": 40233,
        "position": [
         -0.8749999999999996,
         0.24,
@@ -410,7 +484,7 @@
        ]
       },
       {
-       "atMs": 35887,
+       "atMs": 40500,
        "position": [
         -1.2374368670764575,
         0.24,
@@ -418,7 +492,7 @@
        ]
       },
       {
-       "atMs": 36133,
+       "atMs": 40767,
        "position": [
         -1.5155444566227672,
         0.24,
@@ -426,7 +500,7 @@
        ]
       },
       {
-       "atMs": 36379,
+       "atMs": 41033,
        "position": [
         -1.6903701960058695,
         0.24,
@@ -434,7 +508,7 @@
        ]
       },
       {
-       "atMs": 36625,
+       "atMs": 41300,
        "position": [
         -1.75,
         0.24,
@@ -442,7 +516,7 @@
        ]
       },
       {
-       "atMs": 36870,
+       "atMs": 41567,
        "position": [
         -1.6903701960058697,
         0.24,
@@ -450,7 +524,7 @@
        ]
       },
       {
-       "atMs": 37116,
+       "atMs": 41833,
        "position": [
         -1.5155444566227676,
         0.24,
@@ -458,7 +532,7 @@
        ]
       },
       {
-       "atMs": 37362,
+       "atMs": 42100,
        "position": [
         -1.2374368670764584,
         0.24,
@@ -466,7 +540,7 @@
        ]
       },
       {
-       "atMs": 37608,
+       "atMs": 42367,
        "position": [
         -0.8750000000000008,
         0.24,
@@ -474,7 +548,7 @@
        ]
       },
       {
-       "atMs": 37854,
+       "atMs": 42633,
        "position": [
         -0.45293332892941274,
         0.24,
@@ -482,7 +556,7 @@
        ]
       },
       {
-       "atMs": 38100,
+       "atMs": 42900,
        "position": [
         -4.286263797015736e-16,
         0.24,
@@ -498,7 +572,7 @@
      "distance": 3,
      "moves": [
       {
-       "atMs": 32200,
+       "atMs": 36500,
        "position": [
         0.0,
         0.24,
@@ -506,7 +580,7 @@
        ]
       },
       {
-       "atMs": 32445,
+       "atMs": 36767,
        "position": [
         0.4529333289294113,
         0.24,
@@ -514,7 +588,7 @@
        ]
       },
       {
-       "atMs": 32691,
+       "atMs": 37033,
        "position": [
         0.8749999999999999,
         0.24,
@@ -522,7 +596,7 @@
        ]
       },
       {
-       "atMs": 32937,
+       "atMs": 37300,
        "position": [
         1.237436867076458,
         0.24,
@@ -530,7 +604,7 @@
        ]
       },
       {
-       "atMs": 33183,
+       "atMs": 37567,
        "position": [
         1.5155444566227676,
         0.24,
@@ -538,7 +612,7 @@
        ]
       },
       {
-       "atMs": 33429,
+       "atMs": 37833,
        "position": [
         1.6903701960058695,
         0.24,
@@ -546,7 +620,7 @@
        ]
       },
       {
-       "atMs": 33675,
+       "atMs": 38100,
        "position": [
         1.75,
         0.24,
@@ -554,7 +628,7 @@
        ]
       },
       {
-       "atMs": 33920,
+       "atMs": 38367,
        "position": [
         1.6903701960058695,
         0.24,
@@ -562,7 +636,7 @@
        ]
       },
       {
-       "atMs": 34166,
+       "atMs": 38633,
        "position": [
         1.5155444566227678,
         0.24,
@@ -570,7 +644,7 @@
        ]
       },
       {
-       "atMs": 34412,
+       "atMs": 38900,
        "position": [
         1.2374368670764582,
         0.24,
@@ -578,7 +652,7 @@
        ]
       },
       {
-       "atMs": 34658,
+       "atMs": 39167,
        "position": [
         0.8749999999999999,
         0.24,
@@ -586,7 +660,7 @@
        ]
       },
       {
-       "atMs": 34904,
+       "atMs": 39433,
        "position": [
         0.4529333289294118,
         0.24,
@@ -594,7 +668,7 @@
        ]
       },
       {
-       "atMs": 35150,
+       "atMs": 39700,
        "position": [
         2.143131898507868e-16,
         0.24,
@@ -602,7 +676,7 @@
        ]
       },
       {
-       "atMs": 35395,
+       "atMs": 39967,
        "position": [
         -0.4529333289294114,
         0.24,
@@ -610,7 +684,7 @@
        ]
       },
       {
-       "atMs": 35641,
+       "atMs": 40233,
        "position": [
         -0.8749999999999996,
         0.24,
@@ -618,7 +692,7 @@
        ]
       },
       {
-       "atMs": 35887,
+       "atMs": 40500,
        "position": [
         -1.2374368670764575,
         0.24,
@@ -626,7 +700,7 @@
        ]
       },
       {
-       "atMs": 36133,
+       "atMs": 40767,
        "position": [
         -1.5155444566227672,
         0.24,
@@ -634,7 +708,7 @@
        ]
       },
       {
-       "atMs": 36379,
+       "atMs": 41033,
        "position": [
         -1.6903701960058695,
         0.24,
@@ -642,7 +716,7 @@
        ]
       },
       {
-       "atMs": 36625,
+       "atMs": 41300,
        "position": [
         -1.75,
         0.24,
@@ -650,7 +724,7 @@
        ]
       },
       {
-       "atMs": 36870,
+       "atMs": 41567,
        "position": [
         -1.6903701960058697,
         0.24,
@@ -658,7 +732,7 @@
        ]
       },
       {
-       "atMs": 37116,
+       "atMs": 41833,
        "position": [
         -1.5155444566227676,
         0.24,
@@ -666,7 +740,7 @@
        ]
       },
       {
-       "atMs": 37362,
+       "atMs": 42100,
        "position": [
         -1.2374368670764584,
         0.24,
@@ -674,7 +748,7 @@
        ]
       },
       {
-       "atMs": 37608,
+       "atMs": 42367,
        "position": [
         -0.8750000000000008,
         0.24,
@@ -682,7 +756,7 @@
        ]
       },
       {
-       "atMs": 37854,
+       "atMs": 42633,
        "position": [
         -0.45293332892941274,
         0.24,
@@ -690,7 +764,7 @@
        ]
       },
       {
-       "atMs": 38100,
+       "atMs": 42900,
        "position": [
         -4.286263797015736e-16,
         0.24,
@@ -709,8 +783,9 @@
      ],
      "width": 1.4,
      "height": 0.46,
-     "px": 62,
+     "px": 55,
      "background": "#8E2B2B",
+     "border": true,
      "glow": 0.35
     },
     {
@@ -723,11 +798,11 @@
      ],
      "poses": [
       {
-       "atMs": 0,
+       "atMs": 1900,
        "pose": "parado"
       },
       {
-       "atMs": 38000,
+       "atMs": 42800,
        "pose": "apontando"
       }
      ],
@@ -758,358 +833,80 @@
   },
   {
    "id": "nove",
-   "sceneType": "maquette",
-   "startMs": 42250,
-   "endMs": 49100,
-   "camera": [
+   "sceneType": "motion",
+   "startMs": 44900,
+   "endMs": 52800,
+   "background": "escuro",
+   "layers": [
     {
-     "atMs": 41950,
-     "position": [
-      -2.6,
-      1.7,
-      6.8
-     ],
-     "target": [
-      -0.5,
-      0.85,
-      0
-     ]
-    },
-    {
-     "atMs": 49400,
-     "position": [
-      1.7,
-      2.0,
-      6.6
-     ],
-     "target": [
-      0.5,
-      1.0,
-      0
-     ]
+     "piece": "Rolagem",
+     "props": {
+      "valores": [
+       "MAR",
+       "ABR",
+       "MAI",
+       "JUN",
+       "JUL",
+       "AGO",
+       "SET",
+       "OUT",
+       "NOV",
+       "DEZ"
+      ],
+      "em": [
+       400,
+       1700,
+       2200,
+       2900,
+       3350,
+       3800,
+       4200,
+       4600,
+       5200,
+       6500
+      ],
+      "rotulo": "dia 25",
+      "tamanho": 280,
+      "cor": "#E9B949"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.5
     }
    ],
-   "objects": [
-    {
-     "type": "block",
-     "size": [
-      0.42,
-      0.16,
-      0.7
-     ],
-     "position": [
-      -2.0,
-      0.1,
-      0
-     ],
-     "color": "#8E5A1C",
-     "fromMs": 44343
-    },
-    {
-     "type": "panel",
-     "text": "1",
-     "position": [
-      -2.0,
-      0.18,
-      0.1
-     ],
-     "width": 0.36,
-     "height": 0.36,
-     "px": 78,
-     "background": "#0D1117",
-     "glow": 0.5,
-     "fromMs": 44343
-    },
-    {
-     "type": "block",
-     "size": [
-      0.42,
-      0.31,
-      0.7
-     ],
-     "position": [
-      -1.5,
-      0.175,
-      0
-     ],
-     "color": "#8E5A1C",
-     "fromMs": 44990
-    },
-    {
-     "type": "panel",
-     "text": "2",
-     "position": [
-      -1.5,
-      0.32999999999999996,
-      0.1
-     ],
-     "width": 0.36,
-     "height": 0.36,
-     "px": 78,
-     "background": "#0D1117",
-     "glow": 0.5,
-     "fromMs": 44990
-    },
-    {
-     "type": "block",
-     "size": [
-      0.42,
-      0.45999999999999996,
-      0.7
-     ],
-     "position": [
-      -1.0,
-      0.24999999999999997,
-      0
-     ],
-     "color": "#8E5A1C",
-     "fromMs": 45581
-    },
-    {
-     "type": "panel",
-     "text": "3",
-     "position": [
-      -1.0,
-      0.48,
-      0.1
-     ],
-     "width": 0.36,
-     "height": 0.36,
-     "px": 78,
-     "background": "#0D1117",
-     "glow": 0.5,
-     "fromMs": 45581
-    },
-    {
-     "type": "block",
-     "size": [
-      0.42,
-      0.61,
-      0.7
-     ],
-     "position": [
-      -0.5,
-      0.325,
-      0
-     ],
-     "color": "#8E5A1C",
-     "fromMs": 45916
-    },
-    {
-     "type": "panel",
-     "text": "4",
-     "position": [
-      -0.5,
-      0.6299999999999999,
-      0.1
-     ],
-     "width": 0.36,
-     "height": 0.36,
-     "px": 78,
-     "background": "#0D1117",
-     "glow": 0.5,
-     "fromMs": 45916
-    },
-    {
-     "type": "block",
-     "size": [
-      0.42,
-      0.76,
-      0.7
-     ],
-     "position": [
-      0.0,
-      0.4,
-      0
-     ],
-     "color": "#8E5A1C",
-     "fromMs": 46252
-    },
-    {
-     "type": "panel",
-     "text": "5",
-     "position": [
-      0.0,
-      0.78,
-      0.1
-     ],
-     "width": 0.36,
-     "height": 0.36,
-     "px": 78,
-     "background": "#0D1117",
-     "glow": 0.5,
-     "fromMs": 46252
-    },
-    {
-     "type": "block",
-     "size": [
-      0.42,
-      0.91,
-      0.7
-     ],
-     "position": [
-      0.5,
-      0.47500000000000003,
-      0
-     ],
-     "color": "#8E5A1C",
-     "fromMs": 46661
-    },
-    {
-     "type": "panel",
-     "text": "6",
-     "position": [
-      0.5,
-      0.9299999999999999,
-      0.1
-     ],
-     "width": 0.36,
-     "height": 0.36,
-     "px": 78,
-     "background": "#0D1117",
-     "glow": 0.5,
-     "fromMs": 46661
-    },
-    {
-     "type": "block",
-     "size": [
-      0.42,
-      1.0599999999999998,
-      0.7
-     ],
-     "position": [
-      1.0,
-      0.5499999999999999,
-      0
-     ],
-     "color": "#8E5A1C",
-     "fromMs": 47070
-    },
-    {
-     "type": "panel",
-     "text": "7",
-     "position": [
-      1.0,
-      1.0799999999999998,
-      0.1
-     ],
-     "width": 0.36,
-     "height": 0.36,
-     "px": 78,
-     "background": "#0D1117",
-     "glow": 0.5,
-     "fromMs": 47070
-    },
-    {
-     "type": "block",
-     "size": [
-      0.42,
-      1.21,
-      0.7
-     ],
-     "position": [
-      1.5,
-      0.625,
-      0
-     ],
-     "color": "#8E5A1C",
-     "fromMs": 47831
-    },
-    {
-     "type": "panel",
-     "text": "8",
-     "position": [
-      1.5,
-      1.23,
-      0.1
-     ],
-     "width": 0.36,
-     "height": 0.36,
-     "px": 78,
-     "background": "#0D1117",
-     "glow": 0.5,
-     "fromMs": 47831
-    },
-    {
-     "type": "block",
-     "size": [
-      0.42,
-      1.3599999999999999,
-      0.7
-     ],
-     "position": [
-      2.0,
-      0.7,
-      0
-     ],
-     "color": "#8E2B2B",
-     "fromMs": 48700
-    },
-    {
-     "type": "panel",
-     "text": "9",
-     "position": [
-      2.0,
-      1.38,
-      0.1
-     ],
-     "width": 0.36,
-     "height": 0.36,
-     "px": 78,
-     "background": "#0D1117",
-     "glow": 0.5,
-     "fromMs": 48700
-    }
-   ],
-   "base": {
-    "shape": "box",
-    "size": [
-     5.6,
-     2.4
-    ],
-    "color": "#2A313B"
-   },
-   "mood": {
-    "ambient": 0.42,
-    "focus": [
-     0,
-     0.7,
-     0
-    ],
-    "angle": 0.62
-   },
-   "fov": 31,
-   "blur": 1.0
+   "enter": {
+    "type": "cobre:circulos"
+   }
   },
   {
-   "id": "natal",
+   "id": "gravidez",
    "sceneType": "photo",
-   "startMs": 49100,
-   "endMs": 53750,
-   "image": "episodes/natal-origem-c04/broll/natividade_bart.jpg",
+   "startMs": 52800,
+   "endMs": 56100,
+   "image": "episodes/natal-origem-c04/broll/natividade_david.jpg",
    "credit": {
     "title": "The Nativity",
-    "author": "Fra Bartolommeo",
-    "source": "Art Institute of Chicago",
+    "author": "Gerard David",
+    "source": "The Met",
     "license": "CC0",
-    "url": "https://www.artic.edu/artworks/184371"
+    "url": "https://www.metmuseum.org/art/collection/search/436100"
    },
    "from": {
     "x": 0.5,
-    "y": 0.75,
+    "y": 0.6,
     "scale": 1.05
    },
    "to": {
-    "x": 0.42,
-    "y": 1.0,
+    "x": 0.5,
+    "y": 0.66,
     "scale": 1.3
    }
   },
   {
    "id": "anjo",
    "sceneType": "photo",
-   "startMs": 53750,
-   "endMs": 59550,
+   "startMs": 56100,
+   "endMs": 61500,
    "image": "episodes/natal-origem-c04/broll/anunciacao.jpg",
    "credit": {
     "title": "The Annunciation",
@@ -1119,21 +916,21 @@
     "url": "https://www.artic.edu/artworks/16327"
    },
    "from": {
-    "x": 0.35,
-    "y": 0.25,
+    "x": 0.55,
+    "y": 0.3,
     "scale": 1.05
    },
    "to": {
-    "x": 0.7,
-    "y": 0.5,
-    "scale": 1.35
+    "x": 0.6,
+    "y": 0.28,
+    "scale": 1.3
    }
   },
   {
    "id": "anunciacao",
    "sceneType": "photo",
-   "startMs": 59550,
-   "endMs": 66700,
+   "startMs": 61500,
+   "endMs": 66000,
    "image": "episodes/natal-origem-c04/broll/anun_memling.jpg",
    "credit": {
     "title": "The Annunciation",
@@ -1149,15 +946,15 @@
    },
    "to": {
     "x": 0.6,
-    "y": 0.5,
-    "scale": 1.35
+    "y": 0.35,
+    "scale": 1.25
    }
   },
   {
    "id": "furo",
    "sceneType": "photo",
-   "startMs": 66700,
-   "endMs": 70650,
+   "startMs": 66000,
+   "endMs": 70000,
    "image": "episodes/natal-origem-c04/broll/igreja_noite.jpg",
    "credit": {
     "title": "Interior of a Gothic Church at Night",
@@ -1168,31 +965,31 @@
    },
    "from": {
     "x": 0.5,
-    "y": 0.6,
+    "y": 0.5,
     "scale": 1.2
    },
    "to": {
     "x": 0.5,
-    "y": 0.55,
-    "scale": 1.4
+    "y": 0.45,
+    "scale": 1.45
    },
    "look": "escuro"
   },
   {
    "id": "duchesne",
    "sceneType": "globe",
-   "startMs": 70650,
-   "endMs": 77150,
+   "startMs": 70000,
+   "endMs": 77000,
    "camera": [
     {
-     "atMs": 70300,
+     "atMs": 69700,
      "lon": 8,
      "lat": 44,
      "alt": 1.3,
      "tilt": 0.1
     },
     {
-     "atMs": 77400,
+     "atMs": 77300,
      "lon": 2.6,
      "lat": 48.2,
      "alt": 0.35,
@@ -1208,7 +1005,7 @@
    ],
    "clouds": [
     {
-     "atMs": 0,
+     "atMs": 1900,
      "value": 0.2
     }
    ],
@@ -1222,646 +1019,277 @@
       48.86
      ],
      "text": "Paris",
-     "atMs": 72500,
-     "size": 20
+     "atMs": 72300,
+     "size": 21
     }
    ]
   },
   {
-   "id": "estante",
-   "sceneType": "maquette",
-   "startMs": 77150,
-   "endMs": 82450,
-   "camera": [
+   "id": "dossie",
+   "sceneType": "motion",
+   "startMs": 77000,
+   "endMs": 82800,
+   "background": "escuro",
+   "layers": [
     {
-     "atMs": 76850,
-     "position": [
-      -2.4,
-      1.6,
-      7.2
-     ],
-     "target": [
-      0,
-      1.1,
-      0
-     ]
-    },
-    {
-     "atMs": 82750,
-     "position": [
-      1.0,
-      1.7,
-      6.0
-     ],
-     "target": [
-      0,
-      1.1,
-      0
-     ]
+     "piece": "Dossie",
+     "props": {
+      "codigo": "1889",
+      "linhas": [
+       {
+        "rotulo": "AUTOR:",
+        "valor": "Louis Duchesne"
+       },
+       {
+        "rotulo": "TEORIA:",
+        "valor": "a conta de março"
+       },
+       {
+        "rotulo": "TEXTO ANTIGO:",
+        "valor": "nenhum"
+       }
+      ],
+      "foto": {
+       "$": "foto",
+       "src": "episodes/natal-origem-c04/broll/biblia.jpg",
+       "credit": {
+        "title": "Manuscript Leaf from a Bible",
+        "author": "Autor desconhecido",
+        "source": "The Met",
+        "license": "CC0",
+        "url": "https://www.metmuseum.org/art/collection/search/466281"
+       },
+       "x": 0.45,
+       "y": 0.3,
+       "zoom": 1.8
+      },
+      "carimbo": "SEM PROVA",
+      "carimboMs": 3100
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
     }
    ],
-   "objects": [
-    {
-     "type": "model",
-     "model": "furn.bookcaseOpen",
-     "position": [
-      -2.0,
-      0.02,
-      -0.9
-     ],
-     "height": 2.3,
-     "rotationY": 0
-    },
-    {
-     "type": "model",
-     "model": "furn.bookcaseOpen",
-     "position": [
-      -0.95,
-      0.02,
-      -0.9
-     ],
-     "height": 2.3,
-     "rotationY": 0
-    },
-    {
-     "type": "model",
-     "model": "furn.bookcaseOpen",
-     "position": [
-      0.1,
-      0.02,
-      -0.9
-     ],
-     "height": 2.3,
-     "rotationY": 0
-    },
-    {
-     "type": "model",
-     "model": "furn.bookcaseOpen",
-     "position": [
-      1.15,
-      0.02,
-      -0.9
-     ],
-     "height": 2.3,
-     "rotationY": 0
-    },
-    {
-     "type": "model",
-     "model": "furn.books",
-     "position": [
-      -2.0,
-      0.95,
-      -0.8
-     ],
-     "height": 0.26,
-     "rotationY": 0
-    },
-    {
-     "type": "model",
-     "model": "furn.books",
-     "position": [
-      -0.95,
-      1.5,
-      -0.8
-     ],
-     "height": 0.26,
-     "rotationY": 0.2
-    },
-    {
-     "type": "model",
-     "model": "furn.books",
-     "position": [
-      0.1,
-      0.95,
-      -0.8
-     ],
-     "height": 0.26,
-     "rotationY": 0
-    },
-    {
-     "type": "model",
-     "model": "furn.books",
-     "position": [
-      1.15,
-      1.5,
-      -0.8
-     ],
-     "height": 0.26,
-     "rotationY": 0.1
-    },
-    {
-     "type": "model",
-     "model": "furn.books",
-     "position": [
-      -1.0,
-      0.4,
-      -0.8
-     ],
-     "height": 0.26,
-     "rotationY": 0
-    },
-    {
-     "type": "model",
-     "model": "furn.books",
-     "position": [
-      -1.0,
-      0.02,
-      0.7
-     ],
-     "height": 0.4,
-     "rotationY": 0.4
-    },
-    {
-     "type": "model",
-     "model": "furn.books",
-     "position": [
-      -0.55,
-      0.02,
-      1.0
-     ],
-     "height": 0.3,
-     "rotationY": 1.2
-    },
-    {
-     "type": "host",
-     "variant": "explorador",
-     "position": [
-      0.75,
-      0.02,
-      0.5
-     ],
-     "poses": [
-      {
-       "atMs": 0,
-       "pose": "parado"
-      },
-      {
-       "atMs": 78600,
-       "pose": "segurando"
-      },
-      {
-       "atMs": 80600,
-       "pose": "em_panico"
-      }
-     ],
-     "scale": 0.8,
-     "lit": 0.16
-    }
-   ],
-   "base": {
-    "shape": "box",
-    "size": [
-     5.4,
-     3.2
-    ],
-    "color": "#3A2A1E"
-   },
-   "mood": {
-    "ambient": 0.4,
-    "key": "#FFC98A",
-    "focus": [
-     0,
-     0.9,
-     0
-    ],
-    "angle": 0.6
-   },
-   "fov": 31,
-   "blur": 1.4
+   "reconstruction": true
   },
   {
    "id": "balanca",
-   "sceneType": "maquette",
-   "startMs": 82450,
-   "endMs": 90650,
-   "camera": [
+   "sceneType": "motion",
+   "startMs": 82800,
+   "endMs": 89900,
+   "background": "escuro",
+   "layers": [
     {
-     "atMs": 82150,
-     "position": [
-      2.4,
-      1.7,
-      7.2
-     ],
-     "target": [
-      0,
-      1.15,
-      0
-     ]
-    },
-    {
-     "atMs": 90950,
-     "position": [
-      -1.2,
-      1.9,
-      6.5
-     ],
-     "target": [
-      0,
-      1.15,
-      0
-     ]
-    }
-   ],
-   "objects": [
-    {
-     "type": "block",
-     "size": [
-      0.06,
-      1.2,
-      0.3
-     ],
-     "position": [
-      0,
-      0.62,
-      0
-     ],
-     "color": "#6B4A2C",
-     "shape": "cylinder"
-    },
-    {
-     "type": "block",
-     "size": [
-      4.1,
-      0.1,
-      0.6
-     ],
-     "position": [
-      0,
-      1.25,
-      0
-     ],
-     "color": "#D8CDB8",
-     "tilt": [
-      {
-       "atMs": 0,
-       "value": 0
-      },
-      {
-       "atMs": 84900,
-       "value": 0
-      },
-      {
-       "atMs": 85800,
-       "value": -0.16
-      },
-      {
-       "atMs": 86600,
-       "value": -0.14
-      },
-      {
-       "atMs": 87700,
-       "value": 0.12
-      },
-      {
-       "atMs": 88700,
-       "value": 0
-      },
-      {
-       "atMs": 90800,
-       "value": 0
-      }
-     ]
-    },
-    {
-     "type": "block",
-     "shape": "sphere",
-     "size": [
-      0.32,
-      0,
-      0
-     ],
-     "color": "#FFB03A",
-     "glow": 1.8,
-     "moves": [
-      {
-       "atMs": 0,
-       "position": [
-        -1.7,
-        1.65,
-        0
+     "piece": "Balanca",
+     "props": {
+      "largura": 760,
+      "cor": "#E9B949",
+      "pesos": [
+       {
+        "atMs": 300,
+        "peso": 0
+       },
+       {
+        "atMs": 2200,
+        "peso": -0.8
+       },
+       {
+        "atMs": 4000,
+        "peso": 0.7
+       },
+       {
+        "atMs": 5700,
+        "peso": 0
+       }
+      ],
+      "esquerda": {
+       "$": "camadas",
+       "itens": [
+        {
+         "piece": "FotoImpressa",
+         "props": {
+          "largura": 170,
+          "altura": 170,
+          "presa": "nada",
+          "children": {
+           "$": "foto",
+           "src": "episodes/natal-origem-c04/broll/sol_face.jpg",
+           "credit": {
+            "title": "Apollo (detail)",
+            "author": "Hendrick Goltzius",
+            "source": "The Met",
+            "license": "CC0",
+            "url": "https://www.metmuseum.org/art/collection/search/340036"
+           },
+           "x": 0.5,
+           "y": 0.3,
+           "zoom": 1
+          }
+         },
+         "x": 0,
+         "y": 0,
+         "scale": 1
+        }
        ]
       },
-      {
-       "atMs": 84900,
-       "position": [
-        -1.7,
-        1.65,
-        0
-       ]
-      },
-      {
-       "atMs": 85800,
-       "position": [
-        -1.6782863817385658,
-        1.9208409512442182,
-        0
-       ]
-      },
-      {
-       "atMs": 86600,
-       "position": [
-        -1.6833671935614831,
-        1.887223294895202,
-        0
-       ]
-      },
-      {
-       "atMs": 87700,
-       "position": [
-        -1.6877746809515726,
-        1.4464892476088371,
-        0
-       ]
-      },
-      {
-       "atMs": 88700,
-       "position": [
-        -1.7,
-        1.65,
-        0
-       ]
-      },
-      {
-       "atMs": 90800,
-       "position": [
-        -1.7,
-        1.65,
-        0
+      "direita": {
+       "$": "camadas",
+       "itens": [
+        {
+         "piece": "FotoImpressa",
+         "props": {
+          "largura": 170,
+          "altura": 170,
+          "presa": "nada",
+          "children": {
+           "$": "foto",
+           "src": "episodes/natal-origem-c04/broll/anunciacao.jpg",
+           "credit": {
+            "title": "The Annunciation",
+            "author": "Jean Hey, (the Master of Moulins)",
+            "source": "Art Institute of Chicago",
+            "license": "CC0",
+            "url": "https://www.artic.edu/artworks/16327"
+           },
+           "x": 0.5,
+           "y": 0.3,
+           "zoom": 1
+          }
+         },
+         "x": 0,
+         "y": 0,
+         "scale": 1
+        }
        ]
       }
-     ]
-    },
-    {
-     "type": "panel",
-     "text": "25 MARÇO",
-     "width": 1.25,
-     "height": 0.5,
-     "px": 50,
-     "background": "#0F4A2C",
-     "moves": [
-      {
-       "atMs": 0,
-       "position": [
-        1.7,
-        1.57,
-        0
-       ]
-      },
-      {
-       "atMs": 84900,
-       "position": [
-        1.7,
-        1.57,
-        0
-       ]
-      },
-      {
-       "atMs": 85800,
-       "position": [
-        1.6782863817385658,
-        1.299159048755782,
-        0
-       ]
-      },
-      {
-       "atMs": 86600,
-       "position": [
-        1.6833671935614831,
-        1.332776705104798,
-        0
-       ]
-      },
-      {
-       "atMs": 87700,
-       "position": [
-        1.6877746809515726,
-        1.773510752391163,
-        0
-       ]
-      },
-      {
-       "atMs": 88700,
-       "position": [
-        1.7,
-        1.57,
-        0
-       ]
-      },
-      {
-       "atMs": 90800,
-       "position": [
-        1.7,
-        1.57,
-        0
-       ]
-      }
-     ],
-     "glow": 0.35
-    }
-   ],
-   "base": {
-    "radius": 2.7,
-    "color": "#242A33"
-   },
-   "mood": {
-    "level": [
-     {
-      "atMs": 82100,
-      "value": 1
      },
-     {
-      "atMs": 88500,
-      "value": 1
-     },
-     {
-      "atMs": 90300,
-      "value": 0.15
-     }
-    ],
-    "ambient": 0.35,
-    "focus": [
-     0,
-     1,
-     0
-    ],
-    "angle": 0.6
-   },
-   "fov": 31,
-   "blur": 1.2
+     "x": 0.5,
+     "y": 0.52,
+     "scale": 1.05
+    }
+   ]
   },
   {
-   "id": "volta_livro",
-   "sceneType": "page",
-   "startMs": 90650,
-   "endMs": 93850,
-   "image": "episodes/natal-origem-c04/broll/dedicatio.jpg",
+   "id": "pior",
+   "sceneType": "photo",
+   "startMs": 89900,
+   "endMs": 94200,
+   "image": "episodes/natal-origem-c04/broll/belem_povo.jpg",
    "credit": {
-    "title": "01 dedicatio354",
-    "author": "Autor desconhecido",
-    "source": "Wikimedia Commons",
-    "license": "Public domain",
-    "url": "https://commons.wikimedia.org/wiki/File:01_dedicatio354.png"
+    "title": "Camponeses dos arredores de Belém, c. 1890",
+    "author": "Biblioteca do Congresso (EUA)",
+    "source": "Library of Congress",
+    "license": "No known restrictions",
+    "url": "https://www.loc.gov/item/2002725088/"
    },
-   "camera": [
-    {
-     "atMs": 90350,
-     "position": [
-      0.9,
-      0.5,
-      3.4
-     ],
-     "target": [
-      0,
-      0,
-      0
-     ]
-    },
-    {
-     "atMs": 94150,
-     "position": [
-      0.2,
-      -0.2,
-      2.3
-     ],
-     "target": [
-      0,
-      0,
-      0
-     ]
-    }
-   ],
-   "light": "right"
+   "from": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.25
+   }
   }
  ],
  "texts": [
   {
-   "startMs": 5300,
+   "startMs": 5100,
    "endMs": 7600,
    "text": "Os primeiros cristãos",
-   "eyebrow": "Evangelho de João, em papiro",
-   "size": 40
+   "eyebrow": "Evangelho de João · século 3",
+   "size": 42
   },
   {
-   "startMs": 10600,
-   "endMs": 12100,
+   "startMs": 10500,
+   "endMs": 12000,
    "text": "A morte",
-   "color": "primary",
    "size": 52
   },
   {
-   "startMs": 14700,
-   "endMs": 17000,
+   "startMs": 15300,
+   "endMs": 16900,
    "text": "25 de março",
-   "eyebrow": "Textos do século 3",
    "size": 48
   },
   {
-   "startMs": 18450,
-   "endMs": 21600,
+   "startMs": 18500,
+   "endMs": 21700,
    "text": "Equinócio",
-   "eyebrow": "Dia igual à noite",
-   "size": 50
+   "eyebrow": "Calendário romano",
+   "size": 52
   },
   {
-   "startMs": 22200,
-   "endMs": 27500,
-   "text": "Júlio Africano",
-   "eyebrow": "Ano 221",
+   "startMs": 32900,
+   "endMs": 36300,
+   "text": "Sem fração",
+   "eyebrow": "Uma vida perfeita",
    "size": 46
   },
   {
-   "startMs": 27900,
-   "endMs": 29550,
-   "text": "A criação",
-   "size": 46
-  },
-  {
-   "startMs": 29750,
-   "endMs": 31600,
-   "text": "E a concepção",
-   "size": 46
-  },
-  {
-   "startMs": 33700,
-   "endMs": 37600,
+   "startMs": 37300,
+   "endMs": 40200,
    "text": "Vida em anos exatos",
    "position": "top",
    "size": 42
   },
   {
-   "startMs": 38000,
-   "endMs": 42000,
+   "startMs": 41500,
+   "endMs": 44700,
    "text": "Começa e termina aqui",
-   "position": "top",
-   "size": 40
-  },
-  {
-   "startMs": 42500,
-   "endMs": 45400,
-   "text": "+ 9 meses",
-   "position": "top",
-   "size": 48
-  },
-  {
-   "startMs": 45600,
-   "endMs": 48800,
-   "text": "Contando",
-   "position": "top",
-   "size": 40
-  },
-  {
-   "startMs": 49150,
-   "endMs": 53600,
-   "text": "25 de dezembro",
-   "size": 52
-  },
-  {
-   "startMs": 55600,
-   "endMs": 59350,
-   "text": "O aviso a Maria",
-   "size": 44
-  },
-  {
-   "startMs": 59600,
-   "endMs": 61800,
-   "text": "Anunciação",
-   "size": 50
-  },
-  {
-   "startMs": 62000,
-   "endMs": 66400,
-   "text": "25 de março, até hoje",
-   "color": "secondary",
-   "size": 44
-  },
-  {
-   "startMs": 73600,
-   "endMs": 76950,
-   "text": "Louis Duchesne",
-   "eyebrow": "Padre e historiador, 1889",
-   "size": 44
-  },
-  {
-   "startMs": 78750,
-   "endMs": 82200,
-   "text": "Nenhum autor antigo",
    "position": "top",
    "size": 42
   },
   {
-   "startMs": 82850,
-   "endMs": 84850,
-   "text": "Duas teorias",
-   "position": "top",
+   "startMs": 53000,
+   "endMs": 55900,
+   "text": "25 de dezembro",
+   "color": "secondary",
+   "size": 52
+  },
+  {
+   "startMs": 57900,
+   "endMs": 61300,
+   "text": "O aviso a Maria",
    "size": 44
   },
   {
-   "startMs": 88850,
-   "endMs": 90400,
+   "startMs": 63500,
+   "endMs": 65800,
+   "text": "25 de março, até hoje",
+   "eyebrow": "Festa da Anunciação",
+   "size": 42
+  },
+  {
+   "startMs": 68300,
+   "endMs": 69800,
+   "text": "Um furo",
+   "color": "primary",
+   "size": 52
+  },
+  {
+   "startMs": 73200,
+   "endMs": 76900,
+   "text": "Louis Duchesne",
+   "eyebrow": "Padre e historiador",
+   "size": 46
+  },
+  {
+   "startMs": 87800,
+   "endMs": 89700,
    "text": "Dois buracos",
    "color": "primary",
-   "position": "top",
    "size": 44
+  },
+  {
+   "startMs": 91600,
+   "endMs": 94000,
+   "text": "E no Oriente?",
+   "eyebrow": "Arredores de Belém, c. 1890",
+   "size": 46
   }
  ],
  "sounds": [
@@ -1875,70 +1303,62 @@
   },
   {
    "id": "impacto",
-   "atMs": 10718,
+   "atMs": 11100,
    "volume": 0.8
   },
   {
    "id": "impacto",
-   "atMs": 14800,
+   "atMs": 15300,
    "volume": 0.6
   },
   {
    "id": "passagem",
-   "atMs": 17000
+   "atMs": 16900
   },
   {
-   "id": "vento",
-   "atMs": 27600,
-   "durationMs": 4200,
-   "volume": 0.6
+   "id": "clique",
+   "atMs": 23100
+  },
+  {
+   "id": "clique",
+   "atMs": 28100
+  },
+  {
+   "id": "clique",
+   "atMs": 30000
   },
   {
    "id": "toque",
-   "atMs": 32200
+   "atMs": 36500
   },
   {
-   "id": "toque",
-   "atMs": 38100
+   "id": "impacto",
+   "atMs": 42900,
+   "volume": 0.7
   },
   {
    "id": "clique",
-   "atMs": 44343,
+   "atMs": 45300,
    "volume": 0.6
   },
   {
    "id": "clique",
-   "atMs": 44990,
+   "atMs": 46600,
    "volume": 0.6
   },
   {
    "id": "clique",
-   "atMs": 45581,
+   "atMs": 47100,
    "volume": 0.6
   },
   {
    "id": "clique",
-   "atMs": 45916,
+   "atMs": 47800,
    "volume": 0.6
   },
   {
    "id": "clique",
-   "atMs": 46252,
-   "volume": 0.6
-  },
-  {
-   "id": "clique",
-   "atMs": 46661,
-   "volume": 0.6
-  },
-  {
-   "id": "clique",
-   "atMs": 47070,
-   "volume": 0.6
-  },
-  {
-   "id": "clique",
-   "atMs": 47831,
+   "atMs": 48250,
    "volume": 0.6
   },
   {
@@ -1947,44 +1367,71 @@
    "volume": 0.6
   },
   {
+   "id": "clique",
+   "atMs": 49100,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 49500,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 50100,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 51400,
+   "volume": 0.6
+  },
+  {
    "id": "impacto",
-   "atMs": 49161
+   "atMs": 51500
   },
   {
    "id": "subida",
-   "atMs": 60100,
-   "durationMs": 1800
+   "atMs": 60400,
+   "durationMs": 1300
   },
   {
    "id": "impacto",
-   "atMs": 62000
-  },
-  {
-   "id": "passagem",
-   "atMs": 66600
+   "atMs": 64300,
+   "volume": 0.7
   },
   {
    "id": "impacto",
-   "atMs": 80600,
+   "atMs": 68400,
    "volume": 0.7
   },
   {
    "id": "passagem",
-   "atMs": 85000
+   "atMs": 69900
+  },
+  {
+   "id": "carimbo",
+   "atMs": 80100
   },
   {
    "id": "passagem",
-   "atMs": 86800
+   "atMs": 84900
+  },
+  {
+   "id": "passagem",
+   "atMs": 86700
   },
   {
    "id": "impacto",
-   "atMs": 88850,
+   "atMs": 88600,
    "volume": 0.7
   },
   {
-   "id": "subida",
-   "atMs": 90800,
-   "durationMs": 2200
+   "id": "passagem",
+   "atMs": 44650,
+   "volume": 0.8
   }
- ]
+ ],
+ "overlays": [],
+ "sfx": []
 }

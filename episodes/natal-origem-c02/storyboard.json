@@ -4,7 +4,7 @@
  "formato": "documental",
  "badge": "HISTORIA",
  "arco": "investigacao",
- "durationMs": 97900,
+ "durationMs": 94200,
  "audio": {
   "narration": "episodes/natal-origem-c02/audio/narration.mp3",
   "captions": "episodes/natal-origem-c02/audio/captions.json",
@@ -16,7 +16,7 @@
   "pay": [
    {
     "layer": 1,
-    "atMs": 75600
+    "atMs": 72200
    }
   ]
  },
@@ -33,7 +33,7 @@
    "id": "forum",
    "sceneType": "photo",
    "startMs": 2100,
-   "endMs": 8450,
+   "endMs": 8500,
    "image": "episodes/natal-origem-c02/broll/forum1909.jpg",
    "credit": {
     "title": "Fórum Romano, 1909",
@@ -56,11 +56,11 @@
   {
    "id": "casa",
    "sceneType": "maquette",
-   "startMs": 8450,
-   "endMs": 15250,
+   "startMs": 8500,
+   "endMs": 15100,
    "camera": [
     {
-     "atMs": 8150,
+     "atMs": 8200,
      "position": [
       -3.0,
       2.4,
@@ -73,7 +73,7 @@
      ]
     },
     {
-     "atMs": 15550,
+     "atMs": 15400,
      "position": [
       1.8,
       2.0,
@@ -218,7 +218,7 @@
      ],
      "poses": [
       {
-       "atMs": 0,
+       "atMs": 1900,
        "pose": "andando"
       },
       {
@@ -284,8 +284,8 @@
   {
    "id": "saturnalia",
    "sceneType": "photo",
-   "startMs": 15250,
-   "endMs": 18550,
+   "startMs": 15100,
+   "endMs": 18800,
    "image": "episodes/natal-origem-c02/broll/rei_bebe.jpg",
    "credit": {
     "title": "The King Drinks",
@@ -308,8 +308,8 @@
   {
    "id": "saturno",
    "sceneType": "photo",
-   "startMs": 18550,
-   "endMs": 22750,
+   "startMs": 18800,
+   "endMs": 22900,
    "image": "episodes/natal-origem-c02/broll/templo_nicolle.jpg",
    "credit": {
     "title": "View of the Roman Forum with the Temple of Saturn in the Background",
@@ -333,8 +333,8 @@
   {
    "id": "escravo",
    "sceneType": "photo",
-   "startMs": 22750,
-   "endMs": 27100,
+   "startMs": 22900,
+   "endMs": 27000,
    "image": "episodes/natal-origem-c02/broll/escravo.jpg",
    "credit": {
     "title": "Marble statuette of a slave boy with a lantern",
@@ -358,11 +358,11 @@
   {
    "id": "pileo",
    "sceneType": "maquette",
-   "startMs": 27100,
-   "endMs": 33400,
+   "startMs": 27000,
+   "endMs": 33200,
    "camera": [
     {
-     "atMs": 26800,
+     "atMs": 26700,
      "position": [
       2.0,
       1.4,
@@ -375,7 +375,7 @@
      ]
     },
     {
-     "atMs": 33700,
+     "atMs": 33500,
      "position": [
       -1.1,
       1.8,
@@ -488,8 +488,8 @@
   {
    "id": "dado",
    "sceneType": "photo",
-   "startMs": 33400,
-   "endMs": 36100,
+   "startMs": 33200,
+   "endMs": 36200,
    "image": "episodes/natal-origem-c02/broll/dado.jpg",
    "credit": {
     "title": "Ivory die",
@@ -512,7 +512,7 @@
   {
    "id": "mesa_dados",
    "sceneType": "page",
-   "startMs": 36100,
+   "startMs": 36200,
    "endMs": 38900,
    "image": "episodes/natal-origem-c02/broll/dezembro.jpg",
    "credit": {
@@ -524,7 +524,7 @@
    },
    "camera": [
     {
-     "atMs": 35800,
+     "atMs": 35900,
      "position": [
       -0.9,
       -0.7,
@@ -553,37 +553,43 @@
    "light": "right"
   },
   {
-   "id": "rei",
-   "sceneType": "photo",
+   "id": "sorteio",
+   "sceneType": "motion",
    "startMs": 38900,
-   "endMs": 42650,
-   "image": "episodes/natal-origem-c02/broll/rei_bebe.jpg",
-   "credit": {
-    "title": "The King Drinks",
-    "author": "Jacob Jordaens",
-    "source": "The Met",
-    "license": "CC0",
-    "url": "https://www.metmuseum.org/art/collection/search/459295"
-   },
-   "from": {
-    "x": 0.5,
-    "y": 0.5,
-    "scale": 1.04
-   },
-   "to": {
-    "x": 0.62,
-    "y": 0.35,
-    "scale": 1.45
+   "endMs": 41900,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Tambor",
+     "props": {
+      "palavras": [
+       "COZINHEIRO",
+       "PADEIRO",
+       "ESCRAVO",
+       "SOLDADO",
+       "REI!"
+      ],
+      "passoMs": 430,
+      "corpo": 110,
+      "cor": "#E9B949"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
    }
   },
   {
    "id": "ordem",
    "sceneType": "maquette",
-   "startMs": 42650,
-   "endMs": 46750,
+   "startMs": 41900,
+   "endMs": 46800,
    "camera": [
     {
-     "atMs": 42350,
+     "atMs": 41600,
      "position": [
       -1.9,
       1.7,
@@ -596,7 +602,7 @@
      ]
     },
     {
-     "atMs": 47050,
+     "atMs": 47100,
      "position": [
       1.2,
       1.5,
@@ -634,15 +640,15 @@
      ],
      "poses": [
       {
-       "atMs": 0,
+       "atMs": 1900,
        "pose": "parado"
       },
       {
-       "atMs": 42700,
+       "atMs": 42300,
        "pose": "apontando"
       },
       {
-       "atMs": 44343,
+       "atMs": 44100,
        "pose": "pulando"
       }
      ],
@@ -662,8 +668,7 @@
       -0.17
      ],
      "color": "#E9B949",
-     "shape": "cylinder",
-     "glow": 0.0
+     "shape": "cylinder"
     },
     {
      "type": "block",
@@ -822,11 +827,11 @@
   {
    "id": "firma",
    "sceneType": "maquette",
-   "startMs": 46750,
-   "endMs": 51650,
+   "startMs": 46800,
+   "endMs": 51800,
    "camera": [
     {
-     "atMs": 46450,
+     "atMs": 46500,
      "position": [
       2.6,
       1.8,
@@ -839,7 +844,7 @@
      ]
     },
     {
-     "atMs": 51950,
+     "atMs": 52100,
      "position": [
       0.9,
       1.7,
@@ -877,8 +882,9 @@
      ],
      "width": 2.3,
      "height": 0.5,
-     "px": 58,
+     "px": 56,
      "background": "#8E2B2B",
+     "border": true,
      "glow": 0.5,
      "post": true
     },
@@ -922,7 +928,7 @@
      ],
      "poses": [
       {
-       "atMs": 0,
+       "atMs": 1900,
        "pose": "pulando"
       },
       {
@@ -1006,13 +1012,34 @@
    "blur": 1.4
   },
   {
+   "id": "dia19",
+   "sceneType": "motion",
+   "startMs": 51800,
+   "endMs": 55400,
+   "background": "papel",
+   "layers": [
+    {
+     "piece": "CartaoData",
+     "props": {
+      "semana": "Dia",
+      "dia": "19",
+      "mes": "Dez",
+      "abreMs": 1800
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.1
+    }
+   ]
+  },
+  {
    "id": "velas",
    "sceneType": "maquette",
-   "startMs": 51650,
-   "endMs": 56750,
+   "startMs": 55400,
+   "endMs": 57300,
    "camera": [
     {
-     "atMs": 51350,
+     "atMs": 55100,
      "position": [
       -1.8,
       1.0,
@@ -1025,7 +1052,7 @@
      ]
     },
     {
-     "atMs": 57050,
+     "atMs": 57600,
      "position": [
       1.0,
       1.2,
@@ -1052,8 +1079,7 @@
       0.1
      ],
      "color": "#EDE3CB",
-     "shape": "cylinder",
-     "fromMs": 50900
+     "shape": "cylinder"
     },
     {
      "type": "block",
@@ -1069,8 +1095,7 @@
      ],
      "color": "#FFC25A",
      "shape": "sphere",
-     "glow": 2.6,
-     "fromMs": 50900
+     "glow": 2.6
     },
     {
      "type": "block",
@@ -1085,8 +1110,7 @@
       0.55
      ],
      "color": "#EDE3CB",
-     "shape": "cylinder",
-     "fromMs": 51420
+     "shape": "cylinder"
     },
     {
      "type": "block",
@@ -1102,8 +1126,7 @@
      ],
      "color": "#FFC25A",
      "shape": "sphere",
-     "glow": 2.6,
-     "fromMs": 51420
+     "glow": 2.6
     },
     {
      "type": "block",
@@ -1118,8 +1141,7 @@
       -0.2
      ],
      "color": "#EDE3CB",
-     "shape": "cylinder",
-     "fromMs": 51940
+     "shape": "cylinder"
     },
     {
      "type": "block",
@@ -1135,8 +1157,7 @@
      ],
      "color": "#FFC25A",
      "shape": "sphere",
-     "glow": 2.6,
-     "fromMs": 51940
+     "glow": 2.6
     },
     {
      "type": "block",
@@ -1151,8 +1172,7 @@
       0.4
      ],
      "color": "#EDE3CB",
-     "shape": "cylinder",
-     "fromMs": 52460
+     "shape": "cylinder"
     },
     {
      "type": "block",
@@ -1168,8 +1188,7 @@
      ],
      "color": "#FFC25A",
      "shape": "sphere",
-     "glow": 2.6,
-     "fromMs": 52460
+     "glow": 2.6
     },
     {
      "type": "block",
@@ -1184,8 +1203,7 @@
       -0.25
      ],
      "color": "#EDE3CB",
-     "shape": "cylinder",
-     "fromMs": 52980
+     "shape": "cylinder"
     },
     {
      "type": "block",
@@ -1201,8 +1219,7 @@
      ],
      "color": "#FFC25A",
      "shape": "sphere",
-     "glow": 2.6,
-     "fromMs": 52980
+     "glow": 2.6
     },
     {
      "type": "block",
@@ -1217,8 +1234,7 @@
       0.4
      ],
      "color": "#EDE3CB",
-     "shape": "cylinder",
-     "fromMs": 53500
+     "shape": "cylinder"
     },
     {
      "type": "block",
@@ -1234,8 +1250,7 @@
      ],
      "color": "#FFC25A",
      "shape": "sphere",
-     "glow": 2.6,
-     "fromMs": 53500
+     "glow": 2.6
     },
     {
      "type": "block",
@@ -1250,8 +1265,7 @@
       0
      ],
      "color": "#EDE3CB",
-     "shape": "cylinder",
-     "fromMs": 54020
+     "shape": "cylinder"
     },
     {
      "type": "block",
@@ -1267,8 +1281,7 @@
      ],
      "color": "#FFC25A",
      "shape": "sphere",
-     "glow": 2.6,
-     "fromMs": 54020
+     "glow": 2.6
     },
     {
      "type": "light",
@@ -1289,7 +1302,7 @@
    "mood": {
     "level": [
      {
-      "atMs": 0,
+      "atMs": 1900,
       "value": 0.12
      }
     ],
@@ -1307,8 +1320,8 @@
   {
    "id": "brinquedo",
    "sceneType": "photo",
-   "startMs": 56750,
-   "endMs": 59150,
+   "startMs": 57300,
+   "endMs": 59600,
    "image": "episodes/natal-origem-c02/broll/carrinho.jpg",
    "credit": {
     "title": "Bronze model of a cart with farmyard group",
@@ -1331,8 +1344,8 @@
   {
    "id": "boneco",
    "sceneType": "photo",
-   "startMs": 59150,
-   "endMs": 63550,
+   "startMs": 59600,
+   "endMs": 62100,
    "image": "episodes/natal-origem-c02/broll/boneco2.jpg",
    "credit": {
     "title": "Terracotta statuette of a man",
@@ -1353,59 +1366,140 @@
    }
   },
   {
-   "id": "pente",
-   "sceneType": "photo",
-   "startMs": 63550,
-   "endMs": 66050,
-   "image": "episodes/natal-origem-c02/broll/pente.jpg",
-   "credit": {
-    "title": "Silver comb and pin",
-    "author": "Autor desconhecido",
-    "source": "The Met",
-    "license": "CC0",
-    "url": "https://www.metmuseum.org/art/collection/search/254591"
-   },
-   "from": {
-    "x": 0.5,
-    "y": 0.15,
-    "scale": 1.0
-   },
-   "to": {
-    "x": 0.5,
-    "y": 0.1,
-    "scale": 1.1
-   },
-   "layout": "card"
-  },
-  {
-   "id": "papagaio",
-   "sceneType": "photo",
-   "startMs": 66050,
-   "endMs": 71250,
-   "image": "episodes/natal-origem-c02/broll/papagaio.jpg",
-   "credit": {
-    "title": "Parrot (one of a pair)",
-    "author": "Autor desconhecido",
-    "source": "The Met",
-    "license": "CC0",
-    "url": "https://www.metmuseum.org/art/collection/search/201741"
-   },
-   "from": {
-    "x": 0.45,
-    "y": 0.2,
-    "scale": 1.02
-   },
-   "to": {
-    "x": 0.42,
-    "y": 0.12,
-    "scale": 1.3
-   }
+   "id": "marcial",
+   "sceneType": "motion",
+   "startMs": 62100,
+   "endMs": 67700,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Investigacao",
+     "props": {
+      "pistas": [
+       {
+        "x": 250,
+        "y": 330,
+        "giro": -5,
+        "emMs": 0,
+        "conteudo": {
+         "$": "camadas",
+         "itens": [
+          {
+           "piece": "FotoImpressa",
+           "props": {
+            "largura": 250,
+            "altura": 240,
+            "presa": "alfinete",
+            "children": {
+             "$": "foto",
+             "src": "episodes/natal-origem-c02/broll/lampada.jpg",
+             "credit": {
+              "title": "Terracotta oil lamp",
+              "author": "Autor desconhecido",
+              "source": "The Met",
+              "license": "CC0",
+              "url": "https://www.metmuseum.org/art/collection/search/241770"
+             },
+             "x": 0.5,
+             "y": 0.5,
+             "zoom": 1
+            },
+            "legenda": "Saturnália"
+           },
+           "x": 0,
+           "y": 0,
+           "scale": 1
+          }
+         ]
+        }
+       },
+       {
+        "x": 640,
+        "y": 390,
+        "giro": 4,
+        "emMs": 1700,
+        "conteudo": {
+         "$": "camadas",
+         "itens": [
+          {
+           "piece": "FotoImpressa",
+           "props": {
+            "largura": 190,
+            "altura": 340,
+            "presa": "alfinete",
+            "children": {
+             "$": "foto",
+             "src": "episodes/natal-origem-c02/broll/pente.jpg",
+             "credit": {
+              "title": "Silver comb and pin",
+              "author": "Autor desconhecido",
+              "source": "The Met",
+              "license": "CC0",
+              "url": "https://www.metmuseum.org/art/collection/search/254591"
+             },
+             "x": 0.5,
+             "y": 0.12,
+             "zoom": 1.5
+            },
+            "legenda": "pente"
+           },
+           "x": 0,
+           "y": 0,
+           "scale": 1
+          }
+         ]
+        }
+       },
+       {
+        "x": 1000,
+        "y": 330,
+        "giro": -3,
+        "emMs": 4100,
+        "conteudo": {
+         "$": "camadas",
+         "itens": [
+          {
+           "piece": "FotoImpressa",
+           "props": {
+            "largura": 290,
+            "altura": 300,
+            "presa": "alfinete",
+            "children": {
+             "$": "foto",
+             "src": "episodes/natal-origem-c02/broll/papagaio.jpg",
+             "credit": {
+              "title": "Parrot (one of a pair)",
+              "author": "Autor desconhecido",
+              "source": "The Met",
+              "license": "CC0",
+              "url": "https://www.metmuseum.org/art/collection/search/201741"
+             },
+             "x": 0.5,
+             "y": 0.3,
+             "zoom": 1
+            },
+            "legenda": "papagaio"
+           },
+           "x": 0,
+           "y": 0,
+           "scale": 1
+          }
+         ]
+        }
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
   },
   {
    "id": "magos",
    "sceneType": "photo",
-   "startMs": 71250,
-   "endMs": 75450,
+   "startMs": 67700,
+   "endMs": 71800,
    "image": "episodes/natal-origem-c02/broll/magos.jpg",
    "credit": {
     "title": "The Adoration of the Magi",
@@ -1428,8 +1522,8 @@
   {
    "id": "antes",
    "sceneType": "photo",
-   "startMs": 75450,
-   "endMs": 80200,
+   "startMs": 71800,
+   "endMs": 76700,
    "image": "episodes/natal-origem-c02/broll/panini.jpg",
    "credit": {
     "title": "Modern Rome",
@@ -1452,11 +1546,11 @@
   {
    "id": "resumo",
    "sceneType": "maquette",
-   "startMs": 80200,
-   "endMs": 85550,
+   "startMs": 76700,
+   "endMs": 81700,
    "camera": [
     {
-     "atMs": 79900,
+     "atMs": 76400,
      "position": [
       -2.2,
       1.7,
@@ -1469,7 +1563,7 @@
      ]
     },
     {
-     "atMs": 85850,
+     "atMs": 82000,
      "position": [
       1.5,
       1.7,
@@ -1496,7 +1590,7 @@
       0.2
      ],
      "color": "#B23A3A",
-     "fromMs": 80200
+     "fromMs": 76700
     },
     {
      "type": "block",
@@ -1511,7 +1605,7 @@
       0.2
      ],
      "color": "#E9B949",
-     "fromMs": 80200
+     "fromMs": 76700
     },
     {
      "type": "block",
@@ -1527,7 +1621,7 @@
      ],
      "color": "#EDE3CB",
      "shape": "cylinder",
-     "fromMs": 81100
+     "fromMs": 77500
     },
     {
      "type": "block",
@@ -1544,7 +1638,7 @@
      "color": "#FFC25A",
      "shape": "sphere",
      "glow": 2.6,
-     "fromMs": 81100
+     "fromMs": 77500
     },
     {
      "type": "model",
@@ -1556,7 +1650,7 @@
      ],
      "height": 0.6,
      "rotationY": 0,
-     "fromMs": 81650
+     "fromMs": 78000
     },
     {
      "type": "model",
@@ -1568,7 +1662,7 @@
      ],
      "height": 0.4,
      "rotationY": 0,
-     "fromMs": 81650
+     "fromMs": 78000
     },
     {
      "type": "host",
@@ -1580,11 +1674,11 @@
      ],
      "poses": [
       {
-       "atMs": 0,
+       "atMs": 1900,
        "pose": "parado"
       },
       {
-       "atMs": 83600,
+       "atMs": 79900,
        "pose": "segurando"
       }
      ],
@@ -1611,11 +1705,11 @@
   {
    "id": "dias",
    "sceneType": "maquette",
-   "startMs": 85550,
-   "endMs": 95150,
+   "startMs": 81700,
+   "endMs": 91500,
    "camera": [
     {
-     "atMs": 85250,
+     "atMs": 81400,
      "position": [
       -2.9,
       1.5,
@@ -1628,7 +1722,7 @@
      ]
     },
     {
-     "atMs": 95450,
+     "atMs": 91800,
      "position": [
       1.5,
       1.4,
@@ -1652,10 +1746,11 @@
      ],
      "width": 0.44,
      "height": 0.5,
-     "px": 74,
+     "px": 77,
      "background": "#8E5A1C",
+     "border": false,
      "glow": 0.5,
-     "fromMs": 86600
+     "fromMs": 83900
     },
     {
      "type": "panel",
@@ -1667,10 +1762,11 @@
      ],
      "width": 0.44,
      "height": 0.5,
-     "px": 74,
+     "px": 77,
      "background": "#8E5A1C",
+     "border": false,
      "glow": 0.5,
-     "fromMs": 87260
+     "fromMs": 84600
     },
     {
      "type": "panel",
@@ -1682,10 +1778,11 @@
      ],
      "width": 0.44,
      "height": 0.5,
-     "px": 74,
+     "px": 77,
      "background": "#8E5A1C",
+     "border": false,
      "glow": 0.5,
-     "fromMs": 87920
+     "fromMs": 85300
     },
     {
      "type": "panel",
@@ -1697,10 +1794,11 @@
      ],
      "width": 0.44,
      "height": 0.5,
-     "px": 74,
+     "px": 77,
      "background": "#8E5A1C",
+     "border": false,
      "glow": 0.5,
-     "fromMs": 88580
+     "fromMs": 86000
     },
     {
      "type": "panel",
@@ -1712,10 +1810,11 @@
      ],
      "width": 0.44,
      "height": 0.5,
-     "px": 74,
+     "px": 77,
      "background": "#8E5A1C",
+     "border": false,
      "glow": 0.5,
-     "fromMs": 89240
+     "fromMs": 86700
     },
     {
      "type": "panel",
@@ -1727,10 +1826,11 @@
      ],
      "width": 0.44,
      "height": 0.5,
-     "px": 74,
+     "px": 77,
      "background": "#8E5A1C",
+     "border": false,
      "glow": 0.5,
-     "fromMs": 89900
+     "fromMs": 87400
     },
     {
      "type": "panel",
@@ -1742,10 +1842,11 @@
      ],
      "width": 0.44,
      "height": 0.5,
-     "px": 74,
+     "px": 77,
      "background": "#8E5A1C",
+     "border": false,
      "glow": 0.5,
-     "fromMs": 90560
+     "fromMs": 88100
     },
     {
      "type": "panel",
@@ -1757,8 +1858,9 @@
      ],
      "width": 0.44,
      "height": 0.5,
-     "px": 74,
-     "background": "#20262F"
+     "px": 77,
+     "background": "#20262F",
+     "border": false
     },
     {
      "type": "panel",
@@ -1770,8 +1872,9 @@
      ],
      "width": 0.5,
      "height": 0.6,
-     "px": 84,
+     "px": 89,
      "background": "#8E2B2B",
+     "border": false,
      "glow": 0.2
     },
     {
@@ -1826,8 +1929,8 @@
   {
    "id": "dono",
    "sceneType": "photo",
-   "startMs": 95150,
-   "endMs": 97900,
+   "startMs": 91500,
+   "endMs": 94200,
    "image": "episodes/natal-origem-c02/broll/solar.jpg",
    "credit": {
     "title": "Bronze statuette of a solar deity",
@@ -1851,13 +1954,13 @@
  "texts": [
   {
    "startMs": 2450,
-   "endMs": 6400,
+   "endMs": 5100,
    "text": "17 de dezembro",
    "eyebrow": "Fórum Romano · foto de 1909",
    "size": 48
   },
   {
-   "startMs": 6600,
+   "startMs": 5300,
    "endMs": 8300,
    "text": "Tudo parado",
    "size": 44
@@ -1870,28 +1973,28 @@
    "size": 40
   },
   {
-   "startMs": 15200,
-   "endMs": 18400,
+   "startMs": 15500,
+   "endMs": 18600,
    "text": "Saturnália",
    "size": 60
   },
   {
-   "startMs": 19400,
-   "endMs": 22500,
+   "startMs": 19500,
+   "endMs": 22700,
    "text": "Templo de Saturno",
    "eyebrow": "Ao fundo, em Roma",
    "size": 44
   },
   {
    "startMs": 23500,
-   "endMs": 26900,
+   "endMs": 26800,
    "text": "Todos iguais. Por uns dias",
    "eyebrow": "Menino escravizado · estátua romana",
    "size": 42
   },
   {
-   "startMs": 30350,
-   "endMs": 33200,
+   "startMs": 30200,
+   "endMs": 33000,
    "text": "Píleo",
    "eyebrow": "O gorro da liberdade",
    "position": "free",
@@ -1900,83 +2003,62 @@
    "size": 56
   },
   {
-   "startMs": 33550,
-   "endMs": 35950,
+   "startMs": 33500,
+   "endMs": 36000,
    "text": "Dado romano",
    "size": 44
   },
   {
-   "startMs": 36200,
-   "endMs": 38750,
+   "startMs": 36400,
+   "endMs": 38700,
    "text": "Dados na página de dezembro",
    "eyebrow": "Calendário de 354",
    "size": 36
   },
   {
-   "startMs": 39700,
-   "endMs": 42500,
+   "startMs": 39300,
+   "endMs": 41700,
    "text": "Rei por sorteio",
-   "eyebrow": "Quadro do século 17",
    "size": 46
   },
   {
-   "startMs": 51800,
-   "endMs": 56500,
-   "text": "19 de dezembro",
-   "eyebrow": "O dia dos presentes",
-   "size": 48
-  },
-  {
-   "startMs": 59350,
-   "endMs": 61350,
+   "startMs": 59800,
+   "endMs": 61900,
    "text": "Boneco de barro",
    "eyebrow": "Mais antigo que o Natal",
    "size": 42
   },
   {
-   "startMs": 63750,
-   "endMs": 65850,
-   "text": "A lista de Marcial",
-   "eyebrow": "Poeta romano",
-   "size": 44
-  },
-  {
-   "startMs": 67500,
-   "endMs": 71000,
-   "text": "Com dedicatória",
-   "size": 44
-  },
-  {
-   "startMs": 73850,
-   "endMs": 75300,
+   "startMs": 70200,
+   "endMs": 71700,
    "text": "Os Reis Magos",
    "size": 44
   },
   {
-   "startMs": 75550,
-   "endMs": 80000,
+   "startMs": 72100,
+   "endMs": 76500,
    "text": "Roma já trocava presentes",
    "color": "secondary",
    "size": 42
   },
   {
-   "startMs": 83600,
-   "endMs": 85400,
+   "startMs": 79900,
+   "endMs": 81600,
    "text": "Resolvido?",
    "position": "top",
    "size": 44
   },
   {
-   "startMs": 91150,
-   "endMs": 94800,
+   "startMs": 87700,
+   "endMs": 91200,
    "text": "Para no dia 23",
    "eyebrow": "Saturnália",
    "position": "top",
    "size": 44
   },
   {
-   "startMs": 95250,
-   "endMs": 97700,
+   "startMs": 91700,
+   "endMs": 94000,
    "text": "O dono do 25",
    "size": 46
   }
@@ -2001,11 +2083,11 @@
   },
   {
    "id": "impacto",
-   "atMs": 15250
+   "atMs": 15200
   },
   {
    "id": "impacto",
-   "atMs": 29100,
+   "atMs": 29200,
    "volume": 0.7
   },
   {
@@ -2014,106 +2096,101 @@
   },
   {
    "id": "passagem",
-   "atMs": 46500
+   "atMs": 46600
   },
   {
    "id": "clique",
-   "atMs": 49581
+   "atMs": 49500
   },
   {
-   "id": "toque",
-   "atMs": 51800,
-   "volume": 0.35
+   "id": "impacto",
+   "atMs": 53600,
+   "volume": 0.6
   },
   {
-   "id": "toque",
-   "atMs": 52320,
-   "volume": 0.35
+   "id": "clique",
+   "atMs": 62300
   },
   {
-   "id": "toque",
-   "atMs": 52840,
-   "volume": 0.35
+   "id": "clique",
+   "atMs": 63800
   },
   {
-   "id": "toque",
-   "atMs": 53360,
-   "volume": 0.35
-  },
-  {
-   "id": "toque",
-   "atMs": 53880,
-   "volume": 0.35
-  },
-  {
-   "id": "toque",
-   "atMs": 54400,
-   "volume": 0.35
-  },
-  {
-   "id": "toque",
-   "atMs": 54920,
-   "volume": 0.35
+   "id": "clique",
+   "atMs": 66200
   },
   {
    "id": "subida",
-   "atMs": 73700,
+   "atMs": 70300,
    "durationMs": 1700
   },
   {
    "id": "impacto",
-   "atMs": 75600
+   "atMs": 72200
   },
   {
    "id": "clique",
-   "atMs": 80275
+   "atMs": 76800
   },
   {
    "id": "clique",
-   "atMs": 81100
+   "atMs": 77500
   },
   {
    "id": "clique",
-   "atMs": 81700
+   "atMs": 78000
   },
   {
    "id": "clique",
-   "atMs": 86600,
+   "atMs": 83900,
    "volume": 0.5
   },
   {
    "id": "clique",
-   "atMs": 87260,
+   "atMs": 84600,
    "volume": 0.5
   },
   {
    "id": "clique",
-   "atMs": 87920,
+   "atMs": 85300,
    "volume": 0.5
   },
   {
    "id": "clique",
-   "atMs": 88580,
+   "atMs": 86000,
    "volume": 0.5
   },
   {
    "id": "clique",
-   "atMs": 89240,
+   "atMs": 86700,
    "volume": 0.5
   },
   {
    "id": "clique",
-   "atMs": 89900,
+   "atMs": 87400,
    "volume": 0.5
   },
   {
    "id": "clique",
-   "atMs": 90560,
+   "atMs": 88100,
    "volume": 0.5
   },
   {
    "id": "impacto",
-   "atMs": 95300
+   "atMs": 91700
+  },
+  {
+   "id": "passagem",
+   "atMs": 38650,
+   "volume": 0.8
+  }
+ ],
+ "overlays": [],
+ "sfx": [
+  {
+   "file": "crowd_gasp",
+   "atMs": 41200,
+   "volume": 0.16
   }
  ]
 }
