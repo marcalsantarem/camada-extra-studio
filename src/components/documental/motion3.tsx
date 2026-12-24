@@ -115,7 +115,7 @@ export const Dossie: React.FC<{ t: number; codigo: string; linhas: { rotulo: str
           {grao(0.4)}
           <div style={{ ...MONO, fontSize: 24, color: "#5B4A33", letterSpacing: 3, borderBottom: "3px solid #5B4A33", paddingBottom: 12 }}>ARQUIVO {codigo}</div>
           <div style={{ display: "flex", flexDirection: v ? "column" : "row", alignItems: "flex-start", gap: v ? 14 : 44, marginTop: 34 }}>
-            <FotoImpressa largura={250} altura={300} presa="fita">{foto}</FotoImpressa>
+            {foto && <FotoImpressa largura={250} altura={300} presa="fita">{foto}</FotoImpressa>}
             <div style={{ display: "flex", flexDirection: "column", gap: 24, marginTop: v ? 24 : 0 }}>
               {linhas.map((l, i) => {
                 const ini = de, dur = (l.rotulo.length + l.valor.length) * 26; de += dur + 110;

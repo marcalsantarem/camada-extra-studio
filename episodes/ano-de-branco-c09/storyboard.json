@@ -1,0 +1,3869 @@
+{
+ "slug": "ano-de-branco-c09",
+ "title": "O outro lado do branco",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 82300,
+ "audio": {
+  "narration": "episodes/ano-de-branco-c09/audio/narration.mp3",
+  "captions": "episodes/ano-de-branco-c09/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/ano-de-branco-c09/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "alreadyPaid": [
+   1,
+   2,
+   3
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 4,
+   "title": "O outro lado do branco"
+  },
+  {
+   "id": "morte",
+   "sceneType": "motion",
+   "startMs": 2100,
+   "endMs": 5100,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "TituloAreia",
+     "props": {
+      "texto": "A MORTE",
+      "corpo": 170,
+      "durMs": 1000,
+      "cor": "#F2EFE8"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "asia",
+   "sceneType": "globe",
+   "startMs": 5100,
+   "endMs": 9000,
+   "camera": [
+    {
+     "atMs": 4900,
+     "lon": 80,
+     "lat": 20,
+     "alt": 1.9,
+     "tilt": 0.05
+    },
+    {
+     "atMs": 9200,
+     "lon": 108,
+     "lat": 28,
+     "alt": 1.3,
+     "tilt": 0.1
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": 100,
+     "lat": 10
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 1900,
+     "value": 0.4
+    }
+   ],
+   "exposure": 1.0
+  },
+  {
+   "id": "luto",
+   "sceneType": "photo",
+   "startMs": 9000,
+   "endMs": 13300,
+   "image": "episodes/ano-de-branco-c09/broll/axe.jpg",
+   "credit": {
+    "title": "AXÉ ILÊ OBÁ 08",
+    "author": "Thiagodutramorais",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:AX%C3%89_IL%C3%8A_OB%C3%81_08.jpg",
+    "year": "2016",
+    "site": "Wikimedia Commons"
+   },
+   "from": {
+    "x": 0.55,
+    "y": 0.5,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.45,
+    "scale": 1.35
+   },
+   "look": "escuro"
+  },
+  {
+   "id": "axexe",
+   "sceneType": "maquette",
+   "startMs": 13300,
+   "endMs": 19200,
+   "camera": [
+    {
+     "atMs": 13000,
+     "position": [
+      2.0,
+      2.4,
+      6.8
+     ],
+     "target": [
+      0,
+      0.5,
+      0
+     ]
+    },
+    {
+     "atMs": 19500,
+     "position": [
+      -1.0,
+      1.9,
+      5.6
+     ],
+     "target": [
+      0,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.07875,
+      0.5880000000000001,
+      0.1995
+     ],
+     "position": [
+      1.9,
+      0.31400000000000006,
+      0.0
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12075000000000001,
+      0,
+      0
+     ],
+     "position": [
+      1.9,
+      0.7130000000000001,
+      0.0
+     ],
+     "color": "#5A3A28",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1134,
+      0,
+      0
+     ],
+     "position": [
+      1.9,
+      0.77075,
+      -0.02
+     ],
+     "color": "#F2EFE8",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07875,
+      0.5880000000000001,
+      0.1995
+     ],
+     "position": [
+      1.7118408490145962,
+      0.31400000000000006,
+      0.8243791043233604
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12075000000000001,
+      0,
+      0
+     ],
+     "position": [
+      1.7118408490145962,
+      0.7130000000000001,
+      0.8243791043233604
+     ],
+     "color": "#8A5A3C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07875,
+      0.5880000000000001,
+      0.1995
+     ],
+     "position": [
+      1.1846306235315938,
+      0.31400000000000006,
+      1.4854798166892567
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12075000000000001,
+      0,
+      0
+     ],
+     "position": [
+      1.1846306235315938,
+      0.7130000000000001,
+      1.4854798166892567
+     ],
+     "color": "#3E281C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1134,
+      0,
+      0
+     ],
+     "position": [
+      1.1846306235315938,
+      0.77075,
+      1.4654798166892566
+     ],
+     "color": "#F2EFE8",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07875,
+      0.5880000000000001,
+      0.1995
+     ],
+     "position": [
+      0.42278977451699745,
+      0.31400000000000006,
+      1.8523630331454648
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12075000000000001,
+      0,
+      0
+     ],
+     "position": [
+      0.42278977451699745,
+      0.7130000000000001,
+      1.8523630331454648
+     ],
+     "color": "#B9835C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07875,
+      0.5880000000000001,
+      0.1995
+     ],
+     "position": [
+      -0.42278977451699723,
+      0.31400000000000006,
+      1.8523630331454648
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12075000000000001,
+      0,
+      0
+     ],
+     "position": [
+      -0.42278977451699723,
+      0.7130000000000001,
+      1.8523630331454648
+     ],
+     "color": "#5A3A28",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1134,
+      0,
+      0
+     ],
+     "position": [
+      -0.42278977451699723,
+      0.77075,
+      1.8323630331454648
+     ],
+     "color": "#F2EFE8",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07875,
+      0.5880000000000001,
+      0.1995
+     ],
+     "position": [
+      -1.1846306235315935,
+      0.31400000000000006,
+      1.4854798166892567
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12075000000000001,
+      0,
+      0
+     ],
+     "position": [
+      -1.1846306235315935,
+      0.7130000000000001,
+      1.4854798166892567
+     ],
+     "color": "#8A5A3C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07875,
+      0.5880000000000001,
+      0.1995
+     ],
+     "position": [
+      -1.711840849014596,
+      0.31400000000000006,
+      0.8243791043233606
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12075000000000001,
+      0,
+      0
+     ],
+     "position": [
+      -1.711840849014596,
+      0.7130000000000001,
+      0.8243791043233606
+     ],
+     "color": "#3E281C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1134,
+      0,
+      0
+     ],
+     "position": [
+      -1.711840849014596,
+      0.77075,
+      0.8043791043233606
+     ],
+     "color": "#F2EFE8",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07875,
+      0.5880000000000001,
+      0.1995
+     ],
+     "position": [
+      -1.9,
+      0.31400000000000006,
+      2.326828918379971e-16
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12075000000000001,
+      0,
+      0
+     ],
+     "position": [
+      -1.9,
+      0.7130000000000001,
+      2.326828918379971e-16
+     ],
+     "color": "#B9835C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07875,
+      0.5880000000000001,
+      0.1995
+     ],
+     "position": [
+      -1.7118408490145962,
+      0.31400000000000006,
+      -0.8243791043233601
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12075000000000001,
+      0,
+      0
+     ],
+     "position": [
+      -1.7118408490145962,
+      0.7130000000000001,
+      -0.8243791043233601
+     ],
+     "color": "#5A3A28",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1134,
+      0,
+      0
+     ],
+     "position": [
+      -1.7118408490145962,
+      0.77075,
+      -0.8443791043233602
+     ],
+     "color": "#F2EFE8",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07875,
+      0.5880000000000001,
+      0.1995
+     ],
+     "position": [
+      -1.184630623531594,
+      0.31400000000000006,
+      -1.4854798166892564
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12075000000000001,
+      0,
+      0
+     ],
+     "position": [
+      -1.184630623531594,
+      0.7130000000000001,
+      -1.4854798166892564
+     ],
+     "color": "#8A5A3C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07875,
+      0.5880000000000001,
+      0.1995
+     ],
+     "position": [
+      -0.4227897745169977,
+      0.31400000000000006,
+      -1.8523630331454648
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12075000000000001,
+      0,
+      0
+     ],
+     "position": [
+      -0.4227897745169977,
+      0.7130000000000001,
+      -1.8523630331454648
+     ],
+     "color": "#3E281C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1134,
+      0,
+      0
+     ],
+     "position": [
+      -0.4227897745169977,
+      0.77075,
+      -1.8723630331454648
+     ],
+     "color": "#F2EFE8",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07875,
+      0.5880000000000001,
+      0.1995
+     ],
+     "position": [
+      0.42278977451699534,
+      0.31400000000000006,
+      -1.8523630331454652
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12075000000000001,
+      0,
+      0
+     ],
+     "position": [
+      0.42278977451699534,
+      0.7130000000000001,
+      -1.8523630331454652
+     ],
+     "color": "#B9835C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07875,
+      0.5880000000000001,
+      0.1995
+     ],
+     "position": [
+      1.1846306235315933,
+      0.31400000000000006,
+      -1.4854798166892567
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12075000000000001,
+      0,
+      0
+     ],
+     "position": [
+      1.1846306235315933,
+      0.7130000000000001,
+      -1.4854798166892567
+     ],
+     "color": "#5A3A28",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1134,
+      0,
+      0
+     ],
+     "position": [
+      1.1846306235315933,
+      0.77075,
+      -1.5054798166892567
+     ],
+     "color": "#F2EFE8",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07875,
+      0.5880000000000001,
+      0.1995
+     ],
+     "position": [
+      1.7118408490145967,
+      0.31400000000000006,
+      -0.8243791043233593
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12075000000000001,
+      0,
+      0
+     ],
+     "position": [
+      1.7118408490145967,
+      0.7130000000000001,
+      -0.8243791043233593
+     ],
+     "color": "#8A5A3C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.035,
+      0.22,
+      0.035
+     ],
+     "position": [
+      -0.2,
+      0.13,
+      0.1
+     ],
+     "color": "#F4EEDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      0,
+      0
+     ],
+     "position": [
+      -0.2,
+      0.29,
+      0.1
+     ],
+     "color": "#FFC560",
+     "shape": "sphere",
+     "glow": 3
+    },
+    {
+     "type": "block",
+     "size": [
+      0.035,
+      0.22,
+      0.035
+     ],
+     "position": [
+      0.2,
+      0.13,
+      0.1
+     ],
+     "color": "#F4EEDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      0,
+      0
+     ],
+     "position": [
+      0.2,
+      0.29,
+      0.1
+     ],
+     "color": "#FFC560",
+     "shape": "sphere",
+     "glow": 3
+    },
+    {
+     "type": "block",
+     "size": [
+      0.035,
+      0.22,
+      0.035
+     ],
+     "position": [
+      0,
+      0.13,
+      -0.2
+     ],
+     "color": "#F4EEDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      0.29,
+      -0.2
+     ],
+     "color": "#FFC560",
+     "shape": "sphere",
+     "glow": 3
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      0.8,
+      0.2
+     ],
+     "color": "#FFB35C",
+     "intensity": 4,
+     "distance": 3
+    }
+   ],
+   "base": {
+    "radius": 3.0,
+    "color": "#2A2620"
+   },
+   "mood": {
+    "key": "#FFD9A8",
+    "rim": "#9FB4F0",
+    "background": "#120F14",
+    "ambient": 0.55,
+    "angle": 0.7,
+    "level": [
+     {
+      "atMs": 12900,
+      "value": 0.4
+     },
+     {
+      "atMs": 17500,
+      "value": 0.8
+     }
+    ]
+   },
+   "fov": 32,
+   "blur": 1.4,
+   "reconstruction": true
+  },
+  {
+   "id": "dois",
+   "sceneType": "maquette",
+   "startMs": 19200,
+   "endMs": 28500,
+   "camera": [
+    {
+     "atMs": 18900,
+     "position": [
+      -1.6,
+      1.4,
+      6.0
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    {
+     "atMs": 28800,
+     "position": [
+      0.6,
+      1.4,
+      5.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.1575,
+      1.1760000000000002,
+      0.399
+     ],
+     "position": [
+      0,
+      0.6080000000000001,
+      0
+     ],
+     "color": "#FFFFFF",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.24150000000000002,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      1.4060000000000001,
+      0
+     ],
+     "color": "#5A3A28",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2268,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      1.5215,
+      -0.02
+     ],
+     "color": "#FFFFFF",
+     "shape": "sphere"
+    },
+    {
+     "type": "light",
+     "position": [
+      -2.0,
+      1.5,
+      0.8
+     ],
+     "color": "#FFC98A",
+     "intensity": 9,
+     "distance": 4.5,
+     "fromMs": 24300
+    },
+    {
+     "type": "light",
+     "position": [
+      2.0,
+      1.5,
+      0.8
+     ],
+     "color": "#6F92E0",
+     "intensity": 9,
+     "distance": 4.5,
+     "fromMs": 25400
+    }
+   ],
+   "base": {
+    "radius": 2.4,
+    "color": "#242A33"
+   },
+   "mood": {
+    "ambient": 0.25,
+    "beam": 0.2,
+    "focus": [
+     0,
+     0.9,
+     0
+    ],
+    "level": [
+     {
+      "atMs": 18900,
+      "value": 0.3
+     },
+     {
+      "atMs": 23900,
+      "value": 0.4
+     },
+     {
+      "atMs": 25900,
+      "value": 0.5
+     }
+    ]
+   },
+   "fov": 30,
+   "blur": 1.6
+  },
+  {
+   "id": "atravessa",
+   "sceneType": "maquette",
+   "startMs": 28500,
+   "endMs": 32500,
+   "camera": [
+    {
+     "atMs": 28200,
+     "position": [
+      -1.4,
+      1.5,
+      6.6
+     ],
+     "target": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "atMs": 32800,
+     "position": [
+      0.8,
+      1.5,
+      6.0
+     ],
+     "target": [
+      0,
+      1.2,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.18,
+      2.5,
+      0.3
+     ],
+     "position": [
+      -0.8,
+      1.27,
+      0
+     ],
+     "color": "#CFC6B4"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.18,
+      2.5,
+      0.3
+     ],
+     "position": [
+      0.8,
+      1.27,
+      0
+     ],
+     "color": "#CFC6B4"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.9,
+      0.2,
+      0.34
+     ],
+     "position": [
+      0,
+      2.6,
+      0
+     ],
+     "color": "#CFC6B4"
+    },
+    {
+     "type": "light",
+     "position": [
+      1.6,
+      1.4,
+      -0.4
+     ],
+     "color": "#6F92E0",
+     "intensity": 9,
+     "distance": 4
+    },
+    {
+     "type": "light",
+     "position": [
+      -1.6,
+      1.4,
+      0.6
+     ],
+     "color": "#FFC98A",
+     "intensity": 7,
+     "distance": 4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.135,
+      1.0080000000000002,
+      0.342
+     ],
+     "position": [
+      -1.9,
+      0.5240000000000001,
+      0.1
+     ],
+     "color": "#FFFFFF",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 28800,
+       "position": [
+        -1.9,
+        0.5240000000000001,
+        0.1
+       ]
+      },
+      {
+       "atMs": 32100,
+       "position": [
+        1.9,
+        0.5240000000000001,
+        0.1
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.20700000000000002,
+      0,
+      0
+     ],
+     "position": [
+      -1.9,
+      1.2080000000000002,
+      0.1
+     ],
+     "color": "#5A3A28",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 28800,
+       "position": [
+        -1.9,
+        1.2080000000000002,
+        0.1
+       ]
+      },
+      {
+       "atMs": 32100,
+       "position": [
+        1.9,
+        1.2080000000000002,
+        0.1
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1944,
+      0,
+      0
+     ],
+     "position": [
+      -1.9,
+      1.307,
+      0.08
+     ],
+     "color": "#FFFFFF",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 28800,
+       "position": [
+        -1.9,
+        1.307,
+        0.08
+       ]
+      },
+      {
+       "atMs": 32100,
+       "position": [
+        1.9,
+        1.307,
+        0.08
+       ]
+      }
+     ]
+    }
+   ],
+   "base": {
+    "radius": 2.7,
+    "color": "#242A33"
+   },
+   "mood": {
+    "ambient": 0.35,
+    "beam": 0.2,
+    "focus": [
+     0,
+     1,
+     0
+    ]
+   },
+   "fov": 31,
+   "blur": 1.4
+  },
+  {
+   "id": "virada",
+   "sceneType": "maquette",
+   "startMs": 32500,
+   "endMs": 40900,
+   "camera": [
+    {
+     "atMs": 32200,
+     "position": [
+      -1.6,
+      1.7,
+      7.8
+     ],
+     "target": [
+      0,
+      1.45,
+      0
+     ]
+    },
+    {
+     "atMs": 41200,
+     "position": [
+      0.8,
+      1.7,
+      7.0
+     ],
+     "target": [
+      0,
+      1.45,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      2.7,
+      2.7,
+      0.1
+     ],
+     "position": [
+      0,
+      1.72,
+      -0.36
+     ],
+     "color": "#1A2430"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.26,
+      0.04
+     ],
+     "position": [
+      0.0,
+      2.84,
+      -0.25
+     ],
+     "color": "#D9D4C6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.16,
+      0.04
+     ],
+     "position": [
+      0.5599999999999999,
+      2.6899484522385713,
+      -0.25
+     ],
+     "color": "#D9D4C6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.16,
+      0.04
+     ],
+     "position": [
+      0.9699484522385713,
+      2.2800000000000002,
+      -0.25
+     ],
+     "color": "#D9D4C6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.26,
+      0.04
+     ],
+     "position": [
+      1.12,
+      1.72,
+      -0.25
+     ],
+     "color": "#D9D4C6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.16,
+      0.04
+     ],
+     "position": [
+      0.9699484522385714,
+      1.1600000000000001,
+      -0.25
+     ],
+     "color": "#D9D4C6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.16,
+      0.04
+     ],
+     "position": [
+      0.5599999999999999,
+      0.7500515477614286,
+      -0.25
+     ],
+     "color": "#D9D4C6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.26,
+      0.04
+     ],
+     "position": [
+      1.3716044150450358e-16,
+      0.5999999999999999,
+      -0.25
+     ],
+     "color": "#D9D4C6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.16,
+      0.04
+     ],
+     "position": [
+      -0.5599999999999997,
+      0.7500515477614283,
+      -0.25
+     ],
+     "color": "#D9D4C6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.16,
+      0.04
+     ],
+     "position": [
+      -0.9699484522385711,
+      1.1599999999999995,
+      -0.25
+     ],
+     "color": "#D9D4C6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.26,
+      0.04
+     ],
+     "position": [
+      -1.12,
+      1.7199999999999998,
+      -0.25
+     ],
+     "color": "#D9D4C6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.16,
+      0.04
+     ],
+     "position": [
+      -0.9699484522385713,
+      2.2800000000000002,
+      -0.25
+     ],
+     "color": "#D9D4C6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.16,
+      0.04
+     ],
+     "position": [
+      -0.5600000000000005,
+      2.6899484522385713,
+      -0.25
+     ],
+     "color": "#D9D4C6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.09,
+      0.95,
+      0.05
+     ],
+     "position": [
+      0,
+      2.17,
+      -0.22
+     ],
+     "color": "#F2EFE8"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.13,
+      0.62,
+      0.05
+     ],
+     "position": [
+      0,
+      2.0,
+      -0.2
+     ],
+     "color": "#B3261E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.09,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      1.72,
+      -0.18
+     ],
+     "color": "#D9B45A",
+     "shape": "sphere"
+    },
+    {
+     "type": "panel",
+     "text": "2026",
+     "position": [
+      -2.2,
+      1.5,
+      0.1
+     ],
+     "width": 1.3,
+     "height": 0.7,
+     "px": 100,
+     "background": "#F2EFE8",
+     "border": true,
+     "color": "#1A212B",
+     "untilMs": 36300
+    },
+    {
+     "type": "panel",
+     "text": "2026",
+     "position": [
+      -2.2,
+      1.5,
+      0.1
+     ],
+     "width": 1.3,
+     "height": 0.7,
+     "px": 100,
+     "background": "#1A212B",
+     "border": true,
+     "color": "#4A5461",
+     "fromMs": 36300,
+     "glow": 0
+    },
+    {
+     "type": "panel",
+     "text": "2027",
+     "position": [
+      2.2,
+      1.5,
+      0.1
+     ],
+     "width": 1.3,
+     "height": 0.7,
+     "px": 100,
+     "background": "#B3261E",
+     "border": true,
+     "fromMs": 37800,
+     "glow": 0.9
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     7,
+     3.4
+    ],
+    "color": "#242A33"
+   },
+   "mood": {
+    "ambient": 0.4,
+    "beam": 0.2,
+    "focus": [
+     0,
+     1.4,
+     0
+    ],
+    "angle": 0.75,
+    "level": [
+     {
+      "atMs": 31900,
+      "value": 0.8
+     },
+     {
+      "atMs": 36100,
+      "value": 0.8
+     },
+     {
+      "atMs": 36300,
+      "value": 0.25
+     },
+     {
+      "atMs": 37600,
+      "value": 0.25
+     },
+     {
+      "atMs": 37900,
+      "value": 1.3
+     }
+    ]
+   },
+   "fov": 32,
+   "blur": 1.1
+  },
+  {
+   "id": "sabiam",
+   "sceneType": "photo",
+   "startMs": 40900,
+   "endMs": 42900,
+   "image": "episodes/ano-de-branco-c09/broll/altar.jpg",
+   "credit": {
+    "title": "Umbanda é declarada patrimônio imaterial do Rio de Janeiro",
+    "author": "Tânia Rêgo/Agência Brasil",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Umbanda_%C3%A9_declarada_patrim%C3%B4nio_imaterial_do_Rio_de_Janeiro_%2830867828775%29.jpg",
+    "year": "2016"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.45,
+    "y": 0.42,
+    "scale": 1.2
+   }
+  },
+  {
+   "id": "copiou",
+   "sceneType": "photo",
+   "startMs": 42900,
+   "endMs": 47800,
+   "image": "episodes/ano-de-branco-c09/broll/copa8.jpg",
+   "credit": {
+    "title": "Copacabana 2024",
+    "author": "Cesar Vieira",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0 ",
+    "url": "https://commons.wikimedia.org/wiki/File:Copacabana_2024.jpg",
+    "year": "",
+    "site": "Wikimedia Commons"
+   },
+   "from": {
+    "x": 0.35,
+    "y": 0.85,
+    "scale": 1.7
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.6,
+    "scale": 1.2
+   }
+  },
+  {
+   "id": "por_baixo",
+   "sceneType": "maquette",
+   "startMs": 47800,
+   "endMs": 51700,
+   "camera": [
+    {
+     "atMs": 47500,
+     "position": [
+      -1.4,
+      1.7,
+      6.0
+     ],
+     "target": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    {
+     "atMs": 52000,
+     "position": [
+      0.4,
+      1.7,
+      5.2
+     ],
+     "target": [
+      0,
+      1.6,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      2.5,
+      0.05
+     ],
+     "position": [
+      -2.7,
+      1.25,
+      0
+     ],
+     "color": "#6B5038",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      2.5,
+      0.05
+     ],
+     "position": [
+      2.7,
+      1.25,
+      0
+     ],
+     "color": "#6B5038",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      5.4,
+      0.02,
+      0.02
+     ],
+     "position": [
+      0,
+      2.3,
+      0
+     ],
+     "color": "#D8D2C4"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.88,
+      0.08800000000000001,
+      0.06
+     ],
+     "position": [
+      -2.1,
+      2.2,
+      0
+     ],
+     "color": "#F2C230"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.8623999999999999,
+      0.066,
+      0.05
+     ],
+     "position": [
+      -2.1,
+      2.1296000000000004,
+      0
+     ],
+     "color": "#F2C230"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.7744,
+      0.066,
+      0.05
+     ],
+     "position": [
+      -2.1,
+      2.068,
+      0
+     ],
+     "color": "#F2C230"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.616,
+      0.066,
+      0.05
+     ],
+     "position": [
+      -2.1,
+      2.0064,
+      0
+     ],
+     "color": "#F2C230"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.44,
+      0.066,
+      0.05
+     ],
+     "position": [
+      -2.1,
+      1.9448,
+      0
+     ],
+     "color": "#F2C230"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2992,
+      0.066,
+      0.05
+     ],
+     "position": [
+      -2.1,
+      1.8832000000000002,
+      0
+     ],
+     "color": "#F2C230"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2112,
+      0.066,
+      0.05
+     ],
+     "position": [
+      -2.1,
+      1.8216,
+      0
+     ],
+     "color": "#F2C230"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.88,
+      0.08800000000000001,
+      0.06
+     ],
+     "position": [
+      -1.05,
+      2.2,
+      0
+     ],
+     "color": "#D3342B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.8623999999999999,
+      0.066,
+      0.05
+     ],
+     "position": [
+      -1.05,
+      2.1296000000000004,
+      0
+     ],
+     "color": "#D3342B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.7744,
+      0.066,
+      0.05
+     ],
+     "position": [
+      -1.05,
+      2.068,
+      0
+     ],
+     "color": "#D3342B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.616,
+      0.066,
+      0.05
+     ],
+     "position": [
+      -1.05,
+      2.0064,
+      0
+     ],
+     "color": "#D3342B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.44,
+      0.066,
+      0.05
+     ],
+     "position": [
+      -1.05,
+      1.9448,
+      0
+     ],
+     "color": "#D3342B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2992,
+      0.066,
+      0.05
+     ],
+     "position": [
+      -1.05,
+      1.8832000000000002,
+      0
+     ],
+     "color": "#D3342B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2112,
+      0.066,
+      0.05
+     ],
+     "position": [
+      -1.05,
+      1.8216,
+      0
+     ],
+     "color": "#D3342B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.88,
+      0.08800000000000001,
+      0.06
+     ],
+     "position": [
+      0.0,
+      2.2,
+      0
+     ],
+     "color": "#F08DB0"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.8623999999999999,
+      0.066,
+      0.05
+     ],
+     "position": [
+      0.0,
+      2.1296000000000004,
+      0
+     ],
+     "color": "#F08DB0"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.7744,
+      0.066,
+      0.05
+     ],
+     "position": [
+      0.0,
+      2.068,
+      0
+     ],
+     "color": "#F08DB0"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.616,
+      0.066,
+      0.05
+     ],
+     "position": [
+      0.0,
+      2.0064,
+      0
+     ],
+     "color": "#F08DB0"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.44,
+      0.066,
+      0.05
+     ],
+     "position": [
+      0.0,
+      1.9448,
+      0
+     ],
+     "color": "#F08DB0"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2992,
+      0.066,
+      0.05
+     ],
+     "position": [
+      0.0,
+      1.8832000000000002,
+      0
+     ],
+     "color": "#F08DB0"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2112,
+      0.066,
+      0.05
+     ],
+     "position": [
+      0.0,
+      1.8216,
+      0
+     ],
+     "color": "#F08DB0"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.88,
+      0.08800000000000001,
+      0.06
+     ],
+     "position": [
+      1.0500000000000003,
+      2.2,
+      0
+     ],
+     "color": "#3FA35B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.8623999999999999,
+      0.066,
+      0.05
+     ],
+     "position": [
+      1.0500000000000003,
+      2.1296000000000004,
+      0
+     ],
+     "color": "#3FA35B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.7744,
+      0.066,
+      0.05
+     ],
+     "position": [
+      1.0500000000000003,
+      2.068,
+      0
+     ],
+     "color": "#3FA35B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.616,
+      0.066,
+      0.05
+     ],
+     "position": [
+      1.0500000000000003,
+      2.0064,
+      0
+     ],
+     "color": "#3FA35B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.44,
+      0.066,
+      0.05
+     ],
+     "position": [
+      1.0500000000000003,
+      1.9448,
+      0
+     ],
+     "color": "#3FA35B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2992,
+      0.066,
+      0.05
+     ],
+     "position": [
+      1.0500000000000003,
+      1.8832000000000002,
+      0
+     ],
+     "color": "#3FA35B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2112,
+      0.066,
+      0.05
+     ],
+     "position": [
+      1.0500000000000003,
+      1.8216,
+      0
+     ],
+     "color": "#3FA35B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.88,
+      0.08800000000000001,
+      0.06
+     ],
+     "position": [
+      2.1,
+      2.2,
+      0
+     ],
+     "color": "#4C8FD6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.8623999999999999,
+      0.066,
+      0.05
+     ],
+     "position": [
+      2.1,
+      2.1296000000000004,
+      0
+     ],
+     "color": "#4C8FD6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.7744,
+      0.066,
+      0.05
+     ],
+     "position": [
+      2.1,
+      2.068,
+      0
+     ],
+     "color": "#4C8FD6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.616,
+      0.066,
+      0.05
+     ],
+     "position": [
+      2.1,
+      2.0064,
+      0
+     ],
+     "color": "#4C8FD6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.44,
+      0.066,
+      0.05
+     ],
+     "position": [
+      2.1,
+      1.9448,
+      0
+     ],
+     "color": "#4C8FD6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2992,
+      0.066,
+      0.05
+     ],
+     "position": [
+      2.1,
+      1.8832000000000002,
+      0
+     ],
+     "color": "#4C8FD6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2112,
+      0.066,
+      0.05
+     ],
+     "position": [
+      2.1,
+      1.8216,
+      0
+     ],
+     "color": "#4C8FD6"
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6.6,
+     3
+    ],
+    "color": "#33402E"
+   },
+   "mood": {
+    "key": "#FFD9A8",
+    "rim": "#9FB4F0",
+    "background": "#120F14",
+    "ambient": 0.75,
+    "angle": 0.7
+   },
+   "fov": 31,
+   "blur": 1.3
+  },
+  {
+   "id": "por_cima",
+   "sceneType": "photo",
+   "startMs": 51700,
+   "endMs": 55800,
+   "image": "episodes/ano-de-branco-c09/broll/guia.jpg",
+   "credit": {
+    "title": "Umbanda é declarada patrimônio imaterial do Rio de Janeiro",
+    "author": "Tânia Rêgo/Agência Brasil",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Umbanda_%C3%A9_declarada_patrim%C3%B4nio_imaterial_do_Rio_de_Janeiro_%2830235532184%29.jpg",
+    "year": "2016"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.52,
+    "scale": 1.06
+   },
+   "to": {
+    "x": 0.45,
+    "y": 0.44,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "e_oxala",
+   "sceneType": "photo",
+   "startMs": 55800,
+   "endMs": 57300,
+   "image": "episodes/ano-de-branco-c09/broll/oxala.jpg",
+   "credit": {
+    "title": "Estátua de Oxalá, Costa do Sauípe",
+    "author": "Isha",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Oxal%C3%A1.jpg",
+    "year": "s.d."
+   },
+   "from": {
+    "x": 0.46,
+    "y": 0.3,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.46,
+    "y": 0.28,
+    "scale": 1.1
+   }
+  },
+  {
+   "id": "e_iemanja",
+   "sceneType": "photo",
+   "startMs": 57300,
+   "endMs": 58800,
+   "image": "episodes/ano-de-branco-c09/broll/estatua.jpg",
+   "credit": {
+    "title": "Oferenda para Yemanja",
+    "author": "Toluaye",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Oferenda_para_Yemanja.JPG",
+    "year": "2008",
+    "site": "Wikimedia Commons"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.15
+   }
+  },
+  {
+   "id": "e_tata",
+   "sceneType": "maquette",
+   "startMs": 58800,
+   "endMs": 62800,
+   "camera": [
+    {
+     "atMs": 58500,
+     "position": [
+      -1.5,
+      1.5,
+      5.6
+     ],
+     "target": [
+      0,
+      0.95,
+      0
+     ]
+    },
+    {
+     "atMs": 63100,
+     "position": [
+      0.7,
+      1.4,
+      4.4
+     ],
+     "target": [
+      0,
+      0.95,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.15,
+      1.12,
+      0.38
+     ],
+     "position": [
+      0,
+      0.5800000000000001,
+      0
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.23,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      1.34,
+      0
+     ],
+     "color": "#5A3A28",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2,
+      0.8,
+      0.14
+     ],
+     "position": [
+      -1.1,
+      0.42000000000000004,
+      0.35
+     ],
+     "color": "#B3261E",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.21,
+      0.05,
+      0.21
+     ],
+     "position": [
+      -1.1,
+      0.8200000000000001,
+      0.35
+     ],
+     "color": "#EADFC8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.206,
+      0.05,
+      0.2
+     ],
+     "position": [
+      -1.1,
+      0.6440000000000001,
+      0.35
+     ],
+     "color": "#D9D2C2",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2,
+      0.65,
+      0.14
+     ],
+     "position": [
+      1.1,
+      0.34500000000000003,
+      0.35
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.21,
+      0.05,
+      0.21
+     ],
+     "position": [
+      1.1,
+      0.67,
+      0.35
+     ],
+     "color": "#EADFC8",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.206,
+      0.05,
+      0.2
+     ],
+     "position": [
+      1.1,
+      0.527,
+      0.35
+     ],
+     "color": "#D9D2C2",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.035,
+      0.22,
+      0.035
+     ],
+     "position": [
+      -0.5,
+      0.13,
+      0.8
+     ],
+     "color": "#F4EEDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      0,
+      0
+     ],
+     "position": [
+      -0.5,
+      0.29,
+      0.8
+     ],
+     "color": "#FFC560",
+     "shape": "sphere",
+     "glow": 3
+    },
+    {
+     "type": "block",
+     "size": [
+      0.035,
+      0.22,
+      0.035
+     ],
+     "position": [
+      0.5,
+      0.13,
+      0.8
+     ],
+     "color": "#F4EEDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      0,
+      0
+     ],
+     "position": [
+      0.5,
+      0.29,
+      0.8
+     ],
+     "color": "#FFC560",
+     "shape": "sphere",
+     "glow": 3
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      1.6,
+      1.2
+     ],
+     "color": "#FFB35C",
+     "intensity": 4,
+     "distance": 4
+    }
+   ],
+   "base": {
+    "radius": 2.3,
+    "color": "#2A2620"
+   },
+   "mood": {
+    "key": "#FFD9A8",
+    "rim": "#9FB4F0",
+    "background": "#120F14",
+    "ambient": 0.55,
+    "angle": 0.7,
+    "beam": 0.25
+   },
+   "fov": 30,
+   "blur": 1.5,
+   "reconstruction": true
+  },
+  {
+   "id": "fim_comeco",
+   "sceneType": "motion",
+   "startMs": 62800,
+   "endMs": 65900,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Chave",
+     "props": {
+      "trocas": [
+       1700
+      ],
+      "ligada": false,
+      "largura": 300,
+      "cor": "#FFC46B"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.7
+    }
+   ]
+  },
+  {
+   "id": "meia_noite",
+   "sceneType": "photo",
+   "startMs": 65900,
+   "endMs": 72300,
+   "image": "episodes/ano-de-branco-c09/broll/copa9.jpg",
+   "credit": {
+    "title": "Copacabana Celebra Ano Novo",
+    "author": "Cesar Vieira",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0 ",
+    "url": "https://commons.wikimedia.org/wiki/File:Copacabana_Celebra_Ano_Novo.jpg",
+    "year": "2024",
+    "site": "Wikimedia Commons"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.3
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.1
+   }
+  },
+  {
+   "id": "convite",
+   "sceneType": "maquette",
+   "startMs": 72300,
+   "endMs": 76100,
+   "camera": [
+    {
+     "atMs": 72000,
+     "position": [
+      2.2,
+      2.1,
+      6.8
+     ],
+     "target": [
+      0,
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "atMs": 76400,
+     "position": [
+      -0.8,
+      1.8,
+      5.8
+     ],
+     "target": [
+      0,
+      0.6,
+      0.5
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      7.4,
+      0.06,
+      3.0
+     ],
+     "position": [
+      0,
+      0.05,
+      0.7999999999999998
+     ],
+     "color": "#C9AE7C"
+    },
+    {
+     "type": "block",
+     "size": [
+      7.4,
+      0.05,
+      1.9
+     ],
+     "position": [
+      0,
+      0.045,
+      -1.6500000000000001
+     ],
+     "color": "#174F73"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -3.08,
+      0.30000000000000004,
+      -0.2
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -3.08,
+      0.68,
+      -0.2
+     ],
+     "color": "#5A3A28",
+     "shape": "sphere",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -2.64,
+      0.30000000000000004,
+      -0.2
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -2.64,
+      0.68,
+      -0.2
+     ],
+     "color": "#8A5A3C",
+     "shape": "sphere",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -2.2,
+      0.30000000000000004,
+      -0.2
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -2.2,
+      0.68,
+      -0.2
+     ],
+     "color": "#3E281C",
+     "shape": "sphere",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -1.76,
+      0.30000000000000004,
+      -0.2
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 3,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -1.76,
+      0.68,
+      -0.2
+     ],
+     "color": "#B9835C",
+     "shape": "sphere",
+     "repeat": {
+      "count": 3,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -2.86,
+      0.30000000000000004,
+      0.3
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -2.86,
+      0.68,
+      0.3
+     ],
+     "color": "#8A5A3C",
+     "shape": "sphere",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -2.42,
+      0.30000000000000004,
+      0.3
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -2.42,
+      0.68,
+      0.3
+     ],
+     "color": "#3E281C",
+     "shape": "sphere",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -1.9800000000000002,
+      0.30000000000000004,
+      0.3
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -1.9800000000000002,
+      0.68,
+      0.3
+     ],
+     "color": "#B9835C",
+     "shape": "sphere",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -1.54,
+      0.30000000000000004,
+      0.3
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 3,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -1.54,
+      0.68,
+      0.3
+     ],
+     "color": "#5A3A28",
+     "shape": "sphere",
+     "repeat": {
+      "count": 3,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -3.08,
+      0.30000000000000004,
+      0.8
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -3.08,
+      0.68,
+      0.8
+     ],
+     "color": "#3E281C",
+     "shape": "sphere",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -2.64,
+      0.30000000000000004,
+      0.8
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -2.64,
+      0.68,
+      0.8
+     ],
+     "color": "#B9835C",
+     "shape": "sphere",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -2.2,
+      0.30000000000000004,
+      0.8
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -2.2,
+      0.68,
+      0.8
+     ],
+     "color": "#5A3A28",
+     "shape": "sphere",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -1.76,
+      0.30000000000000004,
+      0.8
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 3,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -1.76,
+      0.68,
+      0.8
+     ],
+     "color": "#8A5A3C",
+     "shape": "sphere",
+     "repeat": {
+      "count": 3,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -2.86,
+      0.30000000000000004,
+      1.3
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -2.86,
+      0.68,
+      1.3
+     ],
+     "color": "#B9835C",
+     "shape": "sphere",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -2.42,
+      0.30000000000000004,
+      1.3
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -2.42,
+      0.68,
+      1.3
+     ],
+     "color": "#5A3A28",
+     "shape": "sphere",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -1.9800000000000002,
+      0.30000000000000004,
+      1.3
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -1.9800000000000002,
+      0.68,
+      1.3
+     ],
+     "color": "#8A5A3C",
+     "shape": "sphere",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -1.54,
+      0.30000000000000004,
+      1.3
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 3,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -1.54,
+      0.68,
+      1.3
+     ],
+     "color": "#3E281C",
+     "shape": "sphere",
+     "repeat": {
+      "count": 3,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -3.08,
+      0.30000000000000004,
+      1.8
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -3.08,
+      0.68,
+      1.8
+     ],
+     "color": "#5A3A28",
+     "shape": "sphere",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -2.64,
+      0.30000000000000004,
+      1.8
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -2.64,
+      0.68,
+      1.8
+     ],
+     "color": "#8A5A3C",
+     "shape": "sphere",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -2.2,
+      0.30000000000000004,
+      1.8
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -2.2,
+      0.68,
+      1.8
+     ],
+     "color": "#3E281C",
+     "shape": "sphere",
+     "repeat": {
+      "count": 4,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.075,
+      0.56,
+      0.19
+     ],
+     "position": [
+      -1.76,
+      0.30000000000000004,
+      1.8
+     ],
+     "color": "#F2EFE8",
+     "shape": "cylinder",
+     "repeat": {
+      "count": 3,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      0.115,
+      0,
+      0
+     ],
+     "position": [
+      -1.76,
+      0.68,
+      1.8
+     ],
+     "color": "#B9835C",
+     "shape": "sphere",
+     "repeat": {
+      "count": 3,
+      "step": [
+       1.76,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "block",
+     "size": [
+      7.0,
+      0.05,
+      0.09
+     ],
+     "position": [
+      0,
+      0.09,
+      -0.85
+     ],
+     "color": "#DDF1F8"
+    },
+    {
+     "type": "block",
+     "size": [
+      7.0,
+      0.05,
+      0.09
+     ],
+     "position": [
+      0.3,
+      0.09,
+      -1.3
+     ],
+     "color": "#DDF1F8"
+    },
+    {
+     "type": "block",
+     "size": [
+      7.0,
+      0.05,
+      0.09
+     ],
+     "position": [
+      -0.2,
+      0.09,
+      -1.7
+     ],
+     "color": "#DDF1F8"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.035,
+      0.2,
+      0.035
+     ],
+     "position": [
+      -1.0,
+      0.18,
+      2.1
+     ],
+     "color": "#F4EEDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      0,
+      0
+     ],
+     "position": [
+      -1.0,
+      0.33,
+      2.1
+     ],
+     "color": "#FFC560",
+     "shape": "sphere",
+     "glow": 3
+    },
+    {
+     "type": "block",
+     "size": [
+      0.035,
+      0.2,
+      0.035
+     ],
+     "position": [
+      1.0,
+      0.18,
+      2.1
+     ],
+     "color": "#F4EEDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      0,
+      0
+     ],
+     "position": [
+      1.0,
+      0.33,
+      2.1
+     ],
+     "color": "#FFC560",
+     "shape": "sphere",
+     "glow": 3
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     7.6,
+     4.8
+    ],
+    "color": "#3A3427"
+   },
+   "mood": {
+    "key": "#A8BEE8",
+    "rim": "#6E8AC4",
+    "background": "#0A0F1A",
+    "ambient": 1.3,
+    "angle": 0.75,
+    "level": [
+     {
+      "atMs": 70900,
+      "value": 1.1
+     }
+    ]
+   },
+   "fov": 33,
+   "blur": 1.4
+  },
+  {
+   "id": "e_voce",
+   "sceneType": "photo",
+   "startMs": 76100,
+   "endMs": 82300,
+   "image": "episodes/ano-de-branco-c09/broll/copa8.jpg",
+   "credit": {
+    "title": "Copacabana 2024",
+    "author": "Cesar Vieira",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0 ",
+    "url": "https://commons.wikimedia.org/wiki/File:Copacabana_2024.jpg",
+    "year": "",
+    "site": "Wikimedia Commons"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.25
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.03
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 6800,
+   "endMs": 8800,
+   "text": "Luto",
+   "eyebrow": "Em muitas culturas da Ásia",
+   "size": 56
+  },
+  {
+   "startMs": 10700,
+   "endMs": 13100,
+   "text": "Uma despedida",
+   "eyebrow": "No candomblé",
+   "size": 46
+  },
+  {
+   "startMs": 15600,
+   "endMs": 18800,
+   "text": "Axexê",
+   "eyebrow": "Todos de branco",
+   "size": 54
+  },
+  {
+   "startMs": 24300,
+   "endMs": 25300,
+   "text": "Nascimento",
+   "position": "free",
+   "x": 140,
+   "y": 330,
+   "size": 42,
+   "color": "primary"
+  },
+  {
+   "startMs": 25500,
+   "endMs": 28200,
+   "text": "Morte",
+   "position": "free",
+   "x": 900,
+   "y": 330,
+   "size": 42,
+   "color": "secondary"
+  },
+  {
+   "startMs": 41300,
+   "endMs": 42700,
+   "text": "Já sabiam",
+   "size": 46
+  },
+  {
+   "startMs": 46100,
+   "endMs": 47600,
+   "text": "Sem querer",
+   "size": 46
+  },
+  {
+   "startMs": 49900,
+   "endMs": 51500,
+   "text": "O pedido",
+   "eyebrow": "Por baixo",
+   "size": 46
+  },
+  {
+   "startMs": 53900,
+   "endMs": 55600,
+   "text": "Agora você sabe",
+   "eyebrow": "Por cima",
+   "size": 42
+  },
+  {
+   "startMs": 56000,
+   "endMs": 57100,
+   "text": "Oxalá",
+   "size": 50
+  },
+  {
+   "startMs": 57500,
+   "endMs": 58600,
+   "text": "Iemanjá",
+   "size": 50
+  },
+  {
+   "startMs": 59300,
+   "endMs": 62500,
+   "text": "A ideia de um sambista",
+   "size": 42
+  },
+  {
+   "startMs": 63100,
+   "endMs": 64100,
+   "text": "Fim",
+   "position": "top",
+   "size": 54
+  },
+  {
+   "startMs": 64300,
+   "endMs": 65700,
+   "text": "Começo",
+   "position": "top",
+   "size": 54,
+   "color": "primary"
+  },
+  {
+   "startMs": 66300,
+   "endMs": 69300,
+   "text": "Quase meia-noite",
+   "size": 44
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "subida",
+   "atMs": 2000,
+   "durationMs": 1700
+  },
+  {
+   "id": "impacto",
+   "atMs": 3800
+  },
+  {
+   "id": "vento",
+   "atMs": 5200,
+   "durationMs": 4000,
+   "volume": 0.5
+  },
+  {
+   "id": "impacto",
+   "atMs": 15600,
+   "volume": 0.6
+  },
+  {
+   "id": "impacto",
+   "atMs": 24300,
+   "volume": 0.6
+  },
+  {
+   "id": "impacto",
+   "atMs": 25400,
+   "volume": 0.9
+  },
+  {
+   "id": "vento",
+   "atMs": 28700,
+   "durationMs": 3400,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 32800,
+   "volume": 0.7
+  },
+  {
+   "id": "clique",
+   "atMs": 33650,
+   "volume": 0.7
+  },
+  {
+   "id": "clique",
+   "atMs": 34500,
+   "volume": 0.7
+  },
+  {
+   "id": "clique",
+   "atMs": 35350,
+   "volume": 0.7
+  },
+  {
+   "id": "impacto",
+   "atMs": 36300,
+   "volume": 0.6
+  },
+  {
+   "id": "impacto",
+   "atMs": 37800
+  },
+  {
+   "id": "passagem",
+   "atMs": 47700,
+   "volume": 0.6
+  },
+  {
+   "id": "impacto",
+   "atMs": 56000,
+   "volume": 0.5
+  },
+  {
+   "id": "impacto",
+   "atMs": 57500,
+   "volume": 0.5
+  },
+  {
+   "id": "impacto",
+   "atMs": 59200,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 64500
+  },
+  {
+   "id": "vento",
+   "atMs": 65900,
+   "durationMs": 9000,
+   "volume": 0.7
+  },
+  {
+   "id": "impacto",
+   "atMs": 73900,
+   "volume": 0.6
+  }
+ ],
+ "overlays": [],
+ "sfx": []
+}
