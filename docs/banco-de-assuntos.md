@@ -14,9 +14,9 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | Nº | Assunto | Situação | Data |
 |---|---|---|---|
 | 1 | Por que o Brasil vira o ano de branco? | Agendado, refeito (https://youtu.be/J8iYfW0EU0U) | Qua 30/12/2026 |
-| 2 | Quem decidiu que o ano começa em 1º de janeiro? | Refazendo (render em andamento) | Sex 01/01/2027 |
-| 3 | O túnel do Banco Central de Fortaleza | Produção autorizada, agendar ao ficar pronto | Seg 04/01/2027 |
-| 4 | O ano sem verão | Produção autorizada, agendar ao ficar pronto | Qua 06/01/2027 |
+| 2 | Quem decidiu que o ano começa em 1º de janeiro? | Agendado: https://youtu.be/ShrczE5TWLY | Sex 01/01/2027 |
+| 3 | O túnel do Banco Central de Fortaleza | Em render | Seg 04/01/2027 |
+| 4 | O ano sem verão | Em montagem (roteiro e narração prontos) | Qua 06/01/2027 |
 | 5 | O homem que vendeu a Torre Eiffel | Aprovado | Sex 08/01/2027 (sugerida) |
 | 6 | Quem roubou a Jules Rimet? | Aprovado | Seg 11/01/2027 (sugerida) |
 | 7 | A epidemia de dança | Aprovado | Qua 13/01/2027 (sugerida) |
