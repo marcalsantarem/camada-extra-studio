@@ -1,0 +1,1329 @@
+{
+ "slug": "ano-novo-origem-c09",
+ "title": "Quem vira o ano",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 82300,
+ "audio": {
+  "narration": "episodes/ano-novo-origem-c09/audio/narration.mp3",
+  "captions": "episodes/ano-novo-origem-c09/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/ano-novo-origem-c09/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "alreadyPaid": [
+   1,
+   2,
+   3
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 2,
+   "title": "Quem vira o ano"
+  },
+  {
+   "id": "hoje",
+   "sceneType": "photo",
+   "startMs": 2100,
+   "endMs": 6300,
+   "image": "episodes/ano-novo-origem-c09/broll/copa9.jpg",
+   "credit": {
+    "title": "Copacabana Celebra Ano Novo",
+    "author": "Cesar Vieira",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0 ",
+    "url": "https://commons.wikimedia.org/wiki/File:Copacabana_Celebra_Ano_Novo.jpg",
+    "year": "2024",
+    "site": "Wikimedia Commons"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.25
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "brasil",
+   "sceneType": "photo",
+   "startMs": 6300,
+   "endMs": 13200,
+   "image": "episodes/ano-novo-origem-c09/broll/rio.jpg",
+   "credit": {
+    "title": "Forte de Gragoatá, baía de Guanabara",
+    "author": "Ferrez, Marc, 1843-1923 Photographer.",
+    "source": "Library of Congress",
+    "license": "No known restrictions",
+    "url": "https://www.loc.gov/item/2021669211/"
+   },
+   "from": {
+    "x": 0.35,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.45,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "samoa",
+   "sceneType": "globe",
+   "startMs": 13200,
+   "endMs": 22700,
+   "camera": [
+    {
+     "atMs": 12900,
+     "lon": 175,
+     "lat": -5,
+     "alt": 1.6,
+     "tilt": 0.05
+    },
+    {
+     "atMs": 17900,
+     "lon": -175,
+     "lat": -14,
+     "alt": 0.9,
+     "tilt": 0.1
+    },
+    {
+     "atMs": 22900,
+     "lon": 172,
+     "lat": -24,
+     "alt": 1.3,
+     "tilt": 0.1
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": 170,
+     "lat": -20
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 1900,
+     "value": 0.3
+    }
+   ],
+   "exposure": 1.15,
+   "pins": [
+    {
+     "at": [
+      -171.8,
+      -13.8
+     ],
+     "text": "Samoa",
+     "atMs": 16800,
+     "size": 24
+    },
+    {
+     "at": [
+      151.2,
+      -33.9
+     ],
+     "text": "Austrália",
+     "atMs": 19300,
+     "size": 21,
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "id": "sexta",
+   "sceneType": "maquette",
+   "startMs": 22700,
+   "endMs": 30600,
+   "camera": [
+    {
+     "atMs": 22400,
+     "position": [
+      -2.0,
+      1.5,
+      6.6
+     ],
+     "target": [
+      0.1,
+      0.95,
+      0
+     ]
+    },
+    {
+     "atMs": 30900,
+     "position": [
+      1.4,
+      1.6,
+      5.8
+     ],
+     "target": [
+      0.1,
+      0.95,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      4.6,
+      0.3,
+      0.9
+     ],
+     "position": [
+      0.4,
+      0.17,
+      -0.2
+     ],
+     "color": "#6B4A2C"
+    },
+    {
+     "type": "panel",
+     "text": "QUI 29",
+     "position": [
+      -0.95,
+      0.7,
+      -0.1
+     ],
+     "width": 1.1,
+     "height": 0.75,
+     "px": 54,
+     "background": "#2B4A6B",
+     "border": true,
+     "glow": 0.4
+    },
+    {
+     "type": "panel",
+     "text": "SEX 30",
+     "position": [
+      0.4,
+      0.7,
+      -0.1
+     ],
+     "width": 1.1,
+     "height": 0.75,
+     "px": 54,
+     "background": "#8E2B2B",
+     "border": true,
+     "glow": 0.5,
+     "untilMs": 25500
+    },
+    {
+     "type": "panel",
+     "text": "SÁB 31",
+     "position": [
+      1.75,
+      0.7,
+      -0.1
+     ],
+     "width": 1.1,
+     "height": 0.75,
+     "px": 54,
+     "background": "#2B4A6B",
+     "border": true,
+     "glow": 0.4,
+     "fromMs": 26500
+    },
+    {
+     "type": "host",
+     "variant": "padrao",
+     "position": [
+      -2.0,
+      0.02,
+      0.5
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "parado"
+      },
+      {
+       "atMs": 26700,
+       "pose": "em_panico"
+      },
+      {
+       "atMs": 29100,
+       "pose": "apontando"
+      }
+     ],
+     "scale": 0.72,
+     "lit": 0.18
+    }
+   ],
+   "base": {
+    "radius": 3.0,
+    "color": "#2A313B"
+   },
+   "mood": {
+    "ambient": 0.45,
+    "focus": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "fov": 32,
+   "blur": 1.2
+  },
+  {
+   "id": "quem",
+   "sceneType": "motion",
+   "startMs": 30600,
+   "endMs": 34600,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Suspeitos",
+     "props": {
+      "qtd": 3,
+      "texto": "QUEM DECIDIU?"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "tres",
+   "sceneType": "motion",
+   "startMs": 34600,
+   "endMs": 45900,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "ArcoDoTempo",
+     "props": {
+      "epocas": [
+       {
+        "valor": "153 a.C.",
+        "titulo": "Um Senado com pressa",
+        "foto": {
+         "$": "foto",
+         "src": "episodes/ano-novo-origem-c09/broll/senadores.jpg",
+         "credit": {
+          "title": "The Senators, from Triumph of Caesar",
+          "author": "Andrea Mantegna",
+          "source": "Art Institute of Chicago",
+          "site": "Art Institute of Chicago",
+          "license": "CC0",
+          "url": "https://www.artic.edu/artworks/4302",
+          "year": "1495"
+         },
+         "x": 0.5,
+         "y": 0.7,
+         "zoom": 1.2
+        },
+        "emMs": 100
+       },
+       {
+        "valor": "45 a.C.",
+        "titulo": "César",
+        "foto": {
+         "$": "foto",
+         "src": "episodes/ano-novo-origem-c09/broll/cesar.jpg",
+         "credit": {
+          "title": "Julius Caesar",
+          "author": "Andrea di Pietro di Marco Ferrucci",
+          "source": "The Met",
+          "license": "CC0",
+          "url": "https://www.metmuseum.org/art/collection/search/192717"
+         },
+         "x": 0.5,
+         "y": 0.22,
+         "zoom": 1.3
+        },
+        "emMs": 3300
+       },
+       {
+        "valor": "1564",
+        "titulo": "Carlos IX",
+        "foto": {
+         "$": "foto",
+         "src": "episodes/ano-novo-origem-c09/broll/carlos.jpg",
+         "credit": {
+          "title": "Charles IX (1550–1574), King of France",
+          "author": "François Clouet",
+          "source": "The Met",
+          "license": "CC0",
+          "url": "https://www.metmuseum.org/art/collection/search/435912"
+         },
+         "x": 0.5,
+         "y": 0.28,
+         "zoom": 1.2
+        },
+        "emMs": 8100
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "ceu",
+   "sceneType": "globe",
+   "startMs": 45900,
+   "endMs": 51900,
+   "camera": [
+    {
+     "atMs": 45600,
+     "lon": -30,
+     "lat": 10,
+     "alt": 1.9,
+     "tilt": 0.05
+    },
+    {
+     "atMs": 52200,
+     "lon": -46,
+     "lat": -8,
+     "alt": 1.3,
+     "tilt": 0.08
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 44900,
+     "lon": 60,
+     "lat": -23
+    },
+    {
+     "atMs": 51900,
+     "lon": 130,
+     "lat": -23
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 1900,
+     "value": 0.35
+    }
+   ],
+   "exposure": 1.25
+  },
+  {
+   "id": "nos",
+   "sceneType": "photo",
+   "startMs": 51900,
+   "endMs": 58600,
+   "image": "episodes/ano-novo-origem-c09/broll/copa8.jpg",
+   "credit": {
+    "title": "Copacabana 2024",
+    "author": "Cesar Vieira",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0 ",
+    "url": "https://commons.wikimedia.org/wiki/File:Copacabana_2024.jpg",
+    "year": "",
+    "site": "Wikimedia Commons"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.85,
+    "scale": 1.7
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.08
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "muro",
+   "sceneType": "maquette",
+   "startMs": 58600,
+   "endMs": 65200,
+   "camera": [
+    {
+     "atMs": 58300,
+     "position": [
+      -1.6,
+      2.2,
+      6.6
+     ],
+     "target": [
+      0,
+      0.4,
+      0
+     ]
+    },
+    {
+     "atMs": 65500,
+     "position": [
+      0.6,
+      2.0,
+      6.0
+     ],
+     "target": [
+      0,
+      0.4,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.42,
+      0.42
+     ],
+     "position": [
+      -0.8,
+      0.22999999999999998,
+      -0.3
+     ],
+     "color": "#C9B28A",
+     "rotationY": 0.2
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0,
+      0.26,
+      0.42
+     ],
+     "position": [
+      -0.8,
+      0.57,
+      -0.3
+     ],
+     "color": "#9A4B32",
+     "shape": "cylinder",
+     "rotationY": 0.2
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.5,
+      0.42
+     ],
+     "position": [
+      -0.15,
+      0.27,
+      -0.75
+     ],
+     "color": "#C9B28A",
+     "rotationY": -0.1
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0,
+      0.26,
+      0.42
+     ],
+     "position": [
+      -0.15,
+      0.65,
+      -0.75
+     ],
+     "color": "#9A4B32",
+     "shape": "cylinder",
+     "rotationY": -0.1
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.4,
+      0.42
+     ],
+     "position": [
+      0.55,
+      0.22,
+      -0.4
+     ],
+     "color": "#C9B28A",
+     "rotationY": 0.3
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0,
+      0.26,
+      0.42
+     ],
+     "position": [
+      0.55,
+      0.55,
+      -0.4
+     ],
+     "color": "#9A4B32",
+     "shape": "cylinder",
+     "rotationY": 0.3
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.38,
+      0.42
+     ],
+     "position": [
+      0.9,
+      0.21,
+      0.25
+     ],
+     "color": "#C9B28A",
+     "rotationY": -0.3
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0,
+      0.26,
+      0.42
+     ],
+     "position": [
+      0.9,
+      0.53,
+      0.25
+     ],
+     "color": "#9A4B32",
+     "shape": "cylinder",
+     "rotationY": -0.3
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.55,
+      0.42
+     ],
+     "position": [
+      0.1,
+      0.29500000000000004,
+      0.1
+     ],
+     "color": "#C9B28A",
+     "rotationY": 0.1
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0,
+      0.26,
+      0.42
+     ],
+     "position": [
+      0.1,
+      0.7000000000000001,
+      0.1
+     ],
+     "color": "#9A4B32",
+     "shape": "cylinder",
+     "rotationY": 0.1
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.36,
+      0.42
+     ],
+     "position": [
+      -0.55,
+      0.19999999999999998,
+      0.5
+     ],
+     "color": "#C9B28A",
+     "rotationY": -0.2
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0,
+      0.26,
+      0.42
+     ],
+     "position": [
+      -0.55,
+      0.51,
+      0.5
+     ],
+     "color": "#9A4B32",
+     "shape": "cylinder",
+     "rotationY": -0.2
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5125080015333531,
+      0.5,
+      0.22
+     ],
+     "position": [
+      1.308147545195113,
+      0.27,
+      -1.3081475451951128
+     ],
+     "color": "#B9AF9B",
+     "rotationY": 2.356194490192345
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5125080015333531,
+      0.5,
+      0.22
+     ],
+     "position": [
+      0.8866106254321056,
+      0.27,
+      -1.623706130699423
+     ],
+     "color": "#CFC6B4",
+     "rotationY": 2.6417938223368713
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2,
+      0.16,
+      0.24
+     ],
+     "position": [
+      0.8866106254321056,
+      0.6,
+      -1.623706130699423
+     ],
+     "color": "#CFC6B4",
+     "rotationY": 2.6417938223368713
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5125080015333531,
+      0.5,
+      0.22
+     ],
+     "position": [
+      0.39324578567300683,
+      0.27,
+      -1.8077217020466452
+     ],
+     "color": "#B9AF9B",
+     "rotationY": 2.9273931544813983
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5125080015333531,
+      0.5,
+      0.22
+     ],
+     "position": [
+      -0.13197748891857952,
+      0.27,
+      -1.8452864120289691
+     ],
+     "color": "#CFC6B4",
+     "rotationY": 3.2129924866259247
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2,
+      0.16,
+      0.24
+     ],
+     "position": [
+      -0.13197748891857952,
+      0.6,
+      -1.8452864120289691
+     ],
+     "color": "#CFC6B4",
+     "rotationY": 3.2129924866259247
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5125080015333531,
+      0.5,
+      0.22
+     ],
+     "position": [
+      -0.6465087322583322,
+      0.27,
+      -1.7333569912495592
+     ],
+     "color": "#B9AF9B",
+     "rotationY": 3.4985918187704517
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5125080015333531,
+      0.5,
+      0.22
+     ],
+     "position": [
+      -1.1086636830459917,
+      0.27,
+      -1.481001295710067
+     ],
+     "color": "#CFC6B4",
+     "rotationY": 3.784191150914978
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2,
+      0.16,
+      0.24
+     ],
+     "position": [
+      -1.1086636830459917,
+      0.6,
+      -1.481001295710067
+     ],
+     "color": "#CFC6B4",
+     "rotationY": 3.784191150914978
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5125080015333531,
+      0.5,
+      0.22
+     ],
+     "position": [
+      -1.4810012957100667,
+      0.27,
+      -1.1086636830459924
+     ],
+     "color": "#B9AF9B",
+     "rotationY": 4.069790483059505
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5125080015333531,
+      0.5,
+      0.22
+     ],
+     "position": [
+      -1.733356991249559,
+      0.27,
+      -0.6465087322583326
+     ],
+     "color": "#CFC6B4",
+     "rotationY": 4.355389815204031
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2,
+      0.16,
+      0.24
+     ],
+     "position": [
+      -1.733356991249559,
+      0.6,
+      -0.6465087322583326
+     ],
+     "color": "#CFC6B4",
+     "rotationY": 4.355389815204031
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5125080015333531,
+      0.5,
+      0.22
+     ],
+     "position": [
+      -1.8452864120289691,
+      0.27,
+      -0.1319774889185809
+     ],
+     "color": "#B9AF9B",
+     "rotationY": 4.640989147348558
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5125080015333531,
+      0.5,
+      0.22
+     ],
+     "position": [
+      -1.8077217020466454,
+      0.27,
+      0.3932457856730055
+     ],
+     "color": "#CFC6B4",
+     "rotationY": 4.926588479493084
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2,
+      0.16,
+      0.24
+     ],
+     "position": [
+      -1.8077217020466454,
+      0.6,
+      0.3932457856730055
+     ],
+     "color": "#CFC6B4",
+     "rotationY": 4.926588479493084
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5125080015333531,
+      0.5,
+      0.22
+     ],
+     "position": [
+      -1.623706130699423,
+      0.27,
+      0.8866106254321051
+     ],
+     "color": "#B9AF9B",
+     "rotationY": 5.2121878116376115
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5125080015333531,
+      0.5,
+      0.22
+     ],
+     "position": [
+      -1.3081475451951146,
+      0.27,
+      1.3081475451951117
+     ],
+     "color": "#CFC6B4",
+     "rotationY": 5.497787143782137
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2,
+      0.16,
+      0.24
+     ],
+     "position": [
+      -1.3081475451951146,
+      0.6,
+      1.3081475451951117
+     ],
+     "color": "#CFC6B4",
+     "rotationY": 5.497787143782137
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5125080015333531,
+      0.5,
+      0.22
+     ],
+     "position": [
+      -0.8866106254321058,
+      0.27,
+      1.6237061306994227
+     ],
+     "color": "#B9AF9B",
+     "rotationY": 5.783386475926664
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5125080015333531,
+      0.5,
+      0.22
+     ],
+     "position": [
+      1.4810012957100664,
+      0.27,
+      1.1086636830459924
+     ],
+     "color": "#CFC6B4",
+     "rotationY": 7.211383136649298
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2,
+      0.16,
+      0.24
+     ],
+     "position": [
+      1.4810012957100664,
+      0.6,
+      1.1086636830459924
+     ],
+     "color": "#CFC6B4",
+     "rotationY": 7.211383136649298
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5125080015333531,
+      0.5,
+      0.22
+     ],
+     "position": [
+      1.733356991249559,
+      0.27,
+      0.6465087322583328
+     ],
+     "color": "#B9AF9B",
+     "rotationY": 7.496982468793824
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5125080015333531,
+      0.5,
+      0.22
+     ],
+     "position": [
+      1.8452864120289691,
+      0.27,
+      0.13197748891858113
+     ],
+     "color": "#CFC6B4",
+     "rotationY": 7.782581800938351
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2,
+      0.16,
+      0.24
+     ],
+     "position": [
+      1.8452864120289691,
+      0.6,
+      0.13197748891858113
+     ],
+     "color": "#CFC6B4",
+     "rotationY": 7.782581800938351
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5125080015333531,
+      0.5,
+      0.22
+     ],
+     "position": [
+      1.8077217020466456,
+      0.27,
+      -0.3932457856730053
+     ],
+     "color": "#B9AF9B",
+     "rotationY": 8.068181133082877
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5125080015333531,
+      0.5,
+      0.22
+     ],
+     "position": [
+      1.6237061306994225,
+      0.27,
+      -0.8866106254321063
+     ],
+     "color": "#CFC6B4",
+     "rotationY": 8.353780465227405
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2,
+      0.16,
+      0.24
+     ],
+     "position": [
+      1.6237061306994225,
+      0.6,
+      -0.8866106254321063
+     ],
+     "color": "#CFC6B4",
+     "rotationY": 8.353780465227405
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      0.9,
+      0.2
+     ],
+     "color": "#FFB35C",
+     "intensity": 4,
+     "distance": 3
+    }
+   ],
+   "base": {
+    "radius": 2.8,
+    "color": "#4A3D2C"
+   },
+   "mood": {
+    "ambient": 0.4,
+    "key": "#FF9A5A",
+    "focus": [
+     0,
+     0.4,
+     0
+    ],
+    "angle": 0.62
+   },
+   "fov": 31,
+   "blur": 1.2,
+   "reconstruction": true
+  },
+  {
+   "id": "obra",
+   "sceneType": "photo",
+   "startMs": 65200,
+   "endMs": 69700,
+   "image": "episodes/ano-novo-origem-c09/broll/avila.jpg",
+   "credit": {
+    "title": "Muralhas de Ávila, Espanha",
+    "author": "Biblioteca do Congresso (EUA)",
+    "source": "Library of Congress",
+    "license": "No known restrictions",
+    "url": "https://www.loc.gov/item/94511708/"
+   },
+   "from": {
+    "x": 0.6,
+    "y": 0.38,
+    "scale": 1.4
+   },
+   "to": {
+    "x": 0.45,
+    "y": 0.42,
+    "scale": 1.08
+   },
+   "look": "sepia"
+  },
+  {
+   "id": "voce",
+   "sceneType": "motion",
+   "startMs": 69700,
+   "endMs": 75400,
+   "background": "losangos",
+   "layers": [
+    {
+     "piece": "Baloes",
+     "props": {
+      "largura": 640,
+      "corpo": 46,
+      "itens": [
+       {
+        "texto": "Eu esticava.",
+        "lado": "e",
+        "emMs": 2900
+       },
+       {
+        "texto": "Eu encurtava!",
+        "lado": "d",
+        "emMs": 4400
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.46,
+     "scale": 1.5
+    }
+   ]
+  },
+  {
+   "id": "branco",
+   "sceneType": "photo",
+   "startMs": 75400,
+   "endMs": 82300,
+   "image": "episodes/ano-novo-origem-c09/broll/guia.jpg",
+   "credit": {
+    "title": "Umbanda é declarada patrimônio imaterial do Rio de Janeiro",
+    "author": "Tânia Rêgo/Agência Brasil",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Umbanda_%C3%A9_declarada_patrim%C3%B4nio_imaterial_do_Rio_de_Janeiro_%2830235532184%29.jpg",
+    "year": "2016"
+   },
+   "from": {
+    "x": 0.45,
+    "y": 0.45,
+    "scale": 1.06
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.2
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 7200,
+   "endMs": 11700,
+   "text": "1890",
+   "eyebrow": "Baía de Guanabara",
+   "size": 60
+  },
+  {
+   "startMs": 13600,
+   "endMs": 16500,
+   "text": "Um dia apagado",
+   "position": "top",
+   "size": 44
+  },
+  {
+   "startMs": 22900,
+   "endMs": 25300,
+   "text": "2011",
+   "position": "top",
+   "size": 54
+  },
+  {
+   "startMs": 28300,
+   "endMs": 30300,
+   "text": "Sumiu",
+   "position": "top",
+   "size": 48,
+   "color": "primary"
+  },
+  {
+   "startMs": 46500,
+   "endMs": 51500,
+   "text": "Nenhum sinal no céu",
+   "size": 42
+  },
+  {
+   "startMs": 55100,
+   "endMs": 58300,
+   "text": "Um combinado",
+   "size": 46
+  },
+  {
+   "startMs": 59100,
+   "endMs": 64900,
+   "text": "O muro de Segeda",
+   "eyebrow": "Inacabado",
+   "size": 44
+  },
+  {
+   "startMs": 65500,
+   "endMs": 69400,
+   "text": "Muralha de Ávila",
+   "eyebrow": "Espanha",
+   "size": 40
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "impacto",
+   "atMs": 4900,
+   "volume": 0.6
+  },
+  {
+   "id": "carimbo",
+   "atMs": 12000
+  },
+  {
+   "id": "vento",
+   "atMs": 13300,
+   "durationMs": 9000,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 16800
+  },
+  {
+   "id": "clique",
+   "atMs": 19300
+  },
+  {
+   "id": "impacto",
+   "atMs": 25500
+  },
+  {
+   "id": "impacto",
+   "atMs": 26600
+  },
+  {
+   "id": "impacto",
+   "atMs": 30800,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 34800
+  },
+  {
+   "id": "clique",
+   "atMs": 37900
+  },
+  {
+   "id": "clique",
+   "atMs": 42700
+  },
+  {
+   "id": "vento",
+   "atMs": 46000,
+   "durationMs": 5800,
+   "volume": 0.6
+  },
+  {
+   "id": "subida",
+   "atMs": 50200,
+   "durationMs": 1700
+  },
+  {
+   "id": "impacto",
+   "atMs": 52000
+  },
+  {
+   "id": "impacto",
+   "atMs": 58900,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 72600
+  },
+  {
+   "id": "clique",
+   "atMs": 74100
+  }
+ ],
+ "overlays": [],
+ "sfx": []
+}

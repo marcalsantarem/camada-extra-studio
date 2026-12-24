@@ -1,10 +1,10 @@
 {
  "slug": "ano-novo-origem-c06",
- "title": "O rei de catorze anos",
+ "title": "Por decreto",
  "formato": "documental",
  "badge": "HISTORIA",
  "arco": "investigacao",
- "durationMs": 97500,
+ "durationMs": 85100,
  "audio": {
   "narration": "episodes/ano-novo-origem-c06/audio/narration.mp3",
   "captions": "episodes/ano-novo-origem-c06/audio/captions.json",
@@ -16,12 +16,6 @@
   "alreadyPaid": [
    1,
    2
-  ],
-  "pay": [
-   {
-    "layer": 3,
-    "atMs": 22100
-   }
   ]
  },
  "scenes": [
@@ -30,471 +24,66 @@
    "sceneType": "title_card",
    "startMs": 0,
    "endMs": 2100,
-   "layer": 3,
-   "title": "O rei de catorze anos"
+   "layer": 2,
+   "title": "Por decreto"
   },
   {
-   "id": "reino",
-   "sceneType": "globe",
+   "id": "areia",
+   "sceneType": "motion",
    "startMs": 2100,
-   "endMs": 11200,
-   "camera": [
+   "endMs": 6200,
+   "background": "escuro",
+   "layers": [
     {
-     "atMs": 1600,
-     "lon": 3,
-     "lat": 47,
-     "alt": 0.8,
-     "tilt": 0.1
-    },
-    {
-     "atMs": 5200,
-     "lon": 4.6,
-     "lat": 46,
-     "alt": 0.3,
-     "tilt": 0.35
-    },
-    {
-     "atMs": 11500,
-     "lon": 4.85,
-     "lat": 45.65,
-     "alt": 0.12,
-     "tilt": 0.4
-    }
-   ],
-   "sun": [
-    {
-     "atMs": 0,
-     "lon": 30,
-     "lat": 5
-    }
-   ],
-   "clouds": [
-    {
-     "atMs": 0,
-     "value": 0.08
-    }
-   ],
-   "exposure": 1.1,
-   "countries": [
-    "France"
-   ],
-   "pins": [
-    {
-     "at": [
-      4.84,
-      45.76
-     ],
-     "text": "Lyon: Natal",
-     "atMs": 5150,
-     "size": 27
-    },
-    {
-     "at": [
-      4.87,
-      45.52
-     ],
-     "text": "Vienne: 25 de março",
-     "atMs": 7850,
-     "size": 27,
-     "side": "left"
+     "piece": "Ampulheta",
+     "props": {
+      "durMs": 4200,
+      "tamanho": 360
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.4
     }
    ]
   },
   {
-   "id": "lyon",
+   "id": "sabios",
    "sceneType": "photo",
-   "startMs": 11200,
-   "endMs": 15200,
-   "image": "episodes/ano-novo-origem-c06/broll/lyon.jpg",
+   "startMs": 6200,
+   "endMs": 9100,
+   "image": "episodes/ano-novo-origem-c06/broll/astronomos.jpg",
    "credit": {
-    "title": "Lyon, c. 1890",
-    "author": "Detroit Publishing Co. / Photoglob",
-    "source": "Library of Congress",
-    "license": "No known restrictions",
-    "url": "https://www.loc.gov/item/2001698426/"
+    "title": "The Astronomers",
+    "author": "Donato Creti",
+    "source": "Art Institute of Chicago",
+    "site": "Art Institute of Chicago",
+    "license": "CC0",
+    "url": "https://www.artic.edu/artworks/15190",
+    "year": "1711"
    },
    "from": {
-    "x": 0.45,
+    "x": 0.7,
     "y": 0.5,
-    "scale": 1.05
+    "scale": 1.6
    },
    "to": {
     "x": 0.55,
-    "y": 0.42,
-    "scale": 1.25
-   }
-  },
-  {
-   "id": "ordem",
-   "sceneType": "page",
-   "startMs": 15200,
-   "endMs": 18950,
-   "image": "episodes/ano-novo-origem-c06/broll/cal_frances.jpg",
-   "credit": {
-    "title": "French Calendar for the Year 1816 (Galerie Generale des Souverains des Etats Européens)",
-    "author": "Chevalier Henry Guillot",
-    "source": "The Met",
-    "license": "CC0",
-    "url": "https://www.metmuseum.org/art/collection/search/824874"
-   },
-   "camera": [
-    {
-     "atMs": 14900,
-     "position": [
-      0.8,
-      -0.6,
-      3.0
-     ],
-     "target": [
-      0,
-      0,
-      0
-     ]
-    },
-    {
-     "atMs": 19250,
-     "position": [
-      0.1,
-      0.2,
-      2.5
-     ],
-     "target": [
-      0,
-      0,
-      0
-     ]
-    }
-   ],
-   "light": "right"
-  },
-  {
-   "id": "carlos",
-   "sceneType": "photo",
-   "startMs": 18950,
-   "endMs": 23650,
-   "image": "episodes/ano-novo-origem-c06/broll/carlos.jpg",
-   "credit": {
-    "title": "Charles IX (1550–1574), King of France",
-    "author": "François Clouet",
-    "source": "The Met",
-    "license": "CC0",
-    "url": "https://www.metmuseum.org/art/collection/search/435912"
-   },
-   "from": {
-    "x": 0.5,
-    "y": 0.32,
-    "scale": 1.1
-   },
-   "to": {
-    "x": 0.5,
-    "y": 0.26,
-    "scale": 1.5
-   }
-  },
-  {
-   "id": "mae",
-   "sceneType": "maquette",
-   "startMs": 23650,
-   "endMs": 28400,
-   "camera": [
-    {
-     "atMs": 23350,
-     "position": [
-      -1.9,
-      1.5,
-      6.2
-     ],
-     "target": [
-      0,
-      1.0,
-      0
-     ]
-    },
-    {
-     "atMs": 28700,
-     "position": [
-      1.0,
-      1.7,
-      5.4
-     ],
-     "target": [
-      0,
-      1.0,
-      0
-     ]
-    }
-   ],
-   "objects": [
-    {
-     "type": "block",
-     "size": [
-      2.0,
-      0.3,
-      1.5
-     ],
-     "position": [
-      0,
-      0.17,
-      0
-     ],
-     "color": "#5A2B3A"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.8,
-      1.5,
-      0.12
-     ],
-     "position": [
-      -0.35,
-      1.05,
-      -0.45
-     ],
-     "color": "#8E2B2B"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.8,
-      0.4,
-      0.6
-     ],
-     "position": [
-      -0.35,
-      0.5,
-      -0.15
-     ],
-     "color": "#8E2B2B"
-    },
-    {
-     "type": "model",
-     "model": "lp.blocky_b",
-     "position": [
-      -0.35,
-      0.7,
-      -0.1
-     ],
-     "height": 0.75,
-     "rotationY": 0
-    },
-    {
-     "type": "block",
-     "size": [
-      0.16740000000000002,
-      0.0992,
-      0.1488
-     ],
-     "position": [
-      -0.35,
-      1.47,
-      -0.1
-     ],
-     "color": "#E9B949",
-     "shape": "cylinder",
-     "glow": 0.0
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0341,
-      0,
-      0
-     ],
-     "position": [
-      -0.5049339084714333,
-      1.5568,
-      -0.10452592595669977
-     ],
-     "color": "#FFE08A",
-     "shape": "sphere",
-     "glow": 1.1
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0341,
-      0,
-      0
-     ],
-     "position": [
-      -0.461190194089426,
-      1.5568,
-      0.007989539948810631
-     ],
-     "color": "#FFE08A",
-     "shape": "sphere",
-     "glow": 1.1
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0341,
-      0,
-      0
-     ],
-     "position": [
-      -0.35,
-      1.5568,
-      0.05499999999999999
-     ],
-     "color": "#FFE08A",
-     "shape": "sphere",
-     "glow": 1.1
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0341,
-      0,
-      0
-     ],
-     "position": [
-      -0.23880980591057394,
-      1.5568,
-      0.007989539948810631
-     ],
-     "color": "#FFE08A",
-     "shape": "sphere",
-     "glow": 1.1
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0341,
-      0,
-      0
-     ],
-     "position": [
-      -0.1950660915285667,
-      1.5568,
-      -0.10452592595669977
-     ],
-     "color": "#FFE08A",
-     "shape": "sphere",
-     "glow": 1.1
-    },
-    {
-     "type": "model",
-     "model": "lp.blocky_e",
-     "position": [
-      0.65,
-      0.32,
-      -0.25
-     ],
-     "height": 1.35,
-     "rotationY": -0.3
-    },
-    {
-     "type": "panel",
-     "text": "REI",
-     "position": [
-      -0.35,
-      0.1,
-      0.8
-     ],
-     "width": 0.6,
-     "height": 0.3,
-     "px": 67,
-     "background": "#0D1117",
-     "border": false,
-     "glow": 0.5
-    },
-    {
-     "type": "panel",
-     "text": "MÃE",
-     "position": [
-      0.7,
-      0.1,
-      0.8
-     ],
-     "width": 0.7,
-     "height": 0.3,
-     "px": 67,
-     "background": "#8E2B2B",
-     "border": false,
-     "glow": 0.6,
-     "fromMs": 26050
-    }
-   ],
-   "base": {
-    "radius": 2.4,
-    "color": "#2B2540"
-   },
-   "mood": {
-    "ambient": 0.45,
-    "key": "#FFD9A8",
-    "focus": [
-     0,
-     0.9,
-     0
-    ]
-   },
-   "fov": 30,
-   "blur": 1.3,
-   "reconstruction": true
-  },
-  {
-   "id": "janeiro",
-   "sceneType": "photo",
-   "startMs": 28400,
-   "endMs": 34300,
-   "image": "episodes/ano-novo-origem-c06/broll/jan_tapete.jpg",
-   "credit": {
-    "title": "January from a set of The Months of Lucas",
-    "author": "Master of the Months of Lucas",
-    "source": "The Met",
-    "license": "CC0",
-    "url": "https://www.metmuseum.org/art/collection/search/227018"
-   },
-   "from": {
-    "x": 0.5,
-    "y": 0.55,
-    "scale": 1.05
-   },
-   "to": {
-    "x": 0.5,
     "y": 0.45,
-    "scale": 1.35
-   },
-   "look": "vivo"
-  },
-  {
-   "id": "londres",
-   "sceneType": "photo",
-   "startMs": 34300,
-   "endMs": 40800,
-   "image": "episodes/ano-novo-origem-c06/broll/westminster.jpg",
-   "credit": {
-    "title": "The Building of Westminster Bridge",
-    "author": "Samuel Scott",
-    "source": "The Met",
-    "license": "CC0",
-    "url": "https://www.metmuseum.org/art/collection/search/437643"
-   },
-   "from": {
-    "x": 0.4,
-    "y": 0.5,
-    "scale": 1.05
-   },
-   "to": {
-    "x": 0.6,
-    "y": 0.5,
     "scale": 1.25
    }
   },
   {
-   "id": "corte",
+   "id": "conta",
    "sceneType": "maquette",
-   "startMs": 40800,
-   "endMs": 47300,
+   "startMs": 9100,
+   "endMs": 19300,
    "camera": [
     {
-     "atMs": 40500,
+     "atMs": 8800,
      "position": [
-      2.6,
-      1.6,
-      6.6
+      -3.0,
+      1.7,
+      7.0
      ],
      "target": [
       0,
@@ -503,11 +92,11 @@
      ]
     },
     {
-     "atMs": 47600,
+     "atMs": 19600,
      "position": [
-      -1.2,
-      1.5,
-      6.0
+      1.6,
+      1.6,
+      6.8
      ],
      "target": [
       0,
@@ -525,18 +114,17 @@
       0.5
      ],
      "position": [
-      -2.31,
+      -2.95,
       0.22999999999999998,
       0.0
      ],
-     "color": "#8E2B2B",
-     "untilMs": 45000
+     "color": "#2B4A6B"
     },
     {
      "type": "panel",
      "text": "JAN",
      "position": [
-      -2.31,
+      -2.95,
       0.08,
       0.27
      ],
@@ -545,8 +133,7 @@
      "px": 42,
      "background": "#0D1117",
      "border": false,
-     "glow": 0.45,
-     "untilMs": 45000
+     "glow": 0.45
     },
     {
      "type": "block",
@@ -556,18 +143,47 @@
       0.5
      ],
      "position": [
-      -1.8900000000000001,
+      -2.5300000000000002,
       0.22999999999999998,
       0.0
      ],
-     "color": "#8E2B2B",
-     "untilMs": 45000
+     "color": "#2B4A6B"
     },
     {
      "type": "panel",
      "text": "FEV",
      "position": [
-      -1.8900000000000001,
+      -2.5300000000000002,
+      0.08,
+      0.27
+     ],
+     "width": 0.37,
+     "height": 0.28,
+     "px": 42,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.45
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.7,
+      0.5
+     ],
+     "position": [
+      -2.1100000000000003,
+      0.37,
+      0.0
+     ],
+     "color": "#8E2B2B",
+     "fromMs": 10500
+    },
+    {
+     "type": "panel",
+     "text": "+23",
+     "position": [
+      -2.1100000000000003,
       0.08,
       0.27
      ],
@@ -577,7 +193,7 @@
      "background": "#0D1117",
      "border": false,
      "glow": 0.45,
-     "untilMs": 45000
+     "fromMs": 10500
     },
     {
      "type": "block",
@@ -587,18 +203,17 @@
       0.5
      ],
      "position": [
-      -1.4700000000000002,
+      -1.6900000000000002,
       0.22999999999999998,
       0.0
      ],
-     "color": "#8E2B2B",
-     "untilMs": 45000
+     "color": "#2B4A6B"
     },
     {
      "type": "panel",
      "text": "MAR",
      "position": [
-      -1.4700000000000002,
+      -1.6900000000000002,
       0.08,
       0.27
      ],
@@ -607,8 +222,7 @@
      "px": 42,
      "background": "#0D1117",
      "border": false,
-     "glow": 0.45,
-     "untilMs": 45000
+     "glow": 0.45
     },
     {
      "type": "block",
@@ -618,7 +232,7 @@
       0.5
      ],
      "position": [
-      -1.05,
+      -1.2700000000000002,
       0.22999999999999998,
       0.0
      ],
@@ -628,7 +242,7 @@
      "type": "panel",
      "text": "ABR",
      "position": [
-      -1.05,
+      -1.2700000000000002,
       0.08,
       0.27
      ],
@@ -647,7 +261,7 @@
       0.5
      ],
      "position": [
-      -0.6300000000000001,
+      -0.8500000000000001,
       0.22999999999999998,
       0.0
      ],
@@ -657,7 +271,7 @@
      "type": "panel",
      "text": "MAI",
      "position": [
-      -0.6300000000000001,
+      -0.8500000000000001,
       0.08,
       0.27
      ],
@@ -676,7 +290,7 @@
       0.5
      ],
      "position": [
-      -0.20999999999999996,
+      -0.43000000000000016,
       0.22999999999999998,
       0.0
      ],
@@ -686,7 +300,7 @@
      "type": "panel",
      "text": "JUN",
      "position": [
-      -0.20999999999999996,
+      -0.43000000000000016,
       0.08,
       0.27
      ],
@@ -705,7 +319,7 @@
       0.5
      ],
      "position": [
-      0.20999999999999996,
+      -0.010000000000000231,
       0.22999999999999998,
       0.0
      ],
@@ -715,7 +329,7 @@
      "type": "panel",
      "text": "JUL",
      "position": [
-      0.20999999999999996,
+      -0.010000000000000231,
       0.08,
       0.27
      ],
@@ -734,7 +348,7 @@
       0.5
      ],
      "position": [
-      0.6299999999999999,
+      0.4099999999999997,
       0.22999999999999998,
       0.0
      ],
@@ -744,7 +358,7 @@
      "type": "panel",
      "text": "AGO",
      "position": [
-      0.6299999999999999,
+      0.4099999999999997,
       0.08,
       0.27
      ],
@@ -763,7 +377,7 @@
       0.5
      ],
      "position": [
-      1.0499999999999998,
+      0.8299999999999996,
       0.22999999999999998,
       0.0
      ],
@@ -773,7 +387,7 @@
      "type": "panel",
      "text": "SET",
      "position": [
-      1.0499999999999998,
+      0.8299999999999996,
       0.08,
       0.27
      ],
@@ -792,7 +406,7 @@
       0.5
      ],
      "position": [
-      1.4699999999999998,
+      1.25,
       0.22999999999999998,
       0.0
      ],
@@ -802,7 +416,7 @@
      "type": "panel",
      "text": "OUT",
      "position": [
-      1.4699999999999998,
+      1.25,
       0.08,
       0.27
      ],
@@ -821,7 +435,7 @@
       0.5
      ],
      "position": [
-      1.8900000000000001,
+      1.67,
       0.22999999999999998,
       0.0
      ],
@@ -831,7 +445,7 @@
      "type": "panel",
      "text": "NOV",
      "position": [
-      1.8900000000000001,
+      1.67,
       0.08,
       0.27
      ],
@@ -846,11 +460,73 @@
      "type": "block",
      "size": [
       0.4,
+      0.7,
+      0.5
+     ],
+     "position": [
+      2.09,
+      0.37,
+      0.0
+     ],
+     "color": "#8E2B2B",
+     "fromMs": 13100
+    },
+    {
+     "type": "panel",
+     "text": "+67",
+     "position": [
+      2.09,
+      0.08,
+      0.27
+     ],
+     "width": 0.37,
+     "height": 0.28,
+     "px": 42,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.45,
+     "fromMs": 13100
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.7,
+      0.5
+     ],
+     "position": [
+      2.51,
+      0.37,
+      0.0
+     ],
+     "color": "#8E2B2B",
+     "fromMs": 13100
+    },
+    {
+     "type": "panel",
+     "text": "DIAS",
+     "position": [
+      2.51,
+      0.08,
+      0.27
+     ],
+     "width": 0.37,
+     "height": 0.28,
+     "px": 32,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.45,
+     "fromMs": 13100
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
       0.42,
       0.5
      ],
      "position": [
-      2.31,
+      2.9299999999999997,
       0.22999999999999998,
       0.0
      ],
@@ -860,7 +536,7 @@
      "type": "panel",
      "text": "DEZ",
      "position": [
-      2.31,
+      2.9299999999999997,
       0.08,
       0.27
      ],
@@ -870,146 +546,71 @@
      "background": "#0D1117",
      "border": false,
      "glow": 0.45
-    },
-    {
-     "type": "panel",
-     "text": "1751",
-     "position": [
-      0.4,
-      0.95,
-      -0.2
-     ],
-     "width": 1.1,
-     "height": 0.5,
-     "px": 72,
-     "background": "#0D1117",
-     "border": true,
-     "glow": 0.6
     }
    ],
    "base": {
     "shape": "box",
     "size": [
-     5.8,
+     6.8,
      2.2
     ],
     "color": "#2A313B"
    },
    "mood": {
-    "ambient": 0.45,
+    "ambient": 0.48,
+    "beam": 0.12,
     "focus": [
      0,
      0.5,
      0
     ],
-    "angle": 0.62
+    "angle": 0.72
    },
-   "fov": 31,
+   "fov": 33,
    "blur": 1.0
   },
   {
-   "id": "brasil",
-   "sceneType": "photo",
-   "startMs": 47300,
-   "endMs": 52950,
-   "image": "episodes/ano-novo-origem-c06/broll/rio.jpg",
-   "credit": {
-    "title": "Forte de Gragoatá, baía de Guanabara",
-    "author": "Ferrez, Marc, 1843-1923 Photographer.",
-    "source": "Library of Congress",
-    "license": "No known restrictions",
-    "url": "https://www.loc.gov/item/2021669211/"
-   },
-   "from": {
-    "x": 0.45,
-    "y": 0.5,
-    "scale": 1.05
-   },
-   "to": {
-    "x": 0.55,
-    "y": 0.45,
-    "scale": 1.28
-   }
-  },
-  {
-   "id": "samoa",
-   "sceneType": "globe",
-   "startMs": 52950,
-   "endMs": 62000,
-   "camera": [
+   "id": "total",
+   "sceneType": "motion",
+   "startMs": 19300,
+   "endMs": 25200,
+   "background": "escuro",
+   "layers": [
     {
-     "atMs": 52700,
-     "lon": 170,
-     "lat": -15,
-     "alt": 2.4,
-     "tilt": 0
-    },
-    {
-     "atMs": 56900,
-     "lon": 184,
-     "lat": -15,
-     "alt": 1.3,
-     "tilt": 0.1
-    },
-    {
-     "atMs": 62300,
-     "lon": 172,
-     "lat": -20,
-     "alt": 1.7,
-     "tilt": 0.05
-    }
-   ],
-   "sun": [
-    {
-     "atMs": 0,
-     "lon": -170,
-     "lat": -23
-    }
-   ],
-   "clouds": [
-    {
-     "atMs": 0,
-     "value": 0.2
-    }
-   ],
-   "exposure": 1.2,
-   "countries": [
-    "Australia"
-   ],
-   "pins": [
-    {
-     "at": [
-      -171.8,
-      -13.7
-     ],
-     "text": "Samoa",
-     "atMs": 56500,
-     "size": 24
-    },
-    {
-     "at": [
-      147,
-      -30
-     ],
-     "text": "Austrália",
-     "atMs": 59500,
-     "size": 22,
-     "side": "left"
+     "piece": "Rolagem",
+     "props": {
+      "valores": [
+       "355",
+       "378",
+       "445"
+      ],
+      "em": [
+       100,
+       500,
+       1200
+      ],
+      "rotulo": "dias",
+      "tamanho": 170,
+      "cor": "#FF5A50"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.7
     }
    ]
   },
   {
-   "id": "sexta",
+   "id": "promessa",
    "sceneType": "maquette",
-   "startMs": 62000,
-   "endMs": 70200,
+   "startMs": 25200,
+   "endMs": 29700,
    "camera": [
     {
-     "atMs": 61700,
+     "atMs": 24900,
      "position": [
       -2.0,
       1.5,
-      6.6
+      6.4
      ],
      "target": [
       0.1,
@@ -1018,11 +619,11 @@
      ]
     },
     {
-     "atMs": 70500,
+     "atMs": 30000,
      "position": [
-      1.4,
-      1.6,
-      5.8
+      0.5,
+      1.5,
+      5.6
      ],
      "target": [
       0.1,
@@ -1033,153 +634,486 @@
    ],
    "objects": [
     {
-     "type": "block",
-     "size": [
-      4.6,
-      0.3,
-      0.9
-     ],
+     "type": "model",
+     "model": "lp.barrel",
      "position": [
-      0.4,
-      0.17,
+      1.4,
+      0.02,
       -0.2
      ],
-     "color": "#6B4A2C"
+     "height": 0.95,
+     "rotationY": 0
     },
     {
-     "type": "panel",
-     "text": "QUI 29",
+     "type": "model",
+     "model": "lp.barrel",
      "position": [
-      -0.95,
-      0.4,
-      -0.1
+      2.1,
+      0.02,
+      0.1
      ],
-     "width": 1.1,
-     "height": 0.75,
-     "px": 54,
-     "background": "#2B4A6B",
-     "border": true,
-     "glow": 0.4
+     "height": 0.8,
+     "rotationY": 0
     },
     {
-     "type": "panel",
-     "text": "SEX 30",
+     "type": "model",
+     "model": "lp.barrels",
      "position": [
-      0.4,
-      0.4,
-      -0.1
+      0.6,
+      0.02,
+      -1.0
      ],
-     "width": 1.1,
-     "height": 0.75,
-     "px": 54,
-     "background": "#8E2B2B",
-     "border": true,
-     "glow": 0.5,
-     "untilMs": 65200
-    },
-    {
-     "type": "panel",
-     "text": "SÁB 31",
-     "position": [
-      1.75,
-      0.4,
-      -0.1
-     ],
-     "width": 1.1,
-     "height": 0.75,
-     "px": 54,
-     "background": "#2B4A6B",
-     "border": true,
-     "glow": 0.4,
-     "fromMs": 65800
+     "height": 1.0,
+     "rotationY": 0
     },
     {
      "type": "host",
      "variant": "padrao",
      "position": [
-      -2.0,
+      -0.6,
       0.02,
-      0.5
+      0.4
      ],
      "poses": [
       {
-       "atMs": 0,
+       "atMs": 1900,
        "pose": "parado"
       },
       {
-       "atMs": 65800,
+       "atMs": 27300,
        "pose": "em_panico"
-      },
-      {
-       "atMs": 68700,
-       "pose": "apontando"
       }
      ],
-     "scale": 0.76,
+     "scale": 0.82,
      "lit": 0.18
     },
     {
-     "type": "model",
-     "model": "lp.tree_palm",
+     "type": "panel",
+     "text": "FALTAM 445",
      "position": [
-      2.6,
-      0.02,
-      -0.7
+      -0.6,
+      1.95,
+      -0.3
      ],
-     "height": 2.0,
-     "rotationY": 0
+     "width": 1.8,
+     "height": 0.46,
+     "px": 60,
+     "background": "#8E2B2B",
+     "border": true,
+     "glow": 0.6,
+     "fromMs": 27100
+    }
+   ],
+   "base": {
+    "radius": 2.6,
+    "color": "#33402E"
+   },
+   "mood": {
+    "ambient": 0.45,
+    "focus": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "fov": 31,
+   "blur": 1.4
+  },
+  {
+   "id": "quatro",
+   "sceneType": "maquette",
+   "startMs": 29700,
+   "endMs": 35000,
+   "camera": [
+    {
+     "atMs": 29400,
+     "position": [
+      -1.8,
+      1.4,
+      6.2
+     ],
+     "target": [
+      0,
+      0.7,
+      0
+     ]
+    },
+    {
+     "atMs": 35300,
+     "position": [
+      1.0,
+      1.4,
+      5.6
+     ],
+     "target": [
+      0,
+      0.7,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.8,
+      0.5,
+      0.7
+     ],
+     "position": [
+      -1.5,
+      0.27,
+      0
+     ],
+     "color": "#2B4A6B",
+     "fromMs": 30500
+    },
+    {
+     "type": "panel",
+     "text": "365",
+     "position": [
+      -1.5,
+      0.14,
+      0.38
+     ],
+     "width": 0.7,
+     "height": 0.36,
+     "px": 81,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.6,
+     "fromMs": 30500
+    },
+    {
+     "type": "block",
+     "size": [
+      0.8,
+      0.5,
+      0.7
+     ],
+     "position": [
+      -0.5,
+      0.27,
+      0
+     ],
+     "color": "#2B4A6B",
+     "fromMs": 31100
+    },
+    {
+     "type": "panel",
+     "text": "365",
+     "position": [
+      -0.5,
+      0.14,
+      0.38
+     ],
+     "width": 0.7,
+     "height": 0.36,
+     "px": 81,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.6,
+     "fromMs": 31100
+    },
+    {
+     "type": "block",
+     "size": [
+      0.8,
+      0.5,
+      0.7
+     ],
+     "position": [
+      0.5,
+      0.27,
+      0
+     ],
+     "color": "#2B4A6B",
+     "fromMs": 31700
+    },
+    {
+     "type": "panel",
+     "text": "365",
+     "position": [
+      0.5,
+      0.14,
+      0.38
+     ],
+     "width": 0.7,
+     "height": 0.36,
+     "px": 81,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.6,
+     "fromMs": 31700
+    },
+    {
+     "type": "block",
+     "size": [
+      0.8,
+      0.64,
+      0.7
+     ],
+     "position": [
+      1.5,
+      0.34,
+      0
+     ],
+     "color": "#0F4A2C",
+     "fromMs": 33300
+    },
+    {
+     "type": "panel",
+     "text": "366",
+     "position": [
+      1.5,
+      0.14,
+      0.38
+     ],
+     "width": 0.7,
+     "height": 0.36,
+     "px": 81,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.6,
+     "fromMs": 33300
     }
    ],
    "base": {
     "shape": "box",
     "size": [
-     6.2,
-     3
+     5,
+     2.2
     ],
-    "color": "#C9B28A"
+    "color": "#2A313B"
    },
    "mood": {
-    "ambient": 0.5,
+    "ambient": 0.48,
+    "beam": 0.12,
     "focus": [
      0,
-     0.8,
+     0.5,
      0
     ],
-    "angle": 0.62
+    "angle": 0.66
    },
-   "fov": 34,
-   "blur": 1.2
+   "fov": 30,
+   "blur": 1.0
   },
   {
-   "id": "r_senado",
+   "id": "celular",
+   "sceneType": "motion",
+   "startMs": 35000,
+   "endMs": 40000,
+   "background": "losangos",
+   "layers": [
+    {
+     "piece": "Celular",
+     "props": {
+      "altura": 600,
+      "durMs": 5000,
+      "giro": [
+       -14,
+       10
+      ],
+      "children": {
+       "$": "camadas",
+       "itens": [
+        {
+         "piece": "Calendario",
+         "props": {
+          "folhas": [
+           "29",
+           "30",
+           "31",
+           "1º"
+          ],
+          "durMs": 3500,
+          "faixa": "JANEIRO"
+         },
+         "x": 0.5,
+         "y": 0.5,
+         "scale": 0.62
+        }
+       ]
+      }
+     },
+     "x": 0.5,
+     "y": 0.52,
+     "scale": 0.9
+    }
+   ]
+  },
+  {
+   "id": "estreia",
    "sceneType": "photo",
-   "startMs": 70200,
-   "endMs": 74950,
-   "image": "episodes/ano-novo-origem-c06/broll/senador.jpg",
+   "startMs": 40000,
+   "endMs": 43800,
+   "image": "episodes/ano-novo-origem-c06/broll/cesar_moeda.jpg",
    "credit": {
-    "title": "Marble portrait bust of a man",
+    "title": "Silver denarius of Julius Caesar",
     "author": "Autor desconhecido",
     "source": "The Met",
     "license": "CC0",
-    "url": "https://www.metmuseum.org/art/collection/search/248118"
+    "url": "https://www.metmuseum.org/art/collection/search/248033"
    },
    "from": {
     "x": 0.5,
-    "y": 0.25,
-    "scale": 1.05
+    "y": 0.5,
+    "scale": 1.02
    },
    "to": {
     "x": 0.5,
-    "y": 0.22,
+    "y": 0.48,
     "scale": 1.3
-   },
-   "look": "contraste"
+   }
   },
   {
-   "id": "r_cesar",
+   "id": "cicero",
    "sceneType": "photo",
-   "startMs": 74950,
-   "endMs": 79150,
+   "startMs": 43800,
+   "endMs": 48500,
+   "image": "episodes/ano-novo-origem-c06/broll/cicero.jpg",
+   "credit": {
+    "title": "Cicero",
+    "author": "Giuseppe Girometti",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/198623"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.02
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "lira",
+   "sceneType": "photo",
+   "startMs": 48500,
+   "endMs": 52700,
+   "image": "episodes/ano-novo-origem-c06/broll/lira.jpg",
+   "credit": {
+    "title": "Cisne e Lira, Urania's Mirror, 1824",
+    "author": "Biblioteca do Congresso (EUA)",
+    "source": "Library of Congress",
+    "license": "No known restrictions",
+    "url": "https://www.loc.gov/item/2002695507/"
+   },
+   "from": {
+    "x": 0.55,
+    "y": 0.5,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.75,
+    "y": 0.55,
+    "scale": 1.55
+   }
+  },
+  {
+   "id": "piada",
+   "sceneType": "motion",
+   "startMs": 52700,
+   "endMs": 59300,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Trecho",
+     "props": {
+      "antes": "Amanhã nasce a constelação da Lira.",
+      "frase": "Sim, por decreto.",
+      "depois": "Resposta de Cícero, segundo Plutarco",
+      "marcaMs": 700,
+      "corpo": 54,
+      "largura": 900
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "reconstruction": true
+  },
+  {
+   "id": "ceu",
+   "sceneType": "photo",
+   "startMs": 59300,
+   "endMs": 63300,
+   "image": "episodes/ano-novo-origem-c06/broll/orion.jpg",
+   "credit": {
+    "title": "Blind Orion Searching for the Rising Sun",
+    "author": "Nicolas Poussin",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/437326"
+   },
+   "from": {
+    "x": 0.6,
+    "y": 0.35,
+    "scale": 1.3
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.05
+   }
+  },
+  {
+   "id": "assassinato",
+   "sceneType": "photo",
+   "startMs": 63300,
+   "endMs": 68600,
+   "image": "episodes/ano-novo-origem-c06/broll/assass.jpg",
+   "credit": {
+    "title": "The Assassination and Funeral of Julius Caesar",
+    "author": "Workshop of Apollonio di Giovanni",
+    "source": "Art Institute of Chicago",
+    "site": "Art Institute of Chicago",
+    "license": "CC0",
+    "url": "https://www.artic.edu/artworks/47599",
+    "year": "1455"
+   },
+   "from": {
+    "x": 0.28,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.42,
+    "y": 0.55,
+    "scale": 1.3
+   }
+  },
+  {
+   "id": "idos",
+   "sceneType": "motion",
+   "startMs": 68600,
+   "endMs": 74600,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "CartaoData",
+     "props": {
+      "semana": "44 a.C.",
+      "dia": "15",
+      "mes": "MARÇO"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.4
+    }
+   ]
+  },
+  {
+   "id": "ficou",
+   "sceneType": "photo",
+   "startMs": 74600,
+   "endMs": 77900,
    "image": "episodes/ano-novo-origem-c06/broll/cesar.jpg",
    "credit": {
     "title": "Julius Caesar",
@@ -1190,875 +1124,135 @@
    },
    "from": {
     "x": 0.5,
-    "y": 0.22,
-    "scale": 1.15
+    "y": 0.17,
+    "scale": 1.6
    },
    "to": {
     "x": 0.5,
-    "y": 0.19,
-    "scale": 1.45
+    "y": 0.3,
+    "scale": 1.05
    },
-   "look": "contraste"
+   "look": "escuro"
   },
   {
-   "id": "r_carlos",
+   "id": "ruina",
    "sceneType": "photo",
-   "startMs": 79150,
-   "endMs": 83650,
-   "image": "episodes/ano-novo-origem-c06/broll/carlos.jpg",
+   "startMs": 77900,
+   "endMs": 80800,
+   "image": "episodes/ano-novo-origem-c06/broll/colunata.jpg",
    "credit": {
-    "title": "Charles IX (1550–1574), King of France",
-    "author": "François Clouet",
+    "title": "A Colonnade in Ruins",
+    "author": "Hubert Robert",
     "source": "The Met",
     "license": "CC0",
-    "url": "https://www.metmuseum.org/art/collection/search/435912"
+    "url": "https://www.metmuseum.org/art/collection/search/437475"
    },
    "from": {
-    "x": 0.5,
-    "y": 0.32,
+    "x": 0.35,
+    "y": 0.5,
     "scale": 1.05
    },
    "to": {
     "x": 0.5,
-    "y": 0.28,
-    "scale": 1.3
+    "y": 0.5,
+    "scale": 1.2
    }
   },
   {
-   "id": "ceu_fim",
-   "sceneType": "globe",
-   "startMs": 83650,
-   "endMs": 85950,
-   "camera": [
-    {
-     "atMs": 83400,
-     "lon": -45,
-     "lat": -12,
-     "alt": 2.6,
-     "tilt": 0
-    },
-    {
-     "atMs": 86200,
-     "lon": -52,
-     "lat": -12,
-     "alt": 2.2,
-     "tilt": 0
-    }
-   ],
-   "sun": [
-    {
-     "atMs": 0,
-     "lon": 110,
-     "lat": -23
-    }
-   ],
-   "clouds": [
-    {
-     "atMs": 0,
-     "value": 0.2
-    }
-   ],
-   "exposure": 1.3
-  },
-  {
-   "id": "festa",
+   "id": "medieval",
    "sceneType": "photo",
-   "startMs": 85950,
-   "endMs": 92200,
-   "image": "episodes/ano-novo-origem-c06/broll/fogos2.jpg",
+   "startMs": 80800,
+   "endMs": 85100,
+   "image": "episodes/ano-novo-origem-c06/broll/horas_paris.jpg",
    "credit": {
-    "title": "Fogos em Houston",
-    "author": "Highsmith, Carol M., 1946-, photographer",
-    "source": "Library of Congress",
-    "license": "No known restrictions",
-    "url": "https://www.loc.gov/item/2011631311/"
+    "title": "Book of Hours, Use of Paris",
+    "author": "Simon Vostre",
+    "source": "Art Institute of Chicago",
+    "site": "Art Institute of Chicago",
+    "license": "CC0",
+    "url": "https://www.artic.edu/artworks/53311",
+    "year": "1508"
    },
    "from": {
-    "x": 0.5,
+    "x": 0.3,
     "y": 0.5,
     "scale": 1.05
    },
    "to": {
     "x": 0.6,
-    "y": 0.4,
-    "scale": 1.25
-   },
-   "look": "vivo"
-  },
-  {
-   "id": "fim",
-   "sceneType": "maquette",
-   "startMs": 92200,
-   "endMs": 97500,
-   "camera": [
-    {
-     "atMs": 91900,
-     "position": [
-      -1.6,
-      2.2,
-      6.6
-     ],
-     "target": [
-      0,
-      0.4,
-      0
-     ]
-    },
-    {
-     "atMs": 97800,
-     "position": [
-      0.6,
-      2.0,
-      6.0
-     ],
-     "target": [
-      0,
-      0.4,
-      0
-     ]
-    }
-   ],
-   "objects": [
-    {
-     "type": "block",
-     "size": [
-      0.5,
-      0.42,
-      0.42
-     ],
-     "position": [
-      -0.8,
-      0.22999999999999998,
-      -0.3
-     ],
-     "color": "#C9B28A",
-     "rotationY": 0.2
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0,
-      0.26,
-      0.42
-     ],
-     "position": [
-      -0.8,
-      0.57,
-      -0.3
-     ],
-     "color": "#9A4B32",
-     "shape": "cylinder",
-     "rotationY": 0.2
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5,
-      0.5,
-      0.42
-     ],
-     "position": [
-      -0.15,
-      0.27,
-      -0.75
-     ],
-     "color": "#C9B28A",
-     "rotationY": -0.1
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0,
-      0.26,
-      0.42
-     ],
-     "position": [
-      -0.15,
-      0.65,
-      -0.75
-     ],
-     "color": "#9A4B32",
-     "shape": "cylinder",
-     "rotationY": -0.1
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5,
-      0.4,
-      0.42
-     ],
-     "position": [
-      0.55,
-      0.22,
-      -0.4
-     ],
-     "color": "#C9B28A",
-     "rotationY": 0.3
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0,
-      0.26,
-      0.42
-     ],
-     "position": [
-      0.55,
-      0.55,
-      -0.4
-     ],
-     "color": "#9A4B32",
-     "shape": "cylinder",
-     "rotationY": 0.3
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5,
-      0.38,
-      0.42
-     ],
-     "position": [
-      0.9,
-      0.21,
-      0.25
-     ],
-     "color": "#C9B28A",
-     "rotationY": -0.3
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0,
-      0.26,
-      0.42
-     ],
-     "position": [
-      0.9,
-      0.53,
-      0.25
-     ],
-     "color": "#9A4B32",
-     "shape": "cylinder",
-     "rotationY": -0.3
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5,
-      0.55,
-      0.42
-     ],
-     "position": [
-      0.1,
-      0.29500000000000004,
-      0.1
-     ],
-     "color": "#C9B28A",
-     "rotationY": 0.1
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0,
-      0.26,
-      0.42
-     ],
-     "position": [
-      0.1,
-      0.7000000000000001,
-      0.1
-     ],
-     "color": "#9A4B32",
-     "shape": "cylinder",
-     "rotationY": 0.1
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5,
-      0.36,
-      0.42
-     ],
-     "position": [
-      -0.55,
-      0.19999999999999998,
-      0.5
-     ],
-     "color": "#C9B28A",
-     "rotationY": -0.2
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0,
-      0.26,
-      0.42
-     ],
-     "position": [
-      -0.55,
-      0.51,
-      0.5
-     ],
-     "color": "#9A4B32",
-     "shape": "cylinder",
-     "rotationY": -0.2
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5125080015333531,
-      0.5,
-      0.22
-     ],
-     "position": [
-      1.308147545195113,
-      0.27,
-      -1.3081475451951128
-     ],
-     "color": "#B9AF9B",
-     "rotationY": 2.356194490192345
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5125080015333531,
-      0.5,
-      0.22
-     ],
-     "position": [
-      0.8866106254321056,
-      0.27,
-      -1.623706130699423
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 2.6417938223368713
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2,
-      0.16,
-      0.24
-     ],
-     "position": [
-      0.8866106254321056,
-      0.6,
-      -1.623706130699423
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 2.6417938223368713
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5125080015333531,
-      0.5,
-      0.22
-     ],
-     "position": [
-      0.39324578567300683,
-      0.27,
-      -1.8077217020466452
-     ],
-     "color": "#B9AF9B",
-     "rotationY": 2.9273931544813983
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5125080015333531,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -0.13197748891857952,
-      0.27,
-      -1.8452864120289691
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 3.2129924866259247
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2,
-      0.16,
-      0.24
-     ],
-     "position": [
-      -0.13197748891857952,
-      0.6,
-      -1.8452864120289691
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 3.2129924866259247
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5125080015333531,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -0.6465087322583322,
-      0.27,
-      -1.7333569912495592
-     ],
-     "color": "#B9AF9B",
-     "rotationY": 3.4985918187704517
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5125080015333531,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -1.1086636830459917,
-      0.27,
-      -1.481001295710067
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 3.784191150914978
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2,
-      0.16,
-      0.24
-     ],
-     "position": [
-      -1.1086636830459917,
-      0.6,
-      -1.481001295710067
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 3.784191150914978
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5125080015333531,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -1.4810012957100667,
-      0.27,
-      -1.1086636830459924
-     ],
-     "color": "#B9AF9B",
-     "rotationY": 4.069790483059505
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5125080015333531,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -1.733356991249559,
-      0.27,
-      -0.6465087322583326
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 4.355389815204031
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2,
-      0.16,
-      0.24
-     ],
-     "position": [
-      -1.733356991249559,
-      0.6,
-      -0.6465087322583326
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 4.355389815204031
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5125080015333531,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -1.8452864120289691,
-      0.27,
-      -0.1319774889185809
-     ],
-     "color": "#B9AF9B",
-     "rotationY": 4.640989147348558
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5125080015333531,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -1.8077217020466454,
-      0.27,
-      0.3932457856730055
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 4.926588479493084
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2,
-      0.16,
-      0.24
-     ],
-     "position": [
-      -1.8077217020466454,
-      0.6,
-      0.3932457856730055
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 4.926588479493084
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5125080015333531,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -1.623706130699423,
-      0.27,
-      0.8866106254321051
-     ],
-     "color": "#B9AF9B",
-     "rotationY": 5.2121878116376115
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5125080015333531,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -1.3081475451951146,
-      0.27,
-      1.3081475451951117
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 5.497787143782137
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2,
-      0.16,
-      0.24
-     ],
-     "position": [
-      -1.3081475451951146,
-      0.6,
-      1.3081475451951117
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 5.497787143782137
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5125080015333531,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -0.8866106254321058,
-      0.27,
-      1.6237061306994227
-     ],
-     "color": "#B9AF9B",
-     "rotationY": 5.783386475926664
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5125080015333531,
-      0.5,
-      0.22
-     ],
-     "position": [
-      1.4810012957100664,
-      0.27,
-      1.1086636830459924
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 7.211383136649298
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2,
-      0.16,
-      0.24
-     ],
-     "position": [
-      1.4810012957100664,
-      0.6,
-      1.1086636830459924
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 7.211383136649298
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5125080015333531,
-      0.5,
-      0.22
-     ],
-     "position": [
-      1.733356991249559,
-      0.27,
-      0.6465087322583328
-     ],
-     "color": "#B9AF9B",
-     "rotationY": 7.496982468793824
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5125080015333531,
-      0.5,
-      0.22
-     ],
-     "position": [
-      1.8452864120289691,
-      0.27,
-      0.13197748891858113
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 7.782581800938351
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2,
-      0.16,
-      0.24
-     ],
-     "position": [
-      1.8452864120289691,
-      0.6,
-      0.13197748891858113
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 7.782581800938351
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5125080015333531,
-      0.5,
-      0.22
-     ],
-     "position": [
-      1.8077217020466456,
-      0.27,
-      -0.3932457856730053
-     ],
-     "color": "#B9AF9B",
-     "rotationY": 8.068181133082877
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5125080015333531,
-      0.5,
-      0.22
-     ],
-     "position": [
-      1.6237061306994225,
-      0.27,
-      -0.8866106254321063
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 8.353780465227405
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2,
-      0.16,
-      0.24
-     ],
-     "position": [
-      1.6237061306994225,
-      0.6,
-      -0.8866106254321063
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 8.353780465227405
-    },
-    {
-     "type": "light",
-     "position": [
-      0,
-      0.9,
-      0.2
-     ],
-     "color": "#FFB35C",
-     "intensity": 4,
-     "distance": 3
-    }
-   ],
-   "base": {
-    "radius": 2.8,
-    "color": "#4A3D2C"
-   },
-   "mood": {
-    "ambient": 0.32,
-    "key": "#FF9A5A",
-    "focus": [
-     0,
-     0.4,
-     0
-    ],
-    "angle": 0.62
-   },
-   "fov": 31,
-   "blur": 1.2,
-   "reconstruction": true
+    "y": 0.5,
+    "scale": 1.3
+   }
   }
  ],
  "texts": [
   {
-   "startMs": 2600,
-   "endMs": 4900,
-   "text": "1564",
-   "eyebrow": "França",
-   "size": 60
+   "startMs": 6900,
+   "endMs": 8900,
+   "text": "Os sábios",
+   "size": 46
   },
   {
-   "startMs": 8900,
-   "endMs": 11000,
-   "text": "35 km de distância",
+   "startMs": 15100,
+   "endMs": 19000,
+   "text": "+90 dias",
+   "position": "top",
+   "size": 50,
+   "color": "primary"
+  },
+  {
+   "startMs": 22500,
+   "endMs": 24900,
+   "text": "O recorde",
+   "position": "top",
+   "size": 44
+  },
+  {
+   "startMs": 40300,
+   "endMs": 43500,
+   "text": "45 a.C.",
+   "eyebrow": "Entra em vigor",
+   "size": 56
+  },
+  {
+   "startMs": 44300,
+   "endMs": 48200,
+   "text": "Cícero",
+   "eyebrow": "O orador que não engoliu",
+   "size": 54
+  },
+  {
+   "startMs": 48800,
+   "endMs": 52400,
+   "text": "A Lira",
+   "eyebrow": "Mapa do céu, 1824",
+   "size": 50
+  },
+  {
+   "startMs": 59700,
+   "endMs": 63000,
+   "text": "Um manda, outro ignora",
    "size": 42
   },
   {
-   "startMs": 11300,
-   "endMs": 14900,
-   "text": "Agosto de 1564",
-   "eyebrow": "Lyon, em foto de 1890",
-   "size": 44
+   "startMs": 63900,
+   "endMs": 68300,
+   "text": "44 a.C.",
+   "eyebrow": "Painel do século 15",
+   "size": 54
   },
   {
-   "startMs": 15300,
-   "endMs": 18750,
-   "text": "Uma data só",
-   "eyebrow": "Calendário francês, 1816",
-   "size": 46
-  },
-  {
-   "startMs": 19850,
-   "endMs": 21750,
-   "text": "Carlos IX",
-   "eyebrow": "Retrato de François Clouet",
-   "size": 48
-  },
-  {
-   "startMs": 21950,
-   "endMs": 23500,
-   "text": "14 anos",
-   "color": "secondary",
-   "size": 66
-  },
-  {
-   "startMs": 26450,
-   "endMs": 28200,
-   "text": "Catarina de Médici",
+   "startMs": 70900,
+   "endMs": 74300,
+   "text": "Antiga data da posse",
    "position": "top",
-   "size": 44
+   "size": 42
   },
   {
-   "startMs": 30600,
-   "endMs": 34100,
-   "text": "Janeiro",
-   "eyebrow": "Tapeçaria dos meses",
-   "size": 48
-  },
-  {
-   "startMs": 35450,
-   "endMs": 40600,
-   "text": "1752",
-   "eyebrow": "Londres, século 18",
-   "size": 60
-  },
-  {
-   "startMs": 44900,
-   "endMs": 47100,
-   "text": "282 dias",
-   "position": "top",
-   "color": "primary",
-   "size": 58
-  },
-  {
-   "startMs": 48200,
-   "endMs": 52700,
-   "text": "Festa nacional",
-   "eyebrow": "Brasil, 14 de janeiro de 1890",
-   "size": 48
-  },
-  {
-   "startMs": 55400,
-   "endMs": 59100,
-   "text": "2011",
-   "size": 60
-  },
-  {
-   "startMs": 67900,
-   "endMs": 70000,
-   "text": "Um dia a menos",
-   "position": "top",
-   "size": 44
-  },
-  {
-   "startMs": 71800,
-   "endMs": 74750,
-   "text": "O Senado",
-   "eyebrow": "153 a.C. · a pressa",
+   "startMs": 81300,
+   "endMs": 84800,
+   "text": "Idade Média",
    "size": 50
-  },
-  {
-   "startMs": 75750,
-   "endMs": 78950,
-   "text": "Júlio César",
-   "eyebrow": "45 a.C. · a reforma",
-   "size": 50
-  },
-  {
-   "startMs": 80400,
-   "endMs": 83450,
-   "text": "Carlos IX",
-   "eyebrow": "1564 · a volta",
-   "size": 50
-  },
-  {
-   "startMs": 92600,
-   "endMs": 95800,
-   "text": "O muro de Segeda",
-   "eyebrow": "Inacabado",
-   "size": 46
   }
  ],
  "sounds": [
@@ -2071,90 +1265,93 @@
    "atMs": 1800
   },
   {
-   "id": "clique",
-   "atMs": 5263
-  },
-  {
-   "id": "clique",
-   "atMs": 7968
-  },
-  {
-   "id": "passagem",
-   "atMs": 11100
+   "id": "vento",
+   "atMs": 2000,
+   "durationMs": 4000,
+   "volume": 0.5
   },
   {
    "id": "impacto",
-   "atMs": 19809,
-   "volume": 0.7
+   "atMs": 10500
+  },
+  {
+   "id": "impacto",
+   "atMs": 13100
+  },
+  {
+   "id": "impacto",
+   "atMs": 15100,
+   "volume": 0.6
   },
   {
    "id": "subida",
-   "atMs": 20400,
+   "atMs": 18800,
    "durationMs": 1600
   },
   {
    "id": "impacto",
-   "atMs": 22100
+   "atMs": 20500
+  },
+  {
+   "id": "impacto",
+   "atMs": 27100,
+   "volume": 0.6
   },
   {
    "id": "clique",
-   "atMs": 26115
+   "atMs": 30500
+  },
+  {
+   "id": "clique",
+   "atMs": 31100
+  },
+  {
+   "id": "clique",
+   "atMs": 31700
   },
   {
    "id": "impacto",
-   "atMs": 35638,
+   "atMs": 33300,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 36500
+  },
+  {
+   "id": "clique",
+   "atMs": 37500
+  },
+  {
+   "id": "impacto",
+   "atMs": 42100,
    "volume": 0.7
   },
   {
    "id": "impacto",
-   "atMs": 45050
-  },
-  {
-   "id": "passagem",
-   "atMs": 47300
-  },
-  {
-   "id": "passagem",
-   "atMs": 52900,
-   "durationMs": 1900
-  },
-  {
-   "id": "impacto",
-   "atMs": 65200
-  },
-  {
-   "id": "impacto",
-   "atMs": 68729,
-   "volume": 0.6
-  },
-  {
-   "id": "toque",
-   "atMs": 73320
-  },
-  {
-   "id": "toque",
-   "atMs": 75877
-  },
-  {
-   "id": "toque",
-   "atMs": 80456
+   "atMs": 53400
   },
   {
    "id": "vento",
-   "atMs": 83700,
-   "durationMs": 2300,
-   "volume": 0.6
+   "atMs": 59400,
+   "durationMs": 3600,
+   "volume": 0.5
   },
   {
    "id": "impacto",
-   "atMs": 86300,
-   "volume": 0.7
+   "atMs": 65100
   },
   {
-   "id": "subida",
-   "atMs": 92300,
-   "durationMs": 2000,
-   "volume": 0.5
+   "id": "carimbo",
+   "atMs": 69500
+  },
+  {
+   "id": "vento",
+   "atMs": 78000,
+   "durationMs": 6500,
+   "volume": 0.6
   }
- ]
+ ],
+ "overlays": [],
+ "sfx": []
 }

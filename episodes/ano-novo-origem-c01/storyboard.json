@@ -4,7 +4,7 @@
  "formato": "documental",
  "badge": "HISTORIA",
  "arco": "investigacao",
- "durationMs": 44000,
+ "durationMs": 56600,
  "audio": {
   "narration": "episodes/ano-novo-origem-c01/audio/narration.mp3",
   "captions": "episodes/ano-novo-origem-c01/audio/captions.json",
@@ -13,10 +13,10 @@
  },
  "layers": {
   "lightAt": [
-   24850,
-   28550,
-   31600,
-   35050
+   13800,
+   17500,
+   20500,
+   24000
   ]
  },
  "scenes": [
@@ -24,7 +24,7 @@
    "id": "cesar",
    "sceneType": "photo",
    "startMs": 0,
-   "endMs": 5600,
+   "endMs": 5400,
    "image": "episodes/ano-novo-origem-c01/broll/cesar.jpg",
    "credit": {
     "title": "Julius Caesar",
@@ -36,20 +36,20 @@
    "from": {
     "x": 0.5,
     "y": 0.2,
-    "scale": 1.35
+    "scale": 1.3
    },
    "to": {
     "x": 0.5,
     "y": 0.17,
-    "scale": 1.75
+    "scale": 1.7
    },
    "look": "contraste"
   },
   {
    "id": "roma",
    "sceneType": "photo",
-   "startMs": 5600,
-   "endMs": 11650,
+   "startMs": 5400,
+   "endMs": 8400,
    "image": "episodes/ano-novo-origem-c01/broll/forum2.jpg",
    "credit": {
     "title": "Fórum Romano, c. 1890",
@@ -59,743 +59,102 @@
     "url": "https://www.loc.gov/item/2017660213/"
    },
    "from": {
-    "x": 0.45,
+    "x": 0.42,
     "y": 0.5,
     "scale": 1.05
    },
    "to": {
     "x": 0.6,
     "y": 0.45,
-    "scale": 1.22
+    "scale": 1.2
    }
   },
   {
-   "id": "fogos",
-   "sceneType": "photo",
-   "startMs": 11650,
-   "endMs": 15400,
-   "image": "episodes/ano-novo-origem-c01/broll/fogos3.jpg",
-   "credit": {
-    "title": "Fogos na Golden Gate, 2012",
-    "author": "Highsmith, Carol M., 1946-, photographer",
-    "source": "Library of Congress",
-    "license": "No known restrictions",
-    "url": "https://www.loc.gov/item/2013630498/"
-   },
-   "from": {
-    "x": 0.5,
-    "y": 0.5,
-    "scale": 1.05
-   },
-   "to": {
-    "x": 0.52,
-    "y": 0.4,
-    "scale": 1.25
-   },
-   "look": "vivo"
-  },
-  {
-   "id": "ceu",
-   "sceneType": "globe",
-   "startMs": 15400,
-   "endMs": 24700,
-   "camera": [
+   "id": "conta",
+   "sceneType": "motion",
+   "startMs": 8400,
+   "endMs": 13600,
+   "background": "escuro",
+   "layers": [
     {
-     "atMs": 15000,
-     "lon": -10,
-     "lat": 5,
-     "alt": 3.4,
-     "tilt": 0
-    },
-    {
-     "atMs": 24900,
-     "lon": -48,
-     "lat": -12,
-     "alt": 2.4,
-     "tilt": 0.05
-    }
-   ],
-   "sun": [
-    {
-     "atMs": 15000,
-     "lon": 20,
-     "lat": -23
-    },
-    {
-     "atMs": 24900,
-     "lon": -60,
-     "lat": -23
-    }
-   ],
-   "clouds": [
-    {
-     "atMs": 0,
-     "value": 0.35
-    }
-   ],
-   "exposure": 1.25
-  },
-  {
-   "id": "q1",
-   "sceneType": "page",
-   "startMs": 24700,
-   "endMs": 28400,
-   "image": "episodes/ano-novo-origem-c01/broll/dezembro.jpg",
-   "credit": {
-    "title": "Chronography of 354 Mensis December",
-    "author": "Filocalus",
-    "source": "Wikimedia Commons",
-    "license": "Public domain",
-    "url": "https://commons.wikimedia.org/wiki/File:Chronography_of_354_Mensis_December.png"
-   },
-   "camera": [
-    {
-     "atMs": 24400,
-     "position": [
-      0.5,
-      0.9,
-      2.9
-     ],
-     "target": [
-      0,
-      0.5,
-      0
-     ]
-    },
-    {
-     "atMs": 28700,
-     "position": [
-      0,
-      1.0,
-      2.0
-     ],
-     "target": [
-      0,
-      0.85,
-      0
-     ]
+     "piece": "Barras3D",
+     "props": {
+      "altura": 300,
+      "dados": [
+       {
+        "v": 365,
+        "rotulo": "ano comum",
+        "texto": "365",
+        "cor": "#4C8FD6"
+       },
+       {
+        "v": 445,
+        "rotulo": "46 a.C.",
+        "texto": "445",
+        "cor": "#FF5A50"
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.53,
+     "scale": 1.25
     }
    ]
   },
   {
-   "id": "q2",
-   "sceneType": "maquette",
-   "startMs": 28400,
-   "endMs": 31450,
-   "camera": [
+   "id": "q_dez",
+   "sceneType": "motion",
+   "startMs": 13600,
+   "endMs": 17300,
+   "background": "escuro",
+   "layers": [
     {
-     "atMs": 28100,
-     "position": [
-      -2.6,
-      2.0,
-      6.4
-     ],
-     "target": [
-      0,
-      0.5,
-      0
-     ]
-    },
-    {
-     "atMs": 31750,
-     "position": [
-      -1.2,
-      1.7,
-      5.6
-     ],
-     "target": [
-      0,
-      0.5,
-      0
-     ]
+     "piece": "Calendario",
+     "props": {
+      "folhas": [
+       "SET",
+       "OUT",
+       "NOV",
+       "DEZ"
+      ],
+      "durMs": 2000,
+      "faixa": "MÊS 12"
+     },
+     "x": 0.5,
+     "y": 0.56,
+     "scale": 1.3
     }
-   ],
-   "objects": [
-    {
-     "type": "block",
-     "size": [
-      0.5,
-      0.42,
-      0.42
-     ],
-     "position": [
-      -0.8,
-      0.22999999999999998,
-      -0.3
-     ],
-     "color": "#C9B28A",
-     "rotationY": 0.2
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0,
-      0.26,
-      0.42
-     ],
-     "position": [
-      -0.8,
-      0.57,
-      -0.3
-     ],
-     "color": "#9A4B32",
-     "shape": "cylinder",
-     "rotationY": 0.2
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5,
-      0.5,
-      0.42
-     ],
-     "position": [
-      -0.15,
-      0.27,
-      -0.75
-     ],
-     "color": "#C9B28A",
-     "rotationY": -0.1
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0,
-      0.26,
-      0.42
-     ],
-     "position": [
-      -0.15,
-      0.65,
-      -0.75
-     ],
-     "color": "#9A4B32",
-     "shape": "cylinder",
-     "rotationY": -0.1
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5,
-      0.4,
-      0.42
-     ],
-     "position": [
-      0.55,
-      0.22,
-      -0.4
-     ],
-     "color": "#C9B28A",
-     "rotationY": 0.3
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0,
-      0.26,
-      0.42
-     ],
-     "position": [
-      0.55,
-      0.55,
-      -0.4
-     ],
-     "color": "#9A4B32",
-     "shape": "cylinder",
-     "rotationY": 0.3
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5,
-      0.38,
-      0.42
-     ],
-     "position": [
-      0.9,
-      0.21,
-      0.25
-     ],
-     "color": "#C9B28A",
-     "rotationY": -0.3
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0,
-      0.26,
-      0.42
-     ],
-     "position": [
-      0.9,
-      0.53,
-      0.25
-     ],
-     "color": "#9A4B32",
-     "shape": "cylinder",
-     "rotationY": -0.3
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5,
-      0.55,
-      0.42
-     ],
-     "position": [
-      0.1,
-      0.29500000000000004,
-      0.1
-     ],
-     "color": "#C9B28A",
-     "rotationY": 0.1
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0,
-      0.26,
-      0.42
-     ],
-     "position": [
-      0.1,
-      0.7000000000000001,
-      0.1
-     ],
-     "color": "#9A4B32",
-     "shape": "cylinder",
-     "rotationY": 0.1
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5,
-      0.36,
-      0.42
-     ],
-     "position": [
-      -0.55,
-      0.19999999999999998,
-      0.5
-     ],
-     "color": "#C9B28A",
-     "rotationY": -0.2
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0,
-      0.26,
-      0.42
-     ],
-     "position": [
-      -0.55,
-      0.51,
-      0.5
-     ],
-     "color": "#9A4B32",
-     "shape": "cylinder",
-     "rotationY": -0.2
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5332853529468674,
-      0.5,
-      0.22
-     ],
-     "position": [
-      1.2374368670764582,
-      0.27,
-      -1.237436867076458
-     ],
-     "color": "#B9AF9B",
-     "rotationY": 2.356194490192345
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5332853529468674,
-      0.5,
-      0.22
-     ],
-     "position": [
-      0.794483374544207,
-      0.27,
-      -1.5592614173296435
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 2.670353755551324
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2,
-      0.16,
-      0.24
-     ],
-     "position": [
-      0.794483374544207,
-      0.6,
-      -1.5592614173296435
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 2.670353755551324
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5332853529468674,
-      0.5,
-      0.22
-     ],
-     "position": [
-      0.2737603138204042,
-      0.27,
-      -1.728454596041491
-     ],
-     "color": "#B9AF9B",
-     "rotationY": 2.9845130209103035
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5332853529468674,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -0.2737603138204038,
-      0.27,
-      -1.728454596041491
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 3.2986722862692828
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2,
-      0.16,
-      0.24
-     ],
-     "position": [
-      -0.2737603138204038,
-      0.6,
-      -1.728454596041491
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 3.2986722862692828
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5332853529468674,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -0.7944833745442067,
-      0.27,
-      -1.5592614173296437
-     ],
-     "color": "#B9AF9B",
-     "rotationY": 3.612831551628262
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5332853529468674,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -1.237436867076458,
-      0.27,
-      -1.2374368670764584
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 3.9269908169872414
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2,
-      0.16,
-      0.24
-     ],
-     "position": [
-      -1.237436867076458,
-      0.6,
-      -1.2374368670764584
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 3.9269908169872414
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5332853529468674,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -1.5592614173296435,
-      0.27,
-      -0.7944833745442071
-     ],
-     "color": "#B9AF9B",
-     "rotationY": 4.241150082346221
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5332853529468674,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -1.728454596041491,
-      0.27,
-      -0.27376031382040433
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 4.5553093477052
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2,
-      0.16,
-      0.24
-     ],
-     "position": [
-      -1.728454596041491,
-      0.6,
-      -0.27376031382040433
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 4.5553093477052
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5332853529468674,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -1.728454596041491,
-      0.27,
-      0.27376031382040367
-     ],
-     "color": "#B9AF9B",
-     "rotationY": 4.869468613064179
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5332853529468674,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -1.559261417329644,
-      0.27,
-      0.7944833745442066
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 5.183627878423159
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2,
-      0.16,
-      0.24
-     ],
-     "position": [
-      -1.559261417329644,
-      0.6,
-      0.7944833745442066
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 5.183627878423159
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5332853529468674,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -1.2374368670764584,
-      0.27,
-      1.237436867076458
-     ],
-     "color": "#B9AF9B",
-     "rotationY": 5.497787143782138
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5332853529468674,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -0.7944833745442087,
-      0.27,
-      1.5592614173296429
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 5.811946409141116
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2,
-      0.16,
-      0.24
-     ],
-     "position": [
-      -0.7944833745442087,
-      0.6,
-      1.5592614173296429
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 5.811946409141116
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5332853529468674,
-      0.5,
-      0.22
-     ],
-     "position": [
-      -0.27376031382040444,
-      0.27,
-      1.728454596041491
-     ],
-     "color": "#B9AF9B",
-     "rotationY": 6.126105674500097
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5332853529468674,
-      0.5,
-      0.22
-     ],
-     "position": [
-      0.27376031382040356,
-      0.27,
-      1.728454596041491
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 6.440264939859076
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2,
-      0.16,
-      0.24
-     ],
-     "position": [
-      0.27376031382040356,
-      0.6,
-      1.728454596041491
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 6.440264939859076
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5332853529468674,
-      0.5,
-      0.22
-     ],
-     "position": [
-      0.7944833745442065,
-      0.27,
-      1.559261417329644
-     ],
-     "color": "#B9AF9B",
-     "rotationY": 6.754424205218055
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5332853529468674,
-      0.5,
-      0.22
-     ],
-     "position": [
-      1.7284545960414912,
-      0.27,
-      -0.27376031382040195
-     ],
-     "color": "#B9AF9B",
-     "rotationY": 8.011061266653972
-    },
-    {
-     "type": "block",
-     "size": [
-      0.5332853529468674,
-      0.5,
-      0.22
-     ],
-     "position": [
-      1.5592614173296433,
-      0.27,
-      -0.7944833745442078
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 8.325220532012953
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2,
-      0.16,
-      0.24
-     ],
-     "position": [
-      1.5592614173296433,
-      0.6,
-      -0.7944833745442078
-     ],
-     "color": "#CFC6B4",
-     "rotationY": 8.325220532012953
-    }
-   ],
-   "base": {
-    "radius": 2.7,
-    "color": "#5A4A34"
-   },
-   "mood": {
-    "ambient": 0.45,
-    "key": "#FFC98A",
-    "focus": [
-     0,
-     0.5,
-     0
-    ],
-    "angle": 0.6
-   },
-   "fov": 30,
-   "blur": 1.6,
-   "reconstruction": true
+   ]
   },
   {
-   "id": "q3",
+   "id": "q_muro",
    "sceneType": "photo",
-   "startMs": 31450,
-   "endMs": 34900,
+   "startMs": 17300,
+   "endMs": 20300,
+   "image": "episodes/ano-novo-origem-c01/broll/avila.jpg",
+   "credit": {
+    "title": "Muralhas de Ávila, Espanha",
+    "author": "Biblioteca do Congresso (EUA)",
+    "source": "Library of Congress",
+    "license": "No known restrictions",
+    "url": "https://www.loc.gov/item/94511708/"
+   },
+   "from": {
+    "x": 0.4,
+    "y": 0.4,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.55,
+    "y": 0.38,
+    "scale": 1.35
+   }
+  },
+  {
+   "id": "q_menino",
+   "sceneType": "photo",
+   "startMs": 20300,
+   "endMs": 23800,
    "image": "episodes/ano-novo-origem-c01/broll/carlos.jpg",
    "credit": {
     "title": "Charles IX (1550–1574), King of France",
@@ -807,22 +166,22 @@
    "from": {
     "x": 0.5,
     "y": 0.3,
-    "scale": 1.15
+    "scale": 1.12
    },
    "to": {
     "x": 0.5,
     "y": 0.27,
-    "scale": 1.45
+    "scale": 1.4
    }
   },
   {
    "id": "promessa",
    "sceneType": "maquette",
-   "startMs": 34900,
-   "endMs": 40850,
+   "startMs": 23800,
+   "endMs": 28000,
    "camera": [
     {
-     "atMs": 34600,
+     "atMs": 23500,
      "position": [
       -1.9,
       1.5,
@@ -835,7 +194,7 @@
      ]
     },
     {
-     "atMs": 41150,
+     "atMs": 28300,
      "position": [
       0.4,
       1.6,
@@ -1043,7 +402,7 @@
      "type": "host",
      "variant": "explorador",
      "position": [
-      -0.7,
+      -0.55,
       0.06,
       0.45
      ],
@@ -1053,7 +412,7 @@
        "pose": "andando"
       },
       {
-       "atMs": 36900,
+       "atMs": 25800,
        "pose": "apontando"
       }
      ],
@@ -1061,7 +420,7 @@
      "lit": 0.14,
      "moves": [
       {
-       "atMs": 34900,
+       "atMs": 23600,
        "position": [
         -2.1,
         0.06,
@@ -1069,7 +428,7 @@
        ]
       },
       {
-       "atMs": 36900,
+       "atMs": 25800,
        "position": [
         -0.55,
         0.06,
@@ -1088,17 +447,7 @@
     "color": "#33402E"
    },
    "mood": {
-    "level": [
-     {
-      "atMs": 34700,
-      "value": 0.05
-     },
-     {
-      "atMs": 35700,
-      "value": 1
-     }
-    ],
-    "ambient": 0.28,
+    "ambient": 0.45,
     "beam": 0.2,
     "focus": [
      0.2,
@@ -1111,10 +460,179 @@
    "blur": 1.4
   },
   {
+   "id": "cavalo",
+   "sceneType": "photo",
+   "startMs": 28000,
+   "endMs": 29800,
+   "image": "episodes/ano-novo-origem-c01/broll/cavaleiro.jpg",
+   "credit": {
+    "title": "Aquamanile in the Form of a Mounted Knight",
+    "author": "Autor desconhecido",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/468633"
+   },
+   "from": {
+    "x": 0.55,
+    "y": 0.32,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.55,
+    "y": 0.3,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "contagem",
+   "sceneType": "motion",
+   "startMs": 29800,
+   "endMs": 32600,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Contagem",
+     "props": {
+      "numeros": [
+       "10",
+       "3",
+       "2",
+       "1",
+       "0"
+      ],
+      "em": [
+       200,
+       1100,
+       1550,
+       2000,
+       2400
+      ],
+      "tamanho": 420
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "abraco",
+   "sceneType": "photo",
+   "startMs": 32600,
+   "endMs": 39300,
+   "image": "episodes/ano-novo-origem-c01/broll/copa8.jpg",
+   "credit": {
+    "title": "Copacabana 2024",
+    "author": "Cesar Vieira",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0 ",
+    "url": "https://commons.wikimedia.org/wiki/File:Copacabana_2024.jpg",
+    "year": "",
+    "site": "Wikimedia Commons"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.75,
+    "scale": 1.5
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.08
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "silencio",
+   "sceneType": "globe",
+   "startMs": 39300,
+   "endMs": 46000,
+   "camera": [
+    {
+     "atMs": 39000,
+     "lon": -60,
+     "lat": 5,
+     "alt": 1.5,
+     "tilt": 0.05
+    },
+    {
+     "atMs": 46200,
+     "lon": 5,
+     "lat": 14,
+     "alt": 2.0,
+     "tilt": 0.05
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 39000,
+     "lon": -20,
+     "lat": -23
+    },
+    {
+     "atMs": 46000,
+     "lon": 30,
+     "lat": -23
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 0,
+     "value": 0.45
+    }
+   ],
+   "exposure": 1.05
+  },
+  {
+   "id": "escolha",
+   "sceneType": "photo",
+   "startMs": 46000,
+   "endMs": 49100,
+   "image": "episodes/ano-novo-origem-c01/broll/lua.jpg",
+   "credit": {
+    "title": "Moonrise",
+    "author": "George Inness",
+    "source": "Art Institute of Chicago",
+    "site": "Art Institute of Chicago",
+    "license": "CC0",
+    "url": "https://www.artic.edu/artworks/64754",
+    "year": "1891"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.42,
+    "scale": 1.3
+   }
+  },
+  {
+   "id": "quem",
+   "sceneType": "motion",
+   "startMs": 49100,
+   "endMs": 52300,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Suspeitos",
+     "props": {
+      "qtd": 5,
+      "texto": "QUEM ESCOLHEU?"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
    "id": "parede",
    "sceneType": "page",
-   "startMs": 40850,
-   "endMs": 44000,
+   "startMs": 52300,
+   "endMs": 56600,
    "image": "episodes/ano-novo-origem-c01/broll/cal_frances.jpg",
    "credit": {
     "title": "French Calendar for the Year 1816 (Galerie Generale des Souverains des Etats Européens)",
@@ -1125,97 +643,102 @@
    },
    "camera": [
     {
-     "atMs": 40550,
+     "atMs": 52000,
      "position": [
-      -0.7,
-      -0.4,
-      3.4
+      0.6,
+      0.5,
+      2.9
      ],
      "target": [
-      0,
+      0.05,
       0.1,
       0
      ]
     },
     {
-     "atMs": 44300,
+     "atMs": 56900,
      "position": [
-      0.1,
-      0.1,
-      2.6
+      -0.1,
+      -0.2,
+      2.1
      ],
      "target": [
       0,
-      0.1,
+      -0.15,
       0
      ]
     }
-   ],
-   "light": "right"
+   ]
   }
  ],
  "texts": [
   {
-   "startMs": 2950,
-   "endMs": 5400,
-   "text": "445 dias",
+   "startMs": 400,
+   "endMs": 3800,
+   "text": "{n} dias",
    "eyebrow": "Um ano só",
-   "size": 66
+   "size": 64,
+   "counter": {
+    "from": 355,
+    "to": 445,
+    "startMs": 500,
+    "endMs": 2400
+   }
   },
   {
    "startMs": 5800,
-   "endMs": 8500,
+   "endMs": 8200,
    "text": "46 a.C.",
-   "eyebrow": "Fórum Romano",
-   "size": 54
+   "eyebrow": "Roma",
+   "size": 56
   },
   {
-   "startMs": 8700,
-   "endMs": 11450,
+   "startMs": 9200,
+   "endMs": 11700,
    "text": "+80 dias",
-   "color": "primary",
-   "size": 60
+   "position": "top",
+   "size": 48,
+   "color": "primary"
   },
   {
-   "startMs": 12700,
-   "endMs": 15200,
-   "text": "1º de janeiro",
-   "size": 54
-  },
-  {
-   "startMs": 18900,
-   "endMs": 23300,
-   "text": "Um dia comum",
-   "eyebrow": "Para o céu",
-   "size": 48
-  },
-  {
-   "startMs": 24850,
-   "endMs": 28300,
+   "startMs": 13800,
+   "endMs": 17100,
    "text": "Por que dezembro é dez?",
    "position": "top",
    "size": 38
   },
   {
-   "startMs": 28550,
-   "endMs": 31350,
+   "startMs": 17500,
+   "endMs": 20100,
    "text": "O que um muro fez?",
    "position": "top",
    "size": 38
   },
   {
-   "startMs": 31600,
-   "endMs": 34700,
+   "startMs": 20500,
+   "endMs": 23600,
    "text": "Por que um menino?",
    "position": "top",
    "size": 38
   },
   {
-   "startMs": 40950,
-   "endMs": 43900,
+   "startMs": 41800,
+   "endMs": 45700,
+   "text": "Lá em cima, nada muda",
+   "size": 42
+  },
+  {
+   "startMs": 46400,
+   "endMs": 48900,
+   "text": "Natureza ou escolha?",
+   "size": 44
+  },
+  {
+   "startMs": 52600,
+   "endMs": 56200,
    "text": "Pista nº 1",
-   "eyebrow": "Calendário de parede, 1816",
-   "size": 46
+   "eyebrow": "Calendário de 1816",
+   "size": 48
   }
  ],
  "sounds": [
@@ -1224,52 +747,76 @@
    "atMs": 0
   },
   {
-   "id": "impacto",
-   "atMs": 3050
-  },
-  {
-   "id": "passagem",
-   "atMs": 5450
-  },
-  {
-   "id": "passagem",
-   "atMs": 11500
-  },
-  {
-   "id": "vento",
-   "atMs": 15500,
-   "durationMs": 8800,
-   "volume": 0.6
+   "id": "subida",
+   "atMs": 700,
+   "durationMs": 1700
   },
   {
    "id": "impacto",
-   "atMs": 23761,
+   "atMs": 2400
+  },
+  {
+   "id": "impacto",
+   "atMs": 9200,
    "volume": 0.6
   },
   {
    "id": "toque",
-   "atMs": 24850
+   "atMs": 13800
   },
   {
    "id": "toque",
-   "atMs": 28550
+   "atMs": 17500
   },
   {
    "id": "toque",
-   "atMs": 31600
+   "atMs": 20500
   },
   {
    "id": "subida",
-   "atMs": 33400,
-   "durationMs": 1600
+   "atMs": 22300,
+   "durationMs": 1700
   },
   {
    "id": "impacto",
-   "atMs": 35050
+   "atMs": 24000
   },
   {
-   "id": "passagem",
-   "atMs": 40700
+   "id": "clique",
+   "atMs": 30000
+  },
+  {
+   "id": "clique",
+   "atMs": 30900
+  },
+  {
+   "id": "clique",
+   "atMs": 31350
+  },
+  {
+   "id": "clique",
+   "atMs": 31800
+  },
+  {
+   "id": "impacto",
+   "atMs": 32400
+  },
+  {
+   "id": "vento",
+   "atMs": 39400,
+   "durationMs": 6500,
+   "volume": 0.7
+  },
+  {
+   "id": "impacto",
+   "atMs": 49200,
+   "volume": 0.7
+  },
+  {
+   "id": "clique",
+   "atMs": 52600
   }
- ]
+ ],
+ "overlays": [],
+ "sfx": []
 }

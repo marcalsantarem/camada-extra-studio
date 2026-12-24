@@ -1,0 +1,1877 @@
+{
+ "slug": "ano-novo-origem-c07",
+ "title": "A estrada para o ano passado",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 95000,
+ "audio": {
+  "narration": "episodes/ano-novo-origem-c07/audio/narration.mp3",
+  "captions": "episodes/ano-novo-origem-c07/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/ano-novo-origem-c07/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "alreadyPaid": [
+   1,
+   2
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 4,
+   "title": "A estrada para o ano passado"
+  },
+  {
+   "id": "europa",
+   "sceneType": "motion",
+   "startMs": 2100,
+   "endMs": 6200,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Mapa",
+     "props": {
+      "tema": "antigo",
+      "camera": [
+       {
+        "atMs": 0,
+        "lon": 8,
+        "lat": 48,
+        "graus": 44
+       },
+       {
+        "atMs": 4300,
+        "lon": 9,
+        "lat": 46.5,
+        "graus": 34
+       }
+      ],
+      "pinos": [
+       {
+        "em": [
+         2.35,
+         48.86
+        ],
+        "texto": "?",
+        "emMs": 500
+       },
+       {
+        "em": [
+         -0.1,
+         51.5
+        ],
+        "texto": "?",
+        "emMs": 900
+       },
+       {
+        "em": [
+         12.33,
+         45.44
+        ],
+        "texto": "?",
+        "emMs": 1300
+       },
+       {
+        "em": [
+         11.25,
+         43.77
+        ],
+        "texto": "?",
+        "emMs": 1700
+       },
+       {
+        "em": [
+         4.83,
+         45.76
+        ],
+        "texto": "?",
+        "emMs": 2100
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "fe",
+   "sceneType": "photo",
+   "startMs": 6200,
+   "endMs": 12300,
+   "image": "episodes/ano-novo-origem-c07/broll/igreja_noite.jpg",
+   "credit": {
+    "title": "Interior of a Gothic Church at Night",
+    "author": "Pieter Neeffs the Elder",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/437188"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.25
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.6
+   }
+  },
+  {
+   "id": "datas",
+   "sceneType": "motion",
+   "startMs": 12300,
+   "endMs": 23200,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Etapas",
+     "props": {
+      "titulo": "O ANO VIRA...",
+      "passos": [
+       {
+        "rotulo": "no Natal",
+        "emMs": 2500,
+        "conteudo": {
+         "$": "camadas",
+         "itens": [
+          {
+           "piece": "FotoImpressa",
+           "props": {
+            "largura": 216,
+            "altura": 140,
+            "presa": "nada",
+            "children": {
+             "$": "foto",
+             "src": "episodes/ano-novo-origem-c07/broll/natividade_david.jpg",
+             "credit": {
+              "title": "The Nativity",
+              "author": "Gerard David",
+              "source": "The Met",
+              "license": "CC0",
+              "url": "https://www.metmuseum.org/art/collection/search/436100"
+             },
+             "x": 0.5,
+             "y": 0.55,
+             "zoom": 1.3
+            }
+           },
+           "x": 0.103125,
+           "y": 0.19722222222222222,
+           "scale": 1
+          }
+         ]
+        }
+       },
+       {
+        "rotulo": "25 de março",
+        "emMs": 3900,
+        "conteudo": {
+         "$": "camadas",
+         "itens": [
+          {
+           "piece": "FotoImpressa",
+           "props": {
+            "largura": 216,
+            "altura": 140,
+            "presa": "nada",
+            "children": {
+             "$": "foto",
+             "src": "episodes/ano-novo-origem-c07/broll/anun_memling.jpg",
+             "credit": {
+              "title": "The Annunciation",
+              "author": "Hans Memling",
+              "source": "The Met",
+              "license": "CC0",
+              "url": "https://www.metmuseum.org/art/collection/search/437490"
+             },
+             "x": 0.5,
+             "y": 0.4,
+             "zoom": 1.3
+            }
+           },
+           "x": 0.103125,
+           "y": 0.19722222222222222,
+           "scale": 1
+          }
+         ]
+        }
+       },
+       {
+        "rotulo": "na Páscoa",
+        "emMs": 7900,
+        "conteudo": {
+         "$": "camadas",
+         "itens": [
+          {
+           "piece": "FotoImpressa",
+           "props": {
+            "largura": 216,
+            "altura": 140,
+            "presa": "nada",
+            "children": {
+             "$": "foto",
+             "src": "episodes/ano-novo-origem-c07/broll/ressurreicao.jpg",
+             "credit": {
+              "title": "The Resurrection",
+              "author": "Perugino (Pietro di Cristoforo Vannucci)",
+              "source": "The Met",
+              "license": "CC0",
+              "url": "https://www.metmuseum.org/art/collection/search/437272"
+             },
+             "x": 0.5,
+             "y": 0.4,
+             "zoom": 1.5
+            }
+           },
+           "x": 0.103125,
+           "y": 0.19722222222222222,
+           "scale": 1
+          }
+         ]
+        }
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.05
+    }
+   ]
+  },
+  {
+   "id": "lembra",
+   "sceneType": "maquette",
+   "startMs": 23200,
+   "endMs": 26100,
+   "camera": [
+    {
+     "atMs": 22900,
+     "position": [
+      2.2,
+      1.4,
+      6.6
+     ],
+     "target": [
+      0.3,
+      1.0,
+      0
+     ]
+    },
+    {
+     "atMs": 26400,
+     "position": [
+      0.8,
+      1.5,
+      5.8
+     ],
+     "target": [
+      0.3,
+      1.0,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      5.6,
+      0.03,
+      1.1
+     ],
+     "position": [
+      0,
+      0.04,
+      0.55
+     ],
+     "color": "#7A6648"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0.01,
+      0.06
+     ],
+     "position": [
+      -2.4,
+      0.065,
+      0.55
+     ],
+     "color": "#CDBE9C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0.01,
+      0.06
+     ],
+     "position": [
+      -1.5999999999999999,
+      0.065,
+      0.55
+     ],
+     "color": "#CDBE9C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0.01,
+      0.06
+     ],
+     "position": [
+      -0.7999999999999998,
+      0.065,
+      0.55
+     ],
+     "color": "#CDBE9C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0.01,
+      0.06
+     ],
+     "position": [
+      4.440892098500626e-16,
+      0.065,
+      0.55
+     ],
+     "color": "#CDBE9C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0.01,
+      0.06
+     ],
+     "position": [
+      0.8000000000000003,
+      0.065,
+      0.55
+     ],
+     "color": "#CDBE9C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0.01,
+      0.06
+     ],
+     "position": [
+      1.6,
+      0.065,
+      0.55
+     ],
+     "color": "#CDBE9C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0.01,
+      0.06
+     ],
+     "position": [
+      2.400000000000001,
+      0.065,
+      0.55
+     ],
+     "color": "#CDBE9C"
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_oak",
+     "position": [
+      -2.0,
+      0.02,
+      -0.8
+     ],
+     "height": 1.7,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      2.3,
+      0.02,
+      -0.9
+     ],
+     "height": 1.9,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.rock_small",
+     "position": [
+      0.3,
+      0.02,
+      -0.5
+     ],
+     "height": 0.3,
+     "rotationY": 0
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      1.5,
+      0.06
+     ],
+     "position": [
+      1.15,
+      0.77,
+      -0.1
+     ],
+     "color": "#5A3E22",
+     "shape": "cylinder"
+    },
+    {
+     "type": "panel",
+     "text": "ANO PASSADO",
+     "position": [
+      1.15,
+      1.32,
+      0.0
+     ],
+     "width": 1.7,
+     "height": 0.46,
+     "px": 51,
+     "background": "#0F4A2C",
+     "border": true,
+     "glow": 0.4
+    },
+    {
+     "type": "panel",
+     "text": "?",
+     "position": [
+      1.15,
+      0.82,
+      0.0
+     ],
+     "width": 1.0,
+     "height": 0.4,
+     "px": 47,
+     "background": "#0D1117",
+     "border": true,
+     "glow": 0.6
+    },
+    {
+     "type": "host",
+     "variant": "explorador",
+     "position": [
+      -0.55,
+      0.06,
+      0.45
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "apontando"
+      }
+     ],
+     "scale": 0.82,
+     "lit": 0.16
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6,
+     3.4
+    ],
+    "color": "#33402E"
+   },
+   "mood": {
+    "ambient": 0.45,
+    "beam": 0.2,
+    "focus": [
+     0.2,
+     1,
+     0
+    ],
+    "angle": 0.6
+   },
+   "fov": 31,
+   "blur": 1.4
+  },
+  {
+   "id": "cavalo",
+   "sceneType": "photo",
+   "startMs": 26100,
+   "endMs": 27800,
+   "image": "episodes/ano-novo-origem-c07/broll/cavaleiro.jpg",
+   "credit": {
+    "title": "Aquamanile in the Form of a Mounted Knight",
+    "author": "Autor desconhecido",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/468633"
+   },
+   "from": {
+    "x": 0.45,
+    "y": 0.3,
+    "scale": 1.3
+   },
+   "to": {
+    "x": 0.55,
+    "y": 0.4,
+    "scale": 1.05
+   }
+  },
+  {
+   "id": "veneza",
+   "sceneType": "photo",
+   "startMs": 27800,
+   "endMs": 32100,
+   "image": "episodes/ano-novo-origem-c07/broll/veneza.jpg",
+   "credit": {
+    "title": "Grande Canal, Veneza, c. 1890",
+    "author": "Detroit Publishing Co. / Photoglob",
+    "source": "Library of Congress",
+    "license": "No known restrictions",
+    "url": "https://www.loc.gov/item/2001701019/"
+   },
+   "from": {
+    "x": 0.35,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.55,
+    "y": 0.45,
+    "scale": 1.25
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "veneza2",
+   "sceneType": "photo",
+   "startMs": 32100,
+   "endMs": 37500,
+   "image": "episodes/ano-novo-origem-c07/broll/veneza_rialto.jpg",
+   "credit": {
+    "title": "Venice: The Rialto",
+    "author": "Francesco Guardi",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/436601"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.45,
+    "y": 0.45,
+    "scale": 1.3
+   }
+  },
+  {
+   "id": "trecho1",
+   "sceneType": "motion",
+   "startMs": 37500,
+   "endMs": 40800,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Mapa",
+     "props": {
+      "tema": "satelite",
+      "inclina": 20,
+      "camera": [
+       {
+        "atMs": 0,
+        "lon": 12.0,
+        "lat": 44.9,
+        "graus": 6
+       },
+       {
+        "atMs": 3300,
+        "lon": 11.4,
+        "lat": 44.2,
+        "graus": 4.2
+       }
+      ],
+      "pinos": [
+       {
+        "em": [
+         12.33,
+         45.44
+        ],
+        "texto": "Veneza",
+        "sub": "1245",
+        "emMs": 100
+       },
+       {
+        "em": [
+         11.25,
+         43.77
+        ],
+        "texto": "Florença",
+        "sub": "1244",
+        "emMs": 2400
+       }
+      ],
+      "rotas": [
+       {
+        "de": [
+         12.33,
+         45.44
+        ],
+        "ate": [
+         11.25,
+         43.77
+        ],
+        "curva": 0.15,
+        "emMs": 300,
+        "durMs": 2200
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "florenca",
+   "sceneType": "photo",
+   "startMs": 40800,
+   "endMs": 46700,
+   "image": "episodes/ano-novo-origem-c07/broll/florenca.jpg",
+   "credit": {
+    "title": "Florença e a catedral, c. 1890",
+    "author": "Detroit Publishing Co. / Photoglob",
+    "source": "Library of Congress",
+    "license": "No known restrictions",
+    "url": "https://www.loc.gov/item/2001700794/"
+   },
+   "from": {
+    "x": 0.4,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.4,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "chegou",
+   "sceneType": "maquette",
+   "startMs": 46700,
+   "endMs": 49700,
+   "camera": [
+    {
+     "atMs": 46400,
+     "position": [
+      -1.6,
+      1.6,
+      7.0
+     ],
+     "target": [
+      0.2,
+      1.0,
+      0
+     ]
+    },
+    {
+     "atMs": 50000,
+     "position": [
+      0.4,
+      1.6,
+      6.0
+     ],
+     "target": [
+      0.2,
+      1.0,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      5.6,
+      0.03,
+      1.1
+     ],
+     "position": [
+      0,
+      0.04,
+      0.55
+     ],
+     "color": "#7A6648"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0.01,
+      0.06
+     ],
+     "position": [
+      -2.4,
+      0.065,
+      0.55
+     ],
+     "color": "#CDBE9C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0.01,
+      0.06
+     ],
+     "position": [
+      -1.5999999999999999,
+      0.065,
+      0.55
+     ],
+     "color": "#CDBE9C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0.01,
+      0.06
+     ],
+     "position": [
+      -0.7999999999999998,
+      0.065,
+      0.55
+     ],
+     "color": "#CDBE9C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0.01,
+      0.06
+     ],
+     "position": [
+      4.440892098500626e-16,
+      0.065,
+      0.55
+     ],
+     "color": "#CDBE9C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0.01,
+      0.06
+     ],
+     "position": [
+      0.8000000000000003,
+      0.065,
+      0.55
+     ],
+     "color": "#CDBE9C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0.01,
+      0.06
+     ],
+     "position": [
+      1.6,
+      0.065,
+      0.55
+     ],
+     "color": "#CDBE9C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0.01,
+      0.06
+     ],
+     "position": [
+      2.400000000000001,
+      0.065,
+      0.55
+     ],
+     "color": "#CDBE9C"
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_oak",
+     "position": [
+      -2.0,
+      0.02,
+      -0.8
+     ],
+     "height": 1.7,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      2.3,
+      0.02,
+      -0.9
+     ],
+     "height": 1.9,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.rock_small",
+     "position": [
+      0.3,
+      0.02,
+      -0.5
+     ],
+     "height": 0.3,
+     "rotationY": 0
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      1.5,
+      0.06
+     ],
+     "position": [
+      1.15,
+      0.77,
+      -0.1
+     ],
+     "color": "#5A3E22",
+     "shape": "cylinder"
+    },
+    {
+     "type": "panel",
+     "text": "ANO PASSADO",
+     "position": [
+      1.15,
+      1.32,
+      0.0
+     ],
+     "width": 1.7,
+     "height": 0.46,
+     "px": 51,
+     "background": "#0F4A2C",
+     "border": true,
+     "glow": 0.4
+    },
+    {
+     "type": "panel",
+     "text": "1244",
+     "position": [
+      1.15,
+      0.82,
+      0.0
+     ],
+     "width": 1.0,
+     "height": 0.4,
+     "px": 47,
+     "background": "#0D1117",
+     "border": true,
+     "glow": 0.6
+    },
+    {
+     "type": "host",
+     "variant": "explorador",
+     "position": [
+      -0.45,
+      0.06,
+      0.45
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "em_panico"
+      }
+     ],
+     "scale": 0.82,
+     "lit": 0.18
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6,
+     3.4
+    ],
+    "color": "#33402E"
+   },
+   "mood": {
+    "ambient": 0.45,
+    "beam": 0.2,
+    "focus": [
+     0.2,
+     1,
+     0
+    ],
+    "angle": 0.6
+   },
+   "fov": 31,
+   "blur": 1.4
+  },
+  {
+   "id": "trecho2",
+   "sceneType": "motion",
+   "startMs": 49700,
+   "endMs": 54100,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Mapa",
+     "props": {
+      "tema": "satelite",
+      "inclina": 20,
+      "camera": [
+       {
+        "atMs": 0,
+        "lon": 11.2,
+        "lat": 43.9,
+        "graus": 3.4
+       },
+       {
+        "atMs": 4400,
+        "lon": 10.8,
+        "lat": 43.75,
+        "graus": 2.4
+       }
+      ],
+      "pinos": [
+       {
+        "em": [
+         11.25,
+         43.77
+        ],
+        "texto": "Florença",
+        "sub": "1244",
+        "emMs": 100
+       },
+       {
+        "em": [
+         10.4,
+         43.72
+        ],
+        "texto": "Pisa",
+        "emMs": 2900,
+        "lado": "esquerda"
+       }
+      ],
+      "rotas": [
+       {
+        "de": [
+         11.25,
+         43.77
+        ],
+        "ate": [
+         10.4,
+         43.72
+        ],
+        "curva": 0.15,
+        "emMs": 1200,
+        "durMs": 1700
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "pisa",
+   "sceneType": "photo",
+   "startMs": 54100,
+   "endMs": 60600,
+   "image": "episodes/ano-novo-origem-c07/broll/pisa.jpg",
+   "credit": {
+    "title": "Torre de Pisa, c. 1890",
+    "author": "Detroit Publishing Co. / Photoglob",
+    "source": "Library of Congress",
+    "license": "No known restrictions",
+    "url": "https://www.loc.gov/item/2001700921/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.6,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.25,
+    "scale": 1.35
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "pisa2",
+   "sceneType": "photo",
+   "startMs": 60600,
+   "endMs": 63400,
+   "image": "episodes/ano-novo-origem-c07/broll/ponte_pisa.jpg",
+   "credit": {
+    "title": "Pisa",
+    "author": "Sir Francis Seymour Haden",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/363700"
+   },
+   "from": {
+    "x": 0.4,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "franca",
+   "sceneType": "motion",
+   "startMs": 63400,
+   "endMs": 71800,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Mapa",
+     "props": {
+      "tema": "satelite",
+      "inclina": 20,
+      "camera": [
+       {
+        "atMs": 0,
+        "lon": 9.0,
+        "lat": 44.4,
+        "graus": 7
+       },
+       {
+        "atMs": 3900,
+        "lon": 5.8,
+        "lat": 46.6,
+        "graus": 14
+       },
+       {
+        "atMs": 8400,
+        "lon": 5.6,
+        "lat": 46.8,
+        "graus": 13
+       }
+      ],
+      "pinos": [
+       {
+        "em": [
+         10.4,
+         43.72
+        ],
+        "texto": "Pisa",
+        "sub": "1246",
+        "emMs": 100
+       },
+       {
+        "em": [
+         2.35,
+         48.86
+        ],
+        "texto": "Corte do rei",
+        "sub": "1244",
+        "emMs": 4100,
+        "lado": "esquerda"
+       }
+      ],
+      "rotas": [
+       {
+        "de": [
+         10.4,
+         43.72
+        ],
+        "ate": [
+         2.35,
+         48.86
+        ],
+        "curva": 0.15,
+        "emMs": 900,
+        "durMs": 3000
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "paradas",
+   "sceneType": "maquette",
+   "startMs": 71800,
+   "endMs": 78300,
+   "camera": [
+    {
+     "atMs": 71500,
+     "position": [
+      -3.0,
+      1.6,
+      7.0
+     ],
+     "target": [
+      0,
+      0.85,
+      0
+     ]
+    },
+    {
+     "atMs": 78600,
+     "position": [
+      1.6,
+      1.6,
+      6.6
+     ],
+     "target": [
+      0,
+      0.85,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      6.0,
+      0.03,
+      1.0
+     ],
+     "position": [
+      0,
+      0.04,
+      0.7
+     ],
+     "color": "#7A6648"
+    },
+    {
+     "type": "panel",
+     "text": "VENEZA",
+     "position": [
+      -2.1,
+      1.75,
+      -0.3
+     ],
+     "width": 1.2,
+     "height": 0.34,
+     "px": 33,
+     "background": "#0F4A2C",
+     "border": true,
+     "glow": 0.4,
+     "fromMs": 71800
+    },
+    {
+     "type": "panel",
+     "text": "1245",
+     "position": [
+      -2.1,
+      1.18,
+      -0.3
+     ],
+     "width": 1.0,
+     "height": 0.5,
+     "px": 72,
+     "background": "#0D1117",
+     "border": true,
+     "glow": 0.6,
+     "fromMs": 71800
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      1.9,
+      0.05
+     ],
+     "position": [
+      -2.1,
+      0.97,
+      -0.38
+     ],
+     "color": "#5A3E22",
+     "shape": "cylinder",
+     "fromMs": 71800
+    },
+    {
+     "type": "panel",
+     "text": "FLORENÇA",
+     "position": [
+      -0.7000000000000002,
+      1.75,
+      -0.3
+     ],
+     "width": 1.2,
+     "height": 0.34,
+     "px": 33,
+     "background": "#0F4A2C",
+     "border": true,
+     "glow": 0.4,
+     "fromMs": 72200
+    },
+    {
+     "type": "panel",
+     "text": "1244",
+     "position": [
+      -0.7000000000000002,
+      1.18,
+      -0.3
+     ],
+     "width": 1.0,
+     "height": 0.5,
+     "px": 72,
+     "background": "#8E2B2B",
+     "border": true,
+     "glow": 0.6,
+     "fromMs": 72200
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      1.9,
+      0.05
+     ],
+     "position": [
+      -0.7000000000000002,
+      0.97,
+      -0.38
+     ],
+     "color": "#5A3E22",
+     "shape": "cylinder",
+     "fromMs": 72200
+    },
+    {
+     "type": "panel",
+     "text": "PISA",
+     "position": [
+      0.6999999999999997,
+      1.75,
+      -0.3
+     ],
+     "width": 1.2,
+     "height": 0.34,
+     "px": 33,
+     "background": "#0F4A2C",
+     "border": true,
+     "glow": 0.4,
+     "fromMs": 72600
+    },
+    {
+     "type": "panel",
+     "text": "1246",
+     "position": [
+      0.6999999999999997,
+      1.18,
+      -0.3
+     ],
+     "width": 1.0,
+     "height": 0.5,
+     "px": 72,
+     "background": "#0D1117",
+     "border": true,
+     "glow": 0.6,
+     "fromMs": 72600
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      1.9,
+      0.05
+     ],
+     "position": [
+      0.6999999999999997,
+      0.97,
+      -0.38
+     ],
+     "color": "#5A3E22",
+     "shape": "cylinder",
+     "fromMs": 72600
+    },
+    {
+     "type": "panel",
+     "text": "FRANÇA",
+     "position": [
+      2.099999999999999,
+      1.75,
+      -0.3
+     ],
+     "width": 1.2,
+     "height": 0.34,
+     "px": 33,
+     "background": "#0F4A2C",
+     "border": true,
+     "glow": 0.4,
+     "fromMs": 73000
+    },
+    {
+     "type": "panel",
+     "text": "1244",
+     "position": [
+      2.099999999999999,
+      1.18,
+      -0.3
+     ],
+     "width": 1.0,
+     "height": 0.5,
+     "px": 72,
+     "background": "#8E2B2B",
+     "border": true,
+     "glow": 0.6,
+     "fromMs": 73000
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      1.9,
+      0.05
+     ],
+     "position": [
+      2.099999999999999,
+      0.97,
+      -0.38
+     ],
+     "color": "#5A3E22",
+     "shape": "cylinder",
+     "fromMs": 73000
+    },
+    {
+     "type": "host",
+     "variant": "explorador",
+     "position": [
+      -2.6,
+      0.06,
+      0.6
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "andando"
+      },
+      {
+       "atMs": 77300,
+       "pose": "segurando"
+      }
+     ],
+     "scale": 0.55,
+     "lit": 0.18,
+     "moves": [
+      {
+       "atMs": 73300,
+       "position": [
+        -2.6,
+        0.06,
+        0.6
+       ]
+      },
+      {
+       "atMs": 77300,
+       "position": [
+        1.5,
+        0.06,
+        0.6
+       ]
+      }
+     ]
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6.6,
+     3
+    ],
+    "color": "#33402E"
+   },
+   "mood": {
+    "ambient": 0.48,
+    "focus": [
+     0,
+     0.8,
+     0
+    ],
+    "angle": 0.66
+   },
+   "fov": 32,
+   "blur": 1.0
+  },
+  {
+   "id": "poole",
+   "sceneType": "page",
+   "startMs": 78300,
+   "endMs": 82300,
+   "image": "episodes/ano-novo-origem-c07/broll/cal_junho.jpg",
+   "credit": {
+    "title": "Manuscript Leaf with June Calendar, from a Royal Psalter",
+    "author": "Autor desconhecido",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/466372"
+   },
+   "camera": [
+    {
+     "atMs": 78000,
+     "position": [
+      0.7,
+      -0.7,
+      2.8
+     ],
+     "target": [
+      0.1,
+      -0.4,
+      0
+     ]
+    },
+    {
+     "atMs": 82600,
+     "position": [
+      0.2,
+      0.8,
+      2.3
+     ],
+     "target": [
+      0.15,
+      0.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inventado",
+   "sceneType": "photo",
+   "startMs": 82300,
+   "endMs": 86600,
+   "image": "episodes/ano-novo-origem-c07/broll/cavaleiro.jpg",
+   "credit": {
+    "title": "Aquamanile in the Form of a Mounted Knight",
+    "author": "Autor desconhecido",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/468633"
+   },
+   "from": {
+    "x": 0.55,
+    "y": 0.25,
+    "scale": 1.6
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.02
+   },
+   "look": "contraste"
+  },
+  {
+   "id": "divida",
+   "sceneType": "maquette",
+   "startMs": 86600,
+   "endMs": 95000,
+   "camera": [
+    {
+     "atMs": 86300,
+     "position": [
+      2.4,
+      1.5,
+      6.8
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    },
+    {
+     "atMs": 95300,
+     "position": [
+      -0.4,
+      1.6,
+      5.8
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      1.5,
+      0.75,
+      0.7
+     ],
+     "position": [
+      0,
+      0.4,
+      0.1
+     ],
+     "color": "#6B4A2C"
+    },
+    {
+     "type": "panel",
+     "text": "DEVO, NÃO NEGO",
+     "position": [
+      0,
+      0.55,
+      0.47
+     ],
+     "width": 1.35,
+     "height": 0.42,
+     "px": 30,
+     "background": "#EDE3CB",
+     "border": true,
+     "color": "#2A1E12",
+     "glow": 0.3
+    },
+    {
+     "type": "host",
+     "variant": "padrao",
+     "position": [
+      -1.4,
+      0.02,
+      0.2
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "segurando"
+      },
+      {
+       "atMs": 92100,
+       "pose": "em_panico"
+      }
+     ],
+     "scale": 0.8,
+     "lit": 0.18
+    },
+    {
+     "type": "host",
+     "variant": "jornalista",
+     "position": [
+      1.4,
+      0.02,
+      0.2
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "parado"
+      },
+      {
+       "atMs": 89100,
+       "pose": "apontando"
+      }
+     ],
+     "scale": 0.8,
+     "lit": 0.18,
+     "flip": true
+    },
+    {
+     "type": "panel",
+     "text": "1244",
+     "position": [
+      -1.4,
+      1.95,
+      -0.3
+     ],
+     "width": 0.9,
+     "height": 0.42,
+     "px": 52,
+     "background": "#8E2B2B",
+     "border": true,
+     "glow": 0.6,
+     "fromMs": 92100
+    },
+    {
+     "type": "panel",
+     "text": "1246",
+     "position": [
+      1.4,
+      1.95,
+      -0.3
+     ],
+     "width": 0.9,
+     "height": 0.42,
+     "px": 52,
+     "background": "#0D1117",
+     "border": true,
+     "glow": 0.6,
+     "fromMs": 92700
+    }
+   ],
+   "base": {
+    "radius": 2.8,
+    "color": "#2A2620"
+   },
+   "mood": {
+    "ambient": 0.45,
+    "focus": [
+     0,
+     0.9,
+     0
+    ]
+   },
+   "fov": 31,
+   "blur": 1.3
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 6600,
+   "endMs": 8900,
+   "text": "Festa pagã?",
+   "size": 46
+  },
+  {
+   "startMs": 9300,
+   "endMs": 12000,
+   "text": "Data de fé",
+   "size": 46
+  },
+  {
+   "startMs": 28200,
+   "endMs": 31800,
+   "text": "Março de 1245",
+   "eyebrow": "Veneza",
+   "size": 50
+  },
+  {
+   "startMs": 34900,
+   "endMs": 37200,
+   "text": "1245",
+   "eyebrow": "Aqui, já virou",
+   "size": 72
+  },
+  {
+   "startMs": 41200,
+   "endMs": 43900,
+   "text": "Florença",
+   "eyebrow": "Só no dia 25",
+   "size": 48
+  },
+  {
+   "startMs": 44200,
+   "endMs": 46400,
+   "text": "1244",
+   "color": "primary",
+   "size": 72
+  },
+  {
+   "startMs": 54500,
+   "endMs": 56900,
+   "text": "Pisa",
+   "eyebrow": "Também no dia 25",
+   "size": 48
+  },
+  {
+   "startMs": 57200,
+   "endMs": 60400,
+   "text": "Conta um ano à frente",
+   "size": 42
+  },
+  {
+   "startMs": 60800,
+   "endMs": 63100,
+   "text": "1246",
+   "color": "secondary",
+   "size": 72
+  },
+  {
+   "startMs": 78800,
+   "endMs": 82100,
+   "text": "Reginald Poole",
+   "eyebrow": "Historiador",
+   "size": 42
+  },
+  {
+   "startMs": 82600,
+   "endMs": 84400,
+   "text": "Inventado",
+   "position": "top",
+   "size": 44
+  },
+  {
+   "startMs": 84700,
+   "endMs": 86300,
+   "text": "Calendários reais",
+   "position": "top",
+   "size": 44,
+   "color": "accent"
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "toque",
+   "atMs": 2400,
+   "volume": 0.7
+  },
+  {
+   "id": "toque",
+   "atMs": 2800,
+   "volume": 0.7
+  },
+  {
+   "id": "toque",
+   "atMs": 3200,
+   "volume": 0.7
+  },
+  {
+   "id": "toque",
+   "atMs": 3600,
+   "volume": 0.7
+  },
+  {
+   "id": "toque",
+   "atMs": 4000,
+   "volume": 0.7
+  },
+  {
+   "id": "clique",
+   "atMs": 14800
+  },
+  {
+   "id": "clique",
+   "atMs": 16200
+  },
+  {
+   "id": "clique",
+   "atMs": 20200
+  },
+  {
+   "id": "subida",
+   "atMs": 24300,
+   "durationMs": 1700
+  },
+  {
+   "id": "impacto",
+   "atMs": 26200
+  },
+  {
+   "id": "impacto",
+   "atMs": 34900,
+   "volume": 0.7
+  },
+  {
+   "id": "vento",
+   "atMs": 37600,
+   "durationMs": 2800,
+   "volume": 0.5
+  },
+  {
+   "id": "subida",
+   "atMs": 42500,
+   "durationMs": 1600
+  },
+  {
+   "id": "impacto",
+   "atMs": 44200
+  },
+  {
+   "id": "impacto",
+   "atMs": 48200
+  },
+  {
+   "id": "vento",
+   "atMs": 50900,
+   "durationMs": 1800,
+   "volume": 0.5
+  },
+  {
+   "id": "impacto",
+   "atMs": 60800,
+   "volume": 0.8
+  },
+  {
+   "id": "vento",
+   "atMs": 64300,
+   "durationMs": 3000,
+   "volume": 0.5
+  },
+  {
+   "id": "impacto",
+   "atMs": 68100,
+   "volume": 0.8
+  },
+  {
+   "id": "clique",
+   "atMs": 71800
+  },
+  {
+   "id": "clique",
+   "atMs": 72200
+  },
+  {
+   "id": "clique",
+   "atMs": 72600
+  },
+  {
+   "id": "clique",
+   "atMs": 73000
+  },
+  {
+   "id": "clique",
+   "atMs": 82600
+  },
+  {
+   "id": "clique",
+   "atMs": 84700
+  },
+  {
+   "id": "carimbo",
+   "atMs": 92100
+  },
+  {
+   "id": "carimbo",
+   "atMs": 92700
+  }
+ ],
+ "overlays": [],
+ "sfx": []
+}

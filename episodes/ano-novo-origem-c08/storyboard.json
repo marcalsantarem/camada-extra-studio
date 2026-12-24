@@ -1,0 +1,1212 @@
+{
+ "slug": "ano-novo-origem-c08",
+ "title": "O rei de catorze anos",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 94400,
+ "audio": {
+  "narration": "episodes/ano-novo-origem-c08/audio/narration.mp3",
+  "captions": "episodes/ano-novo-origem-c08/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/ano-novo-origem-c08/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "alreadyPaid": [
+   1,
+   2
+  ],
+  "pay": [
+   {
+    "layer": 3,
+    "atMs": 29000
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 1,
+   "title": "O rei de catorze anos"
+  },
+  {
+   "id": "bagunca",
+   "sceneType": "motion",
+   "startMs": 2100,
+   "endMs": 4600,
+   "background": "losangos",
+   "layers": [
+    {
+     "piece": "Baloes",
+     "props": {
+      "largura": 640,
+      "corpo": 46,
+      "itens": [
+       {
+        "texto": "Que ano é?",
+        "lado": "e",
+        "emMs": 100
+       },
+       {
+        "texto": "Depende da cidade.",
+        "lado": "d",
+        "emMs": 1000
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.46,
+     "scale": 1.5
+    }
+   ]
+  },
+  {
+   "id": "rei",
+   "sceneType": "photo",
+   "startMs": 4600,
+   "endMs": 9100,
+   "image": "episodes/ano-novo-origem-c08/broll/carlos.jpg",
+   "credit": {
+    "title": "Charles IX (1550–1574), King of France",
+    "author": "François Clouet",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/435912"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.35,
+    "scale": 1.02
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.28,
+    "scale": 1.3
+   }
+  },
+  {
+   "id": "reino",
+   "sceneType": "motion",
+   "startMs": 9100,
+   "endMs": 14500,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Mapa",
+     "props": {
+      "tema": "antigo",
+      "camera": [
+       {
+        "atMs": 0,
+        "lon": 3,
+        "lat": 46.8,
+        "graus": 22
+       },
+       {
+        "atMs": 5400,
+        "lon": 4.2,
+        "lat": 46.2,
+        "graus": 12
+       }
+      ],
+      "territorios": [
+       {
+        "paises": [
+         "France"
+        ],
+        "emMs": 200,
+        "durMs": 1200,
+        "cor": "#4C8FD6",
+        "origem": [
+         2.35,
+         48.86
+        ]
+       }
+      ],
+      "pinos": [
+       {
+        "em": [
+         2.35,
+         48.86
+        ],
+        "texto": "Paris",
+        "emMs": 300,
+        "lado": "esquerda"
+       }
+      ],
+      "rotas": [
+       {
+        "de": [
+         2.35,
+         48.86
+        ],
+        "ate": [
+         4.83,
+         45.76
+        ],
+        "curva": 0.2,
+        "emMs": 900,
+        "durMs": 3000
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "lyon",
+   "sceneType": "photo",
+   "startMs": 14500,
+   "endMs": 17200,
+   "image": "episodes/ano-novo-origem-c08/broll/lyon.jpg",
+   "credit": {
+    "title": "Lyon, c. 1890",
+    "author": "Detroit Publishing Co. / Photoglob",
+    "source": "Library of Congress",
+    "license": "No known restrictions",
+    "url": "https://www.loc.gov/item/2001698426/"
+   },
+   "from": {
+    "x": 0.45,
+    "y": 0.45,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.55,
+    "y": 0.4,
+    "scale": 1.25
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "vienne",
+   "sceneType": "motion",
+   "startMs": 17200,
+   "endMs": 20800,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Mapa",
+     "props": {
+      "tema": "satelite",
+      "inclina": 20,
+      "camera": [
+       {
+        "atMs": 0,
+        "lon": 4.85,
+        "lat": 45.66,
+        "graus": 1.5
+       },
+       {
+        "atMs": 3600,
+        "lon": 4.85,
+        "lat": 45.62,
+        "graus": 1.1
+       }
+      ],
+      "pinos": [
+       {
+        "em": [
+         4.83,
+         45.76
+        ],
+        "texto": "Lyon",
+        "sub": "vira no Natal",
+        "emMs": 50
+       },
+       {
+        "em": [
+         4.87,
+         45.52
+        ],
+        "texto": "Vienne",
+        "sub": "vira em 25 de março",
+        "emMs": 800
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "edito",
+   "sceneType": "sheet",
+   "startMs": 20800,
+   "endMs": 27700,
+   "header": [
+    "Édito de Roussillon",
+    "Agosto de 1564"
+   ],
+   "label": "O ano começa em",
+   "characters": [
+    {
+     "text": "1",
+     "atMs": 25500
+    },
+    {
+     "text": "º",
+     "atMs": 25590
+    },
+    {
+     "text": " ",
+     "atMs": 25680
+    },
+    {
+     "text": "D",
+     "atMs": 25770
+    },
+    {
+     "text": "E",
+     "atMs": 25860
+    },
+    {
+     "text": " ",
+     "atMs": 25950
+    },
+    {
+     "text": "J",
+     "atMs": 26040
+    },
+    {
+     "text": "A",
+     "atMs": 26130
+    },
+    {
+     "text": "N",
+     "atMs": 26220
+    },
+    {
+     "text": "E",
+     "atMs": 26310
+    },
+    {
+     "text": "I",
+     "atMs": 26400
+    },
+    {
+     "text": "R",
+     "atMs": 26490
+    },
+    {
+     "text": "O",
+     "atMs": 26580
+    }
+   ],
+   "background": "episodes/ano-novo-origem-c08/broll/jan_tapete.jpg",
+   "size": 80
+  },
+  {
+   "id": "idade",
+   "sceneType": "photo",
+   "startMs": 27700,
+   "endMs": 30500,
+   "image": "episodes/ano-novo-origem-c08/broll/carlos.jpg",
+   "credit": {
+    "title": "Charles IX (1550–1574), King of France",
+    "author": "François Clouet",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/435912"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.25,
+    "scale": 1.4
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.24,
+    "scale": 1.75
+   }
+  },
+  {
+   "id": "folha",
+   "sceneType": "photo",
+   "startMs": 30500,
+   "endMs": 37100,
+   "image": "episodes/ano-novo-origem-c08/broll/jan_tapete.jpg",
+   "credit": {
+    "title": "January from a set of The Months of Lucas",
+    "author": "Master of the Months of Lucas",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/227018"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.35,
+    "scale": 1.5
+   }
+  },
+  {
+   "id": "abril",
+   "sceneType": "photo",
+   "startMs": 37100,
+   "endMs": 43100,
+   "image": "episodes/ano-novo-origem-c08/broll/abril.jpg",
+   "credit": {
+    "title": "April - Fooling from George Cruikshank's Steel Etchings to The Comic Almanacks: 1835-1853",
+    "author": "George Cruikshank",
+    "source": "Art Institute of Chicago",
+    "site": "Art Institute of Chicago",
+    "license": "CC0",
+    "url": "https://www.artic.edu/artworks/222508",
+    "year": "1839"
+   },
+   "from": {
+    "x": 0.35,
+    "y": 0.45,
+    "scale": 1.35
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.45,
+    "scale": 1.15
+   }
+  },
+  {
+   "id": "bobo",
+   "sceneType": "photo",
+   "startMs": 43100,
+   "endMs": 47400,
+   "image": "episodes/ano-novo-origem-c08/broll/bobo.jpg",
+   "credit": {
+    "title": "An April Fool",
+    "author": "Philip William May",
+    "source": "Art Institute of Chicago",
+    "site": "Art Institute of Chicago",
+    "license": "CC0",
+    "url": "https://www.artic.edu/artworks/113038",
+    "year": "s.d."
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.15,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.15
+   }
+  },
+  {
+   "id": "poema",
+   "sceneType": "motion",
+   "startMs": 47400,
+   "endMs": 56100,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "LinhaDoTempo",
+     "props": {
+      "paradas": [
+       {
+        "ano": 1561,
+        "emMs": 1400,
+        "titulo": "O poema",
+        "texto": "já brinca com 1º de abril"
+       },
+       {
+        "ano": 1564,
+        "emMs": 6800,
+        "titulo": "A ordem do rei",
+        "texto": "três anos depois"
+       }
+      ],
+      "pxPorAno": 170,
+      "passo": 1,
+      "cor": "#E9B949"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "mentira",
+   "sceneType": "motion",
+   "startMs": 56100,
+   "endMs": 60800,
+   "background": "papel",
+   "layers": [
+    {
+     "piece": "FotoImpressa",
+     "props": {
+      "largura": 560,
+      "altura": 340,
+      "presa": "alfinete",
+      "children": {
+       "$": "foto",
+       "src": "episodes/ano-novo-origem-c08/broll/abril.jpg",
+       "credit": {
+        "title": "April - Fooling from George Cruikshank's Steel Etchings to The Comic Almanacks: 1835-1853",
+        "author": "George Cruikshank",
+        "source": "Art Institute of Chicago",
+        "site": "Art Institute of Chicago",
+        "license": "CC0",
+        "url": "https://www.artic.edu/artworks/222508",
+        "year": "1839"
+       },
+       "x": 0.5,
+       "y": 0.45,
+       "zoom": 1
+      },
+      "legenda": "Primeiro de abril, 1839"
+     },
+     "x": 0.46,
+     "y": 0.48,
+     "scale": 1.35
+    },
+    {
+     "piece": "Carimbo",
+     "props": {
+      "texto": "MENTIRA?",
+      "corpo": 66,
+      "giro": -10
+     },
+     "x": 0.7,
+     "y": 0.68,
+     "scale": 1.15,
+     "fromMs": 2700
+    }
+   ]
+  },
+  {
+   "id": "londres",
+   "sceneType": "photo",
+   "startMs": 60800,
+   "endMs": 66800,
+   "image": "episodes/ano-novo-origem-c08/broll/westminster.jpg",
+   "credit": {
+    "title": "The Building of Westminster Bridge",
+    "author": "Samuel Scott",
+    "source": "The Met",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/437643"
+   },
+   "from": {
+    "x": 0.4,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.45,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "corte",
+   "sceneType": "maquette",
+   "startMs": 66800,
+   "endMs": 71900,
+   "camera": [
+    {
+     "atMs": 66500,
+     "position": [
+      2.6,
+      1.6,
+      6.6
+     ],
+     "target": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "atMs": 72200,
+     "position": [
+      -1.2,
+      1.5,
+      6.0
+     ],
+     "target": [
+      0,
+      0.6,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.42,
+      0.5
+     ],
+     "position": [
+      -2.42,
+      0.22999999999999998,
+      0.0
+     ],
+     "color": "#8E2B2B",
+     "untilMs": 70100
+    },
+    {
+     "type": "panel",
+     "text": "JAN",
+     "position": [
+      -2.42,
+      0.08,
+      0.27
+     ],
+     "width": 0.37,
+     "height": 0.28,
+     "px": 42,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.45,
+     "untilMs": 70100
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.42,
+      0.5
+     ],
+     "position": [
+      -1.98,
+      0.22999999999999998,
+      0.0
+     ],
+     "color": "#8E2B2B",
+     "untilMs": 70100
+    },
+    {
+     "type": "panel",
+     "text": "FEV",
+     "position": [
+      -1.98,
+      0.08,
+      0.27
+     ],
+     "width": 0.37,
+     "height": 0.28,
+     "px": 42,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.45,
+     "untilMs": 70100
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.42,
+      0.5
+     ],
+     "position": [
+      -1.54,
+      0.22999999999999998,
+      0.0
+     ],
+     "color": "#8E2B2B",
+     "untilMs": 70100
+    },
+    {
+     "type": "panel",
+     "text": "MAR",
+     "position": [
+      -1.54,
+      0.08,
+      0.27
+     ],
+     "width": 0.37,
+     "height": 0.28,
+     "px": 42,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.45,
+     "untilMs": 70100
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.42,
+      0.5
+     ],
+     "position": [
+      -1.0999999999999999,
+      0.22999999999999998,
+      0.0
+     ],
+     "color": "#2B4A6B"
+    },
+    {
+     "type": "panel",
+     "text": "ABR",
+     "position": [
+      -1.0999999999999999,
+      0.08,
+      0.27
+     ],
+     "width": 0.37,
+     "height": 0.28,
+     "px": 42,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.45
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.42,
+      0.5
+     ],
+     "position": [
+      -0.6599999999999999,
+      0.22999999999999998,
+      0.0
+     ],
+     "color": "#2B4A6B"
+    },
+    {
+     "type": "panel",
+     "text": "MAI",
+     "position": [
+      -0.6599999999999999,
+      0.08,
+      0.27
+     ],
+     "width": 0.37,
+     "height": 0.28,
+     "px": 42,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.45
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.42,
+      0.5
+     ],
+     "position": [
+      -0.21999999999999975,
+      0.22999999999999998,
+      0.0
+     ],
+     "color": "#2B4A6B"
+    },
+    {
+     "type": "panel",
+     "text": "JUN",
+     "position": [
+      -0.21999999999999975,
+      0.08,
+      0.27
+     ],
+     "width": 0.37,
+     "height": 0.28,
+     "px": 42,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.45
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.42,
+      0.5
+     ],
+     "position": [
+      0.2200000000000002,
+      0.22999999999999998,
+      0.0
+     ],
+     "color": "#2B4A6B"
+    },
+    {
+     "type": "panel",
+     "text": "JUL",
+     "position": [
+      0.2200000000000002,
+      0.08,
+      0.27
+     ],
+     "width": 0.37,
+     "height": 0.28,
+     "px": 42,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.45
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.42,
+      0.5
+     ],
+     "position": [
+      0.6600000000000001,
+      0.22999999999999998,
+      0.0
+     ],
+     "color": "#2B4A6B"
+    },
+    {
+     "type": "panel",
+     "text": "AGO",
+     "position": [
+      0.6600000000000001,
+      0.08,
+      0.27
+     ],
+     "width": 0.37,
+     "height": 0.28,
+     "px": 42,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.45
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.42,
+      0.5
+     ],
+     "position": [
+      1.1,
+      0.22999999999999998,
+      0.0
+     ],
+     "color": "#2B4A6B"
+    },
+    {
+     "type": "panel",
+     "text": "SET",
+     "position": [
+      1.1,
+      0.08,
+      0.27
+     ],
+     "width": 0.37,
+     "height": 0.28,
+     "px": 42,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.45
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.42,
+      0.5
+     ],
+     "position": [
+      1.54,
+      0.22999999999999998,
+      0.0
+     ],
+     "color": "#2B4A6B"
+    },
+    {
+     "type": "panel",
+     "text": "OUT",
+     "position": [
+      1.54,
+      0.08,
+      0.27
+     ],
+     "width": 0.37,
+     "height": 0.28,
+     "px": 42,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.45
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.42,
+      0.5
+     ],
+     "position": [
+      1.9800000000000004,
+      0.22999999999999998,
+      0.0
+     ],
+     "color": "#2B4A6B"
+    },
+    {
+     "type": "panel",
+     "text": "NOV",
+     "position": [
+      1.9800000000000004,
+      0.08,
+      0.27
+     ],
+     "width": 0.37,
+     "height": 0.28,
+     "px": 42,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.45
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.42,
+      0.5
+     ],
+     "position": [
+      2.42,
+      0.22999999999999998,
+      0.0
+     ],
+     "color": "#2B4A6B"
+    },
+    {
+     "type": "panel",
+     "text": "DEZ",
+     "position": [
+      2.42,
+      0.08,
+      0.27
+     ],
+     "width": 0.37,
+     "height": 0.28,
+     "px": 42,
+     "background": "#0D1117",
+     "border": false,
+     "glow": 0.45
+    },
+    {
+     "type": "panel",
+     "text": "1751",
+     "position": [
+      0.4,
+      1.0,
+      -0.2
+     ],
+     "width": 1.1,
+     "height": 0.5,
+     "px": 72,
+     "background": "#0D1117",
+     "border": true,
+     "glow": 0.6
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     5.8,
+     2.2
+    ],
+    "color": "#2A313B"
+   },
+   "mood": {
+    "ambient": 0.48,
+    "beam": 0.12,
+    "focus": [
+     0,
+     0.5,
+     0
+    ],
+    "angle": 0.66
+   },
+   "fov": 31,
+   "blur": 1.0
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 71900,
+   "endMs": 79000,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Barras3D",
+     "props": {
+      "altura": 300,
+      "dados": [
+       {
+        "v": 445,
+        "rotulo": "Roma, 46 a.C.",
+        "texto": "445",
+        "cor": "#FF5A50"
+       },
+       {
+        "v": 282,
+        "rotulo": "Inglaterra, 1751",
+        "texto": "282",
+        "cor": "#4C8FD6"
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.53,
+     "scale": 1.25
+    }
+   ]
+  },
+  {
+   "id": "imposto",
+   "sceneType": "photo",
+   "startMs": 79000,
+   "endMs": 85800,
+   "image": "episodes/ano-novo-origem-c08/broll/ladyday.jpg",
+   "credit": {
+    "title": "Lady Day - Old & New Style from George Cruikshank's Steel Etchings to The Comic Almanacks: 1835-1853 (top left)",
+    "author": "George Cruikshank",
+    "source": "Art Institute of Chicago",
+    "site": "Art Institute of Chicago",
+    "license": "CC0",
+    "url": "https://www.artic.edu/artworks/222544",
+    "year": "1845"
+   },
+   "from": {
+    "x": 0.24,
+    "y": 0.25,
+    "scale": 1.9
+   },
+   "to": {
+    "x": 0.76,
+    "y": 0.28,
+    "scale": 2.0
+   }
+  },
+  {
+   "id": "empurra",
+   "sceneType": "motion",
+   "startMs": 85800,
+   "endMs": 90200,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Calendario",
+     "props": {
+      "folhas": [
+       "25/3",
+       "28/3",
+       "31/3",
+       "3/4",
+       "6/4"
+      ],
+      "durMs": 3500,
+      "faixa": "ANO FISCAL"
+     },
+     "x": 0.5,
+     "y": 0.52,
+     "scale": 1.35
+    }
+   ]
+  },
+  {
+   "id": "conta",
+   "sceneType": "photo",
+   "startMs": 90200,
+   "endMs": 94400,
+   "image": "episodes/ano-novo-origem-c08/broll/ladyday.jpg",
+   "credit": {
+    "title": "Lady Day - Old & New Style from George Cruikshank's Steel Etchings to The Comic Almanacks: 1835-1853 (top left)",
+    "author": "George Cruikshank",
+    "source": "Art Institute of Chicago",
+    "site": "Art Institute of Chicago",
+    "license": "CC0",
+    "url": "https://www.artic.edu/artworks/222544",
+    "year": "1845"
+   },
+   "from": {
+    "x": 0.76,
+    "y": 0.72,
+    "scale": 2.4
+   },
+   "to": {
+    "x": 0.76,
+    "y": 0.75,
+    "scale": 1.9
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 5000,
+   "endMs": 8800,
+   "text": "Carlos IX",
+   "eyebrow": "França, 1564",
+   "size": 54
+  },
+  {
+   "startMs": 14700,
+   "endMs": 17000,
+   "text": "Lyon",
+   "eyebrow": "Vista de 1890",
+   "size": 50
+  },
+  {
+   "startMs": 28500,
+   "endMs": 30300,
+   "text": "14 anos",
+   "color": "primary",
+   "size": 64
+  },
+  {
+   "startMs": 30900,
+   "endMs": 36800,
+   "text": "Janeiro abria a folha",
+   "eyebrow": "Tapeçaria do mês de janeiro",
+   "size": 42
+  },
+  {
+   "startMs": 37600,
+   "endMs": 42900,
+   "text": "A lenda",
+   "eyebrow": "Gravura de Cruikshank",
+   "size": 46
+  },
+  {
+   "startMs": 43700,
+   "endMs": 47100,
+   "text": "Dia da Mentira?",
+   "size": 44
+  },
+  {
+   "startMs": 61200,
+   "endMs": 66500,
+   "text": "Inglaterra",
+   "eyebrow": "Londres, século 18",
+   "size": 50
+  },
+  {
+   "startMs": 79500,
+   "endMs": 85500,
+   "text": "6 de abril",
+   "eyebrow": "Imposto de renda britânico",
+   "size": 52
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "clique",
+   "atMs": 2000
+  },
+  {
+   "id": "clique",
+   "atMs": 3100
+  },
+  {
+   "id": "impacto",
+   "atMs": 4900
+  },
+  {
+   "id": "vento",
+   "atMs": 9200,
+   "durationMs": 5000,
+   "volume": 0.5
+  },
+  {
+   "id": "clique",
+   "atMs": 14800
+  },
+  {
+   "id": "clique",
+   "atMs": 18000
+  },
+  {
+   "id": "carimbo",
+   "atMs": 25500
+  },
+  {
+   "id": "impacto",
+   "atMs": 29000
+  },
+  {
+   "id": "passagem",
+   "atMs": 30500
+  },
+  {
+   "id": "impacto",
+   "atMs": 48800,
+   "volume": 0.6
+  },
+  {
+   "id": "impacto",
+   "atMs": 54200,
+   "volume": 0.6
+  },
+  {
+   "id": "carimbo",
+   "atMs": 58800
+  },
+  {
+   "id": "impacto",
+   "atMs": 62300,
+   "volume": 0.6
+  },
+  {
+   "id": "impacto",
+   "atMs": 70100
+  },
+  {
+   "id": "impacto",
+   "atMs": 73900,
+   "volume": 0.6
+  },
+  {
+   "id": "impacto",
+   "atMs": 77500,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 86500
+  },
+  {
+   "id": "clique",
+   "atMs": 87300
+  },
+  {
+   "id": "clique",
+   "atMs": 88100
+  },
+  {
+   "id": "clique",
+   "atMs": 89100
+  },
+  {
+   "id": "impacto",
+   "atMs": 92100,
+   "volume": 0.7
+  }
+ ],
+ "overlays": [],
+ "sfx": []
+}
