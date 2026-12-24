@@ -8,103 +8,64 @@
   "variants": [
     {
       "id": "a",
-      "note": "gatilho: contradição; arquétipo: corte que revela o segredo (loja em cima, cofre embaixo)",
+      "note": "gatilho: escala; arquétipo: prova real (o prédio do Banco Central em Fortaleza × as notas de 50)",
       "background": {
-        "kind": "image",
-        "src": "episodes/tunel-banco-central/imagens/capa_a.jpg",
-        "focus": [
-          0.5,
-          0.5
-        ],
-        "zoom": 1
-      },
-      "lines": [
-        {
-          "text": "R$ 164",
-          "scale": 1.15,
-          "color": "accent"
-        },
-        {
-          "text": "MILHÕES"
-        }
-      ],
-      "tag": {
-        "text": "BANCO CENTRAL"
-      },
-      "layouts": {
-        "16x9": {
-          "anchor": "left",
-          "size": 128,
-          "maxWidth": 0.45,
-          "textOffset": [
-            0,
-            -0.13
-          ],
-          "badge": false,
-          "shade": {
-            "side": "left",
-            "strength": 0.5
-          },
-          "host": {
-            "variant": "detetive",
-            "display": "expression",
-            "expression": "chocado",
-            "at": [
-              0.13,
-              1.0
+        "kind": "split",
+        "at": 0.52,
+        "slant": 0.08,
+        "sides": [
+          {
+            "src": "episodes/tunel-banco-central/imagens/bcf2.jpg",
+            "focus": [
+              0.5,
+              0.45
             ],
-            "height": 0.4,
-            "outline": "surface",
-            "rotate": -4
+            "zoom": 1.05,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/tunel-banco-central/imagens/notas_leque.jpg",
+            "focus": [
+              0.62,
+              0.45
+            ],
+            "zoom": 1.15,
+            "look": "vivo"
           }
-        }
-      }
-    },
-    {
-      "id": "b",
-      "note": "gatilho: escala; arquétipo: vestígio do crime (buraco no cofre)",
-      "background": {
-        "kind": "image",
-        "src": "episodes/tunel-banco-central/imagens/capa_b.jpg",
-        "focus": [
-          0.5,
-          0.5
-        ],
-        "zoom": 1
+        ]
       },
       "lines": [
         {
           "text": "SUMIRAM"
         },
         {
-          "text": "3 TONELADAS",
+          "text": "164 MILHÕES",
           "color": "accent"
         }
       ],
       "tag": {
-        "text": "BANCO CENTRAL"
+        "text": "BANCO CENTRAL",
+        "scale": 0.5
       },
       "layouts": {
         "16x9": {
           "anchor": "left",
-          "size": 112,
-          "maxWidth": 0.6,
+          "size": 138,
+          "maxWidth": 0.8,
           "badge": false,
-          "shade": {
-            "side": "left",
-            "strength": 0.7
-          },
+          "textStyle": "flat",
+          "vignette": 0.2,
           "host": {
-            "variant": "detetive",
             "display": "expression",
+            "outline": "surface",
+            "variant": "detetive",
             "expression": "chocado",
             "at": [
-              0.13,
-              1.0
+              0.5,
+              0.97
             ],
-            "height": 0.4,
-            "outline": "surface",
-            "rotate": -4
+            "height": 0.42,
+            "rotate": -5
           },
           "textOffset": [
             0,
@@ -114,56 +75,122 @@
       }
     },
     {
-      "id": "c",
-      "note": "gatilho: curiosidade; arquétipo: tesouro enterrado",
+      "id": "b",
+      "note": "gatilho: curiosidade; arquétipo: lugar comum com segredo (a esquina do Banco Central em Fortaleza)",
       "background": {
         "kind": "image",
-        "src": "episodes/tunel-banco-central/imagens/capa_c.jpg",
+        "src": "episodes/tunel-banco-central/imagens/bcf3.jpg",
         "focus": [
           0.5,
           0.5
         ],
-        "zoom": 1
+        "zoom": 1.05
       },
       "lines": [
         {
-          "text": "ACHARAM",
-          "color": "accent"
+          "text": "TÚNEL"
         },
         {
-          "text": "NO FUTEBOL"
+          "text": "AQUI?",
+          "color": "accent"
         }
       ],
       "tag": {
-        "text": "FURTO DO BANCO CENTRAL",
-        "scale": 0.55
+        "text": "BANCO CENTRAL",
+        "scale": 0.5
       },
       "layouts": {
         "16x9": {
           "anchor": "left",
-          "size": 112,
-          "maxWidth": 0.6,
-          "textOffset": [
-            0,
-            -0.18
-          ],
+          "size": 180,
+          "maxWidth": 0.62,
           "badge": false,
-          "shade": {
-            "side": "top",
-            "strength": 0.5
-          },
+          "textStyle": "flat",
+          "vignette": 0.2,
           "host": {
-            "variant": "padrao",
             "display": "expression",
+            "outline": "surface",
+            "variant": "detetive",
             "expression": "chocado",
             "at": [
-              0.13,
-              1.0
+              0.86,
+              0.97
             ],
             "height": 0.42,
-            "outline": "surface",
-            "rotate": -4
+            "rotate": 5
+          },
+          "textOffset": [
+            0,
+            -0.06
+          ]
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: contradição; arquétipo: isto × aquilo (bola × dinheiro)",
+      "background": {
+        "kind": "split",
+        "at": 0.5,
+        "slant": 0.08,
+        "sides": [
+          {
+            "src": "episodes/tunel-banco-central/imagens/bola.jpg",
+            "focus": [
+              0.6,
+              0.6
+            ],
+            "zoom": 1.2,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/tunel-banco-central/imagens/notas_leque2.jpg",
+            "focus": [
+              0.4,
+              0.45
+            ],
+            "zoom": 1.15,
+            "look": "vivo"
           }
+        ]
+      },
+      "lines": [
+        {
+          "text": "A BOLA"
+        },
+        {
+          "text": "ENTREGOU",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "FURTO DO BANCO CENTRAL",
+        "scale": 0.42
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 150,
+          "maxWidth": 0.8,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.2,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "detetive",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.97
+            ],
+            "height": 0.42,
+            "rotate": -5
+          },
+          "textOffset": [
+            0,
+            -0.16
+          ]
         }
       }
     }

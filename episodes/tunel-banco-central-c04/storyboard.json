@@ -26,14 +26,14 @@
    "sceneType": "title_card",
    "startMs": 0,
    "endMs": 2100,
-   "layer": 1,
+   "layer": 3,
    "title": "As visitas"
   },
   {
    "id": "porta",
    "sceneType": "maquette",
    "startMs": 2100,
-   "endMs": 6100,
+   "endMs": 6300,
    "camera": [
     {
      "atMs": 1800,
@@ -49,7 +49,7 @@
      ]
     },
     {
-     "atMs": 6400,
+     "atMs": 6600,
      "position": [
       0.2,
       1.1,
@@ -219,10 +219,10 @@
    "reconstruction": true
   },
   {
-   "id": "pf",
+   "id": "depoe",
    "sceneType": "photo",
-   "startMs": 6100,
-   "endMs": 8300,
+   "startMs": 6300,
+   "endMs": 9700,
    "image": "episodes/tunel-banco-central-c04/broll/pf_placa.jpg",
    "credit": {
     "title": "Sede da Polícia Federal, Brasília",
@@ -244,453 +244,38 @@
    }
   },
   {
-   "id": "depoe",
-   "sceneType": "maquette",
-   "startMs": 8300,
-   "endMs": 9600,
-   "camera": [
-    {
-     "atMs": 8000,
-     "position": [
-      -1.4,
-      1.5,
-      5.4
-     ],
-     "target": [
-      0,
-      0.95,
-      0
-     ]
-    },
-    {
-     "atMs": 9900,
-     "position": [
-      0.3,
-      1.4,
-      4.6
-     ],
-     "target": [
-      0,
-      0.95,
-      0
-     ]
-    }
-   ],
-   "objects": [
-    {
-     "type": "model",
-     "model": "furn.table",
-     "position": [
-      0,
-      0.02,
-      0.5
-     ],
-     "height": 0.75,
-     "rotationY": 0
-    },
-    {
-     "type": "model",
-     "model": "lp.blocky_k",
-     "position": [
-      0,
-      0.02,
-      -0.3
-     ],
-     "height": 1.45,
-     "rotationY": 0
-    },
-    {
-     "type": "block",
-     "size": [
-      0.02,
-      0.3,
-      0.02
-     ],
-     "position": [
-      0.35,
-      0.95,
-      0.5
-     ],
-     "color": "#3A3F46",
-     "shape": "cylinder"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.06,
-      0,
-      0
-     ],
-     "position": [
-      0.35,
-      1.12,
-      0.5
-     ],
-     "color": "#1A1D21",
-     "shape": "sphere"
-    }
-   ],
-   "base": {
-    "radius": 2.2,
-    "color": "#242A33"
-   },
-   "mood": {
-    "level": [
-     {
-      "atMs": 5900,
-      "value": 0.9
-     }
-    ],
-    "ambient": 0.2,
-    "beam": 0.28,
-    "focus": [
-     0,
-     0.9,
-     0
-    ]
-   },
-   "fov": 30,
-   "blur": 1.4,
-   "reconstruction": true
-  },
-  {
    "id": "luz",
-   "sceneType": "maquette",
-   "startMs": 9600,
-   "endMs": 15900,
-   "camera": [
-    {
-     "atMs": 9300,
-     "position": [
-      -2.6,
-      1.3,
-      6.2
-     ],
-     "target": [
-      0.3,
-      0.95,
-      0
-     ]
-    },
-    {
-     "atMs": 16200,
-     "position": [
-      -0.6,
-      1.2,
-      5.2
-     ],
-     "target": [
-      0.3,
-      0.95,
-      0
-     ]
-    }
-   ],
-   "objects": [
-    {
-     "type": "block",
-     "size": [
-      2.7,
-      1.62,
-      1.4
-     ],
-     "position": [
-      0,
-      0.83,
-      -0.7
-     ],
-     "color": "#E3CC95"
-    },
-    {
-     "type": "block",
-     "size": [
-      2.86,
-      0.14,
-      1.56
-     ],
-     "position": [
-      0,
-      1.68,
-      -0.7
-     ],
-     "color": "#A9512F"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.56,
-      1.05,
-      0.05
-     ],
-     "position": [
-      0,
-      0.55,
-      0.010000000000000009
-     ],
-     "color": "#5A3A22"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.56,
-      0.6,
-      0.05
-     ],
-     "position": [
-      -0.86,
-      0.85,
-      0.010000000000000009
-     ],
-     "color": "#2C4E63"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.56,
-      0.6,
-      0.05
-     ],
-     "position": [
-      0.86,
-      0.85,
-      0.010000000000000009
-     ],
-     "color": "#2C4E63"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.68,
-      0.07,
-      0.09
-     ],
-     "position": [
-      -0.86,
-      0.52,
-      0.030000000000000027
-     ],
-     "color": "#A9512F"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.68,
-      0.07,
-      0.09
-     ],
-     "position": [
-      0.86,
-      0.52,
-      0.030000000000000027
-     ],
-     "color": "#A9512F"
-    },
-    {
-     "type": "panel",
-     "text": "PS GRAMA SINTÉTICA",
-     "position": [
-      0,
-      1.92,
-      0.040000000000000036
-     ],
-     "width": 2.35,
-     "height": 0.42,
-     "px": 46,
-     "background": "#2E7D3A",
-     "color": "#FFFFFF",
-     "glow": 0.55,
-     "border": true
-    },
-    {
-     "type": "block",
-     "size": [
-      7.0,
-      0.03,
-      1.6
-     ],
-     "position": [
-      0,
-      0.035,
-      1.0
-     ],
-     "color": "#5C6067"
-    },
-    {
-     "type": "model",
-     "model": "lp.blocky_k",
-     "position": [
-      0,
-      0.02,
-      0.2
-     ],
-     "height": 1.0,
-     "rotationY": 0
-    },
-    {
-     "type": "block",
-     "size": [
-      0.085,
-      0.1105,
-      0.15725
-     ],
-     "position": [
-      0,
-      1.077,
-      0.22
-     ],
-     "color": "#2E7D3A",
-     "shape": "cylinder"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.017,
-      0.0255,
-      0.0255
-     ],
-     "position": [
-      0,
-      1.145,
-      0.22
-     ],
-     "color": "#2E7D3A",
-     "shape": "cylinder"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2295,
-      0.02125,
-      0.204
-     ],
-     "position": [
-      0,
-      1.03025,
-      0.40700000000000003
-     ],
-     "color": "#2E7D3A"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.102,
-      0.059500000000000004,
-      0.02
-     ],
-     "position": [
-      0,
-      1.077,
-      0.356
-     ],
-     "color": "#F2EFE8"
-    },
-    {
-     "type": "model",
-     "model": "lp.blocky_b",
-     "position": [
-      3.6,
-      0.02,
-      0.9
-     ],
-     "height": 1.0,
-     "rotationY": -1.2,
-     "moves": [
-      {
-       "atMs": 9600,
-       "position": [
-        3.6,
-        0.02,
-        0.9
-       ]
-      },
-      {
-       "atMs": 11100,
-       "position": [
-        1.1,
-        0.02,
-        0.7
-       ]
-      }
-     ]
-    },
-    {
-     "type": "panel",
-     "text": "LUZ",
-     "position": [
-      1.1,
-      1.35,
-      0.72
-     ],
-     "width": 0.7,
-     "height": 0.26,
-     "px": 50,
-     "background": "#F2C230",
-     "color": "#1A1A1A",
-     "glow": 0.6,
-     "fromMs": 11100,
-     "border": false
-    },
-    {
-     "type": "model",
-     "model": "lp.van",
-     "position": [
-      2.7,
-      0.05,
-      1.2
-     ],
-     "height": 0.9,
-     "rotationY": -1.5708
-    }
-   ],
-   "base": {
-    "shape": "box",
-    "size": [
-     7.4,
-     4.2
-    ],
-    "color": "#2A313B"
+   "sceneType": "photo",
+   "startMs": 9700,
+   "endMs": 16000,
+   "image": "episodes/tunel-banco-central-c04/broll/conta_luz.jpg",
+   "credit": {
+    "title": "Conta de energia elétrica",
+    "author": "Marcello Casal Jr/Agência Brasil",
+    "source": "Agência Brasil",
+    "license": "Republicação livre com crédito",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-01/fevereiro-seguira-com-bandeira-tarifaria-verde-na-conta-de-luz",
+    "year": "2026"
    },
-   "mood": {
-    "key": "#FFE9C8",
-    "rim": "#A9BEDC",
-    "background": "#161B22",
-    "ambient": 0.6,
-    "angle": 0.75,
-    "level": [
-     {
-      "atMs": 9600,
-      "value": 0.9
-     },
-     {
-      "atMs": 12300,
-      "value": 0.9
-     },
-     {
-      "atMs": 12600,
-      "value": 0.3
-     },
-     {
-      "atMs": 14300,
-      "value": 0.3
-     },
-     {
-      "atMs": 14600,
-      "value": 0.9
-     }
-    ]
+   "from": {
+    "x": 0.35,
+    "y": 0.5,
+    "scale": 1.05
    },
-   "fov": 31,
-   "blur": 1.3,
-   "reconstruction": true
+   "to": {
+    "x": 0.4,
+    "y": 0.4,
+    "scale": 1.35
+   }
   },
   {
    "id": "pm",
    "sceneType": "maquette",
-   "startMs": 15900,
-   "endMs": 21500,
+   "startMs": 16000,
+   "endMs": 21600,
    "camera": [
     {
-     "atMs": 15600,
+     "atMs": 15700,
      "position": [
       2.6,
       1.4,
@@ -703,7 +288,7 @@
      ]
     },
     {
-     "atMs": 21800,
+     "atMs": 21900,
      "position": [
       0.5,
       1.3,
@@ -1140,36 +725,61 @@
   {
    "id": "dengue",
    "sceneType": "photo",
-   "startMs": 21500,
-   "endMs": 28500,
-   "image": "episodes/tunel-banco-central-c04/broll/dengue.jpg",
+   "startMs": 21600,
+   "endMs": 26900,
+   "image": "episodes/tunel-banco-central-c04/broll/dengue2.jpg",
    "credit": {
-    "title": "Agente da vigilância ambiental, Brasília",
-    "author": "Marcelo Camargo/Agência Brasil",
+    "title": "Agente da vigilância em saúde, São Paulo",
+    "author": "Fernando Frazão/Agência Brasil",
     "source": "Agência Brasil",
     "license": "Republicação livre com crédito",
-    "url": "https://agenciabrasil.ebc.com.br/foto/2024-02/combate-dengue-no-df-1709224954-0",
-    "year": "2024"
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/sao-paulo-tem-mais-de-58-mil-casos-de-dengue-desde-o-inicio-do-ano",
+    "year": "2026"
    },
    "from": {
-    "x": 0.35,
-    "y": 0.55,
-    "scale": 1.08
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
    },
    "to": {
-    "x": 0.24,
+    "x": 0.35,
+    "y": 0.4,
+    "scale": 1.35
+   }
+  },
+  {
+   "id": "olharam",
+   "sceneType": "photo",
+   "startMs": 26900,
+   "endMs": 30500,
+   "image": "episodes/tunel-banco-central-c04/broll/dengue3.jpg",
+   "credit": {
+    "title": "Busca de focos de dengue, São Paulo",
+    "author": "Fernando Frazão/Agência Brasil",
+    "source": "Agência Brasil",
+    "license": "Republicação livre com crédito",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-07/el-nino-pode-aumentar-casos-de-chikungunya-e-dengue-no-brasil",
+    "year": "2026"
+   },
+   "from": {
+    "x": 0.5,
     "y": 0.5,
-    "scale": 1.5
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.65,
+    "y": 0.5,
+    "scale": 1.35
    }
   },
   {
    "id": "tampa",
    "sceneType": "maquette",
-   "startMs": 28500,
-   "endMs": 36200,
+   "startMs": 30500,
+   "endMs": 36300,
    "camera": [
     {
-     "atMs": 28200,
+     "atMs": 30200,
      "position": [
       -1.9,
       2.6,
@@ -1182,7 +792,7 @@
      ]
     },
     {
-     "atMs": 36500,
+     "atMs": 36600,
      "position": [
       0.6,
       2.0,
@@ -1512,11 +1122,11 @@
   {
    "id": "fiscal",
    "sceneType": "maquette",
-   "startMs": 36200,
-   "endMs": 48300,
+   "startMs": 36300,
+   "endMs": 44300,
    "camera": [
     {
-     "atMs": 35900,
+     "atMs": 36000,
      "position": [
       -2.2,
       1.3,
@@ -1529,7 +1139,7 @@
      ]
     },
     {
-     "atMs": 48600,
+     "atMs": 44600,
      "position": [
       0.9,
       1.2,
@@ -1779,8 +1389,7 @@
      ],
      "color": "#C9743A",
      "rotationY": 0.2,
-     "fromMs": 40500,
-     "untilMs": 48300
+     "fromMs": 40500
     },
     {
      "type": "block",
@@ -1796,8 +1405,7 @@
      ],
      "color": "#C9743A",
      "rotationY": -0.2,
-     "fromMs": 40500,
-     "untilMs": 48300
+     "fromMs": 40500
     },
     {
      "type": "panel",
@@ -1836,13 +1444,45 @@
    "reconstruction": true
   },
   {
+   "id": "versao",
+   "sceneType": "motion",
+   "startMs": 44300,
+   "endMs": 48500,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Dossie",
+     "props": {
+      "codigo": "DEPOIMENTO",
+      "linhas": [
+       {
+        "rotulo": "VALOR:",
+        "valor": "R$ 500"
+       },
+       {
+        "rotulo": "FISCAL:",
+        "valor": "NOME NÃO SEI",
+        "tarja": true
+       }
+      ],
+      "carimbo": "VERSÃO DELE",
+      "carimboMs": 1200
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "reconstruction": true
+  },
+  {
    "id": "cena",
    "sceneType": "maquette",
-   "startMs": 48300,
-   "endMs": 54600,
+   "startMs": 48500,
+   "endMs": 54700,
    "camera": [
     {
-     "atMs": 48000,
+     "atMs": 48200,
      "position": [
       1.9,
       2.4,
@@ -1855,7 +1495,7 @@
      ]
     },
     {
-     "atMs": 54900,
+     "atMs": 55000,
      "position": [
       -1.8,
       2.3,
@@ -3306,317 +2946,222 @@
    "reconstruction": true
   },
   {
+   "id": "ninguem",
+   "sceneType": "photo",
+   "startMs": 54700,
+   "endMs": 60500,
+   "image": "episodes/tunel-banco-central-c04/broll/saude.jpg",
+   "credit": {
+    "title": "Agentes de saúde, Rio de Janeiro",
+    "author": "Tomaz Silva/Agência Brasil",
+    "source": "Agência Brasil",
+    "license": "Republicação livre com crédito",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2023-10/agentes-de-saude-sofrem-com-violencia-nos-territorios-do-pais",
+    "year": "2023"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.25
+   }
+  },
+  {
    "id": "pecas",
-   "sceneType": "maquette",
-   "startMs": 54600,
-   "endMs": 71200,
-   "camera": [
+   "sceneType": "motion",
+   "startMs": 60500,
+   "endMs": 71400,
+   "background": "escuro",
+   "layers": [
     {
-     "atMs": 54300,
-     "position": [
-      -1.6,
-      1.5,
-      7.0
-     ],
-     "target": [
-      0,
-      1.0,
-      0
-     ]
-    },
-    {
-     "atMs": 71500,
-     "position": [
-      0.8,
-      1.5,
-      6.0
-     ],
-     "target": [
-      0,
-      1.0,
-      0
-     ]
-    }
-   ],
-   "objects": [
-    {
-     "type": "model",
-     "model": "lp.blocky_b",
-     "position": [
-      -1.7,
-      0.02,
-      0
-     ],
-     "height": 1.15,
-     "rotationY": 0
-    },
-    {
-     "type": "panel",
-     "text": "CONTA DE LUZ",
-     "position": [
-      -1.7,
-      1.6,
-      0.05
-     ],
-     "width": 1.35,
-     "height": 0.36,
-     "px": 37,
-     "background": "#F2C230",
-     "color": "#1A1A1A",
-     "glow": 0.4,
-     "fromMs": 62700,
-     "border": true
-    },
-    {
-     "type": "light",
-     "position": [
-      -1.7,
-      1.1,
-      1.3
-     ],
-     "color": "#FFE2B8",
-     "intensity": 2.6,
-     "distance": 1.8,
-     "fromMs": 62700
-    },
-    {
-     "type": "model",
-     "model": "lp.blocky_c",
-     "position": [
-      0,
-      0.02,
-      0
-     ],
-     "height": 1.15,
-     "rotationY": 0
-    },
-    {
-     "type": "panel",
-     "text": "ALVARÁ",
-     "position": [
-      0,
-      1.6,
-      0.05
-     ],
-     "width": 1.35,
-     "height": 0.36,
-     "px": 50,
-     "background": "#F2EFE8",
-     "color": "#1A212B",
-     "glow": 0.4,
-     "fromMs": 64800,
-     "border": true
-    },
-    {
-     "type": "light",
-     "position": [
-      0,
-      1.1,
-      1.3
-     ],
-     "color": "#FFE2B8",
-     "intensity": 2.6,
-     "distance": 1.8,
-     "fromMs": 64800
-    },
-    {
-     "type": "model",
-     "model": "lp.blocky_i",
-     "position": [
-      1.7,
-      0.02,
-      0
-     ],
-     "height": 1.15,
-     "rotationY": 0
-    },
-    {
-     "type": "panel",
-     "text": "MOSQUITO",
-     "position": [
-      1.7,
-      1.6,
-      0.05
-     ],
-     "width": 1.35,
-     "height": 0.36,
-     "px": 50,
-     "background": "#3FA35B",
-     "color": "#FFFFFF",
-     "glow": 0.4,
-     "fromMs": 66800,
-     "border": true
-    },
-    {
-     "type": "light",
-     "position": [
-      1.7,
-      1.1,
-      1.3
-     ],
-     "color": "#FFE2B8",
-     "intensity": 2.6,
-     "distance": 1.8,
-     "fromMs": 66800
-    }
-   ],
-   "base": {
-    "shape": "box",
-    "size": [
-     6.6,
-     3.2
-    ],
-    "color": "#2A313B"
-   },
-   "mood": {
-    "level": [
-     {
-      "atMs": 54700,
-      "value": 0.9
+     "piece": "Investigacao",
+     "props": {
+      "pistas": [
+       {
+        "x": 270,
+        "y": 330,
+        "giro": -5,
+        "emMs": 2300,
+        "conteudo": {
+         "$": "camadas",
+         "itens": [
+          {
+           "piece": "FotoImpressa",
+           "props": {
+            "largura": 270,
+            "altura": 220,
+            "presa": "nada",
+            "children": {
+             "$": "foto",
+             "src": "episodes/tunel-banco-central-c04/broll/conta_luz.jpg",
+             "credit": {
+              "title": "Conta de energia elétrica",
+              "author": "Marcello Casal Jr/Agência Brasil",
+              "source": "Agência Brasil",
+              "license": "Republicação livre com crédito",
+              "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-01/fevereiro-seguira-com-bandeira-tarifaria-verde-na-conta-de-luz",
+              "year": "2026"
+             },
+             "x": 0.35,
+             "y": 0.5,
+             "zoom": 1.3
+            },
+            "legenda": "luz"
+           },
+           "x": 0,
+           "y": 0,
+           "scale": 1
+          }
+         ]
+        }
+       },
+       {
+        "x": 640,
+        "y": 380,
+        "giro": 3,
+        "emMs": 4400,
+        "conteudo": {
+         "$": "camadas",
+         "itens": [
+          {
+           "piece": "FotoImpressa",
+           "props": {
+            "largura": 270,
+            "altura": 220,
+            "presa": "nada",
+            "legenda": "prefeitura",
+            "children": {
+             "$": "camadas",
+             "itens": [
+              {
+               "piece": "Carimbo",
+               "props": {
+                "texto": "ALVARÁ",
+                "corpo": 42,
+                "giro": -6,
+                "cor": "#14100B"
+               },
+               "x": 0.105,
+               "y": 0.153,
+               "scale": 1
+              }
+             ]
+            }
+           },
+           "x": 0,
+           "y": 0,
+           "scale": 1
+          }
+         ]
+        }
+       },
+       {
+        "x": 1000,
+        "y": 330,
+        "giro": -3,
+        "emMs": 6400,
+        "conteudo": {
+         "$": "camadas",
+         "itens": [
+          {
+           "piece": "FotoImpressa",
+           "props": {
+            "largura": 270,
+            "altura": 220,
+            "presa": "nada",
+            "children": {
+             "$": "foto",
+             "src": "episodes/tunel-banco-central-c04/broll/dengue3.jpg",
+             "credit": {
+              "title": "Busca de focos de dengue, São Paulo",
+              "author": "Fernando Frazão/Agência Brasil",
+              "source": "Agência Brasil",
+              "license": "Republicação livre com crédito",
+              "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-07/el-nino-pode-aumentar-casos-de-chikungunya-e-dengue-no-brasil",
+              "year": "2026"
+             },
+             "x": 0.65,
+             "y": 0.5,
+             "zoom": 1.3
+            },
+            "legenda": "mosquito"
+           },
+           "x": 0,
+           "y": 0,
+           "scale": 1
+          }
+         ]
+        }
+       }
+      ]
      },
-     {
-      "atMs": 62300,
-      "value": 0.35
-     }
-    ],
-    "ambient": 0.25
-   },
-   "fov": 31,
-   "blur": 1.2
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
   },
   {
    "id": "rosto",
-   "sceneType": "maquette",
-   "startMs": 71200,
-   "endMs": 76700,
-   "camera": [
+   "sceneType": "motion",
+   "startMs": 71400,
+   "endMs": 76800,
+   "background": "escuro",
+   "layers": [
     {
-     "atMs": 70900,
-     "position": [
-      0.9,
-      1.4,
-      4.8
-     ],
-     "target": [
-      0,
-      1.05,
-      0
-     ]
-    },
-    {
-     "atMs": 77000,
-     "position": [
-      -0.1,
-      1.35,
-      3.4
-     ],
-     "target": [
-      0,
-      1.05,
-      0
-     ]
-    }
-   ],
-   "objects": [
-    {
-     "type": "model",
-     "model": "lp.blocky_i",
-     "position": [
-      0,
-      0.02,
-      0
-     ],
-     "height": 1.5,
-     "rotationY": 0
-    },
-    {
-     "type": "light",
-     "position": [
-      0.8,
-      1.6,
-      1.4
-     ],
-     "color": "#FFB35C",
-     "intensity": 3,
-     "distance": 3
-    }
-   ],
-   "base": {
-    "radius": 1.7,
-    "color": "#242A33"
-   },
-   "mood": {
-    "level": [
-     {
-      "atMs": 71100,
-      "value": 0.05
+     "piece": "Olho",
+     "props": {
+      "pisca": [
+       700,
+       1900,
+       3900
+      ],
+      "tamanho": 420,
+      "cor": "#FFB35C"
      },
-     {
-      "atMs": 72300,
-      "value": 0.9
-     }
-    ],
-    "ambient": 0.18,
-    "beam": 0.26
-   },
-   "fov": 29,
-   "blur": 1.5
+     "x": 0.5,
+     "y": 0.46,
+     "scale": 1.5
+    }
+   ]
   },
   {
    "id": "julho",
-   "sceneType": "globe",
-   "startMs": 76700,
-   "endMs": 83000,
-   "camera": [
+   "sceneType": "motion",
+   "startMs": 76800,
+   "endMs": 83100,
+   "background": "escuro",
+   "layers": [
     {
-     "atMs": 76400,
-     "lon": -40,
-     "lat": -6,
-     "alt": 0.6,
-     "tilt": 0.08
-    },
-    {
-     "atMs": 83300,
-     "lon": -38.523,
-     "lat": -3.727,
-     "alt": 0.22,
-     "tilt": 0.3
-    }
-   ],
-   "sun": [
-    {
-     "atMs": 0,
-     "lon": 110,
-     "lat": 10
-    }
-   ],
-   "clouds": [
-    {
-     "atMs": 1900,
-     "value": 0.15
-    }
-   ],
-   "exposure": 1.5,
-   "pins": [
-    {
-     "at": [
-      -38.523,
-      -3.727
-     ],
-     "text": "Fortaleza",
-     "atMs": 77500,
-     "size": 20
+     "piece": "Calendario",
+     "props": {
+      "folhas": [
+       "ABR",
+       "MAI",
+       "JUN",
+       "JUL"
+      ],
+      "durMs": 2300,
+      "faixa": "O PLANO"
+     },
+     "x": 0.5,
+     "y": 0.56,
+     "scale": 1.25
     }
    ]
   },
   {
    "id": "apagao",
    "sceneType": "maquette",
-   "startMs": 83000,
-   "endMs": 89300,
+   "startMs": 83100,
+   "endMs": 87300,
    "camera": [
     {
-     "atMs": 82700,
+     "atMs": 82800,
      "position": [
       0.2,
       0.62,
@@ -3629,7 +3174,7 @@
      ]
     },
     {
-     "atMs": 89600,
+     "atMs": 87600,
      "position": [
       -0.1,
       0.6,
@@ -4010,25 +3555,50 @@
    "fov": 42,
    "blur": 1,
    "reconstruction": true
+  },
+  {
+   "id": "cinco",
+   "sceneType": "motion",
+   "startMs": 87300,
+   "endMs": 89300,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Calendario",
+     "props": {
+      "folhas": [
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "durMs": 700,
+      "faixa": "AGOSTO"
+     },
+     "x": 0.5,
+     "y": 0.56,
+     "scale": 1.25
+    }
+   ]
   }
  ],
  "texts": [
   {
-   "startMs": 6500,
-   "endMs": 9300,
+   "startMs": 6600,
+   "endMs": 9400,
    "text": "O depoimento",
    "eyebrow": "Paulo Sérgio",
    "size": 44
   },
   {
    "startMs": 9900,
-   "endMs": 13500,
+   "endMs": 14200,
    "text": "Visita 1",
    "eyebrow": "Companhia de luz",
    "size": 48
   },
   {
-   "startMs": 16100,
+   "startMs": 16200,
    "endMs": 18500,
    "text": "Visita 2",
    "eyebrow": "Polícia Militar",
@@ -4036,7 +3606,7 @@
   },
   {
    "startMs": 18900,
-   "endMs": 21200,
+   "endMs": 21300,
    "text": "Sem mandado",
    "color": "primary",
    "size": 46
@@ -4045,19 +3615,19 @@
    "startMs": 23000,
    "endMs": 26700,
    "text": "Visitas 3 e 4",
-   "eyebrow": "Foto ilustrativa",
+   "eyebrow": "Saúde e Vigilância",
    "size": 48
   },
   {
-   "startMs": 27000,
-   "endMs": 28400,
+   "startMs": 27100,
+   "endMs": 30200,
    "text": "Entraram",
    "color": "primary",
    "size": 46
   },
   {
    "startMs": 31900,
-   "endMs": 35900,
+   "endMs": 36000,
    "text": "A tampa",
    "size": 48
   },
@@ -4069,78 +3639,56 @@
    "size": 48
   },
   {
-   "startMs": 38800,
-   "endMs": 43800,
+   "startMs": 38900,
+   "endMs": 43900,
    "text": "R$ 500",
    "eyebrow": "Segundo ele",
    "size": 56
   },
   {
-   "startMs": 44300,
-   "endMs": 48000,
-   "text": "Nunca confirmado",
-   "size": 42
-  },
-  {
-   "startMs": 55500,
-   "endMs": 58500,
+   "startMs": 55200,
+   "endMs": 58400,
    "text": "Ninguém notou?",
    "position": "top",
    "size": 40
   },
   {
-   "startMs": 69200,
-   "endMs": 71100,
-   "text": "Cada um viu um pedaço",
-   "position": "top",
-   "size": 38
-  },
-  {
-   "startMs": 71500,
-   "endMs": 76300,
+   "startMs": 72300,
+   "endMs": 76500,
    "text": "Guarde esta pessoa",
    "size": 42
   },
   {
-   "startMs": 77100,
-   "endMs": 79900,
-   "text": "Fim de julho",
-   "eyebrow": "O plano",
-   "size": 46
-  },
-  {
-   "startMs": 87300,
-   "endMs": 88900,
-   "text": "5 de agosto",
-   "eyebrow": "Sexta-feira",
+   "startMs": 84100,
+   "endMs": 87000,
+   "text": "Sem luz",
    "color": "primary",
-   "size": 54
+   "size": 46
   }
  ],
  "sounds": [
   {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
    "id": "impacto",
-   "atMs": 1700,
+   "atMs": 2000,
    "volume": 0.7
   },
   {
    "id": "impacto",
-   "atMs": 2200,
-   "volume": 0.7
-  },
-  {
-   "id": "impacto",
-   "atMs": 2700,
+   "atMs": 2500,
    "volume": 0.7
   },
   {
    "id": "impacto",
    "atMs": 9800,
    "volume": 0.7
-  },
-  {
-   "id": "clique",
-   "atMs": 12500
   },
   {
    "id": "impacto",
@@ -4170,21 +3718,25 @@
    "atMs": 40600
   },
   {
+   "id": "carimbo",
+   "atMs": 45500
+  },
+  {
    "id": "impacto",
    "atMs": 52100,
    "volume": 0.6
   },
   {
    "id": "clique",
-   "atMs": 62700
+   "atMs": 62800
   },
   {
    "id": "clique",
-   "atMs": 64800
+   "atMs": 64900
   },
   {
    "id": "clique",
-   "atMs": 66800
+   "atMs": 66900
   },
   {
    "id": "impacto",
@@ -4196,7 +3748,9 @@
   },
   {
    "id": "impacto",
-   "atMs": 87400
+   "atMs": 87600
   }
- ]
+ ],
+ "overlays": [],
+ "sfx": []
 }

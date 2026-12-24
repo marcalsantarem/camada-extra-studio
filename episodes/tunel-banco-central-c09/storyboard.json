@@ -32,7 +32,7 @@
    "id": "caca",
    "sceneType": "maquette",
    "startMs": 2100,
-   "endMs": 7500,
+   "endMs": 7600,
    "camera": [
     {
      "atMs": 1800,
@@ -48,7 +48,7 @@
      ]
     },
     {
-     "atMs": 7800,
+     "atMs": 7900,
      "position": [
       0.8,
       1.2,
@@ -305,12 +305,12 @@
     "key": "#A8BEE8",
     "rim": "#6E8AC4",
     "background": "#0A0F1A",
-    "ambient": 0.9,
+    "ambient": 1.0,
     "angle": 0.75,
     "level": [
      {
       "atMs": 1900,
-      "value": 0.3
+      "value": 0.4
      }
     ]
    },
@@ -321,41 +321,40 @@
   {
    "id": "sp",
    "sceneType": "photo",
-   "startMs": 7500,
-   "endMs": 12400,
-   "image": "episodes/tunel-banco-central-c09/broll/sp.jpg",
+   "startMs": 7600,
+   "endMs": 18400,
+   "image": "episodes/tunel-banco-central-c09/broll/transito_noite.jpg",
    "credit": {
-    "title": "Vista da cidade de São Paulo",
+    "title": "Trânsito em São Paulo à noite",
     "author": "Paulo Pinto/Agência Brasil",
     "source": "Agência Brasil",
     "license": "Republicação livre com crédito",
-    "url": "https://agenciabrasil.ebc.com.br/foto/2024-10/cidade-de-sao-paulo-1728075210-5",
-    "year": "2024"
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-10/chuva-alaga-ruas-do-centro-e-deixa-um-morto-na-zona-norte-de-sao-paulo",
+    "year": "2026"
    },
    "from": {
+    "x": 0.5,
+    "y": 0.6,
+    "scale": 1.4
+   },
+   "to": {
     "x": 0.45,
     "y": 0.5,
     "scale": 1.05
-   },
-   "to": {
-    "x": 0.55,
-    "y": 0.45,
-    "scale": 1.25
-   },
-   "look": "noite"
+   }
   },
   {
    "id": "boate",
    "sceneType": "maquette",
-   "startMs": 12400,
-   "endMs": 20000,
+   "startMs": 18400,
+   "endMs": 20100,
    "camera": [
     {
-     "atMs": 12100,
+     "atMs": 18100,
      "position": [
-      2.4,
+      2.0,
       1.4,
-      6.6
+      6.2
      ],
      "target": [
       0.1,
@@ -364,11 +363,11 @@
      ]
     },
     {
-     "atMs": 20300,
+     "atMs": 20400,
      "position": [
-      -0.4,
-      1.2,
-      5.4
+      0.8,
+      1.3,
+      5.6
      ],
      "target": [
       0.1,
@@ -420,8 +419,7 @@
      "background": "#1E1B2C",
      "color": "#FF6FB5",
      "glow": 1.6,
-     "border": false,
-     "untilMs": 18500
+     "border": false
     },
     {
      "type": "light",
@@ -432,14 +430,13 @@
      ],
      "color": "#FF6FB5",
      "intensity": 5,
-     "distance": 3,
-     "untilMs": 18500
+     "distance": 3
     },
     {
      "type": "model",
      "model": "lp.suv",
      "position": [
-      4.4,
+      1.8,
       0.02,
       0.9
      ],
@@ -447,17 +444,9 @@
      "rotationY": -1.5708,
      "moves": [
       {
-       "atMs": 12300,
+       "atMs": 17700,
        "position": [
-        4.4,
-        0.02,
-        0.9
-       ]
-      },
-      {
-       "atMs": 14900,
-       "position": [
-        1.5,
+        1.8,
         0.02,
         0.9
        ]
@@ -498,15 +487,7 @@
     "level": [
      {
       "atMs": 11900,
-      "value": 0.5
-     },
-     {
-      "atMs": 18400,
-      "value": 0.5
-     },
-     {
-      "atMs": 18600,
-      "value": 0.12
+      "value": 0.6
      }
     ]
    },
@@ -516,301 +497,29 @@
   },
   {
    "id": "resgate",
-   "sceneType": "maquette",
-   "startMs": 20000,
-   "endMs": 23400,
-   "camera": [
+   "sceneType": "motion",
+   "startMs": 20100,
+   "endMs": 23500,
+   "background": "escuro",
+   "layers": [
     {
-     "atMs": 19700,
-     "position": [
-      -1.3,
-      1.5,
-      4.8
-     ],
-     "target": [
-      0,
-      0.6,
-      0
-     ]
-    },
-    {
-     "atMs": 23700,
-     "position": [
-      0.4,
-      1.3,
-      4.0
-     ],
-     "target": [
-      0,
-      0.6,
-      0
-     ]
+     "piece": "Contador",
+     "props": {
+      "valor": 2,
+      "rotulo": "milhões de resgate",
+      "durMs": 1000,
+      "largura": 520
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.5
     }
-   ],
-   "objects": [
-    {
-     "type": "block",
-     "size": [
-      2.4,
-      0.8,
-      1.0
-     ],
-     "position": [
-      0,
-      0.42,
-      0
-     ],
-     "color": "#3A2C22"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.76,
-      0.496,
-      0.24
-     ],
-     "position": [
-      -0.35,
-      1.068,
-      0
-     ],
-     "color": "#7A4A28"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.048,
-      0.512,
-      0.256
-     ],
-     "position": [
-      -0.5740000000000001,
-      1.068,
-      0
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.048,
-      0.512,
-      0.256
-     ],
-     "position": [
-      -0.12599999999999995,
-      1.068,
-      0
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.20800000000000002,
-      0.04000000000000001,
-      0.048
-     ],
-     "position": [
-      -0.35,
-      1.3639999999999999,
-      0
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.032,
-      0.064,
-      0.048
-     ],
-     "position": [
-      -0.44599999999999995,
-      1.3319999999999999,
-      0
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.032,
-      0.064,
-      0.048
-     ],
-     "position": [
-      -0.254,
-      1.3319999999999999,
-      0
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      0.49999999999999994,
-      0.875,
-      0.1
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     }
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      0.49999999999999994,
-      0.875,
-      0.1
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     }
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      0.49999999999999994,
-      0.99,
-      0.1
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     }
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      0.49999999999999994,
-      0.99,
-      0.1
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     }
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      0.49999999999999994,
-      1.105,
-      0.1
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     }
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      0.49999999999999994,
-      1.105,
-      0.1
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     }
-    },
-    {
-     "type": "light",
-     "position": [
-      0,
-      2.0,
-      0.8
-     ],
-     "color": "#FFB35C",
-     "intensity": 4,
-     "distance": 2.6
-    }
-   ],
-   "base": {
-    "radius": 2.0,
-    "color": "#1B2129"
-   },
-   "mood": {
-    "level": [
-     {
-      "atMs": 19900,
-      "value": 0.3
-     }
-    ],
-    "ambient": 0.2
-   },
-   "fov": 30,
-   "blur": 1.4,
-   "reconstruction": true
+   ]
   },
   {
    "id": "mg",
    "sceneType": "globe",
-   "startMs": 23400,
+   "startMs": 23500,
    "endMs": 31800,
    "camera": [
     {
@@ -853,7 +562,7 @@
      ],
      "text": "São Paulo",
      "atMs": 23700,
-     "size": 20,
+     "size": 21,
      "side": "left"
     },
     {
@@ -863,421 +572,86 @@
      ],
      "text": "Minas Gerais",
      "atMs": 26900,
-     "size": 20
+     "size": 21
     }
    ]
   },
   {
-   "id": "doislados",
-   "sceneType": "maquette",
+   "id": "prender",
+   "sceneType": "photo",
    "startMs": 31800,
-   "endMs": 39700,
-   "camera": [
-    {
-     "atMs": 31500,
-     "position": [
-      -2.4,
-      1.5,
-      7.0
-     ],
-     "target": [
-      0,
-      0.8,
-      0
-     ]
-    },
-    {
-     "atMs": 40000,
-     "position": [
-      1.0,
-      1.4,
-      5.8
-     ],
-     "target": [
-      0,
-      0.8,
-      0
-     ]
-    }
-   ],
-   "objects": [
-    {
-     "type": "model",
-     "model": "lp.blocky_m",
-     "position": [
-      0,
-      0.02,
-      0.3
-     ],
-     "height": 1.0,
-     "rotationY": 0
-    },
-    {
-     "type": "block",
-     "size": [
-      0.475,
-      0.31,
-      0.15
-     ],
-     "position": [
-      0.45,
-      0.175,
-      0.45
-     ],
-     "color": "#7A4A28"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.03,
-      0.32,
-      0.16
-     ],
-     "position": [
-      0.31,
-      0.175,
-      0.45
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.03,
-      0.32,
-      0.16
-     ],
-     "position": [
-      0.5900000000000001,
-      0.175,
-      0.45
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.13,
-      0.025,
-      0.03
-     ],
-     "position": [
-      0.45,
-      0.36000000000000004,
-      0.45
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.02,
-      0.04,
-      0.03
-     ],
-     "position": [
-      0.39,
-      0.34,
-      0.45
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.02,
-      0.04,
-      0.03
-     ],
-     "position": [
-      0.51,
-      0.34,
-      0.45
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "light",
-     "position": [
-      0,
-      1.9,
-      1.2
-     ],
-     "color": "#FFB35C",
-     "intensity": 4,
-     "distance": 2.2
-    },
-    {
-     "type": "model",
-     "model": "lp.police_car",
-     "position": [
-      -2.4,
-      0.02,
-      0.1
-     ],
-     "height": 0.75,
-     "rotationY": 1.5708
-    },
-    {
-     "type": "light",
-     "position": [
-      -2.4,
-      1.2,
-      0.5
-     ],
-     "color": "#3B7BFF",
-     "intensity": 9,
-     "distance": 5,
-     "fromMs": 31600,
-     "untilMs": 32050
-    },
-    {
-     "type": "light",
-     "position": [
-      -2.4,
-      1.2,
-      0.5
-     ],
-     "color": "#FF3B30",
-     "intensity": 9,
-     "distance": 5,
-     "fromMs": 32050,
-     "untilMs": 32500
-    },
-    {
-     "type": "light",
-     "position": [
-      -2.4,
-      1.2,
-      0.5
-     ],
-     "color": "#3B7BFF",
-     "intensity": 9,
-     "distance": 5,
-     "fromMs": 32500,
-     "untilMs": 32950
-    },
-    {
-     "type": "light",
-     "position": [
-      -2.4,
-      1.2,
-      0.5
-     ],
-     "color": "#FF3B30",
-     "intensity": 9,
-     "distance": 5,
-     "fromMs": 32950,
-     "untilMs": 33400
-    },
-    {
-     "type": "light",
-     "position": [
-      -2.4,
-      1.2,
-      0.5
-     ],
-     "color": "#3B7BFF",
-     "intensity": 9,
-     "distance": 5,
-     "fromMs": 33400,
-     "untilMs": 33850
-    },
-    {
-     "type": "light",
-     "position": [
-      -2.4,
-      1.2,
-      0.5
-     ],
-     "color": "#FF3B30",
-     "intensity": 9,
-     "distance": 5,
-     "fromMs": 33850,
-     "untilMs": 34300
-    },
-    {
-     "type": "light",
-     "position": [
-      -2.4,
-      1.2,
-      0.5
-     ],
-     "color": "#3B7BFF",
-     "intensity": 9,
-     "distance": 5,
-     "fromMs": 34300,
-     "untilMs": 34750
-    },
-    {
-     "type": "light",
-     "position": [
-      -2.4,
-      1.2,
-      0.5
-     ],
-     "color": "#FF3B30",
-     "intensity": 9,
-     "distance": 5,
-     "fromMs": 34750,
-     "untilMs": 34900
-    },
-    {
-     "type": "block",
-     "size": [
-      0.13125,
-      0.9800000000000001,
-      0.3325
-     ],
-     "position": [
-      1.7,
-      0.51,
-      -0.3
-     ],
-     "color": "#050608",
-     "shape": "cylinder",
-     "fromMs": 34900
-    },
-    {
-     "type": "block",
-     "size": [
-      0.20125,
-      0,
-      0
-     ],
-     "position": [
-      1.7,
-      1.175,
-      -0.3
-     ],
-     "color": "#050608",
-     "shape": "sphere",
-     "fromMs": 34900
-    },
-    {
-     "type": "block",
-     "size": [
-      0.13125,
-      0.9800000000000001,
-      0.3325
-     ],
-     "position": [
-      2.3,
-      0.51,
-      0.1
-     ],
-     "color": "#050608",
-     "shape": "cylinder",
-     "fromMs": 34900
-    },
-    {
-     "type": "block",
-     "size": [
-      0.20125,
-      0,
-      0
-     ],
-     "position": [
-      2.3,
-      1.175,
-      0.1
-     ],
-     "color": "#050608",
-     "shape": "sphere",
-     "fromMs": 34900
-    },
-    {
-     "type": "block",
-     "size": [
-      0.13125,
-      0.9800000000000001,
-      0.3325
-     ],
-     "position": [
-      2.9,
-      0.51,
-      -0.4
-     ],
-     "color": "#050608",
-     "shape": "cylinder",
-     "fromMs": 34900
-    },
-    {
-     "type": "block",
-     "size": [
-      0.20125,
-      0,
-      0
-     ],
-     "position": [
-      2.9,
-      1.175,
-      -0.4
-     ],
-     "color": "#050608",
-     "shape": "sphere",
-     "fromMs": 34900
-    }
-   ],
-   "base": {
-    "shape": "box",
-    "size": [
-     7.2,
-     3.6
-    ],
-    "color": "#2A313B"
+   "endMs": 34900,
+   "image": "episodes/tunel-banco-central-c09/broll/pf_costas.jpg",
+   "credit": {
+    "title": "Agente da Polícia Federal",
+    "author": "Polícia Federal/divulgação",
+    "source": "Agência Brasil",
+    "license": "Republicação livre com crédito",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pf-prende-investigado-em-11a-fase-da-operacao-compliance-zero",
+    "year": "2026"
    },
-   "mood": {
-    "key": "#A8BEE8",
-    "rim": "#6E8AC4",
-    "background": "#0A0F1A",
-    "ambient": 1.0,
-    "angle": 0.75,
-    "level": [
-     {
-      "atMs": 31600,
-      "value": 0.4
-     }
-    ]
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
    },
-   "fov": 32,
-   "blur": 1.3,
-   "reconstruction": true
+   "to": {
+    "x": 0.4,
+    "y": 0.6,
+    "scale": 1.35
+   }
+  },
+  {
+   "id": "arrancar",
+   "sceneType": "motion",
+   "startMs": 34900,
+   "endMs": 39800,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Suspeitos",
+     "props": {
+      "qtd": 5
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
   },
   {
    "id": "irmao",
    "sceneType": "photo",
-   "startMs": 39700,
-   "endMs": 43100,
-   "image": "episodes/tunel-banco-central-c09/broll/sp.jpg",
+   "startMs": 39800,
+   "endMs": 42600,
+   "image": "episodes/tunel-banco-central-c09/broll/estrada_chuva.jpg",
    "credit": {
-    "title": "Vista da cidade de São Paulo",
-    "author": "Paulo Pinto/Agência Brasil",
+    "title": "Pista sob chuva, Rio de Janeiro",
+    "author": "Fernando Frazão/Agência Brasil",
     "source": "Agência Brasil",
     "license": "Republicação livre com crédito",
-    "url": "https://agenciabrasil.ebc.com.br/foto/2024-10/cidade-de-sao-paulo-1728075210-5",
-    "year": "2024"
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-09/cidade-do-rio-vive-o-setembro-mais-chuvoso-em-quase-30-anos",
+    "year": "2026"
    },
    "from": {
-    "x": 0.7,
-    "y": 0.5,
-    "scale": 1.3
+    "x": 0.3,
+    "y": 0.6,
+    "scale": 1.05
    },
    "to": {
-    "x": 0.5,
-    "y": 0.42,
-    "scale": 1.15
-   },
-   "look": "noite"
+    "x": 0.25,
+    "y": 0.65,
+    "scale": 1.35
+   }
   },
   {
    "id": "tatuzao",
    "sceneType": "maquette",
-   "startMs": 43100,
-   "endMs": 56100,
+   "startMs": 42600,
+   "endMs": 50100,
    "camera": [
     {
-     "atMs": 42800,
+     "atMs": 42300,
      "position": [
       -1.7,
       1.5,
@@ -1290,7 +664,7 @@
      ]
     },
     {
-     "atMs": 56400,
+     "atMs": 50400,
      "position": [
       0.6,
       1.4,
@@ -1535,10 +909,10 @@
     "level": [
      {
       "atMs": 42900,
-      "value": 0.8
+      "value": 0.85
      }
     ],
-    "ambient": 0.3,
+    "ambient": 0.32,
     "beam": 0.2
    },
    "fov": 30,
@@ -1546,13 +920,45 @@
    "reconstruction": true
   },
   {
+   "id": "extorsao",
+   "sceneType": "motion",
+   "startMs": 50100,
+   "endMs": 56200,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Barras3D",
+     "props": {
+      "altura": 280,
+      "dados": [
+       {
+        "v": 2.5,
+        "rotulo": "recebeu",
+        "texto": "2,5 mi",
+        "cor": "#F2C230"
+       },
+       {
+        "v": 1.5,
+        "rotulo": "perdeu",
+        "texto": "1,5 mi",
+        "cor": "#FF5A50"
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.53,
+     "scale": 1.2
+    }
+   ]
+  },
+  {
    "id": "poco",
    "sceneType": "maquette",
-   "startMs": 56100,
-   "endMs": 69600,
+   "startMs": 56200,
+   "endMs": 66300,
    "camera": [
     {
-     "atMs": 55800,
+     "atMs": 55900,
      "position": [
       -2.4,
       2.2,
@@ -1565,7 +971,7 @@
      ]
     },
     {
-     "atMs": 69900,
+     "atMs": 66600,
      "position": [
       0.6,
       2.6,
@@ -1810,11 +1216,11 @@
     "level": [
      {
       "atMs": 55900,
-      "value": 0.5
+      "value": 0.6
      },
      {
-      "atMs": 67900,
-      "value": 0.25
+      "atMs": 65900,
+      "value": 0.35
      }
     ]
    },
@@ -1823,216 +1229,71 @@
    "reconstruction": true
   },
   {
+   "id": "soube",
+   "sceneType": "photo",
+   "startMs": 66300,
+   "endMs": 69700,
+   "image": "episodes/tunel-banco-central-c09/broll/pf_mesa.jpg",
+   "credit": {
+    "title": "Policial federal em investigação",
+    "author": "PF/ Divulgação",
+    "source": "Agência Brasil",
+    "license": "Republicação livre com crédito",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/pf-investiga-esquema-de-lavagem-de-dinheiro-e-fraude-com-criptoativos",
+    "year": "2026"
+   },
+   "from": {
+    "x": 0.3,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.3
+   }
+  },
+  {
    "id": "ultima",
    "sceneType": "title_card",
-   "startMs": 69600,
+   "startMs": 69700,
    "endMs": 71700,
    "layer": 4,
    "title": "O maior perigo"
   },
   {
    "id": "protegia",
-   "sceneType": "maquette",
+   "sceneType": "photo",
    "startMs": 71700,
-   "endMs": 76800,
-   "camera": [
-    {
-     "atMs": 71400,
-     "position": [
-      1.8,
-      1.5,
-      6.6
-     ],
-     "target": [
-      0,
-      1.1,
-      0
-     ]
-    },
-    {
-     "atMs": 77100,
-     "position": [
-      -0.2,
-      1.4,
-      5.6
-     ],
-     "target": [
-      0,
-      1.1,
-      0
-     ]
-    }
-   ],
-   "objects": [
-    {
-     "type": "block",
-     "size": [
-      4.6,
-      2.6,
-      0.3
-     ],
-     "position": [
-      0,
-      1.32,
-      -0.5
-     ],
-     "color": "#59626D"
-    },
-    {
-     "type": "block",
-     "size": [
-      1.05,
-      0.16,
-      1.05
-     ],
-     "position": [
-      0,
-      1.35,
-      -0.3
-     ],
-     "color": "#8C97A3",
-     "shape": "cylinder",
-     "tilt": [
-      {
-       "atMs": 0,
-       "value": 1.5708
-      }
-     ],
-     "rotationY": 1.5708
-    },
-    {
-     "type": "block",
-     "size": [
-      0.86,
-      0.24,
-      0.86
-     ],
-     "position": [
-      0,
-      1.35,
-      -0.3
-     ],
-     "color": "#A9B4BF",
-     "shape": "cylinder",
-     "tilt": [
-      {
-       "atMs": 0,
-       "value": 1.5708
-      }
-     ],
-     "rotationY": 1.5708
-    },
-    {
-     "type": "block",
-     "size": [
-      1.2,
-      0.07,
-      0.07
-     ],
-     "position": [
-      0,
-      1.35,
-      -0.12
-     ],
-     "color": "#D7DDE3",
-     "tilt": [
-      {
-       "atMs": 0,
-       "value": 0.5
-      }
-     ]
-    },
-    {
-     "type": "block",
-     "size": [
-      1.2,
-      0.07,
-      0.07
-     ],
-     "position": [
-      0,
-      1.35,
-      -0.12
-     ],
-     "color": "#D7DDE3",
-     "tilt": [
-      {
-       "atMs": 0,
-       "value": 1.55
-      }
-     ]
-    },
-    {
-     "type": "block",
-     "size": [
-      1.2,
-      0.07,
-      0.07
-     ],
-     "position": [
-      0,
-      1.35,
-      -0.12
-     ],
-     "color": "#D7DDE3",
-     "tilt": [
-      {
-       "atMs": 0,
-       "value": 2.6
-      }
-     ]
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2,
-      0.36,
-      0.2
-     ],
-     "position": [
-      0,
-      1.35,
-      -0.3
-     ],
-     "color": "#39424E",
-     "shape": "cylinder",
-     "tilt": [
-      {
-       "atMs": 0,
-       "value": 1.5708
-      }
-     ],
-     "rotationY": 1.5708
-    }
-   ],
-   "base": {
-    "shape": "box",
-    "size": [
-     5.6,
-     3.0
-    ],
-    "color": "#2A313B"
+   "endMs": 74900,
+   "image": "episodes/tunel-banco-central-c09/broll/cofre_porta.jpg",
+   "credit": {
+    "title": "Porta de cofre do Museu do Banco da Reserva, Wellington (Nova Zelândia)",
+    "author": "Buffy May",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vault_door_-_Reserve_Bank_Museum_-_Wellington,_New_Zealand.jpg",
+    "year": "2015"
    },
-   "mood": {
-    "level": [
-     {
-      "atMs": 71500,
-      "value": 0.9
-     }
-    ],
-    "ambient": 0.35
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.3
    },
-   "fov": 31,
-   "blur": 1.2
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   }
   },
   {
    "id": "fora",
    "sceneType": "maquette",
-   "startMs": 76800,
+   "startMs": 74900,
    "endMs": 80700,
    "camera": [
     {
-     "atMs": 76500,
+     "atMs": 74600,
      "position": [
       -1.4,
       1.5,
@@ -2365,12 +1626,12 @@
     "key": "#A8BEE8",
     "rim": "#6E8AC4",
     "background": "#0A0F1A",
-    "ambient": 0.9,
+    "ambient": 1.0,
     "angle": 0.75,
     "level": [
      {
       "atMs": 76600,
-      "value": 0.3
+      "value": 0.4
      }
     ]
    },
@@ -2381,7 +1642,7 @@
  ],
  "texts": [
   {
-   "startMs": 6000,
+   "startMs": 6200,
    "endMs": 7400,
    "text": "Caça",
    "color": "primary",
@@ -2389,56 +1650,49 @@
   },
   {
    "startMs": 7800,
-   "endMs": 9800,
+   "endMs": 10100,
    "text": "7 de outubro de 2005",
    "size": 42
   },
   {
-   "startMs": 10100,
-   "endMs": 12300,
+   "startMs": 10300,
+   "endMs": 12400,
    "text": "2 meses",
    "eyebrow": "Depois do furto",
    "size": 48
   },
   {
-   "startMs": 12500,
-   "endMs": 15300,
+   "startMs": 12700,
+   "endMs": 16300,
    "text": "Fernandinho",
    "eyebrow": "Segundo a investigação",
    "size": 48
   },
   {
-   "startMs": 20100,
-   "endMs": 22900,
-   "text": "R$ 2 milhões",
-   "eyebrow": "Resgate pago",
-   "size": 52
-  },
-  {
-   "startMs": 28600,
-   "endMs": 31500,
+   "startMs": 28800,
+   "endMs": 31600,
    "text": "Policiais suspeitos",
    "color": "primary",
    "size": 42
   },
   {
-   "startMs": 31900,
+   "startMs": 32100,
    "endMs": 34700,
    "text": "Para prender",
    "eyebrow": "Polícia Federal",
    "size": 42
   },
   {
-   "startMs": 34900,
-   "endMs": 37700,
+   "startMs": 35200,
+   "endMs": 37900,
    "text": "Para arrancar",
    "eyebrow": "Os outros",
    "color": "primary",
    "size": 42
   },
   {
-   "startMs": 39800,
-   "endMs": 42300,
+   "startMs": 39900,
+   "endMs": 42400,
    "text": "O irmão de Alemão",
    "size": 42
   },
@@ -2449,31 +1703,15 @@
    "size": 52
   },
   {
-   "startMs": 50100,
-   "endMs": 52900,
-   "text": "+ R$ 2,5 milhões",
-   "eyebrow": "Recebeu",
-   "size": 46
-  },
-  {
-   "startMs": 53100,
-   "endMs": 55800,
-   "text": "− R$ 1,5 milhão",
-   "position": "top",
-   "eyebrow": "Extorsão",
-   "color": "primary",
-   "size": 46
-  },
-  {
-   "startMs": 56200,
-   "endMs": 59500,
+   "startMs": 56400,
+   "endMs": 59700,
    "text": "Janeiro de 2007",
    "eyebrow": "Grande São Paulo",
    "size": 46
   },
   {
    "startMs": 62500,
-   "endMs": 65700,
+   "endMs": 66000,
    "text": "Um escavador",
    "size": 44
   }
@@ -2481,7 +1719,11 @@
  "sounds": [
   {
    "id": "toque",
-   "atMs": 200
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
   },
   {
    "id": "vento",
@@ -2516,7 +1758,7 @@
   },
   {
    "id": "impacto",
-   "atMs": 34900
+   "atMs": 35000
   },
   {
    "id": "clique",
@@ -2527,9 +1769,14 @@
    "atMs": 47900
   },
   {
+   "id": "impacto",
+   "atMs": 53500,
+   "volume": 0.6
+  },
+  {
    "id": "vento",
-   "atMs": 56300,
-   "durationMs": 12000,
+   "atMs": 56500,
+   "durationMs": 9000,
    "volume": 0.8
   },
   {
@@ -2543,12 +1790,14 @@
   },
   {
    "id": "impacto",
-   "atMs": 74700,
+   "atMs": 71900,
    "volume": 0.6
   },
   {
    "id": "impacto",
    "atMs": 76900
   }
- ]
+ ],
+ "overlays": [],
+ "sfx": []
 }

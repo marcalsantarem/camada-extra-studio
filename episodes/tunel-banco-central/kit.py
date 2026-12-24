@@ -1,35 +1,21 @@
 #!/usr/bin/env python3
-"""Peças e créditos dos storyboards de tunel-banco-central-c01..c10 (usado por build_storyboards.py).
-Todos os tempos são em SEGUNDOS da narração (captions.json); o atraso da cartela entra sozinho."""
-import json, math
+"""Montagem de tunel-banco-central-c01..c10 (usado por build_storyboards.py). Estilo documental + biblioteca de motion graphics.
+Tempos em SEGUNDOS da narração (captions.json); o atraso da cartela entra sozinho. Dentro das peças P(...), ms contados da entrada: use c.r(segundo)."""
+import json, math, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-EP = "tunel-banco-central"
-IMG = ROOT / f"episodes/{EP}/imagens"
-AB = "https://agenciabrasil.ebc.com.br/"
-def cr(t, a, u, y): return dict(title=t, author=a + "/Agência Brasil", source="Agência Brasil", license="Republicação livre com crédito", url=AB + u, year=y)
-CRED = {
-    "bc_predio": cr("Edifício-sede do Banco Central, Brasília", "Marcello Casal Jr", "foto/2020-04/edificio-sede-do-banco-central-brasilia-economia-1586820369", "2020"),
-    "bc_placa": cr("Fachada do Banco Central, Brasília", "Rafa Neddermeyer", "en/foto/2026-12/banco-central-1797699569-4", "2026"),
-    "bc_torre": cr("Prédio do Banco Central, Brasília", "Rafa Neddermeyer", "foto/2023-10/predio-do-banco-central-1698345860", "2023"),
-    "notas50": cr("Cédulas do real", "Marcello Casal Jr", "foto/2020-01/cedulas-do-real-1581286748-2", "2020"),
-    "notas_mao": cr("Cédulas do real", "Marcello Casal Jr", "en/foto/2020-10/realdinheiro-moeda-1602603802", "2020"),
-    "pf_placa": cr("Sede da Polícia Federal, Brasília", "Marcelo Camargo", "foto/2020-05/sede-da-policia-federal-em-brasilia-1588692908", "2020"),
-    "pf_predio": cr("Prédio-sede da Polícia Federal, Brasília", "Marcelo Camargo", "foto/2023-04/predio-sede-da-policia-federal-1682515062-0", "2023"),
-    "bola": cr("Futebol na rua, Rio de Janeiro", "Tânia Rêgo", "direitos-humanos/noticia/2014-06/jovens-de-favela-vizinha-ao-maracana-aproveitam-rua-interditada", "2014"),
-    "sp": cr("Vista da cidade de São Paulo", "Paulo Pinto", "foto/2024-10/cidade-de-sao-paulo-1728075210-5", "2024"),
-    "dengue": cr("Agente da vigilância ambiental, Brasília", "Marcelo Camargo", "foto/2024-02/combate-dengue-no-df-1709224954-0", "2024"),
-    "transito": cr("Trânsito na avenida 23 de Maio, São Paulo", "Rovena Rosa", "foto/2022-06/transito-na-capital-1655309215", "2022"),
-    "justica": cr("Estátua da Justiça, Brasília", "Fabio Rodrigues Pozzebom", "foto/2019-11/estatua-da-justica-supremo-ttribunal-federal-1581292376-0", "2019"),
-    "orelhao": cr("Orelhões", "Rafa Neddermeyer", "geral/noticia/2026-01/orelhoes-serao-extintos-no-brasil-ate-o-fim-de-2028", "2026"),
-}
-def ia(t): return dict(title=t, author="Camada Extra", source="Gemini", site="imagem gerada por IA", license="Gerada para o canal", url="https://gemini.google.com")
-for n, tt in dict(quintal="Mala enterrada no quintal", casa_escura="Casa com janelas tapadas", onca="Onça-pintada").items(): CRED["ia_" + n] = ia(tt)
-(ROOT / f"episodes/{EP}/creditos.json").write_text(json.dumps(CRED, ensure_ascii=False, indent=1) + "\n")
-BR, RED = "#F2EFE8", "#FF5A50"
-FORT = [-38.523, -3.727]
+sys.path.insert(0, str(ROOT / "scripts"))
+from doc_kit import P, boneco, txt, fundo, grupo, caminho, valor, bloco, cil, bola, modelo, luz, placa, AMB, VERM, VERDE, OCRE, OURO, MAD, PEDRA, CHAO
+SLUG = "tunel-banco-central"
+IMG = ROOT / f"episodes/{SLUG}/imagens"
+CRED = json.loads((ROOT / f"episodes/{SLUG}/creditos.json").read_text())
+LONGO = json.loads((ROOT / f"episodes/{SLUG}/longo.json").read_text())
+RED, CY = "#FF5A50", "#7FE3F2"
+BR = "#F2EFE8"
 PELE = ["#5A3A28", "#8A5A3C", "#3E281C", "#B9835C"]
+FORT = [-38.523, -3.727]
+CORES = dict(amarelo="#F2C230", vermelho="#D3342B", rosa="#F08DB0", verde="#3FA35B", azul="#4C8FD6")
 D = 0
 
 
@@ -38,52 +24,60 @@ def lv(*p): return [dict(atMs=k(a), value=v) for a, v in p]
 def T(a, b, t, **x): return dict(startMs=k(a), endMs=k(b), text=t, **x)
 def S(i, a, **x): return dict(id=i, atMs=k(a), **x)
 def gc(*p): return [dict(atMs=k(a), lon=lo, lat=la, alt=al, tilt=ti) for a, lo, la, al, ti in p]
-def pin(at, t, a, **x): return dict(at=at, text=t, atMs=k(a), **{"size": 20, **x})
+def pin(at, t, a, **x): return dict(at=at, text=t, atMs=k(a), **{"size": 21, **x})
+def rota(a, b, *p, cor=AMB): return dict(points=[list(x) for x in p], startMs=k(a), endMs=k(b), color=cor)
+def ate(o, a=None, b=None):
+    x = {**({"fromMs": k(a)} if a is not None else {}), **({"untilMs": k(b)} if b is not None else {})}
+    return [dict(i, **x) for i in o]
+def host(v, pos, *poses, **x): return dict(type="host", variant=v, position=pos, poses=[dict(atMs=k(a), pose=p) for a, p in poses], **x)
+def mv(*p): return [dict(atMs=k(a), position=list(q)) for a, *q in p]
+def coluna(x, z, h=2.3): return modelo("lp.column", [x, .02, z], h)
+def bx(w, d, c=CHAO): return dict(shape="box", size=[w, d], color=c)
+def rd(r, c=CHAO): return dict(radius=r, color=c)
 
 
 class Cap:
-    def __init__(s, n, delay, fim, layers):
+    def __init__(s, n, fim, layers, delay=1.9):
         global D
-        D = delay; s.n, s.d, s.layers, s.fim = n, delay, layers, k(fim)
-        s.sc, s.tx, s.so, s.usadas = [], [], [], {}
-        s.p = f"episodes/{EP}-c{n:02d}/"
-    def add(s, i, b, tipo, **x):
-        a = s.sc[-1]["endMs"] if s.sc else 0
-        s.sc.append(dict(id=i, sceneType=tipo, startMs=a, endMs=b, **x))
+        s.n, s.d = n, int(delay * 1000) if n > 1 else 0; D = s.d
+        s.layers, s.fim = layers, k(fim); s.sc, s.tx, s.so, s.ov, s.fx, s.usadas = [], [], [], [], [], {}
+        s.p, s.tit = f"episodes/{SLUG}-c{n:02d}/", LONGO["capitulos"][n - 1]["titulo"]
+        if n > 1: s.add("cartela", .2, "title_card", layer=4 if n >= 9 else (n - 2) % 3 + 1, title=s.tit); s.so += [dict(id="toque", atMs=250), dict(id="passagem", atMs=1800)]
     def ini(s): return s.sc[-1]["endMs"] if s.sc else 0
-    def cartela(s, layer, t, b=.2, i="cartela"): s.add(i, k(b), "title_card", layer=layer, title=t)
+    def r(s, seg): return max(0, k(seg) - s.ini())
+    def add(s, i, b, tipo, entra=None, **x):
+        if entra: x["enter"] = dict(type=entra) if isinstance(entra, str) else entra
+        s.sc.append(dict(id=i, sceneType=tipo, startMs=s.ini(), endMs=k(b), **x))
     def img(s, f): s.usadas[f] = CRED[f]; return f"{s.p}broll/{f}.jpg"
-    def foto(s, i, b, f, de, ate, **x):
-        if f.startswith("ia_"): x["reconstruction"] = True
-        s.add(i, k(b), "photo", image=s.img(f), credit=CRED[f], **{"from": dict(x=de[0], y=de[1], scale=de[2]), "to": dict(x=ate[0], y=ate[1], scale=ate[2])}, **x)
-    def pagina(s, i, b, f, p, q, t, u):
-        a = s.ini(); s.add(i, k(b), "page", image=s.img(f), credit=CRED[f], camera=[dict(atMs=max(0, a - 300), position=p, target=t), dict(atMs=k(b) + 300, position=q, target=u)])
-    def globo(s, i, b, camera, sol, **x): s.add(i, k(b), "globe", camera=camera, sun=[dict(atMs=0, lon=sol[0], lat=sol[1])], **x)
-    def maq(s, i, b, p, q, t, objs, base=None, mood=None, u=None, **x):
-        a = s.ini(); e = k(b)
-        s.add(i, e, "maquette", camera=[dict(atMs=max(0, a - 300), position=p, target=t), dict(atMs=e + 300, position=q, target=u or t)], objects=objs, **({"base": base} if base else {}), **({"mood": mood} if mood else {}), **x)
+    def fig(s, f, x=.5, y=.5, zoom=1): return {"$": "foto", "src": s.img(f), "credit": CRED[f], "x": x, "y": y, "zoom": zoom}
+    def foto(s, i, b, f, de=(.5, .5, 1.05), ate=(.5, .5, 1.18), **x):
+        s.add(i, b, "photo", image=s.img(f), credit=CRED[f], **{"from": dict(x=de[0], y=de[1], scale=de[2]), "to": dict(x=ate[0], y=ate[1], scale=ate[2])}, **x)
+    def cam(s, b, p, q, t, u=None): return [dict(atMs=max(0, s.ini() - 300), position=p, target=t), dict(atMs=k(b) + 300, position=q, target=u or t)]
+    def pag(s, i, b, f, p, q, t, u=None, **x): s.add(i, b, "page", image=s.img(f), credit=CRED[f], camera=s.cam(b, p, q, t, u), **x)
+    def globo(s, i, b, camera, sol, **x): s.add(i, b, "globe", camera=camera, sun=[dict(atMs=k(v[2]) if len(v) > 2 else 0, lon=v[0], lat=v[1]) for v in (sol if isinstance(sol, list) else [sol])], **x)
+    def maq(s, i, b, p, q, t, objs, base=None, mood=None, u=None, **x): s.add(i, b, "maquette", camera=s.cam(b, p, q, t, u), objects=objs, **({"base": base} if base else {}), **({"mood": mood} if mood else {}), **x)
+    def ficha(s, i, b, cab, rot, letras, fundo=None, **x): s.add(i, b, "sheet", header=cab, label=rot, characters=[dict(text=t, atMs=k(a)) for t, a in letras], **({"background": s.img(fundo)} if fundo else {}), **x)
+    def motion(s, i, b, *camadas, fundo="escuro", **x): s.add(i, b, "motion", background=fundo, layers=list(camadas), **x)
+    def sobre(s, a, b, peca): s.ov.append(dict({q: v for q, v in peca.items() if q not in ("fromMs", "untilMs")}, startMs=k(a), endMs=k(b)))
+    def efeito(s, arq, a, volume=.22): s.fx.append(dict(file=arq, atMs=k(a), volume=volume))
     def salva(s):
-        out = ROOT / s.p; (out / "broll").mkdir(parents=True, exist_ok=True)
-        s.sc[-1]["endMs"] = s.fim
-        tit = json.loads((ROOT / f"episodes/{EP}/longo.json").read_text())["capitulos"][s.n - 1]["titulo"]
-        sb = dict(slug=f"{EP}-c{s.n:02d}", title=tit, formato="documental", badge="HISTORIA", arco="investigacao", durationMs=s.fim,
+        out = ROOT / s.p; (out / "broll").mkdir(parents=True, exist_ok=True); s.sc[-1]["endMs"] = s.fim
+        for x in s.sc:
+            if x.get("enter"): s.so.append(dict(id="passagem", atMs=max(0, x["startMs"] - 250), volume=.8))
+        sb = dict(slug=f"{SLUG}-c{s.n:02d}", title=s.tit, formato="documental", badge="HISTORIA", arco="investigacao", durationMs=s.fim,
                   audio=dict(narration=s.p + "audio/narration.mp3", captions=s.p + "audio/captions.json", delayMs=s.d, ambience=s.p + "audio/ambiente.wav"),
-                  layers=s.layers, scenes=s.sc, texts=s.tx, sounds=s.so)
-        (out / "storyboard.json").write_text(json.dumps(sb, ensure_ascii=False, indent=1) + "\n")
+                  layers=s.layers, scenes=s.sc, texts=s.tx, sounds=s.so, overlays=s.ov, sfx=s.fx)
+        novo, arq = json.dumps(sb, ensure_ascii=False, indent=1) + "\n", out / "storyboard.json"
+        if not arq.exists() or arq.read_text() != novo: arq.write_text(novo)
         (out / "broll/manifest.json").write_text(json.dumps({f + ".jpg": dict(c, file=f"{s.p}broll/{f}.jpg") for f, c in s.usadas.items()}, ensure_ascii=False, indent=1) + "\n")
         for f in s.usadas: (out / "broll" / f"{f}.jpg").write_bytes((IMG / f"{f}.jpg").read_bytes())
 
 
-# ---------------------------------------------------------------- peças
-def ate(o, a=None, b=None):
-    x = {}
-    if a is not None: x["fromMs"] = k(a)
-    if b is not None: x["untilMs"] = k(b)
-    return [dict(i, **x) for i in o]
+# ---------------------------------------------------------------- peças da maquete (vieram da 1ª versão)
+import math
 def anda(o, *ch):
     """desloca um grupo: ch = (segundo, dx, dy, dz)"""
     return [dict(i, moves=[dict(atMs=k(a), position=[i["position"][0] + x, i["position"][1] + y, i["position"][2] + z]) for a, x, y, z in ch]) for i in o]
-def host(v, pos, *poses, **x): return dict(type="host", variant=v, position=pos, poses=[dict(atMs=k(a), pose=p) for a, p in poses], **x)
 def bloco(size, pos, cor, **x): return dict(type="block", size=size, position=pos, color=cor, **x)
 def cil(rt, h, rb, pos, cor, **x): return bloco([rt, h, rb], pos, cor, shape="cylinder", **x)
 def bola(r, pos, cor, **x): return bloco([r, 0, 0], pos, cor, shape="sphere", **x)

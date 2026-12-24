@@ -30,14 +30,14 @@
    "sceneType": "title_card",
    "startMs": 0,
    "endMs": 2100,
-   "layer": 3,
+   "layer": 1,
    "title": "A bola do outro lado do muro"
   },
   {
    "id": "problema",
    "sceneType": "maquette",
    "startMs": 2100,
-   "endMs": 8800,
+   "endMs": 8900,
    "camera": [
     {
      "atMs": 1800,
@@ -53,7 +53,7 @@
      ]
     },
     {
-     "atMs": 9100,
+     "atMs": 9200,
      "position": [
       1.0,
       1.7,
@@ -3190,17 +3190,57 @@
    "blur": 1.2
   },
   {
+   "id": "telefonema",
+   "sceneType": "motion",
+   "startMs": 8900,
+   "endMs": 16600,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Espectro",
+     "props": {
+      "barras": 42,
+      "largura": 620,
+      "altura": 130,
+      "cor": "#FFB35C"
+     },
+     "x": 0.5,
+     "y": 0.34,
+     "scale": 1.4
+    },
+    {
+     "piece": "Baloes",
+     "props": {
+      "largura": 640,
+      "corpo": 44,
+      "itens": [
+       {
+        "texto": "1 quilo de liguinhas",
+        "lado": "e",
+        "emMs": 100
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.68,
+     "scale": 1.3,
+     "fromMs": 2400
+    }
+   ],
+   "reconstruction": true
+  },
+  {
    "id": "liguinhas",
    "sceneType": "maquette",
-   "startMs": 8800,
-   "endMs": 17700,
+   "startMs": 16600,
+   "endMs": 17900,
    "camera": [
     {
-     "atMs": 8500,
+     "atMs": 16300,
      "position": [
-      1.4,
+      1.0,
       1.6,
-      4.6
+      4.4
      ],
      "target": [
       0,
@@ -3209,11 +3249,11 @@
      ]
     },
     {
-     "atMs": 18000,
+     "atMs": 18200,
      "position": [
-      -0.6,
-      1.4,
-      3.6
+      0.4,
+      1.5,
+      4.0
      ],
      "target": [
       0,
@@ -3943,138 +3983,6 @@
      "color": "#BFF0FF",
      "glow": 0.9,
      "border": false
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      1.3,
-      0.075,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     }
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      1.3,
-      0.075,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     }
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      1.3,
-      0.19,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     }
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      1.3,
-      0.19,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     }
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      1.3,
-      0.30500000000000005,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     }
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      1.3,
-      0.30500000000000005,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     }
     }
    ],
    "base": {
@@ -4085,9 +3993,10 @@
     "level": [
      {
       "atMs": 8600,
-      "value": 0.85
+      "value": 0.9
      }
-    ]
+    ],
+    "ambient": 0.35
    },
    "fov": 30,
    "blur": 1.4,
@@ -4095,66 +4004,37 @@
   },
   {
    "id": "mondubim",
-   "sceneType": "globe",
-   "startMs": 17700,
-   "endMs": 24200,
-   "camera": [
-    {
-     "atMs": 17400,
-     "lon": -39.4,
-     "lat": -4.6,
-     "alt": 0.5,
-     "tilt": 0.08
-    },
-    {
-     "atMs": 21400,
-     "lon": -38.523,
-     "lat": -3.76,
-     "alt": 0.2,
-     "tilt": 0.25
-    },
-    {
-     "atMs": 24500,
-     "lon": -38.58,
-     "lat": -3.81,
-     "alt": 0.14,
-     "tilt": 0.35
-    }
-   ],
-   "sun": [
-    {
-     "atMs": 0,
-     "lon": 110,
-     "lat": 10
-    }
-   ],
-   "clouds": [
-    {
-     "atMs": 1900,
-     "value": 0.1
-    }
-   ],
-   "exposure": 1.5,
-   "pins": [
-    {
-     "at": [
-      -38.58,
-      -3.81
-     ],
-     "text": "Mondubim",
-     "atMs": 21500,
-     "size": 20
-    }
-   ]
+   "sceneType": "photo",
+   "startMs": 17900,
+   "endMs": 24300,
+   "image": "episodes/tunel-banco-central-c08/broll/pf_viatura.jpg",
+   "credit": {
+    "title": "Viaturas da Polícia Federal",
+    "author": "Polícia Federal/divulgação",
+    "source": "Agência Brasil",
+    "license": "Republicação livre com crédito",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2024-08/policia-combate-lavagem-de-dinheiro-de-mafia-italiana-no-brasil",
+    "year": "2024"
+   },
+   "from": {
+    "x": 0.4,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.35,
+    "y": 0.5,
+    "scale": 1.35
+   }
   },
   {
    "id": "cama",
    "sceneType": "maquette",
-   "startMs": 24200,
-   "endMs": 35300,
+   "startMs": 24300,
+   "endMs": 31300,
    "camera": [
     {
-     "atMs": 23900,
+     "atMs": 24000,
      "position": [
       2.2,
       2.0,
@@ -4167,7 +4047,7 @@
      ]
     },
     {
-     "atMs": 35600,
+     "atMs": 31600,
      "position": [
       -0.7,
       2.2,
@@ -4588,13 +4468,38 @@
    "reconstruction": true
   },
   {
+   "id": "preso",
+   "sceneType": "photo",
+   "startMs": 31300,
+   "endMs": 35600,
+   "image": "episodes/tunel-banco-central-c08/broll/pf_entrada.jpg",
+   "credit": {
+    "title": "Operação da Polícia Federal e da Receita",
+    "author": "Receita Federal/divulgação",
+    "source": "Agência Brasil",
+    "license": "Republicação livre com crédito",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/operacao-da-pf-receita-e-mpf-combate-garimpo-ilegal-em-mato-grosso",
+    "year": "2026"
+   },
+   "from": {
+    "x": 0.6,
+    "y": 0.45,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.65,
+    "y": 0.45,
+    "scale": 1.35
+   }
+  },
+  {
    "id": "cavando",
    "sceneType": "maquette",
-   "startMs": 35300,
-   "endMs": 40200,
+   "startMs": 35600,
+   "endMs": 40300,
    "camera": [
     {
-     "atMs": 35000,
+     "atMs": 35300,
      "position": [
       -2.0,
       1.4,
@@ -4607,7 +4512,7 @@
      ]
     },
     {
-     "atMs": 40500,
+     "atMs": 40600,
      "position": [
       0.6,
       1.3,
@@ -4857,8 +4762,8 @@
   {
    "id": "brasil",
    "sceneType": "globe",
-   "startMs": 40200,
-   "endMs": 47300,
+   "startMs": 40300,
+   "endMs": 47500,
    "camera": [
     {
      "atMs": 39900,
@@ -4906,8 +4811,8 @@
       -15.8
      ],
      "text": "Brasília",
-     "atMs": 40500,
-     "size": 20,
+     "atMs": 40700,
+     "size": 21,
      "side": "left"
     },
     {
@@ -4917,44 +4822,19 @@
      ],
      "text": "Natal",
      "atMs": 44500,
-     "size": 20,
+     "size": 21,
      "side": "left"
     }
    ]
   },
   {
-   "id": "jogo",
-   "sceneType": "photo",
-   "startMs": 47300,
-   "endMs": 48900,
-   "image": "episodes/tunel-banco-central-c08/broll/bola.jpg",
-   "credit": {
-    "title": "Futebol na rua, Rio de Janeiro",
-    "author": "Tânia Rêgo/Agência Brasil",
-    "source": "Agência Brasil",
-    "license": "Republicação livre com crédito",
-    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2014-06/jovens-de-favela-vizinha-ao-maracana-aproveitam-rua-interditada",
-    "year": "2014"
-   },
-   "from": {
-    "x": 0.55,
-    "y": 0.55,
-    "scale": 1.15
-   },
-   "to": {
-    "x": 0.6,
-    "y": 0.78,
-    "scale": 1.8
-   }
-  },
-  {
    "id": "muro",
    "sceneType": "maquette",
-   "startMs": 48900,
-   "endMs": 54100,
+   "startMs": 47500,
+   "endMs": 53900,
    "camera": [
     {
-     "atMs": 48600,
+     "atMs": 47200,
      "position": [
       -2.0,
       1.5,
@@ -4967,7 +4847,7 @@
      ]
     },
     {
-     "atMs": 54400,
+     "atMs": 54200,
      "position": [
       0.4,
       1.6,
@@ -5449,11 +5329,11 @@
   {
    "id": "mala",
    "sceneType": "maquette",
-   "startMs": 54100,
-   "endMs": 61100,
+   "startMs": 53900,
+   "endMs": 61200,
    "camera": [
     {
-     "atMs": 53800,
+     "atMs": 53600,
      "position": [
       1.8,
       1.5,
@@ -5466,7 +5346,7 @@
      ]
     },
     {
-     "atMs": 61400,
+     "atMs": 61500,
      "position": [
       -0.3,
       1.3,
@@ -6039,279 +5919,68 @@
    "reconstruction": true
   },
   {
-   "id": "heroi",
-   "sceneType": "maquette",
-   "startMs": 61100,
-   "endMs": 66200,
-   "camera": [
+   "id": "quem",
+   "sceneType": "motion",
+   "startMs": 61200,
+   "endMs": 64600,
+   "background": "papel",
+   "layers": [
     {
-     "atMs": 60800,
-     "position": [
-      -1.5,
-      1.3,
-      5.0
-     ],
-     "target": [
-      0,
-      0.95,
-      0
-     ]
-    },
-    {
-     "atMs": 66500,
-     "position": [
-      0.3,
-      1.2,
-      3.8
-     ],
-     "target": [
-      0,
-      0.95,
-      0
-     ]
-    }
-   ],
-   "objects": [
-    {
-     "type": "block",
-     "size": [
-      0.5,
-      0.7,
-      0.62
-     ],
-     "position": [
-      0,
-      0.37,
-      0
-     ],
-     "color": "#20262E",
-     "shape": "cylinder"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.42,
-      0.06,
-      0.5
-     ],
-     "position": [
-      0,
-      0.75,
-      0
-     ],
-     "color": "#E2B84A",
-     "shape": "cylinder"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.34,
-      0,
-      0
-     ],
-     "position": [
-      0,
-      1.12,
-      0
-     ],
-     "color": "#F4F1EA",
-     "shape": "sphere"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.12,
-      0,
-      0
-     ],
-     "position": [
-      0.0,
-      1.12,
-      0.26
-     ],
-     "color": "#1A1D21",
-     "shape": "sphere"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.12,
-      0,
-      0
-     ],
-     "position": [
-      0.24111952091222166,
-      1.1459566883281753,
-      0.09374234350652144
-     ],
-     "color": "#1A1D21",
-     "shape": "sphere"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.12,
-      0,
-      0
-     ],
-     "position": [
-      -0.24111952091222166,
-      1.1459566883281753,
-      0.09374234350652144
-     ],
-     "color": "#1A1D21",
-     "shape": "sphere"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.12,
-      0,
-      0
-     ],
-     "position": [
-      0.08539517437540775,
-      1.3314880312452373,
-      0.1248217802845613
-     ],
-     "color": "#1A1D21",
-     "shape": "sphere"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.12,
-      0,
-      0
-     ],
-     "position": [
-      -0.08539517437540775,
-      1.3314880312452373,
-      0.1248217802845613
-     ],
-     "color": "#1A1D21",
-     "shape": "sphere"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.12,
-      0,
-      0
-     ],
-     "position": [
-      0.10228145189514186,
-      0.9334874163661242,
-      0.14950438369639274
-     ],
-     "color": "#1A1D21",
-     "shape": "sphere"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.12,
-      0,
-      0
-     ],
-     "position": [
-      -0.10228145189514186,
-      0.9334874163661242,
-      0.14950438369639274
-     ],
-     "color": "#1A1D21",
-     "shape": "sphere"
-    },
-    {
-     "type": "host",
-     "variant": "detetive",
-     "position": [
-      -1.5,
-      0.02,
-      -0.2
-     ],
-     "poses": [
-      {
-       "atMs": 1900,
-       "pose": "parado"
-      },
-      {
-       "atMs": 64900,
-       "pose": "apontando"
-      }
-     ],
-     "scale": 0.7,
-     "lit": 0.08
-    },
-    {
-     "type": "host",
-     "variant": "cientista",
-     "position": [
-      1.5,
-      0.02,
-      -0.2
-     ],
-     "poses": [
-      {
-       "atMs": 1900,
-       "pose": "parado"
-      }
-     ],
-     "scale": 0.7,
-     "lit": 0.08,
-     "flip": true
-    },
-    {
-     "type": "light",
-     "position": [
-      0,
-      2.2,
-      1.1
-     ],
-     "color": "#FFB35C",
-     "intensity": 6,
-     "distance": 2.6,
-     "fromMs": 64700
-    }
-   ],
-   "base": {
-    "radius": 2.3,
-    "color": "#242A33"
-   },
-   "mood": {
-    "level": [
-     {
-      "atMs": 60900,
-      "value": 0.5
+     "piece": "ListaRiscada",
+     "props": {
+      "largura": 460,
+      "itens": [
+       {
+        "texto": "Perícia",
+        "emMs": 50,
+        "riscaMs": 1100
+       },
+       {
+        "texto": "Escuta",
+        "emMs": 1900,
+        "riscaMs": 2800
+       }
+      ]
      },
-     {
-      "atMs": 64300,
-      "value": 0.15
-     },
-     {
-      "atMs": 64900,
-      "value": 1.2
-     }
-    ],
-    "ambient": 0.22,
-    "beam": 0.28,
-    "focus": [
-     0,
-     1,
-     0
-    ]
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.45
+    }
+   ]
+  },
+  {
+   "id": "bola",
+   "sceneType": "photo",
+   "startMs": 64600,
+   "endMs": 66300,
+   "image": "episodes/tunel-banco-central-c08/broll/bola.jpg",
+   "credit": {
+    "title": "Futebol na rua, Rio de Janeiro",
+    "author": "Tânia Rêgo/Agência Brasil",
+    "source": "Agência Brasil",
+    "license": "Republicação livre com crédito",
+    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2014-06/jovens-de-favela-vizinha-ao-maracana-aproveitam-rua-interditada",
+    "year": "2014"
    },
-   "fov": 31,
-   "blur": 1.2
+   "from": {
+    "x": 0.6,
+    "y": 0.75,
+    "scale": 1.35
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.8,
+    "scale": 1.9
+   }
   },
   {
    "id": "compras",
    "sceneType": "maquette",
-   "startMs": 66200,
-   "endMs": 75500,
+   "startMs": 66300,
+   "endMs": 73900,
    "camera": [
     {
-     "atMs": 65900,
+     "atMs": 66000,
      "position": [
       -2.8,
       2.0,
@@ -6324,7 +5993,7 @@
      ]
     },
     {
-     "atMs": 75800,
+     "atMs": 74200,
      "position": [
       1.6,
       1.8,
@@ -6631,2516 +6300,133 @@
   },
   {
    "id": "leilao",
-   "sceneType": "maquette",
-   "startMs": 75500,
-   "endMs": 84100,
-   "camera": [
+   "sceneType": "motion",
+   "startMs": 73900,
+   "endMs": 81200,
+   "background": "escuro",
+   "layers": [
     {
-     "atMs": 75200,
-     "position": [
-      1.8,
-      1.6,
-      6.4
-     ],
-     "target": [
-      0,
-      1.0,
-      0
-     ]
-    },
-    {
-     "atMs": 84400,
-     "position": [
-      -0.6,
-      1.6,
-      5.6
-     ],
-     "target": [
-      0,
-      1.0,
-      0
-     ]
+     "piece": "Barras3D",
+     "props": {
+      "altura": 280,
+      "dados": [
+       {
+        "v": 10,
+        "rotulo": "valia",
+        "texto": "10",
+        "cor": "#4C8FD6"
+       },
+       {
+        "v": 30,
+        "rotulo": "pagou",
+        "texto": "30",
+        "cor": "#F2C230"
+       },
+       {
+        "v": 5,
+        "rotulo": "leilão",
+        "texto": "5",
+        "cor": "#FF5A50"
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.53,
+     "scale": 1.2
     }
-   ],
-   "objects": [
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -1.9,
-      0.075,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 75700
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -1.9,
-      0.075,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 75700
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -1.9,
-      0.075,
-      -0.25
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 75700
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -1.9,
-      0.075,
-      -0.25
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 75700
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -1.9,
-      0.19,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 75700
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -1.9,
-      0.19,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 75700
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -1.9,
-      0.19,
-      -0.25
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 75700
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -1.9,
-      0.19,
-      -0.25
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 75700
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -1.9,
-      0.30500000000000005,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 75700
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -1.9,
-      0.30500000000000005,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 75700
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -1.9,
-      0.30500000000000005,
-      -0.25
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 75700
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -1.9,
-      0.30500000000000005,
-      -0.25
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 75700
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -1.9,
-      0.42000000000000004,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 75700
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -1.9,
-      0.42000000000000004,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 75700
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -1.9,
-      0.42000000000000004,
-      -0.25
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 75700
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -1.9,
-      0.42000000000000004,
-      -0.25
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 75700
-    },
-    {
-     "type": "panel",
-     "text": "VALE 10",
-     "position": [
-      -1.7,
-      0.78,
-      0.1
-     ],
-     "width": 1.2,
-     "height": 0.34,
-     "px": 50,
-     "background": "#F2EFE8",
-     "color": "#1A212B",
-     "glow": 0.5,
-     "border": true,
-     "fromMs": 75700
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      0.075,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      0.075,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      0.075,
-      -0.25
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      0.075,
-      -0.25
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      0.19,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      0.19,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      0.19,
-      -0.25
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      0.19,
-      -0.25
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      0.30500000000000005,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      0.30500000000000005,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      0.30500000000000005,
-      -0.25
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      0.30500000000000005,
-      -0.25
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      0.42000000000000004,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      0.42000000000000004,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      0.42000000000000004,
-      -0.25
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      0.42000000000000004,
-      -0.25
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      0.535,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      0.535,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      0.535,
-      -0.25
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      0.535,
-      -0.25
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      0.6500000000000001,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      0.6500000000000001,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      0.6500000000000001,
-      -0.25
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      0.6500000000000001,
-      -0.25
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      0.7650000000000001,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      0.7650000000000001,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      0.7650000000000001,
-      -0.25
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      0.7650000000000001,
-      -0.25
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      0.8800000000000001,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      0.8800000000000001,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      0.8800000000000001,
-      -0.25
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      0.8800000000000001,
-      -0.25
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      0.9950000000000001,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      0.9950000000000001,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      0.9950000000000001,
-      -0.25
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      0.9950000000000001,
-      -0.25
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      1.11,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      1.11,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      1.11,
-      -0.25
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      1.11,
-      -0.25
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      1.225,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      1.225,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      1.225,
-      -0.25
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      1.225,
-      -0.25
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      1.34,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      1.34,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      -0.2,
-      1.34,
-      -0.25
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      -0.2,
-      1.34,
-      -0.25
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 77000
-    },
-    {
-     "type": "panel",
-     "text": "PAGA 30",
-     "position": [
-      0,
-      1.7000000000000002,
-      0.1
-     ],
-     "width": 1.2,
-     "height": 0.34,
-     "px": 50,
-     "background": "#F2EFE8",
-     "color": "#1A212B",
-     "glow": 0.5,
-     "border": true,
-     "fromMs": 77000
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      1.5,
-      0.075,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 78900
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      1.5,
-      0.075,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 78900
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      1.5,
-      0.075,
-      -0.25
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 78900
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      1.5,
-      0.075,
-      -0.25
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 78900
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      1.5,
-      0.19,
-      0.0
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 78900
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      1.5,
-      0.19,
-      0.0
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 78900
-    },
-    {
-     "type": "block",
-     "size": [
-      0.36,
-      0.1,
-      0.21
-     ],
-     "position": [
-      1.5,
-      0.19,
-      -0.25
-     ],
-     "color": "#C9743A",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 78900
-    },
-    {
-     "type": "block",
-     "size": [
-      0.07,
-      0.106,
-      0.216
-     ],
-     "position": [
-      1.5,
-      0.19,
-      -0.25
-     ],
-     "color": "#EADFC8",
-     "repeat": {
-      "count": 2,
-      "step": [
-       0.4,
-       0,
-       0
-      ]
-     },
-     "fromMs": 78900
-    },
-    {
-     "type": "panel",
-     "text": "LEILÃO 5",
-     "position": [
-      1.7,
-      0.55,
-      0.1
-     ],
-     "width": 1.2,
-     "height": 0.34,
-     "px": 48,
-     "background": "#B3261E",
-     "color": "#FFFFFF",
-     "glow": 0.5,
-     "border": true,
-     "fromMs": 78900
-    }
-   ],
-   "base": {
-    "shape": "box",
-    "size": [
-     6.4,
-     3.0
-    ],
-    "color": "#2A313B"
+   ]
+  },
+  {
+   "id": "trapalhoes",
+   "sceneType": "photo",
+   "startMs": 81200,
+   "endMs": 84400,
+   "image": "episodes/tunel-banco-central-c08/broll/algemas.jpg",
+   "credit": {
+    "title": "Algemas da Polícia Federal, Brasília",
+    "author": "Antonio Cruz/Agência Brasil",
+    "source": "Agência Brasil",
+    "license": "Republicação livre com crédito",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2014-02/agentes-da-policia-federal-marcam-paralisacao-para-proxima-terca-feira",
+    "year": "2014"
    },
-   "mood": {
-    "level": [
-     {
-      "atMs": 74900,
-      "value": 0.85
-     }
-    ]
+   "from": {
+    "x": 0.25,
+    "y": 0.3,
+    "scale": 1.5
    },
-   "fov": 31,
-   "blur": 1.2
+   "to": {
+    "x": 0.3,
+    "y": 0.3,
+    "scale": 1.25
+   }
   },
   {
    "id": "homens",
-   "sceneType": "maquette",
-   "startMs": 84100,
+   "sceneType": "photo",
+   "startMs": 84400,
+   "endMs": 91000,
+   "image": "episodes/tunel-banco-central-c08/broll/chuva.jpg",
+   "credit": {
+    "title": "Chuva em São Paulo",
+    "author": "Paulo Pinto/Agência Brasil",
+    "source": "Agência Brasil",
+    "license": "Republicação livre com crédito",
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-10/cidade-de-sao-paulo-tera-mais-chuvas-nesta-sexta-feira",
+    "year": "2026"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.3
+   }
+  },
+  {
+   "id": "percebeu",
+   "sceneType": "motion",
+   "startMs": 91000,
    "endMs": 93800,
-   "camera": [
+   "background": "escuro",
+   "layers": [
     {
-     "atMs": 83800,
-     "position": [
-      -2.4,
-      1.4,
-      6.8
-     ],
-     "target": [
-      0,
-      0.7,
-      0
-     ]
-    },
-    {
-     "atMs": 94100,
-     "position": [
-      1.4,
-      1.3,
-      5.8
-     ],
-     "target": [
-      0,
-      0.7,
-      0
-     ]
-    }
-   ],
-   "objects": [
-    {
-     "type": "model",
-     "model": "lp.blocky_f",
-     "position": [
-      -2.5,
-      0.02,
-      0.2
-     ],
-     "height": 1.05,
-     "rotationY": 0.2
-    },
-    {
-     "type": "model",
-     "model": "lp.blocky_k",
-     "position": [
-      -1.5,
-      0.02,
-      -0.3
-     ],
-     "height": 1.05,
-     "rotationY": 0.2
-    },
-    {
-     "type": "model",
-     "model": "lp.blocky_c",
-     "position": [
-      -0.5,
-      0.02,
-      0.2
-     ],
-     "height": 1.05,
-     "rotationY": 0.2
-    },
-    {
-     "type": "model",
-     "model": "lp.blocky_m",
-     "position": [
-      0.5,
-      0.02,
-      -0.3
-     ],
-     "height": 1.05,
-     "rotationY": 0.2
-    },
-    {
-     "type": "model",
-     "model": "lp.blocky_f",
-     "position": [
-      1.5,
-      0.02,
-      0.2
-     ],
-     "height": 1.05,
-     "rotationY": 0.2
-    },
-    {
-     "type": "model",
-     "model": "lp.blocky_k",
-     "position": [
-      2.5,
-      0.02,
-      -0.3
-     ],
-     "height": 1.05,
-     "rotationY": 0.2
-    },
-    {
-     "type": "block",
-     "size": [
-      0.39899999999999997,
-      0.26039999999999996,
-      0.126
-     ],
-     "position": [
-      -2.15,
-      0.15019999999999997,
-      0.4
-     ],
-     "color": "#7A4A28"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.025199999999999997,
-      0.2688,
-      0.1344
-     ],
-     "position": [
-      -2.2676,
-      0.15019999999999997,
-      0.4
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.025199999999999997,
-      0.2688,
-      0.1344
-     ],
-     "position": [
-      -2.0324,
-      0.15019999999999997,
-      0.4
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.1092,
-      0.021,
-      0.025199999999999997
-     ],
-     "position": [
-      -2.15,
-      0.30560000000000004,
-      0.4
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0168,
-      0.0336,
-      0.025199999999999997
-     ],
-     "position": [
-      -2.2003999999999997,
-      0.2888,
-      0.4
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0168,
-      0.0336,
-      0.025199999999999997
-     ],
-     "position": [
-      -2.0996,
-      0.2888,
-      0.4
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.39899999999999997,
-      0.26039999999999996,
-      0.126
-     ],
-     "position": [
-      -1.15,
-      0.15019999999999997,
-      -0.09999999999999998
-     ],
-     "color": "#7A4A28"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.025199999999999997,
-      0.2688,
-      0.1344
-     ],
-     "position": [
-      -1.2675999999999998,
-      0.15019999999999997,
-      -0.09999999999999998
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.025199999999999997,
-      0.2688,
-      0.1344
-     ],
-     "position": [
-      -1.0324,
-      0.15019999999999997,
-      -0.09999999999999998
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.1092,
-      0.021,
-      0.025199999999999997
-     ],
-     "position": [
-      -1.15,
-      0.30560000000000004,
-      -0.09999999999999998
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0168,
-      0.0336,
-      0.025199999999999997
-     ],
-     "position": [
-      -1.2004,
-      0.2888,
-      -0.09999999999999998
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0168,
-      0.0336,
-      0.025199999999999997
-     ],
-     "position": [
-      -1.0996,
-      0.2888,
-      -0.09999999999999998
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.39899999999999997,
-      0.26039999999999996,
-      0.126
-     ],
-     "position": [
-      -0.1499999999999999,
-      0.15019999999999997,
-      0.4
-     ],
-     "color": "#7A4A28"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.025199999999999997,
-      0.2688,
-      0.1344
-     ],
-     "position": [
-      -0.26759999999999995,
-      0.15019999999999997,
-      0.4
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.025199999999999997,
-      0.2688,
-      0.1344
-     ],
-     "position": [
-      -0.0323999999999999,
-      0.15019999999999997,
-      0.4
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.1092,
-      0.021,
-      0.025199999999999997
-     ],
-     "position": [
-      -0.1499999999999999,
-      0.30560000000000004,
-      0.4
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0168,
-      0.0336,
-      0.025199999999999997
-     ],
-     "position": [
-      -0.2003999999999999,
-      0.2888,
-      0.4
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0168,
-      0.0336,
-      0.025199999999999997
-     ],
-     "position": [
-      -0.09959999999999991,
-      0.2888,
-      0.4
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.39899999999999997,
-      0.26039999999999996,
-      0.126
-     ],
-     "position": [
-      0.8500000000000001,
-      0.15019999999999997,
-      -0.09999999999999998
-     ],
-     "color": "#7A4A28"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.025199999999999997,
-      0.2688,
-      0.1344
-     ],
-     "position": [
-      0.7324,
-      0.15019999999999997,
-      -0.09999999999999998
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.025199999999999997,
-      0.2688,
-      0.1344
-     ],
-     "position": [
-      0.9676000000000001,
-      0.15019999999999997,
-      -0.09999999999999998
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.1092,
-      0.021,
-      0.025199999999999997
-     ],
-     "position": [
-      0.8500000000000001,
-      0.30560000000000004,
-      -0.09999999999999998
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0168,
-      0.0336,
-      0.025199999999999997
-     ],
-     "position": [
-      0.7996000000000001,
-      0.2888,
-      -0.09999999999999998
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0168,
-      0.0336,
-      0.025199999999999997
-     ],
-     "position": [
-      0.9004000000000001,
-      0.2888,
-      -0.09999999999999998
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.39899999999999997,
-      0.26039999999999996,
-      0.126
-     ],
-     "position": [
-      1.85,
-      0.15019999999999997,
-      0.4
-     ],
-     "color": "#7A4A28"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.025199999999999997,
-      0.2688,
-      0.1344
-     ],
-     "position": [
-      1.7324000000000002,
-      0.15019999999999997,
-      0.4
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.025199999999999997,
-      0.2688,
-      0.1344
-     ],
-     "position": [
-      1.9676,
-      0.15019999999999997,
-      0.4
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.1092,
-      0.021,
-      0.025199999999999997
-     ],
-     "position": [
-      1.85,
-      0.30560000000000004,
-      0.4
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0168,
-      0.0336,
-      0.025199999999999997
-     ],
-     "position": [
-      1.7996,
-      0.2888,
-      0.4
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0168,
-      0.0336,
-      0.025199999999999997
-     ],
-     "position": [
-      1.9004,
-      0.2888,
-      0.4
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.39899999999999997,
-      0.26039999999999996,
-      0.126
-     ],
-     "position": [
-      2.85,
-      0.15019999999999997,
-      -0.09999999999999998
-     ],
-     "color": "#7A4A28"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.025199999999999997,
-      0.2688,
-      0.1344
-     ],
-     "position": [
-      2.7324,
-      0.15019999999999997,
-      -0.09999999999999998
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.025199999999999997,
-      0.2688,
-      0.1344
-     ],
-     "position": [
-      2.9676,
-      0.15019999999999997,
-      -0.09999999999999998
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.1092,
-      0.021,
-      0.025199999999999997
-     ],
-     "position": [
-      2.85,
-      0.30560000000000004,
-      -0.09999999999999998
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0168,
-      0.0336,
-      0.025199999999999997
-     ],
-     "position": [
-      2.7996000000000003,
-      0.2888,
-      -0.09999999999999998
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.0168,
-      0.0336,
-      0.025199999999999997
-     ],
-     "position": [
-      2.9004,
-      0.2888,
-      -0.09999999999999998
-     ],
-     "color": "#3E2412"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.1425,
-      1.064,
-      0.361
-     ],
-     "position": [
-      -3.0,
-      0.552,
-      -1.35
-     ],
-     "color": "#050608",
-     "shape": "cylinder",
-     "fromMs": 91900
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2185,
-      0,
-      0
-     ],
-     "position": [
-      -3.0,
-      1.274,
-      -1.35
-     ],
-     "color": "#050608",
-     "shape": "sphere",
-     "fromMs": 91900
-    },
-    {
-     "type": "block",
-     "size": [
-      0.1425,
-      1.064,
-      0.361
-     ],
-     "position": [
-      0.2,
-      0.552,
-      -1.35
-     ],
-     "color": "#050608",
-     "shape": "cylinder",
-     "fromMs": 91900
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2185,
-      0,
-      0
-     ],
-     "position": [
-      0.2,
-      1.274,
-      -1.35
-     ],
-     "color": "#050608",
-     "shape": "sphere",
-     "fromMs": 91900
-    },
-    {
-     "type": "block",
-     "size": [
-      0.1425,
-      1.064,
-      0.361
-     ],
-     "position": [
-      2.9,
-      0.552,
-      -1.35
-     ],
-     "color": "#050608",
-     "shape": "cylinder",
-     "fromMs": 91900
-    },
-    {
-     "type": "block",
-     "size": [
-      0.2185,
-      0,
-      0
-     ],
-     "position": [
-      2.9,
-      1.274,
-      -1.35
-     ],
-     "color": "#050608",
-     "shape": "sphere",
-     "fromMs": 91900
-    }
-   ],
-   "base": {
-    "shape": "box",
-    "size": [
-     7.0,
-     4.0
-    ],
-    "color": "#2A313B"
-   },
-   "mood": {
-    "key": "#A8BEE8",
-    "rim": "#6E8AC4",
-    "background": "#0A0F1A",
-    "ambient": 1.1,
-    "angle": 0.75,
-    "level": [
-     {
-      "atMs": 83900,
-      "value": 0.7
+     "piece": "Olho",
+     "props": {
+      "pisca": [
+       900,
+       2300
+      ],
+      "tamanho": 420,
+      "cor": "#FF5A50"
      },
-     {
-      "atMs": 90900,
-      "value": 0.5
-     },
-     {
-      "atMs": 92100,
-      "value": 0.25
-     }
-    ]
-   },
-   "fov": 32,
-   "blur": 1.3,
-   "reconstruction": true
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.5
+    }
+   ]
   }
  ],
  "texts": [
   {
    "startMs": 5500,
-   "endMs": 8500,
+   "endMs": 8600,
    "text": "3,5 toneladas",
    "size": 50
   },
   {
-   "startMs": 9100,
-   "endMs": 10900,
-   "text": "Escuta telefônica",
-   "size": 44
+   "startMs": 18300,
+   "endMs": 23100,
+   "text": "Mondubim",
+   "eyebrow": "Bairro de Fortaleza",
+   "size": 46
   },
   {
-   "startMs": 26800,
-   "endMs": 30800,
+   "startMs": 27200,
+   "endMs": 30900,
    "text": "R$ {n} milhões",
    "eyebrow": "Debaixo da cama",
    "size": 54,
@@ -9153,69 +6439,53 @@
    }
   },
   {
-   "startMs": 31200,
-   "endMs": 34700,
-   "text": "Véi Davi",
-   "eyebrow": "Preso",
+   "startMs": 31600,
+   "endMs": 34900,
+   "text": "Um chefe preso",
+   "eyebrow": "No Mondubim",
    "size": 50
   },
   {
    "startMs": 37700,
-   "endMs": 39900,
+   "endMs": 40000,
    "text": "De novo?",
    "size": 50
   },
   {
-   "startMs": 41400,
-   "endMs": 43700,
-   "text": "Até na cozinha",
-   "size": 42
-  },
-  {
-   "startMs": 56100,
+   "startMs": 56300,
    "endMs": 60700,
    "text": "R$ 450 mil",
    "eyebrow": "Natal, RN",
    "size": 58
   },
   {
-   "startMs": 64800,
+   "startMs": 64900,
    "endMs": 66100,
    "text": "A bola",
    "color": "secondary",
    "size": 60
   },
   {
-   "startMs": 71800,
-   "endMs": 73400,
+   "startMs": 72000,
+   "endMs": 73700,
    "text": "Pressa",
    "size": 46
-  },
-  {
-   "startMs": 81100,
-   "endMs": 83800,
-   "text": "Trapalhões?",
-   "position": "top",
-   "size": 42
   },
   {
    "startMs": 88200,
    "endMs": 90700,
    "text": "Ligar para quem?",
    "size": 46
-  },
-  {
-   "startMs": 91700,
-   "endMs": 93100,
-   "text": "Alguém percebeu",
-   "color": "primary",
-   "size": 42
   }
  ],
  "sounds": [
   {
    "id": "toque",
-   "atMs": 200
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
   },
   {
    "id": "impacto",
@@ -9247,7 +6517,7 @@
   },
   {
    "id": "clique",
-   "atMs": 40600
+   "atMs": 40700
   },
   {
    "id": "clique",
@@ -9263,22 +6533,16 @@
    "atMs": 50100
   },
   {
-   "id": "passagem",
-   "atMs": 52500
-  },
-  {
    "id": "impacto",
    "atMs": 54500
   },
   {
-   "id": "impacto",
-   "atMs": 61400,
-   "volume": 0.5
+   "id": "carimbo",
+   "atMs": 62300
   },
   {
-   "id": "impacto",
-   "atMs": 63200,
-   "volume": 0.5
+   "id": "carimbo",
+   "atMs": 64000
   },
   {
    "id": "impacto",
@@ -9305,16 +6569,9 @@
    "atMs": 70000
   },
   {
-   "id": "carimbo",
-   "atMs": 75700
-  },
-  {
-   "id": "carimbo",
-   "atMs": 77000
-  },
-  {
-   "id": "carimbo",
-   "atMs": 78900
+   "id": "impacto",
+   "atMs": 74900,
+   "volume": 0.6
   },
   {
    "id": "vento",
@@ -9326,5 +6583,7 @@
    "id": "impacto",
    "atMs": 91900
   }
- ]
+ ],
+ "overlays": [],
+ "sfx": []
 }
