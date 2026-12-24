@@ -16,15 +16,15 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 1 | Por que o Brasil vira o ano de branco? | Agendado, refeito (https://youtu.be/J8iYfW0EU0U) | Qua 30/12/2026 |
 | 2 | Quem decidiu que o ano começa em 1º de janeiro? | Agendado: https://youtu.be/ShrczE5TWLY | Sex 01/01/2027 |
 | 3 | O túnel do Banco Central de Fortaleza | Em render | Seg 04/01/2027 |
-| 4 | O ano sem verão | Em montagem (roteiro e narração prontos) | Qua 06/01/2027 |
-| 5 | O homem que vendeu a Torre Eiffel | Aprovado | Sex 08/01/2027 (sugerida) |
-| 6 | Quem roubou a Jules Rimet? | Aprovado | Seg 11/01/2027 (sugerida) |
-| 7 | A epidemia de dança | Aprovado | Qua 13/01/2027 (sugerida) |
-| 8 | O roubo do museu Gardner | Aprovado | Sex 15/01/2027 (sugerida) |
-| 9 | A guerra dos consoles: como Nintendo, Sega e Sony disputaram o mundo | Aprovado | Seg 18/01/2027 (sugerida) |
-| 10 | A humanidade lançou uma mensagem ao espaço. Onde ela está agora? | Aprovado | Qua 20/01/2027 (sugerida) |
-| 11 | Os maiores mistérios do Egito Antigo que ainda intrigam os pesquisadores | Aprovado | Sex 22/01/2027 (sugerida) |
-| 12 | A Biblioteca de Alexandria: perdemos o conhecimento do mundo antigo? | Aprovado | Seg 25/01/2027 (sugerida) |
+| 4 | O ano sem verão | Pronto para o render | Qua 06/01/2027 |
+| 5 | A guerra dos consoles: como Nintendo, Sega e Sony disputaram o mundo | Aprovado | Sex 08/01/2027 (sugerida) |
+| 6 | A humanidade lançou uma mensagem ao espaço. Onde ela está agora? | Aprovado | Seg 11/01/2027 (sugerida) |
+| 7 | Os maiores mistérios do Egito Antigo que ainda intrigam os pesquisadores | Aprovado | Qua 13/01/2027 (sugerida) |
+| 8 | A Biblioteca de Alexandria: perdemos o conhecimento do mundo antigo? | Aprovado | Sex 15/01/2027 (sugerida) |
+| 9 | O homem que vendeu a Torre Eiffel | Aprovado | Seg 18/01/2027 (sugerida) |
+| 10 | Quem roubou a Jules Rimet? | Aprovado | Qua 20/01/2027 (sugerida) |
+| 11 | A epidemia de dança | Aprovado | Sex 22/01/2027 (sugerida) |
+| 12 | O roubo do museu Gardner | Aprovado | Seg 25/01/2027 (sugerida) |
 
 ## Fichas
 
@@ -69,49 +69,9 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
   - https://www.nps.gov/articles/000/1816-the-year-without-summer.htm
   - https://www.aaas.org/year-without-summer
 
-### 5. O homem que vendeu a Torre Eiffel
+### 5. A guerra dos consoles: como Nintendo, Sega e Sony disputaram o mundo
 - **Situação:** Aprovado
 - **Data:** Sex 08/01/2027 (sugerida)
-- **Gancho:** Victor Lustig vendeu a torre como sucata.
-- **Checagem inicial:** 1925: ele se passou por funcionário do governo e enganou o sucateiro André Poisson, que teve vergonha de ir à polícia. O site oficial da torre conta o caso.
-- **Falta confirmar / cuidados:** As versões da segunda venda se contradizem, e muito detalhe vem de recontagens tardias: dizer isso no vídeo. Há Short da Torre Eiffel no canal para ligar.
-- **Fontes:**
-  - https://www.toureiffel.paris/en/news/history-and-culture/who-sold-eiffel-tower
-  - https://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/
-
-### 6. Quem roubou a Jules Rimet?
-- **Situação:** Aprovado
-- **Data:** Seg 11/01/2027 (sugerida)
-- **Gancho:** A taça original estava na vitrine; a réplica, no cofre.
-- **Checagem inicial:** Roubada da sede da CBF, no Rio, em 19/12/1983, e nunca recuperada. Houve condenações em 1988.
-- **Falta confirmar / cuidados:** A taça derretida é a versão da polícia, nunca comprovada. As fontes divergem entre 3 e 4 condenados: conferir nomes.
-- **Fontes:**
-  - https://trivela.com.br/brasil/o-que-foi-a-taca-jules-rimet-e-como-ela-foi-roubada-em-dezembro-de-1983/
-  - https://en.wikipedia.org/wiki/1983_theft_of_the_Jules_Rimet_Trophy
-
-### 7. A epidemia de dança
-- **Situação:** Aprovado
-- **Data:** Qua 13/01/2027 (sugerida)
-- **Gancho:** Em Estrasburgo, gente dançou por dias sem conseguir parar.
-- **Checagem inicial:** Julho de 1518: começou com Frau Troffea, e cerca de 30 pessoas se juntaram em poucos dias. O historiador John Waller contesta a tese do fungo do centeio.
-- **Falta confirmar / cuidados:** O total vai de 50 a 400 pessoas, conforme a fonte. As mortes são incertas e a causa é debatida.
-- **Fontes:**
-  - https://publicdomainreview.org/essay/the-dancing-plague-of-1518/
-  - https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania
-
-### 8. O roubo do museu Gardner
-- **Situação:** Aprovado
-- **Data:** Sex 15/01/2027 (sugerida)
-- **Gancho:** As molduras vazias seguem na parede.
-- **Checagem inicial:** Boston, 1990: obras avaliadas em mais de US$ 500 milhões. Caso aberto, nada recuperado até abril de 2026, recompensa de US$ 10 milhões. Os ladrões ficaram 81 minutos, segundo um ex-agente do FBI.
-- **Falta confirmar / cuidados:** Conferir a lista das 13 obras e o disfarce de policiais. Não apontar culpado sem prova.
-- **Fontes:**
-  - https://www.gardnermuseum.org/theft
-  - https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum
-
-### 9. A guerra dos consoles: como Nintendo, Sega e Sony disputaram o mundo
-- **Situação:** Aprovado
-- **Data:** Seg 18/01/2027 (sugerida)
 - **Gancho:** A Sony anunciou um console com a Nintendo; no dia seguinte, a Nintendo apareceu com outra parceira.
 - **Checagem inicial:** CES de junho de 1991: a Nintendo revelou o acordo com a Philips. A Sony seguiu sozinha e lançou o PlayStation no Japão em 1994 e no resto do mundo em 1995.
 - **Falta confirmar / cuidados:** As fontes divergem sobre o fim da parceria: há quem diga que as duas continuaram negociando depois de 1991. A conversa Sony–Sega vem do relato de Tom Kalinske. Incluir o Brasil (Sega e Tectoy: ainda não pesquisado). Cuidado com direitos: evitar imagens e músicas dos jogos.
@@ -119,9 +79,9 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
   - https://www.trustedreviews.com/opinion/the-story-of-the-snes-playstation-2934807
   - https://www.videogameschronicle.com/features/psones-betrayal-and-revenge-story/
 
-### 10. A humanidade lançou uma mensagem ao espaço. Onde ela está agora?
+### 6. A humanidade lançou uma mensagem ao espaço. Onde ela está agora?
 - **Situação:** Aprovado
-- **Data:** Qua 20/01/2027 (sugerida)
+- **Data:** Seg 11/01/2027 (sugerida)
 - **Gancho:** A Voyager 1 acabou de chegar a um dia-luz da Terra, levando o Disco de Ouro.
 - **Checagem inicial:** Em 18/11/2026 a Voyager 1 passou de 25,9 bilhões de km (um dia-luz). A mensagem de Arecibo, enviada por rádio em 16/11/1974 rumo ao aglomerado M13, já viajou cerca de 52 anos-luz de uns 25 mil.
 - **Falta confirmar / cuidados:** Decidir se o centro é o Disco de Ouro, Arecibo ou os dois. Conferir o estado atual da Voyager 1 na semana da produção (há relato de pausa no envio de dados) e atualizar a distância. A distância de M13 varia de 22 a 25 mil anos-luz.
@@ -129,9 +89,9 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
   - https://nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth
   - https://en.wikipedia.org/wiki/Arecibo_message
 
-### 11. Os maiores mistérios do Egito Antigo que ainda intrigam os pesquisadores
+### 7. Os maiores mistérios do Egito Antigo que ainda intrigam os pesquisadores
 - **Situação:** Aprovado
-- **Data:** Sex 22/01/2027 (sugerida)
+- **Data:** Qua 13/01/2027 (sugerida)
 - **Gancho:** Há um vazio de pelo menos 30 metros dentro da Grande Pirâmide, e ninguém sabe para que serve.
 - **Checagem inicial:** O vazio foi achado com múons e divulgado em 2017 (ScanPyramids). As tumbas de Nefertiti e de Cleópatra seguem sem localização confirmada.
 - **Falta confirmar / cuidados:** As fontes da busca são de divulgação: abrir os artigos do ScanPyramids e checar novidades de 2025–2026. Escolher 3 ou 4 mistérios, não uma lista longa. Nada de alienígenas como hipótese séria.
@@ -139,15 +99,55 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
   - https://www.sciencefocus.com/science/unsolved-pyramid-mystery
   - https://www.discovermagazine.com/from-nefertiti-to-cleopatra-ancient-egypt-s-biggest-mysteries-have-yet-to-be-solved-49601
 
-### 12. A Biblioteca de Alexandria: perdemos o conhecimento do mundo antigo?
+### 8. A Biblioteca de Alexandria: perdemos o conhecimento do mundo antigo?
 - **Situação:** Aprovado
-- **Data:** Seg 25/01/2027 (sugerida)
+- **Data:** Sex 15/01/2027 (sugerida)
 - **Gancho:** O incêndio que apagou o saber do mundo pode não ter acontecido como contam.
 - **Checagem inicial:** Os historiadores tendem a um declínio de séculos, não a um único fogo. No incêndio de César (48 a.C.) podem ter queimado armazéns do porto. Estrabão esteve na cidade por volta de 20 a.C.
 - **Falta confirmar / cuidados:** Número de rolos e culpados são disputados. A história da queima pelos muçulmanos é tida como ficção: tratar com cuidado. O Serapeu (391) era uma biblioteca menor.
 - **Fontes:**
   - https://www.worldhistory.org/article/207/the-destruction-of-the-great-library-of-alexandria/
   - https://www.nationalgeographic.com/history/article/who-burned-library-of-alexandria-egypt
+
+### 9. O homem que vendeu a Torre Eiffel
+- **Situação:** Aprovado
+- **Data:** Seg 18/01/2027 (sugerida)
+- **Gancho:** Victor Lustig vendeu a torre como sucata.
+- **Checagem inicial:** 1925: ele se passou por funcionário do governo e enganou o sucateiro André Poisson, que teve vergonha de ir à polícia. O site oficial da torre conta o caso.
+- **Falta confirmar / cuidados:** As versões da segunda venda se contradizem, e muito detalhe vem de recontagens tardias: dizer isso no vídeo. Há Short da Torre Eiffel no canal para ligar.
+- **Fontes:**
+  - https://www.toureiffel.paris/en/news/history-and-culture/who-sold-eiffel-tower
+  - https://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/
+
+### 10. Quem roubou a Jules Rimet?
+- **Situação:** Aprovado
+- **Data:** Qua 20/01/2027 (sugerida)
+- **Gancho:** A taça original estava na vitrine; a réplica, no cofre.
+- **Checagem inicial:** Roubada da sede da CBF, no Rio, em 19/12/1983, e nunca recuperada. Houve condenações em 1988.
+- **Falta confirmar / cuidados:** A taça derretida é a versão da polícia, nunca comprovada. As fontes divergem entre 3 e 4 condenados: conferir nomes.
+- **Fontes:**
+  - https://trivela.com.br/brasil/o-que-foi-a-taca-jules-rimet-e-como-ela-foi-roubada-em-dezembro-de-1983/
+  - https://en.wikipedia.org/wiki/1983_theft_of_the_Jules_Rimet_Trophy
+
+### 11. A epidemia de dança
+- **Situação:** Aprovado
+- **Data:** Sex 22/01/2027 (sugerida)
+- **Gancho:** Em Estrasburgo, gente dançou por dias sem conseguir parar.
+- **Checagem inicial:** Julho de 1518: começou com Frau Troffea, e cerca de 30 pessoas se juntaram em poucos dias. O historiador John Waller contesta a tese do fungo do centeio.
+- **Falta confirmar / cuidados:** O total vai de 50 a 400 pessoas, conforme a fonte. As mortes são incertas e a causa é debatida.
+- **Fontes:**
+  - https://publicdomainreview.org/essay/the-dancing-plague-of-1518/
+  - https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania
+
+### 12. O roubo do museu Gardner
+- **Situação:** Aprovado
+- **Data:** Seg 25/01/2027 (sugerida)
+- **Gancho:** As molduras vazias seguem na parede.
+- **Checagem inicial:** Boston, 1990: obras avaliadas em mais de US$ 500 milhões. Caso aberto, nada recuperado até abril de 2026, recompensa de US$ 10 milhões. Os ladrões ficaram 81 minutos, segundo um ex-agente do FBI.
+- **Falta confirmar / cuidados:** Conferir a lista das 13 obras e o disfarce de policiais. Não apontar culpado sem prova.
+- **Fontes:**
+  - https://www.gardnermuseum.org/theft
+  - https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum
 
 ## Já em produção ou agendados (em 23/12/2026)
 
