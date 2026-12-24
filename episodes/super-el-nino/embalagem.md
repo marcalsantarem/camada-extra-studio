@@ -10,3 +10,11 @@
 | **a (escolhido)** | avião na água em Porto Alegre · O PIOR DEPOIS? · SUPER EL NIÑO | perigo |
 | b | mapa do mar quente × Porto Alegre alagada em 2024 · ALAGOU SUA RUA · É O EL NIÑO | contradição |
 | c | mapa da Nasa · O MAIS FORTE? · EL NIÑO 2026 | recorde |
+
+## Capas novas (v2, a pedido do dono do canal; as antigas estão em versoes/thumbnail-v1.json)
+
+| Capa | Conceito | Gatilho |
+|---|---|---|
+| a | seca no Ceará × Porto Alegre alagada em 2024 · SECA E ENCHENTE · É O EL NIÑO | contradição |
+| b | Arroio do Meio destruída, 2024 · NÃO ACABOU · SUPER EL NIÑO | perigo |
+| c | mapa da Nasa · +3,4 GRAUS · SUPER EL NIÑO 2026 | recorde |

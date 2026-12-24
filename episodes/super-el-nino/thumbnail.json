@@ -8,164 +8,177 @@
   "variants": [
     {
       "id": "a",
-      "note": "gatilho: perigo + dúvida; arquétipo: prova real (aeroporto de Porto Alegre, maio de 2024)",
-      "background": {
-        "kind": "image",
-        "src": "episodes/super-el-nino/imagens/rm2.jpg",
-        "focus": [
-          0.12,
-          0.42
-        ],
-        "zoom": 1.7
-      },
-      "lines": [
-        {
-          "text": "O PIOR"
-        },
-        {
-          "text": "DEPOIS?"
-        }
-      ],
-      "tag": {
-        "text": "SUPER EL NIÑO"
-      },
-      "layouts": {
-        "16x9": {
-          "anchor": "left",
-          "size": 150,
-          "maxWidth": 0.55,
-          "badge": false,
-          "textStyle": "flat",
-          "shade": {
-            "side": "left",
-            "strength": 0.75
-          },
-          "host": {
-            "variant": "padrao",
-            "display": "expression",
-            "expression": "chocado",
-            "at": [
-              0.86,
-              1.0
-            ],
-            "height": 0.42,
-            "outline": "surface",
-            "rotate": -6
-          }
-        }
-      }
-    },
-    {
-      "id": "b",
-      "note": "gatilho: contradição; arquétipo: causa → efeito (mar quente × enchente) (Porto Alegre, 2024)",
+      "note": "gatilho: contradição; arquétipo: isto × aquilo (seca no Ceará × Porto Alegre alagada, 2024)",
       "background": {
         "kind": "split",
+        "at": 0.46,
+        "slant": 0.08,
         "sides": [
           {
-            "src": "episodes/super-el-nino/imagens/underway.jpg",
+            "src": "episodes/super-el-nino/imagens/seca1.jpg",
             "focus": [
-              0.5,
-              0.5
+              0.72,
+              0.75
             ],
-            "zoom": 1.1,
-            "look": "vivo"
+            "zoom": 1.25,
+            "look": "seco"
           },
           {
             "src": "episodes/super-el-nino/imagens/ca5.jpg",
             "focus": [
               0.6,
-              0.5
+              0.75
             ],
-            "zoom": 1.2,
+            "zoom": 1.35,
             "look": "vivo"
           }
-        ],
-        "at": 0.5,
-        "slant": 0.07
+        ]
       },
       "lines": [
         {
-          "text": "ALAGOU"
+          "text": "SECA E"
         },
         {
-          "text": "SUA RUA"
+          "text": "ENCHENTE",
+          "color": "accent"
         }
       ],
       "tag": {
-        "text": "É O EL NIÑO"
+        "text": "É O EL NIÑO",
+        "scale": 0.5
       },
       "layouts": {
         "16x9": {
           "anchor": "left",
-          "size": 160,
-          "maxWidth": 0.55,
+          "size": 165,
+          "maxWidth": 0.8,
           "badge": false,
           "textStyle": "flat",
-          "shade": {
-            "side": "left",
-            "strength": 0.6
-          },
+          "vignette": 0.2,
           "host": {
-            "variant": "explorador",
             "display": "expression",
+            "outline": "surface",
+            "variant": "explorador",
             "expression": "chocado",
             "at": [
-              0.84,
-              1.0
+              0.86,
+              0.86
             ],
-            "height": 0.48,
+            "height": 0.42,
+            "rotate": 5
+          },
+          "textOffset": [
+            0,
+            -0.14
+          ]
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: perigo; arquétipo: prova real (Arroio do Meio, RS, 2024)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/super-el-nino/imagens/am2.jpg",
+        "focus": [
+          0.55,
+          0.5
+        ],
+        "zoom": 1.1
+      },
+      "lines": [
+        {
+          "text": "NÃO"
+        },
+        {
+          "text": "ACABOU",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "SUPER EL NIÑO",
+        "scale": 0.55
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 200,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.2,
+          "host": {
+            "display": "expression",
             "outline": "surface",
-            "rotate": 6
+            "variant": "padrao",
+            "expression": "suando_frio",
+            "at": [
+              0.83,
+              0.97
+            ],
+            "height": 0.55,
+            "rotate": -5
+          },
+          "shade": {
+            "side": "left",
+            "strength": 0.55
           }
         }
       }
     },
     {
       "id": "c",
-      "note": "gatilho: recorde; arquétipo: número/superlativo (mapa da Nasa, 2026)",
+      "note": "gatilho: recorde; arquétipo: número extremo (mapa da Nasa, 2026)",
       "background": {
         "kind": "image",
         "src": "episodes/super-el-nino/imagens/underway.jpg",
         "focus": [
-          0.55,
-          0.5
+          0.68,
+          0.52
         ],
-        "zoom": 1.2
+        "zoom": 2.1
       },
       "lines": [
         {
-          "text": "O MAIS"
+          "text": "+3,4"
         },
         {
-          "text": "FORTE?"
+          "text": "GRAUS",
+          "color": "accent"
         }
       ],
       "tag": {
-        "text": "EL NIÑO 2026"
+        "text": "SUPER EL NIÑO 2026",
+        "scale": 0.42
       },
       "layouts": {
         "16x9": {
           "anchor": "left",
-          "size": 190,
-          "maxWidth": 0.55,
+          "size": 215,
+          "maxWidth": 0.85,
           "badge": false,
           "textStyle": "flat",
-          "shade": {
-            "side": "left",
-            "strength": 0.85
-          },
+          "vignette": 0.2,
           "host": {
-            "variant": "cientista",
             "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
             "expression": "chocado",
             "at": [
-              0.8,
-              1.0
+              0.84,
+              0.97
             ],
             "height": 0.55,
-            "outline": "surface",
             "rotate": -5
-          }
+          },
+          "shade": {
+            "side": "left",
+            "strength": 0.45
+          },
+          "textOffset": [
+            0,
+            -0.03
+          ]
         }
       }
     }
