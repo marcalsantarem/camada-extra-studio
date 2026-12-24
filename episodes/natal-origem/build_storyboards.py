@@ -153,7 +153,7 @@ c.salva()
 # 5 ================================================================ 6 de janeiro
 c = Cap(5, 80.0, {}); c.layers = dict(already=4, alreadyPaid=[1, 2])
 c.foto("epifania", 5.2, "murillo", (.5, .35, 1.05), (.5, .45, 1.3))
-c.motion("oriente", 10.7, P("Mapa", tema="satelite", inclina=30, camera=[dict(atMs=0, lon=28, lat=36, graus=52), dict(atMs=5000, lon=33, lat=36.5, graus=38)], pinos=[dict(em=[28.97, 41.01], texto="Constantinopla", emMs=600), dict(em=[36.16, 36.2], texto="Antioquia", emMs=1200), dict(em=BELEM, texto="Jerusalém", emMs=1800), dict(em=ALEX, texto="Alexandria", emMs=2400)]))
+c.motion("oriente", 10.7, P("Mapa", tema="satelite", inclina=30, camera=[dict(atMs=0, lon=28, lat=36, graus=52), dict(atMs=5000, lon=33, lat=36.5, graus=38)], pinos=[dict(em=[28.97, 41.01], texto="Constantinopla", emMs=600), dict(em=[36.16, 36.2], texto="Antioquia", emMs=1200), dict(em=BELEM, texto="Jerusalém", emMs=1800), dict(em=ALEX, texto="Alexandria", emMs=2400, lado="esquerda")]))
 c.motion("quatro", 18.6, P("Investigacao", pistas=[dict(x=190, y=300, giro=-4, emMs=c.r(12.1), conteudo=cartao(c, "natividade_bart", 250, 300, "nascimento", y=.8, zoom=1.3)), dict(x=490, y=390, giro=3, emMs=c.r(12.9), conteudo=cartao(c, "batismo", 260, 280, "batismo", zoom=1.1)), dict(x=790, y=300, giro=-3, emMs=c.r(13.5), conteudo=cartao(c, "magos2", 250, 300, "Reis Magos", zoom=1.7)), dict(x=1090, y=390, giro=5, emMs=c.r(14.9), conteudo=cartao(c, "cana", 230, 300, "água em vinho", y=.7, zoom=1.1))],
          fios=[dict(de=0, ate=1, emMs=c.r(16.4)), dict(de=1, ate=2, emMs=c.r(16.7)), dict(de=2, ate=3, emMs=c.r(17.0))]))
 c.maq("salao", 23.1, [-2.6, 1.8, 7.4], [1.2, 1.7, 6.4], [0, .95, 0],

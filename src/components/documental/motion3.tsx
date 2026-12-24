@@ -270,7 +270,7 @@ export type RotaMapa = { de: LL; ate: LL; curva?: number; emMs: number; durMs?: 
  * `ataques` são as setas largas de movimento de tropa.
  * `inclina` deita o mapa (graus) e os pinos ficam em pé.
  */
-export const Mapa: React.FC<{ t: number; tema?: keyof typeof TEMAS; camera: { atMs: number; lon: number; lat: number; graus: number }[]; inclina?: number; territorios?: Territorio[]; rotas?: RotaMapa[]; pinos?: { em: LL; texto: string; sub?: string; emMs: number; somemMs?: number }[]; ano?: { atMs: number; ano: number }[]; ataques?: { de: LL; ate: LL; emMs: number; cor?: string; curva?: number }[]; nuvens?: boolean }> = ({ t, tema = "antigo", camera, inclina = 0, territorios = [], rotas = [], pinos = [], ataques = [], ano, nuvens = false }) => {
+export const Mapa: React.FC<{ t: number; tema?: keyof typeof TEMAS; camera: { atMs: number; lon: number; lat: number; graus: number }[]; inclina?: number; territorios?: Territorio[]; rotas?: RotaMapa[]; pinos?: { em: LL; texto: string; sub?: string; emMs: number; somemMs?: number; lado?: "esquerda" }[]; ano?: { atMs: number; ano: number }[]; ataques?: { de: LL; ate: LL; emMs: number; cor?: string; curva?: number }[]; nuvens?: boolean }> = ({ t, tema = "antigo", camera, inclina = 0, territorios = [], rotas = [], pinos = [], ataques = [], ano, nuvens = false }) => {
   const { width: w, height: h } = useVideoConfig(), id = useId().replace(/:/g, ""), c = TEMAS[tema];
   const { a, b, t: k } = span(camera, t);
   const graus = Math.exp(mix(Math.log(a.graus), Math.log(b.graus), k)) * (1 - t / 220000), lon = mix(a.lon, b.lon, k), lat = mix(a.lat, b.lat, k), S = w / graus;
@@ -319,7 +319,7 @@ export const Mapa: React.FC<{ t: number; tema?: keyof typeof TEMAS; camera: { at
             <div style={{ position: "absolute", width: 90, height: 90, margin: -45, borderRadius: 99, border: `4px solid ${colors.primary}`, transform: `scale(${0.2 + onda}, ${(0.2 + onda) * Math.cos((inclina * Math.PI) / 180)})`, opacity: 1 - onda }} />
             <div style={{ position: "absolute" }}>
               <svg width={56} height={76} viewBox="-28 -76 56 76" style={{ position: "absolute", left: -28, top: -76, transformOrigin: "50% 100%", transform: `scale(${e}) rotateY(${(1 - outCubic(prog(u, 0, 900))) * 540}deg)`, overflow: "visible" }}><path d="M0 0C-7 -18 -25 -30 -25 -49A25 25 0 0 1 25 -49C25 -30 7 -18 0 0Z" fill={colors.primary} stroke="#fff" strokeWidth={3} /><circle cy={-49} r={9.5} fill="#fff" /></svg>
-              <div style={{ position: "absolute", left: 38, top: -76, whiteSpace: "nowrap", color: c.texto, textShadow: tema === "antigo" ? "0 0 8px #EBD9AC, 0 0 3px #EBD9AC" : "0 2px 10px #000, 0 0 4px #000" }}><div style={{ ...titulo, fontSize: 40, lineHeight: 1 }}>{p.texto.slice(0, Math.ceil(prog(u, 150, 150 + p.texto.length * 45) * p.texto.length))}</div>{p.sub && <div style={{ ...MONO, fontSize: 21, marginTop: 6, opacity: prog(u, 600, 850) }}>{p.sub}</div>}</div>
+              <div style={{ position: "absolute", ...(p.lado === "esquerda" ? { right: 38, textAlign: "right" as const } : { left: 38 }), top: -76, whiteSpace: "nowrap", color: c.texto, textShadow: tema === "antigo" ? "0 0 8px #EBD9AC, 0 0 3px #EBD9AC" : "0 2px 10px #000, 0 0 4px #000" }}><div style={{ ...titulo, fontSize: 40, lineHeight: 1 }}>{p.texto.slice(0, Math.ceil(prog(u, 150, 150 + p.texto.length * 45) * p.texto.length))}</div>{p.sub && <div style={{ ...MONO, fontSize: 21, marginTop: 6, opacity: prog(u, 600, 850) }}>{p.sub}</div>}</div>
             </div>
           </div>;
         })}
