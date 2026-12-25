@@ -11,3 +11,5 @@
 | c | o vulcão e o rosto chocado, com o pote | AINDA TINHA COMIDA · POMPEIA | absurdo |
 
 Leitor frio do roteiro: 8/10. Esperado nos primeiros 30 s: o osso no pote e o vulcão.
+
+Revisor frio das capas: a 6, b 8,5, c 5,5. "Entendo em um segundo, tem uma pessoa e uma pergunta que quero ver respondida." Escolhida: b (texto do vidro e reflexo na perna limpos).
