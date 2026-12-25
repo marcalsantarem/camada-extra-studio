@@ -29,7 +29,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 14 | A cidade que ficou congelada no tempo: os últimos momentos de Pompeia | Pronto, na fila de render | Sex 29/01/2027 |
 | 15 | O homem que sequestrou um avião, recebeu resgate e desapareceu | Pronto, na fila de render | Seg 01/02/2027 |
 | 16 | O cofre do fim do mundo: o lugar que guarda o futuro da humanidade | Pronto, na fila de render | Qua 03/02/2027 |
-| 17 | A operação militar que enganou Hitler usando um cadáver | Em produção | Sex 05/02/2027 |
+| 17 | A operação militar que enganou Hitler usando um cadáver | Pronto, na fila de render | Sex 05/02/2027 |
 | 18 | Quem roubou a Jules Rimet? | Aprovado, em espera | sem data |
 | 19 | A epidemia de dança | Aprovado, em espera | sem data |
 | 20 | O roubo do museu Gardner | Aprovado, em espera | sem data |

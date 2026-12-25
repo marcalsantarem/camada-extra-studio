@@ -1,6 +1,7 @@
 """Peças 3D de operacao-mincemeat. Maquetes simplificadas, fora de escala."""
 import random
 from kit import *
+BANCO = "#5A3A2A"
 VM, PRETO, CREME = "#C22A24", "#17181C", "#E9E4D4"
 MARM, FERRO, FERRO2, VERDEN = "#E6E0D2", "#8A6242", "#6E4C33", "#4E9A62"
 P2 = math.pi / 2
@@ -115,7 +116,7 @@ def fogueira(x=0, z=0, e=1.0): return [p for i in range(7) for p in [cil(.0, (.5
 def cama(x, z, e=1.0, y=.02, cor="#8A5A34", **t): return [bloco([1.5 * e, .1 * e, .7 * e], [x, y + .36 * e, z], cor), bloco([1.4 * e, .12 * e, .62 * e], [x, y + .46 * e, z], "#D9CDB2"), bloco([.08 * e, .8 * e, .72 * e], [x - .74 * e, y + .4 * e, z], cor), *[cil(.04 * e, .34 * e, .04 * e, [x + a * e, y + .17 * e, z + b * e], cor) for a in (-.66, .66) for b in (-.28, .28)]]
 def poltrona(x, z, e=1.0, cor=BANCO, rot=0): return [bloco([.52 * e, .14 * e, .5 * e], [x, .02 + .34 * e, z], cor), bloco([.52 * e, .72 * e, .12 * e], [x, .02 + .72 * e, z - .24 * e], cor), bloco([.4 * e, .16 * e, .06 * e], [x, .02 + 1.0 * e, z - .17 * e], "#EFE6D2"), bloco([.06 * e, .06 * e, .46 * e], [x - .29 * e, .02 + .52 * e, z], "#3A3E48"), bloco([.06 * e, .06 * e, .46 * e], [x + .29 * e, .02 + .52 * e, z], "#3A3E48"), bloco([.4 * e, .3 * e, .3 * e], [x, .02 + .14 * e, z], "#2A2D34")]
 # ---------------------------------------------------------------- Mincemeat
-AZUL, KAKI, COURO, BANCO = "#2E6E8E", "#8A7A52", "#7A4526", "#5A3A2A"
+AZUL, KAKI, COURO = "#2E6E8E", "#8A7A52", "#7A4526"
 MADRUGA = dict(NOITE, background="#0A1830", ambient=.95, focus=[0, .7, 0])
 AURORA = dict(key="#FFC79A", rim="#7FB0E8", background="#27405E", ambient=.85, angle=.85, beam=.06, focus=[0, .7, 0])
 def mov(o, a, b, dx=0, dy=0, dz=0): return anda(o, (a, 0, 0, 0), (b, dx, dy, dz))
@@ -123,14 +124,14 @@ def pasta(x, y, z, e=1.0, selo=True):
     """a pasta oficial de couro, em pé, de frente"""
     return [bloco([1.2 * e, .82 * e, .26 * e], [x, y + .41 * e, z], COURO), bloco([1.22 * e, .34 * e, .28 * e], [x, y + .68 * e, z], "#5E331B"), bloco([.14 * e, .16 * e, .04 * e], [x, y + .5 * e, z + .15 * e], OURO, glow=.3), bloco([.4 * e, .06 * e, .08 * e], [x, y + .98 * e, z], "#3E2212"), *[bloco([.06 * e, .16 * e, .08 * e], [x + d * .18 * e, y + .9 * e, z], "#3E2212") for d in (-1, 1)], *([bloco([.34 * e, .2 * e, .02], [x - .34 * e, y + .3 * e, z + .14 * e], "#F2EFE8")] if selo else [])]
 def corrente(x0, y0, x1, y1, z, n=9): return [bola(.045, [round(x0 + (x1 - x0) * i / (n - 1), 3), round(y0 + (y1 - y0) * i / (n - 1) - .22 * math.sin(math.pi * i / (n - 1)), 3), z], "#C9CCD2") for i in range(n)]
-def envelope(x, y, z, e=1.0, lacre=True, cor="#EADFC2"):
+def envelope(x, y, z, e=1.0, lacre=True, cor="#A8926A"):
     """envelope em pé, com a aba e o lacre de cera"""
-    return [bloco([1.6 * e, 1.0 * e, .05 * e], [x, y + .5 * e, z], cor), *[bloco([.95 * e, .03 * e, .02 * e], [x + d * .4 * e, y + .74 * e, z + .03 * e], "#B9A982", tilt=[dict(atMs=0, value=d * .52)]) for d in (-1, 1)], *([disco(.15 * e, .05 * e, [x, y + .52 * e, z + .05 * e], "#B3261E"), disco(.09 * e, .06 * e, [x, y + .52 * e, z + .055 * e], "#D9443A")] if lacre else [])]
+    return [bloco([1.6 * e, 1.0 * e, .05 * e], [x, y + .5 * e, z], cor), *[bloco([.95 * e, .03 * e, .02 * e], [x + d * .4 * e, y + .74 * e, z + .03 * e], "#7E6B48", tilt=[dict(atMs=0, value=d * .52)]) for d in (-1, 1)], *([disco(.15 * e, .05 * e, [x, y + .52 * e, z + .05 * e], "#B3261E"), disco(.09 * e, .06 * e, [x, y + .52 * e, z + .055 * e], "#D9443A")] if lacre else [])]
 def cilio(x, y, z, e=1.0, **a): return [dict(bloco([.2 * e, .035 * e, .03 * e], [x + (i - 2) * .17 * e, y - .035 * e * (i - 2) ** 2, z], PRETO, tilt=[dict(atMs=0, value=-.21 * (i - 2) * 1.7)]), **a) for i in range(5)]
 def tubo(x, y, z, e=1.0, aberto=False): return [deitado(.26 * e, 1.9 * e, [x, y, z], "#9AA3AC"), *[deitado(.28 * e, .07 * e, [x + d * e, y, z], "#6E7780") for d in (-.7, 0, .7)], *([bola(.24 * e, [x + .96 * e, y, z], "#23282E")] if aberto else [deitado(.29 * e, .08 * e, [x + .97 * e, y, z], "#6E7780")])]
 def boia(x, y, z, e=1.0, *ch):
     """o major na água: casaco, colete amarelo e a pasta; sem rosto"""
-    o = [deitado(.17 * e, .8 * e, [x, y, z], KAKI), deitado(.185 * e, .34 * e, [x - .18 * e, y + .01, z], "#E8B32E"), bola(.13 * e, [x - .56 * e, y + .02, z], "#4A3A2C"), deitado(.1 * e, .6 * e, [x + .6 * e, y - .03, z], "#6E6242"), bloco([.34 * e, .1 * e, .26 * e], [x + .1 * e, y + .06 * e, z + .34 * e], COURO), bloco([.03 * e, .03 * e, .24 * e], [x + .05 * e, y + .1 * e, z + .18 * e], "#C9CCD2")]
+    o = [deitado(.17 * e, .8 * e, [x, y, z], KAKI), deitado(.185 * e, .34 * e, [x - .18 * e, y + .01, z], "#E8B32E"), bola(.13 * e, [x - .56 * e, y + .02, z], "#4A3A2C"), *[p for d in (-.09, .09) for p in (deitado(.075 * e, .62 * e, [x + .62 * e, y - .03, z + d * e], "#5E5438"), bloco([.1 * e, .2 * e, .12 * e], [x + .96 * e, y + .02, z + d * e], "#2A1E16"))], deitado(.055 * e, .5 * e, [x - .02 * e, y + .08 * e, z - .2 * e], KAKI, rotationY=.35), bloco([.34 * e, .1 * e, .26 * e], [x + .1 * e, y + .06 * e, z + .34 * e], COURO), bloco([.03 * e, .03 * e, .24 * e], [x + .05 * e, y + .1 * e, z + .18 * e], "#C9CCD2")]
     return anda(o, *ch) if ch else o
 def balanca_mar(a, b, dy=.05, dx=.0, passo=1.1): return [(a + i * passo, dx * i, dy * (i % 2), 0) for i in range(int((b - a) / passo) + 2)]
 def furgao(x, z, e=1.0, *ch):
@@ -139,7 +140,7 @@ def furgao(x, z, e=1.0, *ch):
     return anda(o, *ch) if ch else o
 def coracao(x, y, z, e=1.0, **a): return [dict(i, **a) for i in (bola(.12 * e, [x - .09 * e, y + .06 * e, z], "#E0435C"), bola(.12 * e, [x + .09 * e, y + .06 * e, z], "#E0435C"), bloco([.2 * e, .2 * e, .16 * e], [x, y - .02 * e, z], "#E0435C", tilt=[dict(atMs=0, value=.785)]))]
 def medico(x, z, e=1.55, pele=3, y=.02): return pessoa(x, z, "#F2F4F6", pele, e, y) + [bola(.118 * e, [x, y + .69 * e, z - .025 * e], "#3A2A1C"), bloco([.05 * e, .2 * e, .02 * e], [x, y + .42 * e, z + .12 * e], "#3A4C66")] + [bola(.014 * e, [x + d * .042 * e, y + .675 * e, z + .108 * e], PRETO) for d in (-1, 1)]
-def carta(x, y, z, w=1.1, h=1.3, n=7, cor="#F4EDDA", **a): return [dict(i, **a) for i in [bloco([w, h, .02], [x, y + h / 2, z], cor)] + [bloco([w * (.78 if j % 3 != 2 else .5), .035, .01], [x - (0 if j % 3 != 2 else w * .14), y + h - .18 - j * h * .11, z + .016], "#5A5044") for j in range(n)]]
+def carta(x, y, z, w=1.1, h=1.3, n=7, cor="#C9BD9C", **a): return [dict(i, **a) for i in [bloco([w, h, .02], [x, y + h / 2, z], cor)] + [bloco([w * (.78 if j % 3 != 2 else .5), .035, .01], [x - (0 if j % 3 != 2 else w * .14), y + h - .18 - j * h * .11, z + .016], "#5A5044") for j in range(n)]]
 def ilha(x, z, w, d, cor="#7E9A5A"): return [cil(w, .16, w * 1.08, [x, .16, z], cor), cil(w * .7, .12, w * .9, [x + .06, .26, z], "#93AE6A")]
 def tanque(x, z, e=1.0, *ch, cor="#5A5F56", y=.0):
     o = [bloco([.5 * e, .13 * e, .3 * e], [x, y + .1 * e, z], cor), bloco([.26 * e, .1 * e, .2 * e], [x, y + .21 * e, z], cor), bloco([.32 * e, .03 * e, .03 * e], [x + .24 * e, y + .22 * e, z], "#3A3E38")]
