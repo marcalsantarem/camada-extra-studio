@@ -17,8 +17,8 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 2 | Quem decidiu que o ano começa em 1º de janeiro? | Agendado: https://youtu.be/ShrczE5TWLY | Sex 01/01/2027 |
 | 3 | O túnel do Banco Central de Fortaleza | Agendado: https://youtu.be/zlJNu0110vs | Seg 04/01/2027 |
 | 4 | O ano sem verão | Agendado: https://youtu.be/xWeBBQIrXMU | Qua 06/01/2027 |
-| 5 | A guerra dos consoles: como Nintendo, Sega e Sony disputaram o mundo | Em render | Sex 08/01/2027 (sugerida) |
-| 6 | A humanidade lançou uma mensagem ao espaço. Onde ela está agora? | Aprovado | Seg 11/01/2027 (sugerida) |
+| 5 | A guerra dos consoles: como Nintendo, Sega e Sony disputaram o mundo | Em render | Sex 08/01/2027 |
+| 6 | A humanidade lançou uma mensagem ao espaço. Onde ela está agora? | Em produção | Seg 11/01/2027 |
 | 7 | Os maiores mistérios do Egito Antigo que ainda intrigam os pesquisadores | Aprovado | Qua 13/01/2027 (sugerida) |
 | 8 | A Biblioteca de Alexandria: perdemos o conhecimento do mundo antigo? | Aprovado | Sex 15/01/2027 (sugerida) |
 | 9 | O homem que vendeu a Torre Eiffel | Aprovado | Seg 18/01/2027 (sugerida) |
@@ -80,8 +80,8 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
   - https://www.videogameschronicle.com/features/psones-betrayal-and-revenge-story/
 
 ### 6. A humanidade lançou uma mensagem ao espaço. Onde ela está agora?
-- **Situação:** Aprovado
-- **Data:** Seg 11/01/2027 (sugerida)
+- **Situação:** Em produção
+- **Data:** Seg 11/01/2027
 - **Gancho:** A Voyager 1 acabou de chegar a um dia-luz da Terra, levando o Disco de Ouro.
 - **Checagem inicial:** Em 18/11/2026 a Voyager 1 passou de 25,9 bilhões de km (um dia-luz). A mensagem de Arecibo, enviada por rádio em 16/11/1974 rumo ao aglomerado M13, já viajou cerca de 52 anos-luz de uns 25 mil.
 - **Falta confirmar / cuidados:** Decidir se o centro é o Disco de Ouro, Arecibo ou os dois. Conferir o estado atual da Voyager 1 na semana da produção (há relato de pausa no envio de dados) e atualizar a distância. A distância de M13 varia de 22 a 25 mil anos-luz.

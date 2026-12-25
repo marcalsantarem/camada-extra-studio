@@ -1,0 +1,185 @@
+{
+  "slug": "mensagem-ao-espaco",
+  "subject": "Voyager",
+  "videoTitle": "Tem uma voz em português a 26 bilhões de km",
+  "promise": "De quem é a voz, o que mais foi gravado no disco, onde ele está agora e para quem ele foi feito.",
+  "storyboard": "episodes/mensagem-ao-espaco-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: anomalia; arquétipo: prova real (o disco de ouro)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/mensagem-ao-espaco/imagens/disco.jpg",
+        "focus": [
+          0.36,
+          0.5
+        ],
+        "zoom": 1.0,
+        "look": "vivo"
+      },
+      "lines": [
+        {
+          "text": "FALA",
+          "color": "accent"
+        },
+        {
+          "text": "PORTUGUÊS"
+        }
+      ],
+      "tag": {
+        "text": "DISCO DA VOYAGER",
+        "scale": 0.62
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 150,
+          "maxWidth": 0.78,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.25,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
+            "expression": "chocado",
+            "at": [
+              0.9,
+              0.8
+            ],
+            "height": 0.34,
+            "rotate": -5
+          },
+          "textOffset": [
+            0,
+            0.1
+          ]
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: perda; arquétipo: objeto sozinho (a Voyager 1 sem dados)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/mensagem-ao-espaco/imagens/inter.jpg",
+        "focus": [
+          0.6,
+          0.45
+        ],
+        "zoom": 1.25,
+        "look": "vivo"
+      },
+      "lines": [
+        {
+          "text": "FICOU"
+        },
+        {
+          "text": "MUDA",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "VOYAGER 1",
+        "scale": 0.6
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 175,
+          "maxWidth": 0.6,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.25,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
+            "expression": "suando_frio",
+            "at": [
+              0.9,
+              0.98
+            ],
+            "height": 0.34,
+            "rotate": 5
+          },
+          "textOffset": [
+            0,
+            -0.04
+          ]
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: curiosidade; arquétipo: antena × mensagem",
+      "background": {
+        "kind": "split",
+        "at": 0.55,
+        "slant": 0.08,
+        "sides": [
+          {
+            "src": "episodes/mensagem-ao-espaco/imagens/arec4.jpg",
+            "focus": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.2,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/mensagem-ao-espaco/imagens/arecmsg.jpg",
+            "focus": [
+              0.5,
+              0.6
+            ],
+            "zoom": 1.6,
+            "look": "vivo"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "ALGUÉM"
+        },
+        {
+          "text": "LEU?",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "MENSAGEM AOS ETs",
+        "scale": 0.5
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 160,
+          "maxWidth": 0.6,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.25,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
+            "expression": "chocado",
+            "at": [
+              0.89,
+              0.98
+            ],
+            "height": 0.34,
+            "rotate": -5
+          },
+          "textOffset": [
+            0,
+            -0.06
+          ]
+        }
+      },
+      "subjectInImage": "antena gigante + a mensagem de quadradinhos; a tarja diz MENSAGEM AOS ETs, que é o tema do vídeo"
+    }
+  ]
+}

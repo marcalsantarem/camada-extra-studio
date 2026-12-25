@@ -31,3 +31,4 @@ CC0 não exige atribuição, mas registramos a origem de cada arquivo.
 | `tension_riser` | real | freesound | Simple Riser | SoundEffectsForAll | CC0 1.0 | [link](https://freesound.org/people/SoundEffectsForAll/sounds/840719/) |
 | `bgm_quirky` | real | freesound | Cute Happy Background Music | Seth_Makes_Sounds | CC0 1.0 | [link](https://freesound.org/people/Seth_Makes_Sounds/sounds/666720/) |
 | `bgm_mystery` | real | freesound | time9.wav | levelclearer | CC0 1.0 | [link](https://freesound.org/people/levelclearer/sounds/233350/) |
+| `voz_voyager_pt` | real | NASA | Saudação em português do disco de ouro da Voyager (1977), voz de Janet Sternberg | NASA/JPL | Domínio público | [link](https://archive.org/details/youtube-bVgZIhotpSs) |

@@ -80,7 +80,7 @@ export const View: React.FC<Cam & { children: React.ReactNode; alpha?: boolean; 
 };
 
 /** pedestal de museu: fundo escuro, foco de luz com feixe visível, poeira no ar */
-export const Pedestal: React.FC<{ children: React.ReactNode; r?: number; top?: string; box?: V3; key_?: string; keyI?: number; rim?: string; amb?: number; focus?: V3; ang?: number; lr?: number; feixe?: number; fundo?: string }> = ({ children, r = 3.2, top = "#3B4A35", box, key_ = "#FFE2B8", keyI = 1, rim = "#A9BEDC", amb = 0.55, focus = [0, 0.6, 0], ang = 0.52, lr, feixe = 0.16, fundo = "#0E131B" }) => {
+export const Pedestal: React.FC<{ children: React.ReactNode; r?: number; top?: string; box?: V3; key_?: string; keyI?: number; rim?: string; amb?: number; focus?: V3; ang?: number; lr?: number; feixe?: number; fundo?: string; vazio?: boolean }> = ({ vazio = false, children, r = 3.2, top = "#3B4A35", box, key_ = "#FFE2B8", keyI = 1, rim = "#A9BEDC", amb = 0.55, focus = [0, 0.6, 0], ang = 0.52, lr, feixe = 0.16, fundo = "#0E131B" }) => {
   const tgt = useMemo(() => { const o = new THREE.Object3D(); o.position.set(...focus); o.updateMatrixWorld(); return o; }, [focus[0], focus[1], focus[2]]);
   const R = lr ?? (box ? Math.max(box[0], box[2]) / 2 : r);
   return (
@@ -91,8 +91,8 @@ export const Pedestal: React.FC<{ children: React.ReactNode; r?: number; top?: s
       <primitive object={tgt} />
       <spotLight target={tgt} position={[focus[0] - R * 1.1, focus[1] + R * 2.6 + 2, focus[2] + R * 1.5]} angle={ang} penumbra={0.85} decay={0} intensity={7.2 * keyI} color={key_} castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0006} shadow-radius={5} />
       <directionalLight position={[focus[0] + R * 1.4, focus[1] + R, focus[2] - R * 2]} intensity={rim === "#A9BEDC" ? 2.0 : 2.6} color={rim} />
-      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.5, 0]} receiveShadow><planeGeometry args={[120, 120]} /><meshLambertMaterial color="#262C36" /></mesh>
-      {box ? (
+      {!vazio && <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.5, 0]} receiveShadow><planeGeometry args={[120, 120]} /><meshLambertMaterial color="#262C36" /></mesh>}
+      {vazio ? null : box ? (
         <>
           <mesh position={[0, -0.25, 0]} receiveShadow castShadow><boxGeometry args={[box[0], 0.5, box[2]]} /><meshStandardMaterial color="#333B47" roughness={0.6} /></mesh>
           <mesh position={[0, 0.005, 0]} receiveShadow><boxGeometry args={[box[0] - 0.12, 0.03, box[2] - 0.12]} /><meshStandardMaterial color={top} roughness={0.95} /></mesh>
