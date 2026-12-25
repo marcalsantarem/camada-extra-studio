@@ -1,6 +1,6 @@
 {
   "slug": "mensagem-ao-espaco",
-  "subject": "Voyager",
+  "subject": "mensagem ao espaço",
   "videoTitle": "Tem uma voz em português a 26 bilhões de km",
   "promise": "De quem é a voz, o que mais foi gravado no disco, onde ele está agora e para quem ele foi feito.",
   "storyboard": "episodes/mensagem-ao-espaco-c01/storyboard.json",
@@ -8,178 +8,144 @@
   "variants": [
     {
       "id": "a",
-      "note": "gatilho: anomalia; arquétipo: prova real (o disco de ouro)",
+      "note": "gatilho: orgulho; arquétipo: prova real (a nave Voyager e o disco)",
       "background": {
         "kind": "image",
-        "src": "episodes/mensagem-ao-espaco/imagens/disco.jpg",
-        "focus": [
-          0.36,
-          0.5
-        ],
-        "zoom": 1.0,
-        "look": "vivo"
+        "src": "episodes/mensagem-ao-espaco/imagens/capa_disco.jpg"
       },
       "lines": [
         {
-          "text": "FALA",
-          "color": "accent"
+          "text": "MENSAGEM"
         },
         {
-          "text": "PORTUGUÊS"
+          "text": "AO ESPAÇO",
+          "color": "accent"
         }
       ],
       "tag": {
-        "text": "DISCO DA VOYAGER",
-        "scale": 0.62
+        "text": "EM PORTUGUÊS!",
+        "scale": 0.68
       },
       "layouts": {
         "16x9": {
           "anchor": "left",
-          "size": 150,
-          "maxWidth": 0.78,
+          "size": 138,
+          "maxWidth": 0.7,
           "badge": false,
           "textStyle": "flat",
-          "vignette": 0.25,
+          "vignette": 0.15,
           "host": {
             "display": "expression",
             "outline": "surface",
             "variant": "padrao",
             "expression": "chocado",
             "at": [
-              0.9,
-              0.8
+              0.92,
+              0.98
             ],
-            "height": 0.34,
-            "rotate": -5
+            "height": 0.3,
+            "rotate": 5
           },
           "textOffset": [
             0,
-            0.1
+            -0.14
           ]
         }
       }
     },
     {
       "id": "b",
-      "note": "gatilho: perda; arquétipo: objeto sozinho (a Voyager 1 sem dados)",
+      "note": "gatilho: curiosidade; arquétipo: destinatário",
       "background": {
         "kind": "image",
-        "src": "episodes/mensagem-ao-espaco/imagens/inter.jpg",
-        "focus": [
-          0.6,
-          0.45
-        ],
-        "zoom": 1.25,
-        "look": "vivo"
-      },
-      "lines": [
-        {
-          "text": "FICOU"
-        },
-        {
-          "text": "MUDA",
-          "color": "accent"
-        }
-      ],
-      "tag": {
-        "text": "VOYAGER 1",
-        "scale": 0.6
-      },
-      "layouts": {
-        "16x9": {
-          "anchor": "left",
-          "size": 175,
-          "maxWidth": 0.6,
-          "badge": false,
-          "textStyle": "flat",
-          "vignette": 0.25,
-          "host": {
-            "display": "expression",
-            "outline": "surface",
-            "variant": "padrao",
-            "expression": "suando_frio",
-            "at": [
-              0.9,
-              0.98
-            ],
-            "height": 0.34,
-            "rotate": 5
-          },
-          "textOffset": [
-            0,
-            -0.04
-          ]
-        }
-      }
-    },
-    {
-      "id": "c",
-      "note": "gatilho: curiosidade; arquétipo: antena × mensagem",
-      "background": {
-        "kind": "split",
-        "at": 0.55,
-        "slant": 0.08,
-        "sides": [
-          {
-            "src": "episodes/mensagem-ao-espaco/imagens/arec4.jpg",
-            "focus": [
-              0.5,
-              0.45
-            ],
-            "zoom": 1.2,
-            "look": "vivo"
-          },
-          {
-            "src": "episodes/mensagem-ao-espaco/imagens/arecmsg.jpg",
-            "focus": [
-              0.5,
-              0.6
-            ],
-            "zoom": 1.6,
-            "look": "vivo"
-          }
-        ]
+        "src": "episodes/mensagem-ao-espaco/imagens/capa_nave.jpg"
       },
       "lines": [
         {
           "text": "ALGUÉM"
         },
         {
-          "text": "LEU?",
+          "text": "OUVIU?",
           "color": "accent"
         }
       ],
       "tag": {
-        "text": "MENSAGEM AOS ETs",
+        "text": "MENSAGEM AO ESPAÇO",
         "scale": 0.5
       },
       "layouts": {
         "16x9": {
           "anchor": "left",
-          "size": 160,
-          "maxWidth": 0.6,
+          "size": 150,
+          "maxWidth": 0.7,
           "badge": false,
           "textStyle": "flat",
-          "vignette": 0.25,
+          "vignette": 0.15,
           "host": {
             "display": "expression",
             "outline": "surface",
             "variant": "padrao",
             "expression": "chocado",
             "at": [
-              0.89,
+              0.92,
               0.98
             ],
-            "height": 0.34,
+            "height": 0.3,
             "rotate": -5
           },
           "textOffset": [
             0,
-            -0.06
+            0
           ]
         }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: absurdo; arquétipo: objeto gigante (o disco) sobre a Terra",
+      "background": {
+        "kind": "image",
+        "src": "episodes/mensagem-ao-espaco/imagens/capa_terra.jpg"
       },
-      "subjectInImage": "antena gigante + a mensagem de quadradinhos; a tarja diz MENSAGEM AOS ETs, que é o tema do vídeo"
+      "lines": [
+        {
+          "text": "MENSAGEM"
+        },
+        {
+          "text": "AO ESPAÇO",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "GRAVADA EM OURO",
+        "scale": 0.6
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 128,
+          "maxWidth": 0.7,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.15,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
+            "expression": "chocado",
+            "at": [
+              0.93,
+              0.98
+            ],
+            "height": 0.32,
+            "rotate": 5
+          },
+          "textOffset": [
+            0,
+            0.02
+          ]
+        }
+      }
     }
   ]
 }
