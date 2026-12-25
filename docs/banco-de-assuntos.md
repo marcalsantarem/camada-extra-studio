@@ -20,7 +20,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 5 | A guerra dos consoles: como Nintendo, Sega e Sony disputaram o mundo | Agendado: https://youtu.be/1IN7T3U_2LI | Sex 08/01/2027 |
 | 6 | A humanidade lançou uma mensagem ao espaço. Onde ela está agora? | Agendado: https://youtu.be/ThYNa_B1qWs | Seg 11/01/2027 |
 | 7 | Os maiores mistérios do Egito Antigo que ainda intrigam os pesquisadores | Agendado: https://youtu.be/j1NEaDOEQZo | Qua 13/01/2027 |
-| 8 | A Biblioteca de Alexandria: perdemos o conhecimento do mundo antigo? | Em render | Sex 15/01/2027 |
+| 8 | A Biblioteca de Alexandria: perdemos o conhecimento do mundo antigo? | Agendado: https://youtu.be/iMF9ILnsMIo | Sex 15/01/2027 |
 | 9 | O homem que vendeu a Torre Eiffel | Pronto, na fila de render | Seg 18/01/2027 |
 | 10 | Chernobyl: a sequência de erros que provocou um dos maiores acidentes da história | Pronto, na fila de render | Qua 20/01/2027 |
 | 11 | Silent Hill: como nasceu um dos universos mais assustadores dos games | Pronto, na fila de render | Sex 22/01/2027 |
