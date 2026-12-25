@@ -1,0 +1,1132 @@
+{
+ "slug": "silent-hill-c07",
+ "title": "A carta da esposa morta",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 82800,
+ "audio": {
+  "narration": "episodes/silent-hill-c07/audio/narration.mp3",
+  "captions": "episodes/silent-hill-c07/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/silent-hill-c07/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "alreadyPaid": [
+   1,
+   2
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 3,
+   "title": "A carta da esposa morta"
+  },
+  {
+   "id": "aviso",
+   "sceneType": "motion",
+   "startMs": 2100,
+   "endMs": 8900,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Carimbo",
+     "props": {
+      "texto": "SPOILER",
+      "cor": "#C22A24",
+      "corpo": 110,
+      "giro": -6
+     },
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 1.6
+    },
+    {
+     "piece": "Faixa",
+     "props": {
+      "titulo": "FINAL DO SEGUNDO JOGO",
+      "largura": 760
+     },
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": "james",
+   "sceneType": "photo",
+   "startMs": 8900,
+   "endMs": 11900,
+   "image": "episodes/silent-hill-c07/broll/r9.jpg",
+   "credit": {
+    "title": "Silent Hill 2 (2024)",
+    "author": "Konami / Bloober Team",
+    "source": "silenthillmemories.net",
+    "license": "Uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.25
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "carta",
+   "sceneType": "motion",
+   "startMs": 11900,
+   "endMs": 18100,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Trecho",
+     "props": {
+      "antes": "No meu sonho, vejo aquela cidade.",
+      "frase": "Estou esperando por você.",
+      "depois": "",
+      "marcaMs": 3400,
+      "corpo": 44
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.1
+    }
+   ],
+   "reconstruction": true
+  },
+  {
+   "id": "mary",
+   "sceneType": "photo",
+   "startMs": 18100,
+   "endMs": 21200,
+   "image": "episodes/silent-hill-c07/broll/a_mary.jpg",
+   "credit": {
+    "title": "Silent Hill 2 (2001), arte de Takayoshi Sato",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.42,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.38,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "livro",
+   "sceneType": "motion",
+   "startMs": 21200,
+   "endMs": 27900,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FotoImpressa",
+     "props": {
+      "largura": 400,
+      "altura": 560,
+      "presa": "fita",
+      "children": {
+       "$": "foto",
+       "src": "episodes/silent-hill-c07/broll/crime.jpg",
+       "credit": {
+        "title": "Cover_of_the_first_edition_of_Crime_and_Punishment",
+        "author": "Издатели А. Базунов, Э. Прац и Я. Вейденштраух, 1867, С-Петербург; автор романа ",
+        "source": "Wikimedia Commons",
+        "license": "Domínio público",
+        "url": "https://commons.wikimedia.org/wiki/File:Cover_of_the_first_edition_of_Crime_and_Punishment.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "legenda": "Crime e Castigo, em russo"
+     },
+     "x": 0.5,
+     "y": 0.48,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": "dosto",
+   "sceneType": "photo",
+   "startMs": 27900,
+   "endMs": 33400,
+   "image": "episodes/silent-hill-c07/broll/dosto.jpg",
+   "credit": {
+    "title": "Vasily_Perov_-_Портрет_Ф.М.Достоевского_-_Google_Art_Project",
+    "author": "Vasily Perov (1833–1882)",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.35,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.28,
+    "scale": 1.6
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "seita",
+   "sceneType": "photo",
+   "startMs": 33400,
+   "endMs": 38000,
+   "image": "episodes/silent-hill-c07/broll/s1_17.jpg",
+   "credit": {
+    "title": "Silent Hill (1999), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.3
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.04
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "olho",
+   "sceneType": "motion",
+   "startMs": 38000,
+   "endMs": 40900,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Olho",
+     "props": {
+      "pisca": [
+       900,
+       2100
+      ],
+      "tamanho": 360,
+      "cor": "#B7C6CF"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.8
+    }
+   ]
+  },
+  {
+   "id": "constroi",
+   "sceneType": "photo",
+   "startMs": 40900,
+   "endMs": 44900,
+   "image": "episodes/silent-hill-c07/broll/s2_16.jpg",
+   "credit": {
+    "title": "Silent Hill 2 (2001), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.42,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "cadaum",
+   "sceneType": "photo",
+   "startMs": 44900,
+   "endMs": 48400,
+   "image": "episodes/silent-hill-c07/broll/s2_17.jpg",
+   "credit": {
+    "title": "Silent Hill 2 (2001), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.42,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.22
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "carrega",
+   "sceneType": "photo",
+   "startMs": 48400,
+   "endMs": 51200,
+   "image": "episodes/silent-hill-c07/broll/a_espelho.jpg",
+   "credit": {
+    "title": "Silent Hill 2 (2001), arte de Takayoshi Sato",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.06
+   },
+   "to": {
+    "x": 0.44,
+    "y": 0.48,
+    "scale": 1.26
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "fita",
+   "sceneType": "motion",
+   "startMs": 51200,
+   "endMs": 56200,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Fita",
+     "props": {
+      "estado": "PLAY",
+      "canto": "SP 0:00:14",
+      "children": {
+       "$": "foto",
+       "src": "episodes/silent-hill-c07/broll/s2_47.jpg",
+       "credit": {
+        "title": "Silent Hill 2 (2001), cena do jogo",
+        "author": "Konami",
+        "source": "silenthillmemories.net",
+        "license": "© Konami, uso documental",
+        "url": "https://www.silenthillmemories.net/"
+       },
+       "x": 0.5,
+       "y": 0.45,
+       "zoom": 1.1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "doenca",
+   "sceneType": "photo",
+   "startMs": 56200,
+   "endMs": 58400,
+   "image": "episodes/silent-hill-c07/broll/a_mary.jpg",
+   "credit": {
+    "title": "Silent Hill 2 (2001), arte de Takayoshi Sato",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.3
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.36,
+    "scale": 1.7
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "foiele",
+   "sceneType": "photo",
+   "startMs": 58400,
+   "endMs": 59900,
+   "image": "episodes/silent-hill-c07/broll/r1.jpg",
+   "credit": {
+    "title": "Silent Hill 2 (2024)",
+    "author": "Konami / Bloober Team",
+    "source": "silenthillmemories.net",
+    "license": "Uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.55,
+    "y": 0.45,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.42,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "tudo",
+   "sceneType": "photo",
+   "startMs": 59900,
+   "endMs": 62900,
+   "image": "episodes/silent-hill-c07/broll/s2_43.jpg",
+   "credit": {
+    "title": "Silent Hill 2 (2001), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.3
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.04
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "monstros",
+   "sceneType": "photo",
+   "startMs": 62900,
+   "endMs": 67000,
+   "image": "episodes/silent-hill-c07/broll/s2a_08.jpg",
+   "credit": {
+    "title": "Silent Hill 2 (2001), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.25
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "verdade",
+   "sceneType": "photo",
+   "startMs": 67000,
+   "endMs": 69000,
+   "image": "episodes/silent-hill-c07/broll/s2a_07.jpg",
+   "credit": {
+    "title": "Silent Hill 2 (2001), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.6,
+    "y": 0.45,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.65,
+    "y": 0.42,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "raro",
+   "sceneType": "motion",
+   "startMs": 69000,
+   "endMs": 72400,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FotoImpressa",
+     "props": {
+      "largura": 400,
+      "altura": 500,
+      "presa": "fita",
+      "children": {
+       "$": "foto",
+       "src": "episodes/silent-hill-c07/broll/capa2.jpg",
+       "credit": {
+        "title": "Silent Hill 2, capa dos EUA",
+        "author": "Konami",
+        "source": "silenthillmemories.net",
+        "license": "© Konami, uso documental",
+        "url": "https://www.silenthillmemories.net/"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      },
+      "legenda": "2001"
+     },
+     "x": 0.5,
+     "y": 0.48,
+     "scale": 1.05
+    }
+   ]
+  },
+  {
+   "id": "vilao",
+   "sceneType": "maquette",
+   "startMs": 72400,
+   "endMs": 77100,
+   "camera": [
+    {
+     "atMs": 72100,
+     "position": [
+      2.2,
+      1.8,
+      6.6
+     ],
+     "target": [
+      0.1,
+      1.2,
+      0
+     ]
+    },
+    {
+     "atMs": 77400,
+     "position": [
+      0.6,
+      1.4,
+      5.0
+     ],
+     "target": [
+      0.1,
+      1.2,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      2.2,
+      0.08,
+      1.2
+     ],
+     "position": [
+      -1.2,
+      0.06,
+      -0.3
+     ],
+     "color": "#8E9AA6"
+    },
+    {
+     "type": "block",
+     "size": [
+      2.2,
+      0.56,
+      0.06
+     ],
+     "position": [
+      -1.2,
+      0.36,
+      -0.88
+     ],
+     "color": "#4A4E62"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0.56,
+      1.2
+     ],
+     "position": [
+      -2.3,
+      0.36,
+      -0.3
+     ],
+     "color": "#4A4E62"
+    },
+    {
+     "type": "block",
+     "size": [
+      2.2,
+      0.08,
+      1.2
+     ],
+     "position": [
+      -1.2,
+      0.6799999999999999,
+      -0.3
+     ],
+     "color": "#8E9AA6"
+    },
+    {
+     "type": "block",
+     "size": [
+      2.2,
+      0.56,
+      0.06
+     ],
+     "position": [
+      -1.2,
+      0.98,
+      -0.88
+     ],
+     "color": "#4A4E62"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0.56,
+      1.2
+     ],
+     "position": [
+      -2.3,
+      0.98,
+      -0.3
+     ],
+     "color": "#4A4E62"
+    },
+    {
+     "type": "block",
+     "size": [
+      2.2,
+      0.08,
+      1.2
+     ],
+     "position": [
+      -1.2,
+      1.3,
+      -0.3
+     ],
+     "color": "#8E9AA6"
+    },
+    {
+     "type": "block",
+     "size": [
+      2.2,
+      0.56,
+      0.06
+     ],
+     "position": [
+      -1.2,
+      1.6,
+      -0.88
+     ],
+     "color": "#4A4E62"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0.56,
+      1.2
+     ],
+     "position": [
+      -2.3,
+      1.6,
+      -0.3
+     ],
+     "color": "#4A4E62"
+    },
+    {
+     "type": "block",
+     "size": [
+      2.2,
+      0.08,
+      1.2
+     ],
+     "position": [
+      -1.2,
+      1.92,
+      -0.3
+     ],
+     "color": "#8E9AA6"
+    },
+    {
+     "type": "block",
+     "size": [
+      2.2,
+      0.56,
+      0.06
+     ],
+     "position": [
+      -1.2,
+      2.2199999999999998,
+      -0.88
+     ],
+     "color": "#4A4E62"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0.56,
+      1.2
+     ],
+     "position": [
+      -2.3,
+      2.2199999999999998,
+      -0.3
+     ],
+     "color": "#4A4E62"
+    },
+    {
+     "type": "panel",
+     "text": "VAZIO",
+     "position": [
+      -1.2,
+      2.24,
+      0.2
+     ],
+     "width": 1.1,
+     "height": 0.34,
+     "px": 76,
+     "background": "#C22A24",
+     "border": false,
+     "glow": 0.6,
+     "fromMs": 73500
+    },
+    {
+     "type": "block",
+     "size": [
+      0.8,
+      0.05,
+      0.6
+     ],
+     "position": [
+      0.5,
+      0.45,
+      0.2
+     ],
+     "color": "#6B4830"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.43,
+      0.03
+     ],
+     "position": [
+      0.18,
+      0.225,
+      -0.019999999999999962
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.43,
+      0.03
+     ],
+     "position": [
+      0.18,
+      0.225,
+      0.42
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.43,
+      0.03
+     ],
+     "position": [
+      0.8200000000000001,
+      0.225,
+      -0.019999999999999962
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.43,
+      0.03
+     ],
+     "position": [
+      0.8200000000000001,
+      0.225,
+      0.42
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.9099999999999999,
+      0.7,
+      0.5599999999999999
+     ],
+     "position": [
+      0.5,
+      0.83,
+      0.2
+     ],
+     "color": "#3A3230"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.6649999999999999,
+      0.518,
+      0.04
+     ],
+     "position": [
+      0.43,
+      0.851,
+      0.487
+     ],
+     "color": "#12161C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0315,
+      0,
+      0
+     ],
+     "position": [
+      0.864,
+      0.97,
+      0.487
+     ],
+     "color": "#C9A24B",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0315,
+      0,
+      0
+     ],
+     "position": [
+      0.864,
+      0.8579999999999999,
+      0.487
+     ],
+     "color": "#C9A24B",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0315,
+      0,
+      0
+     ],
+     "position": [
+      0.864,
+      0.746,
+      0.487
+     ],
+     "color": "#C9A24B",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.63,
+      0.476,
+      0.05
+     ],
+     "position": [
+      0.43,
+      0.851,
+      0.494
+     ],
+     "color": "#A9B4C0",
+     "glow": 0.9
+    },
+    {
+     "type": "host",
+     "variant": "padrao",
+     "position": [
+      1.75,
+      0.02,
+      0.5
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "segurando"
+      }
+     ],
+     "scale": 1.1,
+     "lit": 0.5,
+     "flip": true
+    },
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0.1,
+      0.2
+     ],
+     "position": [
+      1.75,
+      0.78,
+      0.98
+     ],
+     "color": "#C9CCD2"
+    },
+    {
+     "type": "light",
+     "position": [
+      1.75,
+      1.8,
+      1.2
+     ],
+     "color": "#FF5A3A",
+     "intensity": 8,
+     "distance": 3,
+     "fromMs": 74900
+    },
+    {
+     "type": "block",
+     "size": [
+      7,
+      3.4,
+      0.1
+     ],
+     "position": [
+      0,
+      1.7,
+      -1.5
+     ],
+     "color": "#3A3C4E"
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     7,
+     4
+    ],
+    "color": "#3E3A40"
+   },
+   "mood": {
+    "key": "#FFC98A",
+    "rim": "#8FA6E0",
+    "background": "#0F0B0A",
+    "ambient": 0.6,
+    "angle": 0.75,
+    "beam": 0.08,
+    "focus": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "castigo",
+   "sceneType": "photo",
+   "startMs": 77100,
+   "endMs": 82800,
+   "image": "episodes/silent-hill-c07/broll/r18.jpg",
+   "credit": {
+    "title": "Silent Hill 2 (2024)",
+    "author": "Konami / Bloober Team",
+    "source": "silenthillmemories.net",
+    "license": "Uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.55,
+    "y": 0.4,
+    "scale": 1.4
+   },
+   "look": "vivo"
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 9300,
+   "endMs": 11600,
+   "text": "Silent Hill 2",
+   "eyebrow": "2001",
+   "size": 50
+  },
+  {
+   "startMs": 18300,
+   "endMs": 20900,
+   "text": "Morta há 3 anos",
+   "size": 52,
+   "color": "secondary"
+  },
+  {
+   "startMs": 28200,
+   "endMs": 30700,
+   "text": "Dostoiévski",
+   "eyebrow": "Crime e Castigo",
+   "size": 50
+  },
+  {
+   "startMs": 31100,
+   "endMs": 33200,
+   "text": "A culpa",
+   "size": 56,
+   "color": "secondary"
+  },
+  {
+   "startMs": 34600,
+   "endMs": 37700,
+   "text": "O mal vinha de fora",
+   "size": 48
+  },
+  {
+   "startMs": 43000,
+   "endMs": 44700,
+   "text": "Ela constrói",
+   "size": 52
+  },
+  {
+   "startMs": 45700,
+   "endMs": 48200,
+   "text": "Uma cidade para cada um",
+   "size": 44
+  },
+  {
+   "startMs": 48600,
+   "endMs": 50900,
+   "text": "O que ele carrega?",
+   "size": 50
+  },
+  {
+   "startMs": 56400,
+   "endMs": 58200,
+   "text": "Não foi a doença",
+   "size": 50
+  },
+  {
+   "startMs": 58600,
+   "endMs": 59800,
+   "text": "Foi ele",
+   "size": 56,
+   "color": "secondary"
+  },
+  {
+   "startMs": 67200,
+   "endMs": 68800,
+   "text": "Eles eram a verdade",
+   "size": 48,
+   "color": "secondary"
+  },
+  {
+   "startMs": 79100,
+   "endMs": 82200,
+   "text": "Só para ele",
+   "size": 54
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "carimbo",
+   "atMs": 2200
+  },
+  {
+   "id": "toque",
+   "atMs": 15300
+  },
+  {
+   "id": "impacto",
+   "atMs": 19000,
+   "volume": 0.7
+  },
+  {
+   "id": "impacto",
+   "atMs": 31000,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 53400
+  },
+  {
+   "id": "impacto",
+   "atMs": 58600
+  },
+  {
+   "id": "impacto",
+   "atMs": 67200,
+   "volume": 0.7
+  },
+  {
+   "id": "impacto",
+   "atMs": 75000
+  },
+  {
+   "id": "subida",
+   "atMs": 77500,
+   "durationMs": 2500
+  }
+ ],
+ "overlays": [],
+ "sfx": []
+}

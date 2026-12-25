@@ -1,0 +1,2466 @@
+{
+ "slug": "silent-hill-c11",
+ "title": "Sem a névoa",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 100100,
+ "audio": {
+  "narration": "episodes/silent-hill-c11/audio/narration.mp3",
+  "captions": "episodes/silent-hill-c11/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/silent-hill-c11/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "alreadyPaid": [
+   1,
+   2,
+   3
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 4,
+   "title": "Sem a névoa"
+  },
+  {
+   "id": "hd",
+   "sceneType": "motion",
+   "startMs": 2100,
+   "endMs": 8500,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FotoImpressa",
+     "props": {
+      "largura": 420,
+      "altura": 520,
+      "presa": "fita",
+      "children": {
+       "$": "foto",
+       "src": "episodes/silent-hill-c11/broll/hdcapa.jpg",
+       "credit": {
+        "title": "Silent Hill HD Collection, capa (2012)",
+        "author": "Konami",
+        "source": "silenthillmemories.net",
+        "license": "© Konami, uso documental",
+        "url": "https://www.silenthillmemories.net/"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      },
+      "legenda": "março de 2012"
+     },
+     "x": 0.5,
+     "y": 0.48,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": "limpa",
+   "sceneType": "maquette",
+   "startMs": 8500,
+   "endMs": 15300,
+   "camera": [
+    {
+     "atMs": 8200,
+     "position": [
+      -1.5,
+      1.7,
+      6.2
+     ],
+     "target": [
+      0.4,
+      1.15,
+      0
+     ]
+    },
+    {
+     "atMs": 15600,
+     "position": [
+      0.5,
+      1.5,
+      5.5
+     ],
+     "target": [
+      0.4,
+      1.15,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      2.2,
+      0.05,
+      1.0
+     ],
+     "position": [
+      0,
+      0.5,
+      0
+     ],
+     "color": "#6B4830"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.48,
+      0.03
+     ],
+     "position": [
+      -1.02,
+      0.25,
+      -0.42
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.48,
+      0.03
+     ],
+     "position": [
+      -1.02,
+      0.25,
+      0.42
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.48,
+      0.03
+     ],
+     "position": [
+      1.02,
+      0.25,
+      -0.42
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.48,
+      0.03
+     ],
+     "position": [
+      1.02,
+      0.25,
+      0.42
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.9500000000000002,
+      1.5,
+      1.2000000000000002
+     ],
+     "position": [
+      0,
+      1.27,
+      0
+     ],
+     "color": "#3A3230"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.4249999999999998,
+      1.1099999999999999,
+      0.04
+     ],
+     "position": [
+      -0.15000000000000002,
+      1.315,
+      0.615
+     ],
+     "color": "#12161C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0675,
+      0,
+      0
+     ],
+     "position": [
+      0.78,
+      1.5699999999999998,
+      0.615
+     ],
+     "color": "#C9A24B",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0675,
+      0,
+      0
+     ],
+     "position": [
+      0.78,
+      1.3299999999999998,
+      0.615
+     ],
+     "color": "#C9A24B",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0675,
+      0,
+      0
+     ],
+     "position": [
+      0.78,
+      1.0899999999999999,
+      0.615
+     ],
+     "color": "#C9A24B",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.35,
+      1.02,
+      0.05
+     ],
+     "position": [
+      -0.15000000000000002,
+      1.315,
+      0.63
+     ],
+     "color": "#A9B4C0",
+     "glow": 0.9
+    },
+    {
+     "type": "host",
+     "variant": "cientista",
+     "position": [
+      1.65,
+      0.02,
+      0.6
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "apontando"
+      }
+     ],
+     "scale": 1.05,
+     "lit": 0.5,
+     "flip": true
+    },
+    {
+     "type": "block",
+     "size": [
+      0.34,
+      0.2,
+      0.12
+     ],
+     "position": [
+      0.5,
+      1.5,
+      0.75
+     ],
+     "color": "#F2C230",
+     "moves": [
+      {
+       "atMs": 8700,
+       "position": [
+        -0.55,
+        1.45,
+        0.75
+       ]
+      },
+      {
+       "atMs": 9200,
+       "position": [
+        0.35,
+        1.39,
+        0.75
+       ]
+      },
+      {
+       "atMs": 9700,
+       "position": [
+        -0.55,
+        1.33,
+        0.75
+       ]
+      },
+      {
+       "atMs": 10200,
+       "position": [
+        0.35,
+        1.45,
+        0.75
+       ]
+      },
+      {
+       "atMs": 10700,
+       "position": [
+        -0.55,
+        1.39,
+        0.75
+       ]
+      },
+      {
+       "atMs": 11200,
+       "position": [
+        0.35,
+        1.33,
+        0.75
+       ]
+      },
+      {
+       "atMs": 11700,
+       "position": [
+        -0.55,
+        1.45,
+        0.75
+       ]
+      },
+      {
+       "atMs": 12200,
+       "position": [
+        0.35,
+        1.39,
+        0.75
+       ]
+      },
+      {
+       "atMs": 12700,
+       "position": [
+        -0.55,
+        1.33,
+        0.75
+       ]
+      },
+      {
+       "atMs": 13200,
+       "position": [
+        0.35,
+        1.45,
+        0.75
+       ]
+      },
+      {
+       "atMs": 13700,
+       "position": [
+        -0.55,
+        1.39,
+        0.75
+       ]
+      },
+      {
+       "atMs": 14200,
+       "position": [
+        0.35,
+        1.33,
+        0.75
+       ]
+      },
+      {
+       "atMs": 14700,
+       "position": [
+        -0.55,
+        1.45,
+        0.75
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      6.6,
+      3.2,
+      0.1
+     ],
+     "position": [
+      0,
+      1.6,
+      -1.5
+     ],
+     "color": "#5A6A7A"
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6.4,
+     3.8
+    ],
+    "color": "#5A5048"
+   },
+   "mood": {
+    "key": "#FFC98A",
+    "rim": "#8FA6E0",
+    "background": "#0F0B0A",
+    "ambient": 0.6,
+    "angle": 0.75,
+    "beam": 0.08,
+    "focus": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "arquivo",
+   "sceneType": "maquette",
+   "startMs": 15300,
+   "endMs": 23100,
+   "camera": [
+    {
+     "atMs": 15000,
+     "position": [
+      1.9,
+      1.7,
+      5.0
+     ],
+     "target": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "atMs": 23400,
+     "position": [
+      0.2,
+      1.6,
+      4.1
+     ],
+     "target": [
+      0,
+      1.2,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      1.9,
+      2.3,
+      1.0
+     ],
+     "position": [
+      0,
+      1.17,
+      -0.5
+     ],
+     "color": "#6B7888"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.7,
+      0.62,
+      0.05
+     ],
+     "position": [
+      0,
+      1.9,
+      0.02
+     ],
+     "color": "#8392A3"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.7,
+      0.62,
+      0.05
+     ],
+     "position": [
+      0,
+      0.45,
+      0.02
+     ],
+     "color": "#8392A3"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.06,
+      0.06
+     ],
+     "position": [
+      0,
+      1.9,
+      0.08
+     ],
+     "color": "#D9DED6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.06,
+      0.06
+     ],
+     "position": [
+      0,
+      0.45,
+      0.08
+     ],
+     "color": "#D9DED6"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.7,
+      0.62,
+      0.05
+     ],
+     "position": [
+      0,
+      1.18,
+      0.04
+     ],
+     "color": "#9AA9BA",
+     "moves": [
+      {
+       "atMs": 15500,
+       "position": [
+        0,
+        1.18,
+        0.04
+       ]
+      },
+      {
+       "atMs": 16600,
+       "position": [
+        0,
+        1.18,
+        0.99
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.4,
+      0.06,
+      0.06
+     ],
+     "position": [
+      0,
+      1.02,
+      0.1
+     ],
+     "color": "#D9DED6",
+     "moves": [
+      {
+       "atMs": 15500,
+       "position": [
+        0,
+        1.02,
+        0.1
+       ]
+      },
+      {
+       "atMs": 16600,
+       "position": [
+        0,
+        1.02,
+        1.05
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      1.6,
+      0.04,
+      0.9
+     ],
+     "position": [
+      0,
+      0.9,
+      -0.42
+     ],
+     "color": "#4A5563",
+     "moves": [
+      {
+       "atMs": 15500,
+       "position": [
+        0,
+        0.9,
+        -0.42
+       ]
+      },
+      {
+       "atMs": 16600,
+       "position": [
+        0,
+        0.9,
+        0.53
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      0.4,
+      0.9
+     ],
+     "position": [
+      -0.8,
+      1.08,
+      -0.42
+     ],
+     "color": "#4A5563",
+     "moves": [
+      {
+       "atMs": 15500,
+       "position": [
+        -0.8,
+        1.08,
+        -0.42
+       ]
+      },
+      {
+       "atMs": 16600,
+       "position": [
+        -0.8,
+        1.08,
+        0.53
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      0.4,
+      0.9
+     ],
+     "position": [
+      0.8,
+      1.08,
+      -0.42
+     ],
+     "color": "#4A5563",
+     "moves": [
+      {
+       "atMs": 15500,
+       "position": [
+        0.8,
+        1.08,
+        -0.42
+       ]
+      },
+      {
+       "atMs": 16600,
+       "position": [
+        0.8,
+        1.08,
+        0.53
+       ]
+      }
+     ]
+    },
+    {
+     "type": "panel",
+     "text": "JOGO FINAL",
+     "position": [
+      0,
+      1.3,
+      0.08
+     ],
+     "width": 0.8,
+     "height": 0.26,
+     "px": 29,
+     "background": "#26332E",
+     "border": false,
+     "glow": 0.6,
+     "moves": [
+      {
+       "atMs": 15500,
+       "position": [
+        0,
+        1.3,
+        0.08
+       ]
+      },
+      {
+       "atMs": 16600,
+       "position": [
+        0,
+        1.3,
+        1.03
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      1.4,
+      0.5,
+      0.03
+     ],
+     "position": [
+      0,
+      1.2,
+      -0.7
+     ],
+     "color": "#D9C08A",
+     "moves": [
+      {
+       "atMs": 15500,
+       "position": [
+        0,
+        1.2,
+        -0.7
+       ]
+      },
+      {
+       "atMs": 16600,
+       "position": [
+        0,
+        1.2,
+        0.25
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      1.4,
+      0.5,
+      0.03
+     ],
+     "position": [
+      0,
+      1.2,
+      -0.5399999999999999
+     ],
+     "color": "#C9A96A",
+     "moves": [
+      {
+       "atMs": 15500,
+       "position": [
+        0,
+        1.2,
+        -0.5399999999999999
+       ]
+      },
+      {
+       "atMs": 16600,
+       "position": [
+        0,
+        1.2,
+        0.41000000000000003
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      1.4,
+      0.5,
+      0.03
+     ],
+     "position": [
+      0,
+      1.2,
+      -0.37999999999999995
+     ],
+     "color": "#D9C08A",
+     "moves": [
+      {
+       "atMs": 15500,
+       "position": [
+        0,
+        1.2,
+        -0.37999999999999995
+       ]
+      },
+      {
+       "atMs": 16600,
+       "position": [
+        0,
+        1.2,
+        0.5700000000000001
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      1.4,
+      0.5,
+      0.03
+     ],
+     "position": [
+      0,
+      1.2,
+      -0.21999999999999997
+     ],
+     "color": "#C9A96A",
+     "moves": [
+      {
+       "atMs": 15500,
+       "position": [
+        0,
+        1.2,
+        -0.21999999999999997
+       ]
+      },
+      {
+       "atMs": 16600,
+       "position": [
+        0,
+        1.2,
+        0.73
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      1.3,
+      0.62,
+      0.02
+     ],
+     "position": [
+      0,
+      1.36,
+      -0.18
+     ],
+     "color": "#F6F1E2",
+     "moves": [
+      {
+       "atMs": 15500,
+       "position": [
+        0,
+        1.36,
+        -0.18
+       ]
+      },
+      {
+       "atMs": 16600,
+       "position": [
+        0,
+        1.36,
+        0.77
+       ]
+      }
+     ]
+    },
+    {
+     "type": "panel",
+     "text": "INACABADO",
+     "position": [
+      0,
+      1.55,
+      -0.155
+     ],
+     "width": 1.1,
+     "height": 0.26,
+     "px": 45,
+     "background": "#C22A24",
+     "border": false,
+     "glow": 0.6,
+     "moves": [
+      {
+       "atMs": 15500,
+       "position": [
+        0,
+        1.55,
+        -0.155
+       ]
+      },
+      {
+       "atMs": 16600,
+       "position": [
+        0,
+        1.55,
+        0.7949999999999999
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      6,
+      3.2,
+      0.1
+     ],
+     "position": [
+      0,
+      1.6,
+      -1.2
+     ],
+     "color": "#4A5262"
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     5,
+     3.6
+    ],
+    "color": "#4A4640"
+   },
+   "mood": {
+    "key": "#A8BEE8",
+    "rim": "#6E8AC4",
+    "background": "#0C1420",
+    "ambient": 0.95,
+    "angle": 0.75,
+    "focus": [
+     0,
+     0.7,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "codigo",
+   "sceneType": "motion",
+   "startMs": 23100,
+   "endMs": 30900,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Editor",
+     "props": {
+      "arquivo": "versao_velha",
+      "codigo": "nevoa = 0.2\nsom.atraso = 14\nparede.fim = aberto\nplaca.fonte = ???",
+      "msLetra": 45,
+      "largura": 860,
+      "altura": 420,
+      "corpo": 32,
+      "erro": {
+       "linha": 3,
+       "emMs": 5200,
+       "texto": "isso já não estava consertado?"
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.12
+    }
+   ],
+   "reconstruction": true
+  },
+  {
+   "id": "duvida",
+   "sceneType": "motion",
+   "startMs": 30900,
+   "endMs": 34100,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Baloes",
+     "props": {
+      "itens": [
+       {
+        "texto": "Isso é defeito?",
+        "lado": "e",
+        "emMs": 150
+       },
+       {
+        "texto": "Ou é de propósito?",
+        "lado": "d",
+        "emMs": 1400
+       }
+      ],
+      "largura": 620,
+      "corpo": 38
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.4
+    }
+   ],
+   "reconstruction": true
+  },
+  {
+   "id": "some",
+   "sceneType": "motion",
+   "startMs": 34100,
+   "endMs": 40500,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "AntesDepois",
+     "props": {
+      "camadas": [
+       {
+        "conteudo": {
+         "$": "foto",
+         "src": "episodes/silent-hill-c11/broll/orua.jpg",
+         "credit": {
+          "title": "Silent Hill 2: original de 2001",
+          "author": "Konami",
+          "source": "silenthillmemories.net",
+          "license": "© Konami, uso documental",
+          "url": "https://www.silenthillmemories.net/sh_hd_collection/differences_en.htm"
+         },
+         "x": 0.5,
+         "y": 0.5,
+         "zoom": 1
+        },
+        "rotulo": "2001"
+       },
+       {
+        "conteudo": {
+         "$": "foto",
+         "src": "episodes/silent-hill-c11/broll/hrua.jpg",
+         "credit": {
+          "title": "Silent Hill 2: relançamento de 2012",
+          "author": "Konami",
+          "source": "silenthillmemories.net",
+          "license": "© Konami, uso documental",
+          "url": "https://www.silenthillmemories.net/sh_hd_collection/differences_en.htm"
+         },
+         "x": 0.5,
+         "y": 0.5,
+         "zoom": 1
+        },
+        "rotulo": "2012"
+       }
+      ],
+      "cortes": [
+       {
+        "$": "caminho",
+        "chaves": [
+         {
+          "atMs": 1000,
+          "valor": 1
+         },
+         {
+          "atMs": 3800,
+          "valor": 0.06
+         }
+        ]
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "textura",
+   "sceneType": "motion",
+   "startMs": 40500,
+   "endMs": 42900,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "AntesDepois",
+     "props": {
+      "camadas": [
+       {
+        "conteudo": {
+         "$": "foto",
+         "src": "episodes/silent-hill-c11/broll/oesc.jpg",
+         "credit": {
+          "title": "Silent Hill 2: original de 2001",
+          "author": "Konami",
+          "source": "silenthillmemories.net",
+          "license": "© Konami, uso documental",
+          "url": "https://www.silenthillmemories.net/sh_hd_collection/differences_en.htm"
+         },
+         "x": 0.5,
+         "y": 0.5,
+         "zoom": 1
+        },
+        "rotulo": "2001"
+       },
+       {
+        "conteudo": {
+         "$": "foto",
+         "src": "episodes/silent-hill-c11/broll/hesc.jpg",
+         "credit": {
+          "title": "Silent Hill 2: relançamento de 2012",
+          "author": "Konami",
+          "source": "silenthillmemories.net",
+          "license": "© Konami, uso documental",
+          "url": "https://www.silenthillmemories.net/sh_hd_collection/differences_en.htm"
+         },
+         "x": 0.5,
+         "y": 0.5,
+         "zoom": 1
+        },
+        "rotulo": "2012"
+       }
+      ],
+      "cortes": [
+       {
+        "$": "caminho",
+        "chaves": [
+         {
+          "atMs": 200,
+          "valor": 1
+         },
+         {
+          "atMs": 1600,
+          "valor": 0.06
+         }
+        ]
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "placa",
+   "sceneType": "motion",
+   "startMs": 42900,
+   "endMs": 48700,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "AntesDepois",
+     "props": {
+      "camadas": [
+       {
+        "conteudo": {
+         "$": "foto",
+         "src": "episodes/silent-hill-c11/broll/oplaca.jpg",
+         "credit": {
+          "title": "Silent Hill 2: original de 2001",
+          "author": "Konami",
+          "source": "silenthillmemories.net",
+          "license": "© Konami, uso documental",
+          "url": "https://www.silenthillmemories.net/sh_hd_collection/differences_en.htm"
+         },
+         "x": 0.5,
+         "y": 0.5,
+         "zoom": 1
+        },
+        "rotulo": "2001"
+       },
+       {
+        "conteudo": {
+         "$": "foto",
+         "src": "episodes/silent-hill-c11/broll/hplaca.jpg",
+         "credit": {
+          "title": "Silent Hill 2: relançamento de 2012",
+          "author": "Konami",
+          "source": "silenthillmemories.net",
+          "license": "© Konami, uso documental",
+          "url": "https://www.silenthillmemories.net/sh_hd_collection/differences_en.htm"
+         },
+         "x": 0.5,
+         "y": 0.5,
+         "zoom": 1
+        },
+        "rotulo": "2012"
+       }
+      ],
+      "cortes": [
+       {
+        "$": "caminho",
+        "chaves": [
+         {
+          "atMs": 800,
+          "valor": 1
+         },
+         {
+          "atMs": 2400,
+          "valor": 0.06
+         }
+        ]
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "borda",
+   "sceneType": "photo",
+   "startMs": 48700,
+   "endMs": 55500,
+   "image": "episodes/silent-hill-c11/broll/hborda.jpg",
+   "credit": {
+    "title": "Silent Hill 2: relançamento de 2012",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/sh_hd_collection/differences_en.htm"
+   },
+   "from": {
+    "x": 0.3,
+    "y": 0.6,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.0,
+    "y": 0.7,
+    "scale": 1.45
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "cenario",
+   "sceneType": "maquette",
+   "startMs": 55500,
+   "endMs": 61200,
+   "camera": [
+    {
+     "atMs": 55200,
+     "position": [
+      -1.0,
+      1.5,
+      6.6
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    },
+    {
+     "atMs": 61500,
+     "position": [
+      2.6,
+      2.4,
+      -7.6
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      1.35,
+      1.9,
+      0.06
+     ],
+     "position": [
+      -2.3,
+      0.97,
+      0
+     ],
+     "color": "#A9927A"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.4040000000000001,
+      0.1,
+      0.1
+     ],
+     "position": [
+      -2.3,
+      1.92,
+      0
+     ],
+     "color": "#E9E2D3"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.38,
+      0.03
+     ],
+     "position": [
+      -2.68,
+      0.818,
+      0.04
+     ],
+     "color": "#2B3240"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.38,
+      0.03
+     ],
+     "position": [
+      -2.68,
+      1.426,
+      0.04
+     ],
+     "color": "#2B3240"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.38,
+      0.03
+     ],
+     "position": [
+      -1.92,
+      0.818,
+      0.04
+     ],
+     "color": "#2B3240"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.38,
+      0.03
+     ],
+     "position": [
+      -1.92,
+      1.426,
+      0.04
+     ],
+     "color": "#2B3240"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.57,
+      0.03
+     ],
+     "position": [
+      -2.3,
+      0.305,
+      0.04
+     ],
+     "color": "#4A2E20"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      1.9949999999999999,
+      0.07
+     ],
+     "position": [
+      -2.7319999999999998,
+      0.9319999999999999,
+      -0.32
+     ],
+     "color": "#C79A5E",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 0
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      1.9949999999999999,
+      0.07
+     ],
+     "position": [
+      -1.8679999999999999,
+      0.9319999999999999,
+      -0.32
+     ],
+     "color": "#C79A5E",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 0
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.945,
+      0.07,
+      0.07
+     ],
+     "position": [
+      -2.3,
+      0.97,
+      -0.32
+     ],
+     "color": "#C79A5E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.945,
+      0.07,
+      0.07
+     ],
+     "position": [
+      -2.3,
+      1.635,
+      -0.32
+     ],
+     "color": "#C79A5E"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.35,
+      2.15,
+      0.06
+     ],
+     "position": [
+      -0.8,
+      1.095,
+      0
+     ],
+     "color": "#8E9A94"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.4040000000000001,
+      0.1,
+      0.1
+     ],
+     "position": [
+      -0.8,
+      2.17,
+      0
+     ],
+     "color": "#E9E2D3"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.43,
+      0.03
+     ],
+     "position": [
+      -1.18,
+      0.9229999999999999,
+      0.04
+     ],
+     "color": "#2B3240"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.43,
+      0.03
+     ],
+     "position": [
+      -1.18,
+      1.611,
+      0.04
+     ],
+     "color": "#2B3240"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.43,
+      0.03
+     ],
+     "position": [
+      -0.42,
+      0.9229999999999999,
+      0.04
+     ],
+     "color": "#2B3240"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.43,
+      0.03
+     ],
+     "position": [
+      -0.42,
+      1.611,
+      0.04
+     ],
+     "color": "#2B3240"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.6449999999999999,
+      0.03
+     ],
+     "position": [
+      -0.8,
+      0.34249999999999997,
+      0.04
+     ],
+     "color": "#4A2E20"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      2.2575,
+      0.07
+     ],
+     "position": [
+      -1.2320000000000002,
+      1.052,
+      -0.32
+     ],
+     "color": "#C79A5E",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 0
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      2.2575,
+      0.07
+     ],
+     "position": [
+      -0.368,
+      1.052,
+      -0.32
+     ],
+     "color": "#C79A5E",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 0
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.945,
+      0.07,
+      0.07
+     ],
+     "position": [
+      -0.8,
+      1.095,
+      -0.32
+     ],
+     "color": "#C79A5E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.945,
+      0.07,
+      0.07
+     ],
+     "position": [
+      -0.8,
+      1.8475,
+      -0.32
+     ],
+     "color": "#C79A5E"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.35,
+      1.9,
+      0.06
+     ],
+     "position": [
+      0.8,
+      0.97,
+      0
+     ],
+     "color": "#B98A6A"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.4040000000000001,
+      0.1,
+      0.1
+     ],
+     "position": [
+      0.8,
+      1.92,
+      0
+     ],
+     "color": "#E9E2D3"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.38,
+      0.03
+     ],
+     "position": [
+      0.42,
+      0.818,
+      0.04
+     ],
+     "color": "#2B3240"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.38,
+      0.03
+     ],
+     "position": [
+      0.42,
+      1.426,
+      0.04
+     ],
+     "color": "#2B3240"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.38,
+      0.03
+     ],
+     "position": [
+      1.18,
+      0.818,
+      0.04
+     ],
+     "color": "#2B3240"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.38,
+      0.03
+     ],
+     "position": [
+      1.18,
+      1.426,
+      0.04
+     ],
+     "color": "#2B3240"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.57,
+      0.03
+     ],
+     "position": [
+      0.8,
+      0.305,
+      0.04
+     ],
+     "color": "#4A2E20"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      1.9949999999999999,
+      0.07
+     ],
+     "position": [
+      0.368,
+      0.9319999999999999,
+      -0.32
+     ],
+     "color": "#C79A5E",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 0
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      1.9949999999999999,
+      0.07
+     ],
+     "position": [
+      1.2320000000000002,
+      0.9319999999999999,
+      -0.32
+     ],
+     "color": "#C79A5E",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 0
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.945,
+      0.07,
+      0.07
+     ],
+     "position": [
+      0.8,
+      0.97,
+      -0.32
+     ],
+     "color": "#C79A5E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.945,
+      0.07,
+      0.07
+     ],
+     "position": [
+      0.8,
+      1.635,
+      -0.32
+     ],
+     "color": "#C79A5E"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.35,
+      2.15,
+      0.06
+     ],
+     "position": [
+      2.3,
+      1.095,
+      0
+     ],
+     "color": "#8A8F99"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.4040000000000001,
+      0.1,
+      0.1
+     ],
+     "position": [
+      2.3,
+      2.17,
+      0
+     ],
+     "color": "#E9E2D3"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.43,
+      0.03
+     ],
+     "position": [
+      1.92,
+      0.9229999999999999,
+      0.04
+     ],
+     "color": "#2B3240"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.43,
+      0.03
+     ],
+     "position": [
+      1.92,
+      1.611,
+      0.04
+     ],
+     "color": "#2B3240"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.43,
+      0.03
+     ],
+     "position": [
+      2.68,
+      0.9229999999999999,
+      0.04
+     ],
+     "color": "#2B3240"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.43,
+      0.03
+     ],
+     "position": [
+      2.68,
+      1.611,
+      0.04
+     ],
+     "color": "#2B3240"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.6449999999999999,
+      0.03
+     ],
+     "position": [
+      2.3,
+      0.34249999999999997,
+      0.04
+     ],
+     "color": "#4A2E20"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      2.2575,
+      0.07
+     ],
+     "position": [
+      1.8679999999999999,
+      1.052,
+      -0.32
+     ],
+     "color": "#C79A5E",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 0
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      2.2575,
+      0.07
+     ],
+     "position": [
+      2.7319999999999998,
+      1.052,
+      -0.32
+     ],
+     "color": "#C79A5E",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 0
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.945,
+      0.07,
+      0.07
+     ],
+     "position": [
+      2.3,
+      1.095,
+      -0.32
+     ],
+     "color": "#C79A5E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.945,
+      0.07,
+      0.07
+     ],
+     "position": [
+      2.3,
+      1.8475,
+      -0.32
+     ],
+     "color": "#C79A5E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.06,
+      0.5
+     ],
+     "position": [
+      -1.5,
+      0.3,
+      -1.0
+     ],
+     "color": "#C79A5E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.06,
+      0.5
+     ],
+     "position": [
+      1.5,
+      0.3,
+      -1.0
+     ],
+     "color": "#C79A5E"
+    },
+    {
+     "type": "model",
+     "model": "lp.barrel",
+     "position": [
+      0.2,
+      0.02,
+      -1.1
+     ],
+     "height": 0.6,
+     "rotationY": 0
+    },
+    {
+     "type": "panel",
+     "text": "SILENT HILL",
+     "position": [
+      0,
+      2.5,
+      0
+     ],
+     "width": 2.6,
+     "height": 0.44,
+     "px": 90,
+     "background": "#26332E",
+     "border": false,
+     "glow": 0.6
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     8,
+     5
+    ],
+    "color": "#6B6870"
+   },
+   "mood": {
+    "key": "#E9E4F2",
+    "rim": "#C9C2D8",
+    "background": "#77717F",
+    "ambient": 1.5,
+    "angle": 0.9,
+    "beam": 0.02,
+    "focus": [
+     0,
+     0.9,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "nitida",
+   "sceneType": "photo",
+   "startMs": 61200,
+   "endMs": 65400,
+   "image": "episodes/silent-hill-c11/broll/hd28.jpg",
+   "credit": {
+    "title": "Silent Hill HD Collection (2012)",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.42,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.22
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "menosmedo",
+   "sceneType": "photo",
+   "startMs": 65400,
+   "endMs": 69500,
+   "image": "episodes/silent-hill-c11/broll/hpoco.jpg",
+   "credit": {
+    "title": "Silent Hill 2: relançamento de 2012",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/sh_hd_collection/differences_en.htm"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.3
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.04
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "segredo",
+   "sceneType": "photo",
+   "startMs": 69500,
+   "endMs": 74600,
+   "image": "episodes/silent-hill-c11/broll/s1_01.jpg",
+   "credit": {
+    "title": "Silent Hill (1999), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.35
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.0
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "resto",
+   "sceneType": "motion",
+   "startMs": 74600,
+   "endMs": 81700,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Fluxo",
+     "props": {
+      "nos": [
+       {
+        "id": "n",
+        "x": 170,
+        "y": 230,
+        "texto": "A NÉVOA",
+        "emMs": 200,
+        "cor": "#E9B949"
+       },
+       {
+        "id": "rádio",
+        "x": 640,
+        "y": 50,
+        "texto": "rádio",
+        "emMs": 3500,
+        "cor": "#7FC8E8"
+       },
+       {
+        "id": "lanterna",
+        "x": 640,
+        "y": 170,
+        "texto": "lanterna",
+        "emMs": 4200,
+        "cor": "#7FC8E8"
+       },
+       {
+        "id": "som",
+        "x": 640,
+        "y": 290,
+        "texto": "som",
+        "emMs": 5100,
+        "cor": "#7FC8E8"
+       },
+       {
+        "id": "dúvida",
+        "x": 640,
+        "y": 410,
+        "texto": "dúvida",
+        "emMs": 5700,
+        "cor": "#7FC8E8"
+       }
+      ],
+      "ligacoes": [
+       [
+        "n",
+        "rádio"
+       ],
+       [
+        "n",
+        "lanterna"
+       ],
+       [
+        "n",
+        "som"
+       ],
+       [
+        "n",
+        "dúvida"
+       ]
+      ],
+      "largura": 820,
+      "altura": 460
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.3
+    }
+   ]
+  },
+  {
+   "id": "apagar",
+   "sceneType": "photo",
+   "startMs": 81700,
+   "endMs": 85800,
+   "image": "episodes/silent-hill-c11/broll/s2_16.jpg",
+   "credit": {
+    "title": "Silent Hill 2 (2001), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.35
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.0
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "conserto",
+   "sceneType": "motion",
+   "startMs": 85800,
+   "endMs": 93600,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "ListaRiscada",
+     "props": {
+      "itens": [
+       {
+        "texto": "PlayStation 3: corrigido",
+        "emMs": 500
+       },
+       {
+        "texto": "Xbox 360: corrigido",
+        "emMs": 3500,
+        "riscaMs": 4300
+       },
+       {
+        "texto": "quer trocar por outro?",
+        "emMs": 5300
+       }
+      ],
+      "largura": 700
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.3
+    }
+   ]
+  },
+  {
+   "id": "chance",
+   "sceneType": "photo",
+   "startMs": 93600,
+   "endMs": 96900,
+   "image": "episodes/silent-hill-c11/broll/r7.jpg",
+   "credit": {
+    "title": "Silent Hill 2 (2024)",
+    "author": "Konami / Bloober Team",
+    "source": "silenthillmemories.net",
+    "license": "Uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.42,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "lembrava",
+   "sceneType": "photo",
+   "startMs": 96900,
+   "endMs": 100100,
+   "image": "episodes/silent-hill-c11/broll/eq14.jpg",
+   "credit": {
+    "title": "Team Silent, 2014",
+    "author": "Team Silent / Konami",
+    "source": "silenthillmemories.net",
+    "license": "Uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.2
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.42,
+    "scale": 1.0
+   },
+   "look": "vivo"
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 11800,
+   "endMs": 13200,
+   "text": "Só limpar",
+   "size": 54
+  },
+  {
+   "startMs": 15700,
+   "endMs": 18500,
+   "text": "Ninguém guardou",
+   "size": 52,
+   "color": "secondary"
+  },
+  {
+   "startMs": 38400,
+   "endMs": 40300,
+   "text": "O que ela escondia",
+   "size": 48
+  },
+  {
+   "startMs": 43300,
+   "endMs": 46100,
+   "text": "Comic Sans",
+   "size": 56,
+   "color": "secondary"
+  },
+  {
+   "startMs": 50800,
+   "endMs": 53100,
+   "text": "A borda do mapa",
+   "size": 52
+  },
+  {
+   "startMs": 53400,
+   "endMs": 55300,
+   "text": "O fim do mundo",
+   "size": 54,
+   "color": "secondary"
+  },
+  {
+   "startMs": 56700,
+   "endMs": 58900,
+   "text": "Não era uma cidade",
+   "size": 48,
+   "position": "top"
+  },
+  {
+   "startMs": 63700,
+   "endMs": 65200,
+   "text": "Mais nítida",
+   "size": 54
+  },
+  {
+   "startMs": 67700,
+   "endMs": 69300,
+   "text": "Menos medo",
+   "size": 56,
+   "color": "secondary"
+  },
+  {
+   "startMs": 72200,
+   "endMs": 74400,
+   "text": "Nasceu de um defeito",
+   "size": 48
+  },
+  {
+   "startMs": 82100,
+   "endMs": 84100,
+   "text": "Não era limpar",
+   "size": 54
+  },
+  {
+   "startMs": 84300,
+   "endMs": 85600,
+   "text": "Era apagar",
+   "size": 56,
+   "color": "secondary"
+  },
+  {
+   "startMs": 93800,
+   "endMs": 96500,
+   "text": "Dez anos depois",
+   "size": 52
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "passagem",
+   "atMs": 8700
+  },
+  {
+   "id": "clique",
+   "atMs": 16300
+  },
+  {
+   "id": "impacto",
+   "atMs": 16700,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 28300
+  },
+  {
+   "id": "vento",
+   "atMs": 34500,
+   "durationMs": 3500
+  },
+  {
+   "id": "impacto",
+   "atMs": 38200
+  },
+  {
+   "id": "impacto",
+   "atMs": 43500,
+   "volume": 0.6
+  },
+  {
+   "id": "impacto",
+   "atMs": 53300
+  },
+  {
+   "id": "passagem",
+   "atMs": 57900
+  },
+  {
+   "id": "impacto",
+   "atMs": 67900,
+   "volume": 0.6
+  },
+  {
+   "id": "toque",
+   "atMs": 78100
+  },
+  {
+   "id": "toque",
+   "atMs": 78800
+  },
+  {
+   "id": "toque",
+   "atMs": 79700
+  },
+  {
+   "id": "toque",
+   "atMs": 80300
+  },
+  {
+   "id": "impacto",
+   "atMs": 84300
+  },
+  {
+   "id": "clique",
+   "atMs": 90100
+  }
+ ],
+ "overlays": [],
+ "sfx": []
+}
