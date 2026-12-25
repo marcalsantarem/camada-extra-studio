@@ -23,7 +23,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 8 | A Biblioteca de Alexandria: perdemos o conhecimento do mundo antigo? | Agendado: https://youtu.be/iMF9ILnsMIo | Sex 15/01/2027 |
 | 9 | O homem que vendeu a Torre Eiffel | Agendado: https://youtu.be/hLxBC3cRe2I | Seg 18/01/2027 |
 | 10 | Chernobyl: a sequência de erros que provocou um dos maiores acidentes da história | Agendado: https://youtu.be/OxbhCk2YLYM | Qua 20/01/2027 |
-| 11 | Silent Hill: como nasceu um dos universos mais assustadores dos games | Pronto, na fila de render | Sex 22/01/2027 |
+| 11 | Silent Hill: como nasceu um dos universos mais assustadores dos games | Agendado: https://youtu.be/EBJfj01y0EE | Sex 22/01/2027 |
 | 12 | O computador de 2 mil anos que ninguém esperava encontrar | Pronto, na fila de render | Seg 25/01/2027 |
 | 13 | A máquina que ajudou a decifrar os segredos nazistas | Pronto, na fila de render | Qua 27/01/2027 |
 | 14 | A cidade que ficou congelada no tempo: os últimos momentos de Pompeia | Pronto, na fila de render | Sex 29/01/2027 |
