@@ -26,7 +26,7 @@ def proibido(f, cx, cy, r):
         l = int(r * .17); d.ellipse((cx - r - e, cy - r - e, cx + r + e, cy + r + e), outline=c, width=l + 2 * e); k = r * .68; d.line((cx - k, cy - k, cx + k, cy + k), fill=c, width=l + 2 * e if e == 0 else l + 2 * e)
     return Image.alpha_composite(f.convert("RGBA"), q)
 # a: a gravura do incêndio, com o fogo proibido
-a = viv(enche("fogo1", .55, .5, 1.02), 1.7, 1.22, 1.1); a = sombra_esq(a); proibido(a, 1440, 500, 330).convert("RGB").save(D + "capa_fogo.jpg", quality=93)
+a = viv(enche("fogo1", .55, .5, 1.02), 1.7, 1.22, 1.1); a = sombra_esq(a, forca=235); proibido(a, 1440, 500, 345).convert("RGB").save(D + "capa_fogo.jpg", quality=93)
 # b: o rolo carbonizado
 b = viv(enche("novo1", .5, .5, 1.0), 1.5, 1.1, 1.12); b.save(D + "capa_rolo.jpg", quality=93)
 # c: a biblioteca em chamas, de perto
@@ -34,7 +34,7 @@ c = viv(enche("fogo1", .45, .42, 1.6), 1.8, 1.25, 1.1); sombra_esq(c).save(D + "
 im = lambda f: dict(kind="image", src=f"{D}{f}.jpg")
 rosto = lambda x, h, r, v="explorador": dict(display="expression", outline="surface", variant=v, expression="chocado", at=[x, .98], height=h, rotate=r)
 def L(size, off, host=None): return {"16x9": dict(anchor="left", size=size, maxWidth=.6, badge=False, textStyle="flat", vignette=.1, textOffset=off, **({"host": host} if host else {}))}
-v = [dict(id="a", note="gatilho: contradição; arquétipo: mito riscado (o fogo proibido sobre o incêndio)", background=im("capa_fogo"), lines=[dict(text="NÃO FOI"), dict(text="FOGO", color="accent")], tag=dict(text="BIBLIOTECA DE ALEXANDRIA", scale=.5), layouts=L(168, [0, -.06])),
-     dict(id="b", subjectInImage="um rolo de livro carbonizado de Herculano", note="gatilho: surpresa; arquétipo: prova real (o rolo queimado que foi lido)", background=im("capa_rolo"), lines=[dict(text="É UM"), dict(text="LIVRO", color="accent")], tag=dict(text="QUEIMOU E FOI LIDO", scale=.56), layouts=L(170, [0, -.06])),
-     dict(id="c", note="gatilho: suspeita; arquétipo: cena do crime", background=im("capa_incendio"), lines=[dict(text="QUEM"), dict(text="QUEIMOU?", color="accent")], tag=dict(text="BIBLIOTECA DE ALEXANDRIA", scale=.5), layouts=L(160, [0, -.06], rosto(.82, .7, -4)))]
+v = [dict(id="a", note="gatilho: contradição; arquétipo: mito riscado (o fogo proibido sobre o incêndio)", background=im("capa_fogo"), lines=[dict(text="NÃO FOI"), dict(text="FOGO", color="accent")], tag=dict(text="ALEXANDRIA", scale=.82), layouts=L(172, [0, -.06])),
+     dict(id="b", subjectInImage="um rolo de livro carbonizado de Herculano", note="gatilho: surpresa; arquétipo: prova real (o rolo queimado que foi lido)", background=im("capa_rolo"), lines=[dict(text="É UM"), dict(text="LIVRO", color="accent")], tag=dict(text="QUEIMOU E FOI LIDO", scale=.62), layouts=L(170, [0, -.06])),
+     dict(id="c", note="gatilho: suspeita; arquétipo: cena do crime", background=im("capa_incendio"), lines=[dict(text="QUEM"), dict(text="QUEIMOU?", color="accent")], tag=dict(text="ALEXANDRIA", scale=.8), layouts=L(160, [0, -.06], rosto(.82, .7, -4)))]
 json.dump(dict(slug=S, subject="Alexandria", videoTitle="O que matou a Biblioteca de Alexandria?", promise="Quem são os três suspeitos, por que a conta não fecha e como uma biblioteca antiga foi salva pelo fogo.", storyboard=f"episodes/{S}-c01/storyboard.json", chosen="a", variants=v), open(f"episodes/{S}/thumbnail.json", "w"), ensure_ascii=False, indent=2)
