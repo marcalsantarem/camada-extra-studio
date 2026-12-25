@@ -1,0 +1,1533 @@
+{
+ "slug": "pompeia-c02",
+ "title": "Uma cidade em obras",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 46300,
+ "audio": {
+  "narration": "episodes/pompeia-c02/audio/narration.mp3",
+  "captions": "episodes/pompeia-c02/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/pompeia-c02/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 1,
+   "title": "Uma cidade em obras"
+  },
+  {
+   "id": "italia",
+   "sceneType": "globe",
+   "startMs": 2100,
+   "endMs": 5900,
+   "camera": [
+    {
+     "atMs": 1900,
+     "lon": 13,
+     "lat": 42.5,
+     "alt": 1.2,
+     "tilt": 0
+    },
+    {
+     "atMs": 3500,
+     "lon": 14.3,
+     "lat": 41.0,
+     "alt": 0.42,
+     "tilt": 0
+    },
+    {
+     "atMs": 6100,
+     "lon": 14.4,
+     "lat": 40.85,
+     "alt": 0.27,
+     "tilt": 0
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": 10,
+     "lat": 30
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      14.49,
+      40.75
+     ],
+     "text": "Pompeia",
+     "atMs": 2900,
+     "size": 30
+    },
+    {
+     "at": [
+      12.5,
+      41.9
+     ],
+     "text": "Roma",
+     "atMs": 2400,
+     "size": 21
+    }
+   ]
+  },
+  {
+   "id": "teatro",
+   "sceneType": "photo",
+   "startMs": 5900,
+   "endMs": 6900,
+   "image": "episodes/pompeia-c02/broll/teat.jpg",
+   "credit": {
+    "title": "Theatre at Pompeii",
+    "author": "Kim Traynor",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Theatre_at_Pompeii.JPG"
+   },
+   "from": {
+    "x": 0.42,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.22
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "arena",
+   "sceneType": "photo",
+   "startMs": 6900,
+   "endMs": 8300,
+   "image": "episodes/pompeia-c02/broll/briga.jpg",
+   "credit": {
+    "title": "Pittura di pompei con zuffa tra pompeiani e nocerini",
+    "author": "see filename or category",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Pittura_di_pompei_con_zuffa_tra_pompeiani_e_nocerini.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "padarias",
+   "sceneType": "photo",
+   "startMs": 8300,
+   "endMs": 10600,
+   "image": "episodes/pompeia-c02/broll/pist.jpg",
+   "credit": {
+    "title": "The Pistrinum (bakery) on Vicolo Storto (Reg VII, Ins 2, 22) belonging to N. Popidius Priscus, Pompeii (14856682197)",
+    "author": "Carole Raddato from FRANKFURT, Germany",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Pistrinum_%28bakery%29_on_Vicolo_Storto_%28Reg_VII%2C_Ins_2%2C_22%29_belonging_to_N._Popidius_Priscus%2C_Pompeii_%2814856682197%29.jpg"
+   },
+   "from": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.06
+   },
+   "to": {
+    "x": 0.44,
+    "y": 0.48,
+    "scale": 1.26
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "obra",
+   "sceneType": "maquette",
+   "startMs": 10600,
+   "endMs": 13800,
+   "camera": [
+    {
+     "atMs": 10300,
+     "position": [
+      -1.8,
+      1.8,
+      5.6
+     ],
+     "target": [
+      0,
+      0.85,
+      0
+     ]
+    },
+    {
+     "atMs": 14100,
+     "position": [
+      0.3,
+      1.5,
+      4.6
+     ],
+     "target": [
+      0,
+      0.85,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      6.8,
+      3.0,
+      0.1
+     ],
+     "position": [
+      0,
+      1.5,
+      -1.5
+     ],
+     "color": "#B8623C"
+    },
+    {
+     "type": "block",
+     "size": [
+      3.0,
+      1.6,
+      0.06
+     ],
+     "position": [
+      -0.6,
+      1.3,
+      -1.42
+     ],
+     "color": "#E2C79A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -1.9,
+      0.05,
+      0.4
+     ],
+     "color": "#B8623C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -1.9,
+      0.11,
+      0.4
+     ],
+     "color": "#A5532E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -1.9,
+      0.16999999999999998,
+      0.4
+     ],
+     "color": "#B8623C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -1.9,
+      0.22999999999999998,
+      0.4
+     ],
+     "color": "#A5532E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -1.9,
+      0.29,
+      0.4
+     ],
+     "color": "#B8623C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -1.9,
+      0.35,
+      0.4
+     ],
+     "color": "#A5532E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -1.9,
+      0.41,
+      0.4
+     ],
+     "color": "#B8623C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -1.9,
+      0.47,
+      0.4
+     ],
+     "color": "#A5532E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -1.3,
+      0.05,
+      0.5
+     ],
+     "color": "#B8623C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -1.3,
+      0.11,
+      0.5
+     ],
+     "color": "#A5532E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -1.3,
+      0.16999999999999998,
+      0.5
+     ],
+     "color": "#B8623C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -1.3,
+      0.22999999999999998,
+      0.5
+     ],
+     "color": "#A5532E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -1.3,
+      0.29,
+      0.5
+     ],
+     "color": "#B8623C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      0.336,
+      0.42
+     ],
+     "position": [
+      0.3,
+      0.188,
+      0.5
+     ],
+     "color": "#E6E0D2",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1275,
+      0.9520000000000001,
+      0.323
+     ],
+     "position": [
+      1.0,
+      0.49600000000000005,
+      0.2
+     ],
+     "color": "#8A6A4A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1955,
+      0,
+      0
+     ],
+     "position": [
+      1.0,
+      1.1420000000000001,
+      0.2
+     ],
+     "color": "#3E281C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.20059999999999997,
+      0,
+      0
+     ],
+     "position": [
+      1.0,
+      1.1929999999999998,
+      0.1575
+     ],
+     "color": "#3A2A1C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.023799999999999998,
+      0,
+      0
+     ],
+     "position": [
+      0.9286,
+      1.1675,
+      0.3836
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.023799999999999998,
+      0,
+      0
+     ],
+     "position": [
+      1.0714,
+      1.1675,
+      0.3836
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1275,
+      0.9520000000000001,
+      0.323
+     ],
+     "position": [
+      -0.5,
+      0.49600000000000005,
+      -0.4
+     ],
+     "color": "#6E7E5A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1955,
+      0,
+      0
+     ],
+     "position": [
+      -0.5,
+      1.1420000000000001,
+      -0.4
+     ],
+     "color": "#8A5A3C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.20059999999999997,
+      0,
+      0
+     ],
+     "position": [
+      -0.5,
+      1.1929999999999998,
+      -0.4425
+     ],
+     "color": "#3A2A1C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.023799999999999998,
+      0,
+      0
+     ],
+     "position": [
+      -0.5714,
+      1.1675,
+      -0.21640000000000004
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.023799999999999998,
+      0,
+      0
+     ],
+     "position": [
+      -0.4286,
+      1.1675,
+      -0.21640000000000004
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      2.2,
+      0.05
+     ],
+     "position": [
+      1.4,
+      1.1,
+      -0.9
+     ],
+     "color": "#7A5236"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      2.2,
+      0.05
+     ],
+     "position": [
+      2.6,
+      1.1,
+      -0.9
+     ],
+     "color": "#7A5236"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.4,
+      0.06,
+      0.5
+     ],
+     "position": [
+      2.0,
+      1.35,
+      -0.9
+     ],
+     "color": "#8F6343"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.09,
+      0.672,
+      0.22799999999999998
+     ],
+     "position": [
+      2.0,
+      1.716,
+      -0.9
+     ],
+     "color": "#4C7FB0",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.138,
+      0,
+      0
+     ],
+     "position": [
+      2.0,
+      2.1719999999999997,
+      -0.9
+     ],
+     "color": "#B9835C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.14159999999999998,
+      0,
+      0
+     ],
+     "position": [
+      2.0,
+      2.2079999999999997,
+      -0.93
+     ],
+     "color": "#3A2A1C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0168,
+      0,
+      0
+     ],
+     "position": [
+      1.9496,
+      2.19,
+      -0.7704
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0168,
+      0,
+      0
+     ],
+     "position": [
+      2.0504,
+      2.19,
+      -0.7704
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "panel",
+     "text": "EM OBRAS",
+     "position": [
+      -0.6,
+      1.72,
+      -1.36
+     ],
+     "width": 1.6,
+     "height": 0.42,
+     "px": 75,
+     "background": "#C22A24",
+     "border": false,
+     "glow": 0.6
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6.8,
+     4.2
+    ],
+    "color": "#9A7A5A"
+   },
+   "mood": {
+    "key": "#FFDDA6",
+    "rim": "#8FC4F0",
+    "background": "#1A1410",
+    "ambient": 0.8,
+    "angle": 0.85,
+    "beam": 0.05,
+    "focus": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "relevo",
+   "sceneType": "motion",
+   "startMs": 13800,
+   "endMs": 18700,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FotoImpressa",
+     "props": {
+      "largura": 860,
+      "altura": 420,
+      "presa": "fita",
+      "children": {
+       "$": "foto",
+       "src": "episodes/pompeia-c02/broll/aval.jpg",
+       "credit": {
+        "title": "Pompeian bas-relief, depicting the tilting buildings in the Forum of Pompeii during the AD 62 earthquake, AD 62-79, Exhibition “Pompeii And Santorini. Eternity In A Day” at the Scuderie Del Quirinale, Rome (49904946677)",
+        "author": "Carole Raddato from FRANKFURT, Germany",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Pompeian_bas-relief%2C_depicting_the_tilting_buildings_in_the_Forum_of_Pompeii_during_the_AD_62_earthquake%2C_AD_62-79%2C_Exhibition_%E2%80%9CPompeii_And_Santorini._Eternity_In_A_Day%E2%80%9D_at_the_Scuderie_Del_Quirinale%2C_Rome_%2849904946677%29.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      },
+      "legenda": "Terremoto do ano 62 (relevo da época)"
+     },
+     "x": 0.5,
+     "y": 0.46,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": "reforma",
+   "sceneType": "photo",
+   "startMs": 18700,
+   "endMs": 22200,
+   "image": "episodes/pompeia-c02/broll/obra12.jpg",
+   "credit": {
+    "title": "cataste-di-tegole-e-mteriale-demolito-dalloecus-in-secondo-stile-Regio-IX.jpeg",
+    "author": "Parque Arqueológico de Pompeia",
+    "source": "pompeiisites.org",
+    "license": "uso editorial, com crédito",
+    "url": "https://pompeiisites.org/wp-content/uploads/cataste-di-tegole-e-mteriale-demolito-dalloecus-in-secondo-stile-Regio-IX.jpeg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.6,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.25
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "pedreiros",
+   "sceneType": "photo",
+   "startMs": 22200,
+   "endMs": 26400,
+   "image": "episodes/pompeia-c02/broll/obra8.jpg",
+   "credit": {
+    "title": "File-di-tegole-e-cataste-di-blocchetti-in-tufo-giallo-dallatrio-del-panificio-Regio-IX-1.jpeg",
+    "author": "Parque Arqueológico de Pompeia",
+    "source": "pompeiisites.org",
+    "license": "uso editorial, com crédito",
+    "url": "https://pompeiisites.org/wp-content/uploads/File-di-tegole-e-cataste-di-blocchetti-in-tufo-giallo-dallatrio-del-panificio-Regio-IX-1.jpeg"
+   },
+   "from": {
+    "x": 0.4,
+    "y": 0.5,
+    "scale": 1.02
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.6,
+    "scale": 1.4
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "telhas",
+   "sceneType": "photo",
+   "startMs": 26400,
+   "endMs": 28900,
+   "image": "episodes/pompeia-c02/broll/obra9.jpg",
+   "credit": {
+    "title": "File-di-tegole-e-cataste-di-blocchetti-in-tufo-giallo-dallatrio-del-panificio-Regio-IX-2.jpeg",
+    "author": "Parque Arqueológico de Pompeia",
+    "source": "pompeiisites.org",
+    "license": "uso editorial, com crédito",
+    "url": "https://pompeiisites.org/wp-content/uploads/File-di-tegole-e-cataste-di-blocchetti-in-tufo-giallo-dallatrio-del-panificio-Regio-IX-2.jpeg"
+   },
+   "from": {
+    "x": 0.4,
+    "y": 0.35,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.75,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "ferramentas",
+   "sceneType": "maquette",
+   "startMs": 28900,
+   "endMs": 31000,
+   "camera": [
+    {
+     "atMs": 28600,
+     "position": [
+      -1.2,
+      1.7,
+      4.0
+     ],
+     "target": [
+      0,
+      0.3,
+      0
+     ]
+    },
+    {
+     "atMs": 31300,
+     "position": [
+      0.2,
+      1.5,
+      3.2
+     ],
+     "target": [
+      0,
+      0.3,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      5.0,
+      0.04,
+      3.0
+     ],
+     "position": [
+      0,
+      0.04,
+      0
+     ],
+     "color": "#8E8272"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      0.4,
+      0.5
+     ],
+     "position": [
+      -1.3,
+      0.22,
+      -0.5
+     ],
+     "color": "#E6E0D2",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      0.36000000000000004,
+      0.45
+     ],
+     "position": [
+      1.6,
+      0.2,
+      -0.7
+     ],
+     "color": "#E6E0D2",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      1.3,
+      0.03
+     ],
+     "position": [
+      -0.1,
+      0.14,
+      0.3
+     ],
+     "color": "#8F6343",
+     "shape": "cylinder",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 1.5707963267948966
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.26,
+      0.05,
+      0.3
+     ],
+     "position": [
+      0.55,
+      0.14,
+      0.3
+     ],
+     "color": "#5A6270"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.09,
+      0.22,
+      0.0
+     ],
+     "position": [
+      -0.9,
+      0.2,
+      0.7
+     ],
+     "color": "#6A6E78",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.012,
+      0.7,
+      0.012
+     ],
+     "position": [
+      -0.9,
+      0.6,
+      0.7
+     ],
+     "color": "#E6DCC4",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      1.2,
+      0.05,
+      0.5
+     ],
+     "color": "#B8623C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      1.2,
+      0.11,
+      0.5
+     ],
+     "color": "#A5532E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      1.2,
+      0.16999999999999998,
+      0.5
+     ],
+     "color": "#B8623C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      1.2,
+      0.22999999999999998,
+      0.5
+     ],
+     "color": "#A5532E"
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     5.6,
+     3.6
+    ],
+    "color": "#9A7A5A"
+   },
+   "mood": {
+    "key": "#FFDDA6",
+    "rim": "#8FC4F0",
+    "background": "#1A1410",
+    "ambient": 0.8,
+    "angle": 0.85,
+    "beam": 0.05,
+    "focus": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "conta",
+   "sceneType": "motion",
+   "startMs": 31000,
+   "endMs": 35200,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FotoImpressa",
+     "props": {
+      "largura": 420,
+      "altura": 560,
+      "presa": "fita",
+      "children": {
+       "$": "foto",
+       "src": "episodes/pompeia-c02/broll/obra5.jpg",
+       "credit": {
+        "title": "Numerali-a-carboncino-sullo-stipite-del-tablino-Regio-IX-2.jpeg",
+        "author": "Parque Arqueológico de Pompeia",
+        "source": "pompeiisites.org",
+        "license": "uso editorial, com crédito",
+        "url": "https://pompeiisites.org/wp-content/uploads/Numerali-a-carboncino-sullo-stipite-del-tablino-Regio-IX-2.jpeg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "legenda": "Contas a carvão na parede"
+     },
+     "x": 0.35,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "piece": "FotoImpressa",
+     "props": {
+      "largura": 380,
+      "altura": 520,
+      "presa": "fita",
+      "children": {
+       "$": "foto",
+       "src": "episodes/pompeia-c02/broll/obra4.jpg",
+       "credit": {
+        "title": "Numerali-a-carboncino-sullo-stipite-del-tablino-Regio-IX.jpeg",
+        "author": "Parque Arqueológico de Pompeia",
+        "source": "pompeiisites.org",
+        "license": "uso editorial, com crédito",
+        "url": "https://pompeiisites.org/wp-content/uploads/Numerali-a-carboncino-sullo-stipite-del-tablino-Regio-IX.jpeg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.72,
+     "y": 0.48,
+     "scale": 0.95
+    }
+   ]
+  },
+  {
+   "id": "multa",
+   "sceneType": "maquette",
+   "startMs": 35200,
+   "endMs": 40500,
+   "camera": [
+    {
+     "atMs": 34900,
+     "position": [
+      1.7,
+      1.7,
+      5.4
+     ],
+     "target": [
+      0,
+      0.95,
+      0
+     ]
+    },
+    {
+     "atMs": 40800,
+     "position": [
+      -0.3,
+      1.5,
+      4.5
+     ],
+     "target": [
+      0,
+      0.95,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      6.8,
+      3.0,
+      0.1
+     ],
+     "position": [
+      0,
+      1.5,
+      -1.5
+     ],
+     "color": "#E2C79A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -2.2,
+      0.05,
+      0.2
+     ],
+     "color": "#B8623C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -2.2,
+      0.11,
+      0.2
+     ],
+     "color": "#A5532E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -2.2,
+      0.16999999999999998,
+      0.2
+     ],
+     "color": "#B8623C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -2.2,
+      0.22999999999999998,
+      0.2
+     ],
+     "color": "#A5532E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -2.2,
+      0.29,
+      0.2
+     ],
+     "color": "#B8623C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.05,
+      0.32
+     ],
+     "position": [
+      -2.2,
+      0.35,
+      0.2
+     ],
+     "color": "#A5532E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      0.336,
+      0.42
+     ],
+     "position": [
+      2.4,
+      0.188,
+      -0.2
+     ],
+     "color": "#E6E0D2",
+     "shape": "cylinder"
+    },
+    {
+     "type": "host",
+     "variant": "padrao",
+     "position": [
+      -1.75,
+      0.02,
+      0.1
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "parado"
+      },
+      {
+       "atMs": 38000,
+       "pose": "apontando"
+      }
+     ],
+     "scale": 1.05,
+     "lit": 0.5
+    },
+    {
+     "type": "block",
+     "size": [
+      0.135,
+      1.0080000000000002,
+      0.342
+     ],
+     "position": [
+      1.0,
+      0.5240000000000001,
+      0.1
+     ],
+     "color": "#8A6A4A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.20700000000000002,
+      0,
+      0
+     ],
+     "position": [
+      1.0,
+      1.2080000000000002,
+      0.1
+     ],
+     "color": "#3E281C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2124,
+      0,
+      0
+     ],
+     "position": [
+      1.0,
+      1.262,
+      0.055
+     ],
+     "color": "#3A2A1C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0252,
+      0,
+      0
+     ],
+     "position": [
+      0.9244,
+      1.235,
+      0.2944
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0252,
+      0,
+      0
+     ],
+     "position": [
+      1.0756000000000001,
+      1.235,
+      0.2944
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "panel",
+     "text": "PRONTO EM 2 SEMANAS",
+     "position": [
+      0.55,
+      1.92,
+      -1.38
+     ],
+     "width": 3.2,
+     "height": 0.44,
+     "px": 64,
+     "background": "#2E7E8E",
+     "border": false,
+     "glow": 0.6
+    },
+    {
+     "type": "panel",
+     "text": "ATRASO: 1.900 ANOS",
+     "position": [
+      0.55,
+      1.42,
+      -1.36
+     ],
+     "width": 3.0,
+     "height": 0.42,
+     "px": 63,
+     "background": "#C22A24",
+     "border": false,
+     "glow": 0.6,
+     "fromMs": 36900
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6.8,
+     4.2
+    ],
+    "color": "#9A7A5A"
+   },
+   "mood": {
+    "key": "#FFDDA6",
+    "rim": "#8FC4F0",
+    "background": "#1A1410",
+    "ambient": 0.8,
+    "angle": 0.85,
+    "beam": 0.05,
+    "focus": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "esquina",
+   "sceneType": "photo",
+   "startMs": 40500,
+   "endMs": 46300,
+   "image": "episodes/pompeia-c02/broll/rua.jpg",
+   "credit": {
+    "title": "Pompei - panoramio (26)",
+    "author": "Tanya Dedyukhina",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pompei_-_panoramio_%2826%29.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.42,
+    "y": 0.5,
+    "scale": 1.45
+   },
+   "look": "vivo"
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 8500,
+   "endMs": 10500,
+   "text": "Mais de 30 padarias",
+   "size": 50
+  },
+  {
+   "startMs": 19100,
+   "endMs": 21900,
+   "text": "Casa em reforma",
+   "size": 52
+  },
+  {
+   "startMs": 22700,
+   "endMs": 25900,
+   "text": "Do jeito que ficou",
+   "size": 50
+  },
+  {
+   "startMs": 26700,
+   "endMs": 27900,
+   "text": "Telhas",
+   "size": 54
+  },
+  {
+   "startMs": 42600,
+   "endMs": 44500,
+   "text": "Siga o cheiro",
+   "size": 54
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "toque",
+   "atMs": 2900
+  },
+  {
+   "id": "toque",
+   "atMs": 10700
+  },
+  {
+   "id": "impacto",
+   "atMs": 15500
+  },
+  {
+   "id": "motor",
+   "atMs": 15500,
+   "durationMs": 2400,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 26400
+  },
+  {
+   "id": "clique",
+   "atMs": 28100
+  },
+  {
+   "id": "clique",
+   "atMs": 28900
+  },
+  {
+   "id": "toque",
+   "atMs": 32200
+  },
+  {
+   "id": "carimbo",
+   "atMs": 36900
+  },
+  {
+   "id": "vento",
+   "atMs": 43900,
+   "durationMs": 2200,
+   "volume": 0.6
+  }
+ ],
+ "overlays": [],
+ "sfx": []
+}
