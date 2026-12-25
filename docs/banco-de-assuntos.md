@@ -16,8 +16,8 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 1 | Por que o Brasil vira o ano de branco? | Agendado, refeito (https://youtu.be/J8iYfW0EU0U) | Qua 30/12/2026 |
 | 2 | Quem decidiu que o ano começa em 1º de janeiro? | Agendado: https://youtu.be/ShrczE5TWLY | Sex 01/01/2027 |
 | 3 | O túnel do Banco Central de Fortaleza | Agendado: https://youtu.be/zlJNu0110vs | Seg 04/01/2027 |
-| 4 | O ano sem verão | Em render | Qua 06/01/2027 |
-| 5 | A guerra dos consoles: como Nintendo, Sega e Sony disputaram o mundo | Pronto para o render | Sex 08/01/2027 (sugerida) |
+| 4 | O ano sem verão | Agendado: https://youtu.be/xWeBBQIrXMU | Qua 06/01/2027 |
+| 5 | A guerra dos consoles: como Nintendo, Sega e Sony disputaram o mundo | Em render | Sex 08/01/2027 (sugerida) |
 | 6 | A humanidade lançou uma mensagem ao espaço. Onde ela está agora? | Aprovado | Seg 11/01/2027 (sugerida) |
 | 7 | Os maiores mistérios do Egito Antigo que ainda intrigam os pesquisadores | Aprovado | Qua 13/01/2027 (sugerida) |
 | 8 | A Biblioteca de Alexandria: perdemos o conhecimento do mundo antigo? | Aprovado | Sex 15/01/2027 (sugerida) |
