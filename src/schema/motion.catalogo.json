@@ -3309,5 +3309,167 @@
     "opcional": true
    }
   }
+ },
+ "Engrenagens": {
+  "tela": false,
+  "desc": "trem de engrenagens de dentes triangulares: a primeira roda gira e puxa as outras na proporção certa dos dentes. `puxa` = índice da roda que empurra esta; `eixo` = índice da roda presa no mesmo eixo. `travaMs` = tudo emperra, tremendo",
+  "props": {
+   "rodas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "x": {
+       "k": "numero"
+      },
+      "y": {
+       "k": "numero"
+      },
+      "dentes": {
+       "k": "numero"
+      },
+      "puxa": {
+       "k": "numero",
+       "opcional": true
+      },
+      "eixo": {
+       "k": "numero",
+       "opcional": true
+      },
+      "emMs": {
+       "k": "numero",
+       "opcional": true
+      },
+      "cor": {
+       "k": "texto",
+       "opcional": true
+      }
+     }
+    }
+   },
+   "passo": {
+    "k": "numero",
+    "opcional": true
+   },
+   "voltaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "travaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "PinoLua": {
+  "tela": false,
+  "desc": "o truque da Lua: duas rodas iguais fora de centro ligadas por um pino que corre num rasgo; o ponteiro acelera e atrasa. `voltaMs` = uma volta",
+  "props": {
+   "voltaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "MostradorCeu": {
+  "tela": false,
+  "desc": "mostrador da frente: zodíaco, ponteiro do Sol, ponteiro da Lua e a bolinha da fase. `dias` = quantos dias a manivela já andou (use valor/caminho). solMs, luaMs e faseMs = quando cada um aparece",
+  "props": {
+   "dias": {
+    "k": "numero"
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "solMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "luaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "faseMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "data": {
+    "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "EspiralMeses": {
+  "tela": false,
+  "desc": "espiral de meses de trás da máquina: `casas` quadradinhos em `voltas` voltas; o ponteiro anda até a casa `ate` (use valor) e as `marcas` acendem quando ele passa",
+  "props": {
+   "ate": {
+    "k": "numero"
+   },
+   "casas": {
+    "k": "numero",
+    "opcional": true
+   },
+   "voltas": {
+    "k": "numero",
+    "opcional": true
+   },
+   "marcas": {
+    "k": "lista",
+    "de": {
+     "k": "numero"
+    },
+    "opcional": true
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "todasMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "MostradorSetores": {
+  "tela": false,
+  "desc": "mostrador dividido em setores (os quatro anos dos jogos): cada nome acende em `emMs`; o ponteiro gira até ele. `apagado` = nome quase ilegível, que se revela",
+  "props": {
+   "setores": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "texto": {
+       "k": "texto"
+      },
+      "emMs": {
+       "k": "numero"
+      },
+      "apagado": {
+       "k": "sim_nao",
+       "opcional": true
+      }
+     }
+    }
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
  }
 }

@@ -1,0 +1,1993 @@
+{
+ "slug": "maquina-anticitera-c06",
+ "title": "O que a Olimpíada faz aqui?",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 63000,
+ "audio": {
+  "narration": "episodes/maquina-anticitera-c06/audio/narration.mp3",
+  "captions": "episodes/maquina-anticitera-c06/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/maquina-anticitera-c06/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "alreadyPaid": [
+   1,
+   2
+  ],
+  "pay": [
+   {
+    "layer": 3,
+    "atMs": 28400
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 2,
+   "title": "O que a Olimpíada faz aqui?"
+  },
+  {
+   "id": "painel",
+   "sceneType": "photo",
+   "startMs": 2100,
+   "endMs": 6900,
+   "image": "episodes/maquina-anticitera-c06/broll/a16.jpg",
+   "credit": {
+    "title": "NAMA Machine d'Anticythère 5",
+    "author": "No machine-readable author provided. Marsyas assumed (based on copyright claims)",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_5.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.25,
+    "scale": 1.6
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "jogos",
+   "sceneType": "motion",
+   "startMs": 6900,
+   "endMs": 19300,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "MostradorSetores",
+     "props": {
+      "tamanho": 560,
+      "setores": [
+       {
+        "texto": "Olímpia",
+        "emMs": 11100,
+        "apagado": true
+       },
+       {
+        "texto": "Nemeia",
+        "emMs": 3400
+       },
+       {
+        "texto": "Pítia",
+        "emMs": 7800
+       },
+       {
+        "texto": "Ístmia",
+        "emMs": 5700
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.53,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": "estrelas",
+   "sceneType": "photo",
+   "startMs": 19300,
+   "endMs": 21200,
+   "image": "episodes/maquina-anticitera-c06/broll/dend.jpg",
+   "credit": {
+    "title": "Dendera",
+    "author": "?",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Dendera.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.3
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.0
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "campeonato",
+   "sceneType": "photo",
+   "startMs": 21200,
+   "endMs": 25400,
+   "image": "episodes/maquina-anticitera-c06/broll/corr.jpg",
+   "credit": {
+    "title": "Three runners BM GR 1856.10-1.1",
+    "author": "?",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Three_runners_BM_GR_1856.10-1.1.jpg"
+   },
+   "from": {
+    "x": 0.6,
+    "y": 0.2,
+    "scale": 1.4
+   },
+   "to": {
+    "x": 0.4,
+    "y": 0.22,
+    "scale": 1.2
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "estadio",
+   "sceneType": "photo",
+   "startMs": 25400,
+   "endMs": 28100,
+   "image": "episodes/maquina-anticitera-c06/broll/moli.jpg",
+   "credit": {
+    "title": "Model of ancient Olympia, British Museum5",
+    "author": "Carole",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Model_of_ancient_Olympia%2C_British_Museum5.jpg"
+   },
+   "from": {
+    "x": 0.42,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.22
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "olimpia",
+   "sceneType": "photo",
+   "startMs": 28100,
+   "endMs": 30500,
+   "image": "episodes/maquina-anticitera-c06/broll/palae.jpg",
+   "credit": {
+    "title": "GR-olympia-palaestra",
+    "author": "Bgabel",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:GR-olympia-palaestra.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.42,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "nasa",
+   "sceneType": "maquette",
+   "startMs": 30500,
+   "endMs": 34900,
+   "camera": [
+    {
+     "atMs": 30200,
+     "position": [
+      -1.7,
+      1.6,
+      5.4
+     ],
+     "target": [
+      0,
+      1.1,
+      0
+     ]
+    },
+    {
+     "atMs": 35200,
+     "position": [
+      0.2,
+      1.4,
+      4.2
+     ],
+     "target": [
+      0,
+      1.1,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      6.8,
+      3.0,
+      0.1
+     ],
+     "position": [
+      0,
+      1.5,
+      -1.5
+     ],
+     "color": "#26405E"
+    },
+    {
+     "type": "block",
+     "size": [
+      3.0,
+      0.05,
+      0.9
+     ],
+     "position": [
+      -0.3,
+      0.6,
+      0.1
+     ],
+     "color": "#8E9AA6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.58,
+      0.03
+     ],
+     "position": [
+      -1.72,
+      0.3,
+      -0.27
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.58,
+      0.03
+     ],
+     "position": [
+      -1.72,
+      0.3,
+      0.47
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.58,
+      0.03
+     ],
+     "position": [
+      1.1199999999999999,
+      0.3,
+      -0.27
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.58,
+      0.03
+     ],
+     "position": [
+      1.1199999999999999,
+      0.3,
+      0.47
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      2.3,
+      1.4,
+      0.14
+     ],
+     "position": [
+      -0.4,
+      1.42,
+      -0.1
+     ],
+     "color": "#1A2230"
+    },
+    {
+     "type": "block",
+     "size": [
+      2.1,
+      1.2,
+      0.04
+     ],
+     "position": [
+      -0.4,
+      1.42,
+      0
+     ],
+     "color": "#0E3A22",
+     "glow": 0.3
+    },
+    {
+     "type": "panel",
+     "text": "BRASILEIRÃO",
+     "position": [
+      -0.4,
+      1.84,
+      0.05
+     ],
+     "width": 1.7,
+     "height": 0.34,
+     "px": 58,
+     "background": "#2E8E4E",
+     "border": false,
+     "glow": 0.6
+    },
+    {
+     "type": "block",
+     "size": [
+      0.26,
+      0.15,
+      0.03
+     ],
+     "position": [
+      -1.2,
+      1.52,
+      0.04
+     ],
+     "color": "#D3342B",
+     "glow": 0.3
+    },
+    {
+     "type": "block",
+     "size": [
+      1.1,
+      0.11,
+      0.03
+     ],
+     "position": [
+      -0.42,
+      1.52,
+      0.04
+     ],
+     "color": "#F2C230",
+     "glow": 0.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.26,
+      0.15,
+      0.03
+     ],
+     "position": [
+      -1.2,
+      1.32,
+      0.04
+     ],
+     "color": "#F4F0E4",
+     "glow": 0.3
+    },
+    {
+     "type": "block",
+     "size": [
+      0.93,
+      0.11,
+      0.03
+     ],
+     "position": [
+      -0.505,
+      1.32,
+      0.04
+     ],
+     "color": "#F2C230",
+     "glow": 0.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.26,
+      0.15,
+      0.03
+     ],
+     "position": [
+      -1.2,
+      1.12,
+      0.04
+     ],
+     "color": "#2E8E4E",
+     "glow": 0.3
+    },
+    {
+     "type": "block",
+     "size": [
+      0.76,
+      0.11,
+      0.03
+     ],
+     "position": [
+      -0.59,
+      1.12,
+      0.04
+     ],
+     "color": "#F2C230",
+     "glow": 0.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.26,
+      0.15,
+      0.03
+     ],
+     "position": [
+      -1.2,
+      0.9199999999999999,
+      0.04
+     ],
+     "color": "#2B5DB8",
+     "glow": 0.3
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5900000000000001,
+      0.11,
+      0.03
+     ],
+     "position": [
+      -0.675,
+      0.9199999999999999,
+      0.04
+     ],
+     "color": "#F2C230",
+     "glow": 0.4
+    },
+    {
+     "type": "host",
+     "variant": "cientista",
+     "position": [
+      1.75,
+      0.02,
+      0.3
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "parado"
+      },
+      {
+       "atMs": 32500,
+       "pose": "em_panico"
+      }
+     ],
+     "scale": 1.1,
+     "lit": 0.5,
+     "rotationY": -0.5
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1,
+      1.6,
+      0.1
+     ],
+     "position": [
+      -2.8,
+      0.8,
+      -0.8
+     ],
+     "color": "#F4F0E4"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      0.3,
+      0.16
+     ],
+     "position": [
+      -2.8,
+      1.75,
+      -0.8
+     ],
+     "color": "#D3342B",
+     "shape": "cylinder"
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6.8,
+     4
+    ],
+    "color": "#4A5262"
+   },
+   "mood": {
+    "key": "#A8BEE8",
+    "rim": "#6E8AC4",
+    "background": "#0C1420",
+    "ambient": 0.95,
+    "angle": 0.75,
+    "focus": [
+     0,
+     0.7,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "grego",
+   "sceneType": "photo",
+   "startMs": 34900,
+   "endMs": 38500,
+   "image": "episodes/maquina-anticitera-c06/broll/museu.jpg",
+   "credit": {
+    "title": "Parthenon from west",
+    "author": "User:Mountain",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Parthenon_from_west.jpg"
+   },
+   "from": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.06
+   },
+   "to": {
+    "x": 0.44,
+    "y": 0.48,
+    "scale": 1.26
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "cidades",
+   "sceneType": "maquette",
+   "startMs": 38500,
+   "endMs": 45200,
+   "camera": [
+    {
+     "atMs": 38200,
+     "position": [
+      -1.6,
+      1.8,
+      7.6
+     ],
+     "target": [
+      0,
+      0.95,
+      0
+     ]
+    },
+    {
+     "atMs": 45500,
+     "position": [
+      0.2,
+      1.6,
+      6.7
+     ],
+     "target": [
+      0,
+      0.95,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      1.5,
+      0.12,
+      0.9
+     ],
+     "position": [
+      -2.1,
+      0.08,
+      -0.3
+     ],
+     "color": "#E6E0D2"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.95,
+      0.07
+     ],
+     "position": [
+      -2.6500000000000004,
+      0.6,
+      0.0
+     ],
+     "color": "#F1EBDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.95,
+      0.07
+     ],
+     "position": [
+      -2.2800000000000002,
+      0.6,
+      0.0
+     ],
+     "color": "#F1EBDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.95,
+      0.07
+     ],
+     "position": [
+      -1.9200000000000002,
+      0.6,
+      0.0
+     ],
+     "color": "#F1EBDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.95,
+      0.07
+     ],
+     "position": [
+      -1.55,
+      0.6,
+      0.0
+     ],
+     "color": "#F1EBDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.0,
+      0.8,
+      0.4
+     ],
+     "position": [
+      -2.1,
+      0.5,
+      -0.5
+     ],
+     "color": "#D8CDB6"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.5,
+      0.14,
+      0.95
+     ],
+     "position": [
+      -2.1,
+      1.14,
+      -0.3
+     ],
+     "color": "#E6E0D2"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.85,
+      0.16,
+      0.8
+     ],
+     "position": [
+      -2.1,
+      1.28,
+      -0.3
+     ],
+     "color": "#C9583C"
+    },
+    {
+     "type": "panel",
+     "text": "MARÇO",
+     "position": [
+      -2.1,
+      1.72,
+      0.1
+     ],
+     "width": 1.3,
+     "height": 0.4,
+     "px": 91,
+     "background": "#D3342B",
+     "border": false,
+     "glow": 0.6,
+     "fromMs": 38800
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07125,
+      0.532,
+      0.1805
+     ],
+     "position": [
+      -2.0,
+      0.28600000000000003,
+      0.75
+     ],
+     "color": "#D3342B",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.10925,
+      0,
+      0
+     ],
+     "position": [
+      -2.0,
+      0.647,
+      0.75
+     ],
+     "color": "#5A3A28",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.11209999999999999,
+      0,
+      0
+     ],
+     "position": [
+      -2.0,
+      0.6755,
+      0.72625
+     ],
+     "color": "#3A2A1C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0133,
+      0,
+      0
+     ],
+     "position": [
+      -2.0399,
+      0.66125,
+      0.8526
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0133,
+      0,
+      0
+     ],
+     "position": [
+      -1.9601,
+      0.66125,
+      0.8526
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.5,
+      0.12,
+      0.9
+     ],
+     "position": [
+      0,
+      0.08,
+      -0.3
+     ],
+     "color": "#E6E0D2"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.95,
+      0.07
+     ],
+     "position": [
+      -0.55,
+      0.6,
+      0.0
+     ],
+     "color": "#F1EBDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.95,
+      0.07
+     ],
+     "position": [
+      -0.18,
+      0.6,
+      0.0
+     ],
+     "color": "#F1EBDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.95,
+      0.07
+     ],
+     "position": [
+      0.18,
+      0.6,
+      0.0
+     ],
+     "color": "#F1EBDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.95,
+      0.07
+     ],
+     "position": [
+      0.55,
+      0.6,
+      0.0
+     ],
+     "color": "#F1EBDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.0,
+      0.8,
+      0.4
+     ],
+     "position": [
+      0,
+      0.5,
+      -0.5
+     ],
+     "color": "#D8CDB6"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.5,
+      0.14,
+      0.95
+     ],
+     "position": [
+      0,
+      1.14,
+      -0.3
+     ],
+     "color": "#E6E0D2"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.85,
+      0.16,
+      0.8
+     ],
+     "position": [
+      0,
+      1.28,
+      -0.3
+     ],
+     "color": "#C9583C"
+    },
+    {
+     "type": "panel",
+     "text": "AGOSTO",
+     "position": [
+      0,
+      1.72,
+      0.1
+     ],
+     "width": 1.3,
+     "height": 0.4,
+     "px": 81,
+     "background": "#2E6E8E",
+     "border": false,
+     "glow": 0.6,
+     "fromMs": 39300
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07125,
+      0.532,
+      0.1805
+     ],
+     "position": [
+      0.1,
+      0.28600000000000003,
+      0.75
+     ],
+     "color": "#2E6E8E",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.10925,
+      0,
+      0
+     ],
+     "position": [
+      0.1,
+      0.647,
+      0.75
+     ],
+     "color": "#8A5A3C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.11209999999999999,
+      0,
+      0
+     ],
+     "position": [
+      0.1,
+      0.6755,
+      0.72625
+     ],
+     "color": "#3A2A1C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0133,
+      0,
+      0
+     ],
+     "position": [
+      0.06010000000000001,
+      0.66125,
+      0.8526
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0133,
+      0,
+      0
+     ],
+     "position": [
+      0.1399,
+      0.66125,
+      0.8526
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.5,
+      0.12,
+      0.9
+     ],
+     "position": [
+      2.1,
+      0.08,
+      -0.3
+     ],
+     "color": "#E6E0D2"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.95,
+      0.07
+     ],
+     "position": [
+      1.55,
+      0.6,
+      0.0
+     ],
+     "color": "#F1EBDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.95,
+      0.07
+     ],
+     "position": [
+      1.9200000000000002,
+      0.6,
+      0.0
+     ],
+     "color": "#F1EBDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.95,
+      0.07
+     ],
+     "position": [
+      2.2800000000000002,
+      0.6,
+      0.0
+     ],
+     "color": "#F1EBDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.95,
+      0.07
+     ],
+     "position": [
+      2.6500000000000004,
+      0.6,
+      0.0
+     ],
+     "color": "#F1EBDD",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.0,
+      0.8,
+      0.4
+     ],
+     "position": [
+      2.1,
+      0.5,
+      -0.5
+     ],
+     "color": "#D8CDB6"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.5,
+      0.14,
+      0.95
+     ],
+     "position": [
+      2.1,
+      1.14,
+      -0.3
+     ],
+     "color": "#E6E0D2"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.85,
+      0.16,
+      0.8
+     ],
+     "position": [
+      2.1,
+      1.28,
+      -0.3
+     ],
+     "color": "#C9583C"
+    },
+    {
+     "type": "panel",
+     "text": "MAIO",
+     "position": [
+      2.1,
+      1.72,
+      0.1
+     ],
+     "width": 1.3,
+     "height": 0.4,
+     "px": 91,
+     "background": "#3FA35B",
+     "border": false,
+     "glow": 0.6,
+     "fromMs": 39800
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07125,
+      0.532,
+      0.1805
+     ],
+     "position": [
+      2.2,
+      0.28600000000000003,
+      0.75
+     ],
+     "color": "#3FA35B",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.10925,
+      0,
+      0
+     ],
+     "position": [
+      2.2,
+      0.647,
+      0.75
+     ],
+     "color": "#3E281C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.11209999999999999,
+      0,
+      0
+     ],
+     "position": [
+      2.2,
+      0.6755,
+      0.72625
+     ],
+     "color": "#3A2A1C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0133,
+      0,
+      0
+     ],
+     "position": [
+      2.1601000000000004,
+      0.66125,
+      0.8526
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0133,
+      0,
+      0
+     ],
+     "position": [
+      2.2399,
+      0.66125,
+      0.8526
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     7.6,
+     4.6
+    ],
+    "color": "#A8B07A"
+   },
+   "mood": {
+    "key": "#FFE2B0",
+    "rim": "#8FC4F0",
+    "background": "#13202C",
+    "ambient": 0.85,
+    "angle": 0.85,
+    "beam": 0.05,
+    "focus": [
+     0,
+     0.9,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "relogio",
+   "sceneType": "photo",
+   "startMs": 45200,
+   "endMs": 47100,
+   "image": "episodes/maquina-anticitera-c06/broll/oli3.jpg",
+   "credit": {
+    "title": "Maquette d'Olympie",
+    "author": "Van Der Meulen Christofle",
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Maquette_d%27Olympie.jpg"
+   },
+   "from": {
+    "x": 0.42,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.22
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "pequeno",
+   "sceneType": "photo",
+   "startMs": 47100,
+   "endMs": 50600,
+   "image": "episodes/maquina-anticitera-c06/broll/r7.jpg",
+   "credit": {
+    "title": "Antikythera mechanism clockface, 1st-2nd century BC, Greece (model)",
+    "author": "Gts-tg",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Antikythera_mechanism_clockface%2C_1st-2nd_century_BC%2C_Greece_%28model%29.jpg"
+   },
+   "from": {
+    "x": 0.55,
+    "y": 0.3,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.28,
+    "scale": 1.9
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "dodona",
+   "sceneType": "globe",
+   "startMs": 50600,
+   "endMs": 53800,
+   "camera": [
+    {
+     "atMs": 50600,
+     "lon": 22,
+     "lat": 38.5,
+     "alt": 0.5,
+     "tilt": 0
+    },
+    {
+     "atMs": 53900,
+     "lon": 20.8,
+     "lat": 39.4,
+     "alt": 0.32,
+     "tilt": 0
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": 20,
+     "lat": 15
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      20.79,
+      39.55
+     ],
+     "text": "Dodona",
+     "atMs": 50900,
+     "size": 21
+    }
+   ]
+  },
+  {
+   "id": "teatro",
+   "sceneType": "photo",
+   "startMs": 53800,
+   "endMs": 57800,
+   "image": "episodes/maquina-anticitera-c06/broll/dod1.jpg",
+   "credit": {
+    "title": "GR-dodona-theater",
+    "author": "Bgabel",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:GR-dodona-theater.jpg"
+   },
+   "from": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.06
+   },
+   "to": {
+    "x": 0.44,
+    "y": 0.48,
+    "scale": 1.26
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "dono",
+   "sceneType": "maquette",
+   "startMs": 57800,
+   "endMs": 60300,
+   "camera": [
+    {
+     "atMs": 57500,
+     "position": [
+      -1.3,
+      1.6,
+      5.4
+     ],
+     "target": [
+      0,
+      1.08,
+      0
+     ]
+    },
+    {
+     "atMs": 60600,
+     "position": [
+      0.2,
+      1.45,
+      4.8
+     ],
+     "target": [
+      0,
+      1.08,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      6.8,
+      3.0,
+      0.1
+     ],
+     "position": [
+      0,
+      1.5,
+      -1.5
+     ],
+     "color": "#4A3A30"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.8,
+      0.05,
+      0.8
+     ],
+     "position": [
+      0.2,
+      0.56,
+      0.4
+     ],
+     "color": "#8A5A38"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.54,
+      0.03
+     ],
+     "position": [
+      -0.6200000000000001,
+      0.28,
+      0.08000000000000002
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.54,
+      0.03
+     ],
+     "position": [
+      -0.6200000000000001,
+      0.28,
+      0.72
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.54,
+      0.03
+     ],
+     "position": [
+      1.02,
+      0.28,
+      0.08000000000000002
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.54,
+      0.03
+     ],
+     "position": [
+      1.02,
+      0.28,
+      0.72
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.55,
+      0.875,
+      0.25
+     ],
+     "position": [
+      0.5,
+      1.03,
+      0.35
+     ],
+     "color": "#7A4A28"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.49,
+      0.81,
+      0.04
+     ],
+     "position": [
+      0.5,
+      1.03,
+      0.475
+     ],
+     "color": "#C99A4A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.6,
+      0.04,
+      0.29
+     ],
+     "position": [
+      0.5,
+      1.47,
+      0.35
+     ],
+     "color": "#5E3820"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.6,
+      0.04,
+      0.29
+     ],
+     "position": [
+      0.5,
+      0.605,
+      0.35
+     ],
+     "color": "#5E3820"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.21,
+      0.05,
+      0.21
+     ],
+     "position": [
+      0.5,
+      1.0699999999999998,
+      0.49
+     ],
+     "color": "#E9C27A",
+     "shape": "cylinder",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 1.5707963267948966
+      }
+     ],
+     "rotationY": 1.5707963267948966
+    },
+    {
+     "type": "block",
+     "size": [
+      0.16,
+      0.06,
+      0.16
+     ],
+     "position": [
+      0.5,
+      1.0699999999999998,
+      0.49249999999999994
+     ],
+     "color": "#14213A",
+     "shape": "cylinder",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 1.5707963267948966
+      }
+     ],
+     "rotationY": 1.5707963267948966
+    },
+    {
+     "type": "block",
+     "size": [
+      0.28,
+      0.0175,
+      0.03
+     ],
+     "position": [
+      0.5,
+      1.0699999999999998,
+      0.515
+     ],
+     "color": "#F2C230",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 0.6
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2,
+      0.0175,
+      0.03
+     ],
+     "position": [
+      0.5,
+      1.0699999999999998,
+      0.5225
+     ],
+     "color": "#EEF2F8",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": -0.7
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0225,
+      0,
+      0
+     ],
+     "position": [
+      0.5,
+      1.0699999999999998,
+      0.5249999999999999
+     ],
+     "color": "#F2C777",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1,
+      0.035,
+      0.035
+     ],
+     "position": [
+      0.825,
+      1.0699999999999998,
+      0.35
+     ],
+     "color": "#8A5E24"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06,
+      0.21,
+      0.04
+     ],
+     "position": [
+      0.88,
+      1.0699999999999998,
+      0.35
+     ],
+     "color": "#C98F3C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0375,
+      0,
+      0
+     ],
+     "position": [
+      0.9199999999999999,
+      1.165,
+      0.35
+     ],
+     "color": "#F2C777",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.15,
+      1.12,
+      0.38
+     ],
+     "position": [
+      -0.5,
+      0.5800000000000001,
+      -0.1
+     ],
+     "color": "#26222A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.23,
+      0,
+      0
+     ],
+     "position": [
+      -0.5,
+      1.34,
+      -0.1
+     ],
+     "color": "#3E281C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.236,
+      0,
+      0
+     ],
+     "position": [
+      -0.5,
+      1.4,
+      -0.15000000000000002
+     ],
+     "color": "#3A2A1C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0,
+      0
+     ],
+     "position": [
+      -0.584,
+      1.37,
+      0.11599999999999999
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0,
+      0
+     ],
+     "position": [
+      -0.416,
+      1.37,
+      0.11599999999999999
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "panel",
+     "text": "?",
+     "position": [
+      -0.5,
+      1.86,
+      -0.1
+     ],
+     "width": 0.5,
+     "height": 0.5,
+     "px": 115,
+     "background": "#C22A24",
+     "border": false,
+     "glow": 0.6
+    },
+    {
+     "type": "light",
+     "position": [
+      0.8,
+      1.5,
+      1.5
+     ],
+     "color": "#FFC98A",
+     "intensity": 6,
+     "distance": 3
+    },
+    {
+     "type": "block",
+     "size": [
+      0.247,
+      0.722,
+      0.095
+     ],
+     "position": [
+      2.1,
+      0.476,
+      -0.5
+     ],
+     "color": "#A8623C",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.095,
+      0.418,
+      0.133
+     ],
+     "position": [
+      2.1,
+      1.008,
+      -0.5
+     ],
+     "color": "#A8623C",
+     "shape": "cylinder"
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6.4,
+     4
+    ],
+    "color": "#6E5A4C"
+   },
+   "mood": {
+    "key": "#FFC98A",
+    "rim": "#8FA6E0",
+    "background": "#0F0B0A",
+    "ambient": 0.35,
+    "angle": 0.75,
+    "beam": 0.08,
+    "focus": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "nome",
+   "sceneType": "photo",
+   "startMs": 60300,
+   "endMs": 63000,
+   "image": "episodes/maquina-anticitera-c06/broll/r15.jpg",
+   "credit": {
+    "title": "Manual2021-X MOUSSAS SAROS",
+    "author": "Xmoussas",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Manual2021-X_MOUSSAS_SAROS.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.9
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "look": "vivo"
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 2600,
+   "endMs": 5500,
+   "text": "2008",
+   "size": 60
+  },
+  {
+   "startMs": 21500,
+   "endMs": 23000,
+   "text": "Campeonatos",
+   "size": 54
+  },
+  {
+   "startMs": 23400,
+   "endMs": 25200,
+   "text": "4 anos",
+   "size": 58
+  },
+  {
+   "startMs": 28300,
+   "endMs": 30300,
+   "text": "Jogos Olímpicos",
+   "size": 54,
+   "color": "secondary"
+  },
+  {
+   "startMs": 35800,
+   "endMs": 38200,
+   "text": "Fazia sentido",
+   "size": 52
+  },
+  {
+   "startMs": 47300,
+   "endMs": 48900,
+   "text": "Um deles era pequeno",
+   "size": 46
+  },
+  {
+   "startMs": 54100,
+   "endMs": 57300,
+   "text": "A festa do interior",
+   "size": 48
+  },
+  {
+   "startMs": 60700,
+   "endMs": 62800,
+   "text": "Quase um nome",
+   "size": 50
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "toque",
+   "atMs": 10300
+  },
+  {
+   "id": "toque",
+   "atMs": 12600
+  },
+  {
+   "id": "toque",
+   "atMs": 14700
+  },
+  {
+   "id": "impacto",
+   "atMs": 18000
+  },
+  {
+   "id": "impacto",
+   "atMs": 28300,
+   "volume": 0.8
+  },
+  {
+   "id": "toque",
+   "atMs": 32500
+  },
+  {
+   "id": "clique",
+   "atMs": 38800
+  },
+  {
+   "id": "clique",
+   "atMs": 39300
+  },
+  {
+   "id": "clique",
+   "atMs": 39800
+  },
+  {
+   "id": "toque",
+   "atMs": 50900
+  },
+  {
+   "id": "impacto",
+   "atMs": 58700,
+   "volume": 0.7
+  }
+ ],
+ "overlays": [],
+ "sfx": []
+}

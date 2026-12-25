@@ -1297,10 +1297,12 @@
                 "properties": {
                   "shape": {
                     "default": "round",
+                    "description": "none = sem palco nem chão (cena no espaço)",
                     "type": "string",
                     "enum": [
                       "round",
-                      "box"
+                      "box",
+                      "none"
                     ]
                   },
                   "radius": {
@@ -3471,7 +3473,12 @@
                         "Palacio",
                         "Coroa",
                         "CapaChuva",
-                        "Provavel"
+                        "Provavel",
+                        "Engrenagens",
+                        "PinoLua",
+                        "MostradorCeu",
+                        "EspiralMeses",
+                        "MostradorSetores"
                       ]
                     },
                     "props": {
@@ -3787,7 +3794,12 @@
               "Palacio",
               "Coroa",
               "CapaChuva",
-              "Provavel"
+              "Provavel",
+              "Engrenagens",
+              "PinoLua",
+              "MostradorCeu",
+              "EspiralMeses",
+              "MostradorSetores"
             ]
           },
           "props": {

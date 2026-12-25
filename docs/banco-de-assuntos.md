@@ -144,12 +144,12 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 - **Fontes:** a pesquisar na produção
 
 ### 12. O computador de 2 mil anos que ninguém esperava encontrar
-- **Situação:** Aprovado, na fila (produzir e agendar sem esperar ok)
+- **Situação:** Montado; renderizando (`maquina-anticitera`)
 - **Data:** Seg 25/01/2027
 - **Duração:** 8 a 10 min
 - **Pedido:** O mecanismo de Anticítera: uma máquina da Grécia Antiga que calculava movimentos astronômicos. Como foi construída e para que servia.
 - **Imagens:** muitas referências documentais; pode usar fonte sem licença clara, sempre com crédito na tela.
-- **Fontes:** a pesquisar na produção
+- **Fontes:** nos `fatos.json` de cada capítulo
 
 ### 13. A máquina que ajudou a decifrar os segredos nazistas
 - **Situação:** Aprovado, na fila (produzir e agendar sem esperar ok)
