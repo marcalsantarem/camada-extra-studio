@@ -1,0 +1,127 @@
+{
+  "slug": "chernobyl",
+  "subject": "Chernobyl",
+  "videoTitle": "Chernobyl: apertaram o botão de desligar",
+  "promise": "Por que o botão de desligar fez o reator explodir, e o erro de três anos antes que ninguém corrigiu.",
+  "storyboard": "episodes/chernobyl-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: absurdo; arquétipo: objeto do crime (o botão) sobre o lugar real",
+      "background": {
+        "kind": "image",
+        "src": "episodes/chernobyl/imagens/capa_botao.jpg"
+      },
+      "lines": [
+        {
+          "text": "APERTARAM"
+        },
+        {
+          "text": "DESLIGAR",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "CHERNOBYL",
+        "scale": 0.8
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 150,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.1
+          ]
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: injustiça; arquétipo: retrato do acusado",
+      "background": {
+        "kind": "image",
+        "src": "episodes/chernobyl/imagens/capa_akimov.jpg"
+      },
+      "lines": [
+        {
+          "text": "LEVOU"
+        },
+        {
+          "text": "A CULPA",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "CHERNOBYL",
+        "scale": 0.8
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 150,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.06
+          ]
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: perda; arquétipo: lugar real vazio",
+      "background": {
+        "kind": "image",
+        "src": "episodes/chernobyl/imagens/capa_roda.jpg"
+      },
+      "lines": [
+        {
+          "text": "SÓ"
+        },
+        {
+          "text": "3 DIAS",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "CHERNOBYL",
+        "scale": 0.8
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 170,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.06
+          ],
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "cientista",
+            "expression": "chocado",
+            "at": [
+              0.84,
+              0.98
+            ],
+            "height": 0.7,
+            "rotate": -4
+          }
+        }
+      }
+    }
+  ]
+}
