@@ -1,0 +1,1396 @@
+{
+ "slug": "cofre-sementes-c02",
+ "title": "Uma cidade no fim do mapa",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 50100,
+ "audio": {
+  "narration": "episodes/cofre-sementes-c02/audio/narration.mp3",
+  "captions": "episodes/cofre-sementes-c02/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/cofre-sementes-c02/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "pay": [
+   {
+    "layer": 1,
+    "atMs": 25500
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 1,
+   "title": "Uma cidade no fim do mapa"
+  },
+  {
+   "id": "desce",
+   "sceneType": "globe",
+   "startMs": 2100,
+   "endMs": 8900,
+   "camera": [
+    {
+     "atMs": 0,
+     "lon": 10,
+     "lat": 45,
+     "alt": 1.9,
+     "tilt": 0.05
+    },
+    {
+     "atMs": 9100,
+     "lon": 16,
+     "lat": 77,
+     "alt": 0.55,
+     "tilt": 0.2
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": 15,
+     "lat": 30
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 1900,
+     "value": 0.3
+    }
+   ],
+   "exposure": 1.25
+  },
+  {
+   "id": "cidade",
+   "sceneType": "photo",
+   "startMs": 8900,
+   "endMs": 11600,
+   "image": "episodes/cofre-sementes-c02/broll/cidade.jpg",
+   "credit": {
+    "title": "Longyearbyen colourful homes",
+    "author": "Svalbard Global Seed Vault/Peter Vermeij",
+    "source": "Wikimedia Commons",
+    "license": "Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Longyearbyen_colourful_homes.jpg"
+   },
+   "from": {
+    "x": 0.42,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.22
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "gente",
+   "sceneType": "photo",
+   "startMs": 11600,
+   "endMs": 14400,
+   "image": "episodes/cofre-sementes-c02/broll/cidade4.jpg",
+   "credit": {
+    "title": "Longyearbyen-spisshus-2022",
+    "author": "Bjørn Christian Tørrissen",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Longyearbyen-spisshus-2022.jpg"
+   },
+   "from": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.06
+   },
+   "to": {
+    "x": 0.44,
+    "y": 0.48,
+    "scale": 1.26
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "escuro",
+   "sceneType": "photo",
+   "startMs": 14400,
+   "endMs": 17300,
+   "image": "episodes/cofre-sementes-c02/broll/crianca.jpg",
+   "credit": {
+    "title": "Children crossing - panoramio",
+    "author": "josef knecht",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Children_crossing_-_panoramio.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.4,
+    "y": 0.55,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "placa",
+   "sceneType": "photo",
+   "startMs": 17300,
+   "endMs": 20000,
+   "image": "episodes/cofre-sementes-c02/broll/placaurso.jpg",
+   "credit": {
+    "title": "Polar bear sign Svalbard",
+    "author": "Sprok",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Polar_bear_sign_Svalbard.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.75,
+    "y": 0.3,
+    "scale": 1.7
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "urso",
+   "sceneType": "maquette",
+   "startMs": 20000,
+   "endMs": 25300,
+   "camera": [
+    {
+     "atMs": 19700,
+     "position": [
+      -1.7,
+      1.6,
+      5.4
+     ],
+     "target": [
+      0,
+      0.75,
+      0
+     ]
+    },
+    {
+     "atMs": 25600,
+     "position": [
+      0.4,
+      1.4,
+      4.3
+     ],
+     "target": [
+      0,
+      0.75,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      2.6,
+      2.0
+     ],
+     "position": [
+      1.9,
+      1.3,
+      -1.9
+     ],
+     "color": "#6F88A4",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      1.9,
+      1.6
+     ],
+     "position": [
+      -1.6,
+      0.95,
+      -2.0
+     ],
+     "color": "#5E7690",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      1.3,
+      1.2
+     ],
+     "position": [
+      3.4,
+      0.65,
+      -1.7
+     ],
+     "color": "#7E96B0",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.93,
+      0,
+      0
+     ],
+     "position": [
+      -3.6,
+      -0.25,
+      -1.03
+     ],
+     "color": "#8FA6BE",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.53,
+      0,
+      0
+     ],
+     "position": [
+      -2.7,
+      -0.25,
+      -1.55
+     ],
+     "color": "#8FA6BE",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.88,
+      0,
+      0
+     ],
+     "position": [
+      -1.8,
+      -0.25,
+      -1.16
+     ],
+     "color": "#8FA6BE",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.8,
+      0,
+      0
+     ],
+     "position": [
+      -0.9,
+      -0.25,
+      -1.42
+     ],
+     "color": "#8FA6BE",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.77,
+      0,
+      0
+     ],
+     "position": [
+      0.0,
+      -0.25,
+      -1.24
+     ],
+     "color": "#8FA6BE",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.76,
+      0,
+      0
+     ],
+     "position": [
+      0.9,
+      -0.25,
+      -1.5
+     ],
+     "color": "#8FA6BE",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.69,
+      0,
+      0
+     ],
+     "position": [
+      1.8,
+      -0.25,
+      -1.36
+     ],
+     "color": "#8FA6BE",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.83,
+      0,
+      0
+     ],
+     "position": [
+      2.7,
+      -0.25,
+      -1.0
+     ],
+     "color": "#8FA6BE",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.93,
+      0,
+      0
+     ],
+     "position": [
+      3.6,
+      -0.25,
+      -1.27
+     ],
+     "color": "#8FA6BE",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.44200000000000006,
+      0,
+      0
+     ],
+     "position": [
+      1.6,
+      0.67,
+      0.1
+     ],
+     "color": "#F6F3EA",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 19900,
+       "position": [
+        2.8,
+        0.67,
+        0.1
+       ]
+      },
+      {
+       "atMs": 22900,
+       "position": [
+        1.1,
+        0.67,
+        0.1
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.41600000000000004,
+      0,
+      0
+     ],
+     "position": [
+      2.016,
+      0.67,
+      0.1
+     ],
+     "color": "#F6F3EA",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 19900,
+       "position": [
+        3.216,
+        0.67,
+        0.1
+       ]
+      },
+      {
+       "atMs": 22900,
+       "position": [
+        1.516,
+        0.67,
+        0.1
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.24700000000000003,
+      0,
+      0
+     ],
+     "position": [
+      1.08,
+      0.8780000000000001,
+      0.12000000000000001
+     ],
+     "color": "#F6F3EA",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 19900,
+       "position": [
+        2.2800000000000002,
+        0.8780000000000001,
+        0.12000000000000001
+       ]
+      },
+      {
+       "atMs": 22900,
+       "position": [
+        0.5800000000000001,
+        0.8780000000000001,
+        0.12000000000000001
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.11699999999999999,
+      0,
+      0
+     ],
+     "position": [
+      0.8590000000000001,
+      0.8260000000000001,
+      0.13
+     ],
+     "color": "#EDE8DA",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 19900,
+       "position": [
+        2.059,
+        0.8260000000000001,
+        0.13
+       ]
+      },
+      {
+       "atMs": 22900,
+       "position": [
+        0.3590000000000001,
+        0.8260000000000001,
+        0.13
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.045500000000000006,
+      0,
+      0
+     ],
+     "position": [
+      0.755,
+      0.8520000000000001,
+      0.14
+     ],
+     "color": "#17181C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 19900,
+       "position": [
+        1.955,
+        0.8520000000000001,
+        0.14
+       ]
+      },
+      {
+       "atMs": 22900,
+       "position": [
+        0.255,
+        0.8520000000000001,
+        0.14
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.026000000000000002,
+      0,
+      0
+     ],
+     "position": [
+      0.9500000000000001,
+      0.956,
+      0.29500000000000004
+     ],
+     "color": "#17181C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 19900,
+       "position": [
+        2.15,
+        0.956,
+        0.29500000000000004
+       ]
+      },
+      {
+       "atMs": 22900,
+       "position": [
+        0.45000000000000007,
+        0.956,
+        0.29500000000000004
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.065,
+      0,
+      0
+     ],
+     "position": [
+      1.1320000000000001,
+      1.112,
+      -0.03
+     ],
+     "color": "#F6F3EA",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 19900,
+       "position": [
+        2.332,
+        1.112,
+        -0.03
+       ]
+      },
+      {
+       "atMs": 22900,
+       "position": [
+        0.6320000000000001,
+        1.112,
+        -0.03
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.065,
+      0,
+      0
+     ],
+     "position": [
+      1.1320000000000001,
+      1.112,
+      0.256
+     ],
+     "color": "#F6F3EA",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 19900,
+       "position": [
+        2.332,
+        1.112,
+        0.256
+       ]
+      },
+      {
+       "atMs": 22900,
+       "position": [
+        0.6320000000000001,
+        1.112,
+        0.256
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.10400000000000001,
+      0.46799999999999997,
+      0.11699999999999999
+     ],
+     "position": [
+      1.366,
+      0.254,
+      -0.08200000000000002
+     ],
+     "color": "#EDE8DA",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 19900,
+       "position": [
+        2.566,
+        0.254,
+        -0.08200000000000002
+       ]
+      },
+      {
+       "atMs": 22900,
+       "position": [
+        0.8660000000000001,
+        0.254,
+        -0.08200000000000002
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.10400000000000001,
+      0.46799999999999997,
+      0.11699999999999999
+     ],
+     "position": [
+      1.366,
+      0.254,
+      0.30800000000000005
+     ],
+     "color": "#EDE8DA",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 19900,
+       "position": [
+        2.566,
+        0.254,
+        0.30800000000000005
+       ]
+      },
+      {
+       "atMs": 22900,
+       "position": [
+        0.8660000000000001,
+        0.254,
+        0.30800000000000005
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.10400000000000001,
+      0.46799999999999997,
+      0.11699999999999999
+     ],
+     "position": [
+      2.1980000000000004,
+      0.254,
+      -0.08200000000000002
+     ],
+     "color": "#EDE8DA",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 19900,
+       "position": [
+        3.3980000000000006,
+        0.254,
+        -0.08200000000000002
+       ]
+      },
+      {
+       "atMs": 22900,
+       "position": [
+        1.6980000000000004,
+        0.254,
+        -0.08200000000000002
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.10400000000000001,
+      0.46799999999999997,
+      0.11699999999999999
+     ],
+     "position": [
+      2.1980000000000004,
+      0.254,
+      0.30800000000000005
+     ],
+     "color": "#EDE8DA",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 19900,
+       "position": [
+        3.3980000000000006,
+        0.254,
+        0.30800000000000005
+       ]
+      },
+      {
+       "atMs": 22900,
+       "position": [
+        1.6980000000000004,
+        0.254,
+        0.30800000000000005
+       ]
+      }
+     ]
+    },
+    {
+     "type": "host",
+     "variant": "explorador",
+     "position": [
+      -1.35,
+      0.02,
+      0.3
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "parado"
+      },
+      {
+       "atMs": 21300,
+       "pose": "em_panico"
+      }
+     ],
+     "scale": 1.0,
+     "lit": 0.55
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     7.4,
+     4.4
+    ],
+    "color": "#8FA6BE"
+   },
+   "mood": {
+    "key": "#FFE2B0",
+    "rim": "#8FC4F0",
+    "background": "#5B8FBC",
+    "ambient": 0.75,
+    "angle": 0.85,
+    "beam": 0.05,
+    "focus": [
+     0,
+     0.9,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "perfeito",
+   "sceneType": "photo",
+   "startMs": 25300,
+   "endMs": 27400,
+   "image": "episodes/cofre-sementes-c02/broll/topo.jpg",
+   "credit": {
+    "title": "Svalbard Global Seed Vault Top View",
+    "author": "Michael Major for Crop Trust",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Svalbard_Global_Seed_Vault_Top_View.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.42,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "chao",
+   "sceneType": "photo",
+   "startMs": 27400,
+   "endMs": 29900,
+   "image": "episodes/cofre-sementes-c02/broll/sastrugi.jpg",
+   "credit": {
+    "title": "Svalbard-Sastrugi-Snow",
+    "author": "Bjørn Christian Tørrissen",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Svalbard-Sastrugi-Snow.jpg"
+   },
+   "from": {
+    "x": 0.42,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.22
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "altura",
+   "sceneType": "motion",
+   "startMs": 29900,
+   "endMs": 37200,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "CompararTamanho",
+     "props": {
+      "itens": [
+       {
+        "nome": "Cristo com pedestal",
+        "metros": 38,
+        "forma": "cristo",
+        "emMs": 400,
+        "cor": "#F2EFE8"
+       },
+       {
+        "nome": "A entrada do cofre",
+        "metros": 130,
+        "forma": "bloco",
+        "emMs": 1600,
+        "cor": "#7FE3F2"
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "mina",
+   "sceneType": "photo",
+   "startMs": 37200,
+   "endMs": 41300,
+   "image": "episodes/cofre-sementes-c02/broll/carvao.jpg",
+   "credit": {
+    "title": "Longyearbyen-1924-Coal-Plant",
+    "author": "Bjørn Christian Tørrissen",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Longyearbyen-1924-Coal-Plant.jpg"
+   },
+   "from": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.06
+   },
+   "to": {
+    "x": 0.44,
+    "y": 0.48,
+    "scale": 1.26
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "caixa84",
+   "sceneType": "photo",
+   "startMs": 41300,
+   "endMs": 46400,
+   "image": "episodes/cofre-sementes-c02/broll/caixa84.jpg",
+   "credit": {
+    "title": "NGB (Nordic Gene Bank) Seed Box for Svalbard Safe Storage (2007)",
+    "author": "Dag Terje Filip Endresen from Oslo, Norway Dag Endresen (1971–)",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:NGB_%28Nordic_Gene_Bank%29_Seed_Box_for_Svalbard_Safe_Storage_%282007%29.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.55,
+    "y": 0.5,
+    "scale": 1.4
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "garagem",
+   "sceneType": "maquette",
+   "startMs": 46400,
+   "endMs": 50100,
+   "camera": [
+    {
+     "atMs": 46100,
+     "position": [
+      1.6,
+      1.6,
+      5.0
+     ],
+     "target": [
+      0,
+      0.8,
+      0
+     ]
+    },
+    {
+     "atMs": 50400,
+     "position": [
+      -0.2,
+      1.4,
+      4.0
+     ],
+     "target": [
+      0,
+      0.8,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      6.8,
+      3.0,
+      0.1
+     ],
+     "position": [
+      0,
+      1.5,
+      -1.5
+     ],
+     "color": "#5A4A3C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.16,
+      2.3,
+      0.16
+     ],
+     "position": [
+      -1.6,
+      1.15,
+      -0.9
+     ],
+     "color": "#7A5236"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.16,
+      2.3,
+      0.16
+     ],
+     "position": [
+      1.6,
+      1.15,
+      -0.9
+     ],
+     "color": "#7A5236"
+    },
+    {
+     "type": "block",
+     "size": [
+      3.5,
+      0.18,
+      0.18
+     ],
+     "position": [
+      0,
+      2.25,
+      -0.9
+     ],
+     "color": "#7A5236"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      0.4,
+      0.5
+     ],
+     "position": [
+      -1.9,
+      0.22,
+      -0.2
+     ],
+     "color": "#2A2A2E",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      0.336,
+      0.42
+     ],
+     "position": [
+      1.9,
+      0.188,
+      0.0
+     ],
+     "color": "#2A2A2E",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.65,
+      0.39,
+      0.65
+     ],
+     "position": [
+      -0.4,
+      0.215,
+      0.3
+     ],
+     "color": "#A8763E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.7020000000000001,
+      0.065,
+      0.7020000000000001
+     ],
+     "position": [
+      -0.4,
+      0.42300000000000004,
+      0.3
+     ],
+     "color": "#434C5A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.312,
+      0.156,
+      0.02
+     ],
+     "position": [
+      -0.4,
+      0.215,
+      0.638
+     ],
+     "color": "#F2EFE8"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.65,
+      0.39,
+      0.65
+     ],
+     "position": [
+      0.4,
+      0.215,
+      0.1
+     ],
+     "color": "#B5844A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.7020000000000001,
+      0.065,
+      0.7020000000000001
+     ],
+     "position": [
+      0.4,
+      0.42300000000000004,
+      0.1
+     ],
+     "color": "#434C5A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.312,
+      0.156,
+      0.02
+     ],
+     "position": [
+      0.4,
+      0.215,
+      0.43800000000000006
+     ],
+     "color": "#F2EFE8"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.11624999999999999,
+      0.8680000000000001,
+      0.29450000000000004
+     ],
+     "position": [
+      1.1,
+      0.45400000000000007,
+      -0.2
+     ],
+     "color": "#F2F4F6",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.17825000000000002,
+      0,
+      0
+     ],
+     "position": [
+      1.1,
+      1.0430000000000001,
+      -0.2
+     ],
+     "color": "#B9835C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1829,
+      0,
+      0
+     ],
+     "position": [
+      1.1,
+      1.0895,
+      -0.23875000000000002
+     ],
+     "color": "#4A3A2C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07750000000000001,
+      0.31000000000000005,
+      0.031000000000000003
+     ],
+     "position": [
+      1.1,
+      0.671,
+      -0.014000000000000012
+     ],
+     "color": "#3A4C66"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0217,
+      0,
+      0
+     ],
+     "position": [
+      1.0349000000000002,
+      1.0662500000000001,
+      -0.03260000000000002
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0217,
+      0,
+      0
+     ],
+     "position": [
+      1.1651,
+      1.0662500000000001,
+      -0.03260000000000002
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      1.9,
+      0.3
+     ],
+     "color": "#FFC070",
+     "intensity": 7,
+     "distance": 3.4
+    },
+    {
+     "type": "panel",
+     "text": "COFRE 1.0",
+     "position": [
+      0,
+      1.45,
+      -1.4
+     ],
+     "width": 1.7,
+     "height": 0.4,
+     "px": 71,
+     "background": "#2E7E8E",
+     "border": false,
+     "glow": 0.6
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6.8,
+     4.2
+    ],
+    "color": "#3E342C"
+   },
+   "mood": {
+    "key": "#FFD9A8",
+    "rim": "#9FB4F0",
+    "background": "#120F14",
+    "ambient": 0.55,
+    "angle": 0.7
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 4700,
+   "endMs": 7100,
+   "text": "Noruega",
+   "size": 54
+  },
+  {
+   "startMs": 9300,
+   "endMs": 11300,
+   "text": "Longyearbyen",
+   "size": 52
+  },
+  {
+   "startMs": 12100,
+   "endMs": 14200,
+   "text": "2.500 pessoas",
+   "size": 52
+  },
+  {
+   "startMs": 15300,
+   "endMs": 17100,
+   "text": "Meses sem sol",
+   "size": 52
+  },
+  {
+   "startMs": 25700,
+   "endMs": 27200,
+   "text": "Perfeito",
+   "size": 56,
+   "color": "secondary"
+  },
+  {
+   "startMs": 27900,
+   "endMs": 29700,
+   "text": "Sempre congelado",
+   "size": 52
+  },
+  {
+   "startMs": 38900,
+   "endMs": 41100,
+   "text": "1984",
+   "size": 56
+  },
+  {
+   "startMs": 42100,
+   "endMs": 44500,
+   "text": "Tubos de vidro",
+   "size": 50
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "vento",
+   "atMs": 1900,
+   "durationMs": 6800,
+   "volume": 0.6
+  },
+  {
+   "id": "passagem",
+   "atMs": 8900
+  },
+  {
+   "id": "vento",
+   "atMs": 14600,
+   "durationMs": 2600
+  },
+  {
+   "id": "toque",
+   "atMs": 17600
+  },
+  {
+   "id": "impacto",
+   "atMs": 21300
+  },
+  {
+   "id": "toque",
+   "atMs": 31500
+  },
+  {
+   "id": "clique",
+   "atMs": 41400
+  },
+  {
+   "id": "toque",
+   "atMs": 46600
+  }
+ ],
+ "overlays": [],
+ "sfx": []
+}
