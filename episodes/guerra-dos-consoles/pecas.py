@@ -45,3 +45,8 @@ def ex(pos, *poses, e=.85, **a): return host("explorador", pos, *poses, scale=e,
 def pd(pos, *poses, e=.85, **a): return host("padrao", pos, *poses, scale=e, lit=.15, **a)
 def sala(): return [bloco([5.4, 2.6, .1], [0, 1.3, -1.4], "#33405A"), bloco([5.4, .12, .12], [0, .08, -1.33], "#22293A"), bloco([3.0, .02, 1.5], [0, .03, .5], "#7A3F3A")]
 def papelao(x, y, z, e=1.0, aberta=False): return [bloco([.8 * e, .55 * e, .65 * e], [x, y + .275 * e, z], "#A97F4E"), bloco([.1 * e, .56 * e, .655 * e], [x, y + .278 * e, z], "#C9A877")] + ([bloco([.8 * e, .02, .2 * e], [x, y + .56 * e, z + .42 * e], "#B98F5C"), bloco([.8 * e, .02, .2 * e], [x, y + .56 * e, z - .42 * e], "#B98F5C")] if aberta else [])
+
+def brinquedo(x, y, z, i=0):
+    a, b = (("#E4572E", "#F2C230"), ("#4C8FD6", "#F3EEE2"), ("#57A773", "#E4572E"), ("#F2C230", "#4C8FD6"), ("#C06CB4", "#F3EEE2"))[i % 5]
+    if i % 2: return [bloco([.4, .14, .2], [x, y + .12, z], a), bloco([.18, .12, .18], [x + .02, y + .25, z], b), bloco([.09, .1, .24], [x - .13, y + .05, z], "#20242E"), bloco([.09, .1, .24], [x + .13, y + .05, z], "#20242E")]
+    return [bloco([.2, .2, .2], [x - .12, y + .1, z], a), bloco([.2, .2, .2], [x + .1, y + .1, z], b), bloco([.2, .2, .2], [x, y + .3, z], a if i % 4 else "#4C8FD6")]

@@ -3728,28 +3728,43 @@
   },
   {
    "id": "seria",
-   "sceneType": "photo",
+   "sceneType": "motion",
    "startMs": 35600,
    "endMs": 37800,
-   "image": "episodes/guerra-dos-consoles-c06/broll/psx2.jpg",
-   "credit": {
-    "title": "BEST HIT CHRONICLE PlayStation SCPH-1000 (50199864032)",
-    "author": "Mayuki Sawatari",
-    "source": "Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:BEST_HIT_CHRONICLE_PlayStation_SCPH-1000_%2850199864032%29.jpg"
-   },
-   "from": {
-    "x": 0.5,
-    "y": 0.5,
-    "scale": 1.2
-   },
-   "to": {
-    "x": 0.5,
-    "y": 0.5,
-    "scale": 1.05
-   },
-   "look": "escuro"
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Balanca",
+     "props": {
+      "esquerda": {
+       "$": "texto",
+       "texto": "BRINQUEDO",
+       "corpo": 30,
+       "cor": "#F4EFE6"
+      },
+      "direita": {
+       "$": "texto",
+       "texto": "SONY",
+       "corpo": 40,
+       "cor": "#7FE3F2"
+      },
+      "pesos": [
+       {
+        "atMs": 0,
+        "peso": 0
+       },
+       {
+        "atMs": 900,
+        "peso": 0.6
+       }
+      ],
+      "largura": 640
+     },
+     "x": 0.5,
+     "y": 0.54,
+     "scale": 1.25
+    }
+   ]
   },
   {
    "id": "kutamostra",
@@ -3766,13 +3781,13 @@
    },
    "from": {
     "x": 0.5,
-    "y": 0.45,
-    "scale": 1.25
+    "y": 0.1,
+    "scale": 1.05
    },
    "to": {
     "x": 0.5,
-    "y": 0.4,
-    "scale": 1.05
+    "y": 0.25,
+    "scale": 1.15
    },
    "look": "escuro"
   },
@@ -4987,7 +5002,6 @@
    "startMs": 12200,
    "endMs": 13900,
    "text": "Confiança: zero",
-   "position": "top",
    "size": 42
   },
   {
@@ -5029,7 +5043,6 @@
    "startMs": 41100,
    "endMs": 43500,
    "text": "Escondido. De novo.",
-   "position": "top",
    "size": 42
   },
   {
