@@ -23,9 +23,9 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 8 | A Biblioteca de Alexandria: perdemos o conhecimento do mundo antigo? | Pronto, na fila de render | Sex 15/01/2027 |
 | 9 | O homem que vendeu a Torre Eiffel | Pronto, na fila de render | Seg 18/01/2027 |
 | 10 | Chernobyl: a sequência de erros que provocou um dos maiores acidentes da história | Pronto, na fila de render | Qua 20/01/2027 |
-| 11 | Silent Hill: como nasceu um dos universos mais assustadores dos games | Em produção | Sex 22/01/2027 |
-| 12 | O computador de 2 mil anos que ninguém esperava encontrar | Aprovado, na fila | Seg 25/01/2027 |
-| 13 | A máquina que ajudou a decifrar os segredos nazistas | Aprovado, na fila | Qua 27/01/2027 |
+| 11 | Silent Hill: como nasceu um dos universos mais assustadores dos games | Pronto, na fila de render | Sex 22/01/2027 |
+| 12 | O computador de 2 mil anos que ninguém esperava encontrar | Pronto, na fila de render | Seg 25/01/2027 |
+| 13 | A máquina que ajudou a decifrar os segredos nazistas | Pronto, na fila de render | Qua 27/01/2027 |
 | 14 | A cidade que ficou congelada no tempo: os últimos momentos de Pompeia | Aprovado, na fila | Sex 29/01/2027 |
 | 15 | O homem que sequestrou um avião, recebeu resgate e desapareceu | Aprovado, na fila | Seg 01/02/2027 |
 | 16 | O cofre do fim do mundo: o lugar que guarda o futuro da humanidade | Aprovado, na fila | Qua 03/02/2027 |
@@ -152,12 +152,12 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 - **Fontes:** nos `fatos.json` de cada capítulo
 
 ### 13. A máquina que ajudou a decifrar os segredos nazistas
-- **Situação:** Aprovado, na fila (produzir e agendar sem esperar ok)
+- **Situação:** Montado; na fila de render (`enigma-turing`)
 - **Data:** Qua 27/01/2027
 - **Duração:** 12 a 15 min
 - **Pedido:** A Enigma, Alan Turing e os matemáticos que quebraram códigos na Segunda Guerra Mundial.
 - **Imagens:** muitas referências documentais; pode usar fonte sem licença clara, sempre com crédito na tela.
-- **Fontes:** a pesquisar na produção
+- **Fontes:** nos `fatos.json` de cada capítulo
 
 ### 14. A cidade que ficou congelada no tempo: os últimos momentos de Pompeia
 - **Situação:** Aprovado, na fila (produzir e agendar sem esperar ok)

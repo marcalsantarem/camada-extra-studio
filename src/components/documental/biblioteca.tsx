@@ -16,6 +16,7 @@ import * as m5 from "./motion5";
 import * as m6 from "./motion6";
 import * as m7 from "./motion7";
 import * as m8 from "./motion8";
+import * as m9 from "./motion9";
 import { useMs } from "./palco";
 
 /** ocupam o quadro inteiro */
@@ -38,6 +39,7 @@ export const SOLTAS = {
   Janela: m6.Janela, Editor: m6.Editor, Terminal: m6.Terminal, Decifra: m6.Decifra, Fluxo: m6.Fluxo, RamosGit: m6.RamosGit, RedeNeural: m6.RedeNeural, ConversaIA: m6.ConversaIA, ProximaPalavra: m6.ProximaPalavra, Robozinho: m6.Robozinho, AnelHud: m6.AnelHud, Barras3D: m6.Barras3D, DNA: m6.DNA,
   Xicara: m7.Xicara, Palacio: m7.Palacio, Coroa: m7.Coroa, CapaChuva: m7.CapaChuva, Provavel: m7.Provavel,
   Engrenagens: m8.Engrenagens, PinoLua: m8.PinoLua, MostradorCeu: m8.MostradorCeu, EspiralMeses: m8.EspiralMeses, MostradorSetores: m8.MostradorSetores,
+  Enigma: m9.Enigma, CaminhoEnigma: m9.CaminhoEnigma, ArrastaPalavra: m9.ArrastaPalavra, Eliminacao: m9.Eliminacao,
 };
 const TODAS = { ...TELA_CHEIA, ...SOLTAS } as unknown as Record<string, ComponentType<Record<string, unknown>>>;
 

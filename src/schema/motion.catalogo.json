@@ -3471,5 +3471,132 @@
     "opcional": true
    }
   }
+ },
+ "Enigma": {
+  "tela": false,
+  "desc": "a Enigma vista de cima: janelas dos três discos, lâmpadas e teclado. Cada tecla de `teclas` afunda, o disco gira e a lâmpada certa acende (cifra calculada de verdade). `fita` mostra embaixo o que entrou e o que saiu",
+  "props": {
+   "teclas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "letra": {
+       "k": "texto"
+      },
+      "emMs": {
+       "k": "numero"
+      }
+     }
+    }
+   },
+   "seguraMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "fita": {
+    "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "CaminhoEnigma": {
+  "tela": false,
+  "desc": "o caminho da corrente por dentro da Enigma: entrada → três discos → refletor → três discos de volta. Os fios são os verdadeiros e mudam a cada tecla. `idaMs`/`voltaMs` = quanto dura cada trecho",
+  "props": {
+   "teclas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "letra": {
+       "k": "texto"
+      },
+      "emMs": {
+       "k": "numero"
+      }
+     }
+    }
+   },
+   "idaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "voltaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "rotulos": {
+    "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "ArrastaPalavra": {
+  "tela": false,
+  "desc": "caça à palavra: a palavra provável corre embaixo da mensagem cifrada. Letra embaixo dela mesma = impossível (vermelho); nenhuma = pode ser ali (verde). `paradas` = em que casa ela está e quando",
+  "props": {
+   "cifra": {
+    "k": "texto"
+   },
+   "palavra": {
+    "k": "texto"
+   },
+   "paradas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "casa": {
+       "k": "numero"
+      },
+      "emMs": {
+       "k": "numero"
+      }
+     }
+    }
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Eliminacao": {
+  "tela": false,
+  "desc": "eliminação por contradição: quadro cheio de ajustes possíveis; eles caem em rajadas até sobrar um. `dados` = letras mostradas em cada casa",
+  "props": {
+   "colunas": {
+    "k": "numero",
+    "opcional": true
+   },
+   "linhas": {
+    "k": "numero",
+    "opcional": true
+   },
+   "comecaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "fimMs": {
+    "k": "numero"
+   },
+   "sobra": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
  }
 }
