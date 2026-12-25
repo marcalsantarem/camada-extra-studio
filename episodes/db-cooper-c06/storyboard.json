@@ -47,7 +47,20 @@
       "data": "Novembro de 1971",
       "linhaFina": "Sequestrador pulou do avião com 200 mil dólares",
       "marcaMs": 4000,
-      "circulaMs": 5000,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/db-cooper-c06/broll/retrato.jpg",
+       "credit": {
+        "title": "Cooper Composite A",
+        "author": "Federal Bureau of Investigation",
+        "source": "Wikimedia Commons",
+        "license": "Domínio público",
+        "url": "https://commons.wikimedia.org/wiki/File:Cooper_Composite_A.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      },
       "camera": [
        {
         "atMs": 0,
@@ -115,8 +128,8 @@
     {
      "piece": "FotoImpressa",
      "props": {
-      "largura": 420,
-      "altura": 560,
+      "largura": 380,
+      "altura": 500,
       "presa": "fita",
       "children": {
        "$": "foto",
@@ -130,19 +143,19 @@
        },
        "x": 0.5,
        "y": 0.5,
-       "zoom": 1.05
+       "zoom": 1
       },
-      "legenda": "Retrato falado do FBI, 1973"
+      "legenda": "O de 1973"
      },
-     "x": 0.33,
-     "y": 0.48,
-     "scale": 1.0
+     "x": 0.3,
+     "y": 0.42,
+     "scale": 0.9
     },
     {
      "piece": "FotoImpressa",
      "props": {
-      "largura": 560,
-      "altura": 400,
+      "largura": 600,
+      "altura": 420,
       "presa": "fita",
       "children": {
        "$": "foto",
@@ -160,9 +173,9 @@
       },
       "legenda": "O primeiro, de 1971"
      },
-     "x": 0.7,
-     "y": 0.48,
-     "scale": 1.0
+     "x": 0.69,
+     "y": 0.42,
+     "scale": 0.9
     }
    ]
   },
@@ -2263,64 +2276,28 @@
   },
   {
    "id": "vento",
-   "sceneType": "motion",
+   "sceneType": "photo",
    "startMs": 42500,
    "endMs": 50200,
-   "background": "escuro",
-   "layers": [
-    {
-     "piece": "Mapa",
-     "props": {
-      "tema": "satelite",
-      "inclina": 18,
-      "camera": [
-       {
-        "atMs": 0,
-        "lon": -122.4,
-        "lat": 46.2,
-        "graus": 5
-       },
-       {
-        "atMs": 7600,
-        "lon": -122.4,
-        "lat": 45.8,
-        "graus": 2.6
-       }
-      ],
-      "rotas": [
-       {
-        "de": [
-         -122.31,
-         47.45
-        ],
-        "ate": [
-         -122.62,
-         45.3
-        ],
-        "curva": 0.03,
-        "emMs": 200,
-        "durMs": 2600,
-        "icone": "aviao"
-       }
-      ],
-      "pinos": [
-       {
-        "em": [
-         -122.57,
-         45.95
-        ],
-        "texto": "Busca",
-        "sub": "1ª conta",
-        "emMs": 2800,
-        "lado": "esquerda"
-       }
-      ]
-     },
-     "x": 0.5,
-     "y": 0.5,
-     "scale": 1
-    }
-   ]
+   "image": "episodes/db-cooper-c06/broll/mapa.jpg",
+   "credit": {
+    "title": "Coopermap",
+    "author": "--webcyss (Diskussion) 14:32, 25. Apr. 2013 (CEST) nach Vorlage der Wikipedia-Fi",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Coopermap.png"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.47,
+    "y": 0.75,
+    "scale": 1.9
+   },
+   "look": "vivo"
   },
   {
    "id": "comandante",
@@ -2357,8 +2334,7 @@
     {
      "piece": "Mapa",
      "props": {
-      "tema": "satelite",
-      "inclina": 18,
+      "tema": "antigo",
       "camera": [
        {
         "atMs": 0,
