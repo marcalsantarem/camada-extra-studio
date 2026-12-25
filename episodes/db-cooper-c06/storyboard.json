@@ -1,0 +1,2676 @@
+{
+ "slug": "db-cooper-c06",
+ "title": "A maior caçada",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 77100,
+ "audio": {
+  "narration": "episodes/db-cooper-c06/audio/narration.mp3",
+  "captions": "episodes/db-cooper-c06/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/db-cooper-c06/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "alreadyPaid": [
+   1
+  ],
+  "pay": [
+   {
+    "layer": 2,
+    "atMs": 56800
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 2,
+   "title": "A maior caçada"
+  },
+  {
+   "id": "jornal",
+   "sceneType": "motion",
+   "startMs": 2100,
+   "endMs": 10000,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Jornal",
+     "props": {
+      "manchete": "POLÍCIA PROCURA D. B. COOPER",
+      "nome": "O DIÁRIO",
+      "data": "Novembro de 1971",
+      "linhaFina": "Sequestrador pulou do avião com 200 mil dólares",
+      "marcaMs": 4000,
+      "circulaMs": 5000,
+      "camera": [
+       {
+        "atMs": 0,
+        "x": 450,
+        "y": 420,
+        "zoom": 1.0
+       },
+       {
+        "atMs": 3800,
+        "x": 450,
+        "y": 330,
+        "zoom": 1.35
+       },
+       {
+        "atMs": 8000,
+        "x": 450,
+        "y": 330,
+        "zoom": 1.5
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "reconstruction": true
+  },
+  {
+   "id": "nome",
+   "sceneType": "motion",
+   "startMs": 10000,
+   "endMs": 14500,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "ListaRiscada",
+     "props": {
+      "largura": 640,
+      "itens": [
+       {
+        "texto": "D. B. Cooper",
+        "emMs": 200,
+        "riscaMs": 2200
+       },
+       {
+        "texto": "Dan Cooper",
+        "emMs": 1200
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.48,
+     "scale": 1.35
+    }
+   ]
+  },
+  {
+   "id": "retrato",
+   "sceneType": "motion",
+   "startMs": 14500,
+   "endMs": 19700,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FotoImpressa",
+     "props": {
+      "largura": 420,
+      "altura": 560,
+      "presa": "fita",
+      "children": {
+       "$": "foto",
+       "src": "episodes/db-cooper-c06/broll/compb73.jpg",
+       "credit": {
+        "title": "CompositeB-FBI-1973",
+        "author": "Roy Rose (1926–) Description American draftsperson",
+        "source": "Wikimedia Commons",
+        "license": "Domínio público",
+        "url": "https://commons.wikimedia.org/wiki/File:CompositeB-FBI-1973.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.05
+      },
+      "legenda": "Retrato falado do FBI, 1973"
+     },
+     "x": 0.33,
+     "y": 0.48,
+     "scale": 1.0
+    },
+    {
+     "piece": "FotoImpressa",
+     "props": {
+      "largura": 560,
+      "altura": 400,
+      "presa": "fita",
+      "children": {
+       "$": "foto",
+       "src": "episodes/db-cooper-c06/broll/retrato.jpg",
+       "credit": {
+        "title": "Cooper Composite A",
+        "author": "Federal Bureau of Investigation",
+        "source": "Wikimedia Commons",
+        "license": "Domínio público",
+        "url": "https://commons.wikimedia.org/wiki/File:Cooper_Composite_A.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      },
+      "legenda": "O primeiro, de 1971"
+     },
+     "x": 0.7,
+     "y": 0.48,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": "helis",
+   "sceneType": "maquette",
+   "startMs": 19700,
+   "endMs": 23200,
+   "camera": [
+    {
+     "atMs": 19400,
+     "position": [
+      -2.2,
+      1.7,
+      6.2
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    },
+    {
+     "atMs": 23500,
+     "position": [
+      0.4,
+      1.5,
+      5.4
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      -3.5,
+      0.02,
+      -1.78
+     ],
+     "height": 1.53,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine_tall",
+     "position": [
+      -2.62,
+      0.02,
+      -1.69
+     ],
+     "height": 1.56,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      -1.75,
+      0.02,
+      -1.51
+     ],
+     "height": 1.24,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine_tall",
+     "position": [
+      -0.88,
+      0.02,
+      -1.94
+     ],
+     "height": 1.7,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      0.0,
+      0.02,
+      -1.77
+     ],
+     "height": 1.34,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine_tall",
+     "position": [
+      0.88,
+      0.02,
+      -1.25
+     ],
+     "height": 1.48,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      1.75,
+      0.02,
+      -1.36
+     ],
+     "height": 1.49,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine_tall",
+     "position": [
+      2.62,
+      0.02,
+      -1.5
+     ],
+     "height": 1.29,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      3.5,
+      0.02,
+      -1.51
+     ],
+     "height": 1.72,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      -3.5,
+      0.02,
+      0.21
+     ],
+     "height": 1.18,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine_tall",
+     "position": [
+      -1.75,
+      0.02,
+      0.14
+     ],
+     "height": 1.08,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      0.0,
+      0.02,
+      0.11
+     ],
+     "height": 0.9,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine_tall",
+     "position": [
+      1.75,
+      0.02,
+      0.75
+     ],
+     "height": 0.88,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      3.5,
+      0.02,
+      0.5
+     ],
+     "height": 0.98,
+     "rotationY": 0
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0,
+      0
+     ],
+     "position": [
+      -1.6,
+      2.1,
+      -0.2
+     ],
+     "color": "#4C5A3A",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 19500,
+       "position": [
+        -1.6,
+        2.1,
+        -0.2
+       ]
+      },
+      {
+       "atMs": 23300,
+       "position": [
+        0.7999999999999998,
+        2.0,
+        -0.2
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.81,
+      0.108,
+      0.108
+     ],
+     "position": [
+      -2.185,
+      2.154,
+      -0.2
+     ],
+     "color": "#4C5A3A",
+     "moves": [
+      {
+       "atMs": 19500,
+       "position": [
+        -2.185,
+        2.154,
+        -0.2
+       ]
+      },
+      {
+       "atMs": 23300,
+       "position": [
+        0.21499999999999986,
+        2.054,
+        -0.2
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07200000000000001,
+      0.27,
+      0.045000000000000005
+     ],
+     "position": [
+      -2.572,
+      2.244,
+      -0.2
+     ],
+     "color": "#4C5A3A",
+     "moves": [
+      {
+       "atMs": 19500,
+       "position": [
+        -2.572,
+        2.244,
+        -0.2
+       ]
+      },
+      {
+       "atMs": 23300,
+       "position": [
+        -0.17200000000000015,
+        2.144,
+        -0.2
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      1.8,
+      0.027,
+      0.09000000000000001
+     ],
+     "position": [
+      -1.6,
+      2.442,
+      -0.2
+     ],
+     "color": "#26282E",
+     "moves": [
+      {
+       "atMs": 19500,
+       "position": [
+        -1.6,
+        2.442,
+        -0.2
+       ]
+      },
+      {
+       "atMs": 23300,
+       "position": [
+        0.7999999999999998,
+        2.342,
+        -0.2
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.027,
+      0.12600000000000003,
+      0.027
+     ],
+     "position": [
+      -1.6,
+      2.388,
+      -0.2
+     ],
+     "color": "#26282E",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 19500,
+       "position": [
+        -1.6,
+        2.388,
+        -0.2
+       ]
+      },
+      {
+       "atMs": 23300,
+       "position": [
+        0.7999999999999998,
+        2.288,
+        -0.2
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.18000000000000002,
+      0,
+      0
+     ],
+     "position": [
+      -1.456,
+      2.118,
+      -0.14600000000000002
+     ],
+     "color": "#9CCBEA",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 19500,
+       "position": [
+        -1.456,
+        2.118,
+        -0.14600000000000002
+       ]
+      },
+      {
+       "atMs": 23300,
+       "position": [
+        0.944,
+        2.018,
+        -0.14600000000000002
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.7200000000000001,
+      0.027,
+      0.027
+     ],
+     "position": [
+      -1.6,
+      1.794,
+      -0.055999999999999994
+     ],
+     "color": "#26282E",
+     "moves": [
+      {
+       "atMs": 19500,
+       "position": [
+        -1.6,
+        1.794,
+        -0.055999999999999994
+       ]
+      },
+      {
+       "atMs": 23300,
+       "position": [
+        0.7999999999999998,
+        1.694,
+        -0.055999999999999994
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.21,
+      0,
+      0
+     ],
+     "position": [
+      1.4,
+      1.75,
+      0.3
+     ],
+     "color": "#4C5A3A",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 19500,
+       "position": [
+        1.4,
+        1.75,
+        0.3
+       ]
+      },
+      {
+       "atMs": 23300,
+       "position": [
+        -0.20000000000000018,
+        1.9,
+        0.3
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.63,
+      0.08399999999999999,
+      0.08399999999999999
+     ],
+     "position": [
+      0.945,
+      1.792,
+      0.3
+     ],
+     "color": "#4C5A3A",
+     "moves": [
+      {
+       "atMs": 19500,
+       "position": [
+        0.945,
+        1.792,
+        0.3
+       ]
+      },
+      {
+       "atMs": 23300,
+       "position": [
+        -0.6550000000000001,
+        1.942,
+        0.3
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.055999999999999994,
+      0.21,
+      0.034999999999999996
+     ],
+     "position": [
+      0.6439999999999999,
+      1.862,
+      0.3
+     ],
+     "color": "#4C5A3A",
+     "moves": [
+      {
+       "atMs": 19500,
+       "position": [
+        0.6439999999999999,
+        1.862,
+        0.3
+       ]
+      },
+      {
+       "atMs": 23300,
+       "position": [
+        -0.9560000000000002,
+        2.012,
+        0.3
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      1.4,
+      0.020999999999999998,
+      0.06999999999999999
+     ],
+     "position": [
+      1.4,
+      2.016,
+      0.3
+     ],
+     "color": "#26282E",
+     "moves": [
+      {
+       "atMs": 19500,
+       "position": [
+        1.4,
+        2.016,
+        0.3
+       ]
+      },
+      {
+       "atMs": 23300,
+       "position": [
+        -0.20000000000000018,
+        2.166,
+        0.3
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.020999999999999998,
+      0.098,
+      0.020999999999999998
+     ],
+     "position": [
+      1.4,
+      1.974,
+      0.3
+     ],
+     "color": "#26282E",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 19500,
+       "position": [
+        1.4,
+        1.974,
+        0.3
+       ]
+      },
+      {
+       "atMs": 23300,
+       "position": [
+        -0.20000000000000018,
+        2.124,
+        0.3
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.13999999999999999,
+      0,
+      0
+     ],
+     "position": [
+      1.512,
+      1.764,
+      0.34199999999999997
+     ],
+     "color": "#9CCBEA",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 19500,
+       "position": [
+        1.512,
+        1.764,
+        0.34199999999999997
+       ]
+      },
+      {
+       "atMs": 23300,
+       "position": [
+        -0.08800000000000008,
+        1.914,
+        0.34199999999999997
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5599999999999999,
+      0.020999999999999998,
+      0.020999999999999998
+     ],
+     "position": [
+      1.4,
+      1.512,
+      0.412
+     ],
+     "color": "#26282E",
+     "moves": [
+      {
+       "atMs": 19500,
+       "position": [
+        1.4,
+        1.512,
+        0.412
+       ]
+      },
+      {
+       "atMs": 23300,
+       "position": [
+        -0.20000000000000018,
+        1.662,
+        0.412
+       ]
+      }
+     ]
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     7.4,
+     4.4
+    ],
+    "color": "#2E3B2C"
+   },
+   "mood": {
+    "key": "#A8BEE8",
+    "rim": "#6E8AC4",
+    "background": "#0C1420",
+    "ambient": 0.95,
+    "angle": 0.75,
+    "focus": [
+     0,
+     0.7,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "soldados",
+   "sceneType": "maquette",
+   "startMs": 23200,
+   "endMs": 27500,
+   "camera": [
+    {
+     "atMs": 22900,
+     "position": [
+      2.0,
+      1.7,
+      5.6
+     ],
+     "target": [
+      0,
+      0.7,
+      0
+     ]
+    },
+    {
+     "atMs": 27800,
+     "position": [
+      -0.3,
+      1.4,
+      4.6
+     ],
+     "target": [
+      0,
+      0.7,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      -3.5,
+      0.02,
+      -1.78
+     ],
+     "height": 1.73,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine_tall",
+     "position": [
+      -2.62,
+      0.02,
+      -1.69
+     ],
+     "height": 1.77,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      -1.75,
+      0.02,
+      -1.51
+     ],
+     "height": 1.4,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine_tall",
+     "position": [
+      -0.88,
+      0.02,
+      -1.94
+     ],
+     "height": 1.93,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      0.0,
+      0.02,
+      -1.77
+     ],
+     "height": 1.52,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine_tall",
+     "position": [
+      0.88,
+      0.02,
+      -1.25
+     ],
+     "height": 1.68,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      1.75,
+      0.02,
+      -1.36
+     ],
+     "height": 1.68,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine_tall",
+     "position": [
+      2.62,
+      0.02,
+      -1.5
+     ],
+     "height": 1.46,
+     "rotationY": 0
+    },
+    {
+     "type": "model",
+     "model": "lp.tree_pine",
+     "position": [
+      3.5,
+      0.02,
+      -1.51
+     ],
+     "height": 1.95,
+     "rotationY": 0
+    },
+    {
+     "type": "block",
+     "size": [
+      0.10125,
+      0.7560000000000001,
+      0.2565
+     ],
+     "position": [
+      -2.4,
+      0.3980000000000001,
+      0.3
+     ],
+     "color": "#55613A",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        -2.4,
+        0.3980000000000001,
+        0.3
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        -1.7,
+        0.3980000000000001,
+        0.3
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.15525000000000003,
+      0,
+      0
+     ],
+     "position": [
+      -2.4,
+      0.9110000000000001,
+      0.3
+     ],
+     "color": "#5A3A28",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        -2.4,
+        0.9110000000000001,
+        0.3
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        -1.7,
+        0.9110000000000001,
+        0.3
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1593,
+      0,
+      0
+     ],
+     "position": [
+      -2.4,
+      0.9515,
+      0.26625
+     ],
+     "color": "#3A2A1C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        -2.4,
+        0.9515,
+        0.26625
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        -1.7,
+        0.9515,
+        0.26625
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0189,
+      0,
+      0
+     ],
+     "position": [
+      -2.4567,
+      0.9312500000000001,
+      0.4458
+     ],
+     "color": "#17181C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        -2.4567,
+        0.9312500000000001,
+        0.4458
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        -1.7567000000000002,
+        0.9312500000000001,
+        0.4458
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0189,
+      0,
+      0
+     ],
+     "position": [
+      -2.3432999999999997,
+      0.9312500000000001,
+      0.4458
+     ],
+     "color": "#17181C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        -2.3432999999999997,
+        0.9312500000000001,
+        0.4458
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        -1.6432999999999998,
+        0.9312500000000001,
+        0.4458
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.10125,
+      0.7560000000000001,
+      0.2565
+     ],
+     "position": [
+      -1.5499999999999998,
+      0.3980000000000001,
+      0.8500000000000001
+     ],
+     "color": "#55613A",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        -1.5499999999999998,
+        0.3980000000000001,
+        0.8500000000000001
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        -0.8499999999999999,
+        0.3980000000000001,
+        0.8500000000000001
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.15525000000000003,
+      0,
+      0
+     ],
+     "position": [
+      -1.5499999999999998,
+      0.9110000000000001,
+      0.8500000000000001
+     ],
+     "color": "#8A5A3C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        -1.5499999999999998,
+        0.9110000000000001,
+        0.8500000000000001
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        -0.8499999999999999,
+        0.9110000000000001,
+        0.8500000000000001
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1593,
+      0,
+      0
+     ],
+     "position": [
+      -1.5499999999999998,
+      0.9515,
+      0.8162500000000001
+     ],
+     "color": "#3A2A1C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        -1.5499999999999998,
+        0.9515,
+        0.8162500000000001
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        -0.8499999999999999,
+        0.9515,
+        0.8162500000000001
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0189,
+      0,
+      0
+     ],
+     "position": [
+      -1.6066999999999998,
+      0.9312500000000001,
+      0.9958000000000001
+     ],
+     "color": "#17181C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        -1.6066999999999998,
+        0.9312500000000001,
+        0.9958000000000001
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        -0.9066999999999998,
+        0.9312500000000001,
+        0.9958000000000001
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0189,
+      0,
+      0
+     ],
+     "position": [
+      -1.4932999999999998,
+      0.9312500000000001,
+      0.9958000000000001
+     ],
+     "color": "#17181C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        -1.4932999999999998,
+        0.9312500000000001,
+        0.9958000000000001
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        -0.7932999999999999,
+        0.9312500000000001,
+        0.9958000000000001
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.10125,
+      0.7560000000000001,
+      0.2565
+     ],
+     "position": [
+      -0.7,
+      0.3980000000000001,
+      0.3
+     ],
+     "color": "#55613A",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        -0.7,
+        0.3980000000000001,
+        0.3
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        0.0,
+        0.3980000000000001,
+        0.3
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.15525000000000003,
+      0,
+      0
+     ],
+     "position": [
+      -0.7,
+      0.9110000000000001,
+      0.3
+     ],
+     "color": "#3E281C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        -0.7,
+        0.9110000000000001,
+        0.3
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        0.0,
+        0.9110000000000001,
+        0.3
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1593,
+      0,
+      0
+     ],
+     "position": [
+      -0.7,
+      0.9515,
+      0.26625
+     ],
+     "color": "#3A2A1C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        -0.7,
+        0.9515,
+        0.26625
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        0.0,
+        0.9515,
+        0.26625
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0189,
+      0,
+      0
+     ],
+     "position": [
+      -0.7566999999999999,
+      0.9312500000000001,
+      0.4458
+     ],
+     "color": "#17181C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        -0.7566999999999999,
+        0.9312500000000001,
+        0.4458
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        -0.05669999999999997,
+        0.9312500000000001,
+        0.4458
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0189,
+      0,
+      0
+     ],
+     "position": [
+      -0.6433,
+      0.9312500000000001,
+      0.4458
+     ],
+     "color": "#17181C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        -0.6433,
+        0.9312500000000001,
+        0.4458
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        0.05669999999999997,
+        0.9312500000000001,
+        0.4458
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.10125,
+      0.7560000000000001,
+      0.2565
+     ],
+     "position": [
+      0.1499999999999999,
+      0.3980000000000001,
+      0.8500000000000001
+     ],
+     "color": "#55613A",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        0.1499999999999999,
+        0.3980000000000001,
+        0.8500000000000001
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        0.8499999999999999,
+        0.3980000000000001,
+        0.8500000000000001
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.15525000000000003,
+      0,
+      0
+     ],
+     "position": [
+      0.1499999999999999,
+      0.9110000000000001,
+      0.8500000000000001
+     ],
+     "color": "#B9835C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        0.1499999999999999,
+        0.9110000000000001,
+        0.8500000000000001
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        0.8499999999999999,
+        0.9110000000000001,
+        0.8500000000000001
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1593,
+      0,
+      0
+     ],
+     "position": [
+      0.1499999999999999,
+      0.9515,
+      0.8162500000000001
+     ],
+     "color": "#3A2A1C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        0.1499999999999999,
+        0.9515,
+        0.8162500000000001
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        0.8499999999999999,
+        0.9515,
+        0.8162500000000001
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0189,
+      0,
+      0
+     ],
+     "position": [
+      0.09329999999999991,
+      0.9312500000000001,
+      0.9958000000000001
+     ],
+     "color": "#17181C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        0.09329999999999991,
+        0.9312500000000001,
+        0.9958000000000001
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        0.7932999999999999,
+        0.9312500000000001,
+        0.9958000000000001
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0189,
+      0,
+      0
+     ],
+     "position": [
+      0.2066999999999999,
+      0.9312500000000001,
+      0.9958000000000001
+     ],
+     "color": "#17181C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        0.2066999999999999,
+        0.9312500000000001,
+        0.9958000000000001
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        0.9066999999999998,
+        0.9312500000000001,
+        0.9958000000000001
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.10125,
+      0.7560000000000001,
+      0.2565
+     ],
+     "position": [
+      1.0,
+      0.3980000000000001,
+      0.3
+     ],
+     "color": "#55613A",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        1.0,
+        0.3980000000000001,
+        0.3
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        1.7,
+        0.3980000000000001,
+        0.3
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.15525000000000003,
+      0,
+      0
+     ],
+     "position": [
+      1.0,
+      0.9110000000000001,
+      0.3
+     ],
+     "color": "#5A3A28",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        1.0,
+        0.9110000000000001,
+        0.3
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        1.7,
+        0.9110000000000001,
+        0.3
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1593,
+      0,
+      0
+     ],
+     "position": [
+      1.0,
+      0.9515,
+      0.26625
+     ],
+     "color": "#3A2A1C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        1.0,
+        0.9515,
+        0.26625
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        1.7,
+        0.9515,
+        0.26625
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0189,
+      0,
+      0
+     ],
+     "position": [
+      0.9433,
+      0.9312500000000001,
+      0.4458
+     ],
+     "color": "#17181C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        0.9433,
+        0.9312500000000001,
+        0.4458
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        1.6433,
+        0.9312500000000001,
+        0.4458
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0189,
+      0,
+      0
+     ],
+     "position": [
+      1.0567,
+      0.9312500000000001,
+      0.4458
+     ],
+     "color": "#17181C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        1.0567,
+        0.9312500000000001,
+        0.4458
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        1.7567,
+        0.9312500000000001,
+        0.4458
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.10125,
+      0.7560000000000001,
+      0.2565
+     ],
+     "position": [
+      1.85,
+      0.3980000000000001,
+      0.8500000000000001
+     ],
+     "color": "#55613A",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        1.85,
+        0.3980000000000001,
+        0.8500000000000001
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        2.55,
+        0.3980000000000001,
+        0.8500000000000001
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.15525000000000003,
+      0,
+      0
+     ],
+     "position": [
+      1.85,
+      0.9110000000000001,
+      0.8500000000000001
+     ],
+     "color": "#8A5A3C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        1.85,
+        0.9110000000000001,
+        0.8500000000000001
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        2.55,
+        0.9110000000000001,
+        0.8500000000000001
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1593,
+      0,
+      0
+     ],
+     "position": [
+      1.85,
+      0.9515,
+      0.8162500000000001
+     ],
+     "color": "#3A2A1C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        1.85,
+        0.9515,
+        0.8162500000000001
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        2.55,
+        0.9515,
+        0.8162500000000001
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0189,
+      0,
+      0
+     ],
+     "position": [
+      1.7933000000000001,
+      0.9312500000000001,
+      0.9958000000000001
+     ],
+     "color": "#17181C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        1.7933000000000001,
+        0.9312500000000001,
+        0.9958000000000001
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        2.4933,
+        0.9312500000000001,
+        0.9958000000000001
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0189,
+      0,
+      0
+     ],
+     "position": [
+      1.9067,
+      0.9312500000000001,
+      0.9958000000000001
+     ],
+     "color": "#17181C",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 23200,
+       "position": [
+        1.9067,
+        0.9312500000000001,
+        0.9958000000000001
+       ]
+      },
+      {
+       "atMs": 27600,
+       "position": [
+        2.6067,
+        0.9312500000000001,
+        0.9958000000000001
+       ]
+      }
+     ]
+    },
+    {
+     "type": "panel",
+     "text": "36 DIAS",
+     "position": [
+      1.7,
+      1.72,
+      -0.9
+     ],
+     "width": 1.5,
+     "height": 0.42,
+     "px": 80,
+     "background": "#2E7E8E",
+     "border": false,
+     "glow": 0.6,
+     "fromMs": 25000
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     7.4,
+     4.4
+    ],
+    "color": "#2E3B2C"
+   },
+   "mood": {
+    "key": "#A8BEE8",
+    "rim": "#6E8AC4",
+    "background": "#0C1420",
+    "ambient": 0.95,
+    "angle": 0.75,
+    "focus": [
+     0,
+     0.7,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "lago",
+   "sceneType": "photo",
+   "startMs": 27500,
+   "endMs": 30400,
+   "image": "episodes/db-cooper-c06/broll/merwin.jpg",
+   "credit": {
+    "title": "Aerial view of Lake Merwin in Washington (35085174512)",
+    "author": "ryan harvey from Portland, OR",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Lake_Merwin_in_Washington_%2835085174512%29.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.6,
+    "scale": 1.35
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "sr71",
+   "sceneType": "photo",
+   "startMs": 30400,
+   "endMs": 35300,
+   "image": "episodes/db-cooper-c06/broll/sr71.jpg",
+   "credit": {
+    "title": "Air to air view right side view of a 9th Strategic Reconnaissance Wing's SR-71 Blackbird reconnaissance aircraft, flying over scattered clouds, on a mission out of Beale Air Force B - DPLA - 3ef1dd544180e087b06f894de4600ad7",
+    "author": "Department of Defense. American Forces Information Service. Defense Visual Infor",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Air_to_air_view_right_side_view_of_a_9th_Strategic_Reconnaissance_Wing%27s_SR-71_Blackbird_reconnaissance_aircraft%2C_flying_over_scattered_clouds%2C_on_a_mission_out_of_Beale_Air_Force_B_-_DPLA_-_3ef1dd544180e087b06f894de4600ad7.jpeg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.15
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "botao",
+   "sceneType": "maquette",
+   "startMs": 35300,
+   "endMs": 38600,
+   "camera": [
+    {
+     "atMs": 35000,
+     "position": [
+      0,
+      3.4,
+      5.6
+     ],
+     "target": [
+      0,
+      0.1,
+      0.1
+     ]
+    },
+    {
+     "atMs": 38900,
+     "position": [
+      0,
+      2.4,
+      4.0
+     ],
+     "target": [
+      0,
+      0.1,
+      0.1
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      2.9,
+      0.06,
+      2.9
+     ],
+     "position": [
+      0,
+      0.05,
+      0
+     ],
+     "color": "#2E6A3A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.04,
+      0.02,
+      3.0
+     ],
+     "position": [
+      0,
+      0.1,
+      0
+     ],
+     "color": "#E9E4D4"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "position": [
+      0,
+      0.09,
+      0
+     ],
+     "color": "#2E6A3A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1,
+      0.7,
+      3.4
+     ],
+     "position": [
+      -2.6,
+      0.4,
+      0
+     ],
+     "color": "#4A5468"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1,
+      0.7,
+      3.4
+     ],
+     "position": [
+      2.6,
+      0.4,
+      0
+     ],
+     "color": "#4A5468"
+    },
+    {
+     "type": "block",
+     "size": [
+      5.2,
+      0.7,
+      0.1
+     ],
+     "position": [
+      0,
+      0.4,
+      -1.8
+     ],
+     "color": "#4A5468"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.08,
+      0.03,
+      0.08
+     ],
+     "position": [
+      0.9,
+      0.12,
+      0.5
+     ],
+     "color": "#D3342B",
+     "shape": "cylinder",
+     "glow": 0.9
+    },
+    {
+     "type": "host",
+     "variant": "explorador",
+     "position": [
+      -1.0,
+      0.06,
+      0.4
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "segurando"
+      }
+     ],
+     "scale": 0.7,
+     "lit": 0.5
+    },
+    {
+     "type": "light",
+     "position": [
+      -0.6,
+      1.2,
+      1.2
+     ],
+     "color": "#FFE3A0",
+     "intensity": 5,
+     "distance": 2.6
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6.4,
+     4.4
+    ],
+    "color": "#1E2430"
+   },
+   "mood": {
+    "key": "#A8BEE8",
+    "rim": "#6E8AC4",
+    "background": "#0C1420",
+    "ambient": 0.45,
+    "angle": 0.75,
+    "focus": [
+     0,
+     0.7,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "nada",
+   "sceneType": "photo",
+   "startMs": 38600,
+   "endMs": 42500,
+   "image": "episodes/db-cooper-c06/broll/lewis.jpg",
+   "credit": {
+    "title": "East Fork Lewis River at Moulton Falls Park in Washington 1",
+    "author": "Jeffhollett",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:East_Fork_Lewis_River_at_Moulton_Falls_Park_in_Washington_1.jpg"
+   },
+   "from": {
+    "x": 0.42,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.22
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "vento",
+   "sceneType": "motion",
+   "startMs": 42500,
+   "endMs": 50200,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Mapa",
+     "props": {
+      "tema": "satelite",
+      "inclina": 18,
+      "camera": [
+       {
+        "atMs": 0,
+        "lon": -122.4,
+        "lat": 46.2,
+        "graus": 5
+       },
+       {
+        "atMs": 7600,
+        "lon": -122.4,
+        "lat": 45.8,
+        "graus": 2.6
+       }
+      ],
+      "rotas": [
+       {
+        "de": [
+         -122.31,
+         47.45
+        ],
+        "ate": [
+         -122.62,
+         45.3
+        ],
+        "curva": 0.03,
+        "emMs": 200,
+        "durMs": 2600,
+        "icone": "aviao"
+       }
+      ],
+      "pinos": [
+       {
+        "em": [
+         -122.57,
+         45.95
+        ],
+        "texto": "Busca",
+        "sub": "1ª conta",
+        "emMs": 2800,
+        "lado": "esquerda"
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "comandante",
+   "sceneType": "photo",
+   "startMs": 50200,
+   "endMs": 54200,
+   "image": "episodes/db-cooper-c06/broll/trip2.jpg",
+   "credit": {
+    "title": "Crew of Northwest Airlines Flight 305 after D. B. Cooper hijacking",
+    "author": "Marilyn Newton",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Crew_of_Northwest_Airlines_Flight_305_after_D._B._Cooper_hijacking.jpg"
+   },
+   "from": {
+    "x": 0.45,
+    "y": 0.4,
+    "scale": 1.15
+   },
+   "to": {
+    "x": 0.35,
+    "y": 0.35,
+    "scale": 1.6
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "refez",
+   "sceneType": "motion",
+   "startMs": 54200,
+   "endMs": 59500,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Mapa",
+     "props": {
+      "tema": "satelite",
+      "inclina": 18,
+      "camera": [
+       {
+        "atMs": 0,
+        "lon": -122.4,
+        "lat": 45.8,
+        "graus": 2.6
+       },
+       {
+        "atMs": 5200,
+        "lon": -122.35,
+        "lat": 45.78,
+        "graus": 1.7
+       }
+      ],
+      "pinos": [
+       {
+        "em": [
+         -122.57,
+         45.95
+        ],
+        "texto": "Procuraram",
+        "emMs": 0,
+        "lado": "esquerda"
+       },
+       {
+        "em": [
+         -122.2,
+         45.62
+        ],
+        "texto": "Era aqui",
+        "emMs": 2300
+       }
+      ],
+      "rotas": [
+       {
+        "de": [
+         -122.57,
+         45.95
+        ],
+        "ate": [
+         -122.2,
+         45.62
+        ],
+        "curva": 0.2,
+        "emMs": 1100,
+        "durMs": 1100
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "washougal",
+   "sceneType": "photo",
+   "startMs": 59500,
+   "endMs": 62500,
+   "image": "episodes/db-cooper-c06/broll/washougal.jpg",
+   "credit": {
+    "title": "BridgeOverWashougalRiver",
+    "author": "Leslie butler",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:BridgeOverWashougalRiver.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.3
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.04
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "vulcao",
+   "sceneType": "photo",
+   "startMs": 62500,
+   "endMs": 66300,
+   "image": "episodes/db-cooper-c06/broll/helens2.jpg",
+   "credit": {
+    "title": "024the column eruption 05-18-80 resize (21851940368)",
+    "author": "U.S. Forest Service- Pacific Northwest Region",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:024the_column_eruption_05-18-80_resize_%2821851940368%29.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.7,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "cinza",
+   "sceneType": "photo",
+   "startMs": 66300,
+   "endMs": 68600,
+   "image": "episodes/db-cooper-c06/broll/toutle.jpg",
+   "credit": {
+    "title": "Car in Portland dusted with ash from 25 May 1980 Mt St Helens eruption",
+    "author": "Steve Morgan",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Car_in_Portland_dusted_with_ash_from_25_May_1980_Mt_St_Helens_eruption.jpg"
+   },
+   "from": {
+    "x": 0.42,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.22
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "morreu",
+   "sceneType": "photo",
+   "startMs": 68600,
+   "endMs": 72400,
+   "image": "episodes/db-cooper-c06/broll/compb.jpg",
+   "credit": {
+    "title": "D.B. Cooper Composite Sketch B",
+    "author": "Federal Bureau of Investigation",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:D.B._Cooper_Composite_Sketch_B.jpg"
+   },
+   "from": {
+    "x": 0.26,
+    "y": 0.4,
+    "scale": 1.3
+   },
+   "to": {
+    "x": 0.26,
+    "y": 0.4,
+    "scale": 1.6
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "outros",
+   "sceneType": "photo",
+   "startMs": 72400,
+   "endMs": 77100,
+   "image": "episodes/db-cooper-c06/broll/gorge.jpg",
+   "credit": {
+    "title": "Clouds pass through the Columbia River Gorge seen from Dog Mountain",
+    "author": "Mattsjc",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Clouds_pass_through_the_Columbia_River_Gorge_seen_from_Dog_Mountain.jpg"
+   },
+   "from": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.06
+   },
+   "to": {
+    "x": 0.44,
+    "y": 0.48,
+    "scale": 1.26
+   },
+   "look": "vivo"
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 15300,
+   "endMs": 18700,
+   "text": "O rosto do caso",
+   "size": 50
+  },
+  {
+   "startMs": 27800,
+   "endMs": 30100,
+   "text": "Um submarino, aqui",
+   "size": 50
+  },
+  {
+   "startMs": 30800,
+   "endMs": 34800,
+   "text": "SR-71: 5 voos",
+   "size": 54
+  },
+  {
+   "startMs": 38900,
+   "endMs": 42100,
+   "text": "Nem um fio",
+   "size": 56
+  },
+  {
+   "startMs": 42900,
+   "endMs": 44800,
+   "text": "Pergunta 2",
+   "size": 54,
+   "color": "secondary"
+  },
+  {
+   "startMs": 50700,
+   "endMs": 53900,
+   "text": "“Era mais a leste”",
+   "size": 50
+  },
+  {
+   "startMs": 61300,
+   "endMs": 62400,
+   "text": "Nada",
+   "size": 58
+  },
+  {
+   "startMs": 63200,
+   "endMs": 66100,
+   "text": "Santa Helena, 1980",
+   "size": 50
+  },
+  {
+   "startMs": 69500,
+   "endMs": 73500,
+   "text": "Morreu na queda?",
+   "size": 52
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "clique",
+   "atMs": 6100
+  },
+  {
+   "id": "toque",
+   "atMs": 8300
+  },
+  {
+   "id": "impacto",
+   "atMs": 12300,
+   "volume": 0.7
+  },
+  {
+   "id": "motor",
+   "atMs": 19700,
+   "durationMs": 3400
+  },
+  {
+   "id": "toque",
+   "atMs": 25000
+  },
+  {
+   "id": "motor",
+   "atMs": 30500,
+   "durationMs": 3600,
+   "volume": 0.6
+  },
+  {
+   "id": "toque",
+   "atMs": 35300
+  },
+  {
+   "id": "vento",
+   "atMs": 38700,
+   "durationMs": 3400
+  },
+  {
+   "id": "impacto",
+   "atMs": 43900
+  },
+  {
+   "id": "toque",
+   "atMs": 48400
+  },
+  {
+   "id": "carimbo",
+   "atMs": 56600
+  },
+  {
+   "id": "impacto",
+   "atMs": 64800
+  },
+  {
+   "id": "vento",
+   "atMs": 64900,
+   "durationMs": 3400
+  },
+  {
+   "id": "subida",
+   "atMs": 73900,
+   "durationMs": 2000,
+   "volume": 0.6
+  }
+ ],
+ "overlays": [],
+ "sfx": []
+}

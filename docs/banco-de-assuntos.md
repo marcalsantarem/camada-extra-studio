@@ -26,8 +26,8 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 11 | Silent Hill: como nasceu um dos universos mais assustadores dos games | Pronto, na fila de render | Sex 22/01/2027 |
 | 12 | O computador de 2 mil anos que ninguém esperava encontrar | Pronto, na fila de render | Seg 25/01/2027 |
 | 13 | A máquina que ajudou a decifrar os segredos nazistas | Pronto, na fila de render | Qua 27/01/2027 |
-| 14 | A cidade que ficou congelada no tempo: os últimos momentos de Pompeia | Aprovado, na fila | Sex 29/01/2027 |
-| 15 | O homem que sequestrou um avião, recebeu resgate e desapareceu | Aprovado, na fila | Seg 01/02/2027 |
+| 14 | A cidade que ficou congelada no tempo: os últimos momentos de Pompeia | Pronto, na fila de render | Sex 29/01/2027 |
+| 15 | O homem que sequestrou um avião, recebeu resgate e desapareceu | Em produção | Seg 01/02/2027 |
 | 16 | O cofre do fim do mundo: o lugar que guarda o futuro da humanidade | Aprovado, na fila | Qua 03/02/2027 |
 | 17 | A operação militar que enganou Hitler usando um cadáver | Aprovado, na fila | Sex 05/02/2027 |
 | 18 | Quem roubou a Jules Rimet? | Aprovado, em espera | sem data |
