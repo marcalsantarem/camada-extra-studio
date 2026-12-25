@@ -17,7 +17,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 2 | Quem decidiu que o ano começa em 1º de janeiro? | Agendado: https://youtu.be/ShrczE5TWLY | Sex 01/01/2027 |
 | 3 | O túnel do Banco Central de Fortaleza | Agendado: https://youtu.be/zlJNu0110vs | Seg 04/01/2027 |
 | 4 | O ano sem verão | Em render | Qua 06/01/2027 |
-| 5 | A guerra dos consoles: como Nintendo, Sega e Sony disputaram o mundo | Roteiro, narração e cenas prontos (faltam fotos) | Sex 08/01/2027 (sugerida) |
+| 5 | A guerra dos consoles: como Nintendo, Sega e Sony disputaram o mundo | Pronto para o render (falta 1 foto) | Sex 08/01/2027 (sugerida) |
 | 6 | A humanidade lançou uma mensagem ao espaço. Onde ela está agora? | Aprovado | Seg 11/01/2027 (sugerida) |
 | 7 | Os maiores mistérios do Egito Antigo que ainda intrigam os pesquisadores | Aprovado | Qua 13/01/2027 (sugerida) |
 | 8 | A Biblioteca de Alexandria: perdemos o conhecimento do mundo antigo? | Aprovado | Sex 15/01/2027 (sugerida) |
