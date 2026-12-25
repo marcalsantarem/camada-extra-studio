@@ -1,0 +1,199 @@
+{
+  "slug": "guerra-dos-consoles",
+  "subject": "PlayStation",
+  "videoTitle": "A traição da Nintendo que criou o PlayStation",
+  "promise": "O aparelho que Nintendo e Sony fizeram juntas, o dia da traição e quanto ela custou.",
+  "storyboard": "episodes/guerra-dos-consoles-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: anomalia; arquétipo: prova real (o protótipo Nintendo PlayStation)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/guerra-dos-consoles/imagens/proto3.jpg",
+        "focus": [
+          0.6,
+          0.5
+        ],
+        "zoom": 1.15,
+        "look": "vivo"
+      },
+      "lines": [
+        {
+          "text": "ISSO"
+        },
+        {
+          "text": "EXISTIU",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "NINTENDO + PLAYSTATION",
+        "scale": 0.42
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 170,
+          "maxWidth": 0.6,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.25,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
+            "expression": "chocado",
+            "at": [
+              0.9,
+              0.98
+            ],
+            "height": 0.36,
+            "rotate": -5
+          },
+          "textOffset": [
+            0,
+            0.12
+          ]
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: contraste; arquétipo: duelo (Saturn x PlayStation, 399 x 299)",
+      "background": {
+        "kind": "split",
+        "at": 0.5,
+        "slant": 0.08,
+        "sides": [
+          {
+            "src": "episodes/guerra-dos-consoles/imagens/saturn1.jpg",
+            "focus": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.2,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/guerra-dos-consoles/imagens/psx.jpg",
+            "focus": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.2,
+            "look": "vivo"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "BASTOU"
+        },
+        {
+          "text": "1 NÚMERO",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "SEGA x PLAYSTATION",
+        "scale": 0.5
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 150,
+          "maxWidth": 0.6,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.25,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
+            "expression": "chocado",
+            "at": [
+              0.89,
+              0.98
+            ],
+            "height": 0.36,
+            "rotate": 5
+          },
+          "textOffset": [
+            0,
+            -0.06
+          ]
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: traição; arquétipo: antes × depois (o aparelho da parceria × o PlayStation)",
+      "background": {
+        "kind": "split",
+        "at": 0.55,
+        "slant": 0.08,
+        "sides": [
+          {
+            "src": "episodes/guerra-dos-consoles/imagens/proto1.jpg",
+            "focus": [
+              0.42,
+              0.5
+            ],
+            "zoom": 1.3,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/guerra-dos-consoles/imagens/psx.jpg",
+            "focus": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.2,
+            "look": "vivo"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "TRAIU"
+        },
+        {
+          "text": "NO PALCO",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "PLAYSTATION, 1991",
+        "scale": 0.5
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 160,
+          "maxWidth": 0.6,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.25,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
+            "expression": "suando_frio",
+            "at": [
+              0.89,
+              0.98
+            ],
+            "height": 0.36,
+            "rotate": -5
+          },
+          "textOffset": [
+            0,
+            -0.06
+          ]
+        }
+      }
+    }
+  ]
+}

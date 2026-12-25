@@ -1,0 +1,1677 @@
+{
+ "slug": "guerra-dos-consoles-c02",
+ "title": "A dona da festa",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 67500,
+ "audio": {
+  "narration": "episodes/guerra-dos-consoles-c02/audio/narration.mp3",
+  "captions": "episodes/guerra-dos-consoles-c02/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/guerra-dos-consoles-c02/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 1,
+   "title": "A dona da festa"
+  },
+  {
+   "id": "baralho",
+   "sceneType": "photo",
+   "startMs": 2100,
+   "endMs": 6900,
+   "image": "episodes/guerra-dos-consoles-c02/broll/hana1.jpg",
+   "credit": {
+    "title": "HANAFUDA (14984652952)",
+    "author": "HonoluluDistrict",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:HANAFUDA_%2814984652952%29.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.35
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "sede",
+   "sceneType": "photo",
+   "startMs": 6900,
+   "endMs": 12000,
+   "image": "episodes/guerra-dos-consoles-c02/broll/nin1889.jpg",
+   "credit": {
+    "title": "Nintendo 1889",
+    "author": "Haiko Honten",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Nintendo_1889.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "ano83",
+   "sceneType": "motion",
+   "startMs": 12000,
+   "endMs": 16500,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "AnoGigante",
+     "props": {
+      "ano": "1983",
+      "frase": "Do baralho ao fliperama",
+      "foto": {
+       "$": "foto",
+       "src": "episodes/guerra-dos-consoles-c02/broll/dcp.jpg",
+       "credit": {
+        "title": "Digital Press, Clifton, NJ, 1 25 14 (12160958785)",
+        "author": "Rob DiCaterino",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Digital_Press%2C_Clifton%2C_NJ%2C_1_25_14_%2812160958785%29.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.05
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "eua",
+   "sceneType": "globe",
+   "startMs": 16500,
+   "endMs": 21700,
+   "camera": [
+    {
+     "atMs": 1900,
+     "lon": -140,
+     "lat": 38,
+     "alt": 1.1,
+     "tilt": 0.1
+    },
+    {
+     "atMs": 7300,
+     "lon": -98,
+     "lat": 39,
+     "alt": 0.7,
+     "tilt": 0.1
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -90,
+     "lat": 20
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 1900,
+     "value": 0.15
+    }
+   ],
+   "exposure": 1.1,
+   "pins": [
+    {
+     "at": [
+      -98,
+      39
+     ],
+     "text": "Estados Unidos",
+     "atMs": 18300,
+     "size": 21
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       139.7,
+       35.6
+      ],
+      [
+       -98,
+       39
+      ]
+     ],
+     "startMs": 16700,
+     "endMs": 19400,
+     "color": "#FFC46B"
+    }
+   ]
+  },
+  {
+   "id": "queda",
+   "sceneType": "motion",
+   "startMs": 21700,
+   "endMs": 26000,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "AnelBrilho",
+     "props": {
+      "ate": 97,
+      "durMs": 1600,
+      "sufixo": "%",
+      "rotulo": "do mercado sumiu"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.4
+    }
+   ]
+  },
+  {
+   "id": "loja",
+   "sceneType": "maquette",
+   "startMs": 26000,
+   "endMs": 31700,
+   "camera": [
+    {
+     "atMs": 25700,
+     "position": [
+      2.6,
+      1.6,
+      5.6
+     ],
+     "target": [
+      0,
+      0.7,
+      0
+     ]
+    },
+    {
+     "atMs": 32000,
+     "position": [
+      0.6,
+      1.4,
+      4.6
+     ],
+     "target": [
+      0,
+      0.7,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      4.6,
+      2.3,
+      0.1
+     ],
+     "position": [
+      0,
+      1.15,
+      -1.1
+     ],
+     "color": "#5A4632"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.0,
+      1.7,
+      0.06
+     ],
+     "position": [
+      1.4,
+      0.87,
+      -1.03
+     ],
+     "color": "#2F6B8A"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.7,
+      1.0,
+      0.06
+     ],
+     "position": [
+      -0.7,
+      1.15,
+      -1.03
+     ],
+     "color": "#8FC0D6",
+     "glow": 0.4
+    },
+    {
+     "type": "panel",
+     "text": "VIDEOGAME: NÃO",
+     "position": [
+      -0.7,
+      1.15,
+      -0.98
+     ],
+     "width": 1.6,
+     "height": 0.36,
+     "px": 37,
+     "background": "#B8322B",
+     "border": true,
+     "glow": 0.7
+    },
+    {
+     "type": "panel",
+     "text": "BRINQUEDOS",
+     "position": [
+      -0.7,
+      1.84,
+      -1.0
+     ],
+     "width": 1.7,
+     "height": 0.26,
+     "px": 13,
+     "background": "#1F4A3A",
+     "border": true,
+     "glow": 0.6
+    },
+    {
+     "type": "block",
+     "size": [
+      0.7,
+      0.11199999999999999,
+      0.5599999999999999
+     ],
+     "position": [
+      -1.0,
+      0.076,
+      0.5
+     ],
+     "color": "#8E8C8A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.7,
+      0.11199999999999999,
+      0.5599999999999999
+     ],
+     "position": [
+      -1.0,
+      0.18799999999999997,
+      0.5
+     ],
+     "color": "#D9D6D0"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.434,
+      0.08399999999999999,
+      0.02
+     ],
+     "position": [
+      -1.098,
+      0.18799999999999997,
+      0.7835
+     ],
+     "color": "#3A3836"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.012599999999999998,
+      0,
+      0
+     ],
+     "position": [
+      -1.28,
+      0.09,
+      0.7869999999999999
+     ],
+     "color": "#FF4A3C",
+     "shape": "sphere",
+     "glow": 4
+    },
+    {
+     "type": "host",
+     "variant": "padrao",
+     "position": [
+      1.35,
+      0.02,
+      0.3
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "em_panico"
+      },
+      {
+       "atMs": 29300,
+       "pose": "parado"
+      }
+     ],
+     "scale": 0.85,
+     "lit": 0.15,
+     "rotationY": -0.2
+    },
+    {
+     "type": "light",
+     "position": [
+      -0.4,
+      1.9,
+      0.8
+     ],
+     "color": "#FFD9A8",
+     "intensity": 6,
+     "distance": 4
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     5.4,
+     3.0
+    ],
+    "color": "#2A313B"
+   },
+   "mood": {
+    "key": "#FFD9A8",
+    "rim": "#9FB4F0",
+    "background": "#120F14",
+    "ambient": 0.55,
+    "angle": 0.7
+   },
+   "fov": 31,
+   "blur": 1.0
+  },
+  {
+   "id": "troca",
+   "sceneType": "motion",
+   "startMs": 31700,
+   "endMs": 37500,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Etapas",
+     "props": {
+      "titulo": "NÃO DIGA VIDEOGAME",
+      "passos": [
+       {
+        "rotulo": "pacote de jogo",
+        "conteudo": {
+         "$": "texto",
+         "texto": "CARTUCHO",
+         "corpo": 26,
+         "cor": "#F4EFE6"
+        },
+        "emMs": 400
+       },
+       {
+        "rotulo": "central de controle",
+        "conteudo": {
+         "$": "texto",
+         "texto": "APARELHO",
+         "corpo": 26,
+         "cor": "#F4EFE6"
+        },
+        "emMs": 3000
+       }
+      ],
+      "cor": "#E9B949"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.15
+    }
+   ]
+  },
+  {
+   "id": "robo1",
+   "sceneType": "photo",
+   "startMs": 37500,
+   "endMs": 39300,
+   "image": "episodes/guerra-dos-consoles-c02/broll/gyro.jpg",
+   "credit": {
+    "title": "Gyromite ROB",
+    "author": "Phil Bond at en.wikipedia",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gyromite_ROB.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "robo",
+   "sceneType": "photo",
+   "startMs": 39300,
+   "endMs": 41500,
+   "image": "episodes/guerra-dos-consoles-c02/broll/nesrob.jpg",
+   "credit": {
+    "title": "NES-ROB",
+    "author": "Evan-Amos",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:NES-ROB.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.35
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "seguranca",
+   "sceneType": "maquette",
+   "startMs": 41500,
+   "endMs": 48100,
+   "camera": [
+    {
+     "atMs": 41200,
+     "position": [
+      -2.6,
+      1.5,
+      5.4
+     ],
+     "target": [
+      0,
+      0.7,
+      0
+     ]
+    },
+    {
+     "atMs": 48400,
+     "position": [
+      -0.4,
+      1.3,
+      4.6
+     ],
+     "target": [
+      0,
+      0.7,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      4.8,
+      2.2,
+      0.1
+     ],
+     "position": [
+      0,
+      1.1,
+      -1.1
+     ],
+     "color": "#3A2140"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.0,
+      1.7,
+      0.05
+     ],
+     "position": [
+      1.3,
+      0.87,
+      -1.03
+     ],
+     "color": "#FFB765",
+     "glow": 1.3
+    },
+    {
+     "type": "panel",
+     "text": "FESTA",
+     "position": [
+      0.1,
+      1.45,
+      -0.98
+     ],
+     "width": 1.1,
+     "height": 0.34,
+     "px": 33,
+     "background": "#B8322B",
+     "border": true,
+     "glow": 0.9
+    },
+    {
+     "type": "block",
+     "size": [
+      0.15,
+      1.12,
+      0.38
+     ],
+     "position": [
+      2.1,
+      0.5800000000000001,
+      -0.5
+     ],
+     "color": "#17181C",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.23,
+      0,
+      0
+     ],
+     "position": [
+      2.1,
+      1.34,
+      -0.5
+     ],
+     "color": "#3E281C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.27,
+      0.09000000000000001,
+      0.30600000000000005
+     ],
+     "position": [
+      -1.0,
+      0.065,
+      0.3
+     ],
+     "color": "#B8B4AC",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 42900,
+       "position": [
+        -1.0,
+        0.065,
+        0.3
+       ]
+      },
+      {
+       "atMs": 46700,
+       "position": [
+        0.8999999999999999,
+        0.065,
+        -0.39999999999999997
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.06300000000000001,
+      0.54,
+      0.06300000000000001
+     ],
+     "position": [
+      -1.0,
+      0.38000000000000006,
+      0.3
+     ],
+     "color": "#77736C",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 42900,
+       "position": [
+        -1.0,
+        0.38000000000000006,
+        0.3
+       ]
+      },
+      {
+       "atMs": 46700,
+       "position": [
+        0.8999999999999999,
+        0.38000000000000006,
+        -0.39999999999999997
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.558,
+      0.108,
+      0.198
+     ],
+     "position": [
+      -1.0,
+      0.47000000000000003,
+      0.3
+     ],
+     "color": "#CFCBC2",
+     "moves": [
+      {
+       "atMs": 42900,
+       "position": [
+        -1.0,
+        0.47000000000000003,
+        0.3
+       ]
+      },
+      {
+       "atMs": 46700,
+       "position": [
+        0.8999999999999999,
+        0.47000000000000003,
+        -0.39999999999999997
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07200000000000001,
+      0.09000000000000001,
+      0.324
+     ],
+     "position": [
+      -1.243,
+      0.47000000000000003,
+      0.48
+     ],
+     "color": "#77736C",
+     "moves": [
+      {
+       "atMs": 42900,
+       "position": [
+        -1.243,
+        0.47000000000000003,
+        0.48
+       ]
+      },
+      {
+       "atMs": 46700,
+       "position": [
+        0.6569999999999998,
+        0.47000000000000003,
+        -0.21999999999999997
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07200000000000001,
+      0.09000000000000001,
+      0.324
+     ],
+     "position": [
+      -0.757,
+      0.47000000000000003,
+      0.48
+     ],
+     "color": "#77736C",
+     "moves": [
+      {
+       "atMs": 42900,
+       "position": [
+        -0.757,
+        0.47000000000000003,
+        0.48
+       ]
+      },
+      {
+       "atMs": 46700,
+       "position": [
+        1.1429999999999998,
+        0.47000000000000003,
+        -0.21999999999999997
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.41400000000000003,
+      0.18000000000000002,
+      0.216
+     ],
+     "position": [
+      -1.0,
+      0.758,
+      0.3
+     ],
+     "color": "#CFCBC2",
+     "moves": [
+      {
+       "atMs": 42900,
+       "position": [
+        -1.0,
+        0.758,
+        0.3
+       ]
+      },
+      {
+       "atMs": 46700,
+       "position": [
+        0.8999999999999999,
+        0.758,
+        -0.39999999999999997
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0675,
+      0.05,
+      0.0675
+     ],
+     "position": [
+      -1.108,
+      0.875,
+      0.354
+     ],
+     "color": "#26282E",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 42900,
+       "position": [
+        -1.108,
+        0.875,
+        0.354
+       ]
+      },
+      {
+       "atMs": 46700,
+       "position": [
+        0.7919999999999998,
+        0.875,
+        -0.346
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0675,
+      0.05,
+      0.0675
+     ],
+     "position": [
+      -0.892,
+      0.875,
+      0.354
+     ],
+     "color": "#26282E",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 42900,
+       "position": [
+        -0.892,
+        0.875,
+        0.354
+       ]
+      },
+      {
+       "atMs": 46700,
+       "position": [
+        1.008,
+        0.875,
+        -0.346
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.045000000000000005,
+      0,
+      0
+     ],
+     "position": [
+      -1.108,
+      0.758,
+      0.417
+     ],
+     "color": "#FF6A4A",
+     "shape": "sphere",
+     "glow": 2.2,
+     "moves": [
+      {
+       "atMs": 42900,
+       "position": [
+        -1.108,
+        0.758,
+        0.417
+       ]
+      },
+      {
+       "atMs": 46700,
+       "position": [
+        0.7919999999999998,
+        0.758,
+        -0.283
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.045000000000000005,
+      0,
+      0
+     ],
+     "position": [
+      -0.892,
+      0.758,
+      0.417
+     ],
+     "color": "#FF6A4A",
+     "shape": "sphere",
+     "glow": 2.2,
+     "moves": [
+      {
+       "atMs": 42900,
+       "position": [
+        -0.892,
+        0.758,
+        0.417
+       ]
+      },
+      {
+       "atMs": 46700,
+       "position": [
+        1.008,
+        0.758,
+        -0.283
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.7,
+      0.11199999999999999,
+      0.5599999999999999
+     ],
+     "position": [
+      -2.0,
+      0.076,
+      0.3
+     ],
+     "color": "#8E8C8A",
+     "moves": [
+      {
+       "atMs": 43500,
+       "position": [
+        -2.0,
+        0.076,
+        0.3
+       ]
+      },
+      {
+       "atMs": 47500,
+       "position": [
+        0.20000000000000018,
+        0.076,
+        -0.2
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.7,
+      0.11199999999999999,
+      0.5599999999999999
+     ],
+     "position": [
+      -2.0,
+      0.18799999999999997,
+      0.3
+     ],
+     "color": "#D9D6D0",
+     "moves": [
+      {
+       "atMs": 43500,
+       "position": [
+        -2.0,
+        0.18799999999999997,
+        0.3
+       ]
+      },
+      {
+       "atMs": 47500,
+       "position": [
+        0.20000000000000018,
+        0.18799999999999997,
+        -0.2
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.434,
+      0.08399999999999999,
+      0.02
+     ],
+     "position": [
+      -2.098,
+      0.18799999999999997,
+      0.5834999999999999
+     ],
+     "color": "#3A3836",
+     "moves": [
+      {
+       "atMs": 43500,
+       "position": [
+        -2.098,
+        0.18799999999999997,
+        0.5834999999999999
+       ]
+      },
+      {
+       "atMs": 47500,
+       "position": [
+        0.10200000000000031,
+        0.18799999999999997,
+        0.08349999999999991
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.012599999999999998,
+      0,
+      0
+     ],
+     "position": [
+      -2.28,
+      0.09,
+      0.587
+     ],
+     "color": "#FF4A3C",
+     "shape": "sphere",
+     "glow": 4,
+     "moves": [
+      {
+       "atMs": 43500,
+       "position": [
+        -2.28,
+        0.09,
+        0.587
+       ]
+      },
+      {
+       "atMs": 47500,
+       "position": [
+        -0.07999999999999963,
+        0.09,
+        0.08699999999999997
+       ]
+      }
+     ]
+    },
+    {
+     "type": "light",
+     "position": [
+      1.0,
+      1.6,
+      0.4
+     ],
+     "color": "#FFB35C",
+     "intensity": 6,
+     "distance": 4
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     5.4,
+     3.0
+    ],
+    "color": "#241A2C"
+   },
+   "mood": {
+    "key": "#C8B4FF",
+    "rim": "#5B7BE0",
+    "background": "#0E0A18",
+    "ambient": 0.7,
+    "angle": 0.72
+   },
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "fatia",
+   "sceneType": "motion",
+   "startMs": 48100,
+   "endMs": 52500,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Gente",
+     "props": {
+      "total": 10,
+      "acesos": 9,
+      "colunas": 10,
+      "acendeMs": 1500,
+      "durMs": 1800,
+      "cor": "#D3342B"
+     },
+     "x": 0.5,
+     "y": 0.54,
+     "scale": 1.7
+    }
+   ]
+  },
+  {
+   "id": "japaoeua",
+   "sceneType": "photo",
+   "startMs": 52500,
+   "endMs": 54800,
+   "image": "episodes/guerra-dos-consoles-c02/broll/famicom.jpg",
+   "credit": {
+    "title": "Nintendo Family Computer Famicom (1983) 1.jpg",
+    "author": "?",
+    "source": "Wikimedia Commons",
+    "license": "?",
+    "url": ""
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.3
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "regras",
+   "sceneType": "maquette",
+   "startMs": 54800,
+   "endMs": 62000,
+   "camera": [
+    {
+     "atMs": 54500,
+     "position": [
+      1.9,
+      1.5,
+      5.0
+     ],
+     "target": [
+      0,
+      0.75,
+      0
+     ]
+    },
+    {
+     "atMs": 62300,
+     "position": [
+      -0.2,
+      1.35,
+      4.2
+     ],
+     "target": [
+      0,
+      0.75,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      1.6,
+      0.8,
+      0.7
+     ],
+     "position": [
+      0,
+      0.42,
+      -0.2
+     ],
+     "color": "#5A3B28"
+    },
+    {
+     "type": "panel",
+     "text": "REGRAS",
+     "position": [
+      0,
+      0.5,
+      0.17
+     ],
+     "width": 1.2,
+     "height": 0.36,
+     "px": 38,
+     "background": "#B8322B",
+     "border": true,
+     "glow": 0.6
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1425,
+      1.064,
+      0.361
+     ],
+     "position": [
+      0,
+      0.552,
+      -0.7
+     ],
+     "color": "#D3342B",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2185,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      1.274,
+      -0.7
+     ],
+     "color": "#8A5A3C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0975,
+      0.7280000000000001,
+      0.24700000000000003
+     ],
+     "position": [
+      -1.45,
+      0.38400000000000006,
+      -0.5
+     ],
+     "color": "#4C8FD6",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.14950000000000002,
+      0,
+      0
+     ],
+     "position": [
+      -1.45,
+      0.8780000000000001,
+      -0.5
+     ],
+     "color": "#5A3A28",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0975,
+      0.7280000000000001,
+      0.24700000000000003
+     ],
+     "position": [
+      -1.39,
+      0.38400000000000006,
+      0.0
+     ],
+     "color": "#3FA35B",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.14950000000000002,
+      0,
+      0
+     ],
+     "position": [
+      -1.39,
+      0.8780000000000001,
+      0.0
+     ],
+     "color": "#8A5A3C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0975,
+      0.7280000000000001,
+      0.24700000000000003
+     ],
+     "position": [
+      -1.33,
+      0.38400000000000006,
+      0.5
+     ],
+     "color": "#F2C230",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.14950000000000002,
+      0,
+      0
+     ],
+     "position": [
+      -1.33,
+      0.8780000000000001,
+      0.5
+     ],
+     "color": "#3E281C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.25,
+      0.17,
+      0.045
+     ],
+     "position": [
+      -0.6,
+      0.9049999999999999,
+      0.02
+     ],
+     "color": "#A9ABB2",
+     "fromMs": 58900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.18,
+      0.095,
+      0.01
+     ],
+     "position": [
+      -0.6,
+      0.9099999999999999,
+      0.045
+     ],
+     "color": "#E2542E",
+     "fromMs": 58900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.25,
+      0.17,
+      0.045
+     ],
+     "position": [
+      -0.3,
+      0.9049999999999999,
+      0.02
+     ],
+     "color": "#A9ABB2",
+     "fromMs": 59350
+    },
+    {
+     "type": "block",
+     "size": [
+      0.18,
+      0.095,
+      0.01
+     ],
+     "position": [
+      -0.3,
+      0.9099999999999999,
+      0.045
+     ],
+     "color": "#3B7BE0",
+     "fromMs": 59350
+    },
+    {
+     "type": "block",
+     "size": [
+      0.25,
+      0.17,
+      0.045
+     ],
+     "position": [
+      0.0,
+      0.9049999999999999,
+      0.02
+     ],
+     "color": "#A9ABB2",
+     "fromMs": 59800
+    },
+    {
+     "type": "block",
+     "size": [
+      0.18,
+      0.095,
+      0.01
+     ],
+     "position": [
+      0.0,
+      0.9099999999999999,
+      0.045
+     ],
+     "color": "#3FA35B",
+     "fromMs": 59800
+    },
+    {
+     "type": "block",
+     "size": [
+      0.25,
+      0.17,
+      0.045
+     ],
+     "position": [
+      0.29999999999999993,
+      0.9049999999999999,
+      0.02
+     ],
+     "color": "#A9ABB2",
+     "fromMs": 60250
+    },
+    {
+     "type": "block",
+     "size": [
+      0.18,
+      0.095,
+      0.01
+     ],
+     "position": [
+      0.29999999999999993,
+      0.9099999999999999,
+      0.045
+     ],
+     "color": "#F2C230",
+     "fromMs": 60250
+    },
+    {
+     "type": "block",
+     "size": [
+      0.25,
+      0.17,
+      0.045
+     ],
+     "position": [
+      0.6,
+      0.9049999999999999,
+      0.02
+     ],
+     "color": "#A9ABB2",
+     "fromMs": 60700
+    },
+    {
+     "type": "block",
+     "size": [
+      0.18,
+      0.095,
+      0.01
+     ],
+     "position": [
+      0.6,
+      0.9099999999999999,
+      0.045
+     ],
+     "color": "#8E5BD6",
+     "fromMs": 60700
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      1.9,
+      1.0
+     ],
+     "color": "#FFD9A8",
+     "intensity": 6,
+     "distance": 4
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     5.0,
+     2.8
+    ],
+    "color": "#2A313B"
+   },
+   "mood": {
+    "key": "#FFD9A8",
+    "rim": "#9FB4F0",
+    "background": "#120F14",
+    "ambient": 0.55,
+    "angle": 0.7
+   },
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "engenheiro",
+   "sceneType": "photo",
+   "startMs": 62000,
+   "endMs": 67500,
+   "image": "episodes/guerra-dos-consoles-c02/broll/kuta2.jpg",
+   "credit": {
+    "title": "Ken Kutaragi - Game Developers Choice Awards 2014 (cropped)",
+    "author": "Official GDC",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ken_Kutaragi_-_Game_Developers_Choice_Awards_2014_%28cropped%29.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.3
+   },
+   "look": "escuro"
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 2500,
+   "endMs": 6500,
+   "text": "Tudo começou no baralho",
+   "size": 44
+  },
+  {
+   "startMs": 7900,
+   "endMs": 11700,
+   "text": "Nintendo",
+   "eyebrow": "Quioto, 1889",
+   "size": 56
+  },
+  {
+   "startMs": 19800,
+   "endMs": 21500,
+   "text": "Péssima hora",
+   "size": 48
+  },
+  {
+   "startMs": 22300,
+   "endMs": 25700,
+   "text": "Em 2 anos",
+   "size": 46
+  },
+  {
+   "startMs": 37800,
+   "endMs": 41300,
+   "text": "O disfarce",
+   "eyebrow": "Um robô de brinquedo",
+   "size": 48
+  },
+  {
+   "startMs": 44100,
+   "endMs": 46500,
+   "text": "Ele está comigo",
+   "position": "top",
+   "size": 42
+  },
+  {
+   "startMs": 49700,
+   "endMs": 54500,
+   "text": "85 a 90% do mercado",
+   "position": "top",
+   "size": 40,
+   "color": "primary"
+  },
+  {
+   "startMs": 58300,
+   "endMs": 61700,
+   "text": "5 jogos por ano",
+   "position": "top",
+   "size": 44
+  },
+  {
+   "startMs": 63900,
+   "endMs": 67100,
+   "text": "Um intruso",
+   "eyebrow": "Na Sony",
+   "size": 50
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "passagem",
+   "atMs": 2300
+  },
+  {
+   "id": "impacto",
+   "atMs": 7900,
+   "volume": 0.6
+  },
+  {
+   "id": "impacto",
+   "atMs": 12400
+  },
+  {
+   "id": "impacto",
+   "atMs": 23500
+  },
+  {
+   "id": "carimbo",
+   "atMs": 26500
+  },
+  {
+   "id": "clique",
+   "atMs": 32100
+  },
+  {
+   "id": "clique",
+   "atMs": 34700
+  },
+  {
+   "id": "toque",
+   "atMs": 42900
+  },
+  {
+   "id": "impacto",
+   "atMs": 46900,
+   "volume": 0.6
+  },
+  {
+   "id": "clique",
+   "atMs": 58900
+  },
+  {
+   "id": "clique",
+   "atMs": 59350
+  },
+  {
+   "id": "clique",
+   "atMs": 59800
+  },
+  {
+   "id": "clique",
+   "atMs": 60250
+  },
+  {
+   "id": "clique",
+   "atMs": 60700
+  },
+  {
+   "id": "subida",
+   "atMs": 62900,
+   "durationMs": 1700
+  },
+  {
+   "id": "impacto",
+   "atMs": 64900,
+   "volume": 0.7
+  }
+ ],
+ "overlays": [],
+ "sfx": []
+}
