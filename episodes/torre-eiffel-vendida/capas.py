@@ -34,9 +34,9 @@ def torre_dir(f, cx, alt, topo=0, fundo=None):
 # a: a torre de dia, com a placa VENDIDA
 a = viv(torre_dir("t1", 1465, 1500, 60), 1.45, 1.12, 1.1); placa(a, "VENDIDA", 1465, 600, 800, 235).save(D + "capa_vendida.jpg", quality=93)
 # b: o retrato real de Lustig sobre a torre
-n = viv(torre_dir("noite", 620, 1700, 200), 1.6, 1.05, 1.1); r = Image.open(D + "lus1.jpg").convert("L"); r = r.crop((0, 0, r.width, int(r.width * 1.05)))
-r = r.resize((1010, int(1010 * r.height / r.width)), Image.LANCZOS); r = ImageEnhance.Contrast(ImageEnhance.Brightness(r).enhance(1.75)).enhance(1.15); col = Image.merge("RGB", (r.point(lambda v: min(255, int(v * 1.1))), r.point(lambda v: int(v * .9)), r.point(lambda v: int(v * .68))))
-q = Image.new("RGB", (1010 + 28, r.height + 28), "white"); q.paste(col, (14, 14)); q = q.convert("RGBA").rotate(3, expand=True, resample=Image.BICUBIC); b = n.convert("RGBA"); b.alpha_composite(q.crop((0, 0, q.width, min(q.height, H - 20))), (W - q.width + 40, 20)); b.convert("RGB").save(D + "capa_lustig.jpg", quality=93)
+n = viv(torre_dir("noite", 850, 1500, 120), 1.6, 1.05, 1.1); r = Image.open(D + "lus1.jpg").convert("L"); r = r.crop((0, 0, r.width, int(r.width * 1.05)))
+r = r.resize((820, int(820 * r.height / r.width)), Image.LANCZOS); r = ImageEnhance.Contrast(ImageEnhance.Brightness(r).enhance(1.75)).enhance(1.15); col = Image.merge("RGB", (r.point(lambda v: min(255, int(v * 1.1))), r.point(lambda v: int(v * .9)), r.point(lambda v: int(v * .68))))
+q = Image.new("RGB", (820 + 28, r.height + 28), "white"); q.paste(col, (14, 14)); q = q.convert("RGBA").rotate(3, expand=True, resample=Image.BICUBIC); b = n.convert("RGBA"); b.alpha_composite(q.crop((0, 0, q.width, min(q.height, H - 90))), (W - q.width + 20, 90)); b.convert("RGB").save(D + "capa_lustig.jpg", quality=93)
 # c: a torre acesa
 viv(torre_dir("noite", 1180, 1500, 120), 1.6, 1.15, 1.08).save(D + "capa_noite.jpg", quality=93)
 im = lambda f: dict(kind="image", src=f"{D}{f}.jpg")
@@ -44,6 +44,6 @@ rosto = lambda x, h, r, v="explorador": dict(display="expression", outline="surf
 def L(size, off, host=None): return {"16x9": dict(anchor="left", size=size, maxWidth=.6, badge=False, textStyle="flat", vignette=.1, textOffset=off, **({"host": host} if host else {}))}
 tag = dict(text="TORRE EIFFEL", scale=.8)
 v = [dict(id="a", note="gatilho: absurdo; arquétipo: placa impossível (a torre com VENDIDA)", background=im("capa_vendida"), lines=[dict(text="SEM"), dict(text="RECIBO", color="accent")], tag=tag, layouts=L(176, [0, -.06])),
-     dict(id="b", note="gatilho: personagem real; arquétipo: retrato do culpado", background=im("capa_lustig"), lines=[dict(text="ELE"), dict(text="VENDEU", color="accent")], tag=dict(text="TORRE EIFFEL", scale=.7), layouts=L(150, [0, -.06])),
+     dict(id="b", note="gatilho: personagem real; arquétipo: retrato do culpado", background=im("capa_lustig"), lines=[dict(text="ELE"), dict(text="VENDEU", color="accent")], tag=dict(text="TORRE EIFFEL", scale=.7), layouts=L(142, [0, -.06])),
      dict(id="c", note="gatilho: curiosidade; arquétipo: pergunta com rosto", background=im("capa_noite"), lines=[dict(text="QUEM"), dict(text="COMPROU?", color="accent")], tag=tag, layouts=L(150, [0, -.06], rosto(.84, .7, -4)))]
-json.dump(dict(slug=S, subject="Torre Eiffel", videoTitle="Ele vendeu a Torre Eiffel. Cadê o recibo?", promise="Como o golpe da torre foi montado, por que a vítima ficou quieta e o que sobra quando a gente confere.", storyboard=f"episodes/{S}-c01/storyboard.json", chosen="a", variants=v), open(f"episodes/{S}/thumbnail.json", "w"), ensure_ascii=False, indent=2)
+json.dump(dict(slug=S, subject="Torre Eiffel", videoTitle="Ele vendeu a Torre Eiffel. Cadê o recibo?", promise="Como o golpe da torre foi montado, por que a vítima ficou quieta e o que sobra quando a gente confere.", storyboard=f"episodes/{S}-c01/storyboard.json", chosen="b", variants=v), open(f"episodes/{S}/thumbnail.json", "w"), ensure_ascii=False, indent=2)
