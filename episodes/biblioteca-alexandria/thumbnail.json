@@ -1,0 +1,128 @@
+{
+  "slug": "biblioteca-alexandria",
+  "subject": "Alexandria",
+  "videoTitle": "O que matou a Biblioteca de Alexandria?",
+  "promise": "Quem são os três suspeitos, por que a conta não fecha e como uma biblioteca antiga foi salva pelo fogo.",
+  "storyboard": "episodes/biblioteca-alexandria-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: contradição; arquétipo: mito riscado (o fogo proibido sobre o incêndio)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/biblioteca-alexandria/imagens/capa_fogo.jpg"
+      },
+      "lines": [
+        {
+          "text": "NÃO FOI"
+        },
+        {
+          "text": "FOGO",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "BIBLIOTECA DE ALEXANDRIA",
+        "scale": 0.5
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 168,
+          "maxWidth": 0.6,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.06
+          ]
+        }
+      }
+    },
+    {
+      "id": "b",
+      "subjectInImage": "um rolo de livro carbonizado de Herculano",
+      "note": "gatilho: surpresa; arquétipo: prova real (o rolo queimado que foi lido)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/biblioteca-alexandria/imagens/capa_rolo.jpg"
+      },
+      "lines": [
+        {
+          "text": "É UM"
+        },
+        {
+          "text": "LIVRO",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "QUEIMOU E FOI LIDO",
+        "scale": 0.56
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 170,
+          "maxWidth": 0.6,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.06
+          ]
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: suspeita; arquétipo: cena do crime",
+      "background": {
+        "kind": "image",
+        "src": "episodes/biblioteca-alexandria/imagens/capa_incendio.jpg"
+      },
+      "lines": [
+        {
+          "text": "QUEM"
+        },
+        {
+          "text": "QUEIMOU?",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "BIBLIOTECA DE ALEXANDRIA",
+        "scale": 0.5
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 160,
+          "maxWidth": 0.6,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.06
+          ],
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "explorador",
+            "expression": "chocado",
+            "at": [
+              0.82,
+              0.98
+            ],
+            "height": 0.7,
+            "rotate": -4
+          }
+        }
+      }
+    }
+  ]
+}
