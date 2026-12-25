@@ -17,8 +17,8 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 2 | Quem decidiu que o ano começa em 1º de janeiro? | Agendado: https://youtu.be/ShrczE5TWLY | Sex 01/01/2027 |
 | 3 | O túnel do Banco Central de Fortaleza | Agendado: https://youtu.be/zlJNu0110vs | Seg 04/01/2027 |
 | 4 | O ano sem verão | Agendado: https://youtu.be/xWeBBQIrXMU | Qua 06/01/2027 |
-| 5 | A guerra dos consoles: como Nintendo, Sega e Sony disputaram o mundo | Em render | Sex 08/01/2027 |
-| 6 | A humanidade lançou uma mensagem ao espaço. Onde ela está agora? | Em produção | Seg 11/01/2027 |
+| 5 | A guerra dos consoles: como Nintendo, Sega e Sony disputaram o mundo | Agendado: https://youtu.be/1IN7T3U_2LI | Sex 08/01/2027 |
+| 6 | A humanidade lançou uma mensagem ao espaço. Onde ela está agora? | Em render | Seg 11/01/2027 |
 | 7 | Os maiores mistérios do Egito Antigo que ainda intrigam os pesquisadores | Aprovado | Qua 13/01/2027 (sugerida) |
 | 8 | A Biblioteca de Alexandria: perdemos o conhecimento do mundo antigo? | Aprovado | Sex 15/01/2027 (sugerida) |
 | 9 | O homem que vendeu a Torre Eiffel | Aprovado | Seg 18/01/2027 (sugerida) |
@@ -70,8 +70,8 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
   - https://www.aaas.org/year-without-summer
 
 ### 5. A guerra dos consoles: como Nintendo, Sega e Sony disputaram o mundo
-- **Situação:** Aprovado
-- **Data:** Sex 08/01/2027 (sugerida)
+- **Situação:** Agendado
+- **Data:** Sex 08/01/2027
 - **Gancho:** A Sony anunciou um console com a Nintendo; no dia seguinte, a Nintendo apareceu com outra parceira.
 - **Checagem inicial:** CES de junho de 1991: a Nintendo revelou o acordo com a Philips. A Sony seguiu sozinha e lançou o PlayStation no Japão em 1994 e no resto do mundo em 1995.
 - **Falta confirmar / cuidados:** As fontes divergem sobre o fim da parceria: há quem diga que as duas continuaram negociando depois de 1991. A conversa Sony–Sega vem do relato de Tom Kalinske. Incluir o Brasil (Sega e Tectoy: ainda não pesquisado). Cuidado com direitos: evitar imagens e músicas dos jogos.
