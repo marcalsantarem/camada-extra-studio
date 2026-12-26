@@ -27,7 +27,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 12 | O computador de 2 mil anos que ninguém esperava encontrar | Agendado: https://youtu.be/fxJs0TnnfTs | Seg 25/01/2027 |
 | 13 | A máquina que ajudou a decifrar os segredos nazistas | Agendado: https://youtu.be/3CEA7U7My3M | Qua 27/01/2027 |
 | 14 | A cidade que ficou congelada no tempo: os últimos momentos de Pompeia | Agendado: https://youtu.be/myAHENCNlhc | Sex 29/01/2027 |
-| 15 | O homem que sequestrou um avião, recebeu resgate e desapareceu | Pronto, na fila de render | Seg 01/02/2027 |
+| 15 | O homem que sequestrou um avião, recebeu resgate e desapareceu | Agendado: https://youtu.be/30WrIIoRsew | Seg 01/02/2027 |
 | 16 | O cofre do fim do mundo: o lugar que guarda o futuro da humanidade | Pronto, na fila de render | Qua 03/02/2027 |
 | 17 | A operação militar que enganou Hitler usando um cadáver | Pronto, na fila de render | Sex 05/02/2027 |
 | 18 | Quem roubou a Jules Rimet? | Aprovado, em espera | sem data |
