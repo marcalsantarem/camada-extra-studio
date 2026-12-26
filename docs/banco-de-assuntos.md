@@ -25,7 +25,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 10 | Chernobyl: a sequência de erros que provocou um dos maiores acidentes da história | Agendado: https://youtu.be/OxbhCk2YLYM | Qua 20/01/2027 |
 | 11 | Silent Hill: como nasceu um dos universos mais assustadores dos games | Agendado: https://youtu.be/EBJfj01y0EE | Sex 22/01/2027 |
 | 12 | O computador de 2 mil anos que ninguém esperava encontrar | Agendado: https://youtu.be/fxJs0TnnfTs | Seg 25/01/2027 |
-| 13 | A máquina que ajudou a decifrar os segredos nazistas | Pronto, na fila de render | Qua 27/01/2027 |
+| 13 | A máquina que ajudou a decifrar os segredos nazistas | Agendado: https://youtu.be/3CEA7U7My3M | Qua 27/01/2027 |
 | 14 | A cidade que ficou congelada no tempo: os últimos momentos de Pompeia | Pronto, na fila de render | Sex 29/01/2027 |
 | 15 | O homem que sequestrou um avião, recebeu resgate e desapareceu | Pronto, na fila de render | Seg 01/02/2027 |
 | 16 | O cofre do fim do mundo: o lugar que guarda o futuro da humanidade | Pronto, na fila de render | Qua 03/02/2027 |
