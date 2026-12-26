@@ -33,6 +33,9 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 18 | Quem roubou a Jules Rimet? | Aprovado, em espera | sem data |
 | 19 | A epidemia de dança | Aprovado, em espera | sem data |
 | 20 | O roubo do museu Gardner | Aprovado, em espera | sem data |
+| 21 | Césio-137: o pó azul que contaminou Goiânia | Pronto, na fila de render | Seg 08/02/2027 |
+| 22 | Tetris: o jogo que saiu da União Soviética | Pronto, na fila de render | Qua 10/02/2027 |
+| 23 | A tumba que a China não abre | Pronto, na fila de render | Sex 12/02/2027 |
 
 ## Fichas
 
@@ -220,6 +223,32 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 - **Fontes:**
   - https://www.gardnermuseum.org/theft
   - https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum
+
+### 21. Césio-137: o pó azul que contaminou Goiânia
+- **Situação:** Aprovado, em produção (agendar sem esperar ok)
+- **Data:** Seg 08/02/2027
+- **Duração:** 13–16 min
+- **Gancho:** A mulher do dono do ferro-velho levou a cápsula de ônibus, e parou o acidente.
+- **Fontes:**
+  - https://goias.gov.br/saude/cesio-137-goiania/
+  - https://www-pub.iaea.org/MTCD/Publications/PDF/Pub815_web.pdf
+
+### 22. Tetris: o jogo que saiu da União Soviética
+- **Situação:** Aprovado, em produção (agendar sem esperar ok)
+- **Data:** Qua 10/02/2027
+- **Duração:** 12–15 min
+- **Gancho:** Três homens foram a Moscou no mesmo dia, comprar o mesmo jogo.
+- **Fontes:**
+  - https://www.livescience.com/56481-strange-history-of-tetris.html
+  - https://www.filfre.net/tag/tetris/
+
+### 23. A tumba que a China não abre
+- **Situação:** Aprovado, em produção (agendar sem esperar ok)
+- **Data:** Sex 12/02/2027
+- **Duração:** 10–12 min
+- **Gancho:** O exército de barro foi achado em 1974; a câmara do imperador segue fechada.
+- **Fontes:**
+  - https://en.wikipedia.org/wiki/Mausoleum_of_the_First_Qin_Emperor
 
 ## Já em produção ou agendados (em 23/12/2026)
 
