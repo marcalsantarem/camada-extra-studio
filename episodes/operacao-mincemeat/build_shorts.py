@@ -31,11 +31,11 @@ def cilio():
 
 def nome():
     c = Short(L + "-nome", "O major que nunca existiu devia dinheiro no banco", "contagem", emphasis=[("existiu.", "accent"), ("morto,", "primary"), ("banco,", "accent"), ("devendo.", "primary"), ("Glyndwr", "accent"), ("não.", "primary")], bgm="bgm_mystery", longo=L); e = c.e
-    c.foto("abre", e("ele nunca", 60), "major", (.68, .45, 1.1), (.72, .4, 1.4))
+    c.foto("abre", e("ele nunca", 60), "major", (.88, .45, 1.1), (.86, .45, 1.35))
     c.reusa("ficha", e("1943"), "c05:ficha")
     c.foto("guerra", e("O corpo"), "hitler2", (.3, .4, 1.05), (.5, .4, 1.25))
     c.reusa("corpo", e("O nome"), "c04:escritorio", .5, [.72, .8, 0])
-    c.reusa("martin", e("A foto"), "c05:meio", .55)
+    c.reusa("martin", e("A foto"), "c05:meio", .75)
     c.reusa("sosia", e("A noiva"), "c05:sosia")
     c.foto("noiva", e("Tem carta"), "wo", (.6, .5, 1.05), (.6, .4, 1.25))
     c.reusa("cartas", e("Recibo"), "c05:cartas", .7)

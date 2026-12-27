@@ -5981,16 +5981,18 @@
     {
      "piece": "Balanca",
      "props": {
+      "largura": 640,
+      "cor": "#E9B949",
       "esquerda": {
        "$": "texto",
-       "texto": "19 GRAMAS",
-       "corpo": 30,
+       "texto": "19 g",
+       "corpo": 46,
        "cor": "#F4EFE6"
       },
       "direita": {
        "$": "texto",
-       "texto": "6 MIL TONELADAS",
-       "corpo": 26,
+       "texto": "6 mil t",
+       "corpo": 46,
        "cor": "#F4EFE6"
       },
       "pesos": [
@@ -5999,15 +6001,14 @@
         "peso": -0.3
        },
        {
-        "atMs": 1600,
+        "atMs": 700,
         "peso": 0.85
        }
-      ],
-      "cor": "#E9B949"
+      ]
      },
      "x": 0.5,
-     "y": 0.46,
-     "scale": 1.0
+     "y": 0.47,
+     "scale": 1
     }
    ]
   },
@@ -6045,26 +6046,26 @@
     {
      "atMs": 49792,
      "position": [
-      -0.677,
-      1.792,
-      7.119
+      -0.961,
+      2.228,
+      10.1
      ],
      "target": [
       0,
-      0.473,
+      0.357,
       0
      ]
     },
     {
      "atMs": 54078,
      "position": [
-      1.158,
-      1.633,
-      6.185
+      1.643,
+      2.003,
+      8.775
      ],
      "target": [
       0,
-      0.473,
+      0.357,
       0
      ]
     }
@@ -6604,6 +6605,13 @@
    "text": "Levam tudo",
    "position": "top",
    "size": 58
+  },
+  {
+   "startMs": 42651,
+   "endMs": 47853,
+   "text": "6 mil toneladas de lixo",
+   "position": "top",
+   "size": 44
   },
   {
    "startMs": 48053,
