@@ -14,8 +14,8 @@ Etapas: roteiro → voz → montagem (`episodes/<longo>/build_shorts.py`) → re
 | 2027-01-06 08:30 | guerra-dos-consoles-tectoy | ok | ok | ok | ok | https://youtu.be/EIlFcBsT7hU 2027-01-06 08:30 | enviado |
 | 2027-01-06 16:00 | mensagem-ao-espaco-voz | ok | ok | ok | ok | https://youtu.be/FDCarDzcJO8 2027-01-06 16:00 | enviado |
 | 2027-01-06 19:30 | mensagem-ao-espaco-apaixonada | ok | ok | ok | ok | https://youtu.be/E7uBbmezWoU 2027-01-06 19:30 | enviado |
-| 2027-01-06 22:00 | misterios-do-egito-porta | ok | ok | – | ok | –  | – |
-| 2027-01-07 08:30 | misterios-do-egito-charuto | ok | ok | – | ok | –  | – |
+| 2027-01-06 22:00 | misterios-do-egito-porta | ok | ok | ok | ok | https://youtu.be/GT6JIyDL05M 2027-01-06 22:00 | enviado |
+| 2027-01-07 08:30 | misterios-do-egito-charuto | ok | ok | ok | ok | https://youtu.be/ZgTTKwzwy-0 2027-01-07 08:30 | enviado |
 | 2027-01-07 11:30 | biblioteca-alexandria-reza | ok | ok | – | ok | –  | – |
 | 2027-01-07 16:00 | biblioteca-alexandria-carvao | ok | ok | – | ok | –  | – |
 | 2027-01-07 19:30 | torre-eiffel-vendida-venda | ok | ok | – | ok | –  | – |
