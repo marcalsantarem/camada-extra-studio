@@ -1,0 +1,3131 @@
+{
+ "slug": "biblioteca-alexandria-reza",
+ "title": "O livro de Arquimedes escondido debaixo de uma reza",
+ "formato": "documental",
+ "format": "vertical",
+ "longo": "biblioteca-alexandria",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 54560,
+ "audio": {
+  "narration": "episodes/biblioteca-alexandria-reza/audio/narration.mp3",
+  "captions": "episodes/biblioteca-alexandria-reza/audio/captions.json",
+  "ambience": "episodes/biblioteca-alexandria-reza/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_mystery",
+  "volume": 0.13
+ },
+ "burnedCaptions": true,
+ "emphasis": [
+  {
+   "word": "dois",
+   "color": "accent"
+  },
+  {
+   "word": "Raspa.",
+   "color": "primary"
+  },
+  {
+   "word": "Arquimedes.",
+   "color": "accent"
+  },
+  {
+   "word": "churrasco",
+   "color": "primary"
+  },
+  {
+   "word": "ouro,",
+   "color": "accent"
+  },
+  {
+   "word": "couro.",
+   "color": "primary"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "abre",
+   "sceneType": "photo",
+   "startMs": 0,
+   "endMs": 3789,
+   "image": "episodes/biblioteca-alexandria/imagens/arpal1.jpg",
+   "credit": {
+    "title": "Archimedes Palimpsest",
+    "author": "Matthew Kon",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Archimedes_Palimpsest.jpg"
+   },
+   "from": {
+    "x": 0.3,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.35,
+    "y": 0.5,
+    "scale": 1.3
+   }
+  },
+  {
+   "id": "dois",
+   "sceneType": "motion",
+   "startMs": 3789,
+   "endMs": 6035,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Rolagem",
+     "props": {
+      "valores": [
+       "0",
+       "2 mi"
+      ],
+      "em": [
+       70,
+       281
+      ],
+      "tamanho": 180,
+      "cor": "#E9B949"
+     },
+     "x": 0.5,
+     "y": 0.46,
+     "scale": 1.9
+    }
+   ]
+  },
+  {
+   "id": "monge",
+   "sceneType": "photo",
+   "startMs": 6035,
+   "endMs": 9689,
+   "image": "episodes/biblioteca-alexandria/imagens/monge1.jpg",
+   "credit": {
+    "title": "Tavernier Jean Mielot",
+    "author": "Jean Le Tavernier",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Tavernier_Jean_Mielot.jpg"
+   },
+   "from": {
+    "x": 0.55,
+    "y": 0.4,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "couro",
+   "sceneType": "photo",
+   "startMs": 9689,
+   "endMs": 11787,
+   "image": "episodes/biblioteca-alexandria/imagens/pergam1.jpg",
+   "credit": {
+    "title": "Parchment from goatskin",
+    "author": "Autor na página da imagem",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Parchment_from_goatskin.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.2
+   }
+  },
+  {
+   "id": "raspa",
+   "sceneType": "maquette",
+   "startMs": 11787,
+   "endMs": 16353,
+   "camera": [
+    {
+     "atMs": 11487,
+     "position": [
+      -0.619,
+      4.698,
+      6.606
+     ],
+     "target": [
+      0,
+      -0.157,
+      0
+     ]
+    },
+    {
+     "atMs": 16653,
+     "position": [
+      1.083,
+      4.115,
+      5.737
+     ],
+     "target": [
+      0,
+      -0.157,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      3.2,
+      0.06,
+      2.1
+     ],
+     "position": [
+      0,
+      0.1,
+      0
+     ],
+     "color": "#E0C58F"
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.008,
+      0.04
+     ],
+     "position": [
+      0,
+      0.135,
+      -0.8
+     ],
+     "color": "#5A3320",
+     "untilMs": 14355
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.008,
+      0.04
+     ],
+     "position": [
+      0,
+      0.135,
+      -0.5800000000000001
+     ],
+     "color": "#5A3320",
+     "untilMs": 14622
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.008,
+      0.04
+     ],
+     "position": [
+      0,
+      0.135,
+      -0.36000000000000004
+     ],
+     "color": "#5A3320",
+     "untilMs": 14888
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.008,
+      0.04
+     ],
+     "position": [
+      0,
+      0.135,
+      -0.14
+     ],
+     "color": "#5A3320",
+     "untilMs": 15154
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.008,
+      0.04
+     ],
+     "position": [
+      0,
+      0.135,
+      0.07999999999999996
+     ],
+     "color": "#5A3320",
+     "untilMs": 15421
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.008,
+      0.04
+     ],
+     "position": [
+      0,
+      0.135,
+      0.30000000000000004
+     ],
+     "color": "#5A3320",
+     "untilMs": 15687
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.008,
+      0.04
+     ],
+     "position": [
+      0,
+      0.135,
+      0.52
+     ],
+     "color": "#5A3320",
+     "untilMs": 15953
+    },
+    {
+     "type": "block",
+     "size": [
+      1.8199999999999998,
+      0.008,
+      0.04
+     ],
+     "position": [
+      0,
+      0.135,
+      0.74
+     ],
+     "color": "#5A3320",
+     "untilMs": 16220
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.006,
+      0.03
+     ],
+     "position": [
+      0,
+      0.134,
+      -0.8
+     ],
+     "color": "#CDAE74",
+     "fromMs": 14355
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.006,
+      0.03
+     ],
+     "position": [
+      0,
+      0.134,
+      -0.5800000000000001
+     ],
+     "color": "#CDAE74",
+     "fromMs": 14622
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.006,
+      0.03
+     ],
+     "position": [
+      0,
+      0.134,
+      -0.36000000000000004
+     ],
+     "color": "#CDAE74",
+     "fromMs": 14888
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.006,
+      0.03
+     ],
+     "position": [
+      0,
+      0.134,
+      -0.14
+     ],
+     "color": "#CDAE74",
+     "fromMs": 15154
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.006,
+      0.03
+     ],
+     "position": [
+      0,
+      0.134,
+      0.07999999999999996
+     ],
+     "color": "#CDAE74",
+     "fromMs": 15421
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.006,
+      0.03
+     ],
+     "position": [
+      0,
+      0.134,
+      0.30000000000000004
+     ],
+     "color": "#CDAE74",
+     "fromMs": 15687
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.006,
+      0.03
+     ],
+     "position": [
+      0,
+      0.134,
+      0.52
+     ],
+     "color": "#CDAE74",
+     "fromMs": 15953
+    },
+    {
+     "type": "block",
+     "size": [
+      1.8199999999999998,
+      0.006,
+      0.03
+     ],
+     "position": [
+      0,
+      0.134,
+      0.74
+     ],
+     "color": "#CDAE74",
+     "fromMs": 16220
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.03,
+      0.22
+     ],
+     "position": [
+      -0.2,
+      0.2,
+      -0.8
+     ],
+     "color": "#E8ECF2",
+     "moves": [
+      {
+       "atMs": 14070,
+       "position": [
+        -0.2,
+        0.2,
+        -0.8
+       ]
+      },
+      {
+       "atMs": 16543,
+       "position": [
+        0.2,
+        0.2,
+        0.7
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12,
+      0.09,
+      0.5
+     ],
+     "position": [
+      0.05,
+      0.25,
+      -0.6
+     ],
+     "color": "#6A4326",
+     "moves": [
+      {
+       "atMs": 14070,
+       "position": [
+        0.05,
+        0.25,
+        -0.6
+       ]
+      },
+      {
+       "atMs": 16543,
+       "position": [
+        0.45,
+        0.25,
+        0.9
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0.009,
+      1.7
+     ],
+     "position": [
+      -1.35,
+      0.145,
+      0
+     ],
+     "color": "#B8322B",
+     "fromMs": 17780
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0.009,
+      1.7
+     ],
+     "position": [
+      -1.02,
+      0.145,
+      0
+     ],
+     "color": "#17120E",
+     "fromMs": 17932
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0.009,
+      1.7
+     ],
+     "position": [
+      -0.6900000000000001,
+      0.145,
+      0
+     ],
+     "color": "#17120E",
+     "fromMs": 18084
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0.009,
+      1.7
+     ],
+     "position": [
+      -0.3600000000000001,
+      0.145,
+      0
+     ],
+     "color": "#17120E",
+     "fromMs": 18236
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0.009,
+      1.7
+     ],
+     "position": [
+      -0.030000000000000027,
+      0.145,
+      0
+     ],
+     "color": "#17120E",
+     "fromMs": 18389
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0.009,
+      1.7
+     ],
+     "position": [
+      0.30000000000000004,
+      0.145,
+      0
+     ],
+     "color": "#17120E",
+     "fromMs": 18541
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0.009,
+      1.7
+     ],
+     "position": [
+      0.6299999999999999,
+      0.145,
+      0
+     ],
+     "color": "#17120E",
+     "fromMs": 18693
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0.009,
+      1.7
+     ],
+     "position": [
+      0.96,
+      0.145,
+      0
+     ],
+     "color": "#17120E",
+     "fromMs": 18845
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0.009,
+      1.02
+     ],
+     "position": [
+      1.29,
+      0.145,
+      0
+     ],
+     "color": "#17120E",
+     "fromMs": 18997
+    },
+    {
+     "type": "light",
+     "position": [
+      0.4,
+      1.8,
+      1.2
+     ],
+     "color": "#FFD9A8",
+     "intensity": 1.2,
+     "distance": 4
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     4.4,
+     2.9
+    ],
+    "color": "#2A313B"
+   },
+   "mood": {
+    "key": "#FFD9A8",
+    "rim": "#9FB4F0",
+    "background": "#120F14",
+    "ambient": 0.35,
+    "angle": 0.7,
+    "focus": [
+     1.2,
+     0,
+     -1.0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 38,
+   "blur": 1.1
+  },
+  {
+   "id": "vira",
+   "sceneType": "maquette",
+   "startMs": 16353,
+   "endMs": 18916,
+   "camera": [
+    {
+     "atMs": 16053,
+     "position": [
+      3.416,
+      6.236,
+      6.253
+     ],
+     "target": [
+      0,
+      -0.176,
+      0
+     ]
+    },
+    {
+     "atMs": 19216,
+     "position": [
+      1.246,
+      5.467,
+      6.145
+     ],
+     "target": [
+      0,
+      -0.176,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      3.2,
+      0.06,
+      2.1
+     ],
+     "position": [
+      0,
+      0.1,
+      0
+     ],
+     "color": "#E0C58F"
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.008,
+      0.04
+     ],
+     "position": [
+      0,
+      0.135,
+      -0.8
+     ],
+     "color": "#5A3320",
+     "untilMs": 15520
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.008,
+      0.04
+     ],
+     "position": [
+      0,
+      0.135,
+      -0.5800000000000001
+     ],
+     "color": "#5A3320",
+     "untilMs": 15699
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.008,
+      0.04
+     ],
+     "position": [
+      0,
+      0.135,
+      -0.36000000000000004
+     ],
+     "color": "#5A3320",
+     "untilMs": 15879
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.008,
+      0.04
+     ],
+     "position": [
+      0,
+      0.135,
+      -0.14
+     ],
+     "color": "#5A3320",
+     "untilMs": 16058
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.008,
+      0.04
+     ],
+     "position": [
+      0,
+      0.135,
+      0.07999999999999996
+     ],
+     "color": "#5A3320",
+     "untilMs": 16238
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.008,
+      0.04
+     ],
+     "position": [
+      0,
+      0.135,
+      0.30000000000000004
+     ],
+     "color": "#5A3320",
+     "untilMs": 16417
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.008,
+      0.04
+     ],
+     "position": [
+      0,
+      0.135,
+      0.52
+     ],
+     "color": "#5A3320",
+     "untilMs": 16596
+    },
+    {
+     "type": "block",
+     "size": [
+      1.8199999999999998,
+      0.008,
+      0.04
+     ],
+     "position": [
+      0,
+      0.135,
+      0.74
+     ],
+     "color": "#5A3320",
+     "untilMs": 16776
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.006,
+      0.03
+     ],
+     "position": [
+      0,
+      0.134,
+      -0.8
+     ],
+     "color": "#CDAE74",
+     "fromMs": 15520
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.006,
+      0.03
+     ],
+     "position": [
+      0,
+      0.134,
+      -0.5800000000000001
+     ],
+     "color": "#CDAE74",
+     "fromMs": 15699
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.006,
+      0.03
+     ],
+     "position": [
+      0,
+      0.134,
+      -0.36000000000000004
+     ],
+     "color": "#CDAE74",
+     "fromMs": 15879
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.006,
+      0.03
+     ],
+     "position": [
+      0,
+      0.134,
+      -0.14
+     ],
+     "color": "#CDAE74",
+     "fromMs": 16058
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.006,
+      0.03
+     ],
+     "position": [
+      0,
+      0.134,
+      0.07999999999999996
+     ],
+     "color": "#CDAE74",
+     "fromMs": 16238
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.006,
+      0.03
+     ],
+     "position": [
+      0,
+      0.134,
+      0.30000000000000004
+     ],
+     "color": "#CDAE74",
+     "fromMs": 16417
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.006,
+      0.03
+     ],
+     "position": [
+      0,
+      0.134,
+      0.52
+     ],
+     "color": "#CDAE74",
+     "fromMs": 16596
+    },
+    {
+     "type": "block",
+     "size": [
+      1.8199999999999998,
+      0.006,
+      0.03
+     ],
+     "position": [
+      0,
+      0.134,
+      0.74
+     ],
+     "color": "#CDAE74",
+     "fromMs": 16776
+    },
+    {
+     "type": "block",
+     "size": [
+      0.5,
+      0.03,
+      0.22
+     ],
+     "position": [
+      -0.2,
+      0.2,
+      -0.8
+     ],
+     "color": "#E8ECF2",
+     "moves": [
+      {
+       "atMs": 15328,
+       "position": [
+        -0.2,
+        0.2,
+        -0.8
+       ]
+      },
+      {
+       "atMs": 16994,
+       "position": [
+        0.2,
+        0.2,
+        0.7
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12,
+      0.09,
+      0.5
+     ],
+     "position": [
+      0.05,
+      0.25,
+      -0.6
+     ],
+     "color": "#6A4326",
+     "moves": [
+      {
+       "atMs": 15328,
+       "position": [
+        0.05,
+        0.25,
+        -0.6
+       ]
+      },
+      {
+       "atMs": 16994,
+       "position": [
+        0.45,
+        0.25,
+        0.9
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0.009,
+      1.7
+     ],
+     "position": [
+      -1.35,
+      0.145,
+      0
+     ],
+     "color": "#B8322B",
+     "fromMs": 17827
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0.009,
+      1.7
+     ],
+     "position": [
+      -1.02,
+      0.145,
+      0
+     ],
+     "color": "#17120E",
+     "fromMs": 17929
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0.009,
+      1.7
+     ],
+     "position": [
+      -0.6900000000000001,
+      0.145,
+      0
+     ],
+     "color": "#17120E",
+     "fromMs": 18032
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0.009,
+      1.7
+     ],
+     "position": [
+      -0.3600000000000001,
+      0.145,
+      0
+     ],
+     "color": "#17120E",
+     "fromMs": 18134
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0.009,
+      1.7
+     ],
+     "position": [
+      -0.030000000000000027,
+      0.145,
+      0
+     ],
+     "color": "#17120E",
+     "fromMs": 18237
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0.009,
+      1.7
+     ],
+     "position": [
+      0.30000000000000004,
+      0.145,
+      0
+     ],
+     "color": "#17120E",
+     "fromMs": 18339
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0.009,
+      1.7
+     ],
+     "position": [
+      0.6299999999999999,
+      0.145,
+      0
+     ],
+     "color": "#17120E",
+     "fromMs": 18442
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0.009,
+      1.7
+     ],
+     "position": [
+      0.96,
+      0.145,
+      0
+     ],
+     "color": "#17120E",
+     "fromMs": 18544
+    },
+    {
+     "type": "block",
+     "size": [
+      0.028,
+      0.009,
+      1.02
+     ],
+     "position": [
+      1.29,
+      0.145,
+      0
+     ],
+     "color": "#17120E",
+     "fromMs": 18647
+    },
+    {
+     "type": "light",
+     "position": [
+      0.4,
+      1.8,
+      1.2
+     ],
+     "color": "#FFD9A8",
+     "intensity": 1.2,
+     "distance": 4
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     4.4,
+     2.9
+    ],
+    "color": "#2A313B"
+   },
+   "mood": {
+    "key": "#FFD9A8",
+    "rim": "#9FB4F0",
+    "background": "#120F14",
+    "ambient": 0.35,
+    "angle": 0.7,
+    "focus": [
+     1.2,
+     0,
+     -1.0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 38,
+   "blur": 1.1
+  },
+  {
+   "id": "arq",
+   "sceneType": "photo",
+   "startMs": 18916,
+   "endMs": 21268,
+   "image": "episodes/biblioteca-alexandria/imagens/arq1.jpg",
+   "credit": {
+    "title": "Domenico-Fetti Archimedes 1620",
+    "author": "Domenico Fetti",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Domenico-Fetti_Archimedes_1620.jpg"
+   },
+   "from": {
+    "x": 0.6,
+    "y": 0.3,
+    "scale": 1.02
+   },
+   "to": {
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "truque",
+   "sceneType": "maquette",
+   "startMs": 21268,
+   "endMs": 24870,
+   "camera": [
+    {
+     "atMs": 20968,
+     "position": [
+      -1.722,
+      1.677,
+      9.264
+     ],
+     "target": [
+      0,
+      0.735,
+      0
+     ]
+    },
+    {
+     "atMs": 25170,
+     "position": [
+      0.796,
+      1.564,
+      8.254
+     ],
+     "target": [
+      0,
+      0.735,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      1.7,
+      0.07
+     ],
+     "position": [
+      0,
+      0.87,
+      0
+     ],
+     "color": "#C9A24B",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.35,
+      0.07,
+      0.42
+     ],
+     "position": [
+      0,
+      0.06,
+      0
+     ],
+     "color": "#8A6A2A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      2.6,
+      0.06,
+      0.08
+     ],
+     "position": [
+      0,
+      1.72,
+      0
+     ],
+     "color": "#E9B949",
+     "tilt": [
+      {
+       "atMs": 10322,
+       "value": 0.16
+      },
+      {
+       "atMs": 23280,
+       "value": 0.16
+      },
+      {
+       "atMs": 24122,
+       "value": 0
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.008,
+      0.75,
+      0.008
+     ],
+     "position": [
+      -1.45,
+      1.32,
+      0
+     ],
+     "color": "#E9E4D4",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 11210,
+       "position": [
+        -1.45,
+        1.12,
+        0
+       ]
+      },
+      {
+       "atMs": 23280,
+       "position": [
+        -1.45,
+        1.12,
+        0
+       ]
+      },
+      {
+       "atMs": 24122,
+       "position": [
+        -1.45,
+        1.32,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.008,
+      0.75,
+      0.008
+     ],
+     "position": [
+      -0.95,
+      1.32,
+      0
+     ],
+     "color": "#E9E4D4",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 11210,
+       "position": [
+        -0.95,
+        1.12,
+        0
+       ]
+      },
+      {
+       "atMs": 23280,
+       "position": [
+        -0.95,
+        1.12,
+        0
+       ]
+      },
+      {
+       "atMs": 24122,
+       "position": [
+        -0.95,
+        1.32,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.36,
+      0.04,
+      0.3
+     ],
+     "position": [
+      -1.2,
+      0.95,
+      0
+     ],
+     "color": "#C9A24B",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 11210,
+       "position": [
+        -1.2,
+        0.75,
+        0
+       ]
+      },
+      {
+       "atMs": 23280,
+       "position": [
+        -1.2,
+        0.75,
+        0
+       ]
+      },
+      {
+       "atMs": 24122,
+       "position": [
+        -1.2,
+        0.95,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.26,
+      0,
+      0
+     ],
+     "position": [
+      -1.2,
+      1.22,
+      0
+     ],
+     "color": "#4C8FD6",
+     "shape": "sphere",
+     "moves": [
+      {
+       "atMs": 11210,
+       "position": [
+        -1.2,
+        1.02,
+        0
+       ]
+      },
+      {
+       "atMs": 23280,
+       "position": [
+        -1.2,
+        1.02,
+        0
+       ]
+      },
+      {
+       "atMs": 24122,
+       "position": [
+        -1.2,
+        1.22,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.008,
+      0.75,
+      0.008
+     ],
+     "position": [
+      0.95,
+      1.32,
+      0
+     ],
+     "color": "#E9E4D4",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 11210,
+       "position": [
+        0.95,
+        1.52,
+        0
+       ]
+      },
+      {
+       "atMs": 23280,
+       "position": [
+        0.95,
+        1.52,
+        0
+       ]
+      },
+      {
+       "atMs": 24122,
+       "position": [
+        0.95,
+        1.32,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.008,
+      0.75,
+      0.008
+     ],
+     "position": [
+      1.45,
+      1.32,
+      0
+     ],
+     "color": "#E9E4D4",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 11210,
+       "position": [
+        1.45,
+        1.52,
+        0
+       ]
+      },
+      {
+       "atMs": 23280,
+       "position": [
+        1.45,
+        1.52,
+        0
+       ]
+      },
+      {
+       "atMs": 24122,
+       "position": [
+        1.45,
+        1.32,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.36,
+      0.04,
+      0.3
+     ],
+     "position": [
+      1.2,
+      0.95,
+      0
+     ],
+     "color": "#C9A24B",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 11210,
+       "position": [
+        1.2,
+        1.15,
+        0
+       ]
+      },
+      {
+       "atMs": 23280,
+       "position": [
+        1.2,
+        1.15,
+        0
+       ]
+      },
+      {
+       "atMs": 24122,
+       "position": [
+        1.2,
+        0.95,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0,
+      0.5,
+      0.26
+     ],
+     "position": [
+      1.2,
+      1.22,
+      0
+     ],
+     "color": "#D3342B",
+     "shape": "cylinder",
+     "moves": [
+      {
+       "atMs": 11210,
+       "position": [
+        1.2,
+        1.42,
+        0
+       ]
+      },
+      {
+       "atMs": 23280,
+       "position": [
+        1.2,
+        1.42,
+        0
+       ]
+      },
+      {
+       "atMs": 24122,
+       "position": [
+        1.2,
+        1.22,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      2.0,
+      1.6
+     ],
+     "color": "#FFD9A8",
+     "intensity": 6,
+     "distance": 5
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     4.6,
+     2.6
+    ],
+    "color": "#2A313B"
+   },
+   "mood": {
+    "key": "#FFD9A8",
+    "rim": "#9FB4F0",
+    "background": "#120F14",
+    "ambient": 0.55,
+    "angle": 0.7
+   },
+   "reconstruction": true,
+   "fov": 38,
+   "blur": 1.1
+  },
+  {
+   "id": "unica",
+   "sceneType": "photo",
+   "startMs": 24870,
+   "endMs": 27656,
+   "image": "episodes/biblioteca-alexandria/imagens/arpal1.jpg",
+   "credit": {
+    "title": "Archimedes Palimpsest",
+    "author": "Matthew Kon",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Archimedes_Palimpsest.jpg"
+   },
+   "from": {
+    "x": 0.72,
+    "y": 0.4,
+    "scale": 1.6
+   },
+   "to": {
+    "x": 0.68,
+    "y": 0.6,
+    "scale": 1.75
+   },
+   "look": "sepia"
+  },
+  {
+   "id": "churrasco",
+   "sceneType": "maquette",
+   "startMs": 27656,
+   "endMs": 33577,
+   "camera": [
+    {
+     "atMs": 27356,
+     "position": [
+      -1.0,
+      1.9,
+      8.6
+     ],
+     "target": [
+      0,
+      1.75,
+      0
+     ]
+    },
+    {
+     "atMs": 33877,
+     "position": [
+      0.7,
+      1.7,
+      7.4
+     ],
+     "target": [
+      0,
+      1.75,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      2.7,
+      1.75,
+      0.3
+     ],
+     "position": [
+      0,
+      1.95,
+      0
+     ],
+     "color": "#3A2A1E"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.2,
+      1.0,
+      0.5
+     ],
+     "position": [
+      0,
+      0.52,
+      0
+     ],
+     "color": "#6B4A2C"
+    },
+    {
+     "type": "panel",
+     "text": "CASAMENTO",
+     "position": [
+      0,
+      1.95,
+      0.17
+     ],
+     "width": 2.4,
+     "height": 1.4,
+     "px": 90,
+     "background": "#2B4A6B",
+     "border": true,
+     "untilMs": 28809
+    },
+    {
+     "type": "panel",
+     "text": "CHURRASCO",
+     "position": [
+      0,
+      1.95,
+      0.19
+     ],
+     "width": 2.4,
+     "height": 1.4,
+     "px": 90,
+     "background": "#8E2B2B",
+     "border": true,
+     "fromMs": 28809
+    },
+    {
+     "type": "host",
+     "variant": "padrao",
+     "position": [
+      0.95,
+      0.02,
+      1.3
+     ],
+     "poses": [
+      {
+       "atMs": 0,
+       "pose": "apontando"
+      },
+      {
+       "atMs": 28809,
+       "pose": "em_panico"
+      }
+     ],
+     "scale": 0.6
+    }
+   ],
+   "fov": 38
+  },
+  {
+   "id": "santos",
+   "sceneType": "maquette",
+   "startMs": 33577,
+   "endMs": 39128,
+   "camera": [
+    {
+     "atMs": 33277,
+     "position": [
+      -0.601,
+      1.285,
+      4.608
+     ],
+     "target": [
+      0,
+      0.82,
+      0
+     ]
+    },
+    {
+     "atMs": 39428,
+     "position": [
+      0.612,
+      1.229,
+      4.043
+     ],
+     "target": [
+      0,
+      0.82,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      2.0,
+      2.0,
+      0.06
+     ],
+     "position": [
+      0,
+      1.05,
+      0
+     ],
+     "color": "#CDAE74"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      1.7,
+      0.01
+     ],
+     "position": [
+      -0.85,
+      1.05,
+      0.035
+     ],
+     "color": "#5A3B24"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      1.7,
+      0.01
+     ],
+     "position": [
+      -0.6799999999999999,
+      1.05,
+      0.035
+     ],
+     "color": "#5A3B24"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      1.7,
+      0.01
+     ],
+     "position": [
+      -0.51,
+      1.05,
+      0.035
+     ],
+     "color": "#5A3B24"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      1.7,
+      0.01
+     ],
+     "position": [
+      -0.33999999999999997,
+      1.05,
+      0.035
+     ],
+     "color": "#5A3B24"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      1.7,
+      0.01
+     ],
+     "position": [
+      -0.16999999999999993,
+      1.05,
+      0.035
+     ],
+     "color": "#5A3B24"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      1.7,
+      0.01
+     ],
+     "position": [
+      1.1102230246251565e-16,
+      1.05,
+      0.035
+     ],
+     "color": "#5A3B24"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      1.7,
+      0.01
+     ],
+     "position": [
+      0.17000000000000004,
+      1.05,
+      0.035
+     ],
+     "color": "#5A3B24"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      1.7,
+      0.01
+     ],
+     "position": [
+      0.3400000000000002,
+      1.05,
+      0.035
+     ],
+     "color": "#5A3B24"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      1.7,
+      0.01
+     ],
+     "position": [
+      0.5100000000000001,
+      1.05,
+      0.035
+     ],
+     "color": "#5A3B24"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      1.7,
+      0.01
+     ],
+     "position": [
+      0.68,
+      1.05,
+      0.035
+     ],
+     "color": "#5A3B24"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      1.7,
+      0.01
+     ],
+     "position": [
+      0.8500000000000002,
+      1.05,
+      0.035
+     ],
+     "color": "#5A3B24"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.35,
+      1.75,
+      0.02
+     ],
+     "position": [
+      0,
+      1.05,
+      0.05
+     ],
+     "color": "#E9B949",
+     "glow": 0.35,
+     "fromMs": 34821
+    },
+    {
+     "type": "block",
+     "size": [
+      0.3,
+      0.02,
+      0.3
+     ],
+     "position": [
+      0,
+      1.5,
+      0.07
+     ],
+     "color": "#FFE08A",
+     "shape": "cylinder",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 1.5707963267948966
+      }
+     ],
+     "rotationY": 1.5707963267948966,
+     "glow": 0.5,
+     "fromMs": 34821
+    },
+    {
+     "type": "block",
+     "size": [
+      0.17,
+      0.03,
+      0.17
+     ],
+     "position": [
+      0,
+      1.47,
+      0.085
+     ],
+     "color": "#A9714A",
+     "shape": "cylinder",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 1.5707963267948966
+      }
+     ],
+     "rotationY": 1.5707963267948966,
+     "fromMs": 34821
+    },
+    {
+     "type": "block",
+     "size": [
+      0.16,
+      0.85,
+      0.42
+     ],
+     "position": [
+      0,
+      0.72,
+      0.1
+     ],
+     "color": "#8E1F1A",
+     "shape": "cylinder",
+     "fromMs": 34821
+    },
+    {
+     "type": "block",
+     "size": [
+      0.26,
+      0.34,
+      0.06
+     ],
+     "position": [
+      0.18,
+      0.85,
+      0.5
+     ],
+     "color": "#2F5E8A",
+     "fromMs": 34821
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      0,
+      0
+     ],
+     "position": [
+      -0.06,
+      1.5,
+      0.115
+     ],
+     "color": "#17181C",
+     "shape": "sphere",
+     "fromMs": 34821
+    },
+    {
+     "type": "block",
+     "size": [
+      0.02,
+      0,
+      0
+     ],
+     "position": [
+      0.06,
+      1.5,
+      0.115
+     ],
+     "color": "#17181C",
+     "shape": "sphere",
+     "fromMs": 34821
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      1.9,
+      1.5
+     ],
+     "color": "#FFD9A8",
+     "intensity": 4,
+     "distance": 4
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     4.2,
+     2.4
+    ],
+    "color": "#2A313B"
+   },
+   "mood": {
+    "key": "#FFD9A8",
+    "rim": "#9FB4F0",
+    "background": "#120F14",
+    "ambient": 0.55,
+    "angle": 0.7
+   },
+   "reconstruction": true,
+   "fov": 38,
+   "blur": 1.1
+  },
+  {
+   "id": "slac",
+   "sceneType": "photo",
+   "startMs": 39128,
+   "endMs": 42624,
+   "image": "episodes/biblioteca-alexandria/imagens/slac.jpg",
+   "credit": {
+    "title": "SLAC aerial",
+    "author": "Dicklyon",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:SLAC_aerial.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.6,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "raiox",
+   "sceneType": "maquette",
+   "startMs": 42624,
+   "endMs": 46257,
+   "camera": [
+    {
+     "atMs": 42324,
+     "position": [
+      -0.675,
+      1.302,
+      6.107
+     ],
+     "target": [
+      0,
+      0.612,
+      0
+     ]
+    },
+    {
+     "atMs": 46557,
+     "position": [
+      0.915,
+      1.219,
+      5.329
+     ],
+     "target": [
+      0,
+      0.612,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      2.2,
+      1.35,
+      0.04
+     ],
+     "position": [
+      0,
+      0.85,
+      0
+     ],
+     "color": "#D9B44A",
+     "glow": 0.15
+    },
+    {
+     "type": "block",
+     "size": [
+      1.7,
+      0.035,
+      0.012
+     ],
+     "position": [
+      0,
+      1.36,
+      0.032
+     ],
+     "color": "#FF6A3A",
+     "glow": 1.3,
+     "fromMs": 43078
+    },
+    {
+     "type": "block",
+     "size": [
+      1.7,
+      0.035,
+      0.012
+     ],
+     "position": [
+      0,
+      1.2100000000000002,
+      0.032
+     ],
+     "color": "#FF6A3A",
+     "glow": 1.3,
+     "fromMs": 43441
+    },
+    {
+     "type": "block",
+     "size": [
+      1.7,
+      0.035,
+      0.012
+     ],
+     "position": [
+      0,
+      1.06,
+      0.032
+     ],
+     "color": "#FF6A3A",
+     "glow": 1.3,
+     "fromMs": 43805
+    },
+    {
+     "type": "block",
+     "size": [
+      1.7,
+      0.035,
+      0.012
+     ],
+     "position": [
+      0,
+      0.9100000000000001,
+      0.032
+     ],
+     "color": "#FF6A3A",
+     "glow": 1.3,
+     "fromMs": 44168
+    },
+    {
+     "type": "block",
+     "size": [
+      1.7,
+      0.035,
+      0.012
+     ],
+     "position": [
+      0,
+      0.7600000000000001,
+      0.032
+     ],
+     "color": "#FF6A3A",
+     "glow": 1.3,
+     "fromMs": 44531
+    },
+    {
+     "type": "block",
+     "size": [
+      1.7,
+      0.035,
+      0.012
+     ],
+     "position": [
+      0,
+      0.6100000000000001,
+      0.032
+     ],
+     "color": "#FF6A3A",
+     "glow": 1.3,
+     "fromMs": 44895
+    },
+    {
+     "type": "block",
+     "size": [
+      1.7,
+      0.035,
+      0.012
+     ],
+     "position": [
+      0,
+      0.4600000000000002,
+      0.032
+     ],
+     "color": "#FF6A3A",
+     "glow": 1.3,
+     "fromMs": 45258
+    },
+    {
+     "type": "block",
+     "size": [
+      1.02,
+      0.035,
+      0.012
+     ],
+     "position": [
+      0,
+      0.31000000000000005,
+      0.032
+     ],
+     "color": "#FF6A3A",
+     "glow": 1.3,
+     "fromMs": 45621
+    },
+    {
+     "type": "block",
+     "size": [
+      0.05,
+      1.5,
+      0.05
+     ],
+     "position": [
+      -1.1,
+      0.85,
+      0.12
+     ],
+     "color": "#8FE3FF",
+     "glow": 2.4,
+     "moves": [
+      {
+       "atMs": 42624,
+       "position": [
+        -1.1,
+        0.85,
+        0.12
+       ]
+      },
+      {
+       "atMs": 46257,
+       "position": [
+        1.1,
+        0.85,
+        0.12
+       ]
+      },
+      {
+       "atMs": 48437,
+       "position": [
+        -1.1,
+        0.85,
+        0.12
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12,
+      1.6,
+      0.12
+     ],
+     "position": [
+      -1.25,
+      0.8,
+      -0.1
+     ],
+     "color": "#8A8F99"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12,
+      1.6,
+      0.12
+     ],
+     "position": [
+      1.25,
+      0.8,
+      -0.1
+     ],
+     "color": "#8A8F99"
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     4.2,
+     2.6
+    ],
+    "color": "#2A313B"
+   },
+   "mood": {
+    "key": "#A8BEE8",
+    "rim": "#6E8AC4",
+    "background": "#0C1420",
+    "ambient": 0.95,
+    "angle": 0.75,
+    "focus": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 38,
+   "blur": 1.1
+  },
+  {
+   "id": "aparece",
+   "sceneType": "photo",
+   "startMs": 46257,
+   "endMs": 48206,
+   "image": "episodes/biblioteca-alexandria/imagens/arpal4.jpg",
+   "credit": {
+    "title": "ArPalimTyp2",
+    "author": "The Walters Museum",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:ArPalimTyp2.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.3
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.05
+   }
+  },
+  {
+   "id": "unico",
+   "sceneType": "maquette",
+   "startMs": 48206,
+   "endMs": 51285,
+   "camera": [
+    {
+     "atMs": 47906,
+     "position": [
+      -0.806,
+      1.16,
+      4.995
+     ],
+     "target": [
+      0,
+      0.654,
+      0
+     ]
+    },
+    {
+     "atMs": 51585,
+     "position": [
+      0.533,
+      1.099,
+      4.421
+     ],
+     "target": [
+      0,
+      0.654,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      1.8,
+      0.05,
+      0.7
+     ],
+     "position": [
+      0,
+      0.5,
+      0.5
+     ],
+     "color": "#6B4830"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.48,
+      0.03
+     ],
+     "position": [
+      -0.8200000000000001,
+      0.25,
+      0.23000000000000004
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.48,
+      0.03
+     ],
+     "position": [
+      -0.8200000000000001,
+      0.25,
+      0.77
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.48,
+      0.03
+     ],
+     "position": [
+      0.8200000000000001,
+      0.25,
+      0.23000000000000004
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.48,
+      0.03
+     ],
+     "position": [
+      0.8200000000000001,
+      0.25,
+      0.77
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.7,
+      0.1,
+      0.5
+     ],
+     "position": [
+      -0.4,
+      0.59,
+      0.5
+     ],
+     "color": "#6B4326"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12,
+      0.8960000000000001,
+      0.30400000000000005
+     ],
+     "position": [
+      0,
+      0.4680000000000001,
+      -0.1
+     ],
+     "color": "#5A4632",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.18400000000000002,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      1.076,
+      -0.1
+     ],
+     "color": "#B9835C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.19,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      1.09,
+      -0.14
+     ],
+     "color": "#5A4632",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.13,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      1.06,
+      -0.0
+     ],
+     "color": "#B9835C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.03,
+      0.07
+     ],
+     "position": [
+      0.45,
+      0.56,
+      0.5
+     ],
+     "color": "#E9B949",
+     "shape": "cylinder",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 1.5707963267948966
+      }
+     ],
+     "rotationY": 1.5707963267948966,
+     "glow": 0.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.03,
+      0.07
+     ],
+     "position": [
+      0.5700000000000001,
+      0.56,
+      0.5
+     ],
+     "color": "#E9B949",
+     "shape": "cylinder",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 1.5707963267948966
+      }
+     ],
+     "rotationY": 1.5707963267948966,
+     "glow": 0.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.03,
+      0.07
+     ],
+     "position": [
+      0.69,
+      0.56,
+      0.5
+     ],
+     "color": "#E9B949",
+     "shape": "cylinder",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 1.5707963267948966
+      }
+     ],
+     "rotationY": 1.5707963267948966,
+     "glow": 0.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.03,
+      0.07
+     ],
+     "position": [
+      0.45,
+      0.5950000000000001,
+      0.5
+     ],
+     "color": "#E9B949",
+     "shape": "cylinder",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 1.5707963267948966
+      }
+     ],
+     "rotationY": 1.5707963267948966,
+     "glow": 0.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.03,
+      0.07
+     ],
+     "position": [
+      0.5700000000000001,
+      0.5950000000000001,
+      0.5
+     ],
+     "color": "#E9B949",
+     "shape": "cylinder",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 1.5707963267948966
+      }
+     ],
+     "rotationY": 1.5707963267948966,
+     "glow": 0.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.03,
+      0.07
+     ],
+     "position": [
+      0.69,
+      0.5950000000000001,
+      0.5
+     ],
+     "color": "#E9B949",
+     "shape": "cylinder",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 1.5707963267948966
+      }
+     ],
+     "rotationY": 1.5707963267948966,
+     "glow": 0.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.03,
+      0.07
+     ],
+     "position": [
+      0.45,
+      0.6300000000000001,
+      0.5
+     ],
+     "color": "#E9B949",
+     "shape": "cylinder",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 1.5707963267948966
+      }
+     ],
+     "rotationY": 1.5707963267948966,
+     "glow": 0.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.03,
+      0.07
+     ],
+     "position": [
+      0.5700000000000001,
+      0.6300000000000001,
+      0.5
+     ],
+     "color": "#E9B949",
+     "shape": "cylinder",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 1.5707963267948966
+      }
+     ],
+     "rotationY": 1.5707963267948966,
+     "glow": 0.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.03,
+      0.07
+     ],
+     "position": [
+      0.69,
+      0.6300000000000001,
+      0.5
+     ],
+     "color": "#E9B949",
+     "shape": "cylinder",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 1.5707963267948966
+      }
+     ],
+     "rotationY": 1.5707963267948966,
+     "glow": 0.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.16,
+      0.26,
+      0.1
+     ],
+     "position": [
+      0.55,
+      0.7,
+      0.25
+     ],
+     "color": "#8A5B34",
+     "shape": "cylinder"
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      1.9,
+      1.6
+     ],
+     "color": "#FFD9A8",
+     "intensity": 6,
+     "distance": 4
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     4.6,
+     2.8
+    ],
+    "color": "#2A313B"
+   },
+   "mood": {
+    "key": "#FFD9A8",
+    "rim": "#9FB4F0",
+    "background": "#120F14",
+    "ambient": 0.55,
+    "angle": 0.7
+   },
+   "reconstruction": true,
+   "fov": 38,
+   "blur": 1.1
+  },
+  {
+   "id": "fim",
+   "sceneType": "photo",
+   "startMs": 51285,
+   "endMs": 54560,
+   "image": "episodes/biblioteca-alexandria/imagens/arpal1.jpg",
+   "credit": {
+    "title": "Archimedes Palimpsest",
+    "author": "Matthew Kon",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Archimedes_Palimpsest.jpg"
+   },
+   "from": {
+    "x": 0.35,
+    "y": 0.5,
+    "scale": 1.3
+   },
+   "to": {
+    "x": 0.3,
+    "y": 0.5,
+    "scale": 1.05
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 0,
+   "endMs": 3669,
+   "text": "Um livro de orações",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 3869,
+   "endMs": 5915,
+   "text": "Dólares",
+   "position": "top",
+   "eyebrow": "Vendido por",
+   "size": 58
+  },
+  {
+   "startMs": 6115,
+   "endMs": 9569,
+   "text": "Falta material",
+   "position": "top",
+   "eyebrow": "Quase 800 anos atrás",
+   "size": 58
+  },
+  {
+   "startMs": 9769,
+   "endMs": 11667,
+   "text": "Couro é caro",
+   "position": "top",
+   "size": 58
+  },
+  {
+   "startMs": 11867,
+   "endMs": 16233,
+   "text": "Raspa um livro velho",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 16433,
+   "endMs": 18796,
+   "text": "E escreve por cima",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 18996,
+   "endMs": 21148,
+   "text": "Arquimedes",
+   "position": "top",
+   "eyebrow": "O livro velho era de",
+   "size": 58
+  },
+  {
+   "startMs": 21348,
+   "endMs": 24750,
+   "text": "O truque dele",
+   "position": "top",
+   "size": 58
+  },
+  {
+   "startMs": 24950,
+   "endMs": 27536,
+   "text": "Cópia única no mundo",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 27736,
+   "endMs": 33457,
+   "text": "Gravou por cima",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 33657,
+   "endMs": 39008,
+   "text": "Santos falsos, em ouro",
+   "position": "top",
+   "size": 44
+  },
+  {
+   "startMs": 39208,
+   "endMs": 42504,
+   "text": "Acelerador de partículas",
+   "position": "top",
+   "size": 44
+  },
+  {
+   "startMs": 42704,
+   "endMs": 46137,
+   "text": "Acha o ferro da tinta",
+   "position": "top",
+   "eyebrow": "Raio X",
+   "size": 44
+  },
+  {
+   "startMs": 46337,
+   "endMs": 48086,
+   "text": "O texto escondido",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 48286,
+   "endMs": 51165,
+   "text": "Só sobrou esta",
+   "position": "top",
+   "size": 58
+  },
+  {
+   "startMs": 52482,
+   "endMs": 54560,
+   "text": "15 de janeiro",
+   "position": "top",
+   "eyebrow": "Vídeo completo",
+   "size": 56
+  }
+ ],
+ "sounds": [
+  {
+   "id": "impacto",
+   "atMs": 0
+  },
+  {
+   "id": "clique",
+   "atMs": 3989
+  },
+  {
+   "id": "passagem",
+   "atMs": 6035
+  },
+  {
+   "id": "toque",
+   "atMs": 9689
+  },
+  {
+   "id": "passagem",
+   "atMs": 11787
+  },
+  {
+   "id": "passagem",
+   "atMs": 16353
+  },
+  {
+   "id": "impacto",
+   "atMs": 19116
+  },
+  {
+   "id": "toque",
+   "atMs": 21268
+  },
+  {
+   "id": "clique",
+   "atMs": 24870
+  },
+  {
+   "id": "carimbo",
+   "atMs": 28809
+  },
+  {
+   "id": "toque",
+   "atMs": 33577
+  },
+  {
+   "id": "passagem",
+   "atMs": 39128
+  },
+  {
+   "id": "subida",
+   "atMs": 42624
+  },
+  {
+   "id": "impacto",
+   "atMs": 46257
+  },
+  {
+   "id": "clique",
+   "atMs": 48206
+  },
+  {
+   "id": "toque",
+   "atMs": 51285
+  }
+ ]
+}

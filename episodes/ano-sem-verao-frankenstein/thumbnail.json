@@ -1,0 +1,60 @@
+{
+ "slug": "ano-sem-verao-frankenstein",
+ "subject": "FRANKENSTEIN",
+ "videoTitle": "O Frankenstein nasceu porque choveu nas férias",
+ "promise": "gatilho: contraste; arquétipo: origem inesperada",
+ "storyboard": "episodes/ano-sem-verao-frankenstein/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: contraste; arquétipo: origem inesperada",
+   "background": {
+    "kind": "image",
+    "src": "episodes/ano-sem-verao/imagens/capa_s_frankenstein.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "FÉRIAS",
+     "color": "surface"
+    },
+    {
+     "text": "RUINS",
+     "color": "accent",
+     "scale": 1.35
+    }
+   ],
+   "tag": {
+    "text": "ASSIM NASCEU FRANKENSTEIN"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "padrao",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

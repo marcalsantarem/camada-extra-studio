@@ -1,0 +1,60 @@
+{
+ "slug": "misterios-do-egito-porta",
+ "subject": "PIRÂMIDE",
+ "videoTitle": "A portinha dentro da Grande Pirâmide",
+ "promise": "gatilho: mistério; arquétipo: lugar proibido",
+ "storyboard": "episodes/misterios-do-egito-porta/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: mistério; arquétipo: lugar proibido",
+   "background": {
+    "kind": "image",
+    "src": "episodes/misterios-do-egito/imagens/capa_s_porta.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "QUEM",
+     "color": "surface"
+    },
+    {
+     "text": "ABRE?",
+     "color": "accent",
+     "scale": 1.35
+    }
+   ],
+   "tag": {
+    "text": "PORTA NA PIRÂMIDE"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "explorador",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

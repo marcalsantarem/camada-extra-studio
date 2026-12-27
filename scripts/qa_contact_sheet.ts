@@ -19,7 +19,7 @@ const ROOT = resolve(import.meta.dirname, "..");
 const args = process.argv.slice(2);
 const slug = args[0];
 if (!slug) {
-  console.error("uso: npx tsx scripts/qa_contact_sheet.ts <slug> [--every 1000] [--at ms,ms] [--safe] [--cols 6] [--cego]");
+  console.error("uso: npx tsx scripts/qa_contact_sheet.ts <slug> [--every 1000] [--at ms,ms] [--safe] [--cols 6] [--cego] [--cenas] [--scale 0.5]");
   process.exit(2);
 }
 const opt = (name: string) => {
@@ -39,7 +39,9 @@ const sb = documental ? Documental.parse(raw) : Storyboard.parse(raw);
 const fps = sb.fps;
 
 let times: number[];
-if (opt("--at")) times = opt("--at")!.split(",").map(Number);
+// --cenas: um quadro por cena (a 65% dela), dois nas cenas com mais de 4,5 s. --scale 0.5: quadros menores, bem mais rápido
+if (args.includes("--cenas")) times = sb.scenes.flatMap((s) => (s.endMs - s.startMs > 4500 ? [0.3, 0.85] : [0.65]).map((q) => Math.round(s.startMs + q * (s.endMs - s.startMs))));
+else if (opt("--at")) times = opt("--at")!.split(",").map(Number);
 else {
   times = [];
   for (let t = Math.min(250, sb.durationMs / 2); t < sb.durationMs; t += every) times.push(Math.round(t));
@@ -66,7 +68,7 @@ for (const [i, ms] of times.entries()) {
   const frame = Math.min(composition.durationInFrames - 1, Math.round((ms / 1000) * fps));
   const scene = sb.scenes.find((s) => ms >= s.startMs && ms < s.endMs);
   const file = resolve(framesDir, `${String(i).padStart(3, "0")}_${ms}.jpg`);
-  await renderStill({ serveUrl, composition, frame, output: file, inputProps, chromiumOptions, browserExecutable, imageFormat: "jpeg", jpegQuality: 85 });
+  await renderStill({ serveUrl, composition, frame, output: file, inputProps, chromiumOptions, browserExecutable, imageFormat: "jpeg", jpegQuality: 85, scale: Number(opt("--scale") ?? 1) });
   index.push({ ms, frame, scene: `${scene?.sceneType}:${scene?.id}`, file });
   process.stdout.write(`\r🖼  ${i + 1}/${times.length}`);
 }

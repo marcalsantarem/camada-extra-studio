@@ -1,0 +1,59 @@
+{
+ "slug": "misterios-do-egito-charuto",
+ "subject": "PIRÂMIDE",
+ "videoTitle": "O pedaço da pirâmide que sumiu numa lata de charutos",
+ "promise": "gatilho: absurdo; arquétipo: escala trocada",
+ "storyboard": "episodes/misterios-do-egito-charuto/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: absurdo; arquétipo: escala trocada",
+   "background": {
+    "kind": "image",
+    "src": "episodes/misterios-do-egito/imagens/capa_s_charuto.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "SUMIU",
+     "color": "surface"
+    },
+    {
+     "text": "NUMA LATA",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "UM PEDAÇO DA PIRÂMIDE"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "detetive",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

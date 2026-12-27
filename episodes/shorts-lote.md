@@ -1,0 +1,46 @@
+# Lote de Shorts dos vídeos longos (dois por longo)
+
+Ordem = ordem dos longos; um Short por horário da grade, a partir de 05/01/2027 08:30 (11:30 de seg/qua/sex é dos longos).
+
+Etapas: roteiro → voz → montagem (`episodes/<longo>/build_shorts.py`) → render → capa → agendar com `publish_youtube.py <slug> --quando "AAAA-MM-DD HH:MM"` (copia para o Drive).
+
+| Horário | Short | Voz | Montagem | Render | Capa | YouTube | Drive |
+|---|---|---|---|---|---|---|---|
+| 2027-01-05 08:30 | tunel-banco-central-previa | ok | ok | ok | ok | https://youtu.be/1oiq7na9lDM 2027-01-05 08:30 | enviado |
+| 2027-01-05 11:30 | tunel-banco-central-bones | ok | ok | ok | ok | https://youtu.be/zXUGGAoodGg 2027-01-05 11:30 | enviado |
+| 2027-01-05 16:00 | ano-sem-verao-canhao | ok | ok | ok | ok | https://youtu.be/2R3S4tQrOZ4 2027-01-05 16:00 | enviado |
+| 2027-01-05 19:30 | ano-sem-verao-frankenstein | ok | ok | ok | ok | https://youtu.be/J92CXuCS7qc 2027-01-05 19:30 | enviado |
+| 2027-01-05 22:00 | guerra-dos-consoles-prototipo | ok | ok | – | ok | –  | – |
+| 2027-01-06 08:30 | guerra-dos-consoles-tectoy | ok | ok | – | ok | –  | – |
+| 2027-01-06 16:00 | mensagem-ao-espaco-voz | ok | ok | – | ok | –  | – |
+| 2027-01-06 19:30 | mensagem-ao-espaco-apaixonada | ok | ok | – | ok | –  | – |
+| 2027-01-06 22:00 | misterios-do-egito-porta | ok | ok | – | ok | –  | – |
+| 2027-01-07 08:30 | misterios-do-egito-charuto | ok | ok | – | ok | –  | – |
+| 2027-01-07 11:30 | biblioteca-alexandria-reza | ok | ok | – | ok | –  | – |
+| 2027-01-07 16:00 | biblioteca-alexandria-carvao | ok | ok | – | ok | –  | – |
+| 2027-01-07 19:30 | torre-eiffel-vendida-venda | ok | ok | – | ok | –  | – |
+| 2027-01-07 22:00 | torre-eiffel-vendida-fuga | ok | ok | – | ok | –  | – |
+| 2027-01-08 08:30 | chernobyl-botao | ok | ok | – | ok | –  | – |
+| 2027-01-08 16:00 | chernobyl-sapato | ok | ok | – | ok | –  | – |
+| 2027-01-08 19:30 | silent-hill-nevoa | ok | ok | – | ok | –  | – |
+| 2027-01-08 22:00 | silent-hill-pt | ok | ok | – | ok | –  | – |
+| 2027-01-09 08:30 | maquina-anticitera-pedra | ok | ok | – | – | –  | – |
+| 2027-01-09 11:30 | maquina-anticitera-olimpiada | ok | ok | – | – | –  | – |
+| 2027-01-09 16:00 | enigma-turing-preguica | ok | ok | – | – | –  | – |
+| 2027-01-09 19:30 | enigma-turing-abc | ok | ok | – | – | –  | – |
+| 2027-01-09 22:00 | pompeia-almoco | ok | ok | – | – | –  | – |
+| 2027-01-10 08:30 | pompeia-familia | ok | ok | – | – | –  | – |
+| 2027-01-10 11:30 | db-cooper-gravata | ok | ok | – | – | –  | – |
+| 2027-01-10 16:00 | db-cooper-menino | ok | ok | – | – | –  | – |
+| 2027-01-10 19:30 | cofre-sementes-arroz | ok | ok | – | – | –  | – |
+| 2027-01-10 22:00 | cofre-sementes-cofre | ok | ok | – | – | –  | – |
+| 2027-01-11 08:30 | operacao-mincemeat-cilio | ok | ok | – | – | –  | – |
+| 2027-01-11 16:00 | operacao-mincemeat-nome | ok | ok | – | – | –  | – |
+| 2027-01-11 19:30 | cesio-137-cadeira | ok | ok | – | – | –  | – |
+| 2027-01-11 22:00 | cesio-137-colher | – | – | – | – | –  | – |
+| 2027-01-12 08:30 | tetris-uniao-sovietica-teclado | – | – | – | – | –  | – |
+| 2027-01-12 11:30 | tetris-uniao-sovietica-travou | – | – | – | – | –  | – |
+| 2027-01-12 16:00 | tumba-qin-cor | – | – | – | – | –  | – |
+| 2027-01-12 19:30 | tumba-qin-peixe | – | – | – | – | –  | – |
+| 2027-01-12 22:00 | super-el-nino-tomate | – | – | – | – | –  | – |
+| 2027-01-13 08:30 | super-el-nino-depois | – | – | – | – | –  | – |
