@@ -25,7 +25,7 @@ Etapas: roteiro → voz → montagem (`episodes/<longo>/build_shorts.py`) → re
 | 2027-01-08 19:30 | silent-hill-nevoa | ok | ok | – | ok | –  | – |
 | 2027-01-08 22:00 | silent-hill-pt | ok | ok | – | ok | –  | – |
 | 2027-01-09 08:30 | maquina-anticitera-pedra | ok | ok | – | ok | –  | – |
-| 2027-01-09 11:30 | maquina-anticitera-olimpiada | ok | ok | – | – | –  | – |
+| 2027-01-09 11:30 | maquina-anticitera-olimpiada | ok | ok | – | ok | –  | – |
 | 2027-01-09 16:00 | enigma-turing-preguica | ok | ok | – | ok | –  | – |
 | 2027-01-09 19:30 | enigma-turing-abc | ok | ok | – | – | –  | – |
 | 2027-01-09 22:00 | pompeia-almoco | ok | ok | – | – | –  | – |
@@ -40,7 +40,7 @@ Etapas: roteiro → voz → montagem (`episodes/<longo>/build_shorts.py`) → re
 | 2027-01-11 22:00 | cesio-137-colher | ok | ok | – | ok | –  | – |
 | 2027-01-12 08:30 | tetris-uniao-sovietica-teclado | ok | ok | – | ok | –  | – |
 | 2027-01-12 11:30 | tetris-uniao-sovietica-travou | ok | ok | – | ok | –  | – |
-| 2027-01-12 16:00 | tumba-qin-cor | ok | ok | – | – | –  | – |
-| 2027-01-12 19:30 | tumba-qin-peixe | ok | ok | – | – | –  | – |
-| 2027-01-12 22:00 | super-el-nino-tomate | ok | – | – | – | –  | – |
-| 2027-01-13 08:30 | super-el-nino-depois | – | – | – | – | –  | – |
+| 2027-01-12 16:00 | tumba-qin-cor | ok | ok | – | ok | –  | – |
+| 2027-01-12 19:30 | tumba-qin-peixe | ok | ok | – | ok | –  | – |
+| 2027-01-12 22:00 | super-el-nino-tomate | ok | ok | – | – | –  | – |
+| 2027-01-13 08:30 | super-el-nino-depois | ok | ok | – | – | –  | – |

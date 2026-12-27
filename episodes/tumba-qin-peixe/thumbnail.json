@@ -1,0 +1,59 @@
+{
+ "slug": "tumba-qin-peixe",
+ "subject": "IMPERADOR",
+ "videoTitle": "O imperador que queria ser imortal e o peixe podre",
+ "promise": "gatilho: ironia; arquétipo: rosto real",
+ "storyboard": "episodes/tumba-qin-peixe/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: ironia; arquétipo: rosto real",
+   "background": {
+    "kind": "image",
+    "src": "episodes/tumba-qin/imagens/capa_s_peixe.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "IMORTAL?",
+     "color": "surface"
+    },
+    {
+     "text": "PEIXE PODRE",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "IMPERADOR DA CHINA"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "explorador",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

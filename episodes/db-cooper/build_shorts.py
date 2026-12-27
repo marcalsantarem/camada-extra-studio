@@ -8,7 +8,7 @@ def gravata():
     c = Short(L + "-gravata", "O ladrão perfeito esqueceu a gravata", "investigacao", emphasis=[("gravata", "accent"), ("bomba", "primary"), ("some", "accent"), ("lava.", "primary"), ("titânio", "accent"), ("crachá.", "primary")], bgm="bgm_mystery", longo=L); e = c.e
     c.reusa("abre", e("Mas esqueceu"), "c01:salto", .6)
     c.reusa("poltrona", e("1971"), "c01:gravata", .45)
-    c.foto("retrato", e("Pede o"), "retrato", (.27, .5, 1.05), (.73, .5, 1.15))
+    c.foto("retrato", e("Pede o"), "retrato", (.5, .5, 1.0), (.5, .5, 1.12), layout="card")
     c.reusa("dinheiro", e("Cuidadoso"), "c03:quatro", .6)
     c.reusa("fosforos", e("Depois"), "c09:fosforos", .65)
     c.reusa("pula", e("No banco"), "c01:pula", .5)
@@ -19,7 +19,7 @@ def gravata():
     c.foto("fabrica", e("Não é"), "producao", (.5, .5, 1.05), (.5, .6, 1.3))
     c.reusa("naoprova", e("Mas talvez"), "c09:naoprova")
     c.reusa("engenheiro", e("Ele lembrou"), "c09:engenheiro", .65)
-    c.reusa("lembrou", e("E esqueceu"), "c09:fosforos", .5)
+    c.reusa("lembrou", e("E esqueceu"), "c09:fosforos", .7)
     c.reusa("fim", c.fim(1700), "c09:fim", .45)
     c.tit(("abre", "Nunca foi achado", "US$ 200 mil"), ("poltrona", "Esqueceu a gravata"), ("retrato", "O homem de terno", "1971"), ("dinheiro", "Dinheiro e paraquedas"), ("fosforos", "Leva até os fósforos"), ("pula", "Some na noite"), ("banco", "Fica a gravata"), ("poeira", "Poeira do trabalho"), ("sem", "No microscópio", "Quase 40 anos depois"), ("titanio", "Titânio puro"), ("fabrica", "Fábrica de avião"), ("naoprova", "Prova? Só pista"), ("engenheiro", "Ele fazia aviões?"), ("lembrou", "Lembrou disto"))
     c.fecho(c.sc[-1]["startMs"] + 600)
@@ -29,12 +29,12 @@ def gravata():
 
 def menino():
     c = Short(L + "-menino", "O menino que achou o dinheiro do ladrão", "fim_primeiro", emphasis=[("oito", "accent"), ("dinheiro", "primary"), ("Nada.", "accent"), ("maços", "primary"), ("Piorou.", "accent"), ("algas", "primary"), ("complicou.", "accent")], bgm="bgm_mystery", longo=L); e = c.e
-    c.reusa("abre", e("Nove anos"), "c01:q_menino", .6)
-    c.foto("retrato", e("e pulou"), "compb2", (.27, .5, 1.05), (.73, .5, 1.15))
+    c.reusa("abre", e("Nove anos"), "c01:q_menino", .72)
+    c.foto("retrato", e("e pulou"), "compb2", (.5, .5, 1.0), (.5, .5, 1.12), layout="card")
     c.reusa("pula", e("Procuraram"), "c01:pula", .5)
     c.reusa("helis", e("e até"), "c06:helis", .6)
     c.foto("sr71", e("Nada"), "sr71", (.5, .5, 1.05), (.5, .55, 1.3))
-    c.reusa("soldados", e("Até que"), "c06:soldados", .7)
+    c.reusa("soldados", e("Até que"), "c06:soldados", .95)
     c.reusa("alisa", e("E bate"), "c08:alisa", .6)
     c.foto("notas", e("O FBI"), "notas", (.4, .5, 1.05), (.6, .5, 1.25))
     c.reusa("quanto", e("Caso"), "c08:quanto")
