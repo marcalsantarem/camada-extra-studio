@@ -34,7 +34,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 19 | A epidemia de dança | Aprovado, em espera | sem data |
 | 20 | O roubo do museu Gardner | Aprovado, em espera | sem data |
 | 21 | Césio-137: o pó azul que contaminou Goiânia | Agendado: https://youtu.be/WnyTJHPD_fM | Seg 08/02/2027 |
-| 22 | Tetris: o jogo que saiu da União Soviética | Pronto, na fila de render | Qua 10/02/2027 |
+| 22 | Tetris: o jogo que saiu da União Soviética | Agendado: https://youtu.be/Wu3cbNtSbJ0 | Qua 10/02/2027 |
 | 23 | A tumba que a China não abre | Pronto, na fila de render | Sex 12/02/2027 |
 
 ## Fichas
