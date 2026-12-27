@@ -53,26 +53,26 @@
     {
      "atMs": 0,
      "position": [
-      -1.736,
-      1.851,
-      11.997
+      -2.372,
+      2.039,
+      15.003
      ],
      "target": [
       0.8,
-      0.625,
+      0.506,
       0
      ]
     },
     {
      "atMs": 2394,
      "position": [
-      1.573,
-      1.704,
-      10.763
+      1.766,
+      1.855,
+      13.46
      ],
      "target": [
       0.8,
-      0.625,
+      0.506,
       0
      ]
     }
@@ -260,7 +260,7 @@
      },
      "x": 0.5,
      "y": 0.46,
-     "scale": 1.15
+     "scale": 1.75
     }
    ]
   },
@@ -297,26 +297,26 @@
     {
      "atMs": 20968,
      "position": [
-      1.6,
-      1.9,
-      5.2
+      2.6,
+      2.9,
+      8.4
      ],
      "target": [
-      0,
-      0.55,
+      0.2,
+      1.0,
       0
      ]
     },
     {
      "atMs": 26197,
      "position": [
-      0.7,
-      1.6,
-      4.4
+      1.4,
+      2.6,
+      7.4
      ],
      "target": [
-      0,
-      0.55,
+      0.2,
+      1.0,
       0
      ]
     }
@@ -742,26 +742,26 @@
     {
      "atMs": 32917,
      "position": [
-      -0.111,
-      3.685,
-      13.575
+      -0.166,
+      4.248,
+      15.975
      ],
      "target": [
       0.2,
-      -0.026,
+      -0.119,
       0
      ]
     },
     {
      "atMs": 39131,
      "position": [
-      3.238,
-      3.239,
-      11.557
+      3.775,
+      3.724,
+      13.6
      ],
      "target": [
       0.2,
-      -0.026,
+      -0.119,
       0
      ]
     }
@@ -1149,46 +1149,31 @@
    "background": "escuro",
    "layers": [
     {
-     "piece": "Celular",
+     "piece": "Baloes",
      "props": {
-      "altura": 640,
-      "durMs": 11958,
-      "children": {
-       "$": "camadas",
-       "itens": [
-        {
-         "piece": "Baloes",
-         "props": {
-          "largura": 320,
-          "corpo": 26,
-          "itens": [
-           {
-            "texto": "Para: 40199",
-            "lado": "e",
-            "emMs": 3075
-           },
-           {
-            "texto": "00000-000",
-            "lado": "d",
-            "emMs": 683
-           },
-           {
-            "texto": "Cadastro feito. Defesa Civil",
-            "lado": "e",
-            "emMs": 6662
-           }
-          ]
-         },
-         "x": 0.14,
-         "y": 0.5,
-         "scale": 1
-        }
-       ]
-      }
+      "largura": 520,
+      "corpo": 44,
+      "itens": [
+       {
+        "texto": "Para: 40199",
+        "lado": "e",
+        "emMs": 200
+       },
+       {
+        "texto": "00000-000 (seu CEP)",
+        "lado": "d",
+        "emMs": 2153
+       },
+       {
+        "texto": "Cadastro feito. Defesa Civil",
+        "lado": "e",
+        "emMs": 6910
+       }
+      ]
      },
      "x": 0.5,
-     "y": 0.56,
-     "scale": 1
+     "y": 0.42,
+     "scale": 1.15
     }
    ]
   },
@@ -1201,26 +1186,26 @@
     {
      "atMs": 54040,
      "position": [
-      2.421,
-      3.122,
-      10.955
+      3.375,
+      4.248,
+      15.661
      ],
      "target": [
       0.2,
-      0.067,
+      -0.119,
       0
      ]
     },
     {
      "atMs": 60283,
      "position": [
-      -0.782,
-      2.755,
-      9.787
+      -1.204,
+      3.724,
+      13.992
      ],
      "target": [
       0.2,
-      0.067,
+      -0.119,
       0
      ]
     }
@@ -1627,6 +1612,20 @@
    "startMs": 39325,
    "endMs": 44654,
    "text": "Mas não relaxe",
+   "position": "top",
+   "size": 58
+  },
+  {
+   "startMs": 44854,
+   "endMs": 54220,
+   "text": "Alerta grátis no celular",
+   "position": "top",
+   "size": 44
+  },
+  {
+   "startMs": 13678,
+   "endMs": 18839,
+   "text": "5 meses depois",
    "position": "top",
    "size": 58
   },
