@@ -10,7 +10,7 @@ def pedra():
     c.foto("praga", e("Em 1900"), "praga3", (.5, .4, 1.05), (.5, .4, 1.25))
     c.reusa("desce", e("Tiram"), "c02:desce", .5)
     c.foto("est", e("E um pedaço"), "efe2", (.5, .3, 1.05), (.5, .25, 1.3))
-    c.reusa("largada", e("No museu"), "c02:largada", .72)
+    c.reusa("largada", e("No museu"), "c02:largada", .9)
     c.reusa("racha", e("aparecem", 60), "c03:racha", .6)
     c.reusa("dentes", e("Quase"), "c01:dentes")
     c.reusa("sabios", e("Teve"), "c03:sabios", .78)
@@ -35,10 +35,10 @@ def olimpiada():
     c.reusa("mar", e("É uma"), "c07:agua", .55)
     c.reusa("caixa", e("Você gira"), "c05:liga", .6)
     c.reusa("giram", e("e ela"), "c05:giram")
-    c.reusa("ceu", e("e até"), "c05:sol")
+    c.reusa("ceu", e("e até"), "c05:sol"); c.sc[-1]["layers"][0]["y"] -= .05
     c.foto("eclipse", e("Aí, em"), "ecl1", (.45, .45, 1.05), (.42, .4, 1.4))
-    c.foto("letras", e("E não"), "a4", (.5, .5, 1.1), (.5, .5, 1.5))
-    c.reusa("jogos", e("É como"), "c06:jogos")
+    c.foto("letras", e("E não"), "fd", (.5, .4, 1.15), (.5, .4, 1.5))
+    c.reusa("jogos", e("É como"), "c06:jogos"); c.sc[-1]["layers"][0]["y"] -= .05
     c.reusa("nasa", e("Mas, no"), "c06:nasa", 1.0)
     c.foto("corr", e("o de Dodona"), "corr", (.4, .5, 1.05), (.6, .5, 1.25))
     c.reusa("dodona", e("Quem"), "c06:dodona")
