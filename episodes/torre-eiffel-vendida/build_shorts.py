@@ -18,7 +18,7 @@ def venda():
     c.reusa("poisson", e("Em francês"), "c04:poisson", .72)
     c.reusa("peixe", e("O peixe"), "c04:peixe", .55)
     c.reusa("desconfia", e("Então"), "c05:desconfia", .95)
-    c.reusa("propina", e("Paga"), "c05:propina", 3.5)
+    c.reusa("propina", e("Paga"), "c05:propina", 4.1, [.15, .85, .1])
     c.foto("espera", e("Lustig"), "t1", (.5, .6, 1.02), (.5, .4, 1.15), look="vivo")
     c.reusa("austria", e("e procura"), "c05:austria")
     c.reusa("jornal", e("Para dar"), "c05:espera", .6)

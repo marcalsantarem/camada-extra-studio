@@ -1,0 +1,59 @@
+{
+ "slug": "enigma-turing-abc",
+ "subject": "CÓDIGO",
+ "videoTitle": "O segredo nazista que era A, B, C",
+ "promise": "gatilho: absurdo; arquétipo: segredo revelado",
+ "storyboard": "episodes/enigma-turing-abc/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: absurdo; arquétipo: segredo revelado",
+   "background": {
+    "kind": "image",
+    "src": "episodes/enigma-turing/imagens/capa_s_abc.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "A SENHA?",
+     "color": "surface"
+    },
+    {
+     "text": "A, B, C",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "CÓDIGO NAZISTA"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "detetive",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

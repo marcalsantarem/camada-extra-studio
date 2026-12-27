@@ -1,0 +1,60 @@
+{
+ "slug": "tetris-uniao-sovietica-travou",
+ "subject": "TETRIS",
+ "videoTitle": "O garoto que fez o Tetris desistir",
+ "promise": "gatilho: feito impossível; arquétipo: tela real",
+ "storyboard": "episodes/tetris-uniao-sovietica-travou/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: feito impossível; arquétipo: tela real",
+   "background": {
+    "kind": "image",
+    "src": "episodes/tetris-uniao-sovietica/imagens/capa_s_travou.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "13 ANOS",
+     "color": "surface"
+    },
+    {
+     "text": "VENCEU",
+     "color": "accent",
+     "scale": 1.35
+    }
+   ],
+   "tag": {
+    "text": "O FIM DO TETRIS"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "padrao",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

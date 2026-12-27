@@ -1,0 +1,59 @@
+{
+ "slug": "cofre-sementes-cofre",
+ "subject": "COFRE",
+ "videoTitle": "Já abriram o cofre do fim do mundo",
+ "promise": "gatilho: medo; arquétipo: lugar proibido",
+ "storyboard": "episodes/cofre-sementes-cofre/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: medo; arquétipo: lugar proibido",
+   "background": {
+    "kind": "image",
+    "src": "episodes/cofre-sementes/imagens/capa_s_cofre.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "JÁ",
+     "color": "surface"
+    },
+    {
+     "text": "ABRIRAM!",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "COFRE DO FIM DO MUNDO"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "explorador",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

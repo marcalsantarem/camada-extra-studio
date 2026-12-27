@@ -1,0 +1,59 @@
+{
+ "slug": "cofre-sementes-arroz",
+ "subject": "COMIDA",
+ "videoTitle": "Eles passaram fome cercados de comida",
+ "promise": "gatilho: contradição; arquétipo: abundância e falta",
+ "storyboard": "episodes/cofre-sementes-arroz/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: contradição; arquétipo: abundância e falta",
+   "background": {
+    "kind": "image",
+    "src": "episodes/cofre-sementes/imagens/capa_s_arroz.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "FOME",
+     "color": "surface"
+    },
+    {
+     "text": "COM COMIDA",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "ELES NÃO COMERAM"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "soldado_guerra",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

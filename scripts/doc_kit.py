@@ -103,6 +103,8 @@ def _vertical(camadas, q):
         elif n == "LinhaDoTempo": c.update(scale=.74, y=.5)
         elif n == "Espectro": p["largura"] = 460; p["barras"] = 28; c.update(y=.46)
         elif n == "Batimento": p["largura"] = 480
+        elif n == "ArrastaPalavra" and len(p["cifra"]) > 9:
+            k = max(len(p["palavra"]) + max(x["casa"] for x in p["paradas"]), 8); p["largura"] = round(p.get("largura", 1100) * k / len(p["cifra"])); p["cifra"] = p["cifra"][:k]; cabe(p["largura"], 640)
         elif n == "Fluxo":
             nos = p["nos"]
             if p.get("largura", 860) > 560 and len({x["y"] for x in nos}) == 1:
