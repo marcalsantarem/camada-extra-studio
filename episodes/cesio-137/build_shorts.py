@@ -56,7 +56,7 @@ def colher():
     c.foto("fim", c.fim(1900), "morro", (.45, .6, 1.25), (.3, .6, 1.05), look="vivo")
     for x in c.sc:
         for o in x.get("objects", []):
-            if x["id"] == "corte" and o["type"] == "panel": o["position"][0] = -.75 if o["text"] == "30 ANOS" else .85
+            if x["id"] == "corte" and o["type"] == "panel": o["position"] = [-.75 if o["text"] == "30 ANOS" else .85, 1.68, .3]
     c.tit(("abre", "O que tem aí embaixo?"), ("colher", "Uma colher de pó"), ("ruina", "Uma clínica largada", "Goiânia, 1987"), ("carro", "Vira ferro-velho"), ("fura", "Furam a cápsula"), ("gramas", "19 gramas de césio"), ("sal", "Parece sal"), ("espalha", "Vai na roupa e no pé"), ("fila", "4 mortos. E o medo"), ("chao", "Arrancam o chão"), ("casas", "Derrubam casas"), ("coisas", "Levam tudo"), ("balanca", "6 mil toneladas de lixo"), ("caixas", "Ninguém quer receber"), ("corte", "Concreto e grama"), ("parque", "Parece um parque"), ("radio", "A vida de muita gente"))
     c.fecho(c.sc[-1]["startMs"] + 1100)
     c.sons(("impacto", "abre"), ("toque", "colher"), ("passagem", "ruina"), ("motor", "carro"), ("impacto", "fura"), ("subida", "gramas"), ("passagem", "sal"), ("vento", "espalha"), ("impacto", "fila"), ("motor", "chao"), ("passagem", "casas"), ("toque", "coisas"), ("impacto", "balanca", 300), ("passagem", "caixas"), ("toque", "corte"), ("vento", "parque"), ("passagem", "radio"), ("toque", "fim"))
