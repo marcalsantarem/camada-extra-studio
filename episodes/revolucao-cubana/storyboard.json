@@ -5,7 +5,7 @@
  "format": "vertical",
  "badge": "HISTORIA",
  "arco": "cronologico",
- "durationMs": 74256,
+ "durationMs": 73631,
  "audio": {
   "narration": "episodes/revolucao-cubana/audio/narration.mp3",
   "captions": "episodes/revolucao-cubana/audio/captions.json",
@@ -20,14 +20,14 @@
    "fadeMs": 500
   },
   {
-   "startMs": 45230,
+   "startMs": 44840,
    "id": "silencio",
    "volume": 0.0,
    "fromSec": 0.0,
    "fadeMs": 260
   },
   {
-   "startMs": 48190,
+   "startMs": 47770,
    "id": "bgm_quirky",
    "volume": 0.12,
    "fromSec": 81.5,
@@ -99,7 +99,7 @@
    "id": "gancho",
    "sceneType": "photo",
    "startMs": 0,
-   "endMs": 2100,
+   "endMs": 2090,
    "image": "episodes/revolucao-cubana/broll/granma.jpg",
    "credit": {
     "title": "Iate Granma no Museu da Revolução, Havana",
@@ -123,8 +123,8 @@
   {
    "id": "ilha",
    "sceneType": "photo",
-   "startMs": 2100,
-   "endMs": 4359,
+   "startMs": 2090,
+   "endMs": 4320,
    "image": "episodes/revolucao-cubana/broll/ilha.jpg",
    "credit": {
     "title": "Ilha de Cuba vista do espaço",
@@ -151,8 +151,8 @@
   {
    "id": "ano52",
    "sceneType": "motion",
-   "startMs": 4359,
-   "endMs": 8620,
+   "startMs": 4320,
+   "endMs": 8550,
    "background": "escuro",
    "layers": [
     {
@@ -188,8 +188,8 @@
   {
    "id": "golpe",
    "sceneType": "photo",
-   "startMs": 8620,
-   "endMs": 12728,
+   "startMs": 8550,
+   "endMs": 12680,
    "image": "episodes/revolucao-cubana/broll/batista_golpe.jpg",
    "credit": {
     "title": "Fulgencio Batista no golpe de 10 de março de 1952",
@@ -216,8 +216,8 @@
   {
    "id": "justica",
    "sceneType": "motion",
-   "startMs": 12728,
-   "endMs": 18500,
+   "startMs": 12680,
+   "endMs": 18350,
    "background": "escuro",
    "layers": [
     {
@@ -225,7 +225,7 @@
      "props": {
       "titulo": "AÇÃO CONTRA O GOLPE",
       "sub": "Fidel Castro — Justiça de Cuba, 1952",
-      "amassaMs": 4479,
+      "amassaMs": 4376,
       "rotuloLixeira": "ARQUIVADO"
      },
      "x": 0.5,
@@ -242,8 +242,8 @@
   {
    "id": "moncada",
    "sceneType": "photo",
-   "startMs": 18500,
-   "endMs": 23110,
+   "startMs": 18350,
+   "endMs": 22910,
    "image": "episodes/revolucao-cubana/broll/moncada.jpg",
    "credit": {
     "title": "Fidel Castro preso após o ataque ao Quartel Moncada, 1953",
@@ -270,8 +270,8 @@
   {
    "id": "prisao",
    "sceneType": "motion",
-   "startMs": 23110,
-   "endMs": 26300,
+   "startMs": 22910,
+   "endMs": 26060,
    "background": "escuro",
    "layers": [
     {
@@ -297,7 +297,7 @@
      "x": 0.52,
      "y": 0.56,
      "scale": 1,
-     "fromMs": 1637,
+     "fromMs": 1623,
      "boil": "ink"
     }
    ],
@@ -308,8 +308,8 @@
   {
    "id": "mexico",
    "sceneType": "motion",
-   "startMs": 26300,
-   "endMs": 32348,
+   "startMs": 26060,
+   "endMs": 32068,
    "background": "escuro",
    "layers": [
     {
@@ -345,7 +345,7 @@
       },
       "fx": 0.5,
       "fy": 0.48,
-      "abreMs": 4310,
+      "abreMs": 4281,
       "durMs": 620,
       "raio": 0.4
      },
@@ -361,8 +361,8 @@
   {
    "id": "travessia",
    "sceneType": "motion",
-   "startMs": 32348,
-   "endMs": 37720,
+   "startMs": 32068,
+   "endMs": 37380,
    "background": "escuro",
    "layers": [
     {
@@ -448,8 +448,8 @@
   {
    "id": "sierra",
    "sceneType": "photo",
-   "startMs": 37720,
-   "endMs": 42760,
+   "startMs": 37380,
+   "endMs": 42390,
    "image": "episodes/revolucao-cubana/broll/sierra.jpg",
    "credit": {
     "title": "Fidel Castro e guerrilheiros na Sierra Maestra",
@@ -460,15 +460,16 @@
    },
    "from": {
     "x": 0.46,
-    "y": 0.38,
+    "y": 0.46,
     "scale": 1.04
    },
    "to": {
     "x": 0.54,
-    "y": 0.34,
+    "y": 0.44,
     "scale": 1.14
    },
-   "look": "contraste",
+   "look": "natural",
+   "layout": "card",
    "enter": {
     "type": "zoom"
    }
@@ -476,8 +477,8 @@
   {
    "id": "boato",
    "sceneType": "photo",
-   "startMs": 42760,
-   "endMs": 45230,
+   "startMs": 42390,
+   "endMs": 44840,
    "image": "episodes/revolucao-cubana/broll/batista.jpg",
    "credit": {
     "title": "Fulgencio Batista em Washington, 1938",
@@ -504,8 +505,8 @@
   {
    "id": "pivo",
    "sceneType": "motion",
-   "startMs": 45230,
-   "endMs": 48190,
+   "startMs": 44840,
+   "endMs": 47770,
    "background": "escuro",
    "layers": [
     {
@@ -531,8 +532,8 @@
   {
    "id": "radio",
    "sceneType": "motion",
-   "startMs": 48190,
-   "endMs": 52450,
+   "startMs": 47770,
+   "endMs": 52000,
    "background": "escuro",
    "layers": [
     {
@@ -562,8 +563,8 @@
         "license": "Domínio público",
         "url": "https://commons.wikimedia.org/wiki/File:Fidel_Castro_and_his_men_in_the_Sierra_Maestra.jpg"
        },
-       "x": 0.5,
-       "y": 0.38,
+       "x": 0.92,
+       "y": 0.5,
        "zoom": 1
       },
       "direcao": "dir",
@@ -595,8 +596,8 @@
   {
    "id": "embargo",
    "sceneType": "motion",
-   "startMs": 52450,
-   "endMs": 57348,
+   "startMs": 52000,
+   "endMs": 56852,
    "background": "escuro",
    "layers": [
     {
@@ -674,7 +675,7 @@
      "x": 0.5,
      "y": 0.5,
      "scale": 1,
-     "fromMs": 2752
+     "fromMs": 2726
     }
    ],
    "enter": {
@@ -684,8 +685,8 @@
   {
    "id": "santa_clara",
    "sceneType": "photo",
-   "startMs": 57348,
-   "endMs": 61930,
+   "startMs": 56852,
+   "endMs": 61390,
    "image": "episodes/revolucao-cubana/broll/trem.jpg",
    "credit": {
     "title": "Memorial do Trem Blindado em Santa Clara",
@@ -712,8 +713,8 @@
   {
    "id": "fuga",
    "sceneType": "motion",
-   "startMs": 61930,
-   "endMs": 67859,
+   "startMs": 61390,
+   "endMs": 67276,
    "background": "escuro",
    "layers": [
     {
@@ -799,8 +800,8 @@
   {
    "id": "fidel_1959",
    "sceneType": "portrait",
-   "startMs": 67859,
-   "endMs": 70470,
+   "startMs": 67276,
+   "endMs": 69850,
    "image": "episodes/revolucao-cubana/broll/fidel59.jpg",
    "credit": {
     "title": "Fidel Castro em Montreal, 1959",
@@ -825,8 +826,8 @@
   {
    "id": "havana",
    "sceneType": "photo",
-   "startMs": 70470,
-   "endMs": 71930,
+   "startMs": 69850,
+   "endMs": 71314,
    "image": "episodes/revolucao-cubana/broll/havana59.jpg",
    "credit": {
     "title": "Camilo Cienfuegos e Fidel Castro entram em Havana, 8 jan 1959",
@@ -845,7 +846,7 @@
     "y": 0.28,
     "scale": 1.16
    },
-   "look": "contraste",
+   "look": "natural",
    "enter": {
     "type": "chicote"
    }
@@ -853,8 +854,8 @@
   {
    "id": "loop_fim",
    "sceneType": "photo",
-   "startMs": 71930,
-   "endMs": 74256,
+   "startMs": 71314,
+   "endMs": 73631,
    "image": "episodes/revolucao-cubana/broll/granma.jpg",
    "credit": {
     "title": "Iate Granma no Museu da Revolução, Havana",
@@ -882,129 +883,122 @@
  "texts": [
   {
    "startMs": 0,
-   "endMs": 1980,
+   "endMs": 1970,
    "text": "82 num barco para 12",
    "position": "top",
    "size": 50
   },
   {
-   "startMs": 2180,
-   "endMs": 4239,
+   "startMs": 2170,
+   "endMs": 4200,
    "text": "Contra um exército",
    "position": "top",
    "eyebrow": "Cuba",
    "size": 50
   },
   {
-   "startMs": 8700,
-   "endMs": 12608,
+   "startMs": 8630,
+   "endMs": 12560,
    "text": "Eleições canceladas",
    "position": "top",
    "eyebrow": "10 mar 1952",
    "size": 50
   },
   {
-   "startMs": 12808,
-   "endMs": 18380,
+   "startMs": 12760,
+   "endMs": 18230,
    "text": "Pedido recusado",
    "position": "top",
    "eyebrow": "Justiça de Cuba",
    "size": 50
   },
   {
-   "startMs": 18580,
-   "endMs": 22990,
+   "startMs": 18430,
+   "endMs": 22790,
    "text": "Quartel Moncada",
    "position": "top",
    "eyebrow": "26 jul 1953",
    "size": 50
   },
   {
-   "startMs": 23190,
-   "endMs": 26180,
+   "startMs": 22990,
+   "endMs": 25940,
    "text": "Condenado",
    "position": "top",
    "size": 58
   },
   {
-   "startMs": 26380,
-   "endMs": 32228,
+   "startMs": 26140,
+   "endMs": 31948,
    "text": "Exílio e Che Guevara",
    "position": "top",
    "eyebrow": "México, 1955",
    "size": 50
   },
   {
-   "startMs": 32428,
-   "endMs": 37600,
+   "startMs": 32148,
+   "endMs": 37260,
    "text": "A volta no Granma",
    "position": "top",
    "eyebrow": "Dezembro de 1956",
    "size": 50
   },
   {
-   "startMs": 37800,
-   "endMs": 42640,
+   "startMs": 37460,
+   "endMs": 42270,
    "text": "Sierra Maestra",
    "position": "top",
    "size": 58
   },
   {
-   "startMs": 42840,
-   "endMs": 45110,
+   "startMs": 42470,
+   "endMs": 44720,
    "text": "Dado como morto",
    "position": "top",
    "size": 50
   },
   {
-   "startMs": 48270,
-   "endMs": 52330,
+   "startMs": 47850,
+   "endMs": 51880,
    "text": "Rádio Rebelde",
    "position": "top",
    "eyebrow": "Fevereiro de 1958",
    "size": 58
   },
   {
-   "startMs": 52530,
-   "endMs": 57228,
+   "startMs": 52080,
+   "endMs": 56732,
    "text": "EUA cortam armas",
    "position": "top",
    "eyebrow": "Março de 1958",
    "size": 50
   },
   {
-   "startMs": 57428,
-   "endMs": 61810,
+   "startMs": 56932,
+   "endMs": 61270,
    "text": "Santa Clara cai",
    "position": "top",
    "eyebrow": "Dezembro de 1958",
    "size": 50
   },
   {
-   "startMs": 62010,
-   "endMs": 67739,
+   "startMs": 61470,
+   "endMs": 67156,
    "text": "Batista foge",
    "position": "top",
    "eyebrow": "1º de janeiro de 1959",
    "size": 58
   },
   {
-   "startMs": 67939,
-   "endMs": 70350,
+   "startMs": 67356,
+   "endMs": 69730,
    "text": "Fidel em Havana",
    "position": "top",
    "size": 50
   },
   {
-   "startMs": 70550,
-   "endMs": 71810,
-   "text": "8 de janeiro",
-   "position": "top",
-   "size": 58
-  },
-  {
-   "startMs": 72010,
-   "endMs": 74136,
+   "startMs": 71394,
+   "endMs": 73511,
    "text": "82 em 12: Guerra Fria",
    "position": "top",
    "size": 44
@@ -1017,31 +1011,31 @@
   },
   {
    "id": "impacto",
-   "atMs": 4359
+   "atMs": 4320
   },
   {
    "id": "carimbo",
-   "atMs": 10380
+   "atMs": 10290
   },
   {
    "id": "papel",
-   "atMs": 17207
+   "atMs": 17056
   },
   {
    "id": "impacto",
-   "atMs": 45230
+   "atMs": 44840
   },
   {
    "id": "impacto",
-   "atMs": 57348
+   "atMs": 56852
   },
   {
    "id": "impacto",
-   "atMs": 67859
+   "atMs": 67276
   },
   {
    "id": "impacto",
-   "atMs": 71930
+   "atMs": 71314
   }
  ],
  "overlays": [
@@ -1056,7 +1050,7 @@
    "y": 0.5,
    "scale": 1,
    "startMs": 350,
-   "endMs": 1980
+   "endMs": 1970
   },
   {
    "piece": "RotuloFio",
@@ -1071,7 +1065,7 @@
    "y": 0.36,
    "scale": 1,
    "startMs": 420,
-   "endMs": 1980
+   "endMs": 1970
   },
   {
    "piece": "FluxoTraco",
@@ -1101,8 +1095,8 @@
    "x": 0.5,
    "y": 0.5,
    "scale": 1,
-   "startMs": 2280,
-   "endMs": 4259
+   "startMs": 2270,
+   "endMs": 4220
   },
   {
    "piece": "EscureceFoco",
@@ -1114,8 +1108,8 @@
    "x": 0.5,
    "y": 0.5,
    "scale": 1,
-   "startMs": 10300,
-   "endMs": 12608
+   "startMs": 10210,
+   "endMs": 12560
   },
   {
    "piece": "Proibido",
@@ -1127,8 +1121,8 @@
    "x": 0.5,
    "y": 0.53,
    "scale": 1,
-   "startMs": 10380,
-   "endMs": 12608
+   "startMs": 10290,
+   "endMs": 12560
   },
   {
    "piece": "RotuloFio",
@@ -1142,8 +1136,8 @@
    "x": 0.5,
    "y": 0.29,
    "scale": 1,
-   "startMs": 8840,
-   "endMs": 12608
+   "startMs": 8770,
+   "endMs": 12560
   },
   {
    "piece": "RotuloFio",
@@ -1151,14 +1145,14 @@
     "texto": "~20 SOBREVIVENTES",
     "sub": "DE 82 NO GRANMA",
     "dx": 0,
-    "dy": 110,
-    "corpo": 32
+    "dy": -70,
+    "corpo": 36
    },
    "x": 0.5,
-   "y": 0.27,
+   "y": 0.6,
    "scale": 1,
-   "startMs": 40506,
-   "endMs": 42640
+   "startMs": 40157,
+   "endMs": 42270
   },
   {
    "piece": "RotuloFio",
@@ -1174,8 +1168,8 @@
    "x": 0.5,
    "y": 0.6,
    "scale": 1,
-   "startMs": 43140,
-   "endMs": 45110
+   "startMs": 42770,
+   "endMs": 44720
   },
   {
    "piece": "FluxoTraco",
@@ -1205,8 +1199,8 @@
    "x": 0.5,
    "y": 0.5,
    "scale": 1,
-   "startMs": 57608,
-   "endMs": 61810
+   "startMs": 57112,
+   "endMs": 61270
   },
   {
    "piece": "RotuloFio",
@@ -1220,8 +1214,23 @@
    "x": 0.52,
    "y": 0.36,
    "scale": 1,
-   "startMs": 59749,
-   "endMs": 61810
+   "startMs": 59233,
+   "endMs": 61270
+  },
+  {
+   "piece": "RotuloFio",
+   "props": {
+    "texto": "HAVANA",
+    "sub": "8 JAN 1959",
+    "dx": 60,
+    "dy": -90,
+    "corpo": 38
+   },
+   "x": 0.5,
+   "y": 0.56,
+   "scale": 1,
+   "startMs": 69970,
+   "endMs": 71214
   },
   {
    "piece": "RotuloFio",
@@ -1235,8 +1244,8 @@
    "x": 0.5,
    "y": 0.36,
    "scale": 1,
-   "startMs": 72150,
-   "endMs": 74136
+   "startMs": 71534,
+   "endMs": 73511
   }
  ]
 }

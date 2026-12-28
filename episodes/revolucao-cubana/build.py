@@ -151,9 +151,9 @@ c.motion(
 )
 
 # 10. Mangue, emboscada, ~20 sobreviventes na Sierra Maestra (rótulo acima dos rostos)
-c.foto("sierra", c.e("Batista anuncia"), "sierra", (.46, .38, 1.04), (.54, .34, 1.14), entra="zoom", look="contraste")
+c.foto("sierra", c.e("Batista anuncia"), "sierra", (.46, .46, 1.04), (.54, .44, 1.14), entra="zoom", look="natural", layout="card")
 s0, s1 = c.sc[-1]["startMs"], c.sc[-1]["endMs"]
-c.sobre(max(s0 + 400, c.t("vinte") - 80), s1 - 120, P("RotuloFio", x=.50, y=.27, texto="~20 SOBREVIVENTES", sub="DE 82 NO GRANMA", dx=0, dy=110, corpo=32))
+c.sobre(max(s0 + 400, c.t("vinte") - 80), s1 - 120, P("RotuloFio", x=.50, y=.60, texto="~20 SOBREVIVENTES", sub="DE 82 NO GRANMA", dx=0, dy=-70, corpo=36))
 
 # 11. Batista anuncia que Fidel morreu — noite_duotone + rótulo abaixo do rosto (nunca nos olhos)
 c.foto("boato", c.e("Espera:"), "batista", (.5, .36, 1.04), (.5, .32, 1.14), entra="chicote", look="noite_duotone")
@@ -172,7 +172,7 @@ t_pivo_fim = c.ini()
 # 13. Rádio Rebelde nas montanhas — Descasca (rasgo físico revelando Sierra Maestra) + Espectro acima das legendas
 c.motion(
     "radio", c.e("Em 1958"),
-    P("Descasca", cima=c.figura("batista", .5, .3), baixo=c.figura("sierra", .5, .38), direcao="dir", abreMs=420, durMs=1050),
+    P("Descasca", cima=c.figura("batista", .5, .3), baixo=c.figura("sierra", .92, .5), direcao="dir", abreMs=420, durMs=1050),
     P("Espectro", x=.5, y=.54, ini=800, barras=24, largura=440, altura=92, cor="#F59E0B"),
     entra="chicote",
 )
@@ -229,7 +229,9 @@ c.retrato(
 )
 
 # 18. Entrada em Havana (Korda) + retorno ao Granma fechando o loop
-c.foto("havana", c.t("muda") + 420, "havana59", (.52, .32, 1.04), (.58, .28, 1.16), entra="chicote", look="contraste")
+c.foto("havana", c.t("muda") + 420, "havana59", (.52, .32, 1.04), (.58, .28, 1.16), entra="chicote", look="natural")
+h0, h1 = c.sc[-1]["startMs"], c.sc[-1]["endMs"]
+c.sobre(h0 + 120, h1 - 100, P("RotuloFio", x=.5, y=.56, texto="HAVANA", sub="8 JAN 1959", dx=60, dy=-90, corpo=38))
 c.foto("loop_fim", c.fim(1800), "granma", (.52, .48, 1.14), (.5, .52, 1.04), entra="zoom", look="contraste")
 lf0, lf1 = c.sc[-1]["startMs"], c.sc[-1]["endMs"]
 c.sobre(lf0 + 220, lf1 - 120, P("RotuloFio", x=.5, y=.36, texto="82 EM 12", sub="MUDOU A GUERRA FRIA", dx=0, dy=130, corpo=36))
@@ -251,7 +253,6 @@ c.tit(
     ("santa_clara", "Santa Clara cai", "Dezembro de 1958"),
     ("fuga", "Batista foge", "1º de janeiro de 1959"),
     ("fidel_1959", "Fidel em Havana"),
-    ("havana", "8 de janeiro"),
     ("loop_fim", "82 em 12: Guerra Fria"),
 )
 
