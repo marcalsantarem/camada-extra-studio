@@ -30,12 +30,18 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 15 | O homem que sequestrou um avião, recebeu resgate e desapareceu | Agendado: https://youtu.be/30WrIIoRsew | Sáb 06/02/2027 |
 | 16 | O cofre do fim do mundo: o lugar que guarda o futuro da humanidade | Agendado: https://youtu.be/QtNdUhMf4VQ | Qui 04/02/2027 |
 | 17 | A operação militar que enganou Hitler usando um cadáver | Agendado: https://youtu.be/NqSdzViVo48 | Ter 02/02/2027 |
-| 18 | Quem roubou a Jules Rimet? | Aprovado, em espera | sem data |
-| 19 | A epidemia de dança | Aprovado, em espera | sem data |
-| 20 | O roubo do museu Gardner | Aprovado, em espera | sem data |
+| 18 | Quem roubou a Jules Rimet? | Aprovado, na fila de produção | Sáb 27/02/2027 |
+| 19 | A epidemia de dança | Aprovado, na fila de produção | Ter 16/02/2027 |
+| 20 | O roubo do museu Gardner | Aprovado, na fila de produção | Sáb 20/02/2027 |
 | 21 | Césio-137: o pó azul que contaminou Goiânia | Agendado: https://youtu.be/WnyTJHPD_fM | Ter 09/02/2027 |
 | 22 | Tetris: o jogo que saiu da União Soviética | Agendado: https://youtu.be/Wu3cbNtSbJ0 | Qui 11/02/2027 |
 | 23 | A tumba que a China não abre | Agendado: https://youtu.be/MZT0eWbqhgw | Sáb 13/02/2027 |
+| 24 | O jogo que a Atari enterrou no deserto | Aprovado, na fila de produção | Qui 18/02/2027 |
+| 25 | A guerra da lagosta: Brasil x França | Aprovado, na fila de produção | Ter 23/02/2027 |
+| 26 | O Pokémon escondido que ninguém devia achar | Aprovado, na fila de produção | Qui 25/02/2027 |
+| 27 | O Muro de Berlim caiu por engano | Aprovado, na fila de produção | Ter 02/03/2027 |
+| 28 | O vírus que quebrou máquinas nucleares (Stuxnet) | Aprovado, na fila de produção | Qui 04/03/2027 |
+| 29 | Os três homens que sumiram de Alcatraz | Aprovado, na fila de produção | Sáb 06/03/2027 |
 
 ## Fichas
 
@@ -196,7 +202,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 
 ### 18. Quem roubou a Jules Rimet?
 - **Situação:** Aprovado
-- **Data:** sem data (espera a fila de 10 a 17)
+- **Data:** Sáb 27/02/2027, 12:00
 - **Gancho:** A taça original estava na vitrine; a réplica, no cofre.
 - **Checagem inicial:** Roubada da sede da CBF, no Rio, em 19/12/1983, e nunca recuperada. Houve condenações em 1988.
 - **Falta confirmar / cuidados:** A taça derretida é a versão da polícia, nunca comprovada. As fontes divergem entre 3 e 4 condenados: conferir nomes.
@@ -206,7 +212,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 
 ### 19. A epidemia de dança
 - **Situação:** Aprovado
-- **Data:** sem data (espera a fila de 10 a 17)
+- **Data:** Ter 16/02/2027, 12:00
 - **Gancho:** Em Estrasburgo, gente dançou por dias sem conseguir parar.
 - **Checagem inicial:** Julho de 1518: começou com Frau Troffea, e cerca de 30 pessoas se juntaram em poucos dias. O historiador John Waller contesta a tese do fungo do centeio.
 - **Falta confirmar / cuidados:** O total vai de 50 a 400 pessoas, conforme a fonte. As mortes são incertas e a causa é debatida.
@@ -216,7 +222,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 
 ### 20. O roubo do museu Gardner
 - **Situação:** Aprovado
-- **Data:** sem data (espera a fila de 10 a 17)
+- **Data:** Sáb 20/02/2027, 12:00
 - **Gancho:** As molduras vazias seguem na parede.
 - **Checagem inicial:** Boston, 1990: obras avaliadas em mais de US$ 500 milhões. Caso aberto, nada recuperado até abril de 2026, recompensa de US$ 10 milhões. Os ladrões ficaram 81 minutos, segundo um ex-agente do FBI.
 - **Falta confirmar / cuidados:** Conferir a lista das 13 obras e o disfarce de policiais. Não apontar culpado sem prova.
@@ -271,3 +277,63 @@ Só depois de aprovado. Incluir uma linha no Resumo e uma ficha:
 - **Falta confirmar / cuidados:**
 - **Fontes:**
 ```
+
+### 24. O jogo que a Atari enterrou no deserto
+- **Situação:** Aprovado
+- **Data:** Qui 18/02/2027, 12:00 (`assunto`: games)
+- **Gancho:** O jogo do E.T. foi parar num aterro. Parecia lenda, até a escavação de 2014.
+- **Checagem inicial:** Cerca de 1.300 cartuchos recuperados em 2014 (The Henry Ford). A Atari confirmou cerca de 700 mil enterrados.
+- **Falta confirmar / cuidados:** O jogo não causou sozinho a crise de 1983. Conferir o total enterrado (há fonte que fala em 3,5 milhões). Imagens com direitos autorais.
+- **Fontes:**
+  - https://www.npr.org/sections/thetwo-way/2014/04/26/307178240/e-t-s-home-is-found-trove-of-atari-games-unearthed-at-landfill
+  - https://www.thehenryford.org/explore/blog/atari-tomb/
+
+### 25. A guerra da lagosta: Brasil x França
+- **Situação:** Aprovado
+- **Data:** Ter 23/02/2027, 12:00 (`assunto`: historia)
+- **Gancho:** Um navio de guerra francês por causa de lagostas do Nordeste.
+- **Checagem inicial:** Disputa de 1961 a 1963; em 21/02/1963 a França comunicou o envio de navio de guerra (Tartu).
+- **Falta confirmar / cuidados:** A frase do canguru veio de um blog de opinião: achar fonte melhor. Datas da retirada divergem. Nunca foi guerra declarada.
+- **Fontes:**
+  - https://en.wikipedia.org/wiki/Lobster_War
+  - https://repositorio.unb.br/bitstream/10482/5242/1/ARTIGO_GuerraLagostaOutrasGuerras.pdf
+
+### 26. O Pokémon escondido que ninguém devia achar
+- **Situação:** Aprovado
+- **Data:** Qui 25/02/2027, 12:00 (`assunto`: games)
+- **Gancho:** O Mew entrou no jogo escondido, no fim da produção.
+- **Checagem inicial:** Red e Green: planejados em 1990, lançados no Japão em 27/02/1996. Shigeki Morimoto pôs o Mew no espaço liberado.
+- **Falta confirmar / cuidados:** Quase falência da Game Freak: não confirmada. Conferir os 300 bytes. Imagens com direitos autorais.
+- **Fontes:**
+  - https://en.wikipedia.org/wiki/Mew_(Pok%C3%A9mon)
+  - https://www.gamespot.com/articles/how-mew-saved-pokemon/1100-6490812
+
+### 27. O Muro de Berlim caiu por engano
+- **Situação:** Aprovado
+- **Data:** Ter 02/03/2027, 12:00 (`assunto`: historia)
+- **Gancho:** Um porta-voz improvisou uma resposta ao vivo, e a multidão foi para a fronteira.
+- **Checagem inicial:** 9/11/1989: Schabowski anunciou as regras antes da hora; Harald Jäger abriu a passagem da Bornholmer Straße.
+- **Falta confirmar / cuidados:** Horário exato e tamanho da multidão variam. Não reduzir a queda a um erro: havia meses de protestos.
+- **Fontes:**
+  - https://www.npr.org/sections/parallels/2014/11/06/361785478/the-man-who-disobeyed-his-boss-and-opened-the-berlin-wall
+  - https://www.history.com/articles/reasons-berlin-wall-fall
+
+### 28. O vírus que quebrou máquinas nucleares (Stuxnet)
+- **Situação:** Aprovado
+- **Data:** Qui 04/03/2027, 12:00 (`assunto`: tecnologia)
+- **Gancho:** Computadores que reiniciavam sozinhos levaram a uma arma digital.
+- **Checagem inicial:** Achado em junho de 2010 pela VirusBlokAda, de Belarus. Estimativa de cerca de 1.000 centrífugas destruídas em Natanz.
+- **Falta confirmar / cuidados:** EUA e Israel nunca assumiram a autoria. O Irã não confirmou a destruição. Não ensinar o método.
+- **Fontes:**
+  - https://spectrum.ieee.org/the-real-story-of-stuxnet
+  - https://www.csoonline.com/article/562691/stuxnet-explained-the-first-known-cyberweapon.html
+
+### 29. Os três homens que sumiram de Alcatraz
+- **Situação:** Aprovado
+- **Data:** Sáb 06/03/2027, 12:00 (`assunto`: misterio)
+- **Gancho:** Um bote de capas de chuva, e ninguém provou que eles morreram.
+- **Checagem inicial:** Junho de 1962: Frank Morris e os irmãos Anglin. O caso segue aberto com os U.S. Marshals.
+- **Falta confirmar / cuidados:** Cabeças falsas: confirmar no FBI. A passagem do caso aos Marshals varia (1978 ou 1979). A carta de sobrevivência não foi comprovada.
+- **Fontes:**
+  - https://www.npr.org/2009/09/21/112746496/escape-from-alcatraz-and-a-47-year-manhunt
+  - https://www.fbi.gov/history/famous-cases/alcatraz-escape
