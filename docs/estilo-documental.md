@@ -112,3 +112,15 @@ Roteiro e narração próprios, com gancho e entrega dele, usando as imagens, ma
 - **Dois por longo:** a **prévia** (noite anterior) e o **Short do longo** (noite do mesmo dia). Produza junto com o longo.
 - O texto final chama o longo. Na prévia, que sai antes dele, diga a data ("Vídeo completo · 1º de janeiro"), nunca "no canal" nem "amanhã".
 - Agenda: `publish_youtube.py <slug> --slot previa|vd-longo --longo <slug do longo>`. O "Vídeo relacionado" é ligado à mão no YouTube Studio.
+
+### Short jornalístico (notícia do dia)
+
+Mesmo estilo, com cara de documentário de notícia. Selo `NOTICIA`, 70–90 s, motion em 60% ou mais. Modelo: `episodes/ataque-cuba/`.
+
+- **Ordem:** o fato e a imagem mais forte → o tamanho dele na história → "o que se sabe" → o que diz cada lado → como chegou aqui → e agora.
+- **Toda versão tem dono:** "segundo os americanos", "Trump diz", "segundo ele". Só o que várias fontes independentes confirmam é dito como fato.
+- **O que não foi confirmado é dito na fala e carimbado na tela** ("SEM CONFIRMAÇÃO").
+- **Hora da apuração na tela** (`Plantao`) e na descrição. Antes do render, uma última busca: se o caso andou, o texto muda.
+- **Frase entre aspas só se foi dita**; o que é resumo nosso vai sem aspas (`Citacao` com `aspas=False`).
+- **Sem humor, sem personagem** e sem imagem de vítima identificável em sofrimento. Imagem de arquivo não passa por imagem do dia.
+- Fotos de agência levam crédito e só entram quando o dono do canal autoriza.

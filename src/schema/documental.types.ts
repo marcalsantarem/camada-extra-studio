@@ -248,7 +248,7 @@ export const Documental = z
     /** trilha com ducking, só no Short (no longo, a trilha é a do longo.json). */
     bgm: Bgm.optional(),
     fps: z.literal(30).default(30),
-    badge: z.enum(["HISTORIA", "CIENCIA", "MISTERIOS"]),
+    badge: z.enum(["HISTORIA", "CIENCIA", "MISTERIOS", "NOTICIA"]),
     arco: z.enum(ARCOS).optional(),
     durationMs: Ms,
     audio: z.object({

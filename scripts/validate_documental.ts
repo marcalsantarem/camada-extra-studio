@@ -157,8 +157,9 @@ if (vertical) {
   if (!sb.burnedCaptions) errors.push('Short sem legenda: use "burnedCaptions": true');
   if (!sb.arco) errors.push('Short sem "arco" (skill camada-extra-roteiro)');
   if (!sb.bgm) warnings.push('Short sem trilha: ponha "bgm"');
-  if (sb.durationMs > 75_000 || sb.durationMs < 20_000) errors.push(`Short com ${s1(sb.durationMs)}; o limite é 20–75 s (meta 30–50 s)`);
-  else if (sb.durationMs > 60_000) warnings.push(`Short com ${s1(sb.durationMs)}; a meta é 30–50 s`);
+  const teto = sb.badge === "NOTICIA" ? 90_000 : 75_000; // o Short jornalístico vai de 70 a 90 s
+  if (sb.durationMs > teto || sb.durationMs < 20_000) errors.push(`Short com ${s1(sb.durationMs)}; o limite é 20–${teto / 1000} s`);
+  else if (sb.badge !== "NOTICIA" && sb.durationMs > 60_000) warnings.push(`Short com ${s1(sb.durationMs)}; a meta é 30–50 s`);
   if (sb.durationMs / sb.scenes.length > 4500) warnings.push(`cenas longas para Short (média ${s1(sb.durationMs / sb.scenes.length)}); a meta é ~3–3,5 s`);
   for (const s of sb.scenes) if (["title_card", "sheet", "portrait", "flyover"].includes(s.sceneType)) errors.push(`cena ${s.id}: na vertical, use só photo, page, globe, maquette e motion (${s.sceneType} é do vídeo longo)`);
   if (!sb.scenes.some((s) => s.sceneType === "photo" || s.sceneType === "page")) (pct("motion") >= 60 ? warnings : errors).push(`Short sem nenhuma foto real: a prova é parte do estilo${pct("motion") >= 60 ? " (aceito em Short de motion graphics, se os fatos estiverem conferidos)" : ""}`);

@@ -123,10 +123,12 @@ ESCOPO_COMENTARIO = "https://www.googleapis.com/auth/youtube.force-ssl"
 BADGE_CATEGORY = {
     "HISTORIA": "27",   # Education
     "MISTERIOS": "27",  # Education
+    "NOTICIA": "25",    # News & Politics
     "CIENCIA": "28",    # Science & Technology
 }
 
 BADGE_TAGS = {
+    "NOTICIA": ["noticias", "mundo", "shorts", "camadaextra", "jornalismo"],
     "HISTORIA": ["historia", "curiosidades", "shorts", "camadaextra", "fatosreais"],
     "MISTERIOS": ["misterios", "curiosidades", "shorts", "camadaextra", "fatosreais"],
     "CIENCIA": ["ciencia", "curiosidades", "shorts", "camadaextra", "explicacao"],
@@ -326,7 +328,7 @@ def build_metadata(video_path: Path, slug: str | None, title_override: str | Non
         description = desc_override
     else:
         hashtags = "#Shorts #CamadaExtra " + (
-            "#Ciencia" if badge == "CIENCIA" else "#Misterios" if badge == "MISTERIOS" else "#Historia"
+            "#Noticias" if badge == "NOTICIA" else "#Ciencia" if badge == "CIENCIA" else "#Misterios" if badge == "MISTERIOS" else "#Historia"
         )
         description = "\n".join([
             title,

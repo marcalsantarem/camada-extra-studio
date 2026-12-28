@@ -65,6 +65,11 @@ Tempos em ms desde a **entrada da peça**. **conteúdo** e **caminho** são obje
 | `Fosforo` | tela de computador antigo, letras verdes sendo digitadas; cada linha é [quem fala, texto, emMs] | `linhas`: lista de [texto, texto, número]<br>`corpo?`: número |
 | `Porta` | sala com um computador aceso; a porta fecha e aparece um aviso | `aviso?`: texto<br>`tela?`: texto |
 | `Invasao` | invasão em pixels: `vivos(t)` = quantos restam; quanto menos, mais rápido o bando anda | `vivos`: **caminho** de número<br>`base?`: número<br>`mostra?`: true/false |
+| `Plantao` | selo de notícia no alto, com ponto piscando e a hora da apuração: ponha com c.sobre no vídeo inteiro | `selo?`: texto<br>`texto`: texto<br>`alto?`: número |
+| `Manchete` | cartela de capítulo da notícia: barra vermelha varre e a frase entra linha por linha | `linhas`: lista de texto<br>`corpo?`: número<br>`sub?`: texto |
+| `Alvo` | imagem na mira: quatro cantos fecham no ponto (fx, fy da imagem, 0–1) enquanto ela se aproxima; `rotulo` e `fonte` dizem o que é e de quem | `children`: **conteúdo**<br>`rotulo?`: texto<br>`fonte?`: texto<br>`fx?`: número<br>`fy?`: número<br>`zoom?`: [número, número]<br>`durMs?`: número<br>`altura?`: número<br>`mira?`: número<br>`topo?`: número<br>`cinza?`: true/false |
+| `Citacao` | retrato e frase de alguém: `palavras` entram nos instantes `em` (ou em sequência); use só frase verdadeira, com data e lugar em `onde` | `foto`: **conteúdo**<br>`frase`: texto<br>`nome`: texto<br>`cargo`: texto<br>`onde?`: texto<br>`emMs?`: número<br>`passoMs?`: número<br>`corpo?`: número<br>`aspas?`: true/false |
+| `Versoes` | o que cada lado diz, um sobre o outro: o lado que fala agora acende, o outro escurece | `lados`: lista de { foto: **conteúdo**; quem: texto; diz: texto; emMs: número; cor?: texto } |
 
 ## Soltas (posicione com x, y, scale)
 
@@ -145,3 +150,5 @@ Tempos em ms desde a **entrada da peça**. **conteúdo** e **caminho** são obje
 | `CaminhoEnigma` | o caminho da corrente por dentro da Enigma: entrada → três discos → refletor → três discos de volta. Os fios são os verdadeiros e mudam a cada tecla. `idaMs`/`voltaMs` = quanto dura cada trecho | `teclas`: lista de { letra: texto; emMs: número }<br>`idaMs?`: número<br>`voltaMs?`: número<br>`largura?`: número<br>`rotulos?`: true/false |
 | `ArrastaPalavra` | caça à palavra: a palavra provável corre embaixo da mensagem cifrada. Letra embaixo dela mesma = impossível (vermelho); nenhuma = pode ser ali (verde). `paradas` = em que casa ela está e quando | `cifra`: texto<br>`palavra`: texto<br>`paradas`: lista de { casa: número; emMs: número }<br>`largura?`: número |
 | `Eliminacao` | eliminação por contradição: quadro cheio de ajustes possíveis; eles caem em rajadas até sobrar um. `dados` = letras mostradas em cada casa | `colunas?`: número<br>`linhas?`: número<br>`comecaMs?`: número<br>`fimMs`: número<br>`sobra?`: número<br>`largura?`: número |
+| `FichaFatos` | ficha de apuração: número (ou palavra) grande e o que ele é, um por linha | `itens`: lista de { valor: texto; texto: texto; emMs: número }<br>`largura?`: número |
+| `NumeroNoticia` | número que dispara e trava, com o nome embaixo | `ate`: número<br>`texto`: texto<br>`durMs?`: número<br>`corpo?`: número |

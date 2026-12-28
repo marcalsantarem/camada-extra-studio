@@ -17,6 +17,7 @@ import * as m6 from "./motion6";
 import * as m7 from "./motion7";
 import * as m8 from "./motion8";
 import * as m9 from "./motion9";
+import * as m10 from "./motion10";
 import { useMs } from "./palco";
 
 /** ocupam o quadro inteiro */
@@ -28,6 +29,7 @@ export const TELA_CHEIA = {
   Brasas: m5.Brasas, Nevoa: m5.Nevoa, TituloTrailer: m5.TituloTrailer, TituloAreia: m5.TituloAreia, Lanterna: m5.Lanterna, Suspeitos: m5.Suspeitos, MapaTesouro: m5.MapaTesouro, Vertigem: m5.Vertigem, VazaLuz: m5.VazaLuz, Tarjas: m5.Tarjas, MuroTexto: m5.MuroTexto, TituloRetro: m5.TituloRetro, Falha: m5.Falha, Fita: m5.Fita, Tubo: m5.Tubo, Visor: m5.Visor, FaseCorrida: m5.FaseCorrida, MenuJogo: m5.MenuJogo, Duelo: m5.Duelo,
   ChuvaCodigo: m6.ChuvaCodigo, CascataErros: m6.CascataErros, Placa: m6.Placa, Servidores: m6.Servidores, RelevoPontos: m6.RelevoPontos, BuracoNegro: m6.BuracoNegro, Tunel: m6.Tunel, Neuronios: m6.Neuronios,
   Navios: m7.Navios, Chuva: m7.Chuva, Farol: m7.Farol, Fosforo: m7.Fosforo, Porta: m7.Porta, Invasao: m7.Invasao,
+  Plantao: m10.Plantao, Manchete: m10.Manchete, Alvo: m10.Alvo, Citacao: m10.Citacao, Versoes: m10.Versoes,
 };
 /** têm tamanho próprio; ficam centradas em x, y */
 export const SOLTAS = {
@@ -40,6 +42,7 @@ export const SOLTAS = {
   Xicara: m7.Xicara, Palacio: m7.Palacio, Coroa: m7.Coroa, CapaChuva: m7.CapaChuva, Provavel: m7.Provavel,
   Engrenagens: m8.Engrenagens, PinoLua: m8.PinoLua, MostradorCeu: m8.MostradorCeu, EspiralMeses: m8.EspiralMeses, MostradorSetores: m8.MostradorSetores,
   Enigma: m9.Enigma, CaminhoEnigma: m9.CaminhoEnigma, ArrastaPalavra: m9.ArrastaPalavra, Eliminacao: m9.Eliminacao,
+  FichaFatos: m10.FichaFatos, NumeroNoticia: m10.NumeroNoticia,
 };
 const TODAS = { ...TELA_CHEIA, ...SOLTAS } as unknown as Record<string, ComponentType<Record<string, unknown>>>;
 

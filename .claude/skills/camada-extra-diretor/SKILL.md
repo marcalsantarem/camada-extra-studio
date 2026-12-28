@@ -70,6 +70,10 @@ As referências fixam o **estilo** (luz, texto, ritmo, acabamento), não a monta
 
 `Short("<longo>-previa", …, longo="<longo>")` usa as imagens e os créditos do longo e põe o link dele na descrição. Regras do roteiro e da agenda: `docs/estilo-documental.md`, "Short tirado de um vídeo longo".
 
+## Short jornalístico (notícia do dia)
+
+`badge="NOTICIA"`, 70–90 s, com as peças de jornalismo de `docs/motion-graphics.md`. Regras em `docs/estilo-documental.md`, "Short jornalístico"; modelo em `episodes/ataque-cuba/build.py`.
+
 ## Antes de entregar
 
 **Evidência antes de dizer "pronto":** render sem erro, duração e volume conferidos, folha do `.mp4` olhada nesta rodada. O que não foi verificado é dito.
