@@ -1,0 +1,2100 @@
+{
+ "slug": "jogo-enterrado-c08",
+ "title": "O que tinha lá embaixo",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 74400,
+ "audio": {
+  "narration": "episodes/jogo-enterrado-c08/audio/narration.mp3",
+  "captions": "episodes/jogo-enterrado-c08/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/jogo-enterrado-c08/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 3,
+  "alreadyPaid": [
+   1,
+   2,
+   3
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 4,
+   "title": "O que tinha lá embaixo"
+  },
+  {
+   "id": "dia",
+   "sceneType": "motion",
+   "startMs": 2100,
+   "endMs": 4400,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "CartaoData",
+     "props": {
+      "semana": "Sáb",
+      "dia": "26",
+      "mes": "abr"
+     },
+     "x": 0.5,
+     "y": 0.48,
+     "scale": 1.2
+    }
+   ]
+  },
+  {
+   "id": "gente",
+   "sceneType": "photo",
+   "startMs": 4400,
+   "endMs": 8700,
+   "image": "episodes/jogo-enterrado-c08/broll/d_dois.jpg",
+   "credit": {
+    "title": "Atari E.T. Dig- Alamogordo, New Mexico (14039327125)",
+    "author": "taylorhatmaker",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Atari_E.T._Dig-_Alamogordo,_New_Mexico_(14039327125).jpg"
+   },
+   "from": {
+    "x": 0.42,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.2
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "cata",
+   "sceneType": "photo",
+   "startMs": 8700,
+   "endMs": 10800,
+   "image": "episodes/jogo-enterrado-c08/broll/d_cata.jpg",
+   "credit": {
+    "title": "Atari E.T. Dig- Alamogordo, New Mexico (14039299415)",
+    "author": "taylorhatmaker",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Atari_E.T._Dig-_Alamogordo,_New_Mexico_(14039299415).jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.45,
+    "y": 0.35,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "autor",
+   "sceneType": "photo",
+   "startMs": 10800,
+   "endMs": 15500,
+   "image": "episodes/jogo-enterrado-c08/broll/hsw2.jpg",
+   "credit": {
+    "title": "Howard Scott Warshaw, GDC 2015",
+    "author": "Official GDC",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Classic_Game_Postmortem-_Yars%27_Revenge_-_Howard_Scott_Warshaw_-_Thursday,_March_5,_2015_GDC_(16543702927).jpg"
+   },
+   "from": {
+    "x": 0.48,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.48,
+    "y": 0.4,
+    "scale": 1.15
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "procura",
+   "sceneType": "photo",
+   "startMs": 15500,
+   "endMs": 20100,
+   "image": "episodes/jogo-enterrado-c08/broll/d_x1.jpg",
+   "credit": {
+    "title": "Atari E.T. Dig- Alamogordo, New Mexico (14039724494)",
+    "author": "taylorhatmaker",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Atari_E.T._Dig-_Alamogordo,_New_Mexico_(14039724494).jpg"
+   },
+   "from": {
+    "x": 0.58,
+    "y": 0.52,
+    "scale": 1.2
+   },
+   "to": {
+    "x": 0.46,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "fundo",
+   "sceneType": "motion",
+   "startMs": 20100,
+   "endMs": 26700,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Profundidade",
+     "props": {
+      "meio": "terra",
+      "paradas": [
+       {
+        "metros": 0,
+        "rotulo": "chão",
+        "emMs": 0
+       },
+       {
+        "metros": 5.5,
+        "rotulo": "o plano",
+        "emMs": 2200
+       },
+       {
+        "metros": 8,
+        "rotulo": "passam",
+        "emMs": 4200
+       },
+       {
+        "metros": 9,
+        "rotulo": "cartuchos",
+        "emMs": 5400
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "traz",
+   "sceneType": "photo",
+   "startMs": 26700,
+   "endMs": 29500,
+   "image": "episodes/jogo-enterrado-c08/broll/d_pa.jpg",
+   "credit": {
+    "title": "Atari E.T. Dig- Alamogordo, New Mexico (14035989792)",
+    "author": "taylorhatmaker",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Atari_E.T._Dig-_Alamogordo,_New_Mexico_(14035989792).jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.4
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "rosto",
+   "sceneType": "photo",
+   "startMs": 29500,
+   "endMs": 32200,
+   "image": "episodes/jogo-enterrado-c08/broll/d_centi.jpg",
+   "credit": {
+    "title": "Atari E.T. Dig- Alamogordo, New Mexico (14036097792)",
+    "author": "taylorhatmaker",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Atari_E.T._Dig-_Alamogordo,_New_Mexico_(14036097792).jpg"
+   },
+   "from": {
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.52,
+    "y": 0.72,
+    "scale": 1.8
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "ele",
+   "sceneType": "photo",
+   "startMs": 32200,
+   "endMs": 36500,
+   "image": "episodes/jogo-enterrado-c08/broll/achado.jpg",
+   "credit": {
+    "title": "E.T. cartridge found at the landfill, 2014",
+    "author": "From the Collections of The Henry Ford",
+    "source": "The Henry Ford",
+    "license": "Uso editorial com crédito",
+    "url": "https://www.thehenryford.org/explore/blog/atari-tomb"
+   },
+   "from": {
+    "x": 0.45,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.32,
+    "y": 0.5,
+    "scale": 1.6
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "contam",
+   "sceneType": "maquette",
+   "startMs": 36500,
+   "endMs": 44200,
+   "camera": [
+    {
+     "atMs": 36200,
+     "position": [
+      -1.6,
+      1.8,
+      5.4
+     ],
+     "target": [
+      0,
+      0.85,
+      0
+     ]
+    },
+    {
+     "atMs": 44500,
+     "position": [
+      0.1,
+      1.5,
+      4.2
+     ],
+     "target": [
+      0,
+      0.85,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      11,
+      3.2,
+      0.1
+     ],
+     "position": [
+      0,
+      1.6,
+      -1.5
+     ],
+     "color": "#5A6A72"
+    },
+    {
+     "type": "block",
+     "size": [
+      3.0,
+      0.05,
+      1.0
+     ],
+     "position": [
+      0,
+      0.6,
+      0.3
+     ],
+     "color": "#B9BEC4"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.58,
+      0.03
+     ],
+     "position": [
+      -1.42,
+      0.3,
+      -0.12
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.58,
+      0.03
+     ],
+     "position": [
+      -1.42,
+      0.3,
+      0.72
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.58,
+      0.03
+     ],
+     "position": [
+      1.42,
+      0.3,
+      -0.12
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.58,
+      0.03
+     ],
+     "position": [
+      1.42,
+      0.3,
+      0.72
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22000000000000003,
+      0.05500000000000001,
+      0.264
+     ],
+     "position": [
+      -1.25,
+      0.6575,
+      0.1
+     ],
+     "color": "#26252A",
+     "rotationY": 0.0,
+     "fromMs": 37500
+    },
+    {
+     "type": "block",
+     "size": [
+      0.165,
+      0.012,
+      0.165
+     ],
+     "position": [
+      -1.25,
+      0.68775,
+      0.1
+     ],
+     "color": "#D8433A",
+     "rotationY": 0.0,
+     "fromMs": 37500
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22000000000000003,
+      0.05500000000000001,
+      0.264
+     ],
+     "position": [
+      -0.83,
+      0.6575,
+      0.1
+     ],
+     "color": "#26252A",
+     "rotationY": 0.0,
+     "fromMs": 37780
+    },
+    {
+     "type": "block",
+     "size": [
+      0.165,
+      0.012,
+      0.165
+     ],
+     "position": [
+      -0.83,
+      0.68775,
+      0.1
+     ],
+     "color": "#E06A9A",
+     "rotationY": 0.0,
+     "fromMs": 37780
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22000000000000003,
+      0.05500000000000001,
+      0.264
+     ],
+     "position": [
+      -0.41,
+      0.6575,
+      0.1
+     ],
+     "color": "#26252A",
+     "rotationY": 0.0,
+     "fromMs": 38060
+    },
+    {
+     "type": "block",
+     "size": [
+      0.165,
+      0.012,
+      0.165
+     ],
+     "position": [
+      -0.41,
+      0.68775,
+      0.1
+     ],
+     "color": "#8E5AC0",
+     "rotationY": 0.0,
+     "fromMs": 38060
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22000000000000003,
+      0.05500000000000001,
+      0.264
+     ],
+     "position": [
+      0.01,
+      0.6575,
+      0.1
+     ],
+     "color": "#26252A",
+     "rotationY": 0.0,
+     "fromMs": 38340
+    },
+    {
+     "type": "block",
+     "size": [
+      0.165,
+      0.012,
+      0.165
+     ],
+     "position": [
+      0.01,
+      0.68775,
+      0.1
+     ],
+     "color": "#57A773",
+     "rotationY": 0.0,
+     "fromMs": 38340
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22000000000000003,
+      0.05500000000000001,
+      0.264
+     ],
+     "position": [
+      0.43,
+      0.6575,
+      0.1
+     ],
+     "color": "#26252A",
+     "rotationY": 0.0,
+     "fromMs": 38620
+    },
+    {
+     "type": "block",
+     "size": [
+      0.165,
+      0.012,
+      0.165
+     ],
+     "position": [
+      0.43,
+      0.68775,
+      0.1
+     ],
+     "color": "#3F8FC9",
+     "rotationY": 0.0,
+     "fromMs": 38620
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22000000000000003,
+      0.05500000000000001,
+      0.264
+     ],
+     "position": [
+      0.85,
+      0.6575,
+      0.1
+     ],
+     "color": "#26252A",
+     "rotationY": 0.0,
+     "fromMs": 38900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.165,
+      0.012,
+      0.165
+     ],
+     "position": [
+      0.85,
+      0.68775,
+      0.1
+     ],
+     "color": "#E9A23B",
+     "rotationY": 0.0,
+     "fromMs": 38900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22000000000000003,
+      0.05500000000000001,
+      0.264
+     ],
+     "position": [
+      1.27,
+      0.6575,
+      0.1
+     ],
+     "color": "#26252A",
+     "rotationY": 0.0,
+     "fromMs": 39180
+    },
+    {
+     "type": "block",
+     "size": [
+      0.165,
+      0.012,
+      0.165
+     ],
+     "position": [
+      1.27,
+      0.68775,
+      0.1
+     ],
+     "color": "#D8433A",
+     "rotationY": 0.0,
+     "fromMs": 39180
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22000000000000003,
+      0.05500000000000001,
+      0.264
+     ],
+     "position": [
+      -1.25,
+      0.6575,
+      0.6
+     ],
+     "color": "#26252A",
+     "rotationY": 0.0,
+     "fromMs": 39460
+    },
+    {
+     "type": "block",
+     "size": [
+      0.165,
+      0.012,
+      0.165
+     ],
+     "position": [
+      -1.25,
+      0.68775,
+      0.6
+     ],
+     "color": "#E06A9A",
+     "rotationY": 0.0,
+     "fromMs": 39460
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22000000000000003,
+      0.05500000000000001,
+      0.264
+     ],
+     "position": [
+      -0.83,
+      0.6575,
+      0.6
+     ],
+     "color": "#26252A",
+     "rotationY": 0.0,
+     "fromMs": 39740
+    },
+    {
+     "type": "block",
+     "size": [
+      0.165,
+      0.012,
+      0.165
+     ],
+     "position": [
+      -0.83,
+      0.68775,
+      0.6
+     ],
+     "color": "#8E5AC0",
+     "rotationY": 0.0,
+     "fromMs": 39740
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22000000000000003,
+      0.05500000000000001,
+      0.264
+     ],
+     "position": [
+      -0.41,
+      0.6575,
+      0.6
+     ],
+     "color": "#26252A",
+     "rotationY": 0.0,
+     "fromMs": 40020
+    },
+    {
+     "type": "block",
+     "size": [
+      0.165,
+      0.012,
+      0.165
+     ],
+     "position": [
+      -0.41,
+      0.68775,
+      0.6
+     ],
+     "color": "#57A773",
+     "rotationY": 0.0,
+     "fromMs": 40020
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22000000000000003,
+      0.05500000000000001,
+      0.264
+     ],
+     "position": [
+      0.01,
+      0.6575,
+      0.6
+     ],
+     "color": "#26252A",
+     "rotationY": 0.0,
+     "fromMs": 40300
+    },
+    {
+     "type": "block",
+     "size": [
+      0.165,
+      0.012,
+      0.165
+     ],
+     "position": [
+      0.01,
+      0.68775,
+      0.6
+     ],
+     "color": "#3F8FC9",
+     "rotationY": 0.0,
+     "fromMs": 40300
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22000000000000003,
+      0.05500000000000001,
+      0.264
+     ],
+     "position": [
+      0.43,
+      0.6575,
+      0.6
+     ],
+     "color": "#26252A",
+     "rotationY": 0.0,
+     "fromMs": 40580
+    },
+    {
+     "type": "block",
+     "size": [
+      0.165,
+      0.012,
+      0.165
+     ],
+     "position": [
+      0.43,
+      0.68775,
+      0.6
+     ],
+     "color": "#E9A23B",
+     "rotationY": 0.0,
+     "fromMs": 40580
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22000000000000003,
+      0.05500000000000001,
+      0.264
+     ],
+     "position": [
+      0.85,
+      0.6575,
+      0.6
+     ],
+     "color": "#26252A",
+     "rotationY": 0.0,
+     "fromMs": 40860
+    },
+    {
+     "type": "block",
+     "size": [
+      0.165,
+      0.012,
+      0.165
+     ],
+     "position": [
+      0.85,
+      0.68775,
+      0.6
+     ],
+     "color": "#D8433A",
+     "rotationY": 0.0,
+     "fromMs": 40860
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22000000000000003,
+      0.05500000000000001,
+      0.264
+     ],
+     "position": [
+      1.27,
+      0.6575,
+      0.6
+     ],
+     "color": "#26252A",
+     "rotationY": 0.0,
+     "fromMs": 41140
+    },
+    {
+     "type": "block",
+     "size": [
+      0.165,
+      0.012,
+      0.165
+     ],
+     "position": [
+      1.27,
+      0.68775,
+      0.6
+     ],
+     "color": "#E06A9A",
+     "rotationY": 0.0,
+     "fromMs": 41140
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12,
+      0.8960000000000001,
+      0.30400000000000005
+     ],
+     "position": [
+      -1.3,
+      0.4680000000000001,
+      -0.6
+     ],
+     "color": "#E07A1E",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.18400000000000002,
+      0,
+      0
+     ],
+     "position": [
+      -1.3,
+      1.076,
+      -0.6
+     ],
+     "color": "#F0C6A6",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1888,
+      0,
+      0
+     ],
+     "position": [
+      -1.3,
+      1.1239999999999999,
+      -0.64
+     ],
+     "color": "#2E2119",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.022400000000000003,
+      0,
+      0
+     ],
+     "position": [
+      -1.3672,
+      1.1,
+      -0.42719999999999997
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.022400000000000003,
+      0,
+      0
+     ],
+     "position": [
+      -1.2328000000000001,
+      1.1,
+      -0.42719999999999997
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.144,
+      0.144,
+      0.21600000000000003
+     ],
+     "position": [
+      -1.3,
+      1.2680000000000002,
+      -0.62
+     ],
+     "color": "#F2C230",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.256,
+      0.032,
+      0.256
+     ],
+     "position": [
+      -1.3,
+      1.204,
+      -0.6
+     ],
+     "color": "#F2C230",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.48,
+      0.05600000000000001,
+      0.02
+     ],
+     "position": [
+      -1.3,
+      0.5640000000000001,
+      -0.36
+     ],
+     "color": "#F2F06A",
+     "glow": 0.6
+    },
+    {
+     "type": "block",
+     "size": [
+      0.12,
+      0.8960000000000001,
+      0.30400000000000005
+     ],
+     "position": [
+      1.3,
+      0.4680000000000001,
+      -0.6
+     ],
+     "color": "#C9D23A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.18400000000000002,
+      0,
+      0
+     ],
+     "position": [
+      1.3,
+      1.076,
+      -0.6
+     ],
+     "color": "#F0C6A6",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.1888,
+      0,
+      0
+     ],
+     "position": [
+      1.3,
+      1.1239999999999999,
+      -0.64
+     ],
+     "color": "#2E2119",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.022400000000000003,
+      0,
+      0
+     ],
+     "position": [
+      1.2328000000000001,
+      1.1,
+      -0.42719999999999997
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.022400000000000003,
+      0,
+      0
+     ],
+     "position": [
+      1.3672,
+      1.1,
+      -0.42719999999999997
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.144,
+      0.144,
+      0.21600000000000003
+     ],
+     "position": [
+      1.3,
+      1.2680000000000002,
+      -0.62
+     ],
+     "color": "#F2C230",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.256,
+      0.032,
+      0.256
+     ],
+     "position": [
+      1.3,
+      1.204,
+      -0.6
+     ],
+     "color": "#F2C230",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.48,
+      0.05600000000000001,
+      0.02
+     ],
+     "position": [
+      1.3,
+      0.5640000000000001,
+      -0.36
+     ],
+     "color": "#F2F06A",
+     "glow": 0.6
+    },
+    {
+     "type": "panel",
+     "text": "1.300",
+     "position": [
+      0,
+      1.6,
+      -1.36
+     ],
+     "width": 1.5,
+     "height": 0.5,
+     "px": 113,
+     "background": "#C22A24",
+     "border": false,
+     "glow": 0.6,
+     "fromMs": 42000
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     8.0,
+     4.4
+    ],
+    "color": "#7A6E62"
+   },
+   "mood": {
+    "key": "#E9F2E4",
+    "rim": "#7FC8B8",
+    "background": "#0B1413",
+    "ambient": 0.8,
+    "angle": 0.8,
+    "beam": 0.05,
+    "focus": [
+     0,
+     0.9,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "cinquenta",
+   "sceneType": "motion",
+   "startMs": 44200,
+   "endMs": 46800,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Contador",
+     "props": {
+      "valor": 59,
+      "rotulo": "jogos diferentes",
+      "durMs": 1500
+     },
+     "x": 0.5,
+     "y": 0.48,
+     "scale": 1.35
+    }
+   ]
+  },
+  {
+   "id": "centipede",
+   "sceneType": "photo",
+   "startMs": 46800,
+   "endMs": 48500,
+   "image": "episodes/jogo-enterrado-c08/broll/d_centi.jpg",
+   "credit": {
+    "title": "Atari E.T. Dig- Alamogordo, New Mexico (14036097792)",
+    "author": "taylorhatmaker",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Atari_E.T._Dig-_Alamogordo,_New_Mexico_(14036097792).jpg"
+   },
+   "from": {
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 1.5
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.3,
+    "scale": 1.75
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "aster",
+   "sceneType": "photo",
+   "startMs": 48500,
+   "endMs": 50100,
+   "image": "episodes/jogo-enterrado-c08/broll/asteroids.jpg",
+   "credit": {
+    "title": "Asteroids, cartucho (digitalização)",
+    "author": "Atari, 1981",
+    "source": "Internet Archive",
+    "license": "Uso editorial com crédito",
+    "url": "https://archive.org/details/atari_2600_cartridge_scans_1200_202211"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.15
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "sucesso",
+   "sceneType": "photo",
+   "startMs": 50100,
+   "endMs": 52800,
+   "image": "episodes/jogo-enterrado-c08/broll/d_star.jpg",
+   "credit": {
+    "title": "Atari E.T. Dig- Alamogordo, New Mexico (14036026722)",
+    "author": "taylorhatmaker",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Atari_E.T._Dig-_Alamogordo,_New_Mexico_(14036026722).jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.35
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "dezena",
+   "sceneType": "maquette",
+   "startMs": 52800,
+   "endMs": 55700,
+   "camera": [
+    {
+     "atMs": 52500,
+     "position": [
+      -0.8,
+      1.4,
+      4.6
+     ],
+     "target": [
+      0,
+      0.7,
+      0
+     ]
+    },
+    {
+     "atMs": 56000,
+     "position": [
+      0.1,
+      1.2,
+      4.0
+     ],
+     "target": [
+      0,
+      0.7,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      11,
+      3.2,
+      0.1
+     ],
+     "position": [
+      0,
+      1.6,
+      -1.5
+     ],
+     "color": "#5A6A72"
+    },
+    {
+     "type": "block",
+     "size": [
+      4.0,
+      0.05,
+      0.8
+     ],
+     "position": [
+      0,
+      0.4,
+      0.1
+     ],
+     "color": "#B9BEC4"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.38,
+      0.03
+     ],
+     "position": [
+      -1.92,
+      0.2,
+      -0.22
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.38,
+      0.03
+     ],
+     "position": [
+      -1.92,
+      0.2,
+      0.42000000000000004
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.38,
+      0.03
+     ],
+     "position": [
+      1.92,
+      0.2,
+      -0.22
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.03,
+      0.38,
+      0.03
+     ],
+     "position": [
+      1.92,
+      0.2,
+      0.42000000000000004
+     ],
+     "color": "#4F3422",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.288,
+      0.34559999999999996,
+      0.072
+     ],
+     "position": [
+      -1.62,
+      0.6128,
+      0.1
+     ],
+     "color": "#1E1D20"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.216,
+      0.012
+     ],
+     "position": [
+      -1.62,
+      0.6272,
+      0.13744
+     ],
+     "color": "#C9CCD2"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.0504,
+      0.014
+     ],
+     "position": [
+      -1.62,
+      0.6776,
+      0.13816
+     ],
+     "color": "#D8433A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.288,
+      0.34559999999999996,
+      0.072
+     ],
+     "position": [
+      -1.26,
+      0.6128,
+      0.1
+     ],
+     "color": "#1E1D20"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.216,
+      0.012
+     ],
+     "position": [
+      -1.26,
+      0.6272,
+      0.13744
+     ],
+     "color": "#C9CCD2"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.0504,
+      0.014
+     ],
+     "position": [
+      -1.26,
+      0.6776,
+      0.13816
+     ],
+     "color": "#8A8F99"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.288,
+      0.34559999999999996,
+      0.072
+     ],
+     "position": [
+      -0.9,
+      0.6128,
+      0.1
+     ],
+     "color": "#1E1D20"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.216,
+      0.012
+     ],
+     "position": [
+      -0.9,
+      0.6272,
+      0.13744
+     ],
+     "color": "#C9CCD2"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.0504,
+      0.014
+     ],
+     "position": [
+      -0.9,
+      0.6776,
+      0.13816
+     ],
+     "color": "#8A8F99"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.288,
+      0.34559999999999996,
+      0.072
+     ],
+     "position": [
+      -0.54,
+      0.6128,
+      0.1
+     ],
+     "color": "#1E1D20"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.216,
+      0.012
+     ],
+     "position": [
+      -0.54,
+      0.6272,
+      0.13744
+     ],
+     "color": "#C9CCD2"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.0504,
+      0.014
+     ],
+     "position": [
+      -0.54,
+      0.6776,
+      0.13816
+     ],
+     "color": "#8A8F99"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.288,
+      0.34559999999999996,
+      0.072
+     ],
+     "position": [
+      -0.18,
+      0.6128,
+      0.1
+     ],
+     "color": "#1E1D20"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.216,
+      0.012
+     ],
+     "position": [
+      -0.18,
+      0.6272,
+      0.13744
+     ],
+     "color": "#C9CCD2"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.0504,
+      0.014
+     ],
+     "position": [
+      -0.18,
+      0.6776,
+      0.13816
+     ],
+     "color": "#8A8F99"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.288,
+      0.34559999999999996,
+      0.072
+     ],
+     "position": [
+      0.18,
+      0.6128,
+      0.1
+     ],
+     "color": "#1E1D20"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.216,
+      0.012
+     ],
+     "position": [
+      0.18,
+      0.6272,
+      0.13744
+     ],
+     "color": "#C9CCD2"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.0504,
+      0.014
+     ],
+     "position": [
+      0.18,
+      0.6776,
+      0.13816
+     ],
+     "color": "#8A8F99"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.288,
+      0.34559999999999996,
+      0.072
+     ],
+     "position": [
+      0.54,
+      0.6128,
+      0.1
+     ],
+     "color": "#1E1D20"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.216,
+      0.012
+     ],
+     "position": [
+      0.54,
+      0.6272,
+      0.13744
+     ],
+     "color": "#C9CCD2"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.0504,
+      0.014
+     ],
+     "position": [
+      0.54,
+      0.6776,
+      0.13816
+     ],
+     "color": "#8A8F99"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.288,
+      0.34559999999999996,
+      0.072
+     ],
+     "position": [
+      0.9,
+      0.6128,
+      0.1
+     ],
+     "color": "#1E1D20"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.216,
+      0.012
+     ],
+     "position": [
+      0.9,
+      0.6272,
+      0.13744
+     ],
+     "color": "#C9CCD2"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.0504,
+      0.014
+     ],
+     "position": [
+      0.9,
+      0.6776,
+      0.13816
+     ],
+     "color": "#8A8F99"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.288,
+      0.34559999999999996,
+      0.072
+     ],
+     "position": [
+      1.26,
+      0.6128,
+      0.1
+     ],
+     "color": "#1E1D20"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.216,
+      0.012
+     ],
+     "position": [
+      1.26,
+      0.6272,
+      0.13744
+     ],
+     "color": "#C9CCD2"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.0504,
+      0.014
+     ],
+     "position": [
+      1.26,
+      0.6776,
+      0.13816
+     ],
+     "color": "#8A8F99"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.288,
+      0.34559999999999996,
+      0.072
+     ],
+     "position": [
+      1.62,
+      0.6128,
+      0.1
+     ],
+     "color": "#1E1D20"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.216,
+      0.012
+     ],
+     "position": [
+      1.62,
+      0.6272,
+      0.13744
+     ],
+     "color": "#C9CCD2"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.216,
+      0.0504,
+      0.014
+     ],
+     "position": [
+      1.62,
+      0.6776,
+      0.13816
+     ],
+     "color": "#8A8F99"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.36,
+      0.05,
+      0.2
+     ],
+     "position": [
+      -1.62,
+      0.47,
+      0.3
+     ],
+     "color": "#C22A24",
+     "glow": 1.2,
+     "moves": [
+      {
+       "atMs": 52800,
+       "position": [
+        -1.62,
+        0.47,
+        0.3
+       ]
+      }
+     ]
+    },
+    {
+     "type": "panel",
+     "text": "E.T.: 1 EM CADA 10",
+     "position": [
+      0,
+      1.5,
+      -1.36
+     ],
+     "width": 2.4,
+     "height": 0.36,
+     "px": 50,
+     "background": "#C22A24",
+     "border": false,
+     "glow": 0.6,
+     "fromMs": 54100
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     8.0,
+     4.4
+    ],
+    "color": "#7A6E62"
+   },
+   "mood": {
+    "key": "#E9F2E4",
+    "rim": "#7FC8B8",
+    "background": "#0B1413",
+    "ambient": 0.8,
+    "angle": 0.8,
+    "beam": 0.05,
+    "focus": [
+     0,
+     0.9,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "chefe",
+   "sceneType": "photo",
+   "startMs": 55700,
+   "endMs": 61500,
+   "image": "episodes/jogo-enterrado-c08/broll/concreto.jpg",
+   "credit": {
+    "title": "Pouring concrete over the Atari dump, 1983",
+    "author": "From the Collections of The Henry Ford",
+    "source": "The Henry Ford",
+    "license": "Uso editorial com crédito",
+    "url": "https://www.thehenryford.org/explore/blog/atari-tomb"
+   },
+   "from": {
+    "x": 0.6,
+    "y": 0.3,
+    "scale": 1.25
+   },
+   "to": {
+    "x": 0.42,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "numero",
+   "sceneType": "motion",
+   "startMs": 61500,
+   "endMs": 68300,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Contador",
+     "props": {
+      "valor": 728000,
+      "rotulo": "cartuchos",
+      "durMs": 2600
+     },
+     "x": 0.5,
+     "y": 0.48,
+     "scale": 1.35
+    }
+   ]
+  },
+  {
+   "id": "tumulo",
+   "sceneType": "photo",
+   "startMs": 68300,
+   "endMs": 71800,
+   "image": "episodes/jogo-enterrado-c08/broll/d_maze.jpg",
+   "credit": {
+    "title": "Atari E.T. Dig- Alamogordo, New Mexico (14039678234)",
+    "author": "taylorhatmaker",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Atari_E.T._Dig-_Alamogordo,_New_Mexico_(14039678234).jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "faxina",
+   "sceneType": "photo",
+   "startMs": 71800,
+   "endMs": 74400,
+   "image": "episodes/jogo-enterrado-c08/broll/lixo.jpg",
+   "credit": {
+    "title": "Crushed Atari boxes, 2014",
+    "author": "From the Collections of The Henry Ford",
+    "source": "The Henry Ford",
+    "license": "Uso editorial com crédito",
+    "url": "https://www.thehenryford.org/explore/blog/atari-tomb"
+   },
+   "from": {
+    "x": 0.42,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.2
+   },
+   "look": "vivo"
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 2600,
+   "endMs": 4200,
+   "text": "2014",
+   "size": 56
+  },
+  {
+   "startMs": 4700,
+   "endMs": 6600,
+   "text": "Lixão lotado",
+   "size": 54
+  },
+  {
+   "startMs": 8900,
+   "endMs": 10500,
+   "text": "Arqueólogos e cinema",
+   "size": 48
+  },
+  {
+   "startMs": 11000,
+   "endMs": 12700,
+   "text": "E o autor",
+   "size": 56
+  },
+  {
+   "startMs": 15900,
+   "endMs": 18100,
+   "text": "Fotos antigas",
+   "size": 52
+  },
+  {
+   "startMs": 18500,
+   "endMs": 19900,
+   "text": "E memória",
+   "size": 52
+  },
+  {
+   "startMs": 27200,
+   "endMs": 29300,
+   "text": "Cartuchos!",
+   "size": 58
+  },
+  {
+   "startMs": 33500,
+   "endMs": 34600,
+   "text": "O E.T.",
+   "size": 56,
+   "color": "secondary"
+  },
+  {
+   "startMs": 34900,
+   "endMs": 36400,
+   "text": "Era verdade",
+   "size": 56
+  },
+  {
+   "startMs": 37100,
+   "endMs": 40500,
+   "text": "Contando os cartuchos",
+   "size": 48
+  },
+  {
+   "startMs": 47000,
+   "endMs": 48400,
+   "text": "Centipede",
+   "size": 54
+  },
+  {
+   "startMs": 48700,
+   "endMs": 50000,
+   "text": "Asteroids",
+   "size": 54
+  },
+  {
+   "startMs": 50300,
+   "endMs": 52700,
+   "text": "Sucesso com fracasso",
+   "size": 48
+  },
+  {
+   "startMs": 56100,
+   "endMs": 58600,
+   "text": "Quem mandou enterrar",
+   "size": 48
+  },
+  {
+   "startMs": 59000,
+   "endMs": 61300,
+   "text": "Ele mandou pôr concreto",
+   "size": 50
+  },
+  {
+   "startMs": 65500,
+   "endMs": 68100,
+   "text": "De vários jogos",
+   "size": 52
+  },
+  {
+   "startMs": 68600,
+   "endMs": 71500,
+   "text": "Não era o túmulo",
+   "size": 52
+  },
+  {
+   "startMs": 72100,
+   "endMs": 73900,
+   "text": "Era a faxina",
+   "size": 58,
+   "color": "secondary"
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "clique",
+   "atMs": 2200
+  },
+  {
+   "id": "motor",
+   "atMs": 20300,
+   "durationMs": 5500,
+   "volume": 0.5
+  },
+  {
+   "id": "toque",
+   "atMs": 24200
+  },
+  {
+   "id": "impacto",
+   "atMs": 25300
+  },
+  {
+   "id": "subida",
+   "atMs": 29900
+  },
+  {
+   "id": "impacto",
+   "atMs": 33600
+  },
+  {
+   "id": "clique",
+   "atMs": 38100
+  },
+  {
+   "id": "clique",
+   "atMs": 39300
+  },
+  {
+   "id": "impacto",
+   "atMs": 42000
+  },
+  {
+   "id": "toque",
+   "atMs": 45300
+  },
+  {
+   "id": "impacto",
+   "atMs": 54300
+  },
+  {
+   "id": "subida",
+   "atMs": 62700
+  },
+  {
+   "id": "impacto",
+   "atMs": 65100
+  },
+  {
+   "id": "impacto",
+   "atMs": 72100
+  }
+ ],
+ "overlays": [],
+ "sfx": []
+}
