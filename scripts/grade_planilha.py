@@ -5,7 +5,8 @@
   python3 scripts/grade_planilha.py --local X.xlsx  só grava uma cópia local, sem tocar no Drive
 
 publish_youtube.py, publish_longo.py e alterar_video.py chamam isto sozinhos. Mudança feita à mão no YouTube Studio
-só aparece na próxima atualização. O que o dono do canal escrever num horário vazio é mantido como anotação (em roxo)
+só aparece na próxima atualização. O que o dono do canal escrever num horário vazio é mantido como anotação (em roxo),
+reserva o horário (o agendador automático pula) e fica
 até ele apagar ou até um vídeo ocupar o horário no YouTube. Outras abas do arquivo não são tocadas.
 """
 from __future__ import annotations
@@ -83,10 +84,10 @@ def montar(wb, fila: list[dict], notas: dict[datetime, str], agora: datetime) ->
         n = len(horas)
         ws["A1"], ws["A1"].font = f"Grade do Camada Extra: {d:%d/%m/%Y} a {fim:%d/%m/%Y}", Font(name="Arial", bold=True, size=14)
         ws["A2"] = (f"Atualizada sozinha em {agora:%d/%m/%Y às %H:%M} (Brasília), a partir do YouTube. Escreva só nos horários vazios: "
-                    "sua anotação fica em roxo e não agenda nada.")
+                    "sua anotação fica em roxo e reserva o horário, mas não agenda nada.")
         ws["A2"].font = Font(name="Arial", size=9, italic=True)
         for c, (texto, cor) in enumerate((("Short", "short"), ("Vídeo longo", "longo"), ("Vazio (buraco)", VAZIO),
-                                          ("Sua anotação (não agendado)", "nota"), ("Notícia: só quando você pedir", DEMANDA)), 2):
+                                          ("Reservado por você (não agendado)", "nota"), ("Notícia: só quando você pedir", DEMANDA)), 2):
             celula(ws, 3, c, texto, CORES[cor], size=9)
         for c, h in enumerate(["Dia", *(f"{h:02d}:{m:02d}\n{NOMES.get((h, m), '') if aba == ABA_NOVA else ''}".strip() for h, m in horas), "Fora da grade", "Vazios"], 1):
             celula(ws, 5, c, h, "1F2937", bold=True, color="FFFFFF")
@@ -137,6 +138,19 @@ def montar(wb, fila: list[dict], notas: dict[datetime, str], agora: datetime) ->
         ws.cell(ws.max_row, 5).data_type = "s"
     wb.active = 0
     return avisos
+
+
+def reservados() -> dict[datetime, str]:
+    """Horários que o dono do canal reservou escrevendo na planilha do Drive. Erro de leitura sobe para quem chamou."""
+    import drive_envio as D
+    from openpyxl import load_workbook
+    r = D.sessao().get(f"{D.API}/{ARQUIVO}", params={"alt": "media"})
+    if r.status_code != 200:
+        D._ok(r)
+    wb = load_workbook(io.BytesIO(r.content))
+    if ABA_BASE not in wb.sheetnames:
+        raise RuntimeError("a planilha perdeu a aba oculta _base: rode python3 scripts/grade_planilha.py")
+    return ler_notas(wb)
 
 
 def atualizar(youtube, novos: dict[str, dict] | None = None, notas: dict | None = None, local: Path | None = None, limpar: bool = False) -> bool:

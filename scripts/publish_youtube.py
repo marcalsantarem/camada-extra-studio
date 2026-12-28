@@ -404,6 +404,21 @@ def agendamentos(youtube) -> set[datetime]:
     return {v["quando"] for v in fila}
 
 
+def horarios_ocupados(youtube, sem_planilha: bool = False) -> tuple[set[datetime], dict[datetime, str]]:
+    """(horários com vídeo no YouTube, horários reservados na planilha da grade). O agendador só usa o que está livre nos dois."""
+    ocupados = agendamentos(youtube)
+    if sem_planilha:
+        print("⚠ Planilha da grade ignorada (--sem-planilha).")
+        return ocupados, {}
+    try:
+        reservas = {q: t for q, t in grade_planilha.reservados().items() if q not in ocupados and q > datetime.now(FUSO)}
+    except Exception as e:  # noqa: BLE001
+        raise SystemExit(f"Não consegui ler a planilha da grade, então não escolhi horário: {str(e)[:200]}\n"
+                         "Resolva o acesso ao Drive ou, se o usuário concordar, use --sem-planilha.") from None
+    print(f"Planilha  : {len(reservas)} horário(s) reservado(s)" + "".join(f"\n  {q:%d/%m %H:%M} — {t}" for q, t in sorted(reservas.items())))
+    return ocupados, reservas
+
+
 def horarios_do_dia(dia: date, slot: str) -> list[tuple[int, int]]:
     """Horários do tipo 'slot' nesse dia, pela grade semanal, na ordem de preferência."""
     nova = dia >= INICIO_GRADE_NOVA
@@ -576,6 +591,7 @@ def main() -> int:
                     help="posta os comentários pendentes de todos os episódios cujo vídeo já está público")
     ap.add_argument("--no-comment", action="store_true", help="não posta o comentário-pergunta ao publicar")
     ap.add_argument("--no-drive", action="store_true", help="não copia o vídeo, a capa e o .json para o Google Drive")
+    ap.add_argument("--sem-planilha", action="store_true", help="não consulta a planilha da grade (só se o Drive estiver fora e o usuário concordar)")
     args = ap.parse_args()
     if not args.target and not args.pending_comments:
         ap.error("informe o slug/arquivo (ou use --pending-comments)")
@@ -643,12 +659,15 @@ def main() -> int:
     youtube = cliente(creds)
 
     minimo = datetime.now(timezone.utc) + timedelta(minutes=MARGEM_MINUTOS)
-    ocupados = agendamentos(youtube)
+    ocupados, reservas = horarios_ocupados(youtube, args.sem_planilha)
     if args.quando:
         quando = datetime.strptime(args.quando, "%Y-%m-%d %H:%M").replace(tzinfo=FUSO)
         if quando < minimo or any(abs(quando - o) <= DISTANCIA_MINIMA for o in ocupados):
             raise SystemExit(f"--quando {args.quando}: horário já passou ou já está ocupado.")
+        if quando in reservas:
+            print(f"⚠ Esse horário está reservado na planilha: \"{reservas[quando]}\"")
     else:
+        ocupados |= set(reservas)
         quando = horario_derivado(args.longo, args.slot, minimo, ocupados) if args.longo else proximo_horario(minimo, ocupados, args.slot)
 
     print(f"Arquivo   : {video_path}")

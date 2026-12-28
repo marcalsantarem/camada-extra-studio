@@ -140,6 +140,7 @@ def main() -> int:
     ap.add_argument("--only-comment", action="store_true")
     ap.add_argument("--quando", help='data e hora exatas em Brasília, ex.: "2027-02-16 12:00" (padrão: próximo horário livre)')
     ap.add_argument("--assunto", choices=sorted(HASHTAG_ASSUNTO), help="padrão: \"assunto\" do longo.json. Dia da semana e hashtag: historia = terça; curiosidade, tecnologia e games = quinta; misterio = sábado")
+    ap.add_argument("--sem-planilha", action="store_true", help="não consulta a planilha da grade (só se o Drive estiver fora e o usuário concordar)")
     a = ap.parse_args()
     if a.quando and a.unlisted:
         raise SystemExit("Use --quando ou --unlisted, não os dois.")
@@ -195,14 +196,17 @@ def main() -> int:
         print("Horário   : — (não listado)")
     else:
         minimo = datetime.now(timezone.utc) + timedelta(minutes=P.MARGEM_MINUTOS)
-        ocupados = P.agendamentos(yt)
+        ocupados, reservas = P.horarios_ocupados(yt, a.sem_planilha)
         if a.quando:
             quando = datetime.strptime(a.quando, "%Y-%m-%d %H:%M").replace(tzinfo=P.FUSO)
             if quando < minimo:
                 raise SystemExit(f"--quando {a.quando} já passou ou está perto demais.")
             if quando.astimezone(timezone.utc) in {o.astimezone(timezone.utc) for o in ocupados}:
                 raise SystemExit(f"--quando {a.quando}: já existe um vídeo agendado nesse horário.")
+            if quando in reservas:
+                print(f"⚠ Esse horário está reservado na planilha: \"{reservas[quando]}\"")
         else:
+            ocupados |= set(reservas)
             quando = P.proximo_horario(minimo, ocupados, "longo", P.DIA_DO_ASSUNTO.get(a.assunto))
         print(f"Horário   : {quando:%d/%m/%Y às %H:%M} (Brasília)")
     reg = P.enviar(yt, video, meta, quando)
