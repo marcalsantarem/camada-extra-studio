@@ -22,7 +22,6 @@ PD = "Domínio público"
 
 # Referências verificadas no Wikimedia Commons (usadas como manifesto padrão se fetch_broll.py ainda não tiver preenchido)
 F = dict(
-    granma=("Iate Granma no Museu da Revolução, Havana", "Catskingloves", "CC BY-SA 3.0", WC + "20101118_granma-yatch.jpg"),
     ilha=("Ilha de Cuba vista do espaço", "NASA", PD, WC + "Cuba_Nasa.jpg"),
     batista=("Fulgencio Batista em Washington, 1938", "Harris & Ewing / LoC", PD, WC + "Fulgencio_Batista,_1938.jpg"),
     batista_golpe=("Fulgencio Batista no golpe de 10 de março de 1952", "Acervo histórico de Cuba", PD, WC + "Fulgencio_Batista,_Coup_d%27%C3%A9tat_Camp_Columbia_Press_Conference,_10-Mar-1952._Havana,_Cuba.jpg"),
@@ -77,11 +76,30 @@ c = Short(
     ],
 )
 
-# 1. GANCHO — iate Granma + telestração RotuloFio (82 em 12)
-c.foto("gancho", c.e("para derrubar"), "granma", (.5, .52, 1.04), (.52, .48, 1.18), look="contraste")
-g0, g1 = c.sc[-1]["startMs"], c.sc[-1]["endMs"]
-c.sobre(g0 + 350, g1 - 120, P("EscureceFoco", fator=.32, desfoca=2, durMs=260))
-c.sobre(g0 + 420, g1 - 120, P("RotuloFio", x=.52, y=.36, texto="82 HOMENS", sub="LOTAÇÃO: 12", dx=-12, dy=150, corpo=38))
+# 1. GANCHO — plano B do roteiro (a foto do iate não pôde ser baixada): o barco para 12 com 82 bonequinhos em cima
+def granma():
+    """barco branco com a placa da lotação e 82 pessoas: 12 em âmbar (as que cabem) e 70 em vermelho"""
+    AMBAR, VERM, CASCO, FAIXA = "#F5B02E", "#D9483B", "#F1EEE6", "#2F6E8F"
+    o = [
+        bloco([3.0, .46, .92], [0, .27, 0], CASCO), bloco([.65, .46, .65], [1.5, .27, 0], CASCO, rotationY=.7854),
+        bloco([3.02, .1, .94], [0, .12, 0], FAIXA), bloco([.66, .1, .66], [1.5, .12, 0], FAIXA, rotationY=.7854),
+        bloco([1.1, .42, .5], [-.1, .7, 0], CASCO), bloco([1.2, .05, .6], [-.1, .93, 0], "#8A5A33"),
+        bloco([.3, .16, .02], [-.42, .74, .26], "#1B2A38"), bloco([.3, .16, .02], [-.05, .74, .26], "#1B2A38"), bloco([.3, .16, .02], [.32, .74, .26], "#1B2A38"),
+        placa("LOTAÇÃO: 12", [-.1, .3, .49], 2.1, .36, 88, "#0F1A2A", color="#F5B02E", border=False),
+        cil(.02, 1.1, .03, [-.72, 1.1, 0], "#8A5A33"), cil(.02, .7, .02, [1.8, .8, 0], "#8A5A33"),
+    ]
+    teto = [(-.1 + (i - 2.5) * .19, .955, z) for z in (-.14, .14) for i in range(6)]
+    conves = [(-1.42 + i * .118, .5, z) for z in (.39, -.39) for i in range(25)]
+    conves += [(x, .5, z) for x in (-1.3, -1.12, -.94, .72, .9, 1.08, 1.26) for z in (-.2, 0, .2)][:19] + [(1.62, .5, 0)]
+    assert len(teto) == 12 and len(conves) == 70
+    for n, (x, y, z) in enumerate(teto + conves):
+        cor, h = (AMBAR if n < 12 else VERM), .2 + (n * 7 % 5) * .014
+        o += [cil(.036, h, .05, [x, y + h / 2, z], cor), bola(.05, [x, y + h + .04, z], "#E9C39B")]
+    return o
+
+
+MAR = dict(shape="box", size=[16, 9], color="#1C4E6B")
+c.maq("gancho", c.e("para derrubar"), [5.6, 3.0, 8.6], [4.6, 2.5, 7.6], [.25, .55, 0], granma(), base=MAR, fov=36, reconstruction=True)
 
 # 2. Exército inteiro / ilha de Cuba + FluxoTraco apontando a ilha
 c.foto("ilha", c.e("A Revolução"), "ilha", (.5, .5, 1.04), (.54, .48, 1.16), entra="chicote", look="vivo")
@@ -232,9 +250,7 @@ c.retrato(
 c.foto("havana", c.t("muda") + 420, "havana59", (.52, .32, 1.04), (.58, .28, 1.16), entra="chicote", look="natural")
 h0, h1 = c.sc[-1]["startMs"], c.sc[-1]["endMs"]
 c.sobre(h0 + 120, h1 - 100, P("RotuloFio", x=.5, y=.56, texto="HAVANA", sub="8 JAN 1959", dx=60, dy=-90, corpo=38))
-c.foto("loop_fim", c.fim(1800), "granma", (.52, .48, 1.14), (.5, .52, 1.04), entra="zoom", look="contraste")
-lf0, lf1 = c.sc[-1]["startMs"], c.sc[-1]["endMs"]
-c.sobre(lf0 + 220, lf1 - 120, P("RotuloFio", x=.5, y=.36, texto="82 EM 12", sub="MUDOU A GUERRA FRIA", dx=0, dy=130, corpo=36))
+c.maq("loop_fim", c.fim(1800), [4.6, 2.4, 7.6], [5.6, 3.0, 8.8], [.25, .55, 0], granma(), base=MAR, fov=36, reconstruction=True)
 
 # Textos do alto (respeitando zona segura, 1 linha e tempo de leitura)
 c.tit(
@@ -253,7 +269,7 @@ c.tit(
     ("santa_clara", "Santa Clara cai", "Dezembro de 1958"),
     ("fuga", "Batista foge", "1º de janeiro de 1959"),
     ("fidel_1959", "Fidel em Havana"),
-    ("loop_fim", "82 em 12: Guerra Fria"),
+    ("loop_fim", "Mudou a Guerra Fria"),
 )
 
 # Trilha por partes (bgmParts): tensão -> SILÊNCIO total no pivô -> virada em fromSec=81.5 (ouvir_trilha.py)

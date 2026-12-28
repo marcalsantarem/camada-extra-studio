@@ -57,3 +57,7 @@ Candidatos:
 - B (`fim_primeiro` começando pela fuga de Batista em 1º/01/1959 às 3h): forte no início, mas perdia ritmo ao voltar 7 anos no meio de 73 s.
 - C (`investigacao` pelo episódio do trem blindado de Santa Clara): boa cena única, mas deixava 1952–1957 subexplicados para quem pediu a história completa da Revolução Cubana.
 - Nota: revisão fria feita localmente sem subagente externo nesta sessão (sinalizado para nova checagem antes da publicação).
+
+## Mudanças na montagem final
+- Cenas 1 e 19: a foto do iate Granma não pôde ser baixada; entrou uma maquete do barco com 82 bonecos (12 em âmbar, 70 em vermelho) e a placa "LOTAÇÃO: 12".
+- Sierra Maestra em cartão, para mostrar o grupo inteiro; Rádio Rebelde e Havana sem título sobre os rostos.
