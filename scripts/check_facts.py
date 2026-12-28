@@ -148,7 +148,7 @@ def numeros(s: str) -> list[str]:
 def tem_numero(n: str, texto_norm: str) -> bool:
     variantes = {n, n.replace(".", ",")}
     if n.isdigit() and len(n) > 3:
-        variantes |= {f"{int(n):,}".replace(",", "."), f"{int(n):,}".replace(",", " ")}
+        variantes |= {f"{int(n):,}", f"{int(n):,}".replace(",", "."), f"{int(n):,}".replace(",", " ")}
     return any(re.search(rf"(?<![\d]){re.escape(v)}(?![\d])", texto_norm) for v in variantes)
 
 

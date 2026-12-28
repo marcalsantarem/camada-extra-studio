@@ -1,0 +1,1163 @@
+{
+ "slug": "guantanamo-aluguel",
+ "title": "Por que Fidel tinha uma gaveta cheia de cheques dos EUA",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 53442,
+ "audio": {
+  "narration": "episodes/guantanamo-aluguel/audio/narration.mp3",
+  "captions": "episodes/guantanamo-aluguel/audio/captions.json",
+  "ambience": "episodes/guantanamo-aluguel/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.12
+ },
+ "burnedCaptions": true,
+ "emphasis": [
+  {
+   "word": "gaveta",
+   "color": "accent"
+  },
+  {
+   "word": "aluguel.",
+   "color": "accent"
+  },
+  {
+   "word": "Guantánamo,",
+   "color": "accent"
+  },
+  {
+   "word": "onze",
+   "color": "accent"
+  },
+  {
+   "word": "1903.",
+   "color": "accent"
+  },
+  {
+   "word": "ilegal.",
+   "color": "primary"
+  },
+  {
+   "word": "não",
+   "color": "primary"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "gancho",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 2785,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Gaveta",
+     "props": {
+      "de": 0.35,
+      "ate": 0.85,
+      "abreMs": 1500,
+      "cheques": 9
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "reconstruction": true
+  },
+  {
+   "id": "fidel",
+   "sceneType": "photo",
+   "startMs": 2785,
+   "endMs": 4148,
+   "image": "episodes/guantanamo-aluguel/broll/fidel59.jpg",
+   "credit": {
+    "title": "Fidel Castro em Montreal, 1959",
+    "author": "Wikimedia Commons",
+    "source": "Wikimedia Commons",
+    "license": "Licença livre",
+    "url": "https://commons.wikimedia.org/wiki/File:Fidel_Castro_Montreal_1959_1.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.02
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.36,
+    "scale": 1.12
+   },
+   "look": "contraste",
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "cheia",
+   "sceneType": "motion",
+   "startMs": 4148,
+   "endMs": 7349,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Gaveta",
+     "props": {
+      "de": 0.85,
+      "ate": 1,
+      "abreMs": 500,
+      "cheques": 9,
+      "caem": [
+       80,
+       420,
+       800,
+       1150,
+       1500,
+       1800
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "reconstruction": true,
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "inimigo",
+   "sceneType": "motion",
+   "startMs": 7349,
+   "endMs": 10185,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Mapa",
+     "props": {
+      "tema": "digital",
+      "inclina": 30,
+      "camera": [
+       {
+        "atMs": 0,
+        "lon": -82,
+        "lat": 30,
+        "graus": 62
+       },
+       {
+        "atMs": 2700,
+        "lon": -81,
+        "lat": 27,
+        "graus": 36
+       }
+      ],
+      "territorios": [
+       {
+        "paises": [
+         "United States of America"
+        ],
+        "origem": [
+         -90,
+         38
+        ],
+        "emMs": 0,
+        "durMs": 900,
+        "cor": "#3B82F6"
+       },
+       {
+        "paises": [
+         "Cuba"
+        ],
+        "origem": [
+         -80,
+         22
+        ],
+        "emMs": 286,
+        "durMs": 600,
+        "cor": "#EF4444"
+       }
+      ],
+      "rotas": [
+       {
+        "de": [
+         -77,
+         38.9
+        ],
+        "ate": [
+         -82.35,
+         23.1
+        ],
+        "curva": 0.25,
+        "emMs": 740,
+        "durMs": 900
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "pista",
+   "sceneType": "motion",
+   "startMs": 10185,
+   "endMs": 12807,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Cheque",
+     "props": {
+      "pagador": "ESTADOS UNIDOS",
+      "favorecido": "República de Cuba",
+      "valor": "US$ 4.085",
+      "datas": [
+       "1975",
+       "1984",
+       "1993",
+       "2002",
+       "2011",
+       "2015"
+      ],
+      "passoMs": 300
+     },
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 1
+    }
+   ],
+   "reconstruction": true,
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "valor",
+   "sceneType": "motion",
+   "startMs": 12807,
+   "endMs": 15327,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "NumeroNoticia",
+     "props": {
+      "ate": 4085,
+      "texto": "dólares por ano",
+      "durMs": 1500,
+      "corpo": 230
+     },
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "aluguel",
+   "sceneType": "motion",
+   "startMs": 15327,
+   "endMs": 16628,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Manchete",
+     "props": {
+      "linhas": [
+       "É UM",
+       "ALUGUEL"
+      ],
+      "corpo": 128
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "mapa",
+   "sceneType": "motion",
+   "startMs": 16628,
+   "endMs": 18071,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Alvo",
+     "props": {
+      "rotulo": "GUANTÁNAMO",
+      "fx": 0.895,
+      "fy": 0.655,
+      "zoom": [
+       1,
+       2.1
+      ],
+      "durMs": 1100,
+      "altura": 560,
+      "mira": 170,
+      "topo": 280,
+      "children": {
+       "$": "foto",
+       "src": "episodes/guantanamo-aluguel/broll/ilha.jpg",
+       "credit": {
+        "title": "Ilha de Cuba vista do espaço",
+        "author": "NASA",
+        "source": "Wikimedia Commons",
+        "license": "Domínio público",
+        "url": "https://commons.wikimedia.org/wiki/File:Cuba_Nasa.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "base",
+   "sceneType": "photo",
+   "startMs": 18071,
+   "endMs": 19341,
+   "image": "episodes/guantanamo-aluguel/broll/predio.jpg",
+   "credit": {
+    "title": "Sede da base naval de Guantánamo, 2010",
+    "author": "Marinha dos EUA",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:US_Navy_100506-N-8241M-191_An_aerial_view_of_Bulkeley_Hall_at_Naval_Station_Guantanamo_Bay,_Cuba._Bulkeley_Hall_is_the_naval_station_headquarters_and_administration_building.jpg"
+   },
+   "from": {
+    "x": 0.35,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.5,
+    "scale": 1.2
+   },
+   "look": "vivo",
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "ilha",
+   "sceneType": "photo",
+   "startMs": 19341,
+   "endMs": 21079,
+   "image": "episodes/guantanamo-aluguel/broll/ilha.jpg",
+   "credit": {
+    "title": "Ilha de Cuba vista do espaço",
+    "author": "NASA",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Cuba_Nasa.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.02
+   },
+   "to": {
+    "x": 0.55,
+    "y": 0.5,
+    "scale": 1.12
+   },
+   "look": "vivo",
+   "layout": "card",
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "prisao",
+   "sceneType": "photo",
+   "startMs": 21079,
+   "endMs": 23386,
+   "image": "episodes/guantanamo-aluguel/broll/prisao.jpg",
+   "credit": {
+    "title": "Entrada do Camp Delta, prisão de Guantánamo",
+    "author": "Wikimedia Commons",
+    "source": "Wikimedia Commons",
+    "license": "Licença livre",
+    "url": "https://commons.wikimedia.org/wiki/File:Camp_Delta,_Guantanamo_Bay,_Cuba.jpg"
+   },
+   "from": {
+    "x": 0.17,
+    "y": 0.5,
+    "scale": 1.02
+   },
+   "to": {
+    "x": 0.62,
+    "y": 0.5,
+    "scale": 1.1
+   },
+   "look": "vivo",
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "tamanho",
+   "sceneType": "motion",
+   "startMs": 23386,
+   "endMs": 25987,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Alvo",
+     "props": {
+      "rotulo": "117 km²",
+      "fx": 0.47,
+      "fy": 0.62,
+      "zoom": [
+       1,
+       1.45
+      ],
+      "durMs": 1700,
+      "altura": 540,
+      "mira": 330,
+      "topo": 290,
+      "children": {
+       "$": "foto",
+       "src": "episodes/guantanamo-aluguel/broll/satelite.jpg",
+       "credit": {
+        "title": "Baía de Guantánamo vista do espaço",
+        "author": "NASA",
+        "source": "Wikimedia Commons",
+        "license": "Domínio público",
+        "url": "https://commons.wikimedia.org/wiki/File:Guantanamo_bay_satellite_image.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "falha"
+   }
+  },
+  {
+   "id": "onze",
+   "sceneType": "motion",
+   "startMs": 25987,
+   "endMs": 28193,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Rolagem",
+     "props": {
+      "valores": [
+       "4085",
+       "340",
+       "11"
+      ],
+      "em": [
+       0,
+       250,
+       650
+      ],
+      "tamanho": 330,
+      "rotulo": "dólares por dia"
+     },
+     "x": 0.5,
+     "y": 0.44,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "contrato",
+   "sceneType": "motion",
+   "startMs": 28193,
+   "endMs": 30713,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "AnoGigante",
+     "props": {
+      "ano": "1903",
+      "frase": "Presidente Estrada Palma",
+      "foto": {
+       "$": "foto",
+       "src": "episodes/guantanamo-aluguel/broll/palma.jpg",
+       "credit": {
+        "title": "Tomás Estrada Palma, presidente de Cuba em 1903",
+        "author": "Wikimedia Commons",
+        "source": "Wikimedia Commons",
+        "license": "Domínio público",
+        "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Tomás_Estrada_Palma.jpg"
+       },
+       "x": 0.5,
+       "y": 0.2,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "saida",
+   "sceneType": "photo",
+   "startMs": 30713,
+   "endMs": 35022,
+   "image": "episodes/guantanamo-aluguel/broll/fronteira.jpg",
+   "credit": {
+    "title": "Cerca da base de Guantánamo",
+    "author": "panoramio",
+    "source": "Wikimedia Commons",
+    "license": "Licença livre",
+    "url": "https://commons.wikimedia.org/wiki/File:U.S-Cuban_Border._Guantanamo_Bay_US_Naval_Base._-_panoramio.jpg"
+   },
+   "from": {
+    "x": 0.3,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.2
+   },
+   "look": "escuro",
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "ilegal",
+   "sceneType": "motion",
+   "startMs": 35022,
+   "endMs": 37176,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Citacao",
+     "props": {
+      "foto": {
+       "$": "foto",
+       "src": "episodes/guantanamo-aluguel/broll/fidel2.jpg",
+       "credit": {
+        "title": "Fidel Castro em Havana, 2003",
+        "author": "Agência Brasil",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 3.0 BR",
+        "url": "https://commons.wikimedia.org/wiki/File:Cuba.FidelCastro.02.jpg"
+       },
+       "x": 0.55,
+       "y": 0.55,
+       "zoom": 1
+      },
+      "nome": "Fidel Castro",
+      "cargo": "governou Cuba de 1959 a 2008",
+      "aspas": false,
+      "frase": "Para Cuba, a base é ilegal",
+      "emMs": 250,
+      "passoMs": 200,
+      "corpo": 64
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "recusa",
+   "sceneType": "motion",
+   "startMs": 37176,
+   "endMs": 39585,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Cheque",
+     "props": {
+      "pagador": "ESTADOS UNIDOS",
+      "favorecido": "República de Cuba",
+      "valor": "US$ 4.085",
+      "datas": [
+       "2015"
+      ],
+      "carimbo": "NÃO DESCONTADO",
+      "carimboMs": 923,
+      "corpo": 58
+     },
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 1
+    }
+   ],
+   "reconstruction": true,
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "um",
+   "sceneType": "motion",
+   "startMs": 39585,
+   "endMs": 42420,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Cheque",
+     "props": {
+      "pagador": "ESTADOS UNIDOS",
+      "favorecido": "República de Cuba",
+      "valor": "US$ 3.386",
+      "datas": [
+       "1959"
+      ],
+      "carimbo": "DESCONTADO",
+      "carimboMs": 628,
+      "cor": "#1C7C46",
+      "corpo": 66
+     },
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 1
+    }
+   ],
+   "reconstruction": true,
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "revolucao",
+   "sceneType": "photo",
+   "startMs": 42420,
+   "endMs": 44331,
+   "image": "episodes/guantanamo-aluguel/broll/korda.jpg",
+   "credit": {
+    "title": "Camilo Cienfuegos e Fidel Castro entram em Havana, 1959",
+    "author": "Luis Korda",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Luis_Korda_02.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.25,
+    "scale": 1.2
+   },
+   "look": "contraste",
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "resto",
+   "sceneType": "motion",
+   "startMs": 44331,
+   "endMs": 46404,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Gaveta",
+     "props": {
+      "de": 1,
+      "ate": 0.25,
+      "abreMs": 1800,
+      "cheques": 15
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "reconstruction": true,
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "inquilino",
+   "sceneType": "photo",
+   "startMs": 46404,
+   "endMs": 48081,
+   "image": "episodes/guantanamo-aluguel/broll/portao.jpg",
+   "credit": {
+    "title": "Portão do Camp America, Guantánamo",
+    "author": "Wikimedia Commons",
+    "source": "Wikimedia Commons",
+    "license": "Licença livre",
+    "url": "https://commons.wikimedia.org/wiki/File:Camp_America_gate_-_Guantanamo.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.02
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.1
+   },
+   "look": "vivo",
+   "layout": "card",
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "dono",
+   "sceneType": "photo",
+   "startMs": 48081,
+   "endMs": 50124,
+   "image": "episodes/guantanamo-aluguel/broll/havana.jpg",
+   "credit": {
+    "title": "Rua de Havana",
+    "author": "Wikimedia Commons",
+    "source": "Wikimedia Commons",
+    "license": "Licença livre",
+    "url": "https://commons.wikimedia.org/wiki/File:La_Habana_Cuba.jpg"
+   },
+   "from": {
+    "x": 0.35,
+    "y": 0.5,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.5,
+    "scale": 1.18
+   },
+   "look": "vivo",
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "fim",
+   "sceneType": "motion",
+   "startMs": 50124,
+   "endMs": 53442,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Gaveta",
+     "props": {
+      "de": 0.35,
+      "ate": 0.85,
+      "abreMs": 1100,
+      "cheques": 15,
+      "caem": [
+       1532
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "reconstruction": true,
+   "enter": {
+    "type": "zoom"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 0,
+   "endMs": 2665,
+   "text": "A gaveta de Fidel",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 2865,
+   "endMs": 4028,
+   "text": "Fidel Castro",
+   "position": "top",
+   "eyebrow": "Escritório de",
+   "size": 58
+  },
+  {
+   "startMs": 4228,
+   "endMs": 7229,
+   "text": "Cheques dos EUA",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 7429,
+   "endMs": 10065,
+   "text": "Pagos pelo inimigo?",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 10265,
+   "endMs": 12687,
+   "text": "Sempre o mesmo valor",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 12887,
+   "endMs": 15207,
+   "text": "Todo ano, igual",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 16708,
+   "endMs": 17951,
+   "text": "O imóvel",
+   "position": "top",
+   "size": 58
+  },
+  {
+   "startMs": 18151,
+   "endMs": 19221,
+   "text": "Base militar dos EUA",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 19421,
+   "endMs": 20959,
+   "text": "Dentro de Cuba",
+   "position": "top",
+   "size": 58
+  },
+  {
+   "startMs": 21159,
+   "endMs": 23266,
+   "text": "A prisão famosa",
+   "position": "top",
+   "eyebrow": "Guantánamo",
+   "size": 50
+  },
+  {
+   "startMs": 23466,
+   "endMs": 25867,
+   "text": "Maior que Vitória (ES)",
+   "position": "top",
+   "size": 44
+  },
+  {
+   "startMs": 26067,
+   "endMs": 28073,
+   "text": "Aluguel barato",
+   "position": "top",
+   "size": 58
+  },
+  {
+   "startMs": 28273,
+   "endMs": 30593,
+   "text": "O contrato",
+   "position": "top",
+   "size": 58
+  },
+  {
+   "startMs": 30793,
+   "endMs": 34902,
+   "text": "Só acaba se…",
+   "position": "top",
+   "eyebrow": "Contrato de 1903",
+   "size": 58
+  },
+  {
+   "startMs": 37256,
+   "endMs": 39465,
+   "text": "Cuba não desconta",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 39665,
+   "endMs": 42300,
+   "text": "Um só foi descontado",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 42500,
+   "endMs": 44211,
+   "text": "A confusão da revolução",
+   "position": "top",
+   "eyebrow": "1959",
+   "size": 44
+  },
+  {
+   "startMs": 44411,
+   "endMs": 46284,
+   "text": "O resto? Gaveta.",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 46484,
+   "endMs": 47961,
+   "text": "O inquilino não sai",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 48161,
+   "endMs": 50004,
+   "text": "O dono não aceita",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 50204,
+   "endMs": 53322,
+   "text": "Chega outro cheque",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [
+  {
+   "id": "impacto",
+   "atMs": 0
+  },
+  {
+   "id": "passagem",
+   "atMs": 2785
+  },
+  {
+   "id": "impacto",
+   "atMs": 4148
+  },
+  {
+   "id": "passagem",
+   "atMs": 7349
+  },
+  {
+   "id": "clique",
+   "atMs": 10185
+  },
+  {
+   "id": "impacto",
+   "atMs": 14257
+  },
+  {
+   "id": "impacto",
+   "atMs": 15327
+  },
+  {
+   "id": "passagem",
+   "atMs": 16628
+  },
+  {
+   "id": "clique",
+   "atMs": 26637
+  },
+  {
+   "id": "impacto",
+   "atMs": 28193
+  },
+  {
+   "id": "clique",
+   "atMs": 31413
+  },
+  {
+   "id": "toque",
+   "atMs": 35022
+  },
+  {
+   "id": "carimbo",
+   "atMs": 38099
+  },
+  {
+   "id": "carimbo",
+   "atMs": 40213
+  },
+  {
+   "id": "passagem",
+   "atMs": 42420
+  },
+  {
+   "id": "impacto",
+   "atMs": 44331
+  },
+  {
+   "id": "impacto",
+   "atMs": 52136
+  }
+ ],
+ "overlays": [
+  {
+   "piece": "FichaFatos",
+   "props": {
+    "itens": [
+     {
+      "valor": "1",
+      "texto": "os dois países concordam",
+      "emMs": 984
+     },
+     {
+      "valor": "2",
+      "texto": "os americanos vão embora",
+      "emMs": 2600
+     }
+    ]
+   },
+   "x": 0.5,
+   "y": 0.46,
+   "scale": 1,
+   "startMs": 30713,
+   "endMs": 35022
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh_fast",
+   "atMs": 2615,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 3978,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 7179,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 10015,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 12637,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 15157,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 16458,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 17901,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 19171,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 20909,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 23216,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 25817,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 28023,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 30543,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 34852,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 37006,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 39415,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 42250,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 44161,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 46234,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 47911,
+   "volume": 0.12
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 49954,
+   "volume": 0.12
+  }
+ ]
+}

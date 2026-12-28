@@ -76,7 +76,7 @@ for (const s of sb.scenes) {
   if (s.sceneType === "maquette" && s.objects.some((o) => o.type === "airplane") && !s.reconstruction) warnings.push(`cena ${s.id}: maquete com avião parece registro do fato; use "reconstruction": true`);
 }
 
-const PARECE_REAL = ["Jornal", "Trecho", "Dossie", "Visor", "GraficoPapel", "GraficoMercado"];
+const PARECE_REAL = ["Jornal", "Trecho", "Dossie", "Cheque", "Gaveta", "Visor", "GraficoPapel", "GraficoMercado"];
 for (const s of sb.scenes) {
   const p = s.sceneType === "motion" && !s.reconstruction ? pecasUsadas(s.layers).find((x) => PARECE_REAL.includes(x)) : undefined;
   if (p) errors.push(`cena ${s.id}: ${p} parece registro verdadeiro; ponha "reconstruction": true (selo ILUSTRAÇÃO)`);

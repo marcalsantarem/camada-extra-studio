@@ -70,6 +70,7 @@ Tempos em ms desde a **entrada da peça**. **conteúdo** e **caminho** são obje
 | `Alvo` | imagem na mira: quatro cantos fecham no ponto (fx, fy da imagem, 0–1) enquanto ela se aproxima; `rotulo` e `fonte` dizem o que é e de quem | `children`: **conteúdo**<br>`rotulo?`: texto<br>`fonte?`: texto<br>`fx?`: número<br>`fy?`: número<br>`zoom?`: [número, número]<br>`durMs?`: número<br>`altura?`: número<br>`mira?`: número<br>`topo?`: número<br>`cinza?`: true/false |
 | `Citacao` | retrato e frase de alguém: `palavras` entram nos instantes `em` (ou em sequência); use só frase verdadeira, com data e lugar em `onde` | `foto`: **conteúdo**<br>`frase`: texto<br>`nome`: texto<br>`cargo`: texto<br>`onde?`: texto<br>`emMs?`: número<br>`passoMs?`: número<br>`corpo?`: número<br>`aspas?`: true/false |
 | `Versoes` | o que cada lado diz, um sobre o outro: o lado que fala agora acende, o outro escurece | `lados`: lista de { foto: **conteúdo**; quem: texto; diz: texto; emMs: número; cor?: texto } |
+| `Gaveta` | gaveta de escrivaninha vista de cima, com cheques dentro: abre de `de` a `ate` (0–1) e um cheque cai em cada instante de `caem` | `de?`: número<br>`ate?`: número<br>`abreMs?`: número<br>`cheques?`: número<br>`caem?`: lista de número<br>`valor?`: texto<br>`etiqueta?`: texto |
 
 ## Soltas (posicione com x, y, scale)
 
@@ -152,3 +153,4 @@ Tempos em ms desde a **entrada da peça**. **conteúdo** e **caminho** são obje
 | `Eliminacao` | eliminação por contradição: quadro cheio de ajustes possíveis; eles caem em rajadas até sobrar um. `dados` = letras mostradas em cada casa | `colunas?`: número<br>`linhas?`: número<br>`comecaMs?`: número<br>`fimMs`: número<br>`sobra?`: número<br>`largura?`: número |
 | `FichaFatos` | ficha de apuração: número (ou palavra) grande e o que ele é, um por linha | `itens`: lista de { valor: texto; texto: texto; emMs: número }<br>`largura?`: número |
 | `NumeroNoticia` | número que dispara e trava, com o nome embaixo | `ate`: número<br>`texto`: texto<br>`durMs?`: número<br>`corpo?`: número |
+| `Cheque` | cheque refeito que cai na mesa; `datas` troca o ano a cada `passoMs` enquanto o valor fica igual; `carimbo` bate em `carimboMs` | `pagador`: texto<br>`favorecido`: texto<br>`valor`: texto<br>`datas?`: lista de texto<br>`passoMs?`: número<br>`carimbo?`: texto<br>`carimboMs?`: número<br>`cor?`: texto<br>`corpo?`: número |

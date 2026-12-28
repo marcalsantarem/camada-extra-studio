@@ -1683,6 +1683,43 @@
    }
   }
  },
+ "Gaveta": {
+  "tela": true,
+  "desc": "gaveta de escrivaninha vista de cima, com cheques dentro: abre de `de` a `ate` (0–1) e um cheque cai em cada instante de `caem`",
+  "props": {
+   "de": {
+    "k": "numero",
+    "opcional": true
+   },
+   "ate": {
+    "k": "numero",
+    "opcional": true
+   },
+   "abreMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cheques": {
+    "k": "numero",
+    "opcional": true
+   },
+   "caem": {
+    "k": "lista",
+    "de": {
+     "k": "numero"
+    },
+    "opcional": true
+   },
+   "valor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "etiqueta": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
  "Espera": {
   "tela": false,
   "desc": "espera: barras acesas em rodízio, com cauda",
@@ -3800,6 +3837,48 @@
    },
    "durMs": {
     "k": "numero",
+    "opcional": true
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Cheque": {
+  "tela": false,
+  "desc": "cheque refeito que cai na mesa; `datas` troca o ano a cada `passoMs` enquanto o valor fica igual; `carimbo` bate em `carimboMs`",
+  "props": {
+   "pagador": {
+    "k": "texto"
+   },
+   "favorecido": {
+    "k": "texto"
+   },
+   "valor": {
+    "k": "texto"
+   },
+   "datas": {
+    "k": "lista",
+    "de": {
+     "k": "texto"
+    },
+    "opcional": true
+   },
+   "passoMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "carimbo": {
+    "k": "texto",
+    "opcional": true
+   },
+   "carimboMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
     "opcional": true
    },
    "corpo": {

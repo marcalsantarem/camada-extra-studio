@@ -160,3 +160,12 @@ Para o Short de notícia (`badge="NOTICIA"`). Modelo pronto: `episodes/ataque-cu
 | `Versoes` | o que diz cada lado, um cartão por vez |
 | `FichaFatos` | fatos curtos que se somam (feridos, danos, mortes), cada um na palavra falada |
 | `NumeroNoticia` | um número grande que sobe até o valor |
+
+## Sexta leva: papelada
+
+Modelo: `episodes/guantanamo-aluguel/build.py`. As duas parecem registro verdadeiro: `reconstruction=True`.
+
+| Peça | Quando usar |
+|---|---|
+| `Cheque` | pagamento, dívida, aluguel; `datas` troca o ano com o valor parado; `carimbo` bate por cima |
+| `Gaveta` | o que ficou guardado ou esquecido; abre de `de` a `ate` e um cheque cai em cada instante de `caem` |
