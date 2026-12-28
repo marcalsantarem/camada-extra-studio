@@ -27,20 +27,20 @@ Etapas: roteiro → voz → montagem (`episodes/<longo>/build_shorts.py`) → re
 | 2027-01-09 08:30 | maquina-anticitera-pedra | ok | ok | ok | ok | https://youtu.be/TXBciwdCRtc 2027-01-09 08:30 | enviado |
 | 2027-01-09 11:30 | maquina-anticitera-olimpiada | ok | ok | ok | ok | https://youtu.be/TQB7DUua8tM 2027-01-09 11:30 | enviado |
 | 2027-01-09 16:00 | enigma-turing-preguica | ok | ok | ok | ok | https://youtu.be/5ELgkkrXTzY 2027-01-09 16:00 | enviado |
-| 2027-01-09 19:30 | enigma-turing-abc | ok | ok | ok | ok | –  | – |
+| 2027-01-09 19:30 | enigma-turing-abc | ok | ok | ok | ok | https://youtu.be/dCvv22bw6VE 2027-01-09 19:30 | enviado |
 | 2027-01-09 22:00 | pompeia-almoco | ok | ok | ok | ok | https://youtu.be/SQQsxt79KCM 2027-01-09 22:00 | enviado |
 | 2027-01-10 08:30 | pompeia-familia | ok | ok | ok | ok | https://youtu.be/nLwxlj0rCnk 2027-01-10 08:30 | enviado |
 | 2027-01-10 11:30 | db-cooper-gravata | ok | ok | ok | ok | https://youtu.be/4HaQ73jPkdg 2027-01-10 11:30 | enviado |
 | 2027-01-10 16:00 | db-cooper-menino | ok | ok | ok | ok | https://youtu.be/A3Ud3yDi-ko 2027-01-10 16:00 | enviado |
 | 2027-01-10 19:30 | cofre-sementes-arroz | ok | ok | ok | ok | https://youtu.be/FqyFi8UYNxU 2027-01-10 19:30 | enviado |
 | 2027-01-10 22:00 | cofre-sementes-cofre | ok | ok | ok | ok | https://youtu.be/qc28Pqbd1mE 2027-01-10 22:00 | enviado |
-| 2027-01-11 08:30 | operacao-mincemeat-cilio | ok | ok | – | ok | –  | – |
-| 2027-01-11 16:00 | operacao-mincemeat-nome | ok | ok | – | ok | –  | – |
+| 2027-01-11 08:30 | operacao-mincemeat-cilio | ok | ok | ok | ok | https://youtu.be/8j8g2VEiYkc 2027-01-11 08:30 | enviado |
+| 2027-01-11 16:00 | operacao-mincemeat-nome | ok | ok | ok | ok | https://youtu.be/107f3ENZtd8 2027-01-11 16:00 | enviado |
 | 2027-01-11 19:30 | cesio-137-cadeira | ok | ok | – | ok | –  | – |
 | 2027-01-11 22:00 | cesio-137-colher | ok | ok | – | ok | –  | – |
 | 2027-01-12 08:30 | tetris-uniao-sovietica-teclado | ok | ok | – | ok | –  | – |
-| 2027-01-12 11:30 | tetris-uniao-sovietica-travou | ok | ok | – | ok | –  | – |
-| 2027-01-12 16:00 | tumba-qin-cor | ok | ok | – | ok | –  | – |
+| 2027-01-12 11:30 | tetris-uniao-sovietica-travou | ok | ok | ok | ok | https://youtu.be/MeR-tqoR4fw 2027-01-12 11:30 | enviado |
+| 2027-01-12 16:00 | tumba-qin-cor | ok | ok | ok | ok | https://youtu.be/bpx3cvDDQyo 2027-01-12 16:00 | enviado |
 | 2027-01-12 19:30 | tumba-qin-peixe | ok | ok | – | ok | –  | – |
 | 2027-01-12 22:00 | super-el-nino-tomate | ok | ok | – | ok | –  | – |
 | 2027-01-13 08:30 | super-el-nino-depois | ok | ok | – | ok | –  | – |
