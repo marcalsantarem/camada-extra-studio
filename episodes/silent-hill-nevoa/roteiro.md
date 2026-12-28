@@ -1,4 +1,4 @@
-# A névoa de Silent Hill escondia um defeito
+# Silent Hill ficou mais nítido e deu menos medo
 
 Short derivado de `silent-hill`.
 
