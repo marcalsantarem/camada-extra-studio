@@ -42,14 +42,14 @@
     "url": "https://tokdehistoria.com.br/2021/08/31/a-guerra-da-lagosta-o-que-foi-como-aconteceu-a-atuacao-e-os-problemas-da-marinha-do-brasil/"
    },
    "from": {
-    "x": 0.45,
-    "y": 0.22,
+    "x": 0.6,
+    "y": 0.165,
     "scale": 1.0
    },
    "to": {
-    "x": 0.45,
-    "y": 0.18,
-    "scale": 1.25
+    "x": 0.62,
+    "y": 0.165,
+    "scale": 1.07
    },
    "look": "natural"
   },
@@ -861,8 +861,8 @@
      "type": "panel",
      "text": "FUI EU",
      "position": [
-      0.2,
-      1.78,
+      1.0,
+      1.45,
       -0.4
      ],
      "width": 1.2,
@@ -895,28 +895,245 @@
   },
   {
    "id": "ficha",
-   "sceneType": "motion",
+   "sceneType": "maquette",
    "startMs": 19800,
    "endMs": 21700,
-   "background": "escuro",
-   "layers": [
+   "camera": [
     {
-     "piece": "FichaFatos",
-     "props": {
-      "itens": [
-       {
-        "valor": "ALVES DE SOUZA",
-        "texto": "embaixador do Brasil em Paris",
-        "emMs": 100
-       }
-      ],
-      "largura": 1000
-     },
-     "x": 0.5,
-     "y": 0.48,
-     "scale": 1.1
+     "atMs": 19500,
+     "position": [
+      -0.9,
+      1.5,
+      3.4
+     ],
+     "target": [
+      0.1,
+      1.15,
+      0
+     ]
+    },
+    {
+     "atMs": 22000,
+     "position": [
+      0.1,
+      1.4,
+      2.8
+     ],
+     "target": [
+      0.1,
+      1.15,
+      0
+     ]
     }
-   ]
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      11,
+      3.2,
+      0.1
+     ],
+     "position": [
+      0,
+      1.6,
+      -1.5
+     ],
+     "color": "#26324E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.026000000000000002,
+      1.4300000000000002,
+      0.026000000000000002
+     ],
+     "position": [
+      0.78,
+      1.02,
+      -0.8
+     ],
+     "color": "#C9CCD2",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.9750000000000001,
+      0.65,
+      0.03
+     ],
+     "position": [
+      1.3,
+      1.345,
+      -0.8
+     ],
+     "color": "#1F8A4A"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.39,
+      0.39,
+      0.035
+     ],
+     "position": [
+      1.3,
+      1.345,
+      -0.8
+     ],
+     "color": "#F2C230",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 0.7853981633974483
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.13,
+      0.05,
+      0.13
+     ],
+     "position": [
+      1.3,
+      1.345,
+      -0.8
+     ],
+     "color": "#22408E",
+     "shape": "cylinder",
+     "tilt": [
+      {
+       "atMs": 0,
+       "value": 1.5707963267948966
+      }
+     ],
+     "rotationY": 1.5707963267948966
+    },
+    {
+     "type": "block",
+     "size": [
+      0.13125,
+      0.9800000000000001,
+      0.3325
+     ],
+     "position": [
+      -0.1,
+      0.51,
+      0
+     ],
+     "color": "#4A5A4E",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.20125,
+      0,
+      0
+     ],
+     "position": [
+      -0.1,
+      1.175,
+      0
+     ],
+     "color": "#F0C6A6",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.2065,
+      0,
+      0
+     ],
+     "position": [
+      -0.1,
+      1.2275,
+      -0.043750000000000004
+     ],
+     "color": "#C9C4BC",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0245,
+      0,
+      0
+     ],
+     "position": [
+      -0.17350000000000002,
+      1.2012500000000002,
+      0.189
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.0245,
+      0,
+      0
+     ],
+     "position": [
+      -0.026499999999999996,
+      1.2012500000000002,
+      0.189
+     ],
+     "color": "#17181C",
+     "shape": "sphere"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.21,
+      0.35000000000000003,
+      0.03
+     ],
+     "position": [
+      -0.1,
+      0.755,
+      0.21875
+     ],
+     "color": "#F2EFE8"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0.35000000000000003,
+      0.03
+     ],
+     "position": [
+      -0.1,
+      0.7374999999999999,
+      0.24500000000000002
+     ],
+     "color": "#8E2A32"
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     8.0,
+     4.6
+    ],
+    "color": "#4A2E22"
+   },
+   "mood": {
+    "key": "#FFD9A8",
+    "rim": "#9FB4F0",
+    "background": "#120F14",
+    "ambient": 0.55,
+    "angle": 0.7
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
   },
   {
    "id": "conversa",
@@ -1828,7 +2045,7 @@
      "text": "JAMAIS DISSE ISSO",
      "position": [
       0,
-      1.98,
+      1.9,
       -0.9
      ],
      "width": 2.4,
@@ -1873,14 +2090,14 @@
     "url": "https://tokdehistoria.com.br/2021/08/31/a-guerra-da-lagosta-o-que-foi-como-aconteceu-a-atuacao-e-os-problemas-da-marinha-do-brasil/"
    },
    "from": {
-    "x": 0.45,
-    "y": 0.2,
-    "scale": 1.3
+    "x": 0.6,
+    "y": 0.165,
+    "scale": 1.0
    },
    "to": {
-    "x": 0.45,
-    "y": 0.22,
-    "scale": 1.1
+    "x": 0.62,
+    "y": 0.165,
+    "scale": 1.07
    },
    "look": "natural"
   },
@@ -4606,7 +4823,7 @@
    "startMs": 4900,
    "endMs": 6000,
    "text": "A frase",
-   "size": 60
+   "size": 56
   },
   {
    "startMs": 12900,
@@ -4616,10 +4833,17 @@
   },
   {
    "startMs": 16400,
-   "endMs": 19600,
+   "endMs": 19500,
    "text": "A frase era dele",
    "size": 54,
    "color": "secondary"
+  },
+  {
+   "startMs": 19900,
+   "endMs": 21600,
+   "text": "Alves de Souza",
+   "eyebrow": "embaixador em Paris",
+   "size": 52
   },
   {
    "startMs": 21900,
@@ -4650,7 +4874,7 @@
    "startMs": 44300,
    "endMs": 46100,
    "text": "é brasileiro",
-   "size": 60,
+   "size": 56,
    "color": "secondary"
   }
  ],
