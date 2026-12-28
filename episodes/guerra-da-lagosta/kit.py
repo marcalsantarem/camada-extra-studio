@@ -25,7 +25,7 @@ def lv(*p): return [dict(atMs=k(a), value=v) for a, v in p]
 def T(a, b, t, **x): return dict(startMs=k(a), endMs=k(b), text=t, **x)
 def S(i, a, **x): return dict(id=i, atMs=k(a), **x)
 def gc(*p): return [dict(atMs=k(a), lon=lo, lat=la, alt=al, tilt=ti) for a, lo, la, al, ti in p]
-def pin(at, t, a, **x): return dict(at=at, text=t, atMs=k(a), **{"size": 21, **x})
+def pin(at, t, a, **x): return dict(at=at, text=t, atMs=k(a), **{"size": 28, **x})
 def rota(a, b, *p, cor=AMB): return dict(points=[list(x) for x in p], startMs=k(a), endMs=k(b), color=cor)
 def ate(o, a=None, b=None):
     x = {**({"fromMs": k(a)} if a is not None else {}), **({"untilMs": k(b)} if b is not None else {})}
