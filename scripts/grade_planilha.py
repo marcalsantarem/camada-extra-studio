@@ -139,7 +139,7 @@ def montar(wb, fila: list[dict], notas: dict[datetime, str], agora: datetime) ->
     return avisos
 
 
-def atualizar(youtube, novos: dict[str, dict] | None = None, notas: dict | None = None, local: Path | None = None) -> bool:
+def atualizar(youtube, novos: dict[str, dict] | None = None, notas: dict | None = None, local: Path | None = None, limpar: bool = False) -> bool:
     """Refaz a planilha no Drive. Nunca interrompe quem chamou: o erro vira aviso.
 
     novos: {videoId: {"titulo", "quando"}} do que acabou de mudar (o YouTube demora a devolver o valor novo).
@@ -175,7 +175,12 @@ def atualizar(youtube, novos: dict[str, dict] | None = None, notas: dict | None 
         if r.status_code != 200:
             D._ok(r)
         wb = load_workbook(io.BytesIO(r.content))
-        for aviso in montar(wb, fila, {**ler_notas(wb), **(notas or {})}, agora):
+        escritas = ler_notas(wb)
+        if limpar:
+            for q, texto in escritas.items():
+                print(f"Anotação apagada: {q:%d/%m %H:%M} {texto}")
+            escritas = {}
+        for aviso in montar(wb, fila, {**escritas, **(notas or {})}, agora):
             print("⚠ Planilha:", aviso)
         saida = io.BytesIO()
         wb.save(saida)
@@ -193,8 +198,9 @@ def main() -> int:
     import publish_youtube as P
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--local", type=Path, metavar="ARQUIVO.xlsx")
+    ap.add_argument("--limpar-anotacoes", action="store_true", help="apaga o que foi escrito à mão nos horários (só a pedido do usuário)")
     a = ap.parse_args()
-    return 0 if atualizar(P.cliente(P.autenticar()), local=a.local) else 1
+    return 0 if atualizar(P.cliente(P.autenticar()), local=a.local, limpar=a.limpar_anotacoes) else 1
 
 
 if __name__ == "__main__":
