@@ -107,8 +107,7 @@ SLOTS_SHORTS = (N, E, M, P, V)
 DISTANCIA_MINIMA = timedelta(minutes=60)
 FUSO = ZoneInfo("America/Sao_Paulo")
 MARGEM_MINUTOS = 30
-VIDEOS_CONSULTADOS = 50
-PAGINAS_CONSULTADAS = 4
+TAMANHOS_DE_PAGINA = (50, 37, 49, 43, 31, 41, 29, 47)
 ESPERA_CAPA_S = 15 * 60  # máximo de espera pelo processamento antes de aplicar a capa
 
 CLIENT_SECRET = ROOT / "client_secret.json"
@@ -356,22 +355,21 @@ def fila_do_canal(youtube) -> list[dict]:
     if not items:
         raise SystemExit("Nenhum canal do YouTube encontrado para a conta autenticada no token.json.")
     playlist = items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
-    # a lista de envios às vezes omite vídeos privados: completa com a busca do canal e com os registros do repositório
+    # a lista de envios repete uns vídeos e pula outros entre as páginas: relê com páginas de outro tamanho até bater o total
     ids: list[str] = []
-    pagina = None
-    for _ in range(PAGINAS_CONSULTADAS):  # a fila pode ter mais de 50 vídeos
-        r = youtube.playlistItems().list(part="contentDetails", playlistId=playlist, maxResults=VIDEOS_CONSULTADOS, pageToken=pagina).execute()
-        ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
-        pagina = r.get("nextPageToken")
-        if not pagina:
+    total = 0
+    for tamanho in TAMANHOS_DE_PAGINA:
+        pagina = None
+        while True:
+            r = youtube.playlistItems().list(part="contentDetails", playlistId=playlist, maxResults=tamanho, pageToken=pagina).execute()
+            ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
+            total, pagina = r["pageInfo"]["totalResults"], r.get("nextPageToken")
+            if not pagina:
+                break
+        if len(set(ids)) >= total:
             break
-    pagina = None
-    for _ in range(PAGINAS_CONSULTADAS):
-        r = youtube.search().list(part="id", forMine=True, type="video", order="date", maxResults=50, pageToken=pagina).execute()
-        ids += [i["id"]["videoId"] for i in r.get("items", [])]
-        pagina = r.get("nextPageToken")
-        if not pagina:
-            break
+    else:
+        print(f"⚠ O YouTube mostrou {len(set(ids))} de {total} vídeos do canal: confira o horário no YouTube Studio.")
     ids += [json.loads(reg.read_text(encoding="utf-8")).get("videoId") for reg in (ROOT / "episodes").glob("*/publish.json")]
     ids = list(dict.fromkeys(i for i in ids if i))
 
