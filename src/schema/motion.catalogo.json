@@ -623,6 +623,10 @@
       "somemMs": {
        "k": "numero",
        "opcional": true
+      },
+      "lado": {
+       "k": "texto",
+       "opcional": true
       }
      }
     },
@@ -1513,6 +1517,205 @@
    },
    "mostra": {
     "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "Plantao": {
+  "tela": true,
+  "desc": "selo de notícia no alto, com ponto piscando e a hora da apuração: ponha com c.sobre no vídeo inteiro",
+  "props": {
+   "selo": {
+    "k": "texto",
+    "opcional": true
+   },
+   "texto": {
+    "k": "texto"
+   },
+   "alto": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Manchete": {
+  "tela": true,
+  "desc": "cartela de capítulo da notícia: barra vermelha varre e a frase entra linha por linha",
+  "props": {
+   "linhas": {
+    "k": "lista",
+    "de": {
+     "k": "texto"
+    }
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   },
+   "sub": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "Alvo": {
+  "tela": true,
+  "desc": "imagem na mira: quatro cantos fecham no ponto (fx, fy da imagem, 0–1) enquanto ela se aproxima; `rotulo` e `fonte` dizem o que é e de quem",
+  "props": {
+   "children": {
+    "k": "conteudo"
+   },
+   "rotulo": {
+    "k": "texto",
+    "opcional": true
+   },
+   "fonte": {
+    "k": "texto",
+    "opcional": true
+   },
+   "fx": {
+    "k": "numero",
+    "opcional": true
+   },
+   "fy": {
+    "k": "numero",
+    "opcional": true
+   },
+   "zoom": {
+    "k": "tupla",
+    "de": [
+     {
+      "k": "numero"
+     },
+     {
+      "k": "numero"
+     }
+    ],
+    "opcional": true
+   },
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "mira": {
+    "k": "numero",
+    "opcional": true
+   },
+   "topo": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cinza": {
+    "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "Citacao": {
+  "tela": true,
+  "desc": "retrato e frase de alguém: `palavras` entram nos instantes `em` (ou em sequência); use só frase verdadeira, com data e lugar em `onde`",
+  "props": {
+   "foto": {
+    "k": "conteudo"
+   },
+   "frase": {
+    "k": "texto"
+   },
+   "nome": {
+    "k": "texto"
+   },
+   "cargo": {
+    "k": "texto"
+   },
+   "onde": {
+    "k": "texto",
+    "opcional": true
+   },
+   "emMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "passoMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   },
+   "aspas": {
+    "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "Versoes": {
+  "tela": true,
+  "desc": "o que cada lado diz, um sobre o outro: o lado que fala agora acende, o outro escurece",
+  "props": {
+   "lados": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "foto": {
+       "k": "conteudo"
+      },
+      "quem": {
+       "k": "texto"
+      },
+      "diz": {
+       "k": "texto"
+      },
+      "emMs": {
+       "k": "numero"
+      },
+      "cor": {
+       "k": "texto",
+       "opcional": true
+      }
+     }
+    }
+   }
+  }
+ },
+ "Gaveta": {
+  "tela": true,
+  "desc": "gaveta de escrivaninha vista de cima, com cheques dentro: abre de `de` a `ate` (0–1) e um cheque cai em cada instante de `caem`",
+  "props": {
+   "de": {
+    "k": "numero",
+    "opcional": true
+   },
+   "ate": {
+    "k": "numero",
+    "opcional": true
+   },
+   "abreMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cheques": {
+    "k": "numero",
+    "opcional": true
+   },
+   "caem": {
+    "k": "lista",
+    "de": {
+     "k": "numero"
+    },
+    "opcional": true
+   },
+   "valor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "etiqueta": {
+    "k": "texto",
     "opcional": true
    }
   }
@@ -3301,6 +3504,384 @@
     }
    },
    "escolheMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Engrenagens": {
+  "tela": false,
+  "desc": "trem de engrenagens de dentes triangulares: a primeira roda gira e puxa as outras na proporção certa dos dentes. `puxa` = índice da roda que empurra esta; `eixo` = índice da roda presa no mesmo eixo. `travaMs` = tudo emperra, tremendo",
+  "props": {
+   "rodas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "x": {
+       "k": "numero"
+      },
+      "y": {
+       "k": "numero"
+      },
+      "dentes": {
+       "k": "numero"
+      },
+      "puxa": {
+       "k": "numero",
+       "opcional": true
+      },
+      "eixo": {
+       "k": "numero",
+       "opcional": true
+      },
+      "emMs": {
+       "k": "numero",
+       "opcional": true
+      },
+      "cor": {
+       "k": "texto",
+       "opcional": true
+      }
+     }
+    }
+   },
+   "passo": {
+    "k": "numero",
+    "opcional": true
+   },
+   "voltaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "travaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "PinoLua": {
+  "tela": false,
+  "desc": "o truque da Lua: duas rodas iguais fora de centro ligadas por um pino que corre num rasgo; o ponteiro acelera e atrasa. `voltaMs` = uma volta",
+  "props": {
+   "voltaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "MostradorCeu": {
+  "tela": false,
+  "desc": "mostrador da frente: zodíaco, ponteiro do Sol, ponteiro da Lua e a bolinha da fase. `dias` = quantos dias a manivela já andou (use valor/caminho). solMs, luaMs e faseMs = quando cada um aparece",
+  "props": {
+   "dias": {
+    "k": "numero"
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "solMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "luaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "faseMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "data": {
+    "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "EspiralMeses": {
+  "tela": false,
+  "desc": "espiral de meses de trás da máquina: `casas` quadradinhos em `voltas` voltas; o ponteiro anda até a casa `ate` (use valor) e as `marcas` acendem quando ele passa",
+  "props": {
+   "ate": {
+    "k": "numero"
+   },
+   "casas": {
+    "k": "numero",
+    "opcional": true
+   },
+   "voltas": {
+    "k": "numero",
+    "opcional": true
+   },
+   "marcas": {
+    "k": "lista",
+    "de": {
+     "k": "numero"
+    },
+    "opcional": true
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "todasMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "MostradorSetores": {
+  "tela": false,
+  "desc": "mostrador dividido em setores (os quatro anos dos jogos): cada nome acende em `emMs`; o ponteiro gira até ele. `apagado` = nome quase ilegível, que se revela",
+  "props": {
+   "setores": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "texto": {
+       "k": "texto"
+      },
+      "emMs": {
+       "k": "numero"
+      },
+      "apagado": {
+       "k": "sim_nao",
+       "opcional": true
+      }
+     }
+    }
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Enigma": {
+  "tela": false,
+  "desc": "a Enigma vista de cima: janelas dos três discos, lâmpadas e teclado. Cada tecla de `teclas` afunda, o disco gira e a lâmpada certa acende (cifra calculada de verdade). `fita` mostra embaixo o que entrou e o que saiu",
+  "props": {
+   "teclas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "letra": {
+       "k": "texto"
+      },
+      "emMs": {
+       "k": "numero"
+      }
+     }
+    }
+   },
+   "seguraMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "fita": {
+    "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "CaminhoEnigma": {
+  "tela": false,
+  "desc": "o caminho da corrente por dentro da Enigma: entrada → três discos → refletor → três discos de volta. Os fios são os verdadeiros e mudam a cada tecla. `idaMs`/`voltaMs` = quanto dura cada trecho",
+  "props": {
+   "teclas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "letra": {
+       "k": "texto"
+      },
+      "emMs": {
+       "k": "numero"
+      }
+     }
+    }
+   },
+   "idaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "voltaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "rotulos": {
+    "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "ArrastaPalavra": {
+  "tela": false,
+  "desc": "caça à palavra: a palavra provável corre embaixo da mensagem cifrada. Letra embaixo dela mesma = impossível (vermelho); nenhuma = pode ser ali (verde). `paradas` = em que casa ela está e quando",
+  "props": {
+   "cifra": {
+    "k": "texto"
+   },
+   "palavra": {
+    "k": "texto"
+   },
+   "paradas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "casa": {
+       "k": "numero"
+      },
+      "emMs": {
+       "k": "numero"
+      }
+     }
+    }
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Eliminacao": {
+  "tela": false,
+  "desc": "eliminação por contradição: quadro cheio de ajustes possíveis; eles caem em rajadas até sobrar um. `dados` = letras mostradas em cada casa",
+  "props": {
+   "colunas": {
+    "k": "numero",
+    "opcional": true
+   },
+   "linhas": {
+    "k": "numero",
+    "opcional": true
+   },
+   "comecaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "fimMs": {
+    "k": "numero"
+   },
+   "sobra": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "FichaFatos": {
+  "tela": false,
+  "desc": "ficha de apuração: número (ou palavra) grande e o que ele é, um por linha",
+  "props": {
+   "itens": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "valor": {
+       "k": "texto"
+      },
+      "texto": {
+       "k": "texto"
+      },
+      "emMs": {
+       "k": "numero"
+      }
+     }
+    }
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "NumeroNoticia": {
+  "tela": false,
+  "desc": "número que dispara e trava, com o nome embaixo",
+  "props": {
+   "ate": {
+    "k": "numero"
+   },
+   "texto": {
+    "k": "texto"
+   },
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Cheque": {
+  "tela": false,
+  "desc": "cheque refeito que cai na mesa; `datas` troca o ano a cada `passoMs` enquanto o valor fica igual; `carimbo` bate em `carimboMs`",
+  "props": {
+   "pagador": {
+    "k": "texto"
+   },
+   "favorecido": {
+    "k": "texto"
+   },
+   "valor": {
+    "k": "texto"
+   },
+   "datas": {
+    "k": "lista",
+    "de": {
+     "k": "texto"
+    },
+    "opcional": true
+   },
+   "passoMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "carimbo": {
+    "k": "texto",
+    "opcional": true
+   },
+   "carimboMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "corpo": {
     "k": "numero",
     "opcional": true
    }

@@ -1,0 +1,171 @@
+{
+  "slug": "tunel-banco-central",
+  "subject": "Banco Central",
+  "videoTitle": "A loja de grama que invadiu o Banco Central",
+  "promise": "Como uma loja de grama falsa chegou ao cofre do Banco Central e o que aconteceu com quem ficou com o dinheiro.",
+  "storyboard": "episodes/tunel-banco-central-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: contradição; arquétipo: corte que revela o segredo (loja em cima, cofre embaixo)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/tunel-banco-central/imagens/capa_a.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1
+      },
+      "lines": [
+        {
+          "text": "R$ 164",
+          "scale": 1.15,
+          "color": "accent"
+        },
+        {
+          "text": "MILHÕES"
+        }
+      ],
+      "tag": {
+        "text": "BANCO CENTRAL"
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 128,
+          "maxWidth": 0.45,
+          "textOffset": [
+            0,
+            -0.13
+          ],
+          "badge": false,
+          "shade": {
+            "side": "left",
+            "strength": 0.5
+          },
+          "host": {
+            "variant": "detetive",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.13,
+              1.0
+            ],
+            "height": 0.4,
+            "outline": "surface",
+            "rotate": -4
+          }
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: escala; arquétipo: vestígio do crime (buraco no cofre)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/tunel-banco-central/imagens/capa_b.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1
+      },
+      "lines": [
+        {
+          "text": "SUMIRAM"
+        },
+        {
+          "text": "3 TONELADAS",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "BANCO CENTRAL"
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 112,
+          "maxWidth": 0.6,
+          "badge": false,
+          "shade": {
+            "side": "left",
+            "strength": 0.7
+          },
+          "host": {
+            "variant": "detetive",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.13,
+              1.0
+            ],
+            "height": 0.4,
+            "outline": "surface",
+            "rotate": -4
+          },
+          "textOffset": [
+            0,
+            -0.16
+          ]
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: curiosidade; arquétipo: tesouro enterrado",
+      "background": {
+        "kind": "image",
+        "src": "episodes/tunel-banco-central/imagens/capa_c.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1
+      },
+      "lines": [
+        {
+          "text": "ACHARAM",
+          "color": "accent"
+        },
+        {
+          "text": "NO FUTEBOL"
+        }
+      ],
+      "tag": {
+        "text": "FURTO DO BANCO CENTRAL",
+        "scale": 0.55
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 112,
+          "maxWidth": 0.6,
+          "textOffset": [
+            0,
+            -0.18
+          ],
+          "badge": false,
+          "shade": {
+            "side": "top",
+            "strength": 0.5
+          },
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.13,
+              1.0
+            ],
+            "height": 0.42,
+            "outline": "surface",
+            "rotate": -4
+          }
+        }
+      }
+    }
+  ]
+}

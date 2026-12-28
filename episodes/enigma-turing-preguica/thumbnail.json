@@ -1,0 +1,59 @@
+{
+ "slug": "enigma-turing-preguica",
+ "subject": "MÁQUINA NAZISTA",
+ "videoTitle": "A máquina quase invencível que perdeu para a preguiça",
+ "promise": "gatilho: ironia; arquétipo: objeto culpado",
+ "storyboard": "episodes/enigma-turing-preguica/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: ironia; arquétipo: objeto culpado",
+   "background": {
+    "kind": "image",
+    "src": "episodes/enigma-turing/imagens/capa_s_preguica.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "QUEBRADA",
+     "color": "surface"
+    },
+    {
+     "text": "POR PREGUIÇA",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "A MÁQUINA NAZISTA"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "soldado_guerra",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

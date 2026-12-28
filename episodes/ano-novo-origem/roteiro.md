@@ -1,101 +1,118 @@
-# Quem decidiu que o ano começa em 1º de janeiro? — vídeo longo
+# Quem decidiu que o ano começa em 1º de janeiro? — vídeo longo (~11:55)
 Pergunta central: quem pôs o começo do ano em 1º de janeiro?
-Loop principal: aberto no cap. 1 ("uma estrada que levava ao ano passado"), pago no cap. 5.
+Loop principal: aberto no cap. 1 (a estrada que levava ao ano passado), pago no cap. 7.
 Arco: investigacao · Moldura: nenhuma
 
 ## Cap. 1 — Um ano de 445 dias (gancho)
-| Tempo | Texto falado | Na tela | Tipo |
-|---|---|---|---|
-| 0:00 | Este é Júlio César. E ele fez um ano durar 445 dias. | busto de Júlio César, muito perto · texto: 445 dias | RETRATO |
-| 0:04 | Foi em Roma, em 46 antes de Cristo. Oitenta dias a mais do que um ano nosso. | Fórum Romano · texto: +80 dias | FOTO |
-| 0:11 | Hoje, o ano vira em primeiro de janeiro e ninguém discute. | fogos numa cidade | FOTO |
-| 0:16 | Só que, no céu, não acontece nada nesse dia. Nenhuma estação começa. Alguém escolheu essa data. Quem? | a Terra vista do espaço, girando · texto: Quem escolheu? | GLOBO |
-| 0:23 | Por que dezembro quer dizer dez, se ele é o mês doze? | página antiga de dezembro; acende a camada 1 | PÁGINA |
-| 0:28 | O que um muro na Espanha fez com o seu réveillon? | ruína de muralha; camada 2 | FOTO |
-| 0:33 | E por que um menino de catorze anos mexeu nessa data? | retrato de um menino rei; camada 3 | FOTO |
-| 0:37 | Guarde essa: já existiu uma estrada que levava ao ano passado. Dava para ir a cavalo. | o explorador diante de uma placa de estrada com um ano escrito; camada 4, vermelha | MAQUETE |
-| 0:44 | A primeira pista está na parede da sua casa. | calendário antigo de perto | PÁGINA |
+
+Este homem fez um ano durar 445 dias. Júlio César. Roma, 46 antes de Cristo. Oitenta dias a mais do que o ano que você conhece. E foi de propósito.
+Por que dezembro quer dizer dez, se ele é o mês doze? O que um muro na Espanha fez com o seu réveillon? E por que um rei de catorze anos mexeu nessa data?
+Guarde essa: já existiu uma estrada que levava ao ano passado. Dava para ir a cavalo.
+Toda virada, a gente conta de dez até zero, e abraça quem estiver por perto. Como se alguma coisa, lá em cima, tivesse acabado de acontecer. Só que não acontece nada. Nenhuma estação começa. O planeta passa direto.
+Primeiro de janeiro não é um fato da natureza. É uma escolha. Alguém escolheu. E a primeira pista está pendurada na parede da sua casa.
+
+Na tela: cesar (photo) · roma (photo) · conta (motion) · q_dez (motion) · q_muro (photo) · q_menino (photo) · promessa (maquette) · cavalo (photo) · contagem (motion) · abraco (photo) · silencio (globe) · escolha (photo) · quem (motion) · parede (page)
 
 ## Cap. 2 — O mês dez que é doze (contexto)
-| Tempo | Texto falado | Na tela | Tipo |
-|---|---|---|---|
-| 0:49 | Setembro vem de sete. Outubro, de oito. Novembro, de nove. E dezembro, de dez. Os números estão certos. O começo é que mudou de lugar. | doze blocos em fila com os nomes; os quatro últimos ganham 7, 8, 9, 10 · camada 1 paga | MAQUETE |
-| 1:00 | Para os romanos antigos, o ano começava em março, o mês de Marte, o deus da guerra. O inverno acabava, e o exército voltava para a estrada. | estátua de Marte; soldados romanos em relevo · texto: Março, mês de Marte | FOTO |
-| 1:11 | E janeiro e fevereiro? Segundo a tradição romana, no primeiro calendário eles nem existiam. Era só inverno: uns sessenta dias sem nome, que ninguém contava. | paisagem de inverno · texto: 60 dias sem nome | FOTO |
-| 1:21 | É aquele limbo entre o Natal e o ano novo, em que ninguém sabe que dia é. Só que durava dois meses. | o personagem largado no sofá com sobras da ceia | MAQUETE |
-| 1:30 | Depois, os dois ganharam nome e lugar na fila. Só que Roma contava os anos pelos seus dois chefes, os cônsules. E eles tomavam posse em quinze de março. | Cônsules em relevo romano · texto: 15 de março: posse | FOTO |
-| 1:42 | Mudar a posse era mudar o ano. E ela mudou... por causa de uma obra, numa cidade de que quase ninguém ouviu falar. | globo desce de Roma até a Espanha | GLOBO |
+
+Pegue um calendário e leia os nomes devagar. Setembro vem de sete. Outubro, de oito. Novembro, de nove. Dezembro, de dez. Os números estão certos. O começo é que mudou de lugar.
+Para os romanos mais antigos, o ano abria em março. O mês de Marte, o deus da guerra. O inverno acabava... e o exército voltava ao trabalho.
+E janeiro e fevereiro? Segundo a tradição romana, no primeiro calendário eles nem existiam. Depois de dezembro, vinha só... inverno. Uns sessenta dias sem nome, que ninguém contava. É aquele limbo entre o Natal e o Ano-Novo, em que ninguém sabe que dia é. Só que durava dois meses.
+Depois, os dois ganharam nome e entraram na fila. Mas Roma tinha outro jeito de marcar o tempo. O ano não tinha número. Tinha nome: o dos dois cônsules, os chefes de Roma, trocados todo ano. E eles tomavam posse em quinze de março.
+Ou seja: mudou o chefe, mudou o ano. Para trazer o ano novo para janeiro, bastava mudar o dia da posse. E Roma mudou. Por causa de uma obra.
+
+Na tela: nomes (page) · meses (maquette) · comeco (maquette) · marte (photo) · exercito (photo) · somem (motion) · inverno (photo) · semnome (photo) · limbo (maquette) · fila (photo) · pedra (photo) · consules (photo) · posse (motion) · troca (motion) · viagem (globe)
 
 ## Cap. 3 — A culpa é do muro (desenvolvimento)
-| Tempo | Texto falado | Na tela | Tipo |
-|---|---|---|---|
-| 1:54 | Espanha, 154 antes de Cristo. A cidade se chama Segeda. Ela traz os vizinhos para morar ali, e começa um muro de sete quilômetros em volta de tudo. | globo em Segeda; depois blocos de pedra subindo · texto: 7 km de muro | GLOBO/MAQUETE |
-| 2:05 | Roma manda parar. Existe um tratado: é proibido construir cidade nova. | documento/inscrição romana · texto: Proibido cidade nova | FOTO |
-| 2:10 | Segeda responde: nova, sim. Mas ninguém falou em aumentar uma que já existe. | dois personagens frente a frente | MAQUETE |
-| 2:15 | É o vizinho que lê a convenção do condomínio melhor que o síndico. Só que esse síndico tinha legiões. | o personagem com o papel na mão; atrás do soldado romano aparecem centenas de soldados | MAQUETE |
-| 2:23 | O Senado declara guerra. E esbarra na agenda: o cônsul só assume em quinze de março. Até ele chegar à Espanha, já teria perdido o começo da temporada de guerra. | Senado romano em pintura; globo com a rota Roma–Espanha | FOTO/GLOBO |
-| 2:36 | Então, em 153 antes de Cristo, Roma faz uma coisa inédita. Puxa a posse para primeiro de janeiro, o mês de Jano, o deus das portas. | marcador desliza de 15 de março para 1º de janeiro · camada 2 paga | MAQUETE |
-| 2:46 | O cônsul Nobilior chega cedo, com quase trinta mil homens. Cai numa emboscada. Segundo o historiador Apiano, perde seis mil num dia só. | relevo de batalha · texto: 6 mil mortos | FOTO |
-| 2:56 | Depois, leva dez elefantes até as muralhas de Numância. Uma pedra acerta um deles. O bicho se assusta, os outros também... e atropelam o próprio exército romano. | elefantes de guerra em gravura · texto: 10 elefantes | FOTO |
-| 3:07 | A campanha foi um desastre. A data ficou. | ruínas · texto: 1º de janeiro | FOTO |
-| 3:10 | Resolvido, então? Não. Essa data ainda ia ser apagada. E, antes disso, o calendário inteiro quebrou. | blocos dos meses desabam | MAQUETE |
 
-## Cap. 4 — Por decreto (desenvolvimento)
-| Tempo | Texto falado | Na tela | Tipo |
-|---|---|---|---|
-| 3:19 | O ano romano tinha 355 dias. Dez a menos do que a volta da Terra em torno do Sol. Para compensar, de vez em quando, os sacerdotes encaixavam um mês extra. | Terra girando em volta do Sol · texto: 355 dias | GLOBO |
-| 3:32 | Só que os sacerdotes, muitas vezes, eram políticos. E a acusação era esta: o amigo está no poder? Este ano ganha um mês. É o inimigo? Que pena, este ano fica curto. | relevo de sacerdotes; ampulheta/blocos | FOTO/MAQUETE |
-| 3:45 | É como deixar a torcida da casa decidir os acréscimos. | personagem pulando com a placa de +27 | MAQUETE |
-| 3:49 | E o chefe dos sacerdotes era... Júlio César. Ele passou anos longe, em guerra, e quase ninguém encaixou os meses. O calendário já corria três meses na frente do Sol. A festa da colheita chegava, e o campo ainda estava verde. | campo ainda verde · texto: 3 meses de erro | FOTO |
-| 4:06 | Em 46 antes de Cristo, ele volta, chama os melhores matemáticos e manda esticar o ano, até o Sol alcançar o calendário. | busto de César; pintura | RETRATO |
-| 4:15 | Fevereiro já tinha ganhado um mês extra. César enfia mais dois antes de dezembro. São noventa dias além do ano romano comum. Total: 445. O ano mais comprido de que se tem registro. | fila de blocos cresce; contador até 445 | MAQUETE |
-| 4:29 | Dali em diante, 365 dias, e mais um a cada quatro anos. O calendário novo estreia em... primeiro de janeiro. | moeda de César · texto: 45 a.C. | FOTO |
-| 4:37 | Teve quem não engoliu. Alguém comentou com Cícero que, no dia seguinte, a constelação da Lira ia nascer. Ele respondeu: sim... por decreto. | busto de Cícero; céu estrelado · texto: Por decreto | RETRATO/FOTO |
-| 4:46 | Agora, era só ninguém mexer mais. Aí veio a Idade Média. | ruínas de Roma ao entardecer | FOTO |
+Que obra é essa, que mexe no calendário de meio mundo? Um muro. Espanha, 154 antes de Cristo. A cidade se chama Segeda. Ela traz os vizinhos para morar ali, e começa uma muralha de sete quilômetros em volta de tudo.
+Roma manda parar. Existe um tratado, e ele proíbe cidade nova. Segeda responde: nova, sim. Mas ninguém escreveu nada sobre cercar uma que já existe.
+É o vizinho que leu a convenção do condomínio melhor do que o síndico. Só que esse síndico... tinha legiões.
+O Senado declara guerra. E tropeça na própria agenda. O novo cônsul só assume em quinze de março. Até ele chegar à Espanha, já perdeu o começo da temporada de guerra.
+Dava para esperar. Roma preferiu mexer no tempo. Em 153 antes de Cristo, a posse é adiantada para primeiro de janeiro. O mês de Jano, o deus das portas, que tem dois rostos. Um olha o que passou. O outro, o que vem.
+Ninguém olhou para o céu. Ninguém perguntou nada ao Sol. O ano novo foi parar em janeiro... porque um general precisava sair mais cedo.
+Será que valeu a pena?
 
-## Cap. 5 — A estrada para o ano passado (climax)
-| Tempo | Texto falado | Na tela | Tipo |
-|---|---|---|---|
-| 4:53 | Para muitos cristãos, primeiro de janeiro tinha cara de festa pagã. O ano passou a virar num dia importante para a fé. E cada lugar escolheu o seu. | catedral medieval; iluminura | FOTO |
-| 5:05 | Natal. O dia 25 de março, quando o anjo falou com Maria. Ou a Páscoa, que muda de data todo ano. | três pinturas, uma por palavra · texto: Natal / 25 de março / Páscoa | FOTO |
-| 5:13 | Agora, suba no cavalo. É março de 1245, e você sai de Veneza. Aqui, o ano virou no dia primeiro de março. Já é 1245. | mapa com a rota; placa 1245 | GLOBO/MAQUETE |
-| 5:24 | Alguns dias de estrada, e aparece Florença. Lá, o ano só vira no dia 25. Ainda é 1244. Você acaba de chegar ao ano passado. | vista de Florença; placa muda para 1244 · camada 4 paga | FOTO/MAQUETE |
-| 5:34 | Descanse umas semanas e siga até Pisa, logo ali do lado. Pisa também vira em 25 de março. Só que, lá, a contagem começou um ano antes. Já é 1246. | torre de Pisa; placa 1246 | FOTO/MAQUETE |
-| 5:46 | De lá, corra para a corte do rei da França, antes da Páscoa. E é 1244... de novo. | rota até a França; placa 1244 | GLOBO |
-| 5:54 | Quatro paradas. Três anos diferentes. E você não envelheceu nem dois meses. | as quatro placas lado a lado | MAQUETE |
-| 5:59 | Quem imaginou uma viagem assim foi o historiador Reginald Poole. O cavaleiro é inventado. Os calendários, não. Florença e Pisa só foram acertar o ano novo em 1750. | manuscrito com calendário medieval · texto: Até 1750 | PÁGINA |
-| 6:10 | Imagine assinar uma dívida: pago no ano que vem. Tá. No ano que vem de quem? | dois personagens e um papel | MAQUETE |
+Na tela: segeda (globe) · muro (maquette) · para (photo) · tratado (sheet) · brecha (maquette) · sindico (maquette) · senado (photo) · agenda (motion) · esperar (photo) · adianta (maquette) · jano (photo) · astronomos (photo) · legioes (maquette) · valeu (photo)
 
-## Cap. 6 — O rei de catorze anos (fechamento)
-| Tempo | Texto falado | Na tela | Tipo |
-|---|---|---|---|
-| 6:19 | França, 1564. Em Lyon, o ano vira no Natal. Em Vienne, ali perto, em 25 de março. | retrato do rei; globo com as duas cidades | FOTO/GLOBO |
-| 6:26 | Em agosto, de viagem pelo reino, o rei manda publicar a ordem: na França inteira, o ano vai começar em primeiro de janeiro. O nome dele é Carlos Nono. A idade... catorze anos. Do lado, quem mandava de verdade: a mãe, Catarina de Médici. | retrato de Carlos IX menino · camada 3 paga | FOTO |
-| 6:44 | Por que janeiro? Porque, desde Roma, era ele que abria a folha do calendário. | página de janeiro de um livro medieval · texto: Janeiro, sempre o primeiro | PÁGINA |
-| 6:50 | A Inglaterra só cedeu em 1752. Lá, o ano ia de março a março. Para mudar, foi preciso cortar 1751 em dezembro, com 282 dias. | Londres no século 18 · texto: 282 dias | FOTO |
-| 7:00 | No Brasil, a República tinha só dois meses quando fez do primeiro de janeiro uma festa nacional. | praia do Rio antigo; bandeira · texto: 1890 | FOTO |
-| 7:07 | E dá para apagar um dia até hoje. Em 2011, Samoa, no Pacífico, quis ficar na mesma data da Austrália, para fazer negócio. O país dormiu na quinta, dia 29 de dezembro... e acordou no sábado, 31. Aquela sexta-feira nunca existiu. | globo em Samoa; folha do dia 30 some | GLOBO/MAQUETE |
-| 7:24 | Então, quem decidiu? Primeiro, um Senado com pressa. Depois, César, que construiu o ano em volta dessa data. E, por fim, reis como aquele menino, que foram buscá-la de volta. | as três imagens: Senado, César, Carlos IX | FOTO |
-| 7:37 | O céu nunca marcou nada. À meia-noite, quem vira o ano somos nós. Quase todos juntos, por combinação. | fogos; Terra à noite | FOTO |
-| 7:44 | E pensar que o empurrão veio de um muro... que nem chegou a ficar pronto. | ruína da muralha, imagem calma, tela limpa | FOTO |
+## Cap. 4 — A arma secreta (desenvolvimento)
+
+O cônsul apressado se chama Nobilior. Se a pressa dele não servir para nada, a posse pode muito bem voltar para março. Ele chega à Espanha com quase trinta mil homens. O povo de Segeda foge, e se abriga em outra cidade: Numância. Os romanos vão atrás. No caminho, uma emboscada. Segundo o historiador Apiano, seis mil romanos mortos num dia só.
+Mas Nobilior recebe um reforço. Dez elefantes. Ele esconde os bichos atrás da tropa. Os inimigos correm para dentro das muralhas. Parece vitória.
+Aí, uma pedra enorme despenca lá do alto... e acerta um dos elefantes. Ele se enfurece. Os outros entram em pânico. E a arma secreta dá meia-volta, e passa por cima do próprio exército romano.
+A campanha foi um desastre. A data ficou. No ano seguinte, os cônsules assumiram em primeiro de janeiro. E no outro também. A pressa passou. O costume ficou.
+Caso encerrado? Nem perto. Essa data ainda ia ser apagada de boa parte da Europa. E, antes disso, o calendário inteiro... quebrou.
+
+Na tela: nobilior (photo) · volta (motion) · tropa (photo) · fuga (motion) · emboscada (photo) · mortos (photo) · dez (photo) · esconde (maquette) · vitoria (photo) · pedra (maquette) · estouro (maquette) · desastre (photo) · costume (motion) · encerrado (photo) · apagada (photo) · quebra (maquette)
+
+## Cap. 5 — O calendário quebrado (desenvolvimento)
+
+Como é que um calendário quebra? Devagar. O ano romano tinha 355 dias. Dez a menos do que a volta da Terra em torno do Sol. Para empatar, de vez em quando, os sacerdotes encaixavam um mês extra.
+O problema é quem decidia. Muitos desses sacerdotes também eram políticos. E ano mais comprido... é mais tempo no poder. A acusação era esta: o amigo está no cargo? Este ano ganha um mês. É o inimigo? Que pena. Este ano fica curto.
+É deixar a torcida da casa decidir os acréscimos.
+E o chefe dos sacerdotes era... Júlio César. Só que ele passou anos longe, em guerra, e quase ninguém encaixou os meses. O calendário disparou na frente do Sol. Uns três meses. A folha dizia colheita, e o campo... ainda estava verde.
+Traga isso para a sua casa. O calendário diz Natal. Você abre a janela... e ainda é setembro.
+Até que César volta a Roma, com poder de sobra para consertar o relógio. E só tem um jeito: fazer o tempo... esperar.
+
+Na tela: relogio (photo) · orbita (maquette) · sacerdotes (photo) · politicos (photo) · poder (photo) · elastico (maquette) · acrescimos (maquette) · chefe (photo) · longe (globe) · disparou (motion) · campo (motion) · natal (photo) · setembro (photo) · volta (photo) · espera (motion)
+
+## Cap. 6 — Por decreto (virada)
+
+Como se faz o tempo esperar? Com um ano que não acaba. César chama os melhores matemáticos. Fevereiro já tinha ganhado um mês extra. Ele enfia mais dois antes de dezembro. São noventa dias além do ano romano, que já era mais curto do que o nosso. Total: 445. O ano mais comprido de que se tem registro.
+Pense em quem prometeu, no Ano-Novo, passar um ano inteiro sem beber.
+Dali em diante, 365 dias, e mais um a cada quatro anos. Com um ajuste pequeno, feito séculos depois, é o calendário do seu celular. E ele começa a valer em... primeiro de janeiro.
+Teve quem não engoliu. Alguém comentou com Cícero, o grande orador, que no dia seguinte a constelação da Lira ia nascer. Ele respondeu: sim... por decreto.
+É uma piada. E é a melhor definição de ano-novo que existe. O céu faz o que quer. O calendário obedece.
+Pouco mais de um ano depois, César foi assassinado. Sabe em que dia? Quinze de março. A data em que, antigamente, o ano de Roma trocava de chefe.
+Ele morreu. O calendário ficou. Agora, era só ninguém mexer mais. Aí veio a Idade Média... e todo mundo mexeu.
+
+Na tela: areia (motion) · sabios (photo) · conta (maquette) · total (motion) · promessa (maquette) · quatro (maquette) · celular (motion) · estreia (photo) · cicero (photo) · lira (photo) · piada (motion) · ceu (photo) · assassinato (photo) · idos (motion) · ficou (photo) · ruina (photo) · medieval (photo)
+
+## Cap. 7 — A estrada para o ano passado (climax)
+
+Quantos anos-novos cabem num continente? Para muitos cristãos, primeiro de janeiro tinha cara de festa pagã. O ano passou a virar num dia importante para a fé. Só que cada lugar escolheu o seu. Natal. O dia 25 de março, quando o anjo falou com Maria. Ou a Páscoa, que muda de data todo ano.
+Lembra da estrada que eu pedi para você guardar? Suba no cavalo.
+É março de 1245, e você sai de Veneza. Ali, o ano virou no dia primeiro. Já é 1245.
+Alguns dias de estrada, e aparece Florença. Lá, o ano só vira no dia 25. Ainda é 1244. Você acaba de chegar... ao ano passado.
+Descanse umas semanas, e siga até Pisa, logo ali do lado. Pisa também vira em 25 de março. Só que, lá, a contagem começou um ano antes. Já é 1246.
+De Pisa, corra para a corte do rei da França, antes da Páscoa. E é 1244... de novo.
+Quatro paradas. Três anos diferentes. E você não envelheceu nem dois meses.
+Quem imaginou uma viagem assim foi o historiador Reginald Poole. O cavaleiro é inventado. Os calendários, não.
+Agora imagine assinar uma dívida. Pago no ano que vem. Tá. No ano que vem... de quem?
+
+Na tela: europa (motion) · fe (photo) · datas (motion) · lembra (maquette) · cavalo (photo) · veneza (photo) · veneza2 (photo) · trecho1 (motion) · florenca (photo) · chegou (maquette) · trecho2 (motion) · pisa (photo) · pisa2 (photo) · franca (motion) · paradas (maquette) · poole (page) · inventado (photo) · divida (maquette)
+
+## Cap. 8 — O rei de catorze anos (desenvolvimento)
+
+Quem é que arruma uma bagunça dessas? Um menino. França, 1564. Carlos Nono viaja pelo próprio reino, e descobre que o reino não cabe num calendário só. Em Lyon, o ano vira no Natal. Em Vienne, ali perto, em 25 de março.
+Então, em agosto, ele manda publicar a ordem: na França inteira, o ano vai começar em primeiro de janeiro. Idade do rei: catorze anos.
+E por que janeiro? Porque, desde Roma, a folha do calendário nunca deixou de abrir por ele.
+E é aqui que muita gente conta uma história ótima. Quem continuou festejando no fim de março virou piada... e assim nasceu o primeiro de abril. Pena que não fecha. Um poema de 1561, de Flandres, já fala de um criado enganado em primeiro de abril. Três anos antes da ordem do rei. Ou seja: a origem do dia da mentira... também pode ser mentira.
+Faltava uma teimosa: a Inglaterra. Lá, o ano virava em 25 de março. Para entrar na fila, ela teve de cortar 1751 no fim de dezembro. César fez um ano de 445 dias. Os ingleses, um de 282. E ficou uma cicatriz. Até hoje, o ano do imposto de renda britânico começa em seis de abril. É o velho 25 de março, empurrado pelo acerto do calendário. O fantasma do ano-novo... cobrando a conta.
+
+Na tela: bagunca (motion) · rei (photo) · reino (motion) · lyon (photo) · vienne (motion) · edito (sheet) · idade (photo) · folha (photo) · abril (photo) · bobo (photo) · poema (motion) · mentira (motion) · londres (photo) · corte (maquette) · placar (motion) · imposto (photo) · empurra (motion) · conta (photo)
+
+## Cap. 9 — Quem vira o ano (fechamento)
+
+E hoje, o ano ainda obedece a alguém? Obedece. No Brasil, a República tinha só dois meses quando fez do primeiro de janeiro uma festa nacional. Por decreto.
+E dá para apagar um dia inteiro. Em 2011, Samoa, no Pacífico, quis ficar na mesma data da Austrália, para facilitar os negócios. O país dormiu na quinta, 29 de dezembro... e acordou no sábado, 31. Aquela sexta-feira nunca existiu.
+Então, quem decidiu que o ano começa em primeiro de janeiro? Primeiro, um Senado com pressa. Depois, César, que construiu o ano em volta dessa data. E, por fim, reis como aquele menino, que foram buscá-la de volta.
+Nenhum deles perguntou ao céu. À meia-noite, lá em cima, não acontece nada. Quem faz o ano virar... somos nós. Quase todos juntos. Por combinação.
+E tudo começou com um muro na Espanha. Só que a guerra chegou antes... e o muro ficou sem terminar.
+Roma mudou o ano inteiro para derrubar uma obra... que nem estava pronta.
+E você? Se pudesse decretar, esticava o ano que acabou... ou encurtava? E, se você estava de branco na virada, a história dessa roupa também está aqui no canal.
+
+Na tela: hoje (photo) · brasil (photo) · samoa (globe) · sexta (maquette) · quem (motion) · tres (motion) · ceu (globe) · nos (photo) · muro (maquette) · obra (photo) · voce (motion) · branco (photo)
 
 ## Camadas
-Pergunta 1 → cap. 2 · pergunta 2 → cap. 3 · pergunta 3 → cap. 6 · promessa → cap. 5
+Pergunta 1 (dezembro) → cap. 2 · pergunta 2 (muro) → cap. 3 · pergunta 3 (menino) → cap. 8 · promessa (estrada) → cap. 7
+
+## Versões
+- Versão 2 (dez/2026): refeita com motion graphics, 9 capítulos. Leitor frio do roteiro: 8/10; os ajustes pedidos entraram depois e o texto ajustado não foi relido. A versão 1 está em `versoes/v1/`.
+
+## Fatos
+`fatos.json` de cada capítulo, conferidos com `check_facts.py`. Cícero (Plutarco) e Poole ficam em sites que não abrem neste ambiente; foram confirmados por busca em 22/12/2026.
+Cuidados: o que mudou em 153 a.C. foi a posse dos cônsules; os 6 mil mortos são número de Apiano; a viagem de 1245 é imaginada; a ordem de Carlos IX (agosto de 1564) valeu a partir de 1567.
 
 ## Gancho de comentário
 2026 merecia 445 dias ou você encurtava ele? 👀
-
-## Fatos
-Um `fatos.json` por capítulo, com fonte e trecho. Pontos que o roteiro trata com cuidado:
-- O que mudou em 153 a.C. foi a posse dos cônsules (e, com ela, o ano "oficial"). Se o calendário civil já começava em janeiro antes disso é debate entre historiadores.
-- O calendário de dez meses é tradição romana ("segundo a tradição").
-- Manipulação dos meses pelos sacerdotes entra como acusação da época.
-- Os 6 mil mortos são número de Apiano.
-- A viagem de 1245 é imaginada (Reginald Poole); as regras de cada cidade são reais.
-- A ordem de Carlos IX foi publicada em agosto de 1564 e valeu a partir de 1567. O texto já existia em Paris em janeiro; o rei fez 14 anos em junho.
-- Ficou de fora, por ser mito ou não ter fonte boa: "Undecember", imposto na Gália, motim inglês dos onze dias.
-- Cícero e a Lira: Plutarco, *César*, 59 (texto lido em resultado de busca; o site da obra não abre neste ambiente).
-
-## Versões
-- Espinhas: o leitor frio escolheu a X (7,5) e pediu ajustes, todos aplicados.
-- Roteiro: leitor frio independente, 8/10 na primeira leitura; depois entraram os cortes que ele pediu e 15 correções do revisor frio de fatos.

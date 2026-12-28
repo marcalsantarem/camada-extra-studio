@@ -1,0 +1,127 @@
+{
+  "slug": "silent-hill",
+  "subject": "Silent Hill",
+  "videoTitle": "A névoa de Silent Hill escondia um defeito",
+  "promise": "Que defeito a névoa escondia, e o que aconteceu no dia em que a dona do jogo tirou a névoa.",
+  "storyboard": "episodes/silent-hill-c01/storyboard.json",
+  "chosen": "c",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: segredo; arquétipo: o monstro que todo mundo conhece",
+      "background": {
+        "kind": "image",
+        "src": "episodes/silent-hill/imagens/capa_ph.jpg"
+      },
+      "lines": [
+        {
+          "text": "A NÉVOA"
+        },
+        {
+          "text": "ESCONDIA",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "SILENT HILL",
+        "scale": 0.8
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 150,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.08
+          ]
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: comparação; arquétipo: antes e depois",
+      "background": {
+        "kind": "image",
+        "src": "episodes/silent-hill/imagens/capa_rua.jpg"
+      },
+      "lines": [
+        {
+          "text": "TIRARAM"
+        },
+        {
+          "text": "A NÉVOA",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "SILENT HILL",
+        "scale": 0.8
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 150,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.08
+          ],
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
+            "expression": "chocado",
+            "at": [
+              0.85,
+              0.98
+            ],
+            "height": 0.62,
+            "rotate": -4
+          }
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: curiosidade; arquétipo: personagem diante do vazio",
+      "background": {
+        "kind": "image",
+        "src": "episodes/silent-hill/imagens/capa_james.jpg"
+      },
+      "lines": [
+        {
+          "text": "ERA UM"
+        },
+        {
+          "text": "DEFEITO",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "SILENT HILL",
+        "scale": 0.8
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 165,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.06
+          ]
+        }
+      }
+    }
+  ]
+}

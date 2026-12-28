@@ -1,0 +1,1045 @@
+{
+ "slug": "super-el-nino-c02",
+ "title": "O elevador de peixe",
+ "formato": "documental",
+ "badge": "CIENCIA",
+ "arco": "investigacao",
+ "durationMs": 49500,
+ "audio": {
+  "narration": "episodes/super-el-nino-c02/audio/narration.mp3",
+  "captions": "episodes/super-el-nino-c02/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/super-el-nino-c02/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 1,
+   "title": "O elevador de peixe"
+  },
+  {
+   "id": "deserto",
+   "sceneType": "photo",
+   "startMs": 2100,
+   "endMs": 5600,
+   "image": "episodes/super-el-nino-c02/broll/olmos.jpg",
+   "credit": {
+    "title": "Desert al Districte d'Olmos des de la Panamericana Norte",
+    "author": "Pitxiquin",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Desert_al_Districte_d%27Olmos_des_de_la_Panamericana_Norte.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.4,
+    "y": 0.55,
+    "scale": 1.2
+   }
+  },
+  {
+   "id": "barcos",
+   "sceneType": "photo",
+   "startMs": 5600,
+   "endMs": 9200,
+   "image": "episodes/super-el-nino-c02/broll/pesca1.jpg",
+   "credit": {
+    "title": "Field of Boats (6786060942)",
+    "author": "Alex Proimos",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Field_of_Boats_(6786060942).jpg",
+    "year": "2012"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.45,
+    "y": 0.6,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "costa",
+   "sceneType": "photo",
+   "startMs": 9200,
+   "endMs": 12600,
+   "image": "episodes/super-el-nino-c02/broll/iss074e0315662.jpg",
+   "credit": {
+    "title": "Costa sul do Peru e deserto, vista da Estação Espacial",
+    "author": "NASA",
+    "source": "NASA",
+    "license": "Domínio público",
+    "url": "https://images.nasa.gov/details/iss074e0315662",
+    "year": "2026"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.6,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.75,
+    "scale": 1.3
+   }
+  },
+  {
+   "id": "elevador",
+   "sceneType": "maquette",
+   "startMs": 12600,
+   "endMs": 24900,
+   "camera": [
+    {
+     "atMs": 12300,
+     "position": [
+      -1.8,
+      2.0,
+      7.6
+     ],
+     "target": [
+      0.1,
+      1.3,
+      0
+     ]
+    },
+    {
+     "atMs": 25200,
+     "position": [
+      1.3,
+      1.9,
+      6.6
+     ],
+     "target": [
+      0.1,
+      1.3,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      1.5,
+      2.6,
+      2.0
+     ],
+     "position": [
+      -1.9,
+      1.32,
+      -0.3
+     ],
+     "color": "#B08B5A"
+    },
+    {
+     "type": "block",
+     "size": [
+      3.8,
+      1.5,
+      1.8
+     ],
+     "position": [
+      0.75,
+      0.77,
+      -0.3
+     ],
+     "color": "#1D4E73"
+    },
+    {
+     "type": "block",
+     "size": [
+      3.8,
+      0.22,
+      1.84
+     ],
+     "position": [
+      0.75,
+      1.63,
+      -0.3
+     ],
+     "color": "#3E9CCB",
+     "glow": 0.25
+    },
+    {
+     "type": "model",
+     "model": "lp.fish",
+     "position": [
+      -0.9,
+      1.5,
+      0.5
+     ],
+     "height": 0.32,
+     "rotationY": 0.6,
+     "moves": [
+      {
+       "atMs": 19300,
+       "position": [
+        -0.9,
+        0.35,
+        0.5
+       ]
+      },
+      {
+       "atMs": 21700,
+       "position": [
+        -0.9,
+        1.5,
+        0.5
+       ]
+      },
+      {
+       "atMs": 32300,
+       "position": [
+        -0.9,
+        1.5,
+        0.5
+       ]
+      },
+      {
+       "atMs": 34500,
+       "position": [
+        -0.9,
+        0.1,
+        0.5
+       ]
+      }
+     ],
+     "fromMs": 19300,
+     "untilMs": 35300
+    },
+    {
+     "type": "model",
+     "model": "lp.fish",
+     "position": [
+      -0.35,
+      1.25,
+      0.75
+     ],
+     "height": 0.28,
+     "rotationY": 0.2,
+     "moves": [
+      {
+       "atMs": 19300,
+       "position": [
+        -0.35,
+        0.35,
+        0.75
+       ]
+      },
+      {
+       "atMs": 21700,
+       "position": [
+        -0.35,
+        1.25,
+        0.75
+       ]
+      },
+      {
+       "atMs": 32300,
+       "position": [
+        -0.35,
+        1.25,
+        0.75
+       ]
+      },
+      {
+       "atMs": 34500,
+       "position": [
+        -0.35,
+        0.1,
+        0.75
+       ]
+      }
+     ],
+     "fromMs": 19300,
+     "untilMs": 35300
+    },
+    {
+     "type": "model",
+     "model": "lp.fish",
+     "position": [
+      0.2,
+      1.6,
+      0.6
+     ],
+     "height": 0.3,
+     "rotationY": -0.4,
+     "moves": [
+      {
+       "atMs": 19300,
+       "position": [
+        0.2,
+        0.35,
+        0.6
+       ]
+      },
+      {
+       "atMs": 21700,
+       "position": [
+        0.2,
+        1.6,
+        0.6
+       ]
+      },
+      {
+       "atMs": 32300,
+       "position": [
+        0.2,
+        1.6,
+        0.6
+       ]
+      },
+      {
+       "atMs": 34500,
+       "position": [
+        0.2,
+        0.1,
+        0.6
+       ]
+      }
+     ],
+     "fromMs": 19300,
+     "untilMs": 35300
+    },
+    {
+     "type": "model",
+     "model": "lp.fish",
+     "position": [
+      0.55,
+      1.2,
+      0.8
+     ],
+     "height": 0.26,
+     "rotationY": 0.3,
+     "moves": [
+      {
+       "atMs": 19300,
+       "position": [
+        0.55,
+        0.35,
+        0.8
+       ]
+      },
+      {
+       "atMs": 21700,
+       "position": [
+        0.55,
+        1.2,
+        0.8
+       ]
+      },
+      {
+       "atMs": 32300,
+       "position": [
+        0.55,
+        1.2,
+        0.8
+       ]
+      },
+      {
+       "atMs": 34500,
+       "position": [
+        0.55,
+        0.1,
+        0.8
+       ]
+      }
+     ],
+     "fromMs": 19300,
+     "untilMs": 35300
+    },
+    {
+     "type": "fan",
+     "position": [
+      -1.9,
+      2.62,
+      -0.2
+     ],
+     "scale": 0.7,
+     "rotationY": 1.5707963267948966,
+     "power": [
+      {
+       "atMs": 1900,
+       "value": 1
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0,
+      0
+     ],
+     "position": [
+      -0.7,
+      0.2,
+      0.75
+     ],
+     "color": "#9BE2FF",
+     "shape": "sphere",
+     "glow": 1.4,
+     "moves": [
+      {
+       "atMs": 16300,
+       "position": [
+        -0.7,
+        0.15,
+        0.75
+       ]
+      },
+      {
+       "atMs": 19100,
+       "position": [
+        -0.7,
+        1.7,
+        0.75
+       ]
+      }
+     ],
+     "fromMs": 16300
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0,
+      0
+     ],
+     "position": [
+      -0.35,
+      0.2,
+      0.75
+     ],
+     "color": "#9BE2FF",
+     "shape": "sphere",
+     "glow": 1.4,
+     "moves": [
+      {
+       "atMs": 16550,
+       "position": [
+        -0.35,
+        0.15,
+        0.75
+       ]
+      },
+      {
+       "atMs": 19350,
+       "position": [
+        -0.35,
+        1.7,
+        0.75
+       ]
+      }
+     ],
+     "fromMs": 16300
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0,
+      0
+     ],
+     "position": [
+      0.0,
+      0.2,
+      0.75
+     ],
+     "color": "#9BE2FF",
+     "shape": "sphere",
+     "glow": 1.4,
+     "moves": [
+      {
+       "atMs": 16800,
+       "position": [
+        0.0,
+        0.15,
+        0.75
+       ]
+      },
+      {
+       "atMs": 19600,
+       "position": [
+        0.0,
+        1.7,
+        0.75
+       ]
+      }
+     ],
+     "fromMs": 16300
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0,
+      0
+     ],
+     "position": [
+      0.34999999999999987,
+      0.2,
+      0.75
+     ],
+     "color": "#9BE2FF",
+     "shape": "sphere",
+     "glow": 1.4,
+     "moves": [
+      {
+       "atMs": 17050,
+       "position": [
+        0.34999999999999987,
+        0.15,
+        0.75
+       ]
+      },
+      {
+       "atMs": 19850,
+       "position": [
+        0.34999999999999987,
+        1.7,
+        0.75
+       ]
+      }
+     ],
+     "fromMs": 16300
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0,
+      0
+     ],
+     "position": [
+      0.7,
+      0.2,
+      0.75
+     ],
+     "color": "#9BE2FF",
+     "shape": "sphere",
+     "glow": 1.4,
+     "moves": [
+      {
+       "atMs": 17300,
+       "position": [
+        0.7,
+        0.15,
+        0.75
+       ]
+      },
+      {
+       "atMs": 20100,
+       "position": [
+        0.7,
+        1.7,
+        0.75
+       ]
+      }
+     ],
+     "fromMs": 16300
+    },
+    {
+     "type": "block",
+     "size": [
+      0.07,
+      0,
+      0
+     ],
+     "position": [
+      1.05,
+      0.2,
+      0.75
+     ],
+     "color": "#9BE2FF",
+     "shape": "sphere",
+     "glow": 1.4,
+     "moves": [
+      {
+       "atMs": 17550,
+       "position": [
+        1.05,
+        0.15,
+        0.75
+       ]
+      },
+      {
+       "atMs": 20350,
+       "position": [
+        1.05,
+        1.7,
+        0.75
+       ]
+      }
+     ],
+     "fromMs": 16300
+    },
+    {
+     "type": "panel",
+     "text": "ÁGUA FRIA",
+     "position": [
+      0.9,
+      0.42,
+      0.72
+     ],
+     "width": 1.5,
+     "height": 0.34,
+     "px": 33,
+     "background": "#123A57",
+     "border": true,
+     "glow": 0.5
+    }
+   ],
+   "base": {
+    "radius": 3.0,
+    "color": "#242A33"
+   },
+   "mood": {
+    "ambient": 0.45,
+    "focus": [
+     0,
+     1.1,
+     0
+    ],
+    "angle": 0.62
+   },
+   "fov": 31,
+   "blur": 1.2,
+   "reconstruction": true
+  },
+  {
+   "id": "pescador",
+   "sceneType": "photo",
+   "startMs": 24900,
+   "endMs": 27500,
+   "image": "episodes/super-el-nino-c02/broll/rede.jpg",
+   "credit": {
+    "title": "Manual Labour on the Wharf (6785646334)",
+    "author": "Alex Proimos",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Manual_Labour_on_the_Wharf_(6785646334).jpg",
+    "year": "2012"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.4,
+    "y": 0.4,
+    "scale": 1.25
+   }
+  },
+  {
+   "id": "natal",
+   "sceneType": "motion",
+   "startMs": 27500,
+   "endMs": 32300,
+   "background": "papel",
+   "layers": [
+    {
+     "piece": "CartaoData",
+     "props": {
+      "semana": "Natal",
+      "dia": "25",
+      "mes": "Dez",
+      "abreMs": 900
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.8
+    }
+   ],
+   "enter": {
+    "type": "cobre:liquido"
+   }
+  },
+  {
+   "id": "parou",
+   "sceneType": "maquette",
+   "startMs": 32300,
+   "endMs": 35900,
+   "camera": [
+    {
+     "atMs": 32000,
+     "position": [
+      1.6,
+      1.8,
+      7.4
+     ],
+     "target": [
+      0.1,
+      1.25,
+      0
+     ]
+    },
+    {
+     "atMs": 36200,
+     "position": [
+      -0.8,
+      1.7,
+      6.4
+     ],
+     "target": [
+      0.1,
+      1.25,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      1.5,
+      2.6,
+      2.0
+     ],
+     "position": [
+      -1.9,
+      1.32,
+      -0.3
+     ],
+     "color": "#B08B5A"
+    },
+    {
+     "type": "block",
+     "size": [
+      3.8,
+      1.5,
+      1.8
+     ],
+     "position": [
+      0.75,
+      0.77,
+      -0.3
+     ],
+     "color": "#7A3B2A"
+    },
+    {
+     "type": "block",
+     "size": [
+      3.8,
+      0.22,
+      1.84
+     ],
+     "position": [
+      0.75,
+      1.63,
+      -0.3
+     ],
+     "color": "#E8623A",
+     "glow": 0.5
+    },
+    {
+     "type": "fan",
+     "position": [
+      -1.9,
+      2.62,
+      -0.2
+     ],
+     "scale": 0.7,
+     "rotationY": 1.5707963267948966,
+     "power": [
+      {
+       "atMs": 29900,
+       "value": 0.5
+      },
+      {
+       "atMs": 32500,
+       "value": 0
+      }
+     ]
+    },
+    {
+     "type": "panel",
+     "text": "ELEVADOR PARADO",
+     "position": [
+      0.9,
+      0.8,
+      0.72
+     ],
+     "width": 2.2,
+     "height": 0.4,
+     "px": 47,
+     "background": "#8E2B2B",
+     "border": true,
+     "glow": 0.5,
+     "fromMs": 32500
+    },
+    {
+     "type": "host",
+     "variant": "explorador",
+     "position": [
+      0.9,
+      1.74,
+      0.1
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "parado"
+      },
+      {
+       "atMs": 34300,
+       "pose": "em_panico"
+      }
+     ],
+     "scale": 0.62,
+     "lit": 0.16
+    }
+   ],
+   "base": {
+    "radius": 3.0,
+    "color": "#33261C"
+   },
+   "mood": {
+    "ambient": 0.42,
+    "key": "#FFD0A0",
+    "focus": [
+     0,
+     1.1,
+     0
+    ],
+    "angle": 0.62
+   },
+   "fov": 31,
+   "blur": 1.2,
+   "reconstruction": true
+  },
+  {
+   "id": "nome",
+   "sceneType": "photo",
+   "startMs": 35900,
+   "endMs": 40200,
+   "image": "episodes/super-el-nino-c02/broll/chapeu.jpg",
+   "credit": {
+    "title": "The Cane Hat (7005060502)",
+    "author": "Alex Proimos",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Cane_Hat_(7005060502).jpg",
+    "year": "2012"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.45,
+    "y": 0.35,
+    "scale": 1.3
+   }
+  },
+  {
+   "id": "menino",
+   "sceneType": "motion",
+   "startMs": 40200,
+   "endMs": 44300,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Rolagem",
+     "props": {
+      "valores": [
+       "MENINO",
+       "EL NIÑO"
+      ],
+      "em": [
+       0,
+       2000
+      ],
+      "rotulo": "o nome da água quente",
+      "tamanho": 340,
+      "cor": "#E8623A"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.1
+    }
+   ],
+   "enter": {
+    "type": "cobre:circulos"
+   }
+  },
+  {
+   "id": "ponta",
+   "sceneType": "globe",
+   "startMs": 44300,
+   "endMs": 49500,
+   "camera": [
+    {
+     "atMs": 44100,
+     "lon": -82,
+     "lat": -7,
+     "alt": 0.5,
+     "tilt": 0.3
+    },
+    {
+     "atMs": 49600,
+     "lon": -130,
+     "lat": -2,
+     "alt": 2.4,
+     "tilt": 0
+    }
+   ],
+   "sun": [
+    {
+     "atMs": 0,
+     "lon": -130,
+     "lat": 0
+    }
+   ],
+   "clouds": [
+    {
+     "atMs": 1900,
+     "value": 0.3
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 2300,
+   "endMs": 5400,
+   "text": "Costa do Peru",
+   "size": 52
+  },
+  {
+   "startMs": 5900,
+   "endMs": 9000,
+   "text": "Um dos mares mais cheios",
+   "eyebrow": "Ancón, Peru",
+   "size": 42
+  },
+  {
+   "startMs": 9700,
+   "endMs": 12400,
+   "text": "Água gelada",
+   "eyebrow": "O deserto e o mar, do espaço",
+   "color": "secondary",
+   "size": 50
+  },
+  {
+   "startMs": 13100,
+   "endMs": 16100,
+   "text": "O vento empurra",
+   "position": "top",
+   "size": 40
+  },
+  {
+   "startMs": 16900,
+   "endMs": 21500,
+   "text": "Água fria sobe",
+   "position": "top",
+   "size": 40
+  },
+  {
+   "startMs": 21900,
+   "endMs": 24700,
+   "text": "Elevador de comida",
+   "position": "top",
+   "size": 40
+  },
+  {
+   "startMs": 25200,
+   "endMs": 27300,
+   "text": "Atrás do peixe",
+   "size": 46
+  },
+  {
+   "startMs": 34200,
+   "endMs": 35800,
+   "text": "O peixe some",
+   "size": 40
+  },
+  {
+   "startMs": 36500,
+   "endMs": 39900,
+   "text": "O menino do Natal",
+   "size": 46
+  },
+  {
+   "startMs": 44900,
+   "endMs": 49200,
+   "text": "Um oceano inteiro",
+   "size": 48
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "vento",
+   "atMs": 2100,
+   "durationMs": 5000,
+   "volume": 0.7
+  },
+  {
+   "id": "vento",
+   "atMs": 12800,
+   "durationMs": 4000
+  },
+  {
+   "id": "clique",
+   "atMs": 16400
+  },
+  {
+   "id": "clique",
+   "atMs": 19300
+  },
+  {
+   "id": "impacto",
+   "atMs": 30700,
+   "volume": 0.6
+  },
+  {
+   "id": "impacto",
+   "atMs": 32600
+  },
+  {
+   "id": "impacto",
+   "atMs": 42200
+  },
+  {
+   "id": "subida",
+   "atMs": 46500,
+   "durationMs": 2000
+  },
+  {
+   "id": "passagem",
+   "atMs": 27250,
+   "volume": 0.8
+  },
+  {
+   "id": "passagem",
+   "atMs": 39950,
+   "volume": 0.8
+  }
+ ],
+ "overlays": [],
+ "sfx": []
+}

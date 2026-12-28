@@ -1,0 +1,59 @@
+{
+ "slug": "pompeia-familia",
+ "subject": "POMPEIA",
+ "videoTitle": "A família de Pompeia que não era uma família",
+ "promise": "gatilho: contradição; arquétipo: rosto real",
+ "storyboard": "episodes/pompeia-familia/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: contradição; arquétipo: rosto real",
+   "background": {
+    "kind": "image",
+    "src": "episodes/pompeia/imagens/capa_s_familia.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "MÃE?",
+     "color": "surface"
+    },
+    {
+     "text": "NÃO ERA!",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "O DNA DE POMPEIA"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "cientista",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

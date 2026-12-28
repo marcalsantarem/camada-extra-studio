@@ -1,0 +1,151 @@
+{
+  "slug": "cofre-sementes",
+  "subject": "cofre",
+  "videoTitle": "O cofre do fim do mundo já foi aberto",
+  "promise": "Quem mandou abrir o cofre que guarda as sementes do planeta.",
+  "storyboard": "episodes/cofre-sementes-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: mistério; arquétipo: lugar proibido e pergunta",
+      "background": {
+        "kind": "image",
+        "src": "episodes/cofre-sementes/imagens/capa_a.jpg"
+      },
+      "lines": [
+        {
+          "text": "QUEM"
+        },
+        {
+          "text": "ABRIU?",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "COFRE DO APOCALIPSE",
+        "scale": 0.8
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 195,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.06
+          ],
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "explorador",
+            "expression": "chocado",
+            "at": [
+              0.87,
+              0.98
+            ],
+            "height": 0.44,
+            "rotate": -4
+          }
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: identificação; arquétipo: bastidor real",
+      "background": {
+        "kind": "image",
+        "src": "episodes/cofre-sementes/imagens/capa_b.jpg"
+      },
+      "lines": [
+        {
+          "text": "TEM"
+        },
+        {
+          "text": "O BRASIL",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "COFRE DO APOCALIPSE",
+        "scale": 0.8
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 180,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.08
+          ],
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "explorador",
+            "expression": "chocado",
+            "at": [
+              0.84,
+              0.98
+            ],
+            "height": 0.56,
+            "rotate": -4
+          }
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: ameaça; arquétipo: lugar e desastre",
+      "background": {
+        "kind": "image",
+        "src": "episodes/cofre-sementes/imagens/capa_c.jpg"
+      },
+      "lines": [
+        {
+          "text": "ENTROU"
+        },
+        {
+          "text": "ÁGUA",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "COFRE DO APOCALIPSE",
+        "scale": 0.8
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 185,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.08
+          ],
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "cientista",
+            "expression": "chocado",
+            "at": [
+              0.88,
+              0.98
+            ],
+            "height": 0.5,
+            "rotate": -4
+          }
+        }
+      }
+    }
+  ]
+}

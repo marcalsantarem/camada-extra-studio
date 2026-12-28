@@ -1,0 +1,59 @@
+{
+ "slug": "mensagem-ao-espaco-apaixonada",
+ "subject": "ESPAÇO",
+ "videoTitle": "O cérebro apaixonado que foi para o espaço",
+ "promise": "gatilho: emoção; arquétipo: prova real",
+ "storyboard": "episodes/mensagem-ao-espaco-apaixonada/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: emoção; arquétipo: prova real",
+   "background": {
+    "kind": "image",
+    "src": "episodes/mensagem-ao-espaco/imagens/capa_s_apaixonada.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "AMOR",
+     "color": "surface"
+    },
+    {
+     "text": "NO ESPAÇO",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "GRAVADO NESTE DISCO"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "astronauta",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

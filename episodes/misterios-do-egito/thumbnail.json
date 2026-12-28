@@ -1,0 +1,117 @@
+{
+  "slug": "misterios-do-egito",
+  "subject": "pirâmide",
+  "videoTitle": "Tem um espaço escondido na pirâmide. Ninguém entrou",
+  "promise": "Onde fica o espaço vazio da Grande Pirâmide, como foi achado e por que ninguém abriu.",
+  "storyboard": "episodes/misterios-do-egito-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: curiosidade; arquétipo: corte de raio X (a sala dentro da pirâmide)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/misterios-do-egito/imagens/capa_piramide.jpg"
+      },
+      "lines": [
+        {
+          "text": "TEM ALGO"
+        },
+        {
+          "text": "AQUI",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "DENTRO DA PIRÂMIDE",
+        "scale": 0.5
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 140,
+          "maxWidth": 0.7,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.14
+          ]
+        }
+      }
+    },
+    {
+      "id": "b",
+      "subjectInImage": "o busto de Nefertiti diante da parede pintada da tumba",
+      "note": "gatilho: mistério; arquétipo: rosto real (Nefertiti)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/misterios-do-egito/imagens/capa_nefertiti.jpg"
+      },
+      "lines": [
+        {
+          "text": "CADÊ"
+        },
+        {
+          "text": "ELA?",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "A RAINHA SUMIU",
+        "scale": 0.62
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 170,
+          "maxWidth": 0.7,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.02
+          ]
+        }
+      }
+    },
+    {
+      "id": "c",
+      "subjectInImage": "as pirâmides de Gizé e a máscara de Tutancâmon",
+      "note": "gatilho: lista; arquétipo: ícones do assunto",
+      "background": {
+        "kind": "image",
+        "src": "episodes/misterios-do-egito/imagens/capa_mascara.jpg"
+      },
+      "lines": [
+        {
+          "text": "3 MISTÉRIOS"
+        },
+        {
+          "text": "EGITO",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "AINDA FECHADOS",
+        "scale": 0.62
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 122,
+          "maxWidth": 0.7,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.02
+          ]
+        }
+      }
+    }
+  ]
+}

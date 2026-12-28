@@ -146,3 +146,26 @@ Cuidados:
 Cenas desenhadas para os Shorts aprovados (`motion7.tsx`): `Navios`, `Palacio`, `Coroa`, `Xicara`, `Farol`, `Chuva`, `CapaChuva`, `Fosforo`, `Porta`, `Provavel`, `Invasao`.
 
 Exemplos em Short (41 s): `MotionZanzibar`, `MotionFarol`, `MotionEliza` e `MotionInvasores`, em `src/compositions/MotionShorts.tsx`. A voz sai de `python3 scripts/audio_pipeline.py motion-<nome> --duracao 41`.
+
+## Quinta leva: jornalismo
+
+Para o Short de notícia (`badge="NOTICIA"`). Modelo pronto: `episodes/ataque-cuba/build.py`.
+
+| Peça | Quando usar |
+|---|---|
+| `Plantao` | selo "NOTÍCIA" com data e hora da apuração; fica por cima do vídeo inteiro (`c.sobre`) |
+| `Manchete` | cartela que vira a página da história ("O que se sabe até agora", "E agora?") |
+| `Alvo` | imagem com mira e rótulo: onde foi, o que é; `fx`/`fy` apontam o lugar na imagem |
+| `Citacao` | rosto + frase dita + tarja com nome e cargo; `onde` diz de onde veio a frase |
+| `Versoes` | o que diz cada lado, um cartão por vez |
+| `FichaFatos` | fatos curtos que se somam (feridos, danos, mortes), cada um na palavra falada |
+| `NumeroNoticia` | um número grande que sobe até o valor |
+
+## Sexta leva: papelada
+
+Modelo: `episodes/guantanamo-aluguel/build.py`. As duas parecem registro verdadeiro: `reconstruction=True`.
+
+| Peça | Quando usar |
+|---|---|
+| `Cheque` | pagamento, dívida, aluguel; `datas` troca o ano com o valor parado; `carimbo` bate por cima |
+| `Gaveta` | o que ficou guardado ou esquecido; abre de `de` a `ate` e um cheque cai em cada instante de `caem` |

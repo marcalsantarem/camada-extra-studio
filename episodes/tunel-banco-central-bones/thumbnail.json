@@ -1,0 +1,55 @@
+{
+  "slug": "tunel-banco-central-bones",
+  "subject": "identidade falsa",
+  "videoTitle": "O aniversário falso que virou o dia do furto",
+  "promise": "A data da identidade falsa foi o dia do furto.",
+  "storyboard": "episodes/tunel-banco-central-bones/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: coincidência; arquétipo: prova com detalhe errado",
+      "background": {
+        "kind": "image",
+        "src": "episodes/tunel-banco-central/imagens/capa_bones.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1
+      },
+      "lines": [
+        {
+          "text": "PARABÉNS?",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "IDENTIDADE FALSA"
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.94,
+          "host": {
+            "variant": "detetive",
+            "display": "expression",
+            "expression": "desconfiado",
+            "at": [
+              0.5,
+              0.98
+            ],
+            "height": 0.28,
+            "outline": "surface",
+            "rotate": -4
+          },
+          "size": 185,
+          "textOffset": [
+            0,
+            0.05
+          ]
+        }
+      }
+    }
+  ]
+}

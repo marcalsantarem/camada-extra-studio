@@ -19,6 +19,7 @@ import json, math, re, unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+FOV_LONGO = 32  # campo de visão padrão da maquete
 # cores do cenário
 AMB, AZ, VERM, VERDE, OCRE, OURO = "#FFC46B", "#2B4A6B", "#8E2B2B", "#0F4A2C", "#8E5A1C", "#E9B949"
 MAD, PEDRA, CHAO, TINTA = "#6B4A2C", "#CFC6B4", "#2A313B", "#0D1117"
@@ -71,6 +72,52 @@ def valor(*k): return {"$": "valor", "chaves": [dict(atMs=int(a), valor=v) for a
 def _n(p): return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", p.lower()).encode("ascii", "ignore").decode())
 
 
+def neve(a, b, n=26, cor="#F4F8FF", w=1.6, h=3.4, z=(-1.2, 1.6), sem=1, r=.03):
+    """flocos (ou cinza, com outra cor) caindo de a até b (ms)"""
+    import random; g, o = random.Random(sem), []
+    for i in range(n):
+        x, zz, t0, y = g.uniform(-w, w), g.uniform(*z), g.uniform(0, 1), h * g.uniform(.5, 1)
+        o.append(bola(round(r * g.uniform(.7, 1.3), 3), [round(x, 2), round(h * (1 - t0 * .9), 2), round(zz, 2)], cor, moves=[dict(atMs=int(a), position=[round(x, 2), round(h * (1 - t0 * .7), 2), round(zz, 2)]), dict(atMs=int(b), position=[round(x + g.uniform(-.3, .3), 2), round(h * (1 - t0 * .7) - y, 2), round(zz, 2)])]))
+    return o
+
+
+def _vertical(camadas, q):
+    """peças de uma cena horizontal do longo refeitas para a tela em pé; q = quanto encolher os tempos (cena nova / cena antiga, no máx. 1)"""
+    def tempo(v, chave=""):
+        if isinstance(v, dict): return {k: tempo(x, k) for k, x in v.items()}
+        if isinstance(v, list): return [tempo(x, chave if chave in ("em", "trocas", "pisca") else "") for x in v]
+        return round(v * q) if isinstance(v, (int, float)) and not isinstance(v, bool) and (chave.endswith("Ms") or chave in ("em", "trocas", "pisca")) else v
+    out = []
+    for c in camadas:
+        c = tempo(c); p, n = c["props"], c["piece"]
+        cabe = lambda larg, alvo=600: c.update(scale=round(min(c["scale"], alvo / larg), 3))
+        if n == "Contador" and p["valor"] < 1000: c.update(piece="Rolagem", props=dict(valores=["0", str(p["valor"])], em=[0, 350], tamanho=230), scale=1.5, y=.46)
+        elif n == "Contador": p.pop("rotulo", None); p["largura"] = 520; c.update(scale=1.12, y=.47)
+        elif n == "RedeNeural": c.update(x=.5, y=.46, scale=.85); p.pop("saida", None)
+        elif n == "Baloes": p["largura"] = 470; p["corpo"] = 34; c.update(scale=1.3, y=min(c["y"], .47))
+        elif n == "Calendario": c["y"] = .46
+        elif n in ("AnelBrilho", "Rolagem", "Ampulheta", "Chave", "Relogio", "Balanca", "Barras3D", "Gente"): c["y"] = .46; cabe({"Gente": 560, "Balanca": 620}.get(n, 440), 620)
+        elif n == "Passos": cabe(520, 610); c["y"] = .46
+        elif n == "ListaRiscada": cabe(p.get("largura", 560), 610); c["y"] = .46
+        elif n == "Dossie": c["y"] = .57
+        elif n == "LinhaDoTempo": c.update(scale=.74, y=.5)
+        elif n == "Espectro": p["largura"] = 460; p["barras"] = 28; c.update(y=.46)
+        elif n == "Batimento": p["largura"] = 480
+        elif n == "ArrastaPalavra" and len(p["cifra"]) > 9:
+            k = max(len(p["palavra"]) + max(x["casa"] for x in p["paradas"]), 8); p["largura"] = round(p.get("largura", 1100) * k / len(p["cifra"])); p["cifra"] = p["cifra"][:k]; cabe(p["largura"], 640)
+        elif n == "Fluxo":
+            nos = p["nos"]
+            if p.get("largura", 860) > 560 and len({x["y"] for x in nos}) == 1:
+                for i, x in enumerate(sorted(nos, key=lambda x: x["x"])): x.update(x=230, y=60 + i * 135)
+                p.update(largura=460, altura=120 + (len(nos) - 1) * 135); c.update(scale=1.15, y=.46)
+            else: cabe(p.get("largura", 860), 660)
+        elif n == "FotoImpressa": cabe(p["largura"], 560); c["x"] = .5
+        elif n in ("Terminal", "Editor", "Janela"): cabe(p.get("largura", 820), 660); c["x"] = .5
+        if n == "Rolagem" and len(p.get("rotulo") or "") > 14: p.pop("rotulo"); c.update(scale=1.9)  # o texto do alto diz o resto
+        out.append(c)
+    return out
+
+
 class Short:
     """Junta cenas (sc), textos (tx) e sons (so) e grava episodes/<slug>/storyboard.json.
 
@@ -85,7 +132,8 @@ class Short:
         s.fala = json.loads((ROOT / s.p / "audio/captions.json").read_text())
         if longo and (ROOT / f"episodes/{longo}/creditos.json").exists():
             s.herdadas = True
-            s.fotos = {k: dict(v, file=f"episodes/{longo}/imagens/{k}.jpg") for k, v in json.loads((ROOT / f"episodes/{longo}/creditos.json").read_text()).items()}
+            filme = lambda k: {"video": f"episodes/{longo}/imagens/{k}.mp4"} if (ROOT / f"episodes/{longo}/imagens/{k}.mp4").exists() else {}
+            s.fotos = {k: dict(v, file=f"episodes/{longo}/imagens/{k}.jpg", **filme(k)) for k, v in json.loads((ROOT / f"episodes/{longo}/creditos.json").read_text()).items()}
         else:
             s.herdadas, man = False, ROOT / s.p / "broll/manifest.json"
             s.fotos = {Path(k).stem: v for k, v in json.loads(man.read_text()).items()} if man.exists() else {}
@@ -95,6 +143,24 @@ class Short:
         achadas = [x for x in s.fala if _n(x["text"]) == _n(palavra)]
         if len(achadas) < n: raise SystemExit(f'{s.slug}: "{palavra}" ({n}ª vez) não está em captions.json')
         return achadas[n - 1]["endMs" if fim else "startMs"]
+    def e(s, frase, folga=130):
+        """fim da cena que está sendo montada: `folga` ms antes da próxima vez que a frase (uma ou mais palavras) é dita"""
+        p = [_n(x) for x in frase.split()]
+        w = [(_n(q), x["startMs"]) for x in s.fala for q in x["text"].split()]
+        for i, (_, a) in enumerate(w):
+            if a - folga > s.ini() + 350 and [q for q, _ in w[i:i + len(p)]] == p: return a - folga
+        raise SystemExit(f'{s.slug}: "{frase}" não é dita depois de {s.ini()} ms')
+    def fim(s, resto=1300): return s.fala[-1]["endMs"] + resto
+    def tit(s, *itens):
+        """textos do alto, um por cena: (id da cena, texto[, eyebrow[, opções]]); entram 80 ms depois do corte e saem 120 ms antes do próximo"""
+        cenas = {x["id"]: x for x in s.sc}
+        for i, t, *r in itens:
+            x = cenas[i]; k = dict(r[1]) if len(r) > 1 else {}
+            s.tx.append(topo(x["startMs"] + (0 if x["startMs"] == 0 else 80), x["endMs"] - 120, t, **({"eyebrow": r[0]} if r and r[0] else {}), **{"size": 58 if len(t) <= 14 else 50 if len(t) <= 20 else 44, **k}))
+    def sons(s, *itens):
+        """(som, id da cena[, atraso ms])"""
+        cenas = {x["id"]: x for x in s.sc}
+        for i, q, *d in itens: s.so.append(S(i, cenas[q]["startMs"] + (d[0] if d else 0)))
     def ini(s): return s.sc[-1]["endMs"] if s.sc else 0
     def r(s, palavra, n=1, fim=False):
         """igual a t(), mas contado do começo da cena que está sendo montada (para os tempos dentro das peças)"""
@@ -111,6 +177,54 @@ class Short:
         d = s._img(f)
         if s.fotos[f].get("video") and "video" not in k: k["video"] = dict(src=s.fotos[f]["video"])
         s.add(i, b, "photo", **d, **{"from": dict(zip("xy", de), scale=de[2]), "to": dict(zip("xy", ate), scale=ate[2])}, **k)
+    def filme(s, i, b, f, de=(.5, .5, 1.02), ate=(.5, .5, 1.1), desde=0, corta=0, **k):
+        """filme herdado do longo (imagens/<f>.mp4); desacelera sozinho quando o trecho é mais curto que a cena"""
+        dur = json.loads((ROOT / f"episodes/{s.longo}/filmes.json").read_text())[f]
+        s.foto(i, b, f, de, ate, video=dict(src=s.fotos[f]["video"], fromSec=desde, playbackRate=round(max(.25, min(1, (dur - desde - corta) / ((b - s.ini()) / 1000 + .8))), 3)), **k)
+    def reusa(s, i, b, ref, w=3.2, alvo=None, lado=None, alto=None, zoom=.88, fov=38, extra=(), sem=None, corte=(0, 1), alt=1.5, desvio=(0, 0), poe=None, **k):
+        """cena do longo ("c07:tropa") reenquadrada na vertical, com os tempos esticados para a cena nova.
+        w = largura visível em unidades (até 1: fração da largura que se via no longo, e aí o ângulo e a altura da câmera também vêm de lá); desvio = (lon, lat) somados à câmera do globo; alvo = ponto do meio; lado = giro da câmera no começo e no fim (rad);
+        corte = trecho aproveitado da cena original (0 a 1); sem = função que descarta objetos; extra = objetos a mais; poe = {"host" ou texto da placa: (x, y, z)} muda de lugar (None mantém o eixo)"""
+        cap, nome = ref.split(":")
+        o = next((x for x in json.loads((ROOT / f"episodes/{s.longo}-{cap}/storyboard.json").read_text())["scenes"] if x["id"] == nome), None)
+        if not o: raise SystemExit(f"{s.slug}: cena {ref} não existe")
+        a0, d0 = o["startMs"] + corte[0] * (o["endMs"] - o["startMs"]), (corte[1] - corte[0]) * (o["endMs"] - o["startMs"])
+        a1, d1 = s.ini(), b - s.ini()
+        def novo(v):
+            if isinstance(v, dict): return {q: (max(0, round(a1 + (x - a0) * d1 / d0)) if q in ("atMs", "fromMs", "untilMs", "startMs", "endMs") and isinstance(x, (int, float)) else novo(x)) for q, x in v.items()}
+            if isinstance(v, list): return [novo(x) for x in v]
+            if isinstance(v, str) and re.match(rf"episodes/{s.longo}-c\d\d/broll/", v): return f"episodes/{s.longo}/imagens/" + v.split("/")[-1]
+            return v
+        tipo = o["sceneType"]
+        n = {q: (x if tipo == "motion" else novo(x)) for q, x in o.items() if q not in ("id", "sceneType", "startMs", "endMs", "enter")}
+        if tipo == "motion": 
+            n = json.loads(re.sub(rf"episodes/{s.longo}-c\d\d/broll/", f"episodes/{s.longo}/imagens/", json.dumps(n)))
+            n["layers"] = _vertical(n["layers"], min(1, d1 / d0))
+        for f in {Path(m).stem for m in re.findall(rf"episodes/{s.longo}/imagens/[\w-]+\.jpg", json.dumps(n))}: s.usadas[f] = s.fotos[f]
+        if tipo == "globe":
+            for q in n["camera"]: q["alt"] = round(q["alt"] * alt, 3); q["lon"] = round(q["lon"] + desvio[0], 2); q["lat"] = round(q["lat"] + desvio[1], 2)
+            for q in n.get("pins", []):  # rótulo sempre virado para dentro da tela
+                q["size"] = max(30, q.get("size", 0)); q["side"] = "left" if q["at"][0] > sum(z["lon"] for z in n["camera"][-2:]) / 2 + 1 else "right"
+        if tipo == "maquette":
+            if sem: n["objects"] = [x for x in n["objects"] if not sem(x)]
+            for q, novo_ in (poe or {}).items():
+                for x in n["objects"]:
+                    if q not in (x["type"], x.get("text")): continue
+                    d_ = [(b_ - a_) if b_ is not None else 0 for a_, b_ in zip(x["position"], novo_)]
+                    for y in [x, *x.get("moves", [])]: y["position"] = [round(a_ + b_, 3) for a_, b_ in zip(y["position"], d_)]
+            n["objects"] += list(extra)
+            if w <= 1: q = n["camera"][-1]; w = round(w * 2 * math.dist(q["position"], q["target"]) * math.tan(math.radians(n.get("fov", FOV_LONGO) / 2)) * 16 / 9, 2); v = [x - y for x, y in zip(q["position"], q["target"])]; g = math.atan2(v[0], v[2]); lado = lado or (g - .16, g + .12); alto = alto if alto is not None else max(.1, min(1.2, v[1] / math.hypot(v[0], v[2])))
+            lado, alto = lado or (-.22, .16), .2 if alto is None else alto
+            t = list(alvo or n["camera"][-1]["target"]); d = w / (2 * math.tan(math.radians(fov / 2)) * .5625); t[1] = round(t[1] - .1 * w, 3)
+            pos = lambda g, e: [round(t[0] + d * e * math.sin(g), 3), round(t[1] + d * e * alto, 3), round(t[2] + d * e * math.cos(g), 3)]
+            n["camera"], n["fov"] = cam(a1, b, pos(lado[0], 1), pos(lado[1], zoom), t), fov
+        s.add(i, b, tipo, **{**n, **k})
+    def fecho(s, a, texto=None):
+        """últimos instantes: data do vídeo completo (vale antes e depois da estreia)"""
+        from datetime import datetime, timedelta
+        d = datetime.fromisoformat(json.loads((ROOT / f"episodes/{s.longo}/publish.json").read_text())["publishAt"].replace("Z", "+00:00")) - timedelta(hours=3)
+        mes = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()[d.month - 1]
+        s.tx.append(topo(a, s.sc[-1]["endMs"], texto or f"{d.day}{'º' if d.day == 1 else ''} de {mes}", eyebrow="Vídeo completo", size=56))
     def pag(s, i, b, f, p, q, t, u=None, **k): s.add(i, b, "page", **s._img(f), camera=cam(s.ini(), b, p, q, t, u), **k)
     def globo(s, i, b, camera, sol, **k):
         s.add(i, b, "globe", camera=camera, sun=[dict(atMs=x[2] if len(x) > 2 else 0, lon=x[0], lat=x[1]) for x in (sol if isinstance(sol, list) else [sol])], **k)

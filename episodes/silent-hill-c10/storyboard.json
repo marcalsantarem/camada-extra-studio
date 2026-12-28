@@ -1,0 +1,1596 @@
+{
+ "slug": "silent-hill-c10",
+ "title": "Duas letras",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 86500,
+ "audio": {
+  "narration": "episodes/silent-hill-c10/audio/narration.mp3",
+  "captions": "episodes/silent-hill-c10/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/silent-hill-c10/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "alreadyPaid": [
+   1,
+   2
+  ],
+  "pay": [
+   {
+    "layer": 3,
+    "atMs": 69900
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 3,
+   "title": "Duas letras"
+  },
+  {
+   "id": "pt",
+   "sceneType": "photo",
+   "startMs": 2100,
+   "endMs": 4600,
+   "image": "episodes/silent-hill-c10/broll/pta3.jpg",
+   "credit": {
+    "title": "P.T. (2014), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.48,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "corredor",
+   "sceneType": "photo",
+   "startMs": 4600,
+   "endMs": 8000,
+   "image": "episodes/silent-hill-c10/broll/pta2.jpg",
+   "credit": {
+    "title": "P.T. (2014), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.48,
+    "scale": 1.4
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "volta",
+   "sceneType": "maquette",
+   "startMs": 8000,
+   "endMs": 14900,
+   "camera": [
+    {
+     "atMs": 7700,
+     "position": [
+      -1.6,
+      5.6,
+      5.2
+     ],
+     "target": [
+      0.35,
+      0.3,
+      0.35
+     ]
+    },
+    {
+     "atMs": 15200,
+     "position": [
+      0.5,
+      5.2,
+      4.9
+     ],
+     "target": [
+      0.35,
+      0.3,
+      0.35
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      4.6,
+      1.0,
+      0.08
+     ],
+     "position": [
+      0,
+      0.52,
+      -1.2
+     ],
+     "color": "#B9AD94"
+    },
+    {
+     "type": "block",
+     "size": [
+      3.5,
+      1.0,
+      0.08
+     ],
+     "position": [
+      -0.55,
+      0.52,
+      -0.1
+     ],
+     "color": "#B9AD94"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.08,
+      1.0,
+      3.2
+     ],
+     "position": [
+      2.3,
+      0.52,
+      0.4
+     ],
+     "color": "#B9AD94"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.08,
+      1.0,
+      2.1
+     ],
+     "position": [
+      1.2,
+      0.52,
+      0.95
+     ],
+     "color": "#B9AD94"
+    },
+    {
+     "type": "block",
+     "size": [
+      4.6,
+      0.04,
+      1.1
+     ],
+     "position": [
+      0,
+      0.05,
+      -0.65
+     ],
+     "color": "#5E3A2C"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.1,
+      0.04,
+      2.1
+     ],
+     "position": [
+      1.75,
+      0.05,
+      0.95
+     ],
+     "color": "#5E3A2C"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.08,
+      0.9,
+      0.9
+     ],
+     "position": [
+      -2.28,
+      0.48,
+      -0.65
+     ],
+     "color": "#7FA3C8",
+     "glow": 0.4
+    },
+    {
+     "type": "block",
+     "size": [
+      0.95,
+      0.9,
+      0.08
+     ],
+     "position": [
+      1.75,
+      0.48,
+      1.98
+     ],
+     "color": "#FF5A3A",
+     "glow": 0.4
+    },
+    {
+     "type": "host",
+     "variant": "padrao",
+     "position": [
+      -2.0,
+      0.02,
+      -0.65
+     ],
+     "poses": [
+      {
+       "atMs": 1900,
+       "pose": "parado"
+      }
+     ],
+     "scale": 0.62,
+     "lit": 0.6,
+     "moves": [
+      {
+       "atMs": 8100,
+       "position": [
+        -2.0,
+        0.02,
+        -0.65
+       ]
+      },
+      {
+       "atMs": 9900,
+       "position": [
+        1.75,
+        0.02,
+        -0.65
+       ]
+      },
+      {
+       "atMs": 11100,
+       "position": [
+        1.75,
+        0.02,
+        1.7
+       ]
+      },
+      {
+       "atMs": 11150,
+       "position": [
+        -2.0,
+        0.02,
+        -0.65
+       ]
+      },
+      {
+       "atMs": 12900,
+       "position": [
+        1.75,
+        0.02,
+        -0.65
+       ]
+      },
+      {
+       "atMs": 14100,
+       "position": [
+        1.75,
+        0.02,
+        1.7
+       ]
+      },
+      {
+       "atMs": 14150,
+       "position": [
+        -2.0,
+        0.02,
+        -0.65
+       ]
+      },
+      {
+       "atMs": 14900,
+       "position": [
+        -0.6,
+        0.02,
+        -0.65
+       ]
+      }
+     ]
+    },
+    {
+     "type": "light",
+     "position": [
+      0,
+      1.8,
+      -0.6
+     ],
+     "color": "#FFE2A8",
+     "intensity": 7,
+     "distance": 4
+    },
+    {
+     "type": "light",
+     "position": [
+      1.75,
+      1.6,
+      1.2
+     ],
+     "color": "#FF7A5A",
+     "intensity": 6,
+     "distance": 3
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6,
+     5
+    ],
+    "color": "#26242A"
+   },
+   "mood": {
+    "key": "#FFC98A",
+    "rim": "#8FA6E0",
+    "background": "#0F0B0A",
+    "ambient": 0.9,
+    "angle": 0.75,
+    "beam": 0.08,
+    "focus": [
+     0,
+     0.3,
+     0.2
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "semarma",
+   "sceneType": "photo",
+   "startMs": 14900,
+   "endMs": 18100,
+   "image": "episodes/silent-hill-c10/broll/ptb21.jpg",
+   "credit": {
+    "title": "P.T. (2014), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.42,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "radio",
+   "sceneType": "photo",
+   "startMs": 18100,
+   "endMs": 19700,
+   "image": "episodes/silent-hill-c10/broll/ptb12.jpg",
+   "credit": {
+    "title": "P.T. (2014), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.42,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.22
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "lisa",
+   "sceneType": "photo",
+   "startMs": 19700,
+   "endMs": 21800,
+   "image": "episodes/silent-hill-c10/broll/lisa35.jpg",
+   "credit": {
+    "title": "P.T. (2014), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "abriu",
+   "sceneType": "motion",
+   "startMs": 21800,
+   "endMs": 25700,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Terminal",
+     "props": {
+      "titulo": "por dentro do jogo",
+      "linhas": [
+       {
+        "texto": "$ mover camera para tras",
+        "emMs": 900
+       },
+       {
+        "texto": "✕ Lisa: 1 passo atras do jogador",
+        "emMs": 2500
+       }
+      ],
+      "largura": 820,
+      "altura": 330,
+      "corpo": 30
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.25
+    }
+   ],
+   "reconstruction": true
+  },
+  {
+   "id": "lanterna",
+   "sceneType": "photo",
+   "startMs": 25700,
+   "endMs": 28000,
+   "image": "episodes/silent-hill-c10/broll/ptb2.jpg",
+   "credit": {
+    "title": "P.T. (2014), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.42,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.22
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "atras",
+   "sceneType": "photo",
+   "startMs": 28000,
+   "endMs": 31600,
+   "image": "episodes/silent-hill-c10/broll/lisa36.jpg",
+   "credit": {
+    "title": "P.T. (2014), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.62,
+    "y": 0.42,
+    "scale": 1.7
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "semana",
+   "sceneType": "motion",
+   "startMs": 31600,
+   "endMs": 38300,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "ListaRiscada",
+     "props": {
+      "itens": [
+       {
+        "texto": "uma semana",
+        "emMs": 1800,
+        "riscaMs": 4400
+       },
+       {
+        "texto": "poucas horas",
+        "emMs": 4700
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.48,
+     "scale": 1.5
+    }
+   ]
+  },
+  {
+   "id": "segredo",
+   "sceneType": "photo",
+   "startMs": 38300,
+   "endMs": 41000,
+   "image": "episodes/silent-hill-c10/broll/pta6.jpg",
+   "credit": {
+    "title": "P.T. (2014), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.6,
+    "y": 0.45,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.4,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "sigla",
+   "sceneType": "motion",
+   "startMs": 41000,
+   "endMs": 43500,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Fluxo",
+     "props": {
+      "nos": [
+       {
+        "id": "a",
+        "x": 170,
+        "y": 110,
+        "texto": "P",
+        "emMs": 50,
+        "cor": "#E9B949"
+       },
+       {
+        "id": "b",
+        "x": 600,
+        "y": 110,
+        "texto": "playable · jogável",
+        "emMs": 400,
+        "cor": "#7FC8E8"
+       },
+       {
+        "id": "c",
+        "x": 170,
+        "y": 300,
+        "texto": "T",
+        "emMs": 50,
+        "cor": "#E9B949"
+       },
+       {
+        "id": "d",
+        "x": 600,
+        "y": 300,
+        "texto": "teaser · prévia",
+        "emMs": 800,
+        "cor": "#7FC8E8"
+       }
+      ],
+      "ligacoes": [
+       [
+        "a",
+        "b"
+       ],
+       [
+        "c",
+        "d"
+       ]
+      ],
+      "largura": 820,
+      "altura": 410
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.25
+    }
+   ]
+  },
+  {
+   "id": "kojima",
+   "sceneType": "photo",
+   "startMs": 43500,
+   "endMs": 47500,
+   "image": "episodes/silent-hill-c10/broll/kojima.jpg",
+   "credit": {
+    "title": "Hideo_Kojima_-_Tokyo_Game_Show_2011_(1)",
+    "author": "Nikita",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hideo_Kojima_-_Tokyo_Game_Show_2011_%281%29.jpg"
+   },
+   "from": {
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.75,
+    "y": 0.38,
+    "scale": 1.4
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "deltoro",
+   "sceneType": "photo",
+   "startMs": 47500,
+   "endMs": 49300,
+   "image": "episodes/silent-hill-c10/broll/deltoro.jpg",
+   "credit": {
+    "title": "SDCC_2015_-_Guillermo_del_Toro_(19544311400)",
+    "author": "Gage Skidmore from Peoria, AZ, United States of America",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:SDCC_2015_-_Guillermo_del_Toro_%2819544311400%29.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.35,
+    "scale": 1.25
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "milhao",
+   "sceneType": "motion",
+   "startMs": 49300,
+   "endMs": 53100,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Contador",
+     "props": {
+      "valor": 1000000,
+      "rotulo": "downloads",
+      "durMs": 2200,
+      "largura": 620
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.3
+    }
+   ]
+  },
+  {
+   "id": "acabou",
+   "sceneType": "photo",
+   "startMs": 53100,
+   "endMs": 56600,
+   "image": "episodes/silent-hill-c10/broll/pta8.jpg",
+   "credit": {
+    "title": "P.T. (2014), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.3
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.04
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "separa",
+   "sceneType": "photo",
+   "startMs": 56600,
+   "endMs": 60900,
+   "image": "episodes/silent-hill-c10/broll/kojima.jpg",
+   "credit": {
+    "title": "Hideo_Kojima_-_Tokyo_Game_Show_2011_(1)",
+    "author": "Nikita",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hideo_Kojima_-_Tokyo_Game_Show_2011_%281%29.jpg"
+   },
+   "from": {
+    "x": 0.35,
+    "y": 0.45,
+    "scale": 1.5
+   },
+   "to": {
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.1
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "loja",
+   "sceneType": "maquette",
+   "startMs": 60900,
+   "endMs": 66700,
+   "camera": [
+    {
+     "atMs": 60600,
+     "position": [
+      -1.7,
+      1.7,
+      6.0
+     ],
+     "target": [
+      0,
+      1.25,
+      0
+     ]
+    },
+    {
+     "atMs": 67000,
+     "position": [
+      0.2,
+      1.5,
+      4.8
+     ],
+     "target": [
+      0,
+      1.25,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      5.4,
+      0.08,
+      0.7
+     ],
+     "position": [
+      0,
+      0.5,
+      -0.4
+     ],
+     "color": "#8A6A4E"
+    },
+    {
+     "type": "block",
+     "size": [
+      5.4,
+      0.08,
+      0.7
+     ],
+     "position": [
+      0,
+      1.35,
+      -0.4
+     ],
+     "color": "#8A6A4E"
+    },
+    {
+     "type": "block",
+     "size": [
+      5.4,
+      0.08,
+      0.7
+     ],
+     "position": [
+      0,
+      2.2,
+      -0.4
+     ],
+     "color": "#8A6A4E"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.08,
+      2.4,
+      0.7
+     ],
+     "position": [
+      -2.7,
+      1.2,
+      -0.4
+     ],
+     "color": "#6B4E38"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.08,
+      2.4,
+      0.7
+     ],
+     "position": [
+      2.7,
+      1.2,
+      -0.4
+     ],
+     "color": "#6B4E38"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.58,
+      0.12
+     ],
+     "position": [
+      -2.3,
+      0.8400000000000001,
+      -0.3
+     ],
+     "color": "#4C8FD6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.58,
+      0.12
+     ],
+     "position": [
+      -1.79,
+      0.8400000000000001,
+      -0.3
+     ],
+     "color": "#F2C230"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.58,
+      0.12
+     ],
+     "position": [
+      -1.28,
+      0.8400000000000001,
+      -0.3
+     ],
+     "color": "#D3342B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.58,
+      0.12
+     ],
+     "position": [
+      -0.77,
+      0.8400000000000001,
+      -0.3
+     ],
+     "color": "#8E5CFF"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.58,
+      0.12
+     ],
+     "position": [
+      -0.26,
+      0.8400000000000001,
+      -0.3
+     ],
+     "color": "#3FA35B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.58,
+      0.12
+     ],
+     "position": [
+      0.25,
+      0.8400000000000001,
+      -0.3
+     ],
+     "color": "#4C8FD6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.58,
+      0.12
+     ],
+     "position": [
+      0.76,
+      0.8400000000000001,
+      -0.3
+     ],
+     "color": "#F2C230"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.58,
+      0.12
+     ],
+     "position": [
+      1.27,
+      0.8400000000000001,
+      -0.3
+     ],
+     "color": "#D3342B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.58,
+      0.12
+     ],
+     "position": [
+      1.78,
+      0.8400000000000001,
+      -0.3
+     ],
+     "color": "#8E5CFF"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.58,
+      0.12
+     ],
+     "position": [
+      2.29,
+      0.8400000000000001,
+      -0.3
+     ],
+     "color": "#3FA35B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.58,
+      0.12
+     ],
+     "position": [
+      -2.3,
+      1.6900000000000002,
+      -0.3
+     ],
+     "color": "#D3342B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.58,
+      0.12
+     ],
+     "position": [
+      -1.79,
+      1.6900000000000002,
+      -0.3
+     ],
+     "color": "#8E5CFF"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.58,
+      0.12
+     ],
+     "position": [
+      -1.28,
+      1.6900000000000002,
+      -0.3
+     ],
+     "color": "#3FA35B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.58,
+      0.12
+     ],
+     "position": [
+      -0.77,
+      1.6900000000000002,
+      -0.3
+     ],
+     "color": "#4C8FD6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.58,
+      0.12
+     ],
+     "position": [
+      0.76,
+      1.6900000000000002,
+      -0.3
+     ],
+     "color": "#8E5CFF"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.58,
+      0.12
+     ],
+     "position": [
+      1.27,
+      1.6900000000000002,
+      -0.3
+     ],
+     "color": "#3FA35B"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.58,
+      0.12
+     ],
+     "position": [
+      1.78,
+      1.6900000000000002,
+      -0.3
+     ],
+     "color": "#4C8FD6"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.42,
+      0.58,
+      0.12
+     ],
+     "position": [
+      2.29,
+      1.6900000000000002,
+      -0.3
+     ],
+     "color": "#F2C230"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.75,
+      0.7,
+      0.16
+     ],
+     "position": [
+      0,
+      1.75,
+      -0.28
+     ],
+     "color": "#17181C",
+     "moves": [
+      {
+       "atMs": 61500,
+       "position": [
+        0,
+        1.75,
+        -0.28
+       ]
+      },
+      {
+       "atMs": 62000,
+       "position": [
+        0,
+        1.75,
+        0.41999999999999993
+       ]
+      },
+      {
+       "atMs": 62800,
+       "position": [
+        0,
+        0.25,
+        0.62
+       ]
+      },
+      {
+       "atMs": 63000,
+       "position": [
+        0,
+        -1.15,
+        0.62
+       ]
+      }
+     ]
+    },
+    {
+     "type": "panel",
+     "text": "P.T.",
+     "position": [
+      0,
+      1.75,
+      -0.18
+     ],
+     "width": 0.7,
+     "height": 0.4,
+     "px": 64,
+     "background": "#C22A24",
+     "border": false,
+     "glow": 0.6,
+     "moves": [
+      {
+       "atMs": 61500,
+       "position": [
+        0,
+        1.75,
+        -0.18
+       ]
+      },
+      {
+       "atMs": 62000,
+       "position": [
+        0,
+        1.75,
+        0.52
+       ]
+      },
+      {
+       "atMs": 62800,
+       "position": [
+        0,
+        0.25,
+        0.72
+       ]
+      },
+      {
+       "atMs": 63000,
+       "position": [
+        0,
+        -1.15,
+        0.72
+       ]
+      }
+     ]
+    },
+    {
+     "type": "panel",
+     "text": "FORA DO AR",
+     "position": [
+      0,
+      1.72,
+      -0.3
+     ],
+     "width": 1.05,
+     "height": 0.3,
+     "px": 39,
+     "background": "#4A4E56",
+     "border": false,
+     "glow": 0.6,
+     "fromMs": 63100
+    },
+    {
+     "type": "block",
+     "size": [
+      7,
+      3.2,
+      0.1
+     ],
+     "position": [
+      0,
+      1.6,
+      -1.0
+     ],
+     "color": "#4A5262"
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     6.6,
+     4
+    ],
+    "color": "#4A4640"
+   },
+   "mood": {
+    "key": "#FFE9C8",
+    "rim": "#8FC4F0",
+    "background": "#101820",
+    "ambient": 0.9,
+    "angle": 0.85,
+    "beam": 0.04,
+    "focus": [
+     0,
+     1.1,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "anuncio",
+   "sceneType": "motion",
+   "startMs": 66700,
+   "endMs": 74800,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Janela",
+     "props": {
+      "titulo": "usado, com P.T. instalado",
+      "largura": 640,
+      "altura": 430,
+      "children": {
+       "$": "foto",
+       "src": "episodes/silent-hill-c10/broll/ps4.jpg",
+       "credit": {
+        "title": "PS4-Console-wDS4",
+        "author": "Evan-Amos",
+        "source": "Wikimedia Commons",
+        "license": "Domínio público",
+        "url": "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      }
+     },
+     "x": 0.31,
+     "y": 0.5,
+     "scale": 0.92
+    },
+    {
+     "piece": "ListaRiscada",
+     "props": {
+      "itens": [
+       {
+        "texto": "mil dólares",
+        "emMs": 3200
+       },
+       {
+        "texto": "mil e quinhentos",
+        "emMs": 3900
+       }
+      ]
+     },
+     "x": 0.78,
+     "y": 0.5,
+     "scale": 0.95
+    }
+   ],
+   "reconstruction": true
+  },
+  {
+   "id": "graca",
+   "sceneType": "photo",
+   "startMs": 74800,
+   "endMs": 77200,
+   "image": "episodes/silent-hill-c10/broll/ptb5.jpg",
+   "credit": {
+    "title": "P.T. (2014), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.06
+   },
+   "to": {
+    "x": 0.44,
+    "y": 0.48,
+    "scale": 1.26
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "morta",
+   "sceneType": "photo",
+   "startMs": 77200,
+   "endMs": 79300,
+   "image": "episodes/silent-hill-c10/broll/pta7.jpg",
+   "credit": {
+    "title": "P.T. (2014), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.42,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.22
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "erro",
+   "sceneType": "photo",
+   "startMs": 79300,
+   "endMs": 84300,
+   "image": "episodes/silent-hill-c10/broll/s2_06.jpg",
+   "credit": {
+    "title": "Silent Hill 2 (2001), cena do jogo",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.3
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.04
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "tiraram",
+   "sceneType": "photo",
+   "startMs": 84300,
+   "endMs": 86500,
+   "image": "episodes/silent-hill-c10/broll/hrua.jpg",
+   "credit": {
+    "title": "Silent Hill 2: relançamento de 2012",
+    "author": "Konami",
+    "source": "silenthillmemories.net",
+    "license": "© Konami, uso documental",
+    "url": "https://www.silenthillmemories.net/sh_hd_collection/differences_en.htm"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 2000,
+   "endMs": 4300,
+   "text": "P.T.",
+   "size": 56,
+   "color": "secondary"
+  },
+  {
+   "startMs": 11300,
+   "endMs": 14500,
+   "text": "O mesmo corredor",
+   "size": 48,
+   "position": "top"
+  },
+  {
+   "startMs": 15100,
+   "endMs": 17800,
+   "text": "Sem arma. Sem mapa.",
+   "size": 50
+  },
+  {
+   "startMs": 19800,
+   "endMs": 21600,
+   "text": "Lisa",
+   "size": 56
+  },
+  {
+   "startMs": 28200,
+   "endMs": 29800,
+   "text": "Está atrás de você",
+   "size": 50,
+   "color": "secondary"
+  },
+  {
+   "startMs": 30000,
+   "endMs": 31400,
+   "text": "O tempo todo",
+   "size": 54
+  },
+  {
+   "startMs": 38700,
+   "endMs": 40800,
+   "text": "No fim do corredor",
+   "size": 48
+  },
+  {
+   "startMs": 45900,
+   "endMs": 47400,
+   "text": "Hideo Kojima",
+   "size": 50
+  },
+  {
+   "startMs": 47600,
+   "endMs": 49100,
+   "text": "Guillermo del Toro",
+   "size": 48
+  },
+  {
+   "startMs": 53600,
+   "endMs": 56300,
+   "text": "Abril de 2015",
+   "size": 52
+  },
+  {
+   "startMs": 59000,
+   "endMs": 60700,
+   "text": "Cancelado",
+   "size": 56,
+   "color": "secondary"
+  },
+  {
+   "startMs": 64500,
+   "endMs": 66500,
+   "text": "Não baixava de novo",
+   "size": 46,
+   "position": "top"
+  },
+  {
+   "startMs": 74900,
+   "endMs": 77000,
+   "text": "Era de graça",
+   "size": 56
+  },
+  {
+   "startMs": 77400,
+   "endMs": 79100,
+   "text": "Parecia morta",
+   "size": 54
+  },
+  {
+   "startMs": 80900,
+   "endMs": 84000,
+   "text": "O erro de 3 anos antes",
+   "size": 46
+  },
+  {
+   "startMs": 84400,
+   "endMs": 86200,
+   "text": "Tiraram a névoa",
+   "size": 54,
+   "color": "secondary"
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "impacto",
+   "atMs": 2000
+  },
+  {
+   "id": "passagem",
+   "atMs": 11100
+  },
+  {
+   "id": "passagem",
+   "atMs": 14100
+  },
+  {
+   "id": "impacto",
+   "atMs": 19900
+  },
+  {
+   "id": "clique",
+   "atMs": 22700
+  },
+  {
+   "id": "impacto",
+   "atMs": 24300
+  },
+  {
+   "id": "vento",
+   "atMs": 28100,
+   "durationMs": 3200
+  },
+  {
+   "id": "passagem",
+   "atMs": 36200
+  },
+  {
+   "id": "toque",
+   "atMs": 41100
+  },
+  {
+   "id": "impacto",
+   "atMs": 58900
+  },
+  {
+   "id": "impacto",
+   "atMs": 62800,
+   "volume": 0.7
+  },
+  {
+   "id": "clique",
+   "atMs": 69900
+  },
+  {
+   "id": "impacto",
+   "atMs": 70600
+  },
+  {
+   "id": "impacto",
+   "atMs": 84400
+  }
+ ],
+ "overlays": [],
+ "sfx": []
+}

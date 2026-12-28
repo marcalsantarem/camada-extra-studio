@@ -1,0 +1,60 @@
+{
+ "slug": "torre-eiffel-vendida-venda",
+ "subject": "TORRE EIFFEL",
+ "videoTitle": "Ele vendeu a Torre Eiffel. E a vítima ficou quieta",
+ "promise": "gatilho: absurdo; arquétipo: ícone à venda",
+ "storyboard": "episodes/torre-eiffel-vendida-venda/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: absurdo; arquétipo: ícone à venda",
+   "background": {
+    "kind": "image",
+    "src": "episodes/torre-eiffel-vendida/imagens/capa_s_venda.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "GOLPE",
+     "color": "surface"
+    },
+    {
+     "text": "GENIAL",
+     "color": "accent",
+     "scale": 1.35
+    }
+   ],
+   "tag": {
+    "text": "TORRE EIFFEL À VENDA"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "detetive",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

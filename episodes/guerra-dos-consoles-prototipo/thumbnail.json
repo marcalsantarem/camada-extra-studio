@@ -1,0 +1,59 @@
+{
+ "slug": "guerra-dos-consoles-prototipo",
+ "subject": "PLAYSTATION",
+ "videoTitle": "O PlayStation que rodava cartucho da Nintendo",
+ "promise": "gatilho: contradição; arquétipo: prova real",
+ "storyboard": "episodes/guerra-dos-consoles-prototipo/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: contradição; arquétipo: prova real",
+   "background": {
+    "kind": "image",
+    "src": "episodes/guerra-dos-consoles/imagens/capa_s_prototipo.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "PLAYSTATION",
+     "color": "surface"
+    },
+    {
+     "text": "DA NINTENDO",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "EXISTE DE VERDADE"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "padrao",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+  "slug": "super-el-nino",
+  "subject": "El Niño",
+  "videoTitle": "Super El Niño: o pior pode vir depois do auge",
+  "promise": "O vídeo mostra por que as enchentes mais graves do Sul vieram meses depois do auge do El Niño.",
+  "storyboard": "episodes/super-el-nino-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: perigo + dúvida; arquétipo: prova real (aeroporto de Porto Alegre, maio de 2024)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/super-el-nino/imagens/rm2.jpg",
+        "focus": [
+          0.12,
+          0.42
+        ],
+        "zoom": 1.7
+      },
+      "lines": [
+        {
+          "text": "O PIOR"
+        },
+        {
+          "text": "DEPOIS?"
+        }
+      ],
+      "tag": {
+        "text": "SUPER EL NIÑO"
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 150,
+          "maxWidth": 0.55,
+          "badge": false,
+          "textStyle": "flat",
+          "shade": {
+            "side": "left",
+            "strength": 0.75
+          },
+          "host": {
+            "variant": "padrao",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.86,
+              1.0
+            ],
+            "height": 0.42,
+            "outline": "surface",
+            "rotate": -6
+          }
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: contradição; arquétipo: causa → efeito (mar quente × enchente) (Porto Alegre, 2024)",
+      "background": {
+        "kind": "split",
+        "sides": [
+          {
+            "src": "episodes/super-el-nino/imagens/underway.jpg",
+            "focus": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.1,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/super-el-nino/imagens/ca5.jpg",
+            "focus": [
+              0.6,
+              0.5
+            ],
+            "zoom": 1.2,
+            "look": "vivo"
+          }
+        ],
+        "at": 0.5,
+        "slant": 0.07
+      },
+      "lines": [
+        {
+          "text": "ALAGOU"
+        },
+        {
+          "text": "SUA RUA"
+        }
+      ],
+      "tag": {
+        "text": "É O EL NIÑO"
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 160,
+          "maxWidth": 0.55,
+          "badge": false,
+          "textStyle": "flat",
+          "shade": {
+            "side": "left",
+            "strength": 0.6
+          },
+          "host": {
+            "variant": "explorador",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.84,
+              1.0
+            ],
+            "height": 0.48,
+            "outline": "surface",
+            "rotate": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: recorde; arquétipo: número/superlativo (mapa da Nasa, 2026)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/super-el-nino/imagens/underway.jpg",
+        "focus": [
+          0.55,
+          0.5
+        ],
+        "zoom": 1.2
+      },
+      "lines": [
+        {
+          "text": "O MAIS"
+        },
+        {
+          "text": "FORTE?"
+        }
+      ],
+      "tag": {
+        "text": "EL NIÑO 2026"
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 190,
+          "maxWidth": 0.55,
+          "badge": false,
+          "textStyle": "flat",
+          "shade": {
+            "side": "left",
+            "strength": 0.85
+          },
+          "host": {
+            "variant": "cientista",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.8,
+              1.0
+            ],
+            "height": 0.55,
+            "outline": "surface",
+            "rotate": -5
+          }
+        }
+      }
+    }
+  ]
+}

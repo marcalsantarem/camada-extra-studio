@@ -107,6 +107,7 @@ DISTANCIA_MINIMA = timedelta(minutes=60)
 FUSO = ZoneInfo("America/Sao_Paulo")
 MARGEM_MINUTOS = 30
 VIDEOS_CONSULTADOS = 50
+PAGINAS_CONSULTADAS = 4
 ESPERA_CAPA_S = 15 * 60  # máximo de espera pelo processamento antes de aplicar a capa
 
 CLIENT_SECRET = ROOT / "client_secret.json"
@@ -122,10 +123,12 @@ ESCOPO_COMENTARIO = "https://www.googleapis.com/auth/youtube.force-ssl"
 BADGE_CATEGORY = {
     "HISTORIA": "27",   # Education
     "MISTERIOS": "27",  # Education
+    "NOTICIA": "25",    # News & Politics
     "CIENCIA": "28",    # Science & Technology
 }
 
 BADGE_TAGS = {
+    "NOTICIA": ["noticias", "mundo", "shorts", "camadaextra", "jornalismo"],
     "HISTORIA": ["historia", "curiosidades", "shorts", "camadaextra", "fatosreais"],
     "MISTERIOS": ["misterios", "curiosidades", "shorts", "camadaextra", "fatosreais"],
     "CIENCIA": ["ciencia", "curiosidades", "shorts", "camadaextra", "explicacao"],
@@ -325,7 +328,7 @@ def build_metadata(video_path: Path, slug: str | None, title_override: str | Non
         description = desc_override
     else:
         hashtags = "#Shorts #CamadaExtra " + (
-            "#Ciencia" if badge == "CIENCIA" else "#Misterios" if badge == "MISTERIOS" else "#Historia"
+            "#Noticias" if badge == "NOTICIA" else "#Ciencia" if badge == "CIENCIA" else "#Misterios" if badge == "MISTERIOS" else "#Historia"
         )
         description = "\n".join([
             title,
@@ -356,18 +359,20 @@ def agendamentos(youtube) -> set[datetime]:
     print(f"Canal autenticado: {canal_nome}")
     playlist = items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
 
-    itens = (
-        youtube.playlistItems()
-        .list(part="contentDetails", playlistId=playlist, maxResults=VIDEOS_CONSULTADOS)
-        .execute()
-        .get("items", [])
-    )
-    ids = [i["contentDetails"]["videoId"] for i in itens]
+    ids: list[str] = []
+    pagina = None
+    for _ in range(PAGINAS_CONSULTADAS):  # a fila pode ter mais de 50 vídeos
+        r = youtube.playlistItems().list(part="contentDetails", playlistId=playlist, maxResults=VIDEOS_CONSULTADOS, pageToken=pagina).execute()
+        ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
+        pagina = r.get("nextPageToken")
+        if not pagina:
+            break
     if not ids:
         print("Nenhum vídeo encontrado no canal.")
         return set()
 
-    videos = youtube.videos().list(part="status,snippet", id=",".join(ids)).execute()
+    videos = {"items": [v for i in range(0, len(ids), 50)
+                        for v in youtube.videos().list(part="status,snippet", id=",".join(ids[i:i + 50])).execute().get("items", [])]}
     agora = datetime.now(timezone.utc)
     ocupados: set[datetime] = set()
     ultimo: datetime | None = None
@@ -551,6 +556,7 @@ def main() -> int:
     ap.add_argument("--slot", choices=SLOTS_SHORTS, default="normal",
                     help="tipo de horário: normal (padrão), especial, curinga, previa ou vd-longo — ver GRADE_SEMANAL")
     ap.add_argument("--longo", metavar="SLUG", help="vídeo longo de onde o Short saiu (obrigatório com --slot previa ou vd-longo)")
+    ap.add_argument("--quando", help='data e hora exatas em Brasília, ex.: "2027-01-05 08:30" (no lugar do horário automático)')
     ap.add_argument("--force", action="store_true", help="permite reenviar mesmo se episodes/<slug>/publish.json já existir")
     ap.add_argument("--thumbnail", default="auto", help="auto (padrão: out/thumbs/<slug>/), none, ou caminho de um .jpg")
     ap.add_argument("--only-thumbnail", action="store_true", help="só aplica a capa ao vídeo já registrado em publish.json")
@@ -627,7 +633,12 @@ def main() -> int:
 
     minimo = datetime.now(timezone.utc) + timedelta(minutes=MARGEM_MINUTOS)
     ocupados = agendamentos(youtube)
-    quando = horario_derivado(args.longo, args.slot, minimo, ocupados) if args.longo else proximo_horario(minimo, ocupados, args.slot)
+    if args.quando:
+        quando = datetime.strptime(args.quando, "%Y-%m-%d %H:%M").replace(tzinfo=FUSO)
+        if quando < minimo or any(abs(quando - o) <= DISTANCIA_MINIMA for o in ocupados):
+            raise SystemExit(f"--quando {args.quando}: horário já passou ou já está ocupado.")
+    else:
+        quando = horario_derivado(args.longo, args.slot, minimo, ocupados) if args.longo else proximo_horario(minimo, ocupados, args.slot)
 
     print(f"Arquivo   : {video_path}")
     print(f"Título    : {meta['title']} ({len(meta['title'])}/100)")

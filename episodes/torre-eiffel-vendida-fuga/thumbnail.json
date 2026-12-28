@@ -1,0 +1,60 @@
+{
+ "slug": "torre-eiffel-vendida-fuga",
+ "subject": "PRISÃO",
+ "videoTitle": "Ele fugiu da prisão na frente de todo mundo",
+ "promise": "gatilho: ousadia; arquétipo: rosto real",
+ "storyboard": "episodes/torre-eiffel-vendida-fuga/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: ousadia; arquétipo: rosto real",
+   "background": {
+    "kind": "image",
+    "src": "episodes/torre-eiffel-vendida/imagens/capa_s_fuga.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "FUGIU",
+     "color": "surface"
+    },
+    {
+     "text": "DE DIA",
+     "color": "accent",
+     "scale": 1.35
+    }
+   ],
+   "tag": {
+    "text": "DA PRISÃO, COM PLATEIA"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "detetive",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

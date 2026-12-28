@@ -1,175 +1,196 @@
 {
   "slug": "ano-novo-origem",
-  "subject": "Ano",
+  "subject": "Ano-Novo",
   "videoTitle": "Quem decidiu que o ano começa em 1º de janeiro?",
-  "promise": "O vídeo mostra o ano de 445 dias de Júlio César e quem pôs o começo do ano em 1º de janeiro.",
+  "promise": "O vídeo mostra o ano de 445 dias, a guerra que puxou o ano para janeiro e a estrada que levava ao ano passado.",
   "storyboard": "episodes/ano-novo-origem-c01/storyboard.json",
-  "chosen": "a",
+  "chosen": "b",
   "variants": [
     {
       "id": "a",
-      "note": "gatilho: absurdo verdadeiro; arquétipo: número impossível com rosto real",
+      "note": "gatilho: número absurdo; arquétipo: isto × aquilo (César em mármore × fogos)",
       "background": {
-        "kind": "image",
-        "src": "episodes/ano-novo-origem/imagens/cesar_capa.jpg",
-        "focus": [
-          0.5,
-          0.5
-        ],
-        "zoom": 1.0
+        "kind": "split",
+        "at": 0.5,
+        "slant": 0.08,
+        "sides": [
+          {
+            "src": "episodes/ano-novo-origem/imagens/copa9.jpg",
+            "focus": [
+              0.6,
+              0.4
+            ],
+            "zoom": 1.3,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/ano-novo-origem/imagens/cesar.jpg",
+            "focus": [
+              0.5,
+              0.2
+            ],
+            "zoom": 1.3,
+            "look": "vivo"
+          }
+        ]
       },
       "lines": [
         {
-          "text": "445",
-          "scale": 1.5,
-          "color": "accent"
+          "text": "445"
         },
         {
-          "text": "DIAS"
+          "text": "DIAS",
+          "color": "accent"
         }
       ],
       "tag": {
-        "text": "UM ANO SÓ"
+        "text": "ANO-NOVO",
+        "scale": 0.5
       },
       "layouts": {
         "16x9": {
           "anchor": "left",
-          "size": 175,
-          "maxWidth": 0.42,
+          "size": 200,
+          "maxWidth": 0.62,
           "badge": false,
-          "shade": {
-            "side": "left",
-            "strength": 0.7
-          },
+          "textStyle": "flat",
+          "vignette": 0.2,
           "host": {
-            "variant": "padrao",
             "display": "expression",
+            "outline": "surface",
+            "variant": "soldado_romano",
             "expression": "chocado",
             "at": [
               0.88,
-              1.0
+              0.97
             ],
-            "outline": "surface",
-            "rotate": 5,
-            "height": 0.42
-          }
+            "height": 0.4,
+            "rotate": -5
+          },
+          "textOffset": [
+            0,
+            -0.08
+          ]
         }
       }
     },
     {
       "id": "b",
-      "note": "gatilho: mistério; arquétipo: dois suspeitos (César × rei menino)",
+      "note": "gatilho: autoridade misteriosa; arquétipo: prova real (busto de César)",
       "background": {
         "kind": "split",
+        "at": 0.5,
+        "slant": 0.08,
         "sides": [
+          {
+            "src": "episodes/ano-novo-origem/imagens/copa8.jpg",
+            "focus": [
+              0.45,
+              0.35
+            ],
+            "zoom": 1.1,
+            "look": "vivo"
+          },
           {
             "src": "episodes/ano-novo-origem/imagens/cesar.jpg",
             "focus": [
               0.5,
-              0.08
-            ],
-            "zoom": 1.15,
-            "look": "vivo"
-          },
-          {
-            "src": "episodes/ano-novo-origem/imagens/carlos.jpg",
-            "focus": [
-              0.5,
               0.2
             ],
-            "zoom": 1.15,
+            "zoom": 1.25,
             "look": "vivo"
           }
-        ],
-        "at": 0.5,
-        "slant": 0.07
+        ]
       },
       "lines": [
         {
-          "text": "QUEM DECIDIU?",
-          "color": "accent",
-          "box": "ink"
+          "text": "QUEM"
+        },
+        {
+          "text": "DECIDIU?",
+          "color": "accent"
         }
       ],
       "tag": {
-        "text": "O ANO NOVO",
-        "scale": 0.55
+        "text": "O ANO-NOVO",
+        "scale": 0.5
       },
       "layouts": {
         "16x9": {
           "anchor": "left",
-          "size": 112,
-          "maxWidth": 0.7,
-          "textOffset": [
-            0,
-            0.27
-          ],
+          "size": 190,
+          "maxWidth": 0.6,
           "badge": false,
-          "shade": {
-            "side": "bottom",
-            "strength": 0.65
-          },
+          "textStyle": "flat",
+          "vignette": 0.2,
           "host": {
-            "variant": "detetive",
             "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
             "expression": "chocado",
             "at": [
-              0.86,
-              1.0
+              0.88,
+              0.97
             ],
-            "outline": "surface",
-            "rotate": 5,
-            "height": 0.42
-          }
+            "height": 0.42,
+            "rotate": 5
+          },
+          "textOffset": [
+            0,
+            -0.06
+          ]
         }
       }
     },
     {
       "id": "c",
-      "note": "gatilho: conflito; arquétipo: caos em pintura (elefantes)",
+      "note": "gatilho: contradição; arquétipo: culpado inesperado (elefantes em batalha, séc. 16)",
       "background": {
         "kind": "image",
         "src": "episodes/ano-novo-origem/imagens/zama.jpg",
         "focus": [
-          0.65,
-          0.3
+          0.5,
+          0.35
         ],
-        "zoom": 1.35
+        "zoom": 1.1
       },
       "lines": [
         {
-          "text": "GUERRA"
+          "text": "CULPA DA"
         },
         {
-          "text": "NO CALENDÁRIO",
+          "text": "GUERRA",
           "color": "accent"
         }
       ],
       "tag": {
-        "text": "O ANO NOVO"
+        "text": "ANO-NOVO",
+        "scale": 0.5
       },
       "layouts": {
         "16x9": {
           "anchor": "left",
-          "size": 118,
-          "maxWidth": 0.6,
+          "size": 185,
+          "maxWidth": 0.8,
           "badge": false,
-          "shade": {
-            "side": "left",
-            "strength": 0.85
-          },
+          "textStyle": "flat",
+          "vignette": 0.2,
           "host": {
-            "variant": "soldado_romano",
             "display": "expression",
-            "expression": "chocado",
-            "at": [
-              0.82,
-              1.0
-            ],
             "outline": "surface",
-            "rotate": 5,
-            "height": 0.52
-          }
+            "variant": "padrao",
+            "expression": "suando_frio",
+            "at": [
+              0.84,
+              0.97
+            ],
+            "height": 0.55,
+            "rotate": -5
+          },
+          "textOffset": [
+            0,
+            -0.05
+          ]
         }
       }
     }

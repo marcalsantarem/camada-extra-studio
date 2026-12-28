@@ -1,0 +1,59 @@
+{
+ "slug": "silent-hill-nevoa",
+ "subject": "SILENT HILL",
+ "videoTitle": "A névoa de Silent Hill escondia um defeito",
+ "promise": "gatilho: curiosidade; arquétipo: segredo revelado",
+ "storyboard": "episodes/silent-hill-nevoa/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: curiosidade; arquétipo: segredo revelado",
+   "background": {
+    "kind": "image",
+    "src": "episodes/silent-hill/imagens/capa_s_nevoa.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "A NÉVOA",
+     "color": "surface"
+    },
+    {
+     "text": "ESCONDE",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "DEFEITO DE SILENT HILL"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "padrao",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

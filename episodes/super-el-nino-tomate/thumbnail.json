@@ -1,0 +1,60 @@
+{
+ "slug": "super-el-nino-tomate",
+ "subject": "EL NIÑO",
+ "videoTitle": "Um mar do outro lado do mundo no preço do tomate",
+ "promise": "gatilho: bolso; arquétipo: causa distante",
+ "storyboard": "episodes/super-el-nino-tomate/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: bolso; arquétipo: causa distante",
+   "background": {
+    "kind": "image",
+    "src": "episodes/super-el-nino/imagens/capa_s_tomate.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "TOMATE",
+     "color": "surface"
+    },
+    {
+     "text": "CARO?",
+     "color": "accent",
+     "scale": 1.35
+    }
+   ],
+   "tag": {
+    "text": "CULPA DO EL NIÑO"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "padrao",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

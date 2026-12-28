@@ -1,0 +1,59 @@
+{
+ "slug": "operacao-mincemeat-cilio",
+ "subject": "ESPIÕES",
+ "videoTitle": "O cílio que entregou os espiões de Hitler",
+ "promise": "gatilho: absurdo; arquétipo: detalhe que entrega",
+ "storyboard": "episodes/operacao-mincemeat-cilio/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: absurdo; arquétipo: detalhe que entrega",
+   "background": {
+    "kind": "image",
+    "src": "episodes/operacao-mincemeat/imagens/capa_s_cilio.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "LERAM",
+     "color": "surface"
+    },
+    {
+     "text": "A CARTA!",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "OS ESPIÕES DE HITLER"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "detetive",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

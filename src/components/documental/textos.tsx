@@ -14,7 +14,7 @@ const Bloco: React.FC<{ ms: number; a: number; b: number; eyebrow?: string; text
   const vertical = useVertical();
   return (
     <div style={{ opacity: prog(ms, a, a + 320) * (1 - prog(ms, b - 220, b)), filter: e < 1 ? `blur(${(1 - e) * 5}px)` : undefined }}>
-      {eyebrow && <div style={{ fontFamily: fonts.mono, fontWeight: 600, fontSize: vertical ? 25 : 20, letterSpacing: mix(6, vertical ? 1.5 : 3, e), color: eyebrowColor, opacity: 0.92, marginBottom: 9, textTransform: "uppercase", textShadow: SOMBRA, textAlign: align }}>{eyebrow}</div>}
+      {eyebrow && <div style={{ fontFamily: fonts.mono, fontWeight: 600, fontSize: vertical ? 30 : 20, letterSpacing: mix(6, vertical ? 1.5 : 3, e), color: eyebrowColor, opacity: vertical ? 1 : 0.92, marginBottom: 9, textTransform: "uppercase", textShadow: SOMBRA, textAlign: align }}>{eyebrow}</div>}
       <div style={{ fontFamily: fonts.heading, fontWeight: 700, fontSize: size, lineHeight: 1.1, letterSpacing: mix(2.4, 0.4, e), color, textTransform: "uppercase", textShadow: SOMBRA, fontVariantNumeric: "tabular-nums", textAlign: align }}>{text}</div>
     </div>
   );
@@ -36,6 +36,10 @@ export const Textos: React.FC<{ texts: DocTextSpec[] }> = ({ texts }) => {
   const vertical = useVertical();
   return (
     <>
+      {/* vertical: sombra só atrás do título, para ele se ler sobre céu, parede clara ou foto cheia */}
+      {vertical && (
+        <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 380, background: "linear-gradient(rgba(6,9,14,.78), rgba(6,9,14,.6) 58%, rgba(6,9,14,0))", opacity: Math.max(0, ...texts.filter((t) => t.position === "top" && !t.stamp && t.size < 90).map((t) => prog(ms, t.startMs, t.startMs + 320) * (1 - prog(ms, t.endMs - 60, t.endMs + 260)))) }} />
+      )}
       {texts.filter((t) => ms >= t.startMs && ms < t.endMs).map((t, i) => {
         if (t.stamp)
           return <div key={i} style={{ position: "absolute", left: t.x, top: t.y, opacity: prog(ms, t.startMs, t.startMs + 120) * (1 - prog(ms, t.endMs - 200, t.endMs)), transform: `scale(${mix(1.22, 1, outCubic((ms - t.startMs) / 240))}) rotate(-2deg)`, transformOrigin: "left center", fontFamily: fonts.heading, fontWeight: 700, fontSize: t.size, letterSpacing: 1, textTransform: "uppercase", color: colors.primary, border: `3px solid ${colors.primary}`, padding: "5px 14px" }}>{t.text}</div>;

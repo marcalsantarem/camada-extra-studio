@@ -1,0 +1,1 @@
+Leitor frio (roteiro): 8/10; comentário 8/10. Ajustes feitos: data de 2015 na abertura, cap. 2 sem guia de viagem, milho em 1 frase, quem abre a porta, destino da coleção de Aleppo, cacau em pomares vivos, Ucrânia com número.

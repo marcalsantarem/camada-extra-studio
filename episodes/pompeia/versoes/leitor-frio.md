@@ -1,0 +1,1 @@
+Leitor frio (ROTEIRO): 8/10. Ajustes: Vesúvio nos primeiros 30 s; caps. 2 e 5 enxugados; destino do dono da lanchonete e do casal; escada citada; frase da data simplificada; comentário puxado para a panela.

@@ -1,0 +1,60 @@
+{
+ "slug": "operacao-mincemeat-nome",
+ "subject": "HITLER",
+ "videoTitle": "O major que nunca existiu devia dinheiro no banco",
+ "promise": "gatilho: mentira; arquétipo: prova real",
+ "storyboard": "episodes/operacao-mincemeat-nome/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: mentira; arquétipo: prova real",
+   "background": {
+    "kind": "image",
+    "src": "episodes/operacao-mincemeat/imagens/capa_s_nome.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "MAJOR",
+     "color": "surface"
+    },
+    {
+     "text": "FALSO",
+     "color": "accent",
+     "scale": 1.35
+    }
+   ],
+   "tag": {
+    "text": "ENGANOU HITLER"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "soldado_guerra",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

@@ -57,7 +57,8 @@
       "enum": [
         "HISTORIA",
         "CIENCIA",
-        "MISTERIOS"
+        "MISTERIOS",
+        "NOTICIA"
       ]
     },
     "arco": {
@@ -1297,10 +1298,12 @@
                 "properties": {
                   "shape": {
                     "default": "round",
+                    "description": "none = sem palco nem chão (cena no espaço)",
                     "type": "string",
                     "enum": [
                       "round",
-                      "box"
+                      "box",
+                      "none"
                     ]
                   },
                   "radius": {
@@ -3406,6 +3409,12 @@
                         "Fosforo",
                         "Porta",
                         "Invasao",
+                        "Plantao",
+                        "Manchete",
+                        "Alvo",
+                        "Citacao",
+                        "Versoes",
+                        "Gaveta",
                         "Espera",
                         "Relogio",
                         "Calendario",
@@ -3471,7 +3480,19 @@
                         "Palacio",
                         "Coroa",
                         "CapaChuva",
-                        "Provavel"
+                        "Provavel",
+                        "Engrenagens",
+                        "PinoLua",
+                        "MostradorCeu",
+                        "EspiralMeses",
+                        "MostradorSetores",
+                        "Enigma",
+                        "CaminhoEnigma",
+                        "ArrastaPalavra",
+                        "Eliminacao",
+                        "FichaFatos",
+                        "NumeroNoticia",
+                        "Cheque"
                       ]
                     },
                     "props": {
@@ -3722,6 +3743,12 @@
               "Fosforo",
               "Porta",
               "Invasao",
+              "Plantao",
+              "Manchete",
+              "Alvo",
+              "Citacao",
+              "Versoes",
+              "Gaveta",
               "Espera",
               "Relogio",
               "Calendario",
@@ -3787,7 +3814,19 @@
               "Palacio",
               "Coroa",
               "CapaChuva",
-              "Provavel"
+              "Provavel",
+              "Engrenagens",
+              "PinoLua",
+              "MostradorCeu",
+              "EspiralMeses",
+              "MostradorSetores",
+              "Enigma",
+              "CaminhoEnigma",
+              "ArrastaPalavra",
+              "Eliminacao",
+              "FichaFatos",
+              "NumeroNoticia",
+              "Cheque"
             ]
           },
           "props": {

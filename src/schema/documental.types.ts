@@ -148,7 +148,7 @@ export const MaquetteObject = z.discriminatedUnion("type", [
 const Maquette = Base.extend({
   sceneType: z.literal("maquette"),
   base: z
-    .object({ shape: z.enum(["round", "box"]).default("round"), radius: z.number().default(3.2), size: z.tuple([z.number(), z.number()]).default([6, 3.6]), color: Color.default("#2A313B") })
+    .object({ shape: z.enum(["round", "box", "none"]).default("round").describe("none = sem palco nem chão (cena no espaço)"), radius: z.number().default(3.2), size: z.tuple([z.number(), z.number()]).default([6, 3.6]), color: Color.default("#2A313B") })
     .default({ shape: "round", radius: 3.2, size: [6, 3.6], color: "#2A313B" }),
   mood: z
     .object({
@@ -248,7 +248,7 @@ export const Documental = z
     /** trilha com ducking, só no Short (no longo, a trilha é a do longo.json). */
     bgm: Bgm.optional(),
     fps: z.literal(30).default(30),
-    badge: z.enum(["HISTORIA", "CIENCIA", "MISTERIOS"]),
+    badge: z.enum(["HISTORIA", "CIENCIA", "MISTERIOS", "NOTICIA"]),
     arco: z.enum(ARCOS).optional(),
     durationMs: Ms,
     audio: z.object({

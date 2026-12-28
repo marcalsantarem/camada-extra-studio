@@ -1,0 +1,1483 @@
+{
+ "slug": "operacao-mincemeat-c09",
+ "title": "A ilha errada",
+ "formato": "documental",
+ "badge": "HISTORIA",
+ "arco": "investigacao",
+ "durationMs": 76200,
+ "audio": {
+  "narration": "episodes/operacao-mincemeat-c09/audio/narration.mp3",
+  "captions": "episodes/operacao-mincemeat-c09/audio/captions.json",
+  "delayMs": 1900,
+  "ambience": "episodes/operacao-mincemeat-c09/audio/ambiente.wav"
+ },
+ "layers": {
+  "already": 4,
+  "alreadyPaid": [
+   1,
+   2,
+   3
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cartela",
+   "sceneType": "title_card",
+   "startMs": 0,
+   "endMs": 2100,
+   "layer": 2,
+   "title": "A ilha errada"
+  },
+  {
+   "id": "ler",
+   "sceneType": "photo",
+   "startMs": 2100,
+   "endMs": 5400,
+   "image": "episodes/operacao-mincemeat-c09/broll/muss.jpg",
+   "credit": {
+    "title": "Gierłoż. Adolf Hitler, Karl Doenitz May 1942",
+    "author": "https://audiovis.nac.gov.pl",
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gier%C5%82o%C5%BC._Adolf_Hitler%2C_Karl_Doenitz_May_1942.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.22,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.19,
+    "scale": 1.12
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "mussolini",
+   "sceneType": "photo",
+   "startMs": 5400,
+   "endMs": 9600,
+   "image": "episodes/operacao-mincemeat-c09/broll/mussolini.jpg",
+   "credit": {
+    "title": "Benito Mussolini portrait as dictator (retouched)",
+    "author": "Autor desconhecido",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Benito_Mussolini_portrait_as_dictator_%28retouched%29.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 1.02
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.27,
+    "scale": 1.18
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "errado",
+   "sceneType": "motion",
+   "startMs": 9600,
+   "endMs": 15500,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Mapa",
+     "props": {
+      "tema": "satelite",
+      "camera": [
+       {
+        "atMs": 0,
+        "lon": 14,
+        "lat": 39.5,
+        "graus": 34
+       },
+       {
+        "atMs": 5000,
+        "lon": 15.5,
+        "lat": 39.2,
+        "graus": 27
+       }
+      ],
+      "pinos": [
+       {
+        "em": [
+         22.4,
+         38.2
+        ],
+        "texto": "Grécia",
+        "emMs": 4200
+       },
+       {
+        "em": [
+         9.0,
+         40.1
+        ],
+        "texto": "Sardenha",
+        "emMs": 4900,
+        "lado": "e"
+       },
+       {
+        "em": [
+         14.2,
+         37.5
+        ],
+        "texto": "Sicília",
+        "emMs": 300
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "panzer",
+   "sceneType": "photo",
+   "startMs": 15500,
+   "endMs": 19500,
+   "image": "episodes/operacao-mincemeat-c09/broll/panzergr2.jpg",
+   "credit": {
+    "title": "Bundesarchiv Bild 101I-175-1267-09, Griechenland, Panzer IV in Hafenstadt",
+    "author": "Teschendorf",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0 de",
+    "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-175-1267-09%2C_Griechenland%2C_Panzer_IV_in_Hafenstadt.jpg"
+   },
+   "from": {
+    "x": 0.42,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.22
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "tabuleiro",
+   "sceneType": "maquette",
+   "startMs": 19500,
+   "endMs": 27100,
+   "camera": [
+    {
+     "atMs": 19200,
+     "position": [
+      -1.6,
+      2.9,
+      5.8
+     ],
+     "target": [
+      0,
+      0.5,
+      0
+     ]
+    },
+    {
+     "atMs": 27400,
+     "position": [
+      0.3,
+      2.4,
+      4.9
+     ],
+     "target": [
+      0,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "type": "block",
+     "size": [
+      8,
+      0.1,
+      4.4
+     ],
+     "position": [
+      0,
+      0.05,
+      0
+     ],
+     "color": "#1E6E96"
+    },
+    {
+     "type": "block",
+     "size": [
+      1.0,
+      0.16,
+      1.08
+     ],
+     "position": [
+      2.2,
+      0.16,
+      -0.1
+     ],
+     "color": "#7E9A5A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.7,
+      0.12,
+      0.9
+     ],
+     "position": [
+      2.2600000000000002,
+      0.26,
+      -0.1
+     ],
+     "color": "#93AE6A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.62,
+      0.16,
+      0.6696000000000001
+     ],
+     "position": [
+      -2.2,
+      0.16,
+      -0.4
+     ],
+     "color": "#7E9A5A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.434,
+      0.12,
+      0.558
+     ],
+     "position": [
+      -2.14,
+      0.26,
+      -0.4
+     ],
+     "color": "#93AE6A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.72,
+      0.16,
+      0.7776000000000001
+     ],
+     "position": [
+      -0.1,
+      0.16,
+      0.6
+     ],
+     "color": "#B08A5A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.504,
+      0.12,
+      0.648
+     ],
+     "position": [
+      -0.04000000000000001,
+      0.26,
+      0.6
+     ],
+     "color": "#93AE6A",
+     "shape": "cylinder"
+    },
+    {
+     "type": "panel",
+     "text": "GRÉCIA",
+     "position": [
+      2.2,
+      1.2,
+      -0.8
+     ],
+     "width": 1.2,
+     "height": 0.32,
+     "px": 72,
+     "background": "#2E7A4A",
+     "border": false,
+     "glow": 0.6
+    },
+    {
+     "type": "panel",
+     "text": "SARDENHA",
+     "position": [
+      -2.1,
+      1.1,
+      -0.9
+     ],
+     "width": 1.3,
+     "height": 0.3,
+     "px": 61,
+     "background": "#2E7A4A",
+     "border": false,
+     "glow": 0.6
+    },
+    {
+     "type": "panel",
+     "text": "SICÍLIA",
+     "position": [
+      -0.1,
+      1.0,
+      -0.2
+     ],
+     "width": 1.1,
+     "height": 0.3,
+     "px": 58,
+     "background": "#C22A24",
+     "border": false,
+     "glow": 0.6
+    },
+    {
+     "type": "block",
+     "size": [
+      0.375,
+      0.0975,
+      0.22499999999999998
+     ],
+     "position": [
+      -0.5,
+      0.35500000000000004,
+      0.5
+     ],
+     "color": "#5A5F56",
+     "moves": [
+      {
+       "atMs": 19900,
+       "position": [
+        -0.5,
+        0.35500000000000004,
+        0.5
+       ]
+      },
+      {
+       "atMs": 21500,
+       "position": [
+        1.6,
+        0.41500000000000004,
+        -0.19999999999999996
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.195,
+      0.07500000000000001,
+      0.15000000000000002
+     ],
+     "position": [
+      -0.5,
+      0.4375,
+      0.5
+     ],
+     "color": "#5A5F56",
+     "moves": [
+      {
+       "atMs": 19900,
+       "position": [
+        -0.5,
+        0.4375,
+        0.5
+       ]
+      },
+      {
+       "atMs": 21500,
+       "position": [
+        1.6,
+        0.4975,
+        -0.19999999999999996
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.24,
+      0.0225,
+      0.0225
+     ],
+     "position": [
+      -0.32,
+      0.44500000000000006,
+      0.5
+     ],
+     "color": "#3A3E38",
+     "moves": [
+      {
+       "atMs": 19900,
+       "position": [
+        -0.32,
+        0.44500000000000006,
+        0.5
+       ]
+      },
+      {
+       "atMs": 21500,
+       "position": [
+        1.78,
+        0.5050000000000001,
+        -0.19999999999999996
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.375,
+      0.0975,
+      0.22499999999999998
+     ],
+     "position": [
+      -0.09999999999999998,
+      0.35500000000000004,
+      0.5
+     ],
+     "color": "#5A5F56",
+     "moves": [
+      {
+       "atMs": 20600,
+       "position": [
+        -0.09999999999999998,
+        0.35500000000000004,
+        0.5
+       ]
+      },
+      {
+       "atMs": 22200,
+       "position": [
+        2.1,
+        0.41500000000000004,
+        -0.19999999999999996
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.195,
+      0.07500000000000001,
+      0.15000000000000002
+     ],
+     "position": [
+      -0.09999999999999998,
+      0.4375,
+      0.5
+     ],
+     "color": "#5A5F56",
+     "moves": [
+      {
+       "atMs": 20600,
+       "position": [
+        -0.09999999999999998,
+        0.4375,
+        0.5
+       ]
+      },
+      {
+       "atMs": 22200,
+       "position": [
+        2.1,
+        0.4975,
+        -0.19999999999999996
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.24,
+      0.0225,
+      0.0225
+     ],
+     "position": [
+      0.08000000000000002,
+      0.44500000000000006,
+      0.5
+     ],
+     "color": "#3A3E38",
+     "moves": [
+      {
+       "atMs": 20600,
+       "position": [
+        0.08000000000000002,
+        0.44500000000000006,
+        0.5
+       ]
+      },
+      {
+       "atMs": 22200,
+       "position": [
+        2.2800000000000002,
+        0.5050000000000001,
+        -0.19999999999999996
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.375,
+      0.0975,
+      0.22499999999999998
+     ],
+     "position": [
+      0.30000000000000004,
+      0.35500000000000004,
+      0.5
+     ],
+     "color": "#5A5F56",
+     "moves": [
+      {
+       "atMs": 21300,
+       "position": [
+        0.30000000000000004,
+        0.35500000000000004,
+        0.5
+       ]
+      },
+      {
+       "atMs": 22900,
+       "position": [
+        2.6000000000000005,
+        0.41500000000000004,
+        -0.19999999999999996
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.195,
+      0.07500000000000001,
+      0.15000000000000002
+     ],
+     "position": [
+      0.30000000000000004,
+      0.4375,
+      0.5
+     ],
+     "color": "#5A5F56",
+     "moves": [
+      {
+       "atMs": 21300,
+       "position": [
+        0.30000000000000004,
+        0.4375,
+        0.5
+       ]
+      },
+      {
+       "atMs": 22900,
+       "position": [
+        2.6000000000000005,
+        0.4975,
+        -0.19999999999999996
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.24,
+      0.0225,
+      0.0225
+     ],
+     "position": [
+      0.48000000000000004,
+      0.44500000000000006,
+      0.5
+     ],
+     "color": "#3A3E38",
+     "moves": [
+      {
+       "atMs": 21300,
+       "position": [
+        0.48000000000000004,
+        0.44500000000000006,
+        0.5
+       ]
+      },
+      {
+       "atMs": 22900,
+       "position": [
+        2.7800000000000002,
+        0.5050000000000001,
+        -0.19999999999999996
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.375,
+      0.0975,
+      0.22499999999999998
+     ],
+     "position": [
+      -0.5,
+      0.35500000000000004,
+      0.8
+     ],
+     "color": "#5A5F56",
+     "moves": [
+      {
+       "atMs": 22000,
+       "position": [
+        -0.5,
+        0.35500000000000004,
+        0.8
+       ]
+      },
+      {
+       "atMs": 23600,
+       "position": [
+        1.9000000000000004,
+        0.41500000000000004,
+        0.10000000000000009
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.195,
+      0.07500000000000001,
+      0.15000000000000002
+     ],
+     "position": [
+      -0.5,
+      0.4375,
+      0.8
+     ],
+     "color": "#5A5F56",
+     "moves": [
+      {
+       "atMs": 22000,
+       "position": [
+        -0.5,
+        0.4375,
+        0.8
+       ]
+      },
+      {
+       "atMs": 23600,
+       "position": [
+        1.9000000000000004,
+        0.4975,
+        0.10000000000000009
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.24,
+      0.0225,
+      0.0225
+     ],
+     "position": [
+      -0.32,
+      0.44500000000000006,
+      0.8
+     ],
+     "color": "#3A3E38",
+     "moves": [
+      {
+       "atMs": 22000,
+       "position": [
+        -0.32,
+        0.44500000000000006,
+        0.8
+       ]
+      },
+      {
+       "atMs": 23600,
+       "position": [
+        2.0800000000000005,
+        0.5050000000000001,
+        0.10000000000000009
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.375,
+      0.0975,
+      0.22499999999999998
+     ],
+     "position": [
+      -0.09999999999999998,
+      0.35500000000000004,
+      0.8
+     ],
+     "color": "#5A5F56",
+     "moves": [
+      {
+       "atMs": 22700,
+       "position": [
+        -0.09999999999999998,
+        0.35500000000000004,
+        0.8
+       ]
+      },
+      {
+       "atMs": 24300,
+       "position": [
+        2.4,
+        0.41500000000000004,
+        0.10000000000000009
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.195,
+      0.07500000000000001,
+      0.15000000000000002
+     ],
+     "position": [
+      -0.09999999999999998,
+      0.4375,
+      0.8
+     ],
+     "color": "#5A5F56",
+     "moves": [
+      {
+       "atMs": 22700,
+       "position": [
+        -0.09999999999999998,
+        0.4375,
+        0.8
+       ]
+      },
+      {
+       "atMs": 24300,
+       "position": [
+        2.4,
+        0.4975,
+        0.10000000000000009
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.24,
+      0.0225,
+      0.0225
+     ],
+     "position": [
+      0.08000000000000002,
+      0.44500000000000006,
+      0.8
+     ],
+     "color": "#3A3E38",
+     "moves": [
+      {
+       "atMs": 22700,
+       "position": [
+        0.08000000000000002,
+        0.44500000000000006,
+        0.8
+       ]
+      },
+      {
+       "atMs": 24300,
+       "position": [
+        2.58,
+        0.5050000000000001,
+        0.10000000000000009
+       ]
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "size": [
+      0.35,
+      0.091,
+      0.21
+     ],
+     "position": [
+      -2.4,
+      0.35000000000000003,
+      -0.3
+     ],
+     "color": "#5A5F56"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.182,
+      0.06999999999999999,
+      0.13999999999999999
+     ],
+     "position": [
+      -2.4,
+      0.42700000000000005,
+      -0.3
+     ],
+     "color": "#5A5F56"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22399999999999998,
+      0.020999999999999998,
+      0.020999999999999998
+     ],
+     "position": [
+      -2.2319999999999998,
+      0.43400000000000005,
+      -0.3
+     ],
+     "color": "#3A3E38"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.35,
+      0.091,
+      0.21
+     ],
+     "position": [
+      -1.95,
+      0.35000000000000003,
+      -0.3
+     ],
+     "color": "#5A5F56"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.182,
+      0.06999999999999999,
+      0.13999999999999999
+     ],
+     "position": [
+      -1.95,
+      0.42700000000000005,
+      -0.3
+     ],
+     "color": "#5A5F56"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22399999999999998,
+      0.020999999999999998,
+      0.020999999999999998
+     ],
+     "position": [
+      -1.782,
+      0.43400000000000005,
+      -0.3
+     ],
+     "color": "#3A3E38"
+    },
+    {
+     "type": "block",
+     "size": [
+      0.35,
+      0.091,
+      0.21
+     ],
+     "position": [
+      -2.4,
+      0.35000000000000003,
+      0.05
+     ],
+     "color": "#5A5F56",
+     "fromMs": 24900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.182,
+      0.06999999999999999,
+      0.13999999999999999
+     ],
+     "position": [
+      -2.4,
+      0.42700000000000005,
+      0.05
+     ],
+     "color": "#5A5F56",
+     "fromMs": 24900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22399999999999998,
+      0.020999999999999998,
+      0.020999999999999998
+     ],
+     "position": [
+      -2.2319999999999998,
+      0.43400000000000005,
+      0.05
+     ],
+     "color": "#3A3E38",
+     "fromMs": 24900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.35,
+      0.091,
+      0.21
+     ],
+     "position": [
+      -1.95,
+      0.35000000000000003,
+      0.05
+     ],
+     "color": "#5A5F56",
+     "fromMs": 24900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.182,
+      0.06999999999999999,
+      0.13999999999999999
+     ],
+     "position": [
+      -1.95,
+      0.42700000000000005,
+      0.05
+     ],
+     "color": "#5A5F56",
+     "fromMs": 24900
+    },
+    {
+     "type": "block",
+     "size": [
+      0.22399999999999998,
+      0.020999999999999998,
+      0.020999999999999998
+     ],
+     "position": [
+      -1.782,
+      0.43400000000000005,
+      0.05
+     ],
+     "color": "#3A3E38",
+     "fromMs": 24900
+    }
+   ],
+   "base": {
+    "shape": "box",
+    "size": [
+     8.2,
+     4.8
+    ],
+    "color": "#123A58"
+   },
+   "mood": {
+    "key": "#FFE2B0",
+    "rim": "#8FC4F0",
+    "background": "#27405E",
+    "ambient": 0.85,
+    "angle": 0.85,
+    "beam": 0.05,
+    "focus": [
+     0,
+     0.9,
+     0
+    ]
+   },
+   "reconstruction": true,
+   "fov": 31,
+   "blur": 1.1
+  },
+  {
+   "id": "chegaram",
+   "sceneType": "photo",
+   "startMs": 27100,
+   "endMs": 32000,
+   "image": "episodes/operacao-mincemeat-c09/broll/husky1.jpg",
+   "credit": {
+    "title": "Troops from 51st Highland Division unloading stores from tank landing craft on the opening day of the Allied invasion of Sicily, 10 July 1943. A17916",
+    "author": "Parnall, C H (Lt), Royal Navy official photographer",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Troops_from_51st_Highland_Division_unloading_stores_from_tank_landing_craft_on_the_opening_day_of_the_Allied_invasion_of_Sicily%2C_10_July_1943._A17916.jpg"
+   },
+   "from": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.06
+   },
+   "to": {
+    "x": 0.44,
+    "y": 0.48,
+    "scale": 1.26
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "avioes",
+   "sceneType": "motion",
+   "startMs": 32000,
+   "endMs": 39000,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Mapa",
+     "props": {
+      "tema": "satelite",
+      "camera": [
+       {
+        "atMs": 0,
+        "lon": 13.5,
+        "lat": 38,
+        "graus": 18
+       },
+       {
+        "atMs": 5500,
+        "lon": 11.8,
+        "lat": 38.8,
+        "graus": 14
+       }
+      ],
+      "rotas": [
+       {
+        "de": [
+         14.2,
+         37.5
+        ],
+        "ate": [
+         9.0,
+         40.1
+        ],
+        "curva": 0.16,
+        "emMs": 3000,
+        "durMs": 2800,
+        "icone": "aviao"
+       }
+      ],
+      "pinos": [
+       {
+        "em": [
+         14.2,
+         37.5
+        ],
+        "texto": "Invasão aqui",
+        "emMs": 200
+       },
+       {
+        "em": [
+         9.0,
+         40.1
+        ],
+        "texto": "21 aviões",
+        "emMs": 5300,
+        "lado": "e"
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "rommel",
+   "sceneType": "photo",
+   "startMs": 39000,
+   "endMs": 45100,
+   "image": "episodes/operacao-mincemeat-c09/broll/rommel.jpg",
+   "credit": {
+    "title": "Clifton with Rommel, 1943",
+    "author": "Unknown photographer, probably a German soldier",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Clifton_with_Rommel%2C_1943.jpg"
+   },
+   "from": {
+    "x": 0.4,
+    "y": 0.45,
+    "scale": 1.1
+   },
+   "to": {
+    "x": 0.4,
+    "y": 0.4,
+    "scale": 1.6
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "navios",
+   "sceneType": "motion",
+   "startMs": 45100,
+   "endMs": 50100,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Rolagem",
+     "props": {
+      "valores": [
+       300,
+       12
+      ],
+      "em": [
+       200,
+       3400
+      ],
+      "rotulo": "navios perdidos"
+     },
+     "x": 0.5,
+     "y": 0.48,
+     "scale": 1.4
+    }
+   ]
+  },
+  {
+   "id": "dias",
+   "sceneType": "motion",
+   "startMs": 50100,
+   "endMs": 54500,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Rolagem",
+     "props": {
+      "valores": [
+       90,
+       38
+      ],
+      "em": [
+       200,
+       2800
+      ],
+      "rotulo": "dias de luta"
+     },
+     "x": 0.5,
+     "y": 0.48,
+     "scale": 1.4
+    }
+   ]
+  },
+  {
+   "id": "tudo",
+   "sceneType": "photo",
+   "startMs": 54500,
+   "endMs": 57800,
+   "image": "episodes/operacao-mincemeat-c09/broll/major.jpg",
+   "credit": {
+    "title": "Major Martin",
+    "author": "Ewen Montagu Team",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Major_Martin.jpg"
+   },
+   "from": {
+    "x": 0.75,
+    "y": 0.45,
+    "scale": 1.8
+   },
+   "to": {
+    "x": 0.6,
+    "y": 0.5,
+    "scale": 1.2
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "obcecado",
+   "sceneType": "photo",
+   "startMs": 57800,
+   "endMs": 62400,
+   "image": "episodes/operacao-mincemeat-c09/broll/hitler2.jpg",
+   "credit": {
+    "title": "Adolf Hitler among soldiers at a field airport on the Eastern Front January 1943",
+    "author": "https://audiovis.nac.gov.pl/obraz/3940/fe884f3c4764a2f301bbbfe72ecc0a8d/",
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Adolf_Hitler_among_soldiers_at_a_field_airport_on_the_Eastern_Front_January_1943.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.4,
+    "scale": 1.02
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.36,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "calculo",
+   "sceneType": "photo",
+   "startMs": 62400,
+   "endMs": 66800,
+   "image": "episodes/operacao-mincemeat-c09/broll/centuripe.jpg",
+   "credit": {
+    "title": "Men of the 6th Battalion, The Royal Inniskilling Fusiliers, 78th Division, await orders to move into Centuripe, Sicily, 2 August 1943. NA5413",
+    "author": "No 2 Army Film & Photographic Unit, Stubbs (Sgt)",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Men_of_the_6th_Battalion%2C_The_Royal_Inniskilling_Fusiliers%2C_78th_Division%2C_await_orders_to_move_into_Centuripe%2C_Sicily%2C_2_August_1943._NA5413.jpg"
+   },
+   "from": {
+    "x": 0.42,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.58,
+    "y": 0.5,
+    "scale": 1.22
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "desceram",
+   "sceneType": "photo",
+   "startMs": 66800,
+   "endMs": 70800,
+   "image": "episodes/operacao-mincemeat-c09/broll/husky3.jpg",
+   "credit": {
+    "title": "26-G-1788 Sicily Invasion, July 1943",
+    "author": "Autor desconhecido",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:26-G-1788_Sicily_Invasion%2C_July_1943.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.42,
+    "scale": 1.3
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "casa",
+   "sceneType": "photo",
+   "startMs": 70800,
+   "endMs": 73100,
+   "image": "episodes/operacao-mincemeat-c09/broll/uvas.jpg",
+   "credit": {
+    "title": "An Eighth Army soldier enjoys being fed grapes by a local girl in Sicily, August 1943. TR1247",
+    "author": "Chetwyn L (Lt), War Office official photographer",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:An_Eighth_Army_soldier_enjoys_being_fed_grapes_by_a_local_girl_in_Sicily%2C_August_1943._TR1247.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.27,
+    "scale": 1.12
+   },
+   "look": "vivo"
+  },
+  {
+   "id": "faltava",
+   "sceneType": "photo",
+   "startMs": 73100,
+   "endMs": 76200,
+   "image": "episodes/operacao-mincemeat-c09/broll/praia2.jpg",
+   "credit": {
+    "title": "Puesta de Sol en Punta Umbría",
+    "author": "Herrero Uceda",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Puesta_de_Sol_en_Punta_Umbr%C3%ADa.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.6,
+    "scale": 1.4
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "look": "vivo"
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 5700,
+   "endMs": 7900,
+   "text": "Mussolini",
+   "size": 54
+  },
+  {
+   "startMs": 8100,
+   "endMs": 9400,
+   "text": "Estava certo",
+   "size": 52
+  },
+  {
+   "startMs": 15800,
+   "endMs": 19200,
+   "text": "Da França à Grécia",
+   "size": 50
+  },
+  {
+   "startMs": 27300,
+   "endMs": 29900,
+   "text": "9 de julho de 1943",
+   "size": 50
+  },
+  {
+   "startMs": 30500,
+   "endMs": 31800,
+   "text": "Na Sicília",
+   "size": 54,
+   "color": "secondary"
+  },
+  {
+   "startMs": 40500,
+   "endMs": 44700,
+   "text": "Rommel vai à Grécia",
+   "size": 48
+  },
+  {
+   "startMs": 56800,
+   "endMs": 57700,
+   "text": "Não",
+   "size": 60
+  },
+  {
+   "startMs": 58300,
+   "endMs": 59900,
+   "text": "Uma obsessão",
+   "size": 52
+  },
+  {
+   "startMs": 62800,
+   "endMs": 66400,
+   "text": "Impossível calcular",
+   "size": 50
+  },
+  {
+   "startMs": 71000,
+   "endMs": 72900,
+   "text": "Muitos voltaram",
+   "size": 52
+  },
+  {
+   "startMs": 74300,
+   "endMs": 75900,
+   "text": "Faltava uma pessoa",
+   "size": 48
+  }
+ ],
+ "sounds": [
+  {
+   "id": "toque",
+   "atMs": 250
+  },
+  {
+   "id": "passagem",
+   "atMs": 1800
+  },
+  {
+   "id": "impacto",
+   "atMs": 9700
+  },
+  {
+   "id": "toque",
+   "atMs": 13800
+  },
+  {
+   "id": "toque",
+   "atMs": 14500
+  },
+  {
+   "id": "motor",
+   "atMs": 15700,
+   "durationMs": 3600,
+   "volume": 0.6
+  },
+  {
+   "id": "toque",
+   "atMs": 24900
+  },
+  {
+   "id": "impacto",
+   "atMs": 30500
+  },
+  {
+   "id": "motor",
+   "atMs": 34900,
+   "durationMs": 3400,
+   "volume": 0.5
+  },
+  {
+   "id": "clique",
+   "atMs": 48500
+  },
+  {
+   "id": "clique",
+   "atMs": 52900
+  },
+  {
+   "id": "impacto",
+   "atMs": 56800
+  },
+  {
+   "id": "vento",
+   "atMs": 66900,
+   "durationMs": 3500,
+   "volume": 0.5
+  },
+  {
+   "id": "subida",
+   "atMs": 73200
+  }
+ ],
+ "overlays": [],
+ "sfx": []
+}

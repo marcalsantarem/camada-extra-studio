@@ -58,6 +58,7 @@ export const badges = {
   HISTORIA: "[ + HISTÓRIA ]",
   CIENCIA: "[ + CIÊNCIA ]",
   MISTERIOS: "[ + MISTÉRIOS ]",
+  NOTICIA: "[ + NOTÍCIA ]",
 } as const;
 export type BadgeId = keyof typeof badges;
 

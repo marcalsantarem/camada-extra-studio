@@ -1,0 +1,127 @@
+{
+  "slug": "pompeia",
+  "subject": "pompeia",
+  "videoTitle": "O último almoço de Pompeia",
+  "promise": "Quem eram, de verdade, as pessoas do último dia de Pompeia.",
+  "storyboard": "episodes/pompeia-c01/storyboard.json",
+  "chosen": "b",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: contraste; arquétipo: lugar e catástrofe",
+      "background": {
+        "kind": "image",
+        "src": "episodes/pompeia/imagens/capa_balcao.jpg"
+      },
+      "lines": [
+        {
+          "text": "HORA DO"
+        },
+        {
+          "text": "ALMOÇO",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "POMPEIA",
+        "scale": 0.65
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 170,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.13
+          ]
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: mistério humano; arquétipo: vítima e pergunta",
+      "background": {
+        "kind": "image",
+        "src": "episodes/pompeia/imagens/capa_molde.jpg"
+      },
+      "lines": [
+        {
+          "text": "POR QUE"
+        },
+        {
+          "text": "FICOU?",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "POMPEIA",
+        "scale": 0.8
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 190,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.05
+          ]
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: absurdo; arquétipo: objeto real e reação",
+      "background": {
+        "kind": "image",
+        "src": "episodes/pompeia/imagens/capa_perto.jpg"
+      },
+      "lines": [
+        {
+          "text": "TINHA"
+        },
+        {
+          "text": "COMIDA",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "LANCHONETE DE POMPEIA",
+        "scale": 0.7
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 185,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.08
+          ],
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "explorador",
+            "expression": "chocado",
+            "at": [
+              0.84,
+              0.98
+            ],
+            "height": 0.56,
+            "rotate": -4
+          }
+        }
+      }
+    }
+  ]
+}

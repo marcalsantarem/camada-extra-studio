@@ -1,0 +1,60 @@
+{
+  "slug": "tunel-banco-central-previa",
+  "subject": "túnel",
+  "videoTitle": "Duas mãos, três coisas: onde vai a lanterna?",
+  "promise": "O policial cruzou o túnel com a lanterna na boca.",
+  "storyboard": "episodes/tunel-banco-central-previa/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: tensão; arquétipo: rosto no escuro",
+      "background": {
+        "kind": "image",
+        "src": "episodes/tunel-banco-central/imagens/capa_previa.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1
+      },
+      "lines": [
+        {
+          "text": "TEM ALGUÉM",
+          "color": "surface"
+        },
+        {
+          "text": "AÍ?",
+          "color": "accent",
+          "scale": 1.5
+        }
+      ],
+      "tag": {
+        "text": "NO TÚNEL DO BANCO"
+      },
+      "layouts": {
+        "9x16": {
+          "anchor": "top",
+          "maxWidth": 0.94,
+          "host": {
+            "variant": "detetive",
+            "display": "expression",
+            "expression": "chocado",
+            "at": [
+              0.84,
+              0.98
+            ],
+            "height": 0.2,
+            "outline": "surface",
+            "rotate": 4
+          },
+          "size": 150,
+          "textOffset": [
+            0,
+            -0.02
+          ]
+        }
+      }
+    }
+  ]
+}

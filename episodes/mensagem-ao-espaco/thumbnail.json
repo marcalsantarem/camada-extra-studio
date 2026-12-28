@@ -1,0 +1,151 @@
+{
+  "slug": "mensagem-ao-espaco",
+  "subject": "mensagem ao espaço",
+  "videoTitle": "Tem uma voz em português a 26 bilhões de km",
+  "promise": "De quem é a voz, o que mais foi gravado no disco, onde ele está agora e para quem ele foi feito.",
+  "storyboard": "episodes/mensagem-ao-espaco-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: orgulho; arquétipo: prova real (a nave Voyager e o disco)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/mensagem-ao-espaco/imagens/capa_disco.jpg"
+      },
+      "lines": [
+        {
+          "text": "MENSAGEM"
+        },
+        {
+          "text": "AO ESPAÇO",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "EM PORTUGUÊS!",
+        "scale": 0.68
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 138,
+          "maxWidth": 0.7,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.15,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
+            "expression": "chocado",
+            "at": [
+              0.92,
+              0.98
+            ],
+            "height": 0.3,
+            "rotate": 5
+          },
+          "textOffset": [
+            0,
+            -0.14
+          ]
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: curiosidade; arquétipo: destinatário",
+      "background": {
+        "kind": "image",
+        "src": "episodes/mensagem-ao-espaco/imagens/capa_nave.jpg"
+      },
+      "lines": [
+        {
+          "text": "ALGUÉM"
+        },
+        {
+          "text": "OUVIU?",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "MENSAGEM AO ESPAÇO",
+        "scale": 0.5
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 150,
+          "maxWidth": 0.7,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.15,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
+            "expression": "chocado",
+            "at": [
+              0.92,
+              0.98
+            ],
+            "height": 0.3,
+            "rotate": -5
+          },
+          "textOffset": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: absurdo; arquétipo: objeto gigante (o disco) sobre a Terra",
+      "background": {
+        "kind": "image",
+        "src": "episodes/mensagem-ao-espaco/imagens/capa_terra.jpg"
+      },
+      "lines": [
+        {
+          "text": "MENSAGEM"
+        },
+        {
+          "text": "AO ESPAÇO",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "GRAVADA EM OURO",
+        "scale": 0.6
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 128,
+          "maxWidth": 0.7,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.15,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "padrao",
+            "expression": "chocado",
+            "at": [
+              0.93,
+              0.98
+            ],
+            "height": 0.32,
+            "rotate": 5
+          },
+          "textOffset": [
+            0,
+            0.02
+          ]
+        }
+      }
+    }
+  ]
+}

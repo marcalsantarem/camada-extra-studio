@@ -1,0 +1,60 @@
+{
+ "slug": "db-cooper-menino",
+ "subject": "LADRÃO",
+ "videoTitle": "O menino que achou o dinheiro do ladrão",
+ "promise": "gatilho: curiosidade; arquétipo: rosto procurado",
+ "storyboard": "episodes/db-cooper-menino/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: curiosidade; arquétipo: rosto procurado",
+   "background": {
+    "kind": "image",
+    "src": "episodes/db-cooper/imagens/capa_s_menino.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "ENTERRADO",
+     "color": "surface"
+    },
+    {
+     "text": "NO RIO",
+     "color": "accent",
+     "scale": 1.35
+    }
+   ],
+   "tag": {
+    "text": "O DINHEIRO DO LADRÃO"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "detetive",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+  "slug": "tunel-banco-central",
+  "subject": "Banco Central",
+  "videoTitle": "A loja de grama que invadiu o Banco Central",
+  "promise": "Como uma loja de grama falsa chegou ao cofre do Banco Central e o que aconteceu com quem ficou com o dinheiro.",
+  "storyboard": "episodes/tunel-banco-central-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: escala; arquétipo: prova real (o prédio do Banco Central em Fortaleza × as notas de 50)",
+      "background": {
+        "kind": "split",
+        "at": 0.52,
+        "slant": 0.08,
+        "sides": [
+          {
+            "src": "episodes/tunel-banco-central/imagens/bcf2.jpg",
+            "focus": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.05,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/tunel-banco-central/imagens/notas_leque.jpg",
+            "focus": [
+              0.62,
+              0.45
+            ],
+            "zoom": 1.15,
+            "look": "vivo"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "SUMIRAM"
+        },
+        {
+          "text": "164 MILHÕES",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "BANCO CENTRAL",
+        "scale": 0.5
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 138,
+          "maxWidth": 0.8,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.2,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "detetive",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.97
+            ],
+            "height": 0.42,
+            "rotate": -5
+          },
+          "textOffset": [
+            0,
+            -0.16
+          ]
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: curiosidade; arquétipo: lugar comum com segredo (a esquina do Banco Central em Fortaleza)",
+      "background": {
+        "kind": "image",
+        "src": "episodes/tunel-banco-central/imagens/bcf3.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1.05
+      },
+      "lines": [
+        {
+          "text": "TÚNEL"
+        },
+        {
+          "text": "AQUI?",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "BANCO CENTRAL",
+        "scale": 0.5
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 180,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.2,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "detetive",
+            "expression": "chocado",
+            "at": [
+              0.86,
+              0.97
+            ],
+            "height": 0.42,
+            "rotate": 5
+          },
+          "textOffset": [
+            0,
+            -0.06
+          ]
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: contradição; arquétipo: isto × aquilo (bola × dinheiro)",
+      "background": {
+        "kind": "split",
+        "at": 0.5,
+        "slant": 0.08,
+        "sides": [
+          {
+            "src": "episodes/tunel-banco-central/imagens/bola.jpg",
+            "focus": [
+              0.6,
+              0.6
+            ],
+            "zoom": 1.2,
+            "look": "vivo"
+          },
+          {
+            "src": "episodes/tunel-banco-central/imagens/notas_leque2.jpg",
+            "focus": [
+              0.4,
+              0.45
+            ],
+            "zoom": 1.15,
+            "look": "vivo"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "A BOLA"
+        },
+        {
+          "text": "ENTREGOU",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "FURTO DO BANCO CENTRAL",
+        "scale": 0.42
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 150,
+          "maxWidth": 0.8,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.2,
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "detetive",
+            "expression": "chocado",
+            "at": [
+              0.5,
+              0.97
+            ],
+            "height": 0.42,
+            "rotate": -5
+          },
+          "textOffset": [
+            0,
+            -0.16
+          ]
+        }
+      }
+    }
+  ]
+}

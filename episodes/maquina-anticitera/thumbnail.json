@@ -1,0 +1,127 @@
+{
+  "slug": "maquina-anticitera",
+  "subject": "computador",
+  "videoTitle": "O computador de 2 mil anos achado no mar",
+  "promise": "O que a máquina fazia, por que ninguém acreditou nela e por que só sobrou uma.",
+  "storyboard": "episodes/maquina-anticitera-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: anacronismo; arquétipo: objeto impossível",
+      "background": {
+        "kind": "image",
+        "src": "episodes/maquina-anticitera/imagens/capa_mar.jpg"
+      },
+      "lines": [
+        {
+          "text": "2 MIL"
+        },
+        {
+          "text": "ANOS",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "É UM COMPUTADOR",
+        "scale": 0.8
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 215,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.05
+          ]
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: mistério; arquétipo: objeto e reação",
+      "background": {
+        "kind": "image",
+        "src": "episodes/maquina-anticitera/imagens/capa_ouro.jpg"
+      },
+      "lines": [
+        {
+          "text": "QUEM"
+        },
+        {
+          "text": "FEZ ISSO?",
+          "color": "surface"
+        }
+      ],
+      "tag": {
+        "text": "COMPUTADOR GREGO",
+        "scale": 0.7
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 170,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.08
+          ],
+          "host": {
+            "display": "expression",
+            "outline": "surface",
+            "variant": "explorador",
+            "expression": "chocado",
+            "at": [
+              0.87,
+              0.98
+            ],
+            "height": 0.6,
+            "rotate": -4
+          }
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: comparação; arquétipo: antes e depois",
+      "background": {
+        "kind": "image",
+        "src": "episodes/maquina-anticitera/imagens/capa_meio.jpg"
+      },
+      "lines": [
+        {
+          "text": "ERA UM"
+        },
+        {
+          "text": "COMPUTADOR",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "COM 2 MIL ANOS",
+        "scale": 0.8
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 140,
+          "maxWidth": 0.62,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            0.1
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -98,8 +98,9 @@ export const CamadaExtraDocumental: React.FC<Props> = ({ storyboard, sharpness =
     <Sharpness.Provider value={sharpness}>
       <AbsoluteFill style={{ background: "#05070B" }}>
         <Cenas sb={sb} ms={ms} X={X} />
-        <Sobrepostas itens={sb.overlays} />
+        <Sobrepostas itens={sb.overlays.filter((o) => o.piece !== "Plantao")} />
         <Textos texts={sb.texts} />
+        <Sobrepostas itens={sb.overlays.filter((o) => o.piece === "Plantao")} />
         <Camadas layers={sb.layers} scenes={sb.scenes} />
         <Grao />
         {/* capítulos entram e saem do preto: a junção fica invisível (o Short não: começa e emenda na imagem) */}
