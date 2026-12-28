@@ -9,7 +9,7 @@
  * O navegador vem de REMOTION_BROWSER_EXECUTABLE ou, se existir, /opt/pw-browsers/chromium_headless_shell.
  */
 import { spawnSync } from "node:child_process";
-import { existsSync, readFileSync, rmSync, statSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { mixaTrilha } from "./longo_lib";
 
@@ -69,8 +69,38 @@ const cmd = [
   ...(opt("--frames") ? [`--frames=${opt("--frames")}`] : []),
 ];
 console.log(`\n▶ renderizando ${out} (${(sb.durationMs / 1000).toFixed(1)}s)`);
-const r = spawnSync("npx", cmd, { cwd: ROOT, stdio: "inherit" });
-if (r.status !== 0) process.exit(r.status ?? 1);
+if (documental && !short && !opt("--frames")) {
+  // Capítulo de longo: sai em pedaços de 10 s. Se a máquina reiniciar, o próximo render só refaz o pedaço que faltava.
+  const fps = 30, bloco = 300;
+  const total = Math.ceil((sb.durationMs / 1000) * fps);
+  const fontes = [sbPath, sb.audio.narration, sb.audio.captions, sb.audio.ambience].filter(Boolean).map((f: string) => resolve(ROOT, f)).filter((f) => existsSync(f));
+  const limite = Math.max(...fontes.map((f) => statSync(f).mtimeMs));
+  const dir = resolve(ROOT, `${bruto}.pedacos`);
+  mkdirSync(dir, { recursive: true });
+  const partes: string[] = [];
+  for (let ini = 0; ini < total; ini += bloco) {
+    const fim = Math.min(ini + bloco, total) - 1;
+    const parte = resolve(dir, `${String(ini).padStart(5, "0")}-${String(fim).padStart(5, "0")}.mkv`);
+    partes.push(parte);
+    if (existsSync(parte) && statSync(parte).mtimeMs > limite) {
+      console.log(`= quadros ${ini}-${fim} já prontos`);
+      continue;
+    }
+    console.log(`▶ quadros ${ini}-${fim} de ${total}`);
+    const tmp = parte.replace(/\.mkv$/, ".tmp.mkv");
+    const c = cmd.map((x) => (x === bruto ? tmp : x));
+    const p = spawnSync("npx", [...c, "--codec=h264-mkv", "--audio-codec=pcm-16", "--enforce-audio-track", `--frames=${ini}-${fim}`], { cwd: ROOT, stdio: "inherit" });
+    if (p.status !== 0) process.exit(p.status ?? 1);
+    renameSync(tmp, parte);
+  }
+  writeFileSync(resolve(dir, "lista.txt"), partes.map((p) => `file '${p}'`).join("\n") + "\n");
+  const j = spawnSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", resolve(dir, "lista.txt"), "-c:v", "copy", "-video_track_timescale", "90000", "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", resolve(ROOT, bruto)], { cwd: ROOT, stdio: "inherit" });
+  if (j.status !== 0) process.exit(j.status ?? 1);
+  rmSync(dir, { recursive: true });
+} else {
+  const r = spawnSync("npx", cmd, { cwd: ROOT, stdio: "inherit" });
+  if (r.status !== 0) process.exit(r.status ?? 1);
+}
 const probe = spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", bruto], { cwd: ROOT, encoding: "utf8" });
 const secs = parseFloat(probe.stdout);
 const want = sb.durationMs / 1000;
