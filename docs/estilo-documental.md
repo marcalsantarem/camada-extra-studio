@@ -18,7 +18,7 @@ Os números vêm da medição de um canal documental de referência. Aproveitamo
 **Regra de ouro:** a foto prova, o globo situa, a maquete explica. Se a maquete está contando algo que uma foto real mostraria melhor, troque pela foto.
 
 - Personagem **só em maquete** (apresenta, aponta, vive a analogia). Nunca por cima de foto real: tira a credibilidade da prova.
-- Meta no vídeo inteiro: **foto 35–55%, globo 10–30%, maquete 20–40%**.
+- Referência para o tempo que não é motion: **foto 35–55%, globo 10–30%, maquete 20–40%**. Motion graphics não tem limite.
 - Tudo que é refeito leva `"reconstruction": true` (selo ILUSTRAÇÃO). Toda foto tem crédito.
 
 ## 2. Cenas
@@ -35,7 +35,7 @@ Tempos em ms desde o início do capítulo; cada cena começa onde a anterior ter
 | `maquette` | explicar, encenar, analogia | §3 |
 | `sheet` | documento refeito | cada caractere no tempo da palavra falada; `redAtMs` no detalhe que importa |
 | `title_card` | abrir capítulo | `layer` = a camada (pergunta) que o capítulo trabalha |
-| `motion` | conta, comparação, linha do tempo, mapa animado, tela de computador, telestração, revelação física | peças de `docs/motion-graphics.md`; no longo, até ~25% do vídeo. Também entram por cima de foto e globo (`overlays`) e nas trocas (`enter`). Qualquer peça aceita `boil` calibrado por classe |
+| `motion` | conta, comparação, linha do tempo, mapa animado, tela de computador, telestração, revelação física | peças de `docs/motion-graphics.md`; sem limite de quantidade, no Short e no longo: use quanto a história pedir. Também entram por cima de foto e globo (`overlays`) e nas trocas (`enter`). Qualquer peça aceita `boil` calibrado por classe |
 
 **Hierarquia visual em 3 planos:** "poluído" não é coisa demais, é **peso igual em tudo**. Mantenha fundo de baixo contraste/desfocado, **um único sujeito nítido** com a cor de acento principal (no máximo 3 cores vivas na cena) e elementos de suporte/telestração subordinados à fala.
 
@@ -99,7 +99,7 @@ Sem placa de vídeo sai ~2 quadros/s: **~2 h para 8 minutos** (cenas de foto sã
 | Começo e fim | do preto e para o preto | direto na imagem, final emenda no começo |
 | Legenda | a do YouTube | queimada (`burnedCaptions`), com `emphasis` |
 | Texto | rodapé esquerdo, 36–56 px | no alto, 44–62 px; número sozinho 80–110 |
-| Mistura | foto 35–55%, globo 10–30%, maquete 20–40% | livre conforme o assunto: ao menos 1 prova real, maquete até ~70%; ou Short de motion (60% ou mais), que pode ficar sem foto |
+| Mistura | motion sem limite; no resto do tempo, foto 35–55%, globo 10–30%, maquete 20–40% | livre conforme o assunto: ao menos 1 prova real, maquete até ~70%; ou Short de motion (60% ou mais), que pode ficar sem foto |
 | Trilha | `longo.json` (`bgm` ou `bgmParts`) | `bgm` ou `bgmParts` do storyboard, mixada no render |
 | Camadas | sim | não |
 

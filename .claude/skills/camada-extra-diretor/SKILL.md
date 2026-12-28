@@ -43,7 +43,7 @@ As referências fixam o **estilo** (luz, texto, ritmo, acabamento), não a monta
 `flyover`, `sheet`, `title_card` e a pilha de camadas são só do vídeo longo (o validador barra).
 
 **Motion graphics e hierarquia visual**
-- **Escolha o caminho antes de montar.** *Documental:* foto, retrato 2,5D, globo e maquete conduzem, com 2–4 momentos de motion. *Motion:* 60% ou mais em peças, com `legenda="falado"`; bom para tecnologia, IA, games, curiosidades com número e histórias sem imagem boa.
+- **Escolha o caminho antes de montar.** *Documental:* foto, retrato 2,5D, globo e maquete conduzem, com motion sempre que a história pedir, sem limite. *Motion:* 60% ou mais em peças, com `legenda="falado"`; bom para tecnologia, IA, games, curiosidades com número e histórias sem imagem boa.
 - **Três planos, um sujeito:** fundo de baixo contraste/desfocado + **um único sujeito nítido** com a cor de acento (máx. 3 cores vivas) + telestração subordinada à fala.
 - **A peça vem da fala.** Procure na tabela de `docs/motion-graphics.md` o que a frase diz (horas passando → `Relogio`; ideia descartada → `AmassarLixeira`; fluxo sobre foto → `EscureceFoco` + `FluxoTraco`; revelar camada de baixo → `JanelaRasgada`/`Descasca`).
 - **Boil calibrado:** passe `boil="paper"` em peças de papel (`Jornal`, `Dossie`, `Cheque`, `FotoImpressa`) e `boil="ink"` em traços/carimbos — nunca no fundo inteiro.

@@ -130,7 +130,7 @@ Em "Na tela", escreva depois de `texto:` o que aparece escrito: ≤ 5 palavras, 
 
 ## Divisão visual (o diretor detalha)
 
-- Foto real 35–55% do tempo, globo 10–30%, maquete 20–40%, motion graphics até 25%. A foto prova, o globo situa, a maquete explica.
+- Motion graphics sem limite, quando fizer sentido para a história. No resto do tempo: foto real 35–55%, globo 10–30%, maquete 20–40%. A foto prova, o globo situa, a maquete explica.
 - Personagem só em maquete: apresentar, apontar ou viver a analogia. Nunca sobre a foto que prova algo.
 - Em `broll_queries.json`, peça **paisagens, lugares, objetos, retratos e documentos** em alta resolução (≥ 1600 px, horizontais): 5–8 por capítulo.
 - Cada capítulo (menos o 1º) abre com uma **cartela** curta (2–2,5 s) com o título do capítulo — vira o marco visual do capítulo.

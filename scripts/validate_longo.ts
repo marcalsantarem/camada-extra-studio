@@ -93,10 +93,13 @@ if (docs.length === longo.capitulos.length) {
       }
     }
   const p = (n: number) => Math.round((n / total) * 100);
-  if (p(soma.foto) < 35) warnings.push(`foto real em ${p(soma.foto)}% do vídeo (meta 35–55%)`);
+  // motion graphics não tem limite; a meta de foto vale para o tempo que não é motion
+  const semMotion = total - soma.motion;
+  const fotoResto = semMotion ? Math.round((soma.foto / semMotion) * 100) : 0;
+  if (!soma.foto) warnings.push("nenhuma foto real no vídeo: mostre ao menos uma prova por afirmação importante");
+  else if (fotoResto < 35) warnings.push(`foto real em ${fotoResto}% do tempo fora de motion (meta 35% ou mais)`);
   if (p(soma.maquete) > 40) warnings.push(`maquetes em ${p(soma.maquete)}% do vídeo (meta 20–40%): o 3D apoia, não conduz`);
   if (p(soma.globo) > 35) warnings.push(`globo em ${p(soma.globo)}% do vídeo (meta 10–30%)`);
-  if (p(soma.motion) > 25) warnings.push(`motion graphics em ${p(soma.motion)}% do vídeo (meta até 25%): entram para explicar e dar ritmo, a foto conduz`);
   // camadas: 3 perguntas + 1 promessa na abertura; cada pergunta é paga uma vez; o estado passa de capítulo em capítulo
   let acesas = 0;
   let pagas: number[] = [];
