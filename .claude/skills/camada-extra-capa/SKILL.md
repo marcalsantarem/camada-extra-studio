@@ -101,7 +101,7 @@ Quem vê a capa **sem ler o título** precisa saber, em 1 segundo, **do que é o
   - A cena 3D desfocada.
   - **Nunca** o cenário cru e poluído.
 - **Efeitos** (`fx`): `speed_lines` (sempre **atrás** do objeto, no sentido contrário ao movimento), `impact` (estouro atrás do herói), `circle` (destaque), `sparkles`. No máximo 2 por capa.
-- **Texto:** 1–3 palavras em `lines` (o validador barra 4+) **+ tarja `tag`** de até 4 palavras; juntos, dizem assunto e anomalia (§0). Fonte bem grossa, Space Grotesk 700 com **volume** (`textStyle: "extrude"`), leve inclinação (`rotate` ±4°).
+- **Texto:** 1–3 palavras em `lines` (o validador barra 4+); quando o dono do canal pedir uma capa mais explícita, `"manchete": true` libera até 9 palavras em 3 linhas (modelo: `episodes/guantanamo-aluguel`) **+ tarja `tag`** de até 4 palavras; juntos, dizem assunto e anomalia (§0). Fonte bem grossa, Space Grotesk 700 com **volume** (`textStyle: "extrude"`), leve inclinação (`rotate` ±4°).
   - 1ª linha `surface`, 2ª `accent`.
   - Data ou número numa caixa `primary`.
   - **Pode repetir palavras do título** (o assunto quase sempre repete); só não pode copiar o título inteiro.
