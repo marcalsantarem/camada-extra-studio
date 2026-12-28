@@ -102,7 +102,7 @@ def fone(x, y, z, e=1.0, cor="#A83A32"): return [bloco([.52 * e, .14 * e, .4 * e
 AREIA, AREIA2, BARR = "#C9A06A", "#A97B48", "#8E5A34"
 SOL = dict(key="#FFE0A8", rim="#A9C8E8", background="#1C1712", ambient=.85, angle=.85, beam=.04, focus=[0, .8, 0])
 OCASO = dict(key="#FF9A4A", rim="#6F86D0", background="#120A08", ambient=.6, angle=.85, beam=.06, focus=[0, .8, 0])
-CEUD, CEUO, CEUN = [bloco([50, 30, .1], [0, 3.5, -9], c) for c in ("#7FB2D6", "#D08A4E", "#141C34")]
+CEUD, CEUO, CEUN = [bloco([50, 30, .1], [0, 3.5, -3.7], c) for c in ("#7FB2D6", "#D08A4E", "#141C34")]; CEUJ = bloco([50, 30, .1], [0, 3.5, -9], "#7FB2D6")
 ROT = ["#D8433A", "#E9A23B", "#3F8FC9", "#57A773", "#8E5AC0", "#E06A9A"]
 def cart(x, y, z, e=1.0, rot="#D8433A", cor="#1E1D20", **a): return [dict(i, **a) for i in (bloco([.4 * e, .48 * e, .1 * e], [x, y + .24 * e, z], cor), bloco([.3 * e, .3 * e, .012], [x, y + .26 * e, z + .052 * e], "#C9CCD2"), bloco([.3 * e, .07 * e, .014], [x, y + .33 * e, z + .053 * e], rot))]
 def cartd(x, y, z, e=1.0, rot="#D8433A", g=0.0, **a): return [dict(i, **a) for i in (bloco([.4 * e, .1 * e, .48 * e], [x, y + .05 * e, z], "#26252A", rotationY=g), bloco([.3 * e, .012, .3 * e], [x, y + .105 * e, z], rot, rotationY=g))]
@@ -148,7 +148,7 @@ def jato(x, y, z, e=1.0): return [deitado(.2 * e, 1.7 * e, [x, y, z], "#F2F4F6")
 def nuvem(x, y, z, e=1.0): return [bola(r * e, [x + d * e, y + q * e, z], "#F6F8FA") for r, d, q in ((.3, 0, 0), (.22, .32, -.04), (.2, -.3, -.05), (.18, .1, .14))]
 def corte(h=2.6):
     """corte do lixão: terra, concreto, cartuchos"""
-    return [bloco([6.4, .5, .9], [0, 2.35, -.2], AREIA2), bloco([6.4, .26, .92], [0, 1.97, -.2], "#A7A9A6"), bloco([6.4, .34, .9], [0, 1.67, -.2], BARR), bloco([6.4, 1.5, .5], [0, .75, -.3], "#9A6A44")]
-def estrelas_(sem=1, n=50): r = random.Random(sem); return [bola(r.choice((.015, .02, .03)), [round(r.uniform(-6, 6), 2), round(r.uniform(1.6, 5), 2), -4.0], "#FFFFFF", glow=3) for _ in range(n)]
+    return [bloco([6.4, .5, .9], [0, 2.35, -.2], AREIA2), bloco([6.4, .26, .92], [0, 1.97, -.2], "#A7A9A6"), bloco([6.4, .34, .9], [0, 1.67, -.2], BARR), bloco([6.4, 1.5, .8], [0, .75, -.2], "#9A6A44")]
+def estrelas_(sem=1, n=50): r = random.Random(sem); return [bola(r.choice((.015, .02, .03)), [round(r.uniform(-6, 6), 2), round(r.uniform(1.6, 5), 2), -3.6], "#FFFFFF", glow=3) for _ in range(n)]
 def placaq(x, y, z, e, i): return [bloco([e, e * .8, .03], [x, y + e * .4, z], "#F2EFE8"), *cart(x, y + e * .08, z + .05, e * 1.15, "#D8433A")]
 def codigo(x, y, z, e=1.0): return monitor(x, y, z, e, jogo=False) + [bloco([w * e, .03 * e, .015], [round(x + (-.32 + d + w / 2) * e, 3), round(y + (.7 - i * .07) * e, 3), z + .335 * e], "#5BE58A", glow=1.6) for i, (d, w) in enumerate(((0, .3), (.06, .42), (.06, .25), (.12, .36), (.12, .2), (0, .16), (0, .4)))]

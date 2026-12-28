@@ -37,7 +37,7 @@ fl(c, "outro", 5.0, "v_fant", corta=1)
 fl(c, "oitenta", 9.1, "v_atari", (.5, .5, 1.02), (.5, .5, 1.12))
 c.motion("fatia", 12.9, P("Gente", .5, .41, .95, total=100, acesos=80, colunas=20, durMs=1800))
 c.motion("preco", 17.3, P("Rolagem", .5, .48, 1.5, valores=["US$ 28 milhões", "US$ 2 bilhões"], em=[c.r(12.9), c.r(16.0)], rotulo="valor da Atari"))
-fl(c, "febre", 20.6, "v_casa")
+fl(c, "febre", 20.6, "v_fant", desde=3)
 fl(c, "pac", 21.9, "v_desenho", (.5, .36, 1.35), (.5, .36, 1.42))
 cena(c, "dez", 25.1, [-1.6, 1.9, 5.6], [.1, 1.6, 4.6], [0, .8, 0], [parede("#3A4A5E"), *[p for i, x in enumerate((-1.7, 0, 1.7)) for p in consoleat(x, .02, .1, .95, False)], CARTAZ("10 MILHÕES DE APARELHOS", 0, 1.75, -1.36, 3.6, .42, 130, "#2F5C8E", fromMs=k(23.2))], PC, LAB)
 cena(c, "doze", 28.4, [1.4, 1.9, 5.4], [-.1, 1.6, 4.4], [0, .85, 0], [parede("#3A4A5E"), *monte(0, 0, 64, 1.6, 1.0, .6, 5, 25.1, 1.8), CARTAZ("12 MILHÕES DE JOGOS", 0, 1.6, -1.36, 3.2, .42, 140, VM, fromMs=k(26.5))], PC, LAB)
@@ -50,7 +50,7 @@ cena(c, "sobra", 60.4, [-1.5, 2.0, 6.0], [.1, 1.6, 4.8], [0, .85, 0], [parede("#
 fl(c, "ninguem", 62.9, "v_menina", (.5, .45, 1.05), (.5, .42, 1.2))
 fl(c, "cinema", 66.3, "v_rua", desde=3)
 pay(c, (1, 32.0))
-c.tx = [T(3.2, 4.8, "Vendeu muito bem", size=52), T(5.3, 7.2, "1982", size=56), T(9.4, 12.6, "80% do mercado", size=52, color="secondary"), T(19.5, 20.5, "A febre", size=56), T(20.8, 21.8, "Pac-Man", size=58, color="secondary"), T(40.4, 44.4, "Comprariam o aparelho?", size=48), T(46.8, 48.4, "Os fantasmas piscam", size=50), T(48.7, 50.1, "A crítica detesta", size=52), T(51.2, 52.8, "7 milhões vendidos", size=52, color="secondary"), T(53.1, 54.8, "O campeão", size=56), T(60.7, 62.2, "Ninguém se assusta", size=50), T(64.2, 66.0, "Um extraterrestre", size=54)]
+c.tx = [T(3.2, 4.8, "Vendeu muito bem", size=52), T(5.3, 7.2, "1982", size=56), T(9.4, 12.6, "80% do mercado", size=52, color="secondary"), T(13.2, 15.6, "Comprada por", size=52), T(15.9, 17.1, "Agora vale", size=52), T(19.5, 20.5, "A febre", size=56), T(20.8, 21.8, "Pac-Man", size=58, color="secondary"), T(34.2, 37.2, "Mais convites que gente", size=48), T(40.4, 44.4, "Comprariam o aparelho?", size=48), T(46.8, 48.4, "Os fantasmas piscam", size=50), T(48.7, 50.1, "A crítica detesta", size=52), T(51.2, 52.8, "7 milhões vendidos", size=52, color="secondary"), T(53.1, 54.8, "O campeão", size=56), T(60.7, 62.2, "Ninguém se assusta", size=50), T(64.2, 66.0, "Um extraterrestre", size=54)]
 c.so += [S("toque", 5.2), S("impacto", 9.4), S("subida", 15.0), S("clique", 23.2), S("impacto", 26.4), S("clique", 30.4), S("clique", 30.7), S("clique", 31.0), S("impacto", 31.7), S("toque", 37.4), S("clique", 46.9), S("impacto", 55.4), S("subida", 63.2)]
 c.salva()
 
@@ -67,9 +67,9 @@ seq(c, ("direitos", 13.2, "caixa", *zo(.5, .72, 1.0, 1.2)))
 c.motion("preco", 16.7, P("Contador", .5, .48, 1.3, valor=25, rotulo="milhões de dólares, dizem", durMs=1600))
 fl(c, "natal", 20.0, "v_menino", (.5, .45, 1.02), (.5, .42, 1.15))
 c.motion("prazo", 26.4, P("Calendario", .5, .47, 1.15, folhas=["27 jul", "3 ago", "10 ago", "17 ago", "24 ago", "31 ago", "1º set"], durMs=3400, faixa="1982"))
-c.motion("compara", 31.9, P("CartoesNumero", .5, .46, 1.6, itens=["6 meses", "7 meses", "5 semanas"], em=[c.r(27.3), c.r(30.6), c.r(31.3)], rotulo="Indiana Jones, o outro sucesso e o E.T."))
+c.motion("compara", 31.9, P("CartoesNumero", .5, .46, 1.6, itens=["6 meses", "7 meses", "5 semanas"], em=[c.r(27.3), c.r(30.6), c.r(31.3)], rotulo="para fazer cada jogo"))
 seq(c, ("pediu", 36.3, "hsw2", *zo(.48, .4, 1.0, 1.15)))
-cena(c, "jatinho", 40.6, [-1.6, 1.6, 6.4], [.2, 1.5, 5.4], [0, 1.4, 0], [*mov(jato(-1.4, 1.45, 0, 1.15), 36.3, 40.6, 2.2, .3), *[p for i, (x, y, z) in enumerate(((-2.2, 2.2, -2), (1.8, 2.5, -2.2), (.2, .7, -1.8), (3.0, .9, -1.6), (-2.9, .6, -1.2))) for p in mov(nuvem(x, y, z, .9), 36.3, 40.7, -.9)]], dict(shape="none"), dict(SOL, background="#7FB2D6"), CEUD)
+cena(c, "jatinho", 40.6, [-1.6, 1.6, 6.4], [.2, 1.5, 5.4], [0, 1.4, 0], [*mov(jato(-1.4, 1.45, 0, 1.15), 36.3, 40.6, 2.2, .3), *[p for i, (x, y, z) in enumerate(((-2.2, 2.2, -2), (1.8, 2.5, -2.2), (.2, .7, -1.8), (3.0, .9, -1.6), (-2.9, .6, -1.2))) for p in mov(nuvem(x, y, z, .9), 36.3, 40.7, -.9)]], dict(shape="none"), dict(SOL, background="#7FB2D6"), CEUJ)
 fl(c, "mundo", 44.1, "g_pouso", (.5, .5, 1.05), (.5, .5, 1.25))
 fl(c, "viloes", 45.6, "g_agente", (.42, .55, 1.4), (.42, .55, 1.5))
 fl(c, "pedacos", 49.1, "g_acha", (.5, .5, 1.1), (.42, .58, 1.5))
@@ -77,7 +77,7 @@ cena(c, "spielberg", 54.8, [1.5, 1.8, 5.4], [-.1, 1.55, 4.3], [0, 1.0, 0], [pare
 cena(c, "programa", 59.2, [-1.3, 1.6, 4.4], [.1, 1.35, 3.4], [0, .95, 0], [*ESC, *mesa(0, .4, 2.0, .8, .5), *codigo(.45, .52, .35, .95), *hsw(-.5, -.15, 1.6), *copo(-.75, .53, .5, 1.1), *copo(-.55, .53, .62, 1.1)], PM, BREU)
 c.motion("etapas", 65.2, P("ListaRiscada", .5, .47, 1.2, itens=[dict(texto="Programar", emMs=c.r(59.3)), dict(texto="Testar com o público", emMs=c.r(60.4), riscaMs=c.r(62.2)), dict(texto="Mandar para a fábrica", emMs=c.r(63.8))]), fundo="papel")
 fl(c, "crianca", 71.1, "v_casa", (.5, .5, 1.02), (.5, .5, 1.14), corta=2.5)
-c.tx = [T(.5, 1.7, "1982", size=56), T(4.4, 7.7, "Howard Scott Warshaw", size=48, color="secondary"), T(10.9, 13.0, "Direitos do E.T.", size=52), T(17.0, 19.8, "Natal nas lojas", size=52), T(32.2, 35.9, "Escolhido por Spielberg", size=50), T(42.0, 44.2, "O plano do jogo", size=50), T(46.2, 48.9, "Montar o telefone", size=50), T(57.1, 59.0, "Volta e programa", size=50), T(65.5, 67.5, "O teste que faltou", size=50), T(68.6, 70.8, "Um minuto bastava?", size=50)]
+c.tx = [T(.5, 1.7, "1982", size=56), T(4.4, 7.7, "Howard Scott Warshaw", size=48, color="secondary"), T(10.9, 13.0, "Direitos do E.T.", size=52), T(17.0, 19.8, "Natal nas lojas", size=52), T(26.8, 28.8, "Indiana Jones", size=52), T(29.0, 30.9, "O outro sucesso", size=52), T(31.05, 32.0, "O E.T.", size=56, color="secondary"), T(36.6, 39.6, "Até Spielberg, de jatinho", size=48), T(32.25, 35.9, "Escolhido por Spielberg", size=50), T(42.0, 44.2, "O plano do jogo", size=50), T(46.2, 48.9, "Montar o telefone", size=50), T(57.1, 59.0, "Volta e programa", size=50), T(65.5, 67.5, "O teste que faltou", size=50), T(68.6, 70.8, "Um minuto bastava?", size=50)]
 c.so += [S("toque", .2), S("clique", 1.9), S("clique", 2.5), S("impacto", 15.4), S("clique", 21.0), S("clique", 22.0), S("impacto", 23.2), S("clique", 27.3), S("clique", 30.6), S("impacto", 31.3), S("motor", 36.4, durationMs=4000, volume=.5), S("toque", 51.9), S("clique", 57.6), S("impacto", 62.2), S("subida", 67.8)]
 c.salva()
 
@@ -86,7 +86,7 @@ c = Cap(4, 63.3, dict(already=4, alreadyPaid=[1]))
 fl(c, "buraco", 5.6, "g_poco1", (.5, .5, 1.0), (.55, .6, 1.35))
 fl(c, "entra", 11.4, "g_cai2", (.5, .5, 1.05), (.5, .5, 1.2))
 fl(c, "sai", 15.5, "g_sobe", (.5, .5, 1.1), (.5, .5, 1.15), desde=0, corta=3)
-c.motion("sobedesce", 20.0, P("Rolagem", .5, .45, 1.35, valores=["SOBE", "CAI", "SOBE", "CAI"], em=[c.r(15.6), c.r(16.7), c.r(17.8), c.r(19.0)], rotulo="na borda do poço"))
+c.motion("sobedesce", 20.0, P("Rolagem", .5, .45, 1.35, valores=["SOBE", "CAI", "SOBE", "CAI"], em=[c.r(15.6), c.r(16.7), c.r(17.8), c.r(19.0)], rotulo="no jogo do E.T."))
 fl(c, "energia", 22.0, "g_fim", (.5, .86, 1.5), (.5, .86, 1.8), desde=2)
 fl(c, "agente", 27.6, "g_agente", (.45, .55, 1.15), (.4, .55, 1.5))
 fl(c, "cientista", 30.3, "g_cientista", (.55, .5, 1.1), (.7, .45, 1.45))
@@ -95,10 +95,10 @@ fl(c, "critica", 40.8, "g_cidade", (.5, .5, 1.05), (.5, .5, 1.2))
 fl(c, "conta", 44.8, "v_voa", (.5, .5, 1.02), (.55, .5, 1.15))
 c.motion("vendeu", 48.8, P("Contador", .5, .48, 1.35, valor=2600000, rotulo="cópias", durMs=2400))
 fl(c, "natal", 51.4, "v_tvet")
-cena(c, "avos", 58.3, [1.5, 1.8, 5.8], [-.1, 1.5, 4.6], [0, .95, 0], [parede("#4E6A6E"), *prat(-.2, -1.1, 3.6, 3, 8, .75, 4), *balcao(1.6, .3, 1.4), *homem(1.75, -.25, "#C98A1E", 1.6, 1, .02, CAB), *[p for i, (x, z, cc) in enumerate(((-1.9, .5, "#8E6AA8"), (-1.05, .8, "#B0596E"), (-.2, .55, "#5E8A6E"))) for p in anda(avo(x, z, cc, 1.45), (51.4 + i * .4, -1.4, 0, 0), (53.4 + i * .4, 0, 0, 0))], CARTAZ("AS AVÓS", 1.75, 1.75, -1.36, 1.1, .3, 110, VM, fromMs=k(55.5))], PC, SALA)
+cena(c, "avos", 58.3, [1.5, 1.8, 5.8], [-.1, 1.5, 4.6], [0, .95, 0], [parede("#4E6A6E"), *prat(-.2, -1.1, 3.6, 3, 8, .75, 4), *balcao(1.6, .3, 1.4), *homem(1.75, -.25, "#C98A1E", 1.6, 1, .02, CAB), *[p for i, (x, z, cc) in enumerate(((-1.9, .5, "#8E6AA8"), (-1.05, .8, "#B0596E"), (-.2, .55, "#5E8A6E"))) for p in anda(avo(x, z, cc, 1.45), (51.4 + i * .4, -1.4, 0, 0), (53.4 + i * .4, 0, 0, 0))]], PC, SALA)
 fl(c, "criancas", 60.1, "v_menina", (.5, .45, 1.02), (.5, .42, 1.15))
 cena(c, "volta", 63.3, [-1.5, 1.7, 5.6], [.2, 1.45, 4.6], [0, .85, 0], [parede("#4E6A6E"), *balcao(1.3, .2, 1.8), *homem(1.4, -.3, "#C98A1E", 1.6, 1, .02, CAB), *[p for i, x in enumerate((-2.0, -1.2, -.4)) for p in anda([*crianca(x, .5, ROT[i], 1.2), *cart(x + .2, .42, .72, .55, "#D8433A")], (60.1, -.8, 0, 0), (62.4, 0, 0, 0))]], PC, SALA)
-c.tx = [T(.9, 2.2, "Um buraco", size=60), T(2.6, 5.4, "Telefone nos poços", size=50), T(9.6, 11.2, "Levita devagar", size=52), T(14.1, 15.4, "Cai de novo", size=56, color="secondary"), T(20.2, 21.9, "Gasta energia", size=52), T(23.5, 25.5, "Agente do FBI", size=52), T(27.9, 30.1, "Ou o cientista", size=52), T(31.0, 33.6, "Uma dupla fez tudo", size=50), T(36.2, 38.0, "Com começo e fim", size=50), T(38.6, 40.6, "Alguns gostaram", size=52), T(42.9, 44.7, "No começo, vendeu", size=50), T(45.2, 48.6, "Até o fim de 1982", size=50), T(49.0, 51.2, "Entre os mais vendidos", size=48), T(52.0, 54.6, "Quem comprava?", size=52), T(58.5, 59.9, "As crianças jogaram", size=52), T(61.8, 63.0, "Começou a volta", size=52)]
+c.tx = [T(.9, 2.2, "Um buraco", size=60), T(2.6, 5.4, "Telefone nos poços", size=50), T(9.6, 11.2, "Levita devagar", size=52), T(14.1, 15.4, "Cai de novo", size=56, color="secondary"), T(20.2, 21.9, "Gasta energia", size=52), T(23.5, 25.5, "Agente do FBI", size=52), T(27.9, 30.1, "Ou o cientista", size=52), T(31.0, 33.6, "Uma dupla fez tudo", size=50), T(36.2, 38.0, "Com começo e fim", size=50), T(38.6, 40.6, "Alguns gostaram", size=52), T(42.9, 44.7, "No começo, vendeu", size=50), T(45.2, 48.6, "Até o fim de 1982", size=50), T(49.0, 51.2, "Entre os mais vendidos", size=48), T(52.0, 54.6, "Quem comprava?", size=52), T(55.4, 58.0, "As avós", size=56, color="secondary"), T(58.5, 59.9, "As crianças jogaram", size=52), T(61.8, 63.0, "Começou a volta", size=52)]
 c.so += [S("impacto", 1.0), S("impacto", 14.1), S("toque", 15.6), S("impacto", 16.7), S("toque", 17.8), S("impacto", 19.0), S("toque", 23.5), S("clique", 34.8), S("subida", 45.0), S("impacto", 47.3), S("toque", 55.5), S("impacto", 61.8)]
 c.salva()
 
@@ -106,7 +106,7 @@ c.salva()
 c = Cap(5, 63.8, dict(already=4, alreadyPaid=[1]))
 cena(c, "fila", 5.8, [-1.8, 1.8, 6.4], [.2, 1.5, 5.0], [0, .9, 0], [parede("#5E5A6E"), *balcao(2.0, .1, 1.6), *homem(2.1, -.35, "#C98A1E", 1.6, 1, .02, CAB), *[p for i, x in enumerate((-2.9, -2.1, -1.3, -.5, .3, 1.0)) for p in anda([*(avo if i in (1, 4) else crianca)(x, .5 if i % 2 else .3, ROT[i], 1.45 if i in (1, 4) else 1.2), *cart(x + .2, .42, .74, .5, "#D8433A")], (0, -.5, 0, 0), (4.5, 0, 0, 0))], CARTAZ("DEVOLUÇÕES", 1.7, 1.95, -1.36, 2.0, .42, 140, VM, fromMs=k(4.4))], PC, SALA)
 seq(c, ("batem", 11.0, "cartucho", *zo(.5, .5, 1.0, 1.25)))
-c.motion("voltaram", 19.0, P("Balanca", .5, .5, 1.15, esquerda=txt("4 mi", 30), direita=txt("3,5 mi", 30), pesos=[dict(atMs=c.r(12.7), peso=-.6), dict(atMs=c.r(14.6), peso=.15)]))
+c.motion("voltaram", 19.0, P("Balanca", .5, .5, 1.15, esquerda=txt("4 mi", 30), direita=txt("3,5 mi", 30), pesos=[dict(atMs=c.r(12.7), peso=-.6), dict(atMs=c.r(14.6), peso=-.08)]))
 seq(c, ("susto", 21.0, "d_star", *zo(.5, .5, 1.05, 1.25)))
 c.motion("dezembro", 26.5, P("CartaoData", .5, .48, 1.2, semana="Ter", dia="7", mes="dez"))
 c.motion("bolsa", 30.0, P("NumeroNoticia", .5, .5, 1.1, ate=33, texto="% de queda em um dia", durMs=1400))
@@ -117,7 +117,7 @@ c.motion("prejuizo", 55.1, P("Contador", .5, .48, 1.35, valor=536, rotulo="milh�
 c.globo("elp", 58.1, gc((54.6, -99, 34, 2.2, 0), (58.3, -106.3, 31.9, .55, 0.2)), (-105, 20), pins=[pin(ELP, "EL PASO", 56.6)])
 seq(c, ("elpaso", 59.6, "elpaso", *zo(.55, .72, 1.1, 1.3)))
 cena(c, "deposito", 63.8, [-1.8, 1.9, 6.6], [.2, 1.6, 5.2], [0, 1.0, 0], [parede("#3A3630"), *[bloco([.12, 2.6, .12], [x, 1.3, -1.2], "#6E6A60") for x in (-3, -1, 1, 3)], *monte(-.2, -.1, 110, 2.3, 1.7, .6, 12), *homem(2.4, .6, "#4A5A3A", 1.35, 3, .02, CAB)], PN, BREU)
-c.tx = [T(6.1, 7.9, "A conta não bate", size=52), T(8.3, 10.8, "Loja não é criança", size=50), T(15.0, 18.6, "Quase tudo voltou", size=50), T(19.3, 20.9, "O susto veio antes", size=50), T(27.0, 29.8, "Ações da Warner", size=50), T(23.0, 26.2, "Dezembro de 1982", size=50), T(32.4, 34.7, "Lojas entupidas", size=52), T(34.9, 37.1, "O dobro da procura", size=50), T(50.6, 54.6, "Prejuízo em 1983", size=52), T(58.3, 59.5, "El Paso, Texas", size=52), T(61.8, 63.3, "Sumir com ela", size=52)]
+c.tx = [T(6.1, 7.9, "A conta não bate", size=52), T(8.3, 10.8, "Loja não é criança", size=50), T(12.0, 13.8, "4 milhões feitos", size=52), T(14.0, 18.6, "3,5 milhões de volta", size=50), T(19.3, 20.9, "O susto veio antes", size=50), T(27.0, 29.8, "Ações da Warner", size=50), T(23.0, 26.2, "Dezembro de 1982", size=50), T(32.4, 34.7, "Lojas entupidas", size=52), T(34.9, 37.1, "O dobro da procura", size=50), T(50.6, 54.6, "Prejuízo em 1983", size=52), T(58.3, 59.5, "El Paso, Texas", size=52), T(61.8, 63.3, "Sumir com ela", size=52)]
 c.so += [S("impacto", 4.4), S("toque", 14.5), S("toque", 21.3), S("impacto", 28.9), S("clique", 39.4), S("impacto", 39.9), S("clique", 42.6), S("impacto", 46.3), S("subida", 50.0), S("impacto", 53.4), S("subida", 60.0)]
 c.salva()
 
@@ -125,7 +125,7 @@ c.salva()
 c = Cap(6, 77.4, dict(already=4, alreadyPaid=[1]))
 c.globo("rota", 6.4, gc((-1.7, -106.4, 31.8, .5, 0.1), (6.6, -106.1, 32.4, .42, 0.24)), (-105, 20), pins=[pin(ELP, "EL PASO", .2, side="left"), pin(ALA, "ALAMOGORDO", 4.2)], routes=[rota(2.3, 5.0, ELP, ALA)])
 seq(c, ("logica", 8.7, "duna2", *A1))
-cena(c, "noite", 14.1, [-1.8, 1.7, 6.0], [.2, 1.4, 4.9], [0, .7, 0], [*deserto("#6E5A48"), *monte(1.2, .1, 34, .9, .5, .6, 3), *mov(trator(-2.4, .1, 1.05), 10.8, 13.8, 2.8), CARTAZ("PROIBIDO CATAR", -1.7, 1.75, -1.36, 2.2, .4, 130, VM, fromMs=k(8.9), untilMs=k(10.8)), *estrelas_(1)], bx(9, 5, "#6E5640"), BREU, CEUN)
+cena(c, "noite", 14.1, [-1.8, 1.7, 6.0], [.2, 1.4, 4.9], [0, .7, 0], [*deserto("#6E5A48"), *monte(1.2, .1, 34, .9, .5, .6, 3), *mov(trator(-2.4, .1, 1.05), 10.8, 13.8, 2.8), CARTAZ("PROIBIDO CATAR", -1.7, 1.75, -1.36, 2.2, .4, 130, VM, fromMs=k(8.9), untilMs=k(10.8)), *estrelas_(1)], bx(13, 7, "#6E5640"), BREU, CEUN)
 cena(c, "comboio", 16.8, [2.0, 2.0, 8.2], [-.2, 1.7, 6.6], [0, .85, 0], [*deserto(), *[p for i in range(4) for p in mov(carreta(-1.2 - i * 3.6, .4 - i * .12, .85, ("#C8452E", "#3F6FA8", "#57764A", "#C98A1E")[i]), 14.1, 16.9, 2.8)], CARTAZ("10 A 20 CARRETAS", 0, 2.5, -1.6, 3.0, .42, 140, "#2F5C8E", fromMs=k(14.4))], PA, SOL, CEUD)
 c.pag("jornal", 19.0, "jornal", [-.12, .75, 1.5], [-.1, .7, 1.15], [-.1, .68, 0])
 seq(c, ("quebrado", 21.9, "d_verm", *zo(.5, .62, 1.05, 1.3)))
@@ -149,7 +149,7 @@ c.salva()
 # 7 ================================================================ isso nunca aconteceu
 c = Cap(7, 43.3, dict(already=4, alreadyPaid=[1, 2]))
 cena(c, "boato", 5.4, [-1.6, 1.7, 5.6], [.1, 1.45, 4.6], [0, .9, 0], [parede("#4A5A4E"), *[p for i, x in enumerate((-2.0, -.7, .7, 2.0)) for p in [*crianca(x, .2, ROT[i], 1.5, (1, 3, 1, 1)[i]), *placaq(x, 1.55 + i * .06, .1, .32 + i * .17, i)]]], PC, SALA)
-c.motion("milhoes", 11.6, P("Rolagem", .5, .46, 1.5, valores=["caminhões", "milhões", "3,5 milhões"], em=[c.r(5.6), c.r(5.9), c.r(9.0)], rotulo="a cada vez que contam"))
+c.motion("milhoes", 11.6, P("Rolagem", .5, .46, 1.5, valores=["caminhões", "milhões", "3,5 milhões"], em=[c.r(5.6), c.r(5.9), c.r(9.0)], rotulo="cada vez maior"))
 c.globo("perto", 18.3, gc((10.5, -106, 32.6, 1.1, 0), (18.4, -105.6, 33.3, .5, 0.28)), (-105, 20), pins=[pin(ALA, "ALAMOGORDO", 13.3), pin(TRI, "TRINITY, 1945", 15.3, side="left"), pin(ROS, "ROSWELL", 17.4)])
 seq(c, ("roswell", 23.6, "roswell", (.35, .5, 1.05), (.6, .5, 1.35)))
 cena(c, "lenda", 30.2, [1.5, 1.7, 5.2], [-.1, 1.45, 4.2], [0, 1.0, 0], [parede("#3A3E4E"), *homem(-1.1, .1, "#5A5F6E", 1.65, 1, .02, "#8A8478"), *crianca(1.0, .3, "#D8433A", 1.35), *cart(1.25, .5, .6, .55), CARTAZ("LENDA", 0, 1.75, -1.36, 1.8, .5, 190, VM, fromMs=k(26.3))], PC, SALA)
@@ -161,7 +161,7 @@ c.so += [S("toque", 3.2), S("clique", 5.9), S("impacto", 9.0), S("impacto", 15.4
 c.salva()
 
 # 8 ================================================================ o que tinha lá embaixo
-c = Cap(8, 72.5, dict(already=3, alreadyPaid=[1, 2, 3]))
+c = Cap(8, 72.5, dict(already=4, alreadyPaid=[1, 2, 3]))
 c.motion("dia", 2.5, P("CartaoData", .5, .48, 1.2, semana="Sáb", dia="26", mes="abr"))
 seq(c, ("gente", 6.8, "d_dois", *A1), ("cata", 8.9, "d_cata", (.5, .5, 1.05), (.45, .35, 1.3)), ("autor", 13.6, "hsw2", *zo(.48, .4, 1.0, 1.15)))
 seq(c, ("procura", 18.2, "d_x1", *A2))
@@ -184,15 +184,15 @@ c = Cap(9, 60.7, dict(already=4, alreadyPaid=[1, 2, 3]))
 fl(c, "quem", 4.1, "v_atari", (.5, .5, 1.02), (.5, .5, 1.12))
 c.motion("lista", 9.8, P("ListaRiscada", .5, .47, 1.2, itens=[dict(texto="Concorrência demais", emMs=c.r(4.3)), dict(texto="Jogo ruim demais", emMs=c.r(5.7)), dict(texto="Computador em casa", emMs=c.r(7.0))]), fundo="papel")
 cena(c, "naoexistia", 12.3, [1.5, 1.7, 5.4], [-.1, 1.45, 4.4], [0, .85, 0], [parede("#3A2E2A"), *monte(-1.3, 0, 46, 1.0, 1.1, .55, 5), *[p for x in (.6, 1.3, 2.0) for p in cad(x, 0, "#C98A1E", 1.1)], *consoleat(.9, .02, .8, .6, False)], PN, SALA)
-c.motion("queda", 20.1, P("Rolagem", .5, .48, 1.45, valores=["3 bilhões", "100 milhões"], em=[c.r(12.6), c.r(18.3)], rotulo="de dólares por ano"))
+c.motion("queda", 20.1, P("Rolagem", .5, .48, 1.45, valores=["US$ 3 bi", "US$ 100 mi"], em=[c.r(12.6), c.r(18.3)], rotulo="vendas por ano nos EUA"))
 c.globo("japao", 23.9, gc((18.3, -150, 38, 2.6, 0), (24.1, 136, 36, 1.0, 0.12)), (150, 10), pins=[pin(JAP, "QUIOTO", 22.3)])
 seq(c, ("leilao", 31.0, "kit", (.55, .55, 1.05), (.5, .68, 1.6)))
 seq(c, ("museu", 33.3, "cartucho", *zo(.5, .5, 1.0, 1.15)))
-cena(c, "embaixo", 37.7, [-1.6, 1.8, 6.0], [.1, 1.5, 5.0], [0, 1.2, 0], [*corte(), *[p for i in range(28) for p in cart(round(-2.9 + (i % 14) * .45, 2), .1 + (i // 14) * .62, .02, .85, ROT[(i * 5) % 6])]], PM, SALA)
+cena(c, "embaixo", 37.7, [-1.6, 1.8, 6.0], [.1, 1.5, 5.0], [0, 1.2, 0], [*corte(), *[p for i in range(28) for p in cart(round(-2.9 + (i % 14) * .45, 2), .1 + (i // 14) * .62, .24, .85, ROT[(i * 5) % 6])]], PM, SALA)
 seq(c, ("hsw", 43.4, "hsw", *zo(.53, .42, 1.1, 1.35)))
 cena(c, "terapeuta", 51.4, [1.5, 1.7, 5.0], [-.1, 1.4, 4.0], [0, .9, 0], [parede("#6E5A4A"), *janela(-1.9, 1.75, -1.42, False), *cad(-1.0, .1, "#5E3E2A", 1.25), *hsw(-1.0, .15, 1.6), bloco([1.7, .3, .7], [1.0, .3, .1], "#5E7A6E"), bloco([1.7, .55, .16], [1.0, .6, -.25], "#4E6A5E"), *homem(1.0, .2, "#8E6AA8", 1.2, 1, .44, "#3A2618"), *mesa(0, .7, .6, .4, .4), *copo(0, .42, .7)], PM, SALA)
 fl(c, "gosta", 56.0, "g_titulo", (.5, .5, 1.05), (.5, .5, 1.2))
 fl(c, "casa", 60.7, "g_sobe", (.5, .5, 1.05), (.5, .5, 1.2), corta=5)
-c.tx = [T(.8, 2.2, "Quem quebrou?", size=54), T(2.5, 3.9, "Não foi um jogo só", size=50), T(10.1, 12.1, "Gente que não existia", size=48), T(12.7, 15.5, "Vendas nos Estados Unidos", size=46), T(22.8, 23.8, "Nintendo", size=56, color="secondary"), T(24.3, 26.3, "Foram a leilão", size=52), T(28.4, 30.8, "Mais de US$ 1.500", size=52), T(31.2, 33.1, "Smithsonian", size=54), T(43.8, 46.6, "Virou terapeuta", size=54), T(35.9, 37.5, "Taparam de novo", size=50), T(38.0, 39.6, "E Warshaw?", size=54)]
+c.tx = [T(.8, 2.2, "Quem quebrou?", size=54), T(2.5, 3.9, "Não foi um jogo só", size=50), T(10.1, 12.1, "Gente que não existia", size=48), T(20.4, 22.5, "Do Japão", size=52), T(22.8, 23.8, "Nintendo", size=56, color="secondary"), T(24.3, 26.3, "Foram a leilão", size=52), T(28.4, 30.8, "Um E.T.: mais de US$ 1.500", size=46), T(31.2, 33.1, "Smithsonian", size=54), T(43.8, 46.6, "Virou terapeuta", size=54), T(35.9, 37.5, "Taparam de novo", size=50), T(38.0, 39.6, "E Warshaw?", size=54), T(57.4, 60.3, "Só quer voltar para casa", size=46)]
 c.so += [S("toque", .8), S("clique", 4.3), S("clique", 5.7), S("clique", 7.0), S("impacto", 10.0), S("impacto", 18.3), S("toque", 22.4), S("clique", 28.4), S("impacto", 36.0), S("toque", 43.6), S("subida", 54.5)]
 c.salva()
