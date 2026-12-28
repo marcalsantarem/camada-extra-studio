@@ -13,6 +13,8 @@ Usa `scripts/publish_longo.py`, que reaproveita o login, a fila, a capa e o come
 | Quinta | `curiosidade`, `tecnologia` ou `games` | #CamadaCuriosa, #CamadaTech ou #CamadaGames |
 | Sábado | `misterio` | #CamadaMisterio |
 
+Antes de escolher, o script lê também a planilha da grade no Drive e pula o que o usuário reservou (skill `camada-extra-publicar`).
+
 O campo `assunto` é obrigatório: define o dia e entra sozinho na descrição.
 
 ## Modo 1 — Obrigatório ao terminar um vídeo longo

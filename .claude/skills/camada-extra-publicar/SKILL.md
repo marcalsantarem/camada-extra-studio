@@ -28,6 +28,7 @@ Vale a partir de **02/01/2027**; antes disso o script usa a grade anterior.
 - Ao mudar a data de um longo, mude junto os Shorts dele (ver "Mudar horário ou título").
 - **Não há grade de datas especiais:** a tabela acima vale todos os dias, feriados e réveillon inclusive (a fonte é a planilha do usuário).
 - Um vídeo já na fila a até 1h de um horário ocupa esse horário.
+- **O agendador sempre lê a planilha da grade no Drive antes de escolher:** só usa horário livre no YouTube **e** na planilha. Sem acesso à planilha ele para; `--sem-planilha` só se o usuário concordar. Com `--quando` num horário reservado, ele avisa e segue.
 
 ---
 
@@ -111,7 +112,7 @@ Acerta tudo junto: YouTube, `publish.json`, arquivos do Short no Drive, data do 
 ## Planilha da grade (Google Drive)
 
 `grade-camada-extra.xlsx` mostra a fila real, com os buracos em vermelho. É refeita sozinha, no mesmo arquivo, ao publicar um Short ou um longo e ao usar `alterar_video.py`. Depois de qualquer outra mudança (feita no YouTube Studio, vídeo apagado), rode `python3 scripts/grade_planilha.py`.
-- O que o usuário escreve num horário vazio é mantido em roxo. É anotação, **não é ordem de agendamento**: mostre e pergunte.
+- O que o usuário escreve num horário vazio é mantido em roxo e **reserva o horário** (o agendador pula). Não é ordem de agendamento: mostre e pergunte. Para liberar, o usuário apaga o texto da célula; `--limpar-anotacoes` apaga todas (só a pedido).
 - Precisa de `pip install openpyxl` e do acesso ao Drive (seção acima). Falha na planilha nunca desfaz o agendamento: avise e rode de novo.
 
 ---
