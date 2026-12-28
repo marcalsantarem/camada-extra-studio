@@ -2,7 +2,7 @@ Os Estados Unidos bombardearam um estaleiro militar no porto de Havana na madrug
 
 Informações apuradas até as 9h30 (horário de Brasília). A situação pode ter mudado desde então.
 
-Fontes: Agência Brasil, AFP, BBC, Brasil de Fato, CBS News, Estado de Minas, Infobae, Metrópoles e O Tempo.
+Fontes: AFP, BBC, Brasil de Fato, CBS News, Estado de Minas, Infobae, Metrópoles e O Tempo.
 Imagens: AFP, AP, CNBC-TV18, Governo dos EUA, NASA, CIA e Wikimedia Commons.
 
 Acompanhe o Camada Extra (@camadaextratv).
