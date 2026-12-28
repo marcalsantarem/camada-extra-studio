@@ -36,11 +36,11 @@ Etapas: roteiro → voz → montagem (`episodes/<longo>/build_shorts.py`) → re
 | 2027-01-10 22:00 | cofre-sementes-cofre | ok | ok | ok | ok | https://youtu.be/qc28Pqbd1mE 2027-01-10 22:00 | enviado |
 | 2027-01-11 08:30 | operacao-mincemeat-cilio | ok | ok | ok | ok | https://youtu.be/8j8g2VEiYkc 2027-01-11 08:30 | enviado |
 | 2027-01-11 16:00 | operacao-mincemeat-nome | ok | ok | ok | ok | https://youtu.be/107f3ENZtd8 2027-01-11 16:00 | enviado |
-| 2027-01-11 19:30 | cesio-137-cadeira | ok | ok | – | ok | –  | – |
-| 2027-01-11 22:00 | cesio-137-colher | ok | ok | – | ok | –  | – |
-| 2027-01-12 08:30 | tetris-uniao-sovietica-teclado | ok | ok | – | ok | –  | – |
+| 2027-01-11 19:30 | cesio-137-cadeira | ok | ok | ok | ok | https://youtu.be/6uxWyRkWjUc 2027-01-11 19:30 | enviado |
+| 2027-01-11 22:00 | cesio-137-colher | ok | ok | ok | ok | https://youtu.be/-8-hkd83G_Y 2027-01-11 22:00 | enviado |
+| 2027-01-12 08:30 | tetris-uniao-sovietica-teclado | ok | ok | ok | ok | https://youtu.be/a95mnT6FkBw 2027-01-12 08:30 | enviado |
 | 2027-01-12 11:30 | tetris-uniao-sovietica-travou | ok | ok | ok | ok | https://youtu.be/MeR-tqoR4fw 2027-01-12 11:30 | enviado |
 | 2027-01-12 16:00 | tumba-qin-cor | ok | ok | ok | ok | https://youtu.be/bpx3cvDDQyo 2027-01-12 16:00 | enviado |
-| 2027-01-12 19:30 | tumba-qin-peixe | ok | ok | – | ok | –  | – |
-| 2027-01-12 22:00 | super-el-nino-tomate | ok | ok | – | ok | –  | – |
-| 2027-01-13 08:30 | super-el-nino-depois | ok | ok | – | ok | –  | – |
+| 2027-01-12 19:30 | tumba-qin-peixe | ok | ok | ok | ok | https://youtu.be/0Lv8YEb8fro 2027-01-12 19:30 | enviado |
+| 2027-01-12 22:00 | super-el-nino-tomate | ok | ok | ok | ok | https://youtu.be/4l3y6x59Htk 2027-01-12 22:00 | enviado |
+| 2027-01-13 08:30 | super-el-nino-depois | ok | ok | ok | ok | https://youtu.be/4ZXG7b4EmCU 2027-01-13 08:30 | enviado |
