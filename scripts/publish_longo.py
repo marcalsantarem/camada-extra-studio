@@ -29,6 +29,7 @@ import publish_youtube as P  # noqa: E402  (login, agenda, capa, comentário)
 
 ROOT = P.ROOT
 HASHTAGS = {"HISTORIA": "#Historia", "CIENCIA": "#Ciencia", "MISTERIOS": "#Misterios"}
+HASHTAG_ASSUNTO = {"historia": "#CamadaHistoria", "curiosidade": "#CamadaCuriosa", "tecnologia": "#CamadaTech", "games": "#CamadaGames", "misterio": "#CamadaMisterio"}
 TAGS = {
     "HISTORIA": ["historia", "documentario", "curiosidades", "camadaextra", "historia real"],
     "MISTERIOS": ["misterios", "documentario", "curiosidades", "camadaextra", "misterio real"],
@@ -52,11 +53,14 @@ def link_curto(url: str) -> str:
     return f"flic.kr/p/{out}"
 
 
-def metadados(slug: str) -> dict:
+def metadados(slug: str, assunto: str | None = None) -> dict:
     ep = ROOT / "episodes" / slug
     longo = json.loads(ler(ep / "longo.json"))
     titulo = P.clean_title(longo["titulo"])
     badge = longo.get("badge", "HISTORIA")
+    assunto = assunto or longo.get("assunto")
+    if assunto not in HASHTAG_ASSUNTO:
+        raise SystemExit(f"Falta \"assunto\" em episodes/{slug}/longo.json ({', '.join(HASHTAG_ASSUNTO)}): define o dia da semana e a hashtag.")
     abertura = ler(ep / "descricao.md")
     capitulos = ler(ep / "capitulos.txt")
     if not abertura:
@@ -85,20 +89,23 @@ def metadados(slug: str) -> dict:
                 creditos.append(linha)
                 compactos.append(linha if ia else " · ".join(x for x in [item.get("author"), item.get("license"), link_curto(item.get("url") or "")] if x))
 
+    hashtags = f"#CamadaExtra {HASHTAG_ASSUNTO[assunto]} {HASHTAGS.get(badge, '#Historia')} #Documentario"
+
     def montar(lista: list[str]) -> str:
         partes = [abertura, "", "Capítulos:", capitulos]
         if fontes:
             partes += ["", "Fontes:", *fontes]
         if lista:
             partes += ["", "Imagens:", *lista]
-        partes += ["", "Inscreva-se no Camada Extra (@camadaextratv) para mais histórias reais.", "", f"#CamadaExtra {HASHTAGS.get(badge, '#Historia')} #Documentario"]
+        partes += ["", "Inscreva-se no Camada Extra (@camadaextratv) para mais histórias reais.", "", hashtags]
         return "\n".join(partes)
 
     descricao = montar(creditos)
     if len(descricao) > 5000:
         descricao = montar(compactos)
-    if len(descricao) > 5000:  # limite do YouTube: corta os créditos excedentes, nunca os capítulos
-        descricao = descricao[:4950].rsplit("\n", 1)[0] + "\n(créditos completos em assets/CREDITS.md)"
+    if len(descricao) > 5000:  # limite do YouTube: corta os créditos excedentes, nunca os capítulos nem as hashtags
+        corte = descricao.removesuffix(hashtags)[:4990 - len(hashtags)].rsplit("\n", 1)[0].rstrip()
+        descricao = f"{corte}\n\n{hashtags}"
     return {
         "title": titulo,
         "description": descricao,
@@ -131,7 +138,8 @@ def main() -> int:
     ap.add_argument("--only-thumbnail", action="store_true")
     ap.add_argument("--variant", help="com --only-thumbnail: aplica outra variante (ex.: b)")
     ap.add_argument("--only-comment", action="store_true")
-    ap.add_argument("--quando", help='data e hora exatas em Brasília, ex.: "2026-12-30 11:30" (padrão: próximo horário livre)')
+    ap.add_argument("--quando", help='data e hora exatas em Brasília, ex.: "2027-02-16 12:00" (padrão: próximo horário livre)')
+    ap.add_argument("--assunto", choices=sorted(HASHTAG_ASSUNTO), help="padrão: \"assunto\" do longo.json. Dia da semana e hashtag: historia = terça; curiosidade, tecnologia e games = quinta; misterio = sábado")
     a = ap.parse_args()
     if a.quando and a.unlisted:
         raise SystemExit("Use --quando ou --unlisted, não os dois.")
@@ -166,7 +174,8 @@ def main() -> int:
     if reg_p.exists() and not a.force and not a.dry_run:
         prev = json.loads(reg_p.read_text(encoding="utf-8"))
         raise SystemExit(f"'{a.slug}' já foi enviado → {prev.get('url')}. Use --force para reenviar.")
-    meta = metadados(a.slug)
+    a.assunto = a.assunto or json.loads(ler(ep / "longo.json")).get("assunto")
+    meta = metadados(a.slug, a.assunto)
 
     print(f"Arquivo   : {video.relative_to(ROOT)}")
     print(f"Título    : {meta['title']} ({len(meta['title'])}/100)")
@@ -194,7 +203,7 @@ def main() -> int:
             if quando.astimezone(timezone.utc) in {o.astimezone(timezone.utc) for o in ocupados}:
                 raise SystemExit(f"--quando {a.quando}: já existe um vídeo agendado nesse horário.")
         else:
-            quando = P.proximo_horario(minimo, ocupados, "longo")
+            quando = P.proximo_horario(minimo, ocupados, "longo", P.DIA_DO_ASSUNTO.get(a.assunto))
         print(f"Horário   : {quando:%d/%m/%Y às %H:%M} (Brasília)")
     reg = P.enviar(yt, video, meta, quando)
     reg["formato"] = "longo"

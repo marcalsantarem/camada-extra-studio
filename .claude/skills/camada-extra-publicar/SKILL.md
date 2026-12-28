@@ -1,29 +1,31 @@
 ---
 name: camada-extra-publicar
-description: Etapa final obrigatória após gerar/renderizar qualquer vídeo do Camada Extra e comando direto de envio para o YouTube. Ao terminar um vídeo, apresenta na conversa o arquivo .mp4 final, o título escolhido (≤ 100 caracteres) e o próximo horário livre (grade semanal de Brasília; especial e curinga só quando pedidos; prévia e vd-longo para Shorts tirados de um vídeo longo), e pergunta explicitamente se já deve publicar ou não. Também permite publicar qualquer vídeo sob demanda quando o usuário pede para enviar/publicar passando o nome ou slug (ex.: "envie <slug>", "publique <nome>.mp4").
+description: Etapa final obrigatória após gerar/renderizar qualquer vídeo do Camada Extra e comando direto de envio para o YouTube. Ao terminar um vídeo, apresenta na conversa o arquivo .mp4 final, o título escolhido (≤ 100 caracteres) e o próximo horário livre (grade semanal de Brasília; especial e notícia só quando pedidos; prévia e vd-longo para Shorts tirados de um vídeo longo), e pergunta explicitamente se já deve publicar ou não. Também permite publicar qualquer vídeo sob demanda quando o usuário pede para enviar/publicar passando o nome ou slug (ex.: "envie <slug>", "publique <nome>.mp4").
 ---
 
 # Publicação no YouTube — Camada Extra (@camadaextratv)
 
 Usa `scripts/publish_youtube.py`, que consulta a fila real do canal e agenda automaticamente no próximo horário livre do tipo pedido, com margem mínima de 30 min. A grade fica em `GRADE_SEMANAL` no script (horário de Brasília):
 
-| Horário | Seg | Ter | Qua | Qui | Sex | Sáb | Dom |
-|---|---|---|---|---|---|---|---|
-| 08:30 | especial | especial | especial | especial | especial | especial | especial |
-| 11:30 | **longo** | normal | **longo** | normal | **longo** | normal | normal |
-| 16:00 | normal | curinga | normal | curinga | normal | normal | curinga |
-| 19:30 | normal | normal | normal | normal | normal | normal | normal |
-| 22:00 | vd-longo | prévia | vd-longo | prévia | vd-longo | normal | prévia |
+| Horário | O que sai | Dias |
+|---|---|---|
+| 08:00 | **especial**: assunto do dia, Short ligado à data | todos |
+| 10:00 | **noticia** (manhã): fato relevante do dia anterior | todos |
+| 12:00 | **longo** | terça, quinta e sábado |
+| 16:00 | normal | todos |
+| 19:00 | **noticia** (noite): fato relevante do próprio dia | todos |
+| 21:30 | normal | todos |
 
-Vale a partir de **28/12/2026**; antes disso o script usa a grade anterior (20:00 no lugar de 19:30 e 22:00).
+Vale a partir de **02/01/2027**; antes disso o script usa a grade anterior.
 
-- **normal**: automático dos Shorts. **longo**: só vídeos longos (`publish_longo.py`).
-- **especial** e **curinga**: Shorts, só quando o usuário pedir explicitamente (`--slot especial` ou `--slot curinga`).
-- **prévia** e **vd-longo**: Shorts com conteúdo de um vídeo longo. A prévia sai na véspera; o vd-longo, no primeiro horário livre depois da estreia (normalmente na mesma noite). O longo precisa já estar agendado:
+- **normal**: automático dos Shorts, da fila comum do canal. **longo**: só vídeos longos (`publish_longo.py`).
+- **especial** e **noticia**: só quando o usuário pedir (`--slot especial`, `--slot noticia`). Notícia é sob demanda, nunca obrigatória: horário vazio fica vazio e não é ocupado por Short normal.
+- **prévia** e **vd-longo**: Shorts com conteúdo de um vídeo longo. Usam os horários normais, de preferência o das 21:30: a prévia na véspera e o vd-longo na noite da estreia (ou no primeiro livre depois). O longo precisa já estar agendado:
   ```bash
   python3 scripts/publish_youtube.py <slug-do-short> --slot previa --longo <slug-do-longo>
   python3 scripts/publish_youtube.py <slug-do-short> --slot vd-longo --longo <slug-do-longo>
   ```
+- Ao mudar a data de um longo, mude junto os Shorts dele e a data na linha "Vídeo completo" da descrição.
 - **Não há grade de datas especiais:** a tabela acima vale todos os dias, feriados e réveillon inclusive (a fonte é a planilha do usuário).
 - Um vídeo já na fila a até 1h de um horário ocupa esse horário.
 

@@ -5,7 +5,15 @@ description: Etapa final obrigatória de todo VÍDEO LONGO do Camada Extra (7–
 
 # Publicação de vídeo longo — Camada Extra (@camadaextratv)
 
-Usa `scripts/publish_longo.py`, que reaproveita o login, a fila, a capa e o comentário do `publish_youtube.py` dos Shorts, com metadados de vídeo longo (sem `#Shorts`). Agenda sempre no próximo horário **longo** livre da grade: **segunda, quarta e sexta às 11:30** (Brasília).
+Usa `scripts/publish_longo.py`, que reaproveita o login, a fila, a capa e o comentário do `publish_youtube.py` dos Shorts, com metadados de vídeo longo (sem `#Shorts`). Agenda sempre no próximo horário **longo** livre da grade: **12:00** (Brasília), no dia do assunto do vídeo:
+
+| Dia | Assunto (`"assunto"` no `longo.json`) | Hashtag na descrição |
+|---|---|---|
+| Terça | `historia` | #CamadaHistoria |
+| Quinta | `curiosidade`, `tecnologia` ou `games` | #CamadaCuriosa, #CamadaTech ou #CamadaGames |
+| Sábado | `misterio` | #CamadaMisterio |
+
+O campo `assunto` é obrigatório: define o dia e entra sozinho na descrição.
 
 ## Modo 1 — Obrigatório ao terminar um vídeo longo
 

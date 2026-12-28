@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Publicação agendada de Shorts no YouTube (@camadaextratv) — horários da
-GRADE_SEMANAL (Brasília); especial e curinga só com --slot; prévia e vd-longo, com --slot e --longo <slug>.
+GRADE_SEMANAL (Brasília); especial e notícia só com --slot; prévia e vd-longo, com --slot e --longo <slug>.
 
 O script:
   1. Resolve o vídeo a partir de um <slug> (out/<slug>.mp4) ou caminho/nome de arquivo .mp4.
@@ -74,34 +74,34 @@ except ImportError:  # pragma: no cover
     _RequestsHttp = None
 
 ROOT = Path(__file__).resolve().parent.parent
-# Grade semanal (Brasília): horário → tipo de vídeo em cada dia, de segunda a domingo.
+# Grade semanal (Brasília): horário → tipo de vídeo em cada dia, de segunda a domingo. Fonte: planilha do dono do canal.
 # "normal" é o automático dos Shorts; "longo", o dos vídeos longos (publish_longo.py);
-# "especial" e "curinga" são Shorts que só entram com --slot;
-# "previa" (véspera do longo) e "vd-longo" (depois do longo) são Shorts derivados: --slot + --longo <slug>.
-E, N, C, L, P, V = "especial", "normal", "curinga", "longo", "previa", "vd-longo"
+# "especial" (assunto do dia, ligado à data) e "noticia" (sob demanda, nunca obrigatória) só entram com --slot;
+# "previa" (véspera do longo) e "vd-longo" (depois do longo) são Shorts derivados: --slot + --longo <slug>;
+# desde 02/01/2027 eles usam os horários normais, de preferência o das 21:30.
+E, N, C, L, P, V, M = "especial", "normal", "curinga", "longo", "previa", "vd-longo", "noticia"
 GRADE_SEMANAL = {
     #          seg ter qua qui sex sáb dom
+    (8, 0):   (E,  E,  E,  E,  E,  E,  E),
+    (10, 0):  (M,  M,  M,  M,  M,  M,  M),   # notícia da manhã: fato do dia anterior
+    (12, 0):  (None, L, None, L, None, L, None),
+    (16, 0):  (N,  N,  N,  N,  N,  N,  N),
+    (19, 0):  (M,  M,  M,  M,  M,  M,  M),   # notícia da noite: fato do próprio dia
+    (21, 30): (N,  N,  N,  N,  N,  N,  N),
+}
+HORA_DERIVADOS = (21, 30)
+# Assunto do vídeo longo → dia da semana (0 = segunda) em que ele sai.
+DIA_DO_ASSUNTO = {"historia": 1, "curiosidade": 3, "tecnologia": 3, "games": 3, "misterio": 5}
+SEM_LONGO = {date(2027, 1, 2)}  # a pedido do dono do canal: o primeiro longo da grade nova é o de 05/01
+INICIO_GRADE_NOVA = date(2027, 1, 2)
+GRADE_SEMANAL_ANTERIOR = {  # até 01/01/2027 (pode ser apagada depois)
     (8, 30):  (E,  E,  E,  E,  E,  E,  E),
     (11, 30): (L,  N,  L,  N,  L,  N,  N),
     (16, 0):  (N,  C,  N,  C,  N,  N,  C),
     (19, 30): (N,  N,  N,  N,  N,  N,  N),
     (22, 0):  (V,  P,  V,  P,  V,  N,  P),
 }
-# A grade acima vale todos os dias, feriados inclusive, deste dia em diante.
-# Antes dele valem as anteriores, com horários próprios em 24 e 25/12 (podem ser apagadas depois).
-INICIO_GRADE_NOVA = date(2026, 12, 28)
-GRADE_SEMANAL_ANTERIOR = {
-    **{h: tipos for h, tipos in GRADE_SEMANAL.items() if h not in {(19, 30), (22, 0)}},
-    (20, 0): (N,) * 7,
-}
-GRADE_NATAL_ANTERIOR = {
-    (8, 30):  (E,) * 7,
-    (11, 30): (L,  N,  L,  N,  L,  N,  N),
-    (15, 0):  (N,  C,  N,  C,  N,  C,  C),
-    (17, 0):  (N,) * 7,
-    (20, 30): (N,) * 7,
-}
-SLOTS_SHORTS = (N, E, C, P, V)
+SLOTS_SHORTS = (N, E, M, P, V)
 # Vídeo na fila a até 1h de um horário ocupa esse horário (ex.: agendado às 12:00 na grade antiga ocupa 11:30).
 DISTANCIA_MINIMA = timedelta(minutes=60)
 FUSO = ZoneInfo("America/Sao_Paulo")
@@ -367,6 +367,17 @@ def agendamentos(youtube) -> set[datetime]:
         pagina = r.get("nextPageToken")
         if not pagina:
             break
+    # a lista de envios às vezes omite vídeos privados: completa com a busca do canal e com os registros do repositório
+    pagina = None
+    for _ in range(3):
+        r = youtube.search().list(part="id", forMine=True, type="video", order="date", maxResults=50, pageToken=pagina).execute()
+        ids += [i["id"]["videoId"] for i in r.get("items", [])]
+        pagina = r.get("nextPageToken")
+        if not pagina:
+            break
+    for reg in (ROOT / "episodes").glob("*/publish.json"):
+        ids.append(json.loads(reg.read_text(encoding="utf-8")).get("videoId"))
+    ids = list(dict.fromkeys(i for i in ids if i))
     if not ids:
         print("Nenhum vídeo encontrado no canal.")
         return set()
@@ -396,21 +407,23 @@ def agendamentos(youtube) -> set[datetime]:
 
 
 def horarios_do_dia(dia: date, slot: str) -> list[tuple[int, int]]:
-    """Horários do tipo 'slot' nesse dia, pela grade semanal."""
-    if dia >= INICIO_GRADE_NOVA:
-        grade = GRADE_SEMANAL
-    else:
-        grade = GRADE_NATAL_ANTERIOR if (dia.month, dia.day) in {(12, 24), (12, 25)} else GRADE_SEMANAL_ANTERIOR
-    return sorted(hora for hora, tipos in grade.items() if tipos[dia.weekday()] == slot)
+    """Horários do tipo 'slot' nesse dia, pela grade semanal, na ordem de preferência."""
+    nova = dia >= INICIO_GRADE_NOVA
+    if slot == L and dia in SEM_LONGO:
+        return []
+    derivado = nova and slot in (P, V)
+    grade = GRADE_SEMANAL if nova else GRADE_SEMANAL_ANTERIOR
+    horas = sorted(hora for hora, tipos in grade.items() if tipos[dia.weekday()] == (N if derivado else slot))
+    return sorted(horas, key=lambda h: h != HORA_DERIVADOS) if derivado else horas
 
 
-def proximo_horario(depois_de: datetime, ocupados: set[datetime] | None = None, slot: str = "normal") -> datetime:
-    """Primeiro horário livre do tipo 'slot' na grade depois de 'depois_de'."""
+def proximo_horario(depois_de: datetime, ocupados: set[datetime] | None = None, slot: str = "normal", dia_semana: int | None = None) -> datetime:
+    """Primeiro horário livre do tipo 'slot' na grade depois de 'depois_de' (só no dia da semana pedido, se houver)."""
     base = depois_de.astimezone(FUSO)
     ocupados = ocupados or set()
     dia = base.date()
     for _ in range(366):
-        for h, m in horarios_do_dia(dia, slot):
+        for h, m in horarios_do_dia(dia, slot) if dia_semana in (None, dia.weekday()) else ():
             candidato = datetime(dia.year, dia.month, dia.day, h, m, tzinfo=FUSO)
             if candidato > base and all(abs(candidato - o) > DISTANCIA_MINIMA for o in ocupados):
                 return candidato
@@ -554,7 +567,7 @@ def main() -> int:
     ap.add_argument("--description", help="sobrescreve a descrição completa")
     ap.add_argument("--dry-run", action="store_true", help="simula metadados e próximo horário sem enviar o vídeo")
     ap.add_argument("--slot", choices=SLOTS_SHORTS, default="normal",
-                    help="tipo de horário: normal (padrão), especial, curinga, previa ou vd-longo — ver GRADE_SEMANAL")
+                    help="tipo de horário: normal (padrão), especial, noticia, previa ou vd-longo — ver GRADE_SEMANAL")
     ap.add_argument("--longo", metavar="SLUG", help="vídeo longo de onde o Short saiu (obrigatório com --slot previa ou vd-longo)")
     ap.add_argument("--quando", help='data e hora exatas em Brasília, ex.: "2027-01-05 08:30" (no lugar do horário automático)')
     ap.add_argument("--force", action="store_true", help="permite reenviar mesmo se episodes/<slug>/publish.json já existir")

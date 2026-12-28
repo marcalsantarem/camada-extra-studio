@@ -33,6 +33,7 @@ episodes/<slug>-c01/ … <slug>-cNN/
   "slug": "<slug>",
   "titulo": "<título do YouTube, ≤ 60 caracteres>",
   "badge": "HISTORIA",
+  "assunto": "historia",   // historia (terça) · curiosidade, tecnologia, games (quinta) · misterio (sábado)
   "bgm": { "id": "bgm_mystery", "volume": 0.16 },
   "capitulos": [
     { "slug": "<slug>-c01", "titulo": "O avião que sumiu", "papel": "gancho" },
