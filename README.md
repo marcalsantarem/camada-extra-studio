@@ -8,7 +8,7 @@ Pipeline de Shorts e vídeos longos do **Camada Extra** (@camadaextratv) em esti
 npm install
 pip install edge-tts requests
 # Opcional (publicação agendada no YouTube):
-pip install google-api-python-client google-auth-oauthlib tzdata
+pip install google-api-python-client google-auth-oauthlib tzdata openpyxl
 cp .env.example .env.local   # preencha FREESOUND_API_KEY, WIKIMEDIA_CONTACT…
 ```
 
@@ -29,7 +29,7 @@ Todo Short usa o estilo documental vertical (`docs/estilo-documental.md`, "Short
 | 6. Prévia e legibilidade | `npm run qa:sheet -- <slug> [--safe] [--diff-texto]` | `out/qa/<slug>/contact_sheet.jpg`, `legibilidade.json` |
 | 7. Render | `npm run render <slug>` (valida antes, gera `som_documental.py`, mixa `bgmParts` e confere duração) | MP4 1080x1920 30fps em `out/<slug>.mp4` |
 | 8. QA | `python3 scripts/qa_autorrejeitar.py <slug>` + skill `camada-extra-qa` | `episodes/<slug>/qa/autorrejeitar.json`, `episodes/<slug>/qa/report.md` |
-| 9. Publicação | skill `camada-extra-publicar` / `python3 scripts/publish_youtube.py <slug>` | agendamento pela grade semanal (`GRADE_SEMANAL` no script; especial e notícia com `--slot`; prévia e vd-longo com `--slot` + `--longo <slug>`; longos ter/qui/sáb 12h, no dia do assunto) + `episodes/<slug>/publish.json` |
+| 9. Publicação | skill `camada-extra-publicar` / `python3 scripts/publish_youtube.py <slug>` | agendamento pela grade semanal (`GRADE_SEMANAL` no script; especial e notícia com `--slot`; prévia e vd-longo com `--slot` + `--longo <slug>`; longos ter/qui/sáb 12h, no dia do assunto) + `episodes/<slug>/publish.json` + planilha da grade no Drive (`grade_planilha.py`, automática); mudar horário ou título: `alterar_video.py` |
 | 10. Aprendizados | `python3 scripts/yt_analytics.py` (semanal) | `docs/aprendizados.md`, `episodes/<slug>/metricas.json` |
 
 Imagem que não existe em banco nenhum: o projeto entrega o prompt e o dono do canal gera no Gemini (`docs/imagens-gemini.md`).
