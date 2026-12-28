@@ -20,20 +20,20 @@ Etapas: roteiro → voz → montagem (`episodes/<longo>/build_shorts.py`) → re
 | 2027-01-07 16:00 | biblioteca-alexandria-carvao | ok | ok | ok | ok | https://youtu.be/PjHccxtb--Q 2027-01-07 16:00 | enviado |
 | 2027-01-07 19:30 | torre-eiffel-vendida-venda | ok | ok | ok | ok | https://youtu.be/bLHo-WeE9io 2027-01-07 19:30 | enviado |
 | 2027-01-07 22:00 | torre-eiffel-vendida-fuga | ok | ok | ok | ok | https://youtu.be/mYHppzAMQKQ 2027-01-07 22:00 | enviado |
-| 2027-01-08 08:30 | chernobyl-botao | ok | ok | – | ok | –  | – |
-| 2027-01-08 16:00 | chernobyl-sapato | ok | ok | – | ok | –  | – |
+| 2027-01-08 08:30 | chernobyl-botao | ok | ok | ok | ok | https://youtu.be/DGjoD_EYRGU 2027-01-08 08:30 | enviado |
+| 2027-01-08 16:00 | chernobyl-sapato | ok | ok | ok | ok | https://youtu.be/fF13KyfNgOw 2027-01-08 16:00 | enviado |
 | 2027-01-08 19:30 | silent-hill-nevoa | ok | ok | ok | ok | https://youtu.be/Q86Qd3rVer4 2027-01-08 19:30 | enviado |
 | 2027-01-08 22:00 | silent-hill-pt | ok | ok | ok | ok | https://youtu.be/OHO3jvSXLlA 2027-01-08 22:00 | enviado |
 | 2027-01-09 08:30 | maquina-anticitera-pedra | ok | ok | ok | ok | https://youtu.be/TXBciwdCRtc 2027-01-09 08:30 | enviado |
-| 2027-01-09 11:30 | maquina-anticitera-olimpiada | ok | ok | – | ok | –  | – |
-| 2027-01-09 16:00 | enigma-turing-preguica | ok | ok | – | ok | –  | – |
-| 2027-01-09 19:30 | enigma-turing-abc | ok | ok | – | ok | –  | – |
+| 2027-01-09 11:30 | maquina-anticitera-olimpiada | ok | ok | ok | ok | https://youtu.be/TQB7DUua8tM 2027-01-09 11:30 | enviado |
+| 2027-01-09 16:00 | enigma-turing-preguica | ok | ok | ok | ok | https://youtu.be/5ELgkkrXTzY 2027-01-09 16:00 | enviado |
+| 2027-01-09 19:30 | enigma-turing-abc | ok | ok | ok | ok | –  | – |
 | 2027-01-09 22:00 | pompeia-almoco | ok | ok | ok | ok | https://youtu.be/SQQsxt79KCM 2027-01-09 22:00 | enviado |
 | 2027-01-10 08:30 | pompeia-familia | ok | ok | ok | ok | https://youtu.be/nLwxlj0rCnk 2027-01-10 08:30 | enviado |
-| 2027-01-10 11:30 | db-cooper-gravata | ok | ok | – | ok | –  | – |
-| 2027-01-10 16:00 | db-cooper-menino | ok | ok | – | ok | –  | – |
-| 2027-01-10 19:30 | cofre-sementes-arroz | ok | ok | – | ok | –  | – |
-| 2027-01-10 22:00 | cofre-sementes-cofre | ok | ok | – | ok | –  | – |
+| 2027-01-10 11:30 | db-cooper-gravata | ok | ok | ok | ok | https://youtu.be/4HaQ73jPkdg 2027-01-10 11:30 | enviado |
+| 2027-01-10 16:00 | db-cooper-menino | ok | ok | ok | ok | https://youtu.be/A3Ud3yDi-ko 2027-01-10 16:00 | enviado |
+| 2027-01-10 19:30 | cofre-sementes-arroz | ok | ok | ok | ok | https://youtu.be/FqyFi8UYNxU 2027-01-10 19:30 | enviado |
+| 2027-01-10 22:00 | cofre-sementes-cofre | ok | ok | ok | ok | https://youtu.be/qc28Pqbd1mE 2027-01-10 22:00 | enviado |
 | 2027-01-11 08:30 | operacao-mincemeat-cilio | ok | ok | – | ok | –  | – |
 | 2027-01-11 16:00 | operacao-mincemeat-nome | ok | ok | – | ok | –  | – |
 | 2027-01-11 19:30 | cesio-137-cadeira | ok | ok | – | ok | –  | – |
