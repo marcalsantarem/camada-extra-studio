@@ -19,7 +19,7 @@ const ROOT = resolve(import.meta.dirname, "..");
 const args = process.argv.slice(2);
 const slug = args[0];
 if (!slug) {
-  console.error("uso: npx tsx scripts/qa_contact_sheet.ts <slug> [--every 1000] [--at ms,ms] [--safe] [--cols 6] [--cego] [--cenas] [--scale 0.5]");
+  console.error("uso: npx tsx scripts/qa_contact_sheet.ts <slug> [--every 1000] [--at ms,ms] [--safe] [--cols 6] [--cego] [--cenas] [--scale 0.5] [--diff-texto]");
   process.exit(2);
 }
 const opt = (name: string) => {
@@ -30,7 +30,8 @@ const every = Number(opt("--every") ?? 1000);
 const cols = Number(opt("--cols") ?? 6);
 const safe = args.includes("--safe");
 const cego = args.includes("--cego");
-const tag = safe ? "_safe" : cego ? "_cego" : "";
+const diffTexto = args.includes("--diff-texto");
+const tag = safe ? "_safe" : cego ? "_cego" : diffTexto ? "_diff" : "";
 
 const sbPath = `episodes/${slug}/storyboard.json`;
 const raw = JSON.parse(readFileSync(resolve(ROOT, sbPath), "utf8"));
@@ -40,7 +41,7 @@ const fps = sb.fps;
 
 let times: number[];
 // --cenas: um quadro por cena (a 65% dela), dois nas cenas com mais de 4,5 s. --scale 0.5: quadros menores, bem mais rápido
-if (args.includes("--cenas")) times = sb.scenes.flatMap((s) => (s.endMs - s.startMs > 4500 ? [0.3, 0.85] : [0.65]).map((q) => Math.round(s.startMs + q * (s.endMs - s.startMs))));
+if (args.includes("--cenas") || (diffTexto && !opt("--at") && !opt("--every"))) times = sb.scenes.flatMap((s) => (s.endMs - s.startMs > 4500 ? [0.3, 0.85] : [0.65]).map((q) => Math.round(s.startMs + q * (s.endMs - s.startMs))));
 else if (opt("--at")) times = opt("--at")!.split(",").map(Number);
 else {
   times = [];
@@ -62,6 +63,25 @@ const gl = process.platform === "linux" && !existsSync("/dev/dri") ? ("swangle" 
 const chromiumOptions = { gl };
 const browserExecutable = process.env.REMOTION_BROWSER_EXECUTABLE ?? null;
 const composition = await selectComposition({ serveUrl, id: documental ? "CamadaExtraDocumental" : "CamadaExtraShort", inputProps, chromiumOptions, browserExecutable });
+
+if (diffTexto) {
+  if (!documental) {
+    console.error("--diff-texto só vale para episódios no formato documental");
+    process.exit(2);
+  }
+  const inputSem = { storyboard: raw, hideText: true };
+  for (const [i, ms] of times.entries()) {
+    const frame = Math.min(composition.durationInFrames - 1, Math.round((ms / 1000) * fps));
+    const base = `${String(i).padStart(3, "0")}_${ms}`;
+    await renderStill({ serveUrl, composition, frame, output: resolve(framesDir, `${base}_com.jpg`), inputProps, chromiumOptions, browserExecutable, imageFormat: "jpeg", jpegQuality: 92, scale: Number(opt("--scale") ?? 1) });
+    await renderStill({ serveUrl, composition, frame, output: resolve(framesDir, `${base}_sem.jpg`), inputProps: inputSem, chromiumOptions, browserExecutable, imageFormat: "jpeg", jpegQuality: 92, scale: Number(opt("--scale") ?? 1) });
+    process.stdout.write(`\r🔎 ${i + 1}/${times.length}`);
+  }
+  console.log("");
+  const py = process.platform === "win32" ? "python" : "python3";
+  execFileSync(py, ["scripts/qa_legibilidade.py", "--dir", outDir], { cwd: ROOT, stdio: "inherit" });
+  process.exit(0);
+}
 
 const index: { ms: number; frame: number; scene: string; file: string }[] = [];
 for (const [i, ms] of times.entries()) {

@@ -71,6 +71,11 @@ Tempos em ms desde a **entrada da peça**. **conteúdo** e **caminho** são obje
 | `Citacao` | retrato e frase de alguém: `palavras` entram nos instantes `em` (ou em sequência); use só frase verdadeira, com data e lugar em `onde` | `foto`: **conteúdo**<br>`frase`: texto<br>`nome`: texto<br>`cargo`: texto<br>`onde?`: texto<br>`emMs?`: número<br>`passoMs?`: número<br>`corpo?`: número<br>`aspas?`: true/false |
 | `Versoes` | o que cada lado diz, um sobre o outro: o lado que fala agora acende, o outro escurece | `lados`: lista de { foto: **conteúdo**; quem: texto; diz: texto; emMs: número; cor?: texto } |
 | `Gaveta` | gaveta de escrivaninha vista de cima, com cheques dentro: abre de `de` a `ate` (0–1) e um cheque cai em cada instante de `caem` | `de?`: número<br>`ate?`: número<br>`abreMs?`: número<br>`cheques?`: número<br>`caem?`: lista de número<br>`valor?`: texto<br>`etiqueta?`: texto |
+| `EscureceFoco` | modo explicação: escurece e desfoca de leve o que está por trás para a telestração acender por cima | `fator?`: número<br>`desfoca?`: número<br>`durMs?`: número<br>`saiMs?`: número<br>`children?`: **conteúdo** |
+| `FluxoTraco` | telestração de fluxo: tracejado à mão com boil correndo ao longo de `pts` (vento, rota, dinheiro, avanço militar), com ponta de seta | `pts`: lista de [número, número]<br>`cor?`: texto<br>`espessura?`: número<br>`traco?`: número<br>`vao?`: número<br>`vel?`: número<br>`durMs?`: número<br>`ponta?`: true/false<br>`sombra?`: true/false |
+| `AmassarLixeira` | documento ou ideia recusada: a folha amassa em polígono e cai dentro da lixeira (use reconstruction=true) | `titulo`: texto<br>`sub?`: texto<br>`amassaMs?`: número<br>`cor?`: texto<br>`rotuloLixeira?`: texto |
+| `JanelaRasgada` | revelação física em camadas: rasgo de papel com borda branca e sombra abre em (fx, fy) revelando `dentro` sobre `fora` | `fora`: **conteúdo**<br>`dentro`: **conteúdo**<br>`fx?`: número<br>`fy?`: número<br>`abreMs?`: número<br>`durMs?`: número<br>`fechaMs?`: número<br>`raio?`: número |
+| `Descasca` | revelação física: borda rasgada atravessa o quadro descascando `cima` para revelar `baixo`, com volta opcional | `cima`: **conteúdo**<br>`baixo`: **conteúdo**<br>`direcao?`: esq · dir · cima · baixo<br>`abreMs?`: número<br>`durMs?`: número<br>`voltaMs?`: número |
 
 ## Soltas (posicione com x, y, scale)
 
@@ -154,3 +159,5 @@ Tempos em ms desde a **entrada da peça**. **conteúdo** e **caminho** são obje
 | `FichaFatos` | ficha de apuração: número (ou palavra) grande e o que ele é, um por linha | `itens`: lista de { valor: texto; texto: texto; emMs: número }<br>`largura?`: número |
 | `NumeroNoticia` | número que dispara e trava, com o nome embaixo | `ate`: número<br>`texto`: texto<br>`durMs?`: número<br>`corpo?`: número |
 | `Cheque` | cheque refeito que cai na mesa; `datas` troca o ano a cada `passoMs` enquanto o valor fica igual; `carimbo` bate em `carimboMs` | `pagador`: texto<br>`favorecido`: texto<br>`valor`: texto<br>`datas?`: lista de texto<br>`passoMs?`: número<br>`carimbo?`: texto<br>`carimboMs?`: número<br>`cor?`: texto<br>`corpo?`: número |
+| `RotuloFio` | etiqueta com suporte de papel e fio apontador em boil; `dx`/`dy` (px) levam a ponta do fio até o detalhe | `texto`: texto<br>`sub?`: texto<br>`dx?`: número<br>`dy?`: número<br>`cor?`: texto<br>`fundo?`: texto<br>`corpo?`: número |
+| `Proibido` | sinal de proibido desenhado à mão com boil (círculo + barra diagonal em sequência) | `tamanho?`: número<br>`cor?`: texto<br>`durMs?`: número<br>`espessura?`: número |

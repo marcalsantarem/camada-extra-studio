@@ -371,6 +371,7 @@ def main() -> int:
     ap.add_argument("--provider", choices=sorted(PROVIDERS))
     ap.add_argument("--lead-in-ms", type=int, default=0, help="silêncio no início (desloca as legendas)")
     ap.add_argument("--duracao", type=float, help="duração-alvo do vídeo em segundos (ajusta a velocidade da fala)")
+    ap.add_argument("--refinar-ilhas", action="store_true", help="ajusta início de palavras após pausa usando ilhas de fala (RMS 10ms)")
     args = ap.parse_args()
 
     env = load_env()
@@ -418,6 +419,17 @@ def main() -> int:
     if args.lead_in_ms:
         words = [Word(w.text, w.start_ms + args.lead_in_ms, w.end_ms + args.lead_in_ms, w.confidence) for w in words]
     caps = to_remotion_captions(words)
+    # Em provedores alinhados por Whisper, refina palavras que caíram dentro de pausas (ilhas de fala)
+    if args.refinar_ilhas or provider in ("local_file", "kokoro", "openai"):
+        try:
+            sys.path.insert(0, str(ROOT / "scripts"))
+            from ilhas_fala import refinar_captions
+
+            caps, qtd_ilhas = refinar_captions(out_mp3, caps)
+            if qtd_ilhas:
+                log(f"  · ilhas_fala: {qtd_ilhas} palavra(s) realinhada(s) ao início real da voz")
+        except Exception as e:
+            log(f"  ⚠ ilhas_fala pulado: {e}")
     (audio_dir / "captions.json").write_text(json.dumps(caps, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     dur = duration_ms(out_mp3)

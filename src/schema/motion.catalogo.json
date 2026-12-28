@@ -1720,6 +1720,179 @@
    }
   }
  },
+ "EscureceFoco": {
+  "tela": true,
+  "desc": "modo explicação: escurece e desfoca de leve o que está por trás para a telestração acender por cima",
+  "props": {
+   "fator": {
+    "k": "numero",
+    "opcional": true
+   },
+   "desfoca": {
+    "k": "numero",
+    "opcional": true
+   },
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "saiMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "children": {
+    "k": "conteudo",
+    "opcional": true
+   }
+  }
+ },
+ "FluxoTraco": {
+  "tela": true,
+  "desc": "telestração de fluxo: tracejado à mão com boil correndo ao longo de `pts` (vento, rota, dinheiro, avanço militar), com ponta de seta",
+  "props": {
+   "pts": {
+    "k": "lista",
+    "de": {
+     "k": "tupla",
+     "de": [
+      {
+       "k": "numero"
+      },
+      {
+       "k": "numero"
+      }
+     ]
+    }
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "espessura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "traco": {
+    "k": "numero",
+    "opcional": true
+   },
+   "vao": {
+    "k": "numero",
+    "opcional": true
+   },
+   "vel": {
+    "k": "numero",
+    "opcional": true
+   },
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "ponta": {
+    "k": "sim_nao",
+    "opcional": true
+   },
+   "sombra": {
+    "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "AmassarLixeira": {
+  "tela": true,
+  "desc": "documento ou ideia recusada: a folha amassa em polígono e cai dentro da lixeira (use reconstruction=true)",
+  "props": {
+   "titulo": {
+    "k": "texto"
+   },
+   "sub": {
+    "k": "texto",
+    "opcional": true
+   },
+   "amassaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "rotuloLixeira": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "JanelaRasgada": {
+  "tela": true,
+  "desc": "revelação física em camadas: rasgo de papel com borda branca e sombra abre em (fx, fy) revelando `dentro` sobre `fora`",
+  "props": {
+   "fora": {
+    "k": "conteudo"
+   },
+   "dentro": {
+    "k": "conteudo"
+   },
+   "fx": {
+    "k": "numero",
+    "opcional": true
+   },
+   "fy": {
+    "k": "numero",
+    "opcional": true
+   },
+   "abreMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "fechaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "raio": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Descasca": {
+  "tela": true,
+  "desc": "revelação física: borda rasgada atravessa o quadro descascando `cima` para revelar `baixo`, com volta opcional",
+  "props": {
+   "cima": {
+    "k": "conteudo"
+   },
+   "baixo": {
+    "k": "conteudo"
+   },
+   "direcao": {
+    "k": "opcao",
+    "valores": [
+     "esq",
+     "dir",
+     "cima",
+     "baixo"
+    ],
+    "opcional": true
+   },
+   "abreMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "voltaMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
  "Espera": {
   "tela": false,
   "desc": "espera: barras acesas em rodízio, com cauda",
@@ -3882,6 +4055,61 @@
     "opcional": true
    },
    "corpo": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "RotuloFio": {
+  "tela": false,
+  "desc": "etiqueta com suporte de papel e fio apontador em boil; `dx`/`dy` (px) levam a ponta do fio até o detalhe",
+  "props": {
+   "texto": {
+    "k": "texto"
+   },
+   "sub": {
+    "k": "texto",
+    "opcional": true
+   },
+   "dx": {
+    "k": "numero",
+    "opcional": true
+   },
+   "dy": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "fundo": {
+    "k": "texto",
+    "opcional": true
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "Proibido": {
+  "tela": false,
+  "desc": "sinal de proibido desenhado à mão com boil (círculo + barra diagonal em sequência)",
+  "props": {
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "cor": {
+    "k": "texto",
+    "opcional": true
+   },
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "espessura": {
     "k": "numero",
     "opcional": true
    }

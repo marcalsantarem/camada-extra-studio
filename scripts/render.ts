@@ -79,7 +79,7 @@ if (!opt("--frames") && Math.abs(secs - want) > 0.2) {
   process.exit(1);
 }
 if (short) {
-  mixaTrilha(resolve(ROOT, bruto), resolve(ROOT, out), secs, sb.bgm);
+  mixaTrilha(resolve(ROOT, bruto), resolve(ROOT, out), secs, sb.bgm, sb.bgmParts);
   rmSync(resolve(ROOT, bruto));
 }
 console.log(`✔ ${out}  ${secs.toFixed(2)}s`);

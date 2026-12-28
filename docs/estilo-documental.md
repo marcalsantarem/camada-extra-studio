@@ -27,15 +27,17 @@ Tempos em ms desde o início do capítulo; cada cena começa onde a anterior ter
 
 | `sceneType` | Para quê | Atenção |
 |---|---|---|
-| `photo` | prova, lugar, época | `from`/`to` = ponto de interesse (0–1) e zoom, 1.06 → 1.18. `look`: `natural`, `escuro`, `noite`, `sepia`, `contraste` (documento apagado), `vivo` (quando a fala aponta uma cor da foto). Foto vertical: `"layout": "card"` |
-| `portrait` | apresentar uma pessoa | rode antes `python3 scripts/recorte_retrato.py <foto>`; texto fica do lado oposto a `side` |
+| `photo` | prova, lugar, época | `from`/`to` = ponto de interesse (0–1) e zoom, 1.06 → 1.18. `look`: `natural`, `escuro`, `noite`, `noite_duotone` (sombras em carvão quente + médios azuis), `sepia`, `contraste` (documento apagado), `vivo` (quando a fala aponta uma cor da foto). Foto vertical: `"layout": "card"` |
+| `portrait` | apresentar uma pessoa (longo e Short) | rode antes `python3 scripts/recorte_retrato.py <foto>` (gera e audita `_fg.webp`/`_bg.jpg`); aceita `palavraCamada` (ano/palavra gigante entre o fundo e a pessoa) |
 | `flyover` | voar sobre uma paisagem | a foto precisa de **horizonte visível** e chão plano; `horizon` = altura dele (0 = topo). `airplane` põe o avião |
 | `page` | documento verdadeiro de perto | página com 3 de altura centrada em 0,0; câmera a ~1,5 de distância, vinda de baixo |
 | `globe` | onde, distância, rota, passagem das horas | `alt`: 0.25 estado · 0.5 país · 1.5 continente · 3 Terra. `sun` longe do lugar = noite com cidades acesas |
 | `maquette` | explicar, encenar, analogia | §3 |
 | `sheet` | documento refeito | cada caractere no tempo da palavra falada; `redAtMs` no detalhe que importa |
 | `title_card` | abrir capítulo | `layer` = a camada (pergunta) que o capítulo trabalha |
-| `motion` | conta, comparação, linha do tempo, mapa animado, tela de computador, jogo | peças de `docs/motion-graphics.md`; no longo, até ~25% do vídeo. Também entram por cima de foto e globo (`overlays`) e nas trocas (`enter`) |
+| `motion` | conta, comparação, linha do tempo, mapa animado, tela de computador, telestração, revelação física | peças de `docs/motion-graphics.md`; no longo, até ~25% do vídeo. Também entram por cima de foto e globo (`overlays`) e nas trocas (`enter`). Qualquer peça aceita `boil` calibrado por classe |
+
+**Hierarquia visual em 3 planos:** "poluído" não é coisa demais, é **peso igual em tudo**. Mantenha fundo de baixo contraste/desfocado, **um único sujeito nítido** com a cor de acento principal (no máximo 3 cores vivas na cena) e elementos de suporte/telestração subordinados à fala.
 
 ## 3. Maquete
 
@@ -77,9 +79,9 @@ Pedestal no escuro, um foco de luz, poeira no ar. Objetos: `host`, `model` (`ass
 
 ## 7. Som
 
-`python3 scripts/som_documental.py <slug>-cNN` gera `audio/ambiente.wav`: um grave contínuo + `sounds[]`, já abaixados sob a voz (o `render.ts` refaz sozinho quando o storyboard muda).
+`python3 scripts/som_documental.py <slug>-cNN` gera `audio/ambiente.wav` e `audio/sfx_map.json`: um grave contínuo + `sounds[]` + (com `"autoSounds": true`) SFX derivados automaticamente das transições e peças, com prioridade, espaçamento mínimo, micro-variação de tom e limitador 4× (`−1,5 dBTP`). O `render.ts` refaz sozinho quando o storyboard muda.
 
-`toque` em cada camada que acende · `impacto` na revelação (2–4 por minuto) · `subida` antes dela · `passagem` nas trocas grandes · `vento`/`motor` com `durationMs` · `clique`/`carimbo` em objetos. A música é uma só, baixa, do `longo.json`. Os efeitos cômicos dos Shorts não entram.
+`toque` em cada camada/contador · `impacto` na revelação (2–4 por minuto) · `subida` antes dela · `passagem`/`corte_ar` nas trocas · `giz` em rabiscos/setas/fluxos · `papel` em jornais/cheques/rasgos · `obturador` em fotos · `vento`/`motor` com `durationMs` · `clique`/`carimbo`. Para variar o clima ou abrir um silêncio na virada, use `bgmParts` (`trilha_partes` no kit). Antes de adicionar uma música nova em `assets/bgm/`, passe-a em `python3 scripts/ouvir_trilha.py`.
 
 ## 8. Custo
 
@@ -92,16 +94,16 @@ Sem placa de vídeo sai ~2 quadros/s: **~2 h para 8 minutos** (cenas de foto sã
 | | Vídeo longo | Short |
 |---|---|---|
 | Quadro de trabalho → saída | 1280×720 → 1920×1080 | 720×1280 → 1080×1920 |
-| Cenas | todas | `photo` (foto ou filme), `page`, `globe`, `maquette`, `motion` |
+| Cenas | todas | `photo` (foto ou filme), `portrait` (2,5D com `palavraCamada`), `page`, `globe`, `maquette`, `motion` |
 | Cena média | 4–7 s | 3–3,5 s; troca mais seca (240 ms) |
 | Começo e fim | do preto e para o preto | direto na imagem, final emenda no começo |
 | Legenda | a do YouTube | queimada (`burnedCaptions`), com `emphasis` |
 | Texto | rodapé esquerdo, 36–56 px | no alto, 44–62 px; número sozinho 80–110 |
 | Mistura | foto 35–55%, globo 10–30%, maquete 20–40% | livre conforme o assunto: ao menos 1 prova real, maquete até ~70%; ou Short de motion (60% ou mais), que pode ficar sem foto |
-| Trilha | `longo.json` | `bgm` do storyboard, mixada no render |
+| Trilha | `longo.json` (`bgm` ou `bgmParts`) | `bgm` ou `bgmParts` do storyboard, mixada no render |
 | Camadas | sim | não |
 
-**Mapa da tela (720×1280):** crédito da foto em 108 px · texto do alto a partir de 140 px · área da imagem de 260 a 850 · legenda de 850 a 940 · abaixo de 1.050 e nos ~107 px da direita ficam os botões do app.
+**Mapa da tela (720×1280):** crédito da foto em 108 px · texto do alto a partir de 140 px · área da imagem de 260 a 850 · legenda de 850 a 940 · abaixo de 1.050 e nos ~107 px da direita ficam os botões do app. Antes de revisar no olho, rode `python3 scripts/qa_autorrejeitar.py <slug>`.
 
 **Maquete:** largura útil ~3 unidades. Empilhe (meses em 3×4, placas uma sobre a outra), câmera a 9–14, `fov` 38–40. Personagem com escala 0,5–0,8.
 

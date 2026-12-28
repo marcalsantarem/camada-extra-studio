@@ -19,6 +19,7 @@ import * as m8 from "./motion8";
 import * as m9 from "./motion9";
 import * as m10 from "./motion10";
 import * as m11 from "./motion11";
+import * as m12 from "./motion12";
 import { useMs } from "./palco";
 
 /** ocupam o quadro inteiro */
@@ -32,6 +33,7 @@ export const TELA_CHEIA = {
   Navios: m7.Navios, Chuva: m7.Chuva, Farol: m7.Farol, Fosforo: m7.Fosforo, Porta: m7.Porta, Invasao: m7.Invasao,
   Plantao: m10.Plantao, Manchete: m10.Manchete, Alvo: m10.Alvo, Citacao: m10.Citacao, Versoes: m10.Versoes,
   Gaveta: m11.Gaveta,
+  EscureceFoco: m12.EscureceFoco, FluxoTraco: m12.FluxoTraco, AmassarLixeira: m12.AmassarLixeira, JanelaRasgada: m12.JanelaRasgada, Descasca: m12.Descasca,
 };
 /** têm tamanho próprio; ficam centradas em x, y */
 export const SOLTAS = {
@@ -46,6 +48,7 @@ export const SOLTAS = {
   Enigma: m9.Enigma, CaminhoEnigma: m9.CaminhoEnigma, ArrastaPalavra: m9.ArrastaPalavra, Eliminacao: m9.Eliminacao,
   FichaFatos: m10.FichaFatos, NumeroNoticia: m10.NumeroNoticia,
   Cheque: m11.Cheque,
+  RotuloFio: m12.RotuloFio, Proibido: m12.Proibido,
 };
 const TODAS = { ...TELA_CHEIA, ...SOLTAS } as unknown as Record<string, ComponentType<Record<string, unknown>>>;
 
@@ -75,13 +78,16 @@ function monta(v: unknown, t: number): unknown {
   }
 }
 
-const Uma: React.FC<{ c: Camada; t: number }> = ({ c, t }) => {
+const Uma: React.FC<{ c: Camada; t: number; idx?: number }> = ({ c, t, idx = 1 }) => {
   const { width: w, height: h } = useVideoConfig(), P = TODAS[c.piece], x = c.x ?? 0.5, y = c.y ?? 0.5, s = c.scale ?? 1;
-  const peca = <P {...(monta(c.props ?? {}, t) as Record<string, unknown>)} t={t} />;
-  if (c.piece in TELA_CHEIA) return <AbsoluteFill style={x !== 0.5 || y !== 0.5 || s !== 1 ? { transform: `translate(${(x - 0.5) * w}px,${(y - 0.5) * h}px) scale(${s})` } : undefined}>{peca}</AbsoluteFill>;
+  const tela = c.piece in TELA_CHEIA;
+  const crua = <P {...(monta(c.props ?? {}, t) as Record<string, unknown>)} t={t} />;
+  const semente = idx * 17 + c.piece.length * 13 + Math.round(x * 100 + y * 100);
+  const peca = c.boil ? <m12.ComBoil t={t} preset={c.boil} semente={semente} telaCheia={tela}>{crua}</m12.ComBoil> : crua;
+  if (tela) return <AbsoluteFill style={x !== 0.5 || y !== 0.5 || s !== 1 ? { transform: `translate(${(x - 0.5) * w}px,${(y - 0.5) * h}px) scale(${s})` } : undefined}>{peca}</AbsoluteFill>;
   return <div style={{ position: "absolute", left: x * w, top: y * h, width: "max-content", transform: `translate(-50%,-50%) scale(${s})` }}>{peca}</div>;
 };
-const Camadas: React.FC<{ itens: Camada[]; t: number }> = ({ itens, t }) => <>{itens.map((c, i) => (t >= (c.fromMs ?? 0) && t < (c.untilMs ?? Infinity) ? <Uma key={i} c={c} t={t - (c.fromMs ?? 0)} /> : <Fragment key={i} />))}</>;
+const Camadas: React.FC<{ itens: Camada[]; t: number }> = ({ itens, t }) => <>{itens.map((c, i) => (t >= (c.fromMs ?? 0) && t < (c.untilMs ?? Infinity) ? <Uma key={i} c={c} t={t - (c.fromMs ?? 0)} idx={i + 1} /> : <Fragment key={i} />))}</>;
 
 /** créditos de todas as fotos usadas dentro das peças */
 export const creditosDe = (v: unknown): React.ComponentProps<typeof Credito>["c"][] => {
@@ -100,5 +106,5 @@ export const MotionScene: React.FC<{ s: SceneOf<"motion"> }> = ({ s }) => {
 /** peças por cima de foto, globo ou maquete */
 export const Sobrepostas: React.FC<{ itens: DocumentalSpec["overlays"] }> = ({ itens }) => {
   const ms = useMs();
-  return <>{itens.map((o, i) => ms >= o.startMs && ms < o.endMs && <AbsoluteFill key={i} style={{ opacity: Math.min(1, (o.endMs - ms) / 220) }}><Uma c={o} t={ms - o.startMs} /></AbsoluteFill>)}</>;
+  return <>{itens.map((o, i) => ms >= o.startMs && ms < o.endMs && <AbsoluteFill key={i} style={{ opacity: Math.min(1, (o.endMs - ms) / 220) }}><Uma c={o} t={ms - o.startMs} idx={i + 101} /></AbsoluteFill>)}</>;
 };

@@ -23,31 +23,34 @@ As referências fixam o **estilo** (luz, texto, ritmo, acabamento), não a monta
 3. **Narração:** `python3 scripts/audio_pipeline.py <slug> --duracao 40`. Fim do vídeo = fim da fala + 600–900 ms.
 4. **Lista de planos** antes do código: `tempo · tipo · o que se vê · texto na tela · som`, uma linha por cena. Confira nela o gancho, a mistura de imagens e o final.
 5. **Montagem:** escreva `episodes/<slug>/build.py` com o kit (o cabeçalho de `scripts/doc_kit.py` traz um modelo) e rode. `c.t("palavra")` dá o tempo da palavra falada; cada cena recebe só o instante em que termina.
-6. **Validação:** `npx tsx scripts/validate_documental.ts <slug>`. Zero erros; trate os avisos (personagem cortado, placa sob a legenda, título encostado).
+6. **Validação e portão determinístico:** `npx tsx scripts/validate_documental.ts <slug>` + `npx tsx scripts/qa_contact_sheet.ts <slug> --diff-texto --scale 0.75` + `python3 scripts/qa_autorrejeitar.py <slug>`. Zero bloqueantes antes de chamar revisor frio.
 7. **Prévia:** `npx tsx scripts/qa_contact_sheet.ts <slug> --every 1700 --cols 8 --cego` → **revisor frio do vídeo mudo** (`revisores-frios.md` §2). Corrija o que ele apontar e confira de novo com `--safe`. Nota abaixo de 8: corrija e chame outro revisor (máx. 4 rodadas).
-8. **Render:** `npm run render <slug>` (sem placa de vídeo, 10–20 min; rode em segundo plano, no máximo 2 ao mesmo tempo). Trilha, ambiente sonoro e −14 LUFS são automáticos.
-9. **QA** (`camada-extra-qa`) → **capa** (`camada-extra-capa`) → **entrega e pergunta** (`camada-extra-publicar`).
+8. **Render:** `npm run render <slug>` (sem placa de vídeo, 10–20 min; rode em segundo plano, no máximo 2 ao mesmo tempo). Trilha (`bgm` ou `bgmParts`), ambiente sonoro (`autoSounds`) e −14 LUFS são automáticos.
+9. **QA** (`camada-extra-qa`, incluindo `qa_video.py` e `qa_cenas_iguais.py`) → **capa** (`camada-extra-capa`) → **entrega e pergunta** (`camada-extra-publicar`).
 
 ## As cenas
 
 | No kit | Para quê | Na vertical |
 |---|---|---|
-| `c.foto` | prova, lugar, pessoa, objeto; toca o filme se o item do inventário for filme | tela cheia, movimento lento (escala 1,05 → 1,3); aponte `x,y` para o assunto; `look`: `natural`, `escuro`, `sepia`, `contraste`, `vivo` |
+| `c.foto` | prova, lugar, pessoa, objeto; toca o filme se o item do inventário for filme | tela cheia, movimento lento (escala 1,05 → 1,3); aponte `x,y` para o assunto; `look`: `natural`, `escuro`, `noite_duotone`, `sepia`, `contraste`, `vivo` |
+| `c.retrato` | apresentar pessoa em 2,5D com **palavra-camada** gigante entre fundo e sujeito | rode antes `recorte_retrato.py` (já gera prévia preto/branco de halo); `palavra="1959"` fica atrás do busto |
 | `c.pag` | documento verdadeiro de perto | câmera a ~1,5 da página |
 | `c.globo` | onde, rota, distância | `alt` ~1,5× maior que no longo; rótulo 26–34 px; `side="left"` se faltar espaço à direita |
 | `c.maq` | explicar, encenar, fazer a conta | ver abaixo |
-| `c.motion` | tempo, dinheiro, comparação, mapa animado, documento, tela, jogo, IA, código | ver "Motion graphics" |
-| `c.sobre` | circular, apontar ou carimbar uma foto ou globo | um por cena |
+| `c.motion` | tempo, dinheiro, comparação, mapa animado, documento, telestração, revelação física | ver "Motion graphics" |
+| `c.sobre` | telestração (`EscureceFoco`, `FluxoTraco`, `RotuloFio`, `Proibido`), rabisco, seta ou carimbo sobre foto/globo | 1–2 por cena, sem poluir |
 
-`portrait`, `flyover`, `sheet`, `title_card` e a pilha de camadas são só do vídeo longo (o validador barra).
+`flyover`, `sheet`, `title_card` e a pilha de camadas são só do vídeo longo (o validador barra).
 
-**Motion graphics**
-- **Escolha o caminho antes de montar.** *Documental:* foto, globo e maquete conduzem, com 2–4 momentos de motion. *Motion:* 60% ou mais em peças, com `legenda="falado"`; bom para tecnologia, IA, games, curiosidades com número e histórias sem imagem boa.
-- **A peça vem da fala.** Procure na tabela de `docs/motion-graphics.md` o que a frase diz (horas passando → `Relogio`; "x em cada y" → `Gente`). Peça sem relação com a frase sai.
-- **Sincronize na palavra:** `c.r("palavra")` dentro das peças.
+**Motion graphics e hierarquia visual**
+- **Escolha o caminho antes de montar.** *Documental:* foto, retrato 2,5D, globo e maquete conduzem, com 2–4 momentos de motion. *Motion:* 60% ou mais em peças, com `legenda="falado"`; bom para tecnologia, IA, games, curiosidades com número e histórias sem imagem boa.
+- **Três planos, um sujeito:** fundo de baixo contraste/desfocado + **um único sujeito nítido** com a cor de acento (máx. 3 cores vivas) + telestração subordinada à fala.
+- **A peça vem da fala.** Procure na tabela de `docs/motion-graphics.md` o que a frase diz (horas passando → `Relogio`; ideia descartada → `AmassarLixeira`; fluxo sobre foto → `EscureceFoco` + `FluxoTraco`; revelar camada de baixo → `JanelaRasgada`/`Descasca`).
+- **Boil calibrado:** passe `boil="paper"` em peças de papel (`Jornal`, `Dossie`, `Cheque`, `FotoImpressa`) e `boil="ink"` em traços/carimbos — nunca no fundo inteiro.
+- **Sincronize na palavra com folga de hold:** `c.r("palavra")` dentro das peças, deixando ≥ 350 ms de hold após cada evento principal antes do corte.
 - **Varie:** nenhuma peça principal duas vezes no mesmo Short nem nos 3 últimos. Passagens especiais (`entra=`) de 3 a 6 tipos, sempre com som.
 - **Área livre:** conteúdo entre 330 e 1.000 px de altura (y de 0,3 a 0,78). Texto dentro da peça com 30 px ou mais: nas de largura fixa, passe `largura` menor e `corpo` maior.
-- `Jornal`, `Trecho`, `Dossie` e `Visor` levam `reconstruction=True`. Jogo, marca e personagem de terceiros nunca são redesenhados.
+- `Jornal`, `Trecho`, `Dossie`, `Cheque`, `Gaveta`, `AmassarLixeira` e `Visor` levam `reconstruction=True`. Jogo, marca e personagem de terceiros nunca são redesenhados.
 
 **Maquete na vertical**
 - **Empilhe, não enfileire:** meses em 3×4, placas uma sobre a outra, balança alta. Largura útil ~3 unidades a 9–10 de distância, com `fov` 38–40.
@@ -58,13 +61,13 @@ As referências fixam o **estilo** (luz, texto, ritmo, acabamento), não a monta
 
 ## Ritmo, texto e som
 
-- **30–50 s** (limite 20–75), **10–16 cenas**, média 3–3,5 s por cena. A câmera nunca para.
+- **30–50 s** (limite 20–75; `NOTICIA` até 90), **10–16 cenas**, média 3–3,5 s por cena. A câmera nunca para.
 - **Primeiro quadro = a capa em movimento:** a contradição inteira já visível ("= 10" ao lado de "MÊS 12", personagem em pânico). Nada de abertura, logo ou texto entrando devagar.
 - **Texto no alto** (`topo`): até ~5 palavras, 44–62 px (ano ou número sozinho: 80–110), com `eyebrow` para quem/onde/quando. Fixa o nome, a data ou o número; não repete a legenda.
 - **Teste do mudo:** quem lê só o alto da tela entende a história, inclusive a ligação entre as partes ("Uma guerra mudou isso" → "Por causa de um muro").
 - **Legenda** automática a 70% da altura; `emphasis` com 3–6 palavras coloridas. Nada importante entre 850 e 940 px.
 - **Final em loop:** volta à maquete ou à imagem da abertura, agora entendida.
-- **Som:** `impacto` na revelação, `clique` em cada número ou placa que aparece, `passagem` em troca grande, `vento`/`motor`, `carimbo`, `toque`. Sem efeito cômico. Trilha `bgm_quirky` (curioso) ou `bgm_mystery` (suspense), volume ~0,13.
+- **Som:** use `auto_sons=True` no `Short(...)` para derivar automaticamente `corte_ar`, `obturador`, `papel`, `giz`, `carimbo` e `clique` sem repetição mecânica, somando `c.sons(...)` nos `impacto`/`subida` dramáticos. Use `c.trilha_partes(...)` para abrir silêncio na virada ("Só que...") ou trocar a trilha (`bgm_mystery` → `silencio` → `bgm_quirky`). Sem efeito cômico.
 
 ## Short tirado de um vídeo longo
 

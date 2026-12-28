@@ -80,7 +80,7 @@ run("ffmpeg", ["-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", l
 
 const out = resolve(ROOT, "out", `${slug}.mp4`);
 const total = dur(junto);
-mixaTrilha(junto, out, total, longo.bgm);
+mixaTrilha(junto, out, total, longo.bgm, longo.bgmParts);
 
 // marcações de capítulo (YouTube: começa em 00:00, ≥ 3 capítulos, cada um ≥ 10 s)
 let t = 0;

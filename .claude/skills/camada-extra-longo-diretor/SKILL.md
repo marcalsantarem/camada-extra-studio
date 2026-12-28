@@ -15,24 +15,24 @@ Vídeos feitos no formato antigo (`"capitulo"`, ex.: `origem-natal`): `formato-c
 
 1. **Pré-requisitos** (skill `camada-extra-longo-roteiro`): `episodes/<slug>/longo.json` + `roteiro.md`; em cada `episodes/<slug>-cNN/`: `narration.txt`, `broll_queries.json`, `fatos.json` conferido.
 2. **Imagens:** `python3 scripts/fetch_broll.py <slug>-cNN --from-file` + revisor frio de imagens. A foto conduz este estilo: cada capítulo precisa de **5–8 boas** (paisagem, ≥ 1600 px de largura, uma ideia por foto). Faltou? Globo ou maquete, nunca foto genérica passando por prova. Se só uma ilustração resolver, peça ao dono do canal com o prompt pronto para o Gemini, sem parar o trabalho (`docs/imagens-gemini.md`).
-3. **Retratos:** `python3 scripts/recorte_retrato.py episodes/<slug>-cNN/broll/<foto>.jpg` (precisa de `pip install "rembg[cpu]"`) e confira o recorte.
-4. **Narração:** `python3 scripts/audio_pipeline.py <slug>-cNN` **sem `--duracao`**. `durationMs` = fala + 600–900 ms.
+3. **Retratos:** `python3 scripts/recorte_retrato.py episodes/<slug>-cNN/broll/<foto>.jpg` (já gera e audita `_qa_preto.png`/`_qa_branco.png` + `_qa.json`); use `palavraCamada` quando abrir um capítulo com um ano ou nome forte atrás do busto.
+4. **Narração:** `python3 scripts/audio_pipeline.py <slug>-cNN` **sem `--duracao`**. `durationMs` = fala + 600–900 ms. Para não estourar contexto lendo `captions.json` bruto nos 10–12 capítulos, use `digest_fala()` (`scripts/doc_kit.py`) na etapa de planejamento e consulte timestamps exatos só na montagem.
 5. **Lista de planos** antes do JSON: uma linha por cena com `tempo · tipo · o que se vê · texto na tela · som`. Confira nela a mistura de imagens e onde está a respiração.
-6. **Storyboard:** `episodes/<slug>-cNN/storyboard.json`, com os tempos tirados de `audio/captions.json`:
+6. **Storyboard:** `episodes/<slug>-cNN/storyboard.json`, com os tempos tirados de `audio/captions.json` (`"autoSounds": true` liga efeitos automáticos de transição/peças; em `longo.json`, use `bgmParts` para abrir silêncio dramático ou trocar a trilha nas viradas):
    ```jsonc
    {
      "slug": "<slug>-c03", "title": "<título do capítulo>",
      "formato": "documental", "badge": "HISTORIA", "arco": "investigacao",
-     "durationMs": 71200,
+     "autoSounds": true, "durationMs": 71200,
      "audio": { "narration": "episodes/<slug>-c03/audio/narration.mp3", "captions": "episodes/<slug>-c03/audio/captions.json", "ambience": "episodes/<slug>-c03/audio/ambiente.wav" },
      "layers": { "already": 4, "alreadyPaid": [1], "pay": [{ "layer": 2, "atMs": 58200 }] },
      "scenes": [ /* cada uma começa onde a anterior termina */ ],
      "texts": [], "sounds": []
    }
    ```
-7. **Validação:** `npx tsx scripts/validate_documental.ts <slug>-cNN` por capítulo; `npx tsx scripts/validate_longo.ts <slug>` no vídeo inteiro. Zero erros; trate os avisos.
-8. **Prévia:** `npx tsx scripts/qa_contact_sheet.ts <slug>-cNN --every 3000 --cols 4`. Olhe também o **meio das passagens** (`--at <startMs>`: as duas cenas somadas não podem virar bagunça) e a leitura em tela pequena. Revisor frio do vídeo mudo por capítulo (`camada-extra-qa/revisores-frios.md` §2).
-9. **Render:** `npx tsx scripts/render_longo.ts <slug>` (só os capítulos que mudaram; ambiente sonoro, trilha com ducking e −14 LUFS automáticos). Um capítulo: `--only c03`. Trecho de teste: `npm run render <slug>-c03 -- --frames 0-150 --out out/teste.mp4`. Sem placa de vídeo, ~2 h para 8 min: rode em segundo plano, um capítulo por vez, e avise o usuário do tempo.
+7. **Validação e portão determinístico:** `npx tsx scripts/validate_documental.ts <slug>-cNN`, `python3 scripts/qa_autorrejeitar.py <slug>-cNN` e `npx tsx scripts/validate_longo.ts <slug>` no vídeo inteiro. Zero erros antes dos revisores frios.
+8. **Prévia:** `npx tsx scripts/qa_contact_sheet.ts <slug>-cNN --every 3000 --cols 4` (e `--diff-texto` nas cenas com texto complexo). Olhe também o **meio das passagens** (`--at <startMs>`: as duas cenas somadas não podem virar bagunça) e a leitura em tela pequena. Revisor frio do vídeo mudo por capítulo (`camada-extra-qa/revisores-frios.md` §2).
+9. **Render:** `npx tsx scripts/render_longo.ts <slug>` (só os capítulos que mudaram; ambiente sonoro, trilha única ou `bgmParts` com ducking e −14 LUFS automáticos). Um capítulo: `--only c03`. Trecho de teste: `npm run render <slug>-c03 -- --frames 0-150 --out out/teste.mp4`. Sem placa de vídeo, ~2 h para 8 min: rode em segundo plano, um capítulo por vez, e avise o usuário do tempo.
 10. **QA** (skill `camada-extra-qa`) → **embalagem final** (`camada-extra-longo-embalagem`) → **publicação** (`camada-extra-longo-publicar`).
 
 ## Capítulo a capítulo
@@ -40,7 +40,7 @@ Vídeos feitos no formato antigo (`"capitulo"`, ex.: `origem-natal`): `formato-c
 - **Capítulo 1:** abre direto na imagem mais forte (globo, voo ou foto), sem cartela. As 3 perguntas em `top`, cada uma com **uma imagem própria** e acendendo sua camada; a promessa com um personagem na luz de interrogatório. Tudo em ~16 s.
 - **Demais:** abrem com `title_card` de 2–2,5 s. Depois: situar (globo/foto) → provar (foto/documento) → explicar (maquete) → fechar no gancho, em imagem que combine com o começo do próximo.
 - **Uma maquete principal por capítulo**, voltando com outro ângulo e outra luz; não repita a mesma maquete em capítulos diferentes.
-- **Motion graphics** (`docs/motion-graphics.md`, parâmetros em `docs/motion-catalogo.md`): 1–3 momentos por capítulo, até ~25% do vídeo, para o que foto não mostra: linha do tempo, comparação, conta, mapa com rota ou território, documento refeito. Rabisco, seta e carimbo por cima da foto real vão em `overlays`. Passagem especial (`enter`) só nas viradas, 1 ou 2 por capítulo; o resto continua no cruzamento calmo.
+- **Motion graphics** (`docs/motion-graphics.md`, parâmetros em `docs/motion-catalogo.md`): 1–3 momentos por capítulo, até ~25% do vídeo, para o que foto não mostra: linha do tempo, comparação, conta, mapa com rota ou território, documento refeito, telestração (`EscureceFoco`, `FluxoTraco`, `RotuloFio`, `Proibido`) e revelações físicas (`AmassarLixeira`, `JanelaRasgada`, `Descasca`). Use `boil="paper"`/`"ink"` para vida orgânica sem exagerar. Passagem especial (`enter`) só nas viradas, 1 ou 2 por capítulo; o resto continua no cruzamento calmo.
 - **Uma analogia com humor por capítulo**, sempre em maquete e curta (3–5 s).
 - **Pagamento:** a camada paga (`layers.pay`) cai na palavra da resposta, sobre a prova real, com `impacto`.
 - **Último capítulo:** `title_card` com `layer: 4` antes da revelação da promessa. Nos últimos 20 s, imagem calma e sem texto no centro e à direita (tela final do YouTube).

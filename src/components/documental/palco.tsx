@@ -10,6 +10,9 @@ import type { Cam, V3 } from "../../lib/globo";
 
 /** nitidez do 3D (pixels por pixel do quadro 1280×720): 1 = rascunho/padrão; 1.5 = 1080p nativo, ~2,5× mais lento. */
 export const Sharpness = createContext(1);
+/** quando true, oculta todos os textos para medir contraste WCAG e zona segura por diferença de render */
+export const HideText = createContext(false);
+export const useHideText = () => useContext(HideText);
 /** tempo do capítulo em ms */
 export const useMs = () => (useCurrentFrame() / useVideoConfig().fps) * 1000;
 

@@ -31,6 +31,8 @@ const Base = z.object({
   enter: Entrada.optional(),
   /** mostra "ILUSTRAÇÃO" no canto: obrigatório quando a cena parece um registro do fato (avião na pista, documento refeito). */
   reconstruction: z.boolean().default(false),
+  /** quando autoSounds está ligado no storyboard, false silencia os efeitos automáticos desta cena. */
+  sfxAuto: z.boolean().default(true),
   note: z.string().optional(),
 });
 
@@ -45,15 +47,26 @@ const Photo = Base.extend({
   from: z.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1), scale: z.number().min(1).max(4) }).default({ x: 0.5, y: 0.5, scale: 1.06 }),
   to: z.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1), scale: z.number().min(1).max(4) }).default({ x: 0.5, y: 0.5, scale: 1.18 }),
   rotate: Faixa.default([0, 0]),
-  look: z.enum(["natural", "escuro", "noite", "sepia", "contraste", "vivo"]).default("natural"),
+  look: z.enum(["natural", "escuro", "noite", "noite_duotone", "sepia", "contraste", "vivo"]).default("natural"),
 });
 
-/** Retrato em duas camadas (pessoa na frente, fundo atrás). Gere os recortes com scripts/recorte_retrato.py. */
+/** Retrato em duas camadas (pessoa na frente, fundo atrás), com palavra-camada opcional entre elas. Gere os recortes com scripts/recorte_retrato.py. */
 const Portrait = Base.extend({
   sceneType: z.literal("portrait"),
   image: z.string().describe("foto original; o motor usa <nome>_fg.webp e <nome>_bg.jpg ao lado dela"),
   credit: Credit,
   side: z.enum(["right", "left"]).default("right"),
+  /** palavra ou ano gigante renderizado ENTRE o fundo desfocado e a pessoa recortada (o sujeito cobre 10–25% das letras). */
+  palavraCamada: z
+    .object({
+      text: z.string().min(1).max(20),
+      color: Color.optional(),
+      size: z.number().min(60).max(360).optional(),
+      y: z.number().min(0.1).max(0.9).optional(),
+      opacity: z.number().min(0.1).max(1).optional(),
+      enterMs: Ms.optional(),
+    })
+    .optional(),
 });
 
 /** Voo sobre uma foto de paisagem: a imagem é projetada no chão e a câmera avança de verdade. */
@@ -203,6 +216,8 @@ export const Peca = z.object({
   x: z.number().min(-0.5).max(1.5).default(0.5),
   y: z.number().min(-0.5).max(1.5).default(0.5),
   scale: z.number().min(0.1).max(5).default(1),
+  /** stop-motion de forma em degraus (9 qps), calibrado por classe; nunca aplicar no fundo inteiro. */
+  boil: z.enum(["obj", "paper", "type", "ink", "print"]).optional(),
 });
 /** Cena inteira de motion graphics: camadas desenhadas em ordem, a última por cima. */
 const Motion = Base.extend({
@@ -234,8 +249,16 @@ export const DocText = z.object({
 });
 
 export const Bgm = z.object({ id: z.enum(["bgm_quirky", "bgm_mystery", "bgm_natal"]), volume: z.number().min(0).max(1).default(0.16) });
+/** trilha por partes: permite trocar de faixa ou cair em "silencio" na quebra/virada. */
+export const BgmPart = z.object({
+  startMs: Ms,
+  id: z.enum(["bgm_quirky", "bgm_mystery", "bgm_natal", "silencio"]),
+  fromSec: z.number().min(0).default(0),
+  volume: z.number().min(0).max(1).default(0.14),
+  fadeMs: z.number().int().min(0).max(4000).default(600),
+});
 
-export const DOC_SOUNDS = ["impacto", "toque", "passagem", "subida", "vento", "motor", "clique", "carimbo"] as const;
+export const DOC_SOUNDS = ["impacto", "toque", "passagem", "subida", "vento", "motor", "clique", "carimbo", "giz", "papel", "obturador", "corte_ar"] as const;
 
 export const Documental = z
   .object({
@@ -247,6 +270,10 @@ export const Documental = z
     longo: z.string().optional(),
     /** trilha com ducking, só no Short (no longo, a trilha é a do longo.json). */
     bgm: Bgm.optional(),
+    /** trilha por partes (troca de música ou silêncio na virada); sobrepõe `bgm` quando preenchido. */
+    bgmParts: z.array(BgmPart).optional(),
+    /** quando true, som_documental.py deriva SFX automáticos das transições e peças (com prioridade e anti-repetição). */
+    autoSounds: z.boolean().default(false),
     fps: z.literal(30).default(30),
     badge: z.enum(["HISTORIA", "CIENCIA", "MISTERIOS", "NOTICIA"]),
     arco: z.enum(ARCOS).optional(),
@@ -298,6 +325,11 @@ export const Documental = z
       if (t.endMs <= t.startMs) ctx.addIssue({ code: "custom", path: ["texts", i], message: `texto "${t.text}": endMs <= startMs` });
       if (t.text.includes("{n}") !== !!t.counter) ctx.addIssue({ code: "custom", path: ["texts", i], message: `texto "${t.text}": {n} e counter andam juntos` });
     });
+    if (sb.bgmParts) {
+      for (let i = 1; i < sb.bgmParts.length; i++) {
+        if (sb.bgmParts[i].startMs <= sb.bgmParts[i - 1].startMs) ctx.addIssue({ code: "custom", path: ["bgmParts", i], message: "bgmParts precisa estar em ordem crescente de startMs" });
+      }
+    }
   });
 
 export type DocumentalSpec = z.output<typeof Documental>;

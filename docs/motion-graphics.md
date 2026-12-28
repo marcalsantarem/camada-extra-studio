@@ -169,3 +169,18 @@ Modelo: `episodes/guantanamo-aluguel/build.py`. As duas parecem registro verdade
 |---|---|
 | `Cheque` | pagamento, dívida, aluguel; `datas` troca o ano com o valor parado; `carimbo` bate por cima |
 | `Gaveta` | o que ficou guardado ou esquecido; abre de `de` a `ate` e um cheque cai em cada instante de `caem` |
+
+## Sétima leva: telestração, boil calibrado e revelações físicas
+
+Arquivo: `motion12.tsx`. Qualquer peça ou camada também aceita `boil` (`"obj"` · `"paper"` · `"type"` · `"ink"` · `"print"`), que aplica tremor em degraus a 9 qps com semente estável por elemento.
+
+| Peça | Quando usar |
+|---|---|
+| `EscureceFoco` | modo explicação por cima de foto/filme (`c.sobre`): escurece e desfoca de leve o fundo para a telestração acender |
+| `FluxoTraco` | tracejado animado à mão com boil e ponta de seta ao longo de `pts` (rota, avanço militar, fluxo de dinheiro) |
+| `RotuloFio` | etiqueta em papel com boil e fio apontador (`dx`, `dy`) até um detalhe da foto |
+| `Proibido` | círculo + barra diagonal desenhados à mão com boil sobre o que foi vetado ou derrubado |
+| `AmassarLixeira` | folha oficial que amassa em polígono e cai na lixeira (`reconstruction=True`, `amassaMs` com ≥ 350 ms de leitura) |
+| `JanelaRasgada` | rasgo de papel com borda branca abrindo sobre `fora` para revelar `dentro` em `(fx, fy)` |
+| `Descasca` | borda rasgada atravessando o quadro em stop-motion (10 qps) para revelar `baixo` sob `cima` |
+

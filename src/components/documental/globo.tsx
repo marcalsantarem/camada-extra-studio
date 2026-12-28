@@ -6,7 +6,7 @@ import { type Cam, clamp01, globeCamera, inOut, lonLat, mix, prog, project, span
 import type { SceneOf } from "../../schema/documental.types";
 import { colors, fonts } from "../../theme/tokens";
 import { Aviao } from "./objetos";
-import { useMs, useTexture, View } from "./palco";
+import { useHideText, useMs, useTexture, View } from "./palco";
 
 type LL = [number, number];
 const D = Math.PI / 180;
@@ -78,12 +78,12 @@ const AviaoNaRota: React.FC<{ pts: LL[]; k: number; s: number }> = ({ pts, k, s 
 };
 
 const Pin: React.FC<{ cam: Cam; lon: number; lat: number; text: string; ms: number; at: number; until?: number; color?: string; side?: "l" | "r"; size?: number }> = ({ cam, lon, lat, text, ms, at, until = 1e9, color = colors.surface, side = "r", size = 17 }) => {
-  const { width: w, height: h } = useVideoConfig(); const q = project(cam, lonLat(lon, lat, 1.004), w, h); const o = prog(ms, at, at + 250) * (1 - prog(ms, until, until + 200));
+  const { width: w, height: h } = useVideoConfig(); const hideText = useHideText(); const q = project(cam, lonLat(lon, lat, 1.004), w, h); const o = prog(ms, at, at + 250) * (1 - prog(ms, until, until + 200));
   if (o <= 0) return null; const pul = (ms % 1400) / 1400;
   return (<div style={{ position: "absolute", left: q.x, top: q.y, opacity: o }}>
     <div style={{ position: "absolute", left: -7, top: -7, width: 11, height: 11, margin: 1.5, borderRadius: 9, background: color, boxShadow: "0 0 0 3px rgba(13,17,23,.75)" }} />
     <div style={{ position: "absolute", left: -7, top: -7, width: 14, height: 14, borderRadius: 20, border: `2px solid ${color}`, transform: `scale(${1 + pul * 2.4})`, opacity: 1 - pul }} />
-    <div style={{ position: "absolute", [side === "r" ? "left" : "right"]: 20, top: -size * 0.68, whiteSpace: "nowrap", fontFamily: fonts.heading, fontWeight: 700, fontSize: size, letterSpacing: 1.2, textTransform: "uppercase", color, textShadow: "0 0 10px #000,0 0 4px #000,0 2px 3px #000" }}>{text}</div>
+    {!hideText && <div style={{ position: "absolute", [side === "r" ? "left" : "right"]: 20, top: -size * 0.68, whiteSpace: "nowrap", fontFamily: fonts.heading, fontWeight: 700, fontSize: size, letterSpacing: 1.2, textTransform: "uppercase", color, textShadow: "0 0 10px #000,0 0 4px #000,0 2px 3px #000" }}>{text}</div>}
   </div>);
 };
 

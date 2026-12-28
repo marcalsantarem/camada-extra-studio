@@ -7,7 +7,7 @@ import type { SceneOf } from "../../schema/documental.types";
 import type { Credit } from "../../schema/storyboard.types";
 import { colors, fonts } from "../../theme/tokens";
 import { Aviao } from "./objetos";
-import { aspectOf, useMs, useTexture, useVertical, View } from "./palco";
+import { aspectOf, useHideText, useMs, useTexture, useVertical, View } from "./palco";
 
 const PRETO = "#05070B";
 /** movimento da cena, com folga para continuar durante a passagem de uma cena para outra */
@@ -22,15 +22,25 @@ const Sombra: React.FC<{ k: number }> = ({ k }) => useVertical() ? (
     <AbsoluteFill style={{ background: `radial-gradient(ellipse 85% 90% at ${mix(42, 58, k)}% 46%, rgba(5,7,11,0) 40%, rgba(5,7,11,.62) 100%)` }} />
   </>
 );
-export const Credito: React.FC<{ c: Credit }> = ({ c }) => (
-  <div style={{ position: "absolute", ...(useVertical() ? { left: 40, top: 108 } : { left: 28, top: 22 }), fontFamily: fonts.mono, fontWeight: 600, fontSize: 13, color: colors.surface, opacity: 0.6, textShadow: "0 0 5px #000,0 1px 3px #000" }}>{sourceLine(c)}</div>
-);
+export const Credito: React.FC<{ c: Credit }> = ({ c }) => {
+  const vertical = useVertical();
+  if (useHideText()) return null;
+  return (
+    <div style={{ position: "absolute", ...(vertical ? { left: 40, top: 108 } : { left: 28, top: 22 }), fontFamily: fonts.mono, fontWeight: 600, fontSize: 13, color: colors.surface, opacity: 0.6, textShadow: "0 0 5px #000,0 1px 3px #000" }}>{sourceLine(c)}</div>
+  );
+};
 
-const LOOK: Record<SceneOf<"photo">["look"], { filter: string; grade?: string }> = {
+const LOOK: Record<SceneOf<"photo">["look"], { filter: string; grade?: string; blend?: React.CSSProperties["mixBlendMode"] }> = {
   natural: { filter: "saturate(.82) contrast(1.1) brightness(.8)" },
   vivo: { filter: "saturate(1.3) contrast(1.08) brightness(.9)" }, // quando a fala aponta uma cor da foto
   escuro: { filter: "saturate(.8) contrast(1.18) brightness(.64)" },
   noite: { filter: "brightness(.5) saturate(.55) contrast(1.3)", grade: "linear-gradient(to bottom, rgba(14,18,44,.55), rgba(190,88,40,.28) 75%, rgba(5,7,11,.4))" },
+  /** duotone direcionado: sombras em carvão quente, médios em azul da paleta, luzes limpas */
+  noite_duotone: {
+    filter: "grayscale(1) contrast(1.32) brightness(.78)",
+    grade: "linear-gradient(160deg, rgba(18,32,68,.58) 0%, rgba(36,92,164,.36) 48%, rgba(28,22,18,.68) 100%)",
+    blend: "color",
+  },
   sepia: { filter: "sepia(.25) contrast(1.15) brightness(.72)" },
   contraste: { filter: "contrast(1.75) brightness(.92) saturate(.62) sepia(.18)" },
 };
@@ -48,7 +58,7 @@ const Imagem: React.FC<{ s: SceneOf<"photo">; style: React.CSSProperties }> = ({
 
 export const PhotoScene: React.FC<{ s: SceneOf<"photo"> }> = ({ s }) => {
   const k = useK(s);
-  const { filter, grade } = LOOK[s.look];
+  const { filter, grade, blend } = LOOK[s.look];
   const x = mix(s.from.x, s.to.x, k) * 100;
   const y = mix(s.from.y, s.to.y, k) * 100;
   const z = mix(s.from.scale, s.to.scale, k);
@@ -66,7 +76,7 @@ export const PhotoScene: React.FC<{ s: SceneOf<"photo"> }> = ({ s }) => {
           </div>
         </>
       )}
-      {grade && <AbsoluteFill style={{ background: grade }} />}
+      {grade && <AbsoluteFill style={{ background: grade, mixBlendMode: blend }} />}
       <Sombra k={k} />
       <Credito c={s.credit} />
     </AbsoluteFill>
@@ -79,16 +89,54 @@ export const camadasDoRetrato = (image: string) => {
   return { frente: `${base}_fg.webp`, fundo: `${base}_bg.jpg` };
 };
 export const PortraitScene: React.FC<{ s: SceneOf<"portrait"> }> = ({ s }) => {
+  const ms = useMs();
   const k = useK(s);
+  const vertical = useVertical();
+  const hideText = useHideText();
   const { frente, fundo } = camadasDoRetrato(s.image);
   const d = s.side === "right" ? 1 : -1;
   // ombro cortado na borda da foto original não pode virar uma linha reta no meio do quadro
-  const borda = `linear-gradient(to ${s.side}, transparent 0%, #000 16%)`;
+  const borda = vertical ? "linear-gradient(to top, transparent 0%, #000 14%)" : `linear-gradient(to ${s.side}, transparent 0%, #000 16%)`;
+  const pc = s.palavraCamada;
+  const pcK = pc ? prog(ms, s.startMs + (pc.enterMs ?? 80), s.startMs + (pc.enterMs ?? 80) + 380) : 0;
   return (
     <AbsoluteFill style={{ background: PRETO, overflow: "hidden" }}>
-      <Img src={staticFile(fundo)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: "brightness(.62) contrast(1.1) blur(5px)", transform: `scale(${mix(1.36, 1.3, k)}) translateX(${d * mix(1.6, -1.2, k)}%)` }} />
-      <AbsoluteFill style={{ background: `radial-gradient(circle at ${50 + d * mix(10, 20, k)}% 30%, rgba(255,226,184,.16), rgba(5,7,11,.55) 62%)` }} />
-      <Img src={staticFile(frente)} style={{ position: "absolute", height: "122%", [s.side]: `${mix(-1, 3.5, k)}%`, top: `${mix(1, -2, k)}%`, filter: "contrast(1.14) brightness(.88) drop-shadow(0 0 40px rgba(0,0,0,.7))", transform: `scale(${mix(1, 1.09, k)})`, transformOrigin: "55% 30%", maskImage: borda, WebkitMaskImage: borda }} />
+      <Img src={staticFile(fundo)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: "brightness(.56) contrast(1.1) saturate(.55) blur(6px)", transform: `scale(${mix(1.36, 1.3, k)}) translateX(${d * mix(1.6, -1.2, k)}%)` }} />
+      <AbsoluteFill style={{ background: `radial-gradient(circle at ${50 + d * mix(10, 20, k)}% 30%, rgba(255,226,184,.16), rgba(5,7,11,.6) 62%)` }} />
+      {/* Palavra-camada: ano ou palavra gigante ENTRE o fundo desfocado e o sujeito recortado */}
+      {pc && !hideText && pcK > 0 && (
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            right: 0,
+            top: `${(pc.y ?? (vertical ? 0.34 : 0.28)) * 100}%`,
+            transform: `translateY(-50%) scale(${mix(0.92, 1.04, k)})`,
+            textAlign: "center",
+            fontFamily: fonts.heading,
+            fontWeight: 700,
+            fontSize: pc.size ?? (vertical ? 196 : 240),
+            lineHeight: 0.9,
+            letterSpacing: -4,
+            textTransform: "uppercase",
+            color: pc.color ?? colors.accent,
+            opacity: (pc.opacity ?? 0.9) * pcK,
+            textShadow: "0 18px 46px rgba(0,0,0,.6)",
+            whiteSpace: "nowrap",
+            userSelect: "none",
+          }}
+        >
+          {pc.text}
+        </div>
+      )}
+      <Img
+        src={staticFile(frente)}
+        style={
+          vertical
+            ? { position: "absolute", left: "50%", top: `${mix(24, 21, k)}%`, height: "72%", transform: `translateX(-50%) scale(${mix(1, 1.08, k)})`, transformOrigin: "50% 35%", filter: "contrast(1.14) brightness(.9) drop-shadow(0 0 40px rgba(0,0,0,.78))", maskImage: borda, WebkitMaskImage: borda }
+            : { position: "absolute", height: "122%", [s.side]: `${mix(-1, 3.5, k)}%`, top: `${mix(1, -2, k)}%`, filter: "contrast(1.14) brightness(.88) drop-shadow(0 0 40px rgba(0,0,0,.7))", transform: `scale(${mix(1, 1.09, k)})`, transformOrigin: "55% 30%", maskImage: borda, WebkitMaskImage: borda }
+        }
+      />
       <Sombra k={k} />
       <Credito c={s.credit} />
     </AbsoluteFill>

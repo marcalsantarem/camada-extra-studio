@@ -76,11 +76,27 @@ for (const s of sb.scenes) {
   if (s.sceneType === "maquette" && s.objects.some((o) => o.type === "airplane") && !s.reconstruction) warnings.push(`cena ${s.id}: maquete com avião parece registro do fato; use "reconstruction": true`);
 }
 
-const PARECE_REAL = ["Jornal", "Trecho", "Dossie", "Cheque", "Gaveta", "Visor", "GraficoPapel", "GraficoMercado"];
+const PARECE_REAL = ["Jornal", "Trecho", "Dossie", "Cheque", "Gaveta", "Visor", "GraficoPapel", "GraficoMercado", "AmassarLixeira"];
 for (const s of sb.scenes) {
   const p = s.sceneType === "motion" && !s.reconstruction ? pecasUsadas(s.layers).find((x) => PARECE_REAL.includes(x)) : undefined;
   if (p) errors.push(`cena ${s.id}: ${p} parece registro verdadeiro; ponha "reconstruction": true (selo ILUSTRAÇÃO)`);
 }
+// trava de hold: eventos internos de motion precisam terminar com folga (>= 350 ms) antes da saída / próxima transição
+const HOLD_MIN_MS = 350;
+sb.scenes.forEach((s, i) => {
+  if (s.sceneType !== "motion") return;
+  const prox = sb.scenes[i + 1];
+  const comeFim = prox?.enter ? Math.round((prox.enter.durationMs ?? (prox.enter.type.startsWith("cobre:") ? 960 : 520)) / 2) : 0;
+  const limite = s.endMs - s.startMs - comeFim;
+  s.layers.forEach((c) => {
+    const ini = c.fromMs ?? 0;
+    if (ini > limite - HOLD_MIN_MS) warnings.push(`cena ${s.id}: ${c.piece} entra tarde (${ini} ms), sobra menos de ${HOLD_MIN_MS} ms de hold antes da saída`);
+    for (const k of ["carimboMs", "marcaMs", "circulaMs", "escolheMs", "amassaMs"] as const) {
+      const v = c.props?.[k];
+      if (typeof v === "number" && ini + v > limite - HOLD_MIN_MS) warnings.push(`cena ${s.id}: ${c.piece}.${k} (${v} ms) sem folga de hold antes da saída`);
+    }
+  });
+});
 sb.scenes.forEach((s, i) => {
   if (!s.enter) return;
   if (!i) return void warnings.push(`cena ${s.id}: "enter" na primeira cena não faz nada`);
@@ -156,13 +172,13 @@ for (const s of sb.scenes)
 if (vertical) {
   if (!sb.burnedCaptions) errors.push('Short sem legenda: use "burnedCaptions": true');
   if (!sb.arco) errors.push('Short sem "arco" (skill camada-extra-roteiro)');
-  if (!sb.bgm) warnings.push('Short sem trilha: ponha "bgm"');
+  if (!sb.bgm && !sb.bgmParts?.length) warnings.push('Short sem trilha: ponha "bgm" ou "bgmParts"');
   const teto = sb.badge === "NOTICIA" ? 90_000 : 75_000; // o Short jornalístico vai de 70 a 90 s
   if (sb.durationMs > teto || sb.durationMs < 20_000) errors.push(`Short com ${s1(sb.durationMs)}; o limite é 20–${teto / 1000} s`);
   else if (sb.badge !== "NOTICIA" && sb.durationMs > 60_000) warnings.push(`Short com ${s1(sb.durationMs)}; a meta é 30–50 s`);
   if (sb.durationMs / sb.scenes.length > 4500) warnings.push(`cenas longas para Short (média ${s1(sb.durationMs / sb.scenes.length)}); a meta é ~3–3,5 s`);
-  for (const s of sb.scenes) if (["title_card", "sheet", "portrait", "flyover"].includes(s.sceneType)) errors.push(`cena ${s.id}: na vertical, use só photo, page, globe, maquette e motion (${s.sceneType} é do vídeo longo)`);
-  if (!sb.scenes.some((s) => s.sceneType === "photo" || s.sceneType === "page")) (pct("motion") >= 60 ? warnings : errors).push(`Short sem nenhuma foto real: a prova é parte do estilo${pct("motion") >= 60 ? " (aceito em Short de motion graphics, se os fatos estiverem conferidos)" : ""}`);
+  for (const s of sb.scenes) if (["title_card", "sheet", "flyover"].includes(s.sceneType)) errors.push(`cena ${s.id}: na vertical, use só photo, portrait, page, globe, maquette e motion (${s.sceneType} é do vídeo longo)`);
+  if (!sb.scenes.some((s) => s.sceneType === "photo" || s.sceneType === "portrait" || s.sceneType === "page")) (pct("motion") >= 60 ? warnings : errors).push(`Short sem nenhuma foto real: a prova é parte do estilo${pct("motion") >= 60 ? " (aceito em Short de motion graphics, se os fatos estiverem conferidos)" : ""}`);
   if (sb.layers.already || sb.layers.lightAt.length) errors.push("a pilha de camadas é do vídeo longo; no Short, tire layers");
 
   // o que o inventário não achou não pode virar cena sem plano B
@@ -173,7 +189,7 @@ if (vertical) {
   for (const [id, it] of itens) if (it.status === "faltando" && it.essential) warnings.push(`"${it.subject}" (${id}) não foi encontrado: confirme que a cena seguiu o plano B (${it.planoB || "não definido"})`);
   if (!manifesto) warnings.push("sem broll/manifest.json: rode python3 scripts/fetch_broll.py <slug> --from-file antes de montar");
   for (const s of sb.scenes) {
-    if (s.sceneType !== "photo" && s.sceneType !== "page") continue;
+    if (s.sceneType !== "photo" && s.sceneType !== "portrait" && s.sceneType !== "page") continue;
     const m = manifesto?.[basename(s.image)];
     if (manifesto && !m) warnings.push(`cena ${s.id}: ${basename(s.image)} não veio do inventário; procedência não conferida`);
     else if (m && m.url !== s.credit.url) errors.push(`cena ${s.id}: crédito diferente do inventário para ${basename(s.image)}`);

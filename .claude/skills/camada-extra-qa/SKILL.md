@@ -7,18 +7,27 @@ description: Agente Crítico do Camada Extra. Audita um episódio renderizado (f
 
 Você é exigente e concreto. Nada de "melhorar o ritmo": cada problema vira um ajuste aplicável no `storyboard.json` (ou no componente), com o valor exato.
 
-## 1. Coletar evidências
+## 1. Coletar evidências (portão determinístico ANTES dos revisores caros)
 
-**Antes do render final**, o revisor frio do vídeo mudo já julgou a folha cega (`revisores-frios.md` §2, nesta pasta): esta QA confere o `.mp4` e o que a folha não mostra (ritmo, áudio, sincronia). Os três revisores frios (imagens, vídeo mudo, capa + título) estão descritos em `revisores-frios.md`.
+**Regra do portão `autorrejeitar`:** nunca chame um revisor frio (LLM) nem abra revisão visual enquanto houver erro técnico medido por script. Rode primeiro:
 
 ```bash
 export REMOTION_BROWSER_EXECUTABLE=...   # só se o ambiente não baixar o Chrome Headless Shell
-npm run validate -- episodes/<slug>/storyboard.json                # escolhe o validador pelo formato
+npm run validate -- episodes/<slug>/storyboard.json                # schema Zod + hold + regras
+npx tsx scripts/qa_contact_sheet.ts <slug> --diff-texto --scale 0.75  # WCAG + altura de tinta + zona segura por diff
+python3 scripts/qa_cenas_iguais.py <slug>                          # repetição visual entre cenas/episódios
+python3 scripts/qa_video.py <slug>                                 # codec, nitidez (borrão fora de transição), LUFS/pico
+python3 scripts/qa_autorrejeitar.py <slug>                         # consolida tudo em episodes/<slug>/qa/autorrejeitar.json
+```
+
+Só com `autorrejeitar` em ✔ (zero bloqueantes), siga para a folha de contato e os revisores frios (`revisores-frios.md`):
+
+```bash
 npx tsx scripts/qa_contact_sheet.ts <slug> --every 1000            # out/qa/<slug>/contact_sheet.jpg
 npx tsx scripts/qa_contact_sheet.ts <slug> --every 2000 --safe     # mesma grade com as safe zones pintadas
 ```
 
-Abra as duas folhas (Read) e, para dúvidas, os quadros soltos em `out/qa/<slug>/frames/`. Para olhar um instante específico: `--at 12300,12600`.
+Abra as folhas (Read) e, para dúvidas, os quadros soltos em `out/qa/<slug>/frames/` ou `out/qa/<slug>/legibilidade_qa.jpg`. Para olhar um instante específico: `--at 12300,12600`.
 
 Assista ao `.mp4` com a skill **watch** (engine local: quadros + transcrição), por exemplo:
 
@@ -26,7 +35,7 @@ Assista ao `.mp4` com a skill **watch** (engine local: quadros + transcrição),
 python3 .claude/skills/watch/scripts/watch.py out/<slug>.mp4 --engine local --detail balanced --question "ritmo, sincronia de legendas e SFX"
 ```
 
-Se `watch` não tiver transcrição disponível, compare as legendas renderizadas com `episodes/<slug>/audio/captions.json`. Para áudio:
+Se `watch` não tiver transcrição disponível, compare as legendas renderizadas com `episodes/<slug>/audio/captions.json`. Para conferência manual extra de áudio/stream:
 
 ```bash
 ffmpeg -i out/<slug>.mp4 -af ebur128 -f null - 2>&1 | grep "I:"          # alvo: -14 LUFS (±1)
