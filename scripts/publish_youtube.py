@@ -49,6 +49,7 @@ from googleapiclient.errors import HttpError
 from googleapiclient.http import MediaFileUpload
 
 import drive_envio
+import grade_planilha
 
 try:  # ambiente com proxy HTTP (ex.: VM): httplib2 não atravessa o proxy
     import google_auth_httplib2
@@ -349,16 +350,13 @@ def build_metadata(video_path: Path, slug: str | None, title_override: str | Non
     }
 
 
-def agendamentos(youtube) -> set[datetime]:
-    """Retorna os publishAt futuros já ocupados no canal."""
-    canal = youtube.channels().list(part="contentDetails,snippet", mine=True).execute()
-    items = canal.get("items") or []
+def fila_do_canal(youtube) -> list[dict]:
+    """Vídeos do canal com hora marcada ou já públicos: id, titulo, quando (Brasília), agendado (ainda vai ao ar) e longo."""
+    items = youtube.channels().list(part="contentDetails", mine=True).execute().get("items") or []
     if not items:
         raise SystemExit("Nenhum canal do YouTube encontrado para a conta autenticada no token.json.")
-    canal_nome = items[0].get("snippet", {}).get("title", "Canal")
-    print(f"Canal autenticado: {canal_nome}")
     playlist = items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
-
+    # a lista de envios às vezes omite vídeos privados: completa com a busca do canal e com os registros do repositório
     ids: list[str] = []
     pagina = None
     for _ in range(PAGINAS_CONSULTADAS):  # a fila pode ter mais de 50 vídeos
@@ -367,43 +365,43 @@ def agendamentos(youtube) -> set[datetime]:
         pagina = r.get("nextPageToken")
         if not pagina:
             break
-    # a lista de envios às vezes omite vídeos privados: completa com a busca do canal e com os registros do repositório
     pagina = None
-    for _ in range(3):
+    for _ in range(PAGINAS_CONSULTADAS):
         r = youtube.search().list(part="id", forMine=True, type="video", order="date", maxResults=50, pageToken=pagina).execute()
         ids += [i["id"]["videoId"] for i in r.get("items", [])]
         pagina = r.get("nextPageToken")
         if not pagina:
             break
-    for reg in (ROOT / "episodes").glob("*/publish.json"):
-        ids.append(json.loads(reg.read_text(encoding="utf-8")).get("videoId"))
+    ids += [json.loads(reg.read_text(encoding="utf-8")).get("videoId") for reg in (ROOT / "episodes").glob("*/publish.json")]
     ids = list(dict.fromkeys(i for i in ids if i))
-    if not ids:
-        print("Nenhum vídeo encontrado no canal.")
-        return set()
 
-    videos = {"items": [v for i in range(0, len(ids), 50)
-                        for v in youtube.videos().list(part="status,snippet", id=",".join(ids[i:i + 50])).execute().get("items", [])]}
-    agora = datetime.now(timezone.utc)
-    ocupados: set[datetime] = set()
-    ultimo: datetime | None = None
-    titulo = ""
-    for v in videos.get("items", []):
-        publish_at = v["status"].get("publishAt")
-        if not publish_at:
-            continue
-        data = datetime.fromisoformat(publish_at.replace("Z", "+00:00"))
-        if data > agora:
-            ocupados.add(data.astimezone(FUSO))
-            if ultimo is None or data > ultimo:
-                ultimo = data
-                titulo = v["snippet"]["title"]
+    agora, fila = datetime.now(timezone.utc), []
+    for i in range(0, len(ids), 50):
+        for v in youtube.videos().list(part="status,snippet,contentDetails", id=",".join(ids[i:i + 50])).execute().get("items", []):
+            quando = v["status"].get("publishAt") or (v["snippet"]["publishedAt"] if v["status"]["privacyStatus"] == "public" else None)
+            if not quando:
+                continue
+            quando = datetime.fromisoformat(quando.replace("Z", "+00:00"))
+            fila.append({"id": v["id"], "titulo": v["snippet"]["title"], "quando": quando.astimezone(FUSO),
+                         "agendado": bool(v["status"].get("publishAt")) and quando > agora,
+                         "longo": _segundos(v["contentDetails"].get("duration", "")) > 180})  # Short tem no máximo 3 min
+    return sorted(fila, key=lambda v: v["quando"])
 
-    if ultimo:
-        print(f"Último agendado: '{titulo}' em {ultimo.astimezone(FUSO):%d/%m/%Y %H:%M} (Brasília)")
+
+def _segundos(iso: str) -> int:
+    m = re.fullmatch(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", iso)
+    d, h, mi, s = (int(x or 0) for x in m.groups()) if m else (0, 0, 0, 0)
+    return d * 86400 + h * 3600 + mi * 60 + s
+
+
+def agendamentos(youtube) -> set[datetime]:
+    """Retorna os publishAt futuros já ocupados no canal."""
+    fila = [v for v in fila_do_canal(youtube) if v["agendado"]]
+    if fila:
+        print(f"Último agendado: '{fila[-1]['titulo']}' em {fila[-1]['quando']:%d/%m/%Y %H:%M} (Brasília)")
     else:
         print("Nenhum vídeo agendado no futuro no momento.")
-    return ocupados
+    return {v["quando"] for v in fila}
 
 
 def horarios_do_dia(dia: date, slot: str) -> list[tuple[int, int]]:
@@ -681,6 +679,7 @@ def main() -> int:
         print(f"✔ Registro salvo em {pub_record.relative_to(ROOT)}")
         if not args.no_drive:
             drive_envio.aplicar(slug)
+    grade_planilha.atualizar(youtube, {result["videoId"]: {"titulo": meta["title"], "quando": quando}})
     return 0
 
 

@@ -215,6 +215,8 @@ def main() -> int:
         reg["comment"] = P.postar_comentario(yt, creds, a.slug, reg)
     reg_p.write_text(json.dumps(reg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"✔ Registro salvo em {reg_p.relative_to(ROOT)}")
+    if quando:
+        P.grade_planilha.atualizar(yt, {reg["videoId"]: {"titulo": meta["title"], "quando": quando, "longo": True}})
     if len(todas) > 1:
         print("→ Agora suba as outras capas em Testar e comparar no YouTube Studio (a API não faz o teste A/B).")
     return 0

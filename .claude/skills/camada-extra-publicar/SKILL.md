@@ -25,7 +25,7 @@ Vale a partir de **02/01/2027**; antes disso o script usa a grade anterior.
   python3 scripts/publish_youtube.py <slug-do-short> --slot previa --longo <slug-do-longo>
   python3 scripts/publish_youtube.py <slug-do-short> --slot vd-longo --longo <slug-do-longo>
   ```
-- Ao mudar a data de um longo, mude junto os Shorts dele e a data na linha "Vídeo completo" da descrição.
+- Ao mudar a data de um longo, mude junto os Shorts dele (ver "Mudar horário ou título").
 - **Não há grade de datas especiais:** a tabela acima vale todos os dias, feriados e réveillon inclusive (a fonte é a planilha do usuário).
 - Um vídeo já na fila a até 1h de um horário ocupa esse horário.
 
@@ -97,6 +97,22 @@ Depois de agendar, o `publish_youtube.py` copia sozinho o vídeo, a capa e um `.
 - `--no-drive` ao publicar pula a etapa.
 - Nunca substitui um arquivo da pasta que não tenha sido enviado por nós: avisa e deixa pendente.
 - **Sem acesso ao Drive na sessão:** rode `--autorizar`, mande o link ao usuário (a conta dona da pasta), e passe o endereço `http://localhost/?...` que ele colar para `--codigo "<endereço>"`. Para valer em toda sessão, a credencial pode ficar na variável de ambiente `DRIVE_TOKEN_JSON`, que só o usuário cadastra. O conector do Drive não serve: recusa arquivos acima de uns 7 MB.
+
+---
+
+## Mudar horário ou título de um vídeo já enviado
+
+Sempre por este comando, nunca por chamada avulsa à API (só com pedido do usuário):
+```bash
+python3 scripts/alterar_video.py <slug ou id do vídeo> --quando "2027-01-10 16:00" --titulo "Título novo" [--dry-run]
+```
+Acerta tudo junto: YouTube, `publish.json`, arquivos do Short no Drive, data do longo na descrição dos Shorts dele e a planilha. Recusa horário ocupado. O horário dos Shorts de um longo não muda sozinho: rode o comando para cada um.
+
+## Planilha da grade (Google Drive)
+
+`grade-camada-extra.xlsx` mostra a fila real, com os buracos em vermelho. É refeita sozinha, no mesmo arquivo, ao publicar um Short ou um longo e ao usar `alterar_video.py`. Depois de qualquer outra mudança (feita no YouTube Studio, vídeo apagado), rode `python3 scripts/grade_planilha.py`.
+- O que o usuário escreve num horário vazio é mantido em roxo. É anotação, **não é ordem de agendamento**: mostre e pergunte.
+- Precisa de `pip install openpyxl` e do acesso ao Drive (seção acima). Falha na planilha nunca desfaz o agendamento: avise e rode de novo.
 
 ---
 

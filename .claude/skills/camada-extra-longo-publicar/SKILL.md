@@ -47,6 +47,10 @@ O script bloqueia reenvio se `publish.json` existir (`--force` só com confirma�
 - **Prévia e Short do longo** (skill `camada-extra-longo-embalagem` §4): `publish_youtube.py <short> --slot previa|vd-longo --longo <slug>`, e lembre o usuário de ligar o **Vídeo relacionado** no Studio.
 - **Tela final:** os elementos de tela final (próximo vídeo + inscrever) são configurados no YouTube Studio; o vídeo já deixa os últimos 20 s limpos para eles.
 
+## Mudar horário ou título
+
+`python3 scripts/alterar_video.py <slug> --quando "AAAA-MM-DD HH:MM"` (ou `--titulo`), e depois o mesmo para cada Short do longo. A planilha da grade no Drive se atualiza sozinha: ver skill `camada-extra-publicar`.
+
 ## Segurança
 
 Na nuvem, o login vem da variável de ambiente `YOUTUBE_TOKEN_JSON` (configurada pelo dono do canal no ambiente); confira só se ela existe, nunca o valor. Nunca imprima, copie para o chat nem versione `token.json`, `token_analytics.json` ou `client_secret.json`. Filtre a saída com `grep -v -i "token\|secret"` se precisar mostrar logs.
