@@ -68,7 +68,7 @@ c = Short(
         ("quinze", "primary"),
         ("Guevara.", "accent"),
         ("Granma,", "accent"),
-        ("morreu.", "primary"),
+        ("morreu.", "accent"),
         ("Não.", "accent"),
         ("Rebelde", "accent"),
         ("Santa", "accent"),
@@ -91,36 +91,36 @@ c.sobre(i0 + 180, i1 - 100, P("FluxoTraco", pts=[[110, 440], [290, 520], [450, 6
 # 3. 10 de março de 1952 — AnoGigante com boil="paper"
 c.motion(
     "ano52", c.e("Fulgencio Batista"),
-    P("AnoGigante", ano="1952", frase="10 de março — golpe em Cuba", foto=c.figura("batista", .5, .28), boil="paper"),
+    P("AnoGigante", ano="1952", frase="10 de março — golpe em Cuba", foto=c.figura("batista", .5, .18), boil="paper"),
     entra="zoom",
 )
 
-# 4. Batista dá golpe e cancela eleições — foto + EscureceFoco + Proibido + RotuloFio
-c.foto("golpe", c.e("Um jovem"), "batista_golpe", (.48, .42, 1.04), (.52, .38, 1.16), entra="chicote", look="sepia")
+# 4. Batista dá golpe e cancela eleições — foto + EscureceFoco + Proibido + RotuloFio (enquadramento corta marca no canto superior direito)
+c.foto("golpe", c.e("O jovem"), "batista_golpe", (.38, .50, 1.24), (.44, .46, 1.32), entra="chicote", look="sepia")
 b0, b1 = c.sc[-1]["startMs"], c.sc[-1]["endMs"]
 t_canc = max(b0 + 450, c.t("cancela") - 80)
 c.sobre(t_canc, b1 - 120, P("EscureceFoco", fator=.45, desfoca=3, durMs=240))
-c.sobre(t_canc + 80, b1 - 120, P("Proibido", x=.5, y=.50, tamanho=270, cor="#EF4444", durMs=480))
-c.sobre(b0 + 220, b1 - 120, P("RotuloFio", x=.68, y=.34, texto="BATISTA", sub="GOLPE MILITAR", dx=-70, dy=110, corpo=32))
+c.sobre(t_canc + 80, b1 - 120, P("Proibido", x=.5, y=.53, tamanho=260, cor="#EF4444", durMs=480))
+c.sobre(b0 + 220, b1 - 120, P("RotuloFio", x=.50, y=.29, texto="BATISTA", sub="GOLPE MILITAR", dx=0, dy=95, corpo=34))
 
 # 5. Fidel tenta na Justiça — pedido vai para o lixo (AmassarLixeira com hold >= 350ms!)
 t_lixo = max(650, c.r("lixo.") - 260)
 c.motion(
-    "justica", c.e("Em vinte"),
+    "justica", c.e("Em julho"),
     P("AmassarLixeira", titulo="AÇÃO CONTRA O GOLPE", sub="Fidel Castro — Justiça de Cuba, 1952", amassaMs=t_lixo, rotuloLixeira="ARQUIVADO", boil="paper"),
     entra="chicote",
     reconstruction=True,
 )
 
-# 6. 26 de julho de 1953 — Quartel Moncada
-c.foto("moncada", c.e("Dá tudo"), "moncada", (.46, .42, 1.05), (.54, .38, 1.18), entra="zoom", look="contraste")
+# 6. 26 de julho de 1953 — Quartel Moncada (enquadra o rosto de Fidel à esquerda da foto)
+c.foto("moncada", c.e("Dá tudo"), "moncada", (.16, .44, 1.06), (.26, .40, 1.18), entra="zoom", look="contraste")
 
-# 7. Condenado a 15 anos — NumeroNoticia + Carimbo com boil="ink"
+# 7. Condenado a 15 anos — NumeroNoticia + Carimbo com boil="ink" (acima das legendas)
 t_15 = max(420, c.r("quinze") - 100)
 c.motion(
-    "prisao", c.e("Mas sai"),
-    P("NumeroNoticia", y=.43, ate=15, texto="anos de prisão", durMs=950, corpo=240),
-    P("Carimbo", x=.52, y=.62, ini=t_15, texto="PRESO", cor="#EF4444", corpo=78, giro=-9, boil="ink"),
+    "prisao", c.e("Sai anistiado"),
+    P("NumeroNoticia", y=.39, ate=15, texto="anos de prisão", durMs=950, corpo=240),
+    P("Carimbo", x=.52, y=.56, ini=t_15, texto="PRESO", cor="#EF4444", corpo=76, giro=-9, boil="ink"),
     entra="chicote",
 )
 
@@ -128,7 +128,7 @@ c.motion(
 t_che = max(450, c.r("Guevara.") - 650)
 c.motion(
     "mexico", c.e("Em dezembro"),
-    P("JanelaRasgada", fora=c.figura("moncada", .5, .4), dentro=c.figura("che", .5, .28, 1.1), fx=.5, fy=.49, abreMs=t_che, durMs=620, raio=.40),
+    P("JanelaRasgada", fora=c.figura("moncada", .20, .42), dentro=c.figura("che", .5, .32, 1.12), fx=.5, fy=.48, abreMs=t_che, durMs=620, raio=.40),
     entra="cobre:diagonal",
 )
 
@@ -143,22 +143,22 @@ c.motion(
         territorios=[dict(paises=["Cuba"], origem=[-77.5, 20.0], emMs=200, durMs=750, cor="#EF4444")],
         rotas=[dict(de=[-97.4, 20.95], ate=[-77.7, 19.9], curva=.22, emMs=260, durMs=1400, icone="navio")],
         pinos=[
-            dict(em=[-97.4, 20.95], texto="Tuxpan", sub="México", emMs=120, lado="left"),
-            dict(em=[-77.7, 19.9], texto="Granma", sub="2 dez 1956", emMs=1450, lado="right"),
+            dict(em=[-97.4, 20.95], texto="Tuxpan", sub="México", emMs=120),
+            dict(em=[-77.7, 19.9], texto="Granma", sub="2 dez 1956", emMs=1450, lado="esquerda"),
         ],
     ),
     entra="chicote",
 )
 
-# 10. Mangue, emboscada, ~20 sobreviventes na Sierra Maestra
-c.foto("sierra", c.e("Batista chega"), "sierra", (.44, .46, 1.04), (.56, .42, 1.18), entra="zoom", look="contraste")
+# 10. Mangue, emboscada, ~20 sobreviventes na Sierra Maestra (rótulo acima dos rostos)
+c.foto("sierra", c.e("Batista anuncia"), "sierra", (.46, .38, 1.04), (.54, .34, 1.14), entra="zoom", look="contraste")
 s0, s1 = c.sc[-1]["startMs"], c.sc[-1]["endMs"]
-c.sobre(max(s0 + 400, c.t("vinte") - 80), s1 - 120, P("RotuloFio", x=.50, y=.36, texto="~20 SOBREVIVENTES", sub="DE 82 NO GRANMA", dx=0, dy=120, corpo=32))
+c.sobre(max(s0 + 400, c.t("vinte") - 80), s1 - 120, P("RotuloFio", x=.50, y=.27, texto="~20 SOBREVIVENTES", sub="DE 82 NO GRANMA", dx=0, dy=110, corpo=32))
 
-# 11. Batista anuncia que Fidel morreu — noite_duotone + EscureceFoco
+# 11. Batista anuncia que Fidel morreu — noite_duotone + rótulo abaixo do rosto (nunca nos olhos)
 c.foto("boato", c.e("Espera:"), "batista", (.5, .36, 1.04), (.5, .32, 1.14), entra="chicote", look="noite_duotone")
 bo0, bo1 = c.sc[-1]["startMs"], c.sc[-1]["endMs"]
-c.sobre(bo0 + 380, bo1 - 120, P("RotuloFio", x=.50, y=.34, texto="BOATO OFICIAL", sub="'FIDEL MORREU'", fundo="#EF4444", cor="#F8FAFC", dx=0, dy=110, corpo=32))
+c.sobre(bo0 + 380, bo1 - 120, P("RotuloFio", x=.50, y=.60, texto="BOATO OFICIAL", sub="'FIDEL MORREU'", fundo="#EF4444", cor="#F8FAFC", dx=0, dy=-85, corpo=32))
 
 # 12. PIVÔ EM SILÊNCIO NA TRILHA — "Espera: acabou? Não."
 t_pivo_ini = c.ini()
@@ -169,17 +169,17 @@ c.motion(
 )
 t_pivo_fim = c.ini()
 
-# 13. Rádio Rebelde nas montanhas — Descasca (rasgo físico revelando Sierra Maestra) + Espectro de rádio
+# 13. Rádio Rebelde nas montanhas — Descasca (rasgo físico revelando Sierra Maestra) + Espectro acima das legendas
 c.motion(
     "radio", c.e("Em 1958"),
-    P("Descasca", cima=c.figura("batista", .5, .3), baixo=c.figura("sierra", .5, .44), direcao="dir", abreMs=260, durMs=680),
-    P("Espectro", x=.5, y=.66, ini=720, barras=24, largura=440, altura=96, cor="#F59E0B"),
+    P("Descasca", cima=c.figura("batista", .5, .3), baixo=c.figura("sierra", .5, .38), direcao="dir", abreMs=420, durMs=1050),
+    P("Espectro", x=.5, y=.54, ini=800, barras=24, largura=440, altura=92, cor="#F59E0B"),
     entra="chicote",
 )
 
 # 14. EUA suspendem armas em 1958 — Mapa + Proibido em boil
 c.motion(
-    "embargo", c.e("No fim"),
+    "embargo", c.e("Em dezembro, Che"),
     P(
         "Mapa",
         tema="digital",
@@ -201,19 +201,19 @@ sc0, sc1 = c.sc[-1]["startMs"], c.sc[-1]["endMs"]
 c.sobre(sc0 + 260, sc1 - 120, P("FluxoTraco", pts=[[590, 690], [430, 610], [280, 535], [160, 480]], cor="#F59E0B", espessura=9, durMs=650))
 c.sobre(max(sc0 + 480, c.t("trator") - 120), sc1 - 120, P("RotuloFio", x=.52, y=.36, texto="TREM BLINDADO", sub="SANTA CLARA, DEZ 1958", dx=-20, dy=120, corpo=30))
 
-# 16. Menos de 12 horas depois — 1º de janeiro de 1959, Batista foge de avião
+# 16. Menos de 12 horas depois — 1º de janeiro de 1959, Batista foge de avião (pino interno para não cortar à direita)
 c.motion(
-    "fuga", c.e("No dia oito"),
+    "fuga", c.t("avião.", fim=True) + 240,
     P(
         "Mapa",
         tema="digital",
         inclina=26,
-        camera=[dict(atMs=0, lon=-78.5, lat=21.8, graus=22), dict(atMs=3000, lon=-74.5, lat=20.0, graus=22)],
+        camera=[dict(atMs=0, lon=-78.5, lat=21.5, graus=26), dict(atMs=4500, lon=-75.0, lat=20.0, graus=26)],
         territorios=[dict(paises=["Cuba"], origem=[-82, 23], emMs=0, durMs=500, cor="#EF4444")],
-        rotas=[dict(de=[-82.36, 23.11], ate=[-69.93, 18.48], curva=.24, emMs=360, durMs=1350, icone="aviao")],
+        rotas=[dict(de=[-82.36, 23.11], ate=[-69.93, 18.48], curva=.24, emMs=800, durMs=2200, icone="aviao")],
         pinos=[
-            dict(em=[-82.36, 23.11], texto="Havana", sub="3h — 1º jan 1959", emMs=160, lado="left"),
-            dict(em=[-69.93, 18.48], texto="Rep. Dominicana", sub="exílio", emMs=1450, lado="right"),
+            dict(em=[-82.36, 23.11], texto="Havana", sub="3h — 1º jan 1959", emMs=350),
+            dict(em=[-69.93, 18.48], texto="Rep. Dominicana", sub="exílio", emMs=2800, lado="esquerda"),
         ],
     ),
     entra="chicote",
@@ -224,18 +224,17 @@ c.motion(
 c.retrato(
     "fidel_1959", c.e("e o barco"), "fidel59",
     lado="right",
-    palavra=dict(text="1959", y=.33, size=204, color="#F59E0B", opacity=.92, enterMs=100),
+    palavra=dict(text="1959", y=.255, size=182, color="#FDE047", opacity=.96, enterMs=100),
     entra="zoom",
 )
 
 # 18. Entrada em Havana (Korda) + retorno ao Granma fechando o loop
-t_guerra = c.e("muda a")
-c.foto("havana", t_guerra, "havana59", (.52, .32, 1.04), (.58, .28, 1.16), entra="chicote", look="contraste")
-c.foto("loop_fim", c.fim(900), "granma", (.52, .48, 1.14), (.5, .52, 1.04), entra="zoom", look="contraste")
+c.foto("havana", c.t("muda") + 420, "havana59", (.52, .32, 1.04), (.58, .28, 1.16), entra="chicote", look="contraste")
+c.foto("loop_fim", c.fim(1800), "granma", (.52, .48, 1.14), (.5, .52, 1.04), entra="zoom", look="contraste")
 lf0, lf1 = c.sc[-1]["startMs"], c.sc[-1]["endMs"]
-c.sobre(lf0 + 250, lf1 - 120, P("RotuloFio", x=.5, y=.36, texto="82 EM 12", sub="MUDOU A GUERRA FRIA", dx=0, dy=130, corpo=36))
+c.sobre(lf0 + 220, lf1 - 120, P("RotuloFio", x=.5, y=.36, texto="82 EM 12", sub="MUDOU A GUERRA FRIA", dx=0, dy=130, corpo=36))
 
-# Textos do alto (respeitando zona segura e teste do mudo)
+# Textos do alto (respeitando zona segura, 1 linha e tempo de leitura)
 c.tit(
     ("gancho", "82 num barco para 12"),
     ("ilha", "Contra um exército", "Cuba"),
@@ -251,9 +250,9 @@ c.tit(
     ("embargo", "EUA cortam armas", "Março de 1958"),
     ("santa_clara", "Santa Clara cai", "Dezembro de 1958"),
     ("fuga", "Batista foge", "1º de janeiro de 1959"),
-    ("fidel_1959", "Fidel entra em Havana", "8 de janeiro de 1959"),
-    ("havana", "Vitória rebelde", "8 jan 1959"),
-    ("loop_fim", "De 12 lugares à Guerra Fria"),
+    ("fidel_1959", "Fidel em Havana"),
+    ("havana", "8 de janeiro"),
+    ("loop_fim", "82 em 12: Guerra Fria"),
 )
 
 # Trilha por partes (bgmParts): tensão -> SILÊNCIO total no pivô -> virada em fromSec=81.5 (ouvir_trilha.py)

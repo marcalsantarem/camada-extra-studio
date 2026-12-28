@@ -1,5 +1,5 @@
 # 82 homens num barco para 12: a história da Revolução Cubana — [ + HISTÓRIA ]
-slug: revolucao-cubana · variant: padrao · arco: cronologico · moldura: nenhuma · duração alvo: 72s · palavras: 188
+slug: revolucao-cubana · variant: padrao · arco: cronologico · moldura: nenhuma · duração: 74.3s · palavras: 176
 
 | # | Bloco | Texto falado | Função | Na tela (mudo) | Tipo | Visual | Som | Imagem (query) |
 |---|---|---|---|---|---|---|---|---|

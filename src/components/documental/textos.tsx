@@ -3,7 +3,7 @@ import { inOut, mix, outCubic, prog } from "../../lib/globo";
 import type { DocTextSpec, DocumentalSpec, SceneOf } from "../../schema/documental.types";
 import { badges, colors, fonts } from "../../theme/tokens";
 import { Img } from "remotion";
-import { useMs, useVertical } from "./palco";
+import { useHideText, useMs, useVertical } from "./palco";
 
 const SOMBRA = "0 0 22px rgba(0,0,0,.75), 0 2px 6px rgba(0,0,0,.65)";
 
@@ -34,13 +34,14 @@ const valor = (t: DocTextSpec, ms: number) => {
 export const Textos: React.FC<{ texts: DocTextSpec[] }> = ({ texts }) => {
   const ms = useMs();
   const vertical = useVertical();
+  const hideText = useHideText();
   return (
     <>
       {/* vertical: sombra só atrás do título, para ele se ler sobre céu, parede clara ou foto cheia */}
       {vertical && (
         <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 380, background: "linear-gradient(rgba(6,9,14,.78), rgba(6,9,14,.6) 58%, rgba(6,9,14,0))", opacity: Math.max(0, ...texts.filter((t) => t.position === "top" && !t.stamp && t.size < 90).map((t) => prog(ms, t.startMs, t.startMs + 320) * (1 - prog(ms, t.endMs - 60, t.endMs + 260)))) }} />
       )}
-      {texts.filter((t) => ms >= t.startMs && ms < t.endMs).map((t, i) => {
+      {!hideText && texts.filter((t) => ms >= t.startMs && ms < t.endMs).map((t, i) => {
         if (t.stamp)
           return <div key={i} style={{ position: "absolute", left: t.x, top: t.y, opacity: prog(ms, t.startMs, t.startMs + 120) * (1 - prog(ms, t.endMs - 200, t.endMs)), transform: `scale(${mix(1.22, 1, outCubic((ms - t.startMs) / 240))}) rotate(-2deg)`, transformOrigin: "left center", fontFamily: fonts.heading, fontWeight: 700, fontSize: t.size, letterSpacing: 1, textTransform: "uppercase", color: colors.primary, border: `3px solid ${colors.primary}`, padding: "5px 14px" }}>{t.text}</div>;
         // vertical: dentro das safe zones do Shorts; o rodapé fica logo acima da legenda (70% da altura)

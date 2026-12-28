@@ -1,0 +1,1242 @@
+{
+ "slug": "revolucao-cubana",
+ "title": "82 homens num barco para 12: a história da Revolução Cubana",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "HISTORIA",
+ "arco": "cronologico",
+ "durationMs": 74256,
+ "audio": {
+  "narration": "episodes/revolucao-cubana/audio/narration.mp3",
+  "captions": "episodes/revolucao-cubana/audio/captions.json",
+  "ambience": "episodes/revolucao-cubana/audio/ambiente.wav"
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_mystery",
+   "volume": 0.14,
+   "fromSec": 0.0,
+   "fadeMs": 500
+  },
+  {
+   "startMs": 45230,
+   "id": "silencio",
+   "volume": 0.0,
+   "fromSec": 0.0,
+   "fadeMs": 260
+  },
+  {
+   "startMs": 48190,
+   "id": "bgm_quirky",
+   "volume": 0.12,
+   "fromSec": 81.5,
+   "fadeMs": 550
+  }
+ ],
+ "autoSounds": true,
+ "burnedCaptions": true,
+ "emphasis": [
+  {
+   "word": "doze...",
+   "color": "accent"
+  },
+  {
+   "word": "1952.",
+   "color": "accent"
+  },
+  {
+   "word": "golpe,",
+   "color": "primary"
+  },
+  {
+   "word": "lixo.",
+   "color": "primary"
+  },
+  {
+   "word": "Moncada.",
+   "color": "accent"
+  },
+  {
+   "word": "quinze",
+   "color": "primary"
+  },
+  {
+   "word": "Guevara.",
+   "color": "accent"
+  },
+  {
+   "word": "Granma,",
+   "color": "accent"
+  },
+  {
+   "word": "morreu.",
+   "color": "accent"
+  },
+  {
+   "word": "Não.",
+   "color": "accent"
+  },
+  {
+   "word": "Rebelde",
+   "color": "accent"
+  },
+  {
+   "word": "Santa",
+   "color": "accent"
+  },
+  {
+   "word": "1959,",
+   "color": "accent"
+  },
+  {
+   "word": "Havana,",
+   "color": "accent"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "gancho",
+   "sceneType": "photo",
+   "startMs": 0,
+   "endMs": 2100,
+   "image": "episodes/revolucao-cubana/broll/granma.jpg",
+   "credit": {
+    "title": "Iate Granma no Museu da Revolução, Havana",
+    "author": "Catskingloves",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:20101118_granma-yatch.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.52,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.52,
+    "y": 0.48,
+    "scale": 1.18
+   },
+   "look": "contraste"
+  },
+  {
+   "id": "ilha",
+   "sceneType": "photo",
+   "startMs": 2100,
+   "endMs": 4359,
+   "image": "episodes/revolucao-cubana/broll/ilha.jpg",
+   "credit": {
+    "title": "Ilha de Cuba vista do espaço",
+    "author": "NASA",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Cuba_Nasa.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.54,
+    "y": 0.48,
+    "scale": 1.16
+   },
+   "look": "vivo",
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "ano52",
+   "sceneType": "motion",
+   "startMs": 4359,
+   "endMs": 8620,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "AnoGigante",
+     "props": {
+      "ano": "1952",
+      "frase": "10 de março — golpe em Cuba",
+      "foto": {
+       "$": "foto",
+       "src": "episodes/revolucao-cubana/broll/batista.jpg",
+       "credit": {
+        "title": "Fulgencio Batista em Washington, 1938",
+        "author": "Harris & Ewing / LoC",
+        "source": "Wikimedia Commons",
+        "license": "Domínio público",
+        "url": "https://commons.wikimedia.org/wiki/File:Fulgencio_Batista,_1938.jpg"
+       },
+       "x": 0.5,
+       "y": 0.18,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1,
+     "boil": "paper"
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "golpe",
+   "sceneType": "photo",
+   "startMs": 8620,
+   "endMs": 12728,
+   "image": "episodes/revolucao-cubana/broll/batista_golpe.jpg",
+   "credit": {
+    "title": "Fulgencio Batista no golpe de 10 de março de 1952",
+    "author": "Acervo histórico de Cuba",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Fulgencio_Batista,_Coup_d'%C3%A9tat_Camp_Columbia_Press_Conference,_10-Mar-1952._Havana,_Cuba.jpg"
+   },
+   "from": {
+    "x": 0.38,
+    "y": 0.5,
+    "scale": 1.24
+   },
+   "to": {
+    "x": 0.44,
+    "y": 0.46,
+    "scale": 1.32
+   },
+   "look": "sepia",
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "justica",
+   "sceneType": "motion",
+   "startMs": 12728,
+   "endMs": 18500,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "AmassarLixeira",
+     "props": {
+      "titulo": "AÇÃO CONTRA O GOLPE",
+      "sub": "Fidel Castro — Justiça de Cuba, 1952",
+      "amassaMs": 4479,
+      "rotuloLixeira": "ARQUIVADO"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1,
+     "boil": "paper"
+    }
+   ],
+   "reconstruction": true,
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "moncada",
+   "sceneType": "photo",
+   "startMs": 18500,
+   "endMs": 23110,
+   "image": "episodes/revolucao-cubana/broll/moncada.jpg",
+   "credit": {
+    "title": "Fidel Castro preso após o ataque ao Quartel Moncada, 1953",
+    "author": "Arquivo de Cuba",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Fidel_Castro_under_arrest_after_the_Moncada_attack.jpg"
+   },
+   "from": {
+    "x": 0.16,
+    "y": 0.44,
+    "scale": 1.06
+   },
+   "to": {
+    "x": 0.26,
+    "y": 0.4,
+    "scale": 1.18
+   },
+   "look": "contraste",
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "prisao",
+   "sceneType": "motion",
+   "startMs": 23110,
+   "endMs": 26300,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "NumeroNoticia",
+     "props": {
+      "ate": 15,
+      "texto": "anos de prisão",
+      "durMs": 950,
+      "corpo": 240
+     },
+     "x": 0.5,
+     "y": 0.39,
+     "scale": 1
+    },
+    {
+     "piece": "Carimbo",
+     "props": {
+      "texto": "PRESO",
+      "cor": "#EF4444",
+      "corpo": 76,
+      "giro": -9
+     },
+     "x": 0.52,
+     "y": 0.56,
+     "scale": 1,
+     "fromMs": 1637,
+     "boil": "ink"
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "mexico",
+   "sceneType": "motion",
+   "startMs": 26300,
+   "endMs": 32348,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "JanelaRasgada",
+     "props": {
+      "fora": {
+       "$": "foto",
+       "src": "episodes/revolucao-cubana/broll/moncada.jpg",
+       "credit": {
+        "title": "Fidel Castro preso após o ataque ao Quartel Moncada, 1953",
+        "author": "Arquivo de Cuba",
+        "source": "Wikimedia Commons",
+        "license": "Domínio público",
+        "url": "https://commons.wikimedia.org/wiki/File:Fidel_Castro_under_arrest_after_the_Moncada_attack.jpg"
+       },
+       "x": 0.2,
+       "y": 0.42,
+       "zoom": 1
+      },
+      "dentro": {
+       "$": "foto",
+       "src": "episodes/revolucao-cubana/broll/che.jpg",
+       "credit": {
+        "title": "Ernesto Che Guevara em Santa Clara, janeiro de 1959",
+        "author": "Arquivo histórico",
+        "source": "Wikimedia Commons",
+        "license": "Domínio público",
+        "url": "https://commons.wikimedia.org/wiki/File:Che_SClara.jpg"
+       },
+       "x": 0.5,
+       "y": 0.32,
+       "zoom": 1.12
+      },
+      "fx": 0.5,
+      "fy": 0.48,
+      "abreMs": 4310,
+      "durMs": 620,
+      "raio": 0.4
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "travessia",
+   "sceneType": "motion",
+   "startMs": 32348,
+   "endMs": 37720,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Mapa",
+     "props": {
+      "tema": "digital",
+      "inclina": 28,
+      "camera": [
+       {
+        "atMs": 0,
+        "lon": -87.5,
+        "lat": 21.0,
+        "graus": 26
+       },
+       {
+        "atMs": 3200,
+        "lon": -79.5,
+        "lat": 20.2,
+        "graus": 14
+       }
+      ],
+      "territorios": [
+       {
+        "paises": [
+         "Cuba"
+        ],
+        "origem": [
+         -77.5,
+         20.0
+        ],
+        "emMs": 200,
+        "durMs": 750,
+        "cor": "#EF4444"
+       }
+      ],
+      "rotas": [
+       {
+        "de": [
+         -97.4,
+         20.95
+        ],
+        "ate": [
+         -77.7,
+         19.9
+        ],
+        "curva": 0.22,
+        "emMs": 260,
+        "durMs": 1400,
+        "icone": "navio"
+       }
+      ],
+      "pinos": [
+       {
+        "em": [
+         -97.4,
+         20.95
+        ],
+        "texto": "Tuxpan",
+        "sub": "México",
+        "emMs": 120
+       },
+       {
+        "em": [
+         -77.7,
+         19.9
+        ],
+        "texto": "Granma",
+        "sub": "2 dez 1956",
+        "emMs": 1450,
+        "lado": "esquerda"
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "sierra",
+   "sceneType": "photo",
+   "startMs": 37720,
+   "endMs": 42760,
+   "image": "episodes/revolucao-cubana/broll/sierra.jpg",
+   "credit": {
+    "title": "Fidel Castro e guerrilheiros na Sierra Maestra",
+    "author": "Arquivo histórico",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Fidel_Castro_and_his_men_in_the_Sierra_Maestra.jpg"
+   },
+   "from": {
+    "x": 0.46,
+    "y": 0.38,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.54,
+    "y": 0.34,
+    "scale": 1.14
+   },
+   "look": "contraste",
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "boato",
+   "sceneType": "photo",
+   "startMs": 42760,
+   "endMs": 45230,
+   "image": "episodes/revolucao-cubana/broll/batista.jpg",
+   "credit": {
+    "title": "Fulgencio Batista em Washington, 1938",
+    "author": "Harris & Ewing / LoC",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Fulgencio_Batista,_1938.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.36,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.32,
+    "scale": 1.14
+   },
+   "look": "noite_duotone",
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "pivo",
+   "sceneType": "motion",
+   "startMs": 45230,
+   "endMs": 48190,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Manchete",
+     "props": {
+      "linhas": [
+       "ESPERA:",
+       "ACABOU?"
+      ],
+      "sub": "NÃO.",
+      "corpo": 118
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1,
+     "boil": "type"
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "radio",
+   "sceneType": "motion",
+   "startMs": 48190,
+   "endMs": 52450,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Descasca",
+     "props": {
+      "cima": {
+       "$": "foto",
+       "src": "episodes/revolucao-cubana/broll/batista.jpg",
+       "credit": {
+        "title": "Fulgencio Batista em Washington, 1938",
+        "author": "Harris & Ewing / LoC",
+        "source": "Wikimedia Commons",
+        "license": "Domínio público",
+        "url": "https://commons.wikimedia.org/wiki/File:Fulgencio_Batista,_1938.jpg"
+       },
+       "x": 0.5,
+       "y": 0.3,
+       "zoom": 1
+      },
+      "baixo": {
+       "$": "foto",
+       "src": "episodes/revolucao-cubana/broll/sierra.jpg",
+       "credit": {
+        "title": "Fidel Castro e guerrilheiros na Sierra Maestra",
+        "author": "Arquivo histórico",
+        "source": "Wikimedia Commons",
+        "license": "Domínio público",
+        "url": "https://commons.wikimedia.org/wiki/File:Fidel_Castro_and_his_men_in_the_Sierra_Maestra.jpg"
+       },
+       "x": 0.5,
+       "y": 0.38,
+       "zoom": 1
+      },
+      "direcao": "dir",
+      "abreMs": 420,
+      "durMs": 1050
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "Espectro",
+     "props": {
+      "barras": 24,
+      "largura": 440,
+      "altura": 92,
+      "cor": "#F59E0B"
+     },
+     "x": 0.5,
+     "y": 0.54,
+     "scale": 1,
+     "fromMs": 800
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "embargo",
+   "sceneType": "motion",
+   "startMs": 52450,
+   "endMs": 57348,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Mapa",
+     "props": {
+      "tema": "digital",
+      "inclina": 24,
+      "camera": [
+       {
+        "atMs": 0,
+        "lon": -81.5,
+        "lat": 28.0,
+        "graus": 38
+       },
+       {
+        "atMs": 2600,
+        "lon": -80.5,
+        "lat": 24.5,
+        "graus": 26
+       }
+      ],
+      "territorios": [
+       {
+        "paises": [
+         "United States of America"
+        ],
+        "origem": [
+         -84,
+         33
+        ],
+        "emMs": 0,
+        "durMs": 600,
+        "cor": "#3B82F6"
+       },
+       {
+        "paises": [
+         "Cuba"
+        ],
+        "origem": [
+         -79,
+         22
+        ],
+        "emMs": 260,
+        "durMs": 600,
+        "cor": "#EF4444"
+       }
+      ],
+      "rotas": [
+       {
+        "de": [
+         -80.2,
+         25.8
+        ],
+        "ate": [
+         -82.35,
+         23.1
+        ],
+        "curva": 0.2,
+        "emMs": 280,
+        "durMs": 620
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "Proibido",
+     "props": {
+      "tamanho": 250,
+      "cor": "#EF4444",
+      "durMs": 460
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1,
+     "fromMs": 2752
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "santa_clara",
+   "sceneType": "photo",
+   "startMs": 57348,
+   "endMs": 61930,
+   "image": "episodes/revolucao-cubana/broll/trem.jpg",
+   "credit": {
+    "title": "Memorial do Trem Blindado em Santa Clara",
+    "author": "Wikimedia Commons",
+    "source": "Wikimedia Commons",
+    "license": "Licença livre",
+    "url": "https://commons.wikimedia.org/wiki/File:Tren_Blindado_memorial_in_Santa_Clara_(inside_park).jpg"
+   },
+   "from": {
+    "x": 0.42,
+    "y": 0.52,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.58,
+    "y": 0.48,
+    "scale": 1.18
+   },
+   "look": "noite_duotone",
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "fuga",
+   "sceneType": "motion",
+   "startMs": 61930,
+   "endMs": 67859,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Mapa",
+     "props": {
+      "tema": "digital",
+      "inclina": 26,
+      "camera": [
+       {
+        "atMs": 0,
+        "lon": -78.5,
+        "lat": 21.5,
+        "graus": 26
+       },
+       {
+        "atMs": 4500,
+        "lon": -75.0,
+        "lat": 20.0,
+        "graus": 26
+       }
+      ],
+      "territorios": [
+       {
+        "paises": [
+         "Cuba"
+        ],
+        "origem": [
+         -82,
+         23
+        ],
+        "emMs": 0,
+        "durMs": 500,
+        "cor": "#EF4444"
+       }
+      ],
+      "rotas": [
+       {
+        "de": [
+         -82.36,
+         23.11
+        ],
+        "ate": [
+         -69.93,
+         18.48
+        ],
+        "curva": 0.24,
+        "emMs": 800,
+        "durMs": 2200,
+        "icone": "aviao"
+       }
+      ],
+      "pinos": [
+       {
+        "em": [
+         -82.36,
+         23.11
+        ],
+        "texto": "Havana",
+        "sub": "3h — 1º jan 1959",
+        "emMs": 350
+       },
+       {
+        "em": [
+         -69.93,
+         18.48
+        ],
+        "texto": "Rep. Dominicana",
+        "sub": "exílio",
+        "emMs": 2800,
+        "lado": "esquerda"
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "fidel_1959",
+   "sceneType": "portrait",
+   "startMs": 67859,
+   "endMs": 70470,
+   "image": "episodes/revolucao-cubana/broll/fidel59.jpg",
+   "credit": {
+    "title": "Fidel Castro em Montreal, 1959",
+    "author": "La Presse / Wikimedia Commons",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Fidel_Castro_Montreal_1959_1.jpg"
+   },
+   "side": "right",
+   "palavraCamada": {
+    "text": "1959",
+    "y": 0.255,
+    "size": 182,
+    "color": "#FDE047",
+    "opacity": 0.96,
+    "enterMs": 100
+   },
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "havana",
+   "sceneType": "photo",
+   "startMs": 70470,
+   "endMs": 71930,
+   "image": "episodes/revolucao-cubana/broll/havana59.jpg",
+   "credit": {
+    "title": "Camilo Cienfuegos e Fidel Castro entram em Havana, 8 jan 1959",
+    "author": "Luis Korda",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Luis_Korda_02.jpg"
+   },
+   "from": {
+    "x": 0.52,
+    "y": 0.32,
+    "scale": 1.04
+   },
+   "to": {
+    "x": 0.58,
+    "y": 0.28,
+    "scale": 1.16
+   },
+   "look": "contraste",
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "loop_fim",
+   "sceneType": "photo",
+   "startMs": 71930,
+   "endMs": 74256,
+   "image": "episodes/revolucao-cubana/broll/granma.jpg",
+   "credit": {
+    "title": "Iate Granma no Museu da Revolução, Havana",
+    "author": "Catskingloves",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:20101118_granma-yatch.jpg"
+   },
+   "from": {
+    "x": 0.52,
+    "y": 0.48,
+    "scale": 1.14
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.52,
+    "scale": 1.04
+   },
+   "look": "contraste",
+   "enter": {
+    "type": "zoom"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 0,
+   "endMs": 1980,
+   "text": "82 num barco para 12",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 2180,
+   "endMs": 4239,
+   "text": "Contra um exército",
+   "position": "top",
+   "eyebrow": "Cuba",
+   "size": 50
+  },
+  {
+   "startMs": 8700,
+   "endMs": 12608,
+   "text": "Eleições canceladas",
+   "position": "top",
+   "eyebrow": "10 mar 1952",
+   "size": 50
+  },
+  {
+   "startMs": 12808,
+   "endMs": 18380,
+   "text": "Pedido recusado",
+   "position": "top",
+   "eyebrow": "Justiça de Cuba",
+   "size": 50
+  },
+  {
+   "startMs": 18580,
+   "endMs": 22990,
+   "text": "Quartel Moncada",
+   "position": "top",
+   "eyebrow": "26 jul 1953",
+   "size": 50
+  },
+  {
+   "startMs": 23190,
+   "endMs": 26180,
+   "text": "Condenado",
+   "position": "top",
+   "size": 58
+  },
+  {
+   "startMs": 26380,
+   "endMs": 32228,
+   "text": "Exílio e Che Guevara",
+   "position": "top",
+   "eyebrow": "México, 1955",
+   "size": 50
+  },
+  {
+   "startMs": 32428,
+   "endMs": 37600,
+   "text": "A volta no Granma",
+   "position": "top",
+   "eyebrow": "Dezembro de 1956",
+   "size": 50
+  },
+  {
+   "startMs": 37800,
+   "endMs": 42640,
+   "text": "Sierra Maestra",
+   "position": "top",
+   "size": 58
+  },
+  {
+   "startMs": 42840,
+   "endMs": 45110,
+   "text": "Dado como morto",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 48270,
+   "endMs": 52330,
+   "text": "Rádio Rebelde",
+   "position": "top",
+   "eyebrow": "Fevereiro de 1958",
+   "size": 58
+  },
+  {
+   "startMs": 52530,
+   "endMs": 57228,
+   "text": "EUA cortam armas",
+   "position": "top",
+   "eyebrow": "Março de 1958",
+   "size": 50
+  },
+  {
+   "startMs": 57428,
+   "endMs": 61810,
+   "text": "Santa Clara cai",
+   "position": "top",
+   "eyebrow": "Dezembro de 1958",
+   "size": 50
+  },
+  {
+   "startMs": 62010,
+   "endMs": 67739,
+   "text": "Batista foge",
+   "position": "top",
+   "eyebrow": "1º de janeiro de 1959",
+   "size": 58
+  },
+  {
+   "startMs": 67939,
+   "endMs": 70350,
+   "text": "Fidel em Havana",
+   "position": "top",
+   "size": 50
+  },
+  {
+   "startMs": 70550,
+   "endMs": 71810,
+   "text": "8 de janeiro",
+   "position": "top",
+   "size": 58
+  },
+  {
+   "startMs": 72010,
+   "endMs": 74136,
+   "text": "82 em 12: Guerra Fria",
+   "position": "top",
+   "size": 44
+  }
+ ],
+ "sounds": [
+  {
+   "id": "impacto",
+   "atMs": 0
+  },
+  {
+   "id": "impacto",
+   "atMs": 4359
+  },
+  {
+   "id": "carimbo",
+   "atMs": 10380
+  },
+  {
+   "id": "papel",
+   "atMs": 17207
+  },
+  {
+   "id": "impacto",
+   "atMs": 45230
+  },
+  {
+   "id": "impacto",
+   "atMs": 57348
+  },
+  {
+   "id": "impacto",
+   "atMs": 67859
+  },
+  {
+   "id": "impacto",
+   "atMs": 71930
+  }
+ ],
+ "overlays": [
+  {
+   "piece": "EscureceFoco",
+   "props": {
+    "fator": 0.32,
+    "desfoca": 2,
+    "durMs": 260
+   },
+   "x": 0.5,
+   "y": 0.5,
+   "scale": 1,
+   "startMs": 350,
+   "endMs": 1980
+  },
+  {
+   "piece": "RotuloFio",
+   "props": {
+    "texto": "82 HOMENS",
+    "sub": "LOTAÇÃO: 12",
+    "dx": -12,
+    "dy": 150,
+    "corpo": 38
+   },
+   "x": 0.52,
+   "y": 0.36,
+   "scale": 1,
+   "startMs": 420,
+   "endMs": 1980
+  },
+  {
+   "piece": "FluxoTraco",
+   "props": {
+    "pts": [
+     [
+      110,
+      440
+     ],
+     [
+      290,
+      520
+     ],
+     [
+      450,
+      610
+     ],
+     [
+      560,
+      665
+     ]
+    ],
+    "cor": "#EF4444",
+    "espessura": 9,
+    "durMs": 620
+   },
+   "x": 0.5,
+   "y": 0.5,
+   "scale": 1,
+   "startMs": 2280,
+   "endMs": 4259
+  },
+  {
+   "piece": "EscureceFoco",
+   "props": {
+    "fator": 0.45,
+    "desfoca": 3,
+    "durMs": 240
+   },
+   "x": 0.5,
+   "y": 0.5,
+   "scale": 1,
+   "startMs": 10300,
+   "endMs": 12608
+  },
+  {
+   "piece": "Proibido",
+   "props": {
+    "tamanho": 260,
+    "cor": "#EF4444",
+    "durMs": 480
+   },
+   "x": 0.5,
+   "y": 0.53,
+   "scale": 1,
+   "startMs": 10380,
+   "endMs": 12608
+  },
+  {
+   "piece": "RotuloFio",
+   "props": {
+    "texto": "BATISTA",
+    "sub": "GOLPE MILITAR",
+    "dx": 0,
+    "dy": 95,
+    "corpo": 34
+   },
+   "x": 0.5,
+   "y": 0.29,
+   "scale": 1,
+   "startMs": 8840,
+   "endMs": 12608
+  },
+  {
+   "piece": "RotuloFio",
+   "props": {
+    "texto": "~20 SOBREVIVENTES",
+    "sub": "DE 82 NO GRANMA",
+    "dx": 0,
+    "dy": 110,
+    "corpo": 32
+   },
+   "x": 0.5,
+   "y": 0.27,
+   "scale": 1,
+   "startMs": 40506,
+   "endMs": 42640
+  },
+  {
+   "piece": "RotuloFio",
+   "props": {
+    "texto": "BOATO OFICIAL",
+    "sub": "'FIDEL MORREU'",
+    "fundo": "#EF4444",
+    "cor": "#F8FAFC",
+    "dx": 0,
+    "dy": -85,
+    "corpo": 32
+   },
+   "x": 0.5,
+   "y": 0.6,
+   "scale": 1,
+   "startMs": 43140,
+   "endMs": 45110
+  },
+  {
+   "piece": "FluxoTraco",
+   "props": {
+    "pts": [
+     [
+      590,
+      690
+     ],
+     [
+      430,
+      610
+     ],
+     [
+      280,
+      535
+     ],
+     [
+      160,
+      480
+     ]
+    ],
+    "cor": "#F59E0B",
+    "espessura": 9,
+    "durMs": 650
+   },
+   "x": 0.5,
+   "y": 0.5,
+   "scale": 1,
+   "startMs": 57608,
+   "endMs": 61810
+  },
+  {
+   "piece": "RotuloFio",
+   "props": {
+    "texto": "TREM BLINDADO",
+    "sub": "SANTA CLARA, DEZ 1958",
+    "dx": -20,
+    "dy": 120,
+    "corpo": 30
+   },
+   "x": 0.52,
+   "y": 0.36,
+   "scale": 1,
+   "startMs": 59749,
+   "endMs": 61810
+  },
+  {
+   "piece": "RotuloFio",
+   "props": {
+    "texto": "82 EM 12",
+    "sub": "MUDOU A GUERRA FRIA",
+    "dx": 0,
+    "dy": 130,
+    "corpo": 36
+   },
+   "x": 0.5,
+   "y": 0.36,
+   "scale": 1,
+   "startMs": 72150,
+   "endMs": 74136
+  }
+ ]
+}

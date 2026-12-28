@@ -101,11 +101,11 @@ export const CamadaExtraDocumental: React.FC<Props> = ({ storyboard, sharpness =
       <HideText.Provider value={hideText}>
         <AbsoluteFill data-hide-text={hideText ? "1" : undefined} style={{ background: "#05070B" }}>
           {hideText && (
-            <style>{`[data-hide-text="1"], [data-hide-text="1"] * { color: transparent !important; text-shadow: none !important; -webkit-text-stroke-color: transparent !important; } [data-hide-text="1"] svg text { fill: transparent !important; stroke: transparent !important; }`}</style>
+            <style>{`[data-hide-text="1"] *:not([data-decorative="1"]) { color: transparent !important; text-shadow: none !important; -webkit-text-stroke-color: transparent !important; } [data-hide-text="1"] svg text:not([data-decorative="1"]) { fill: transparent !important; stroke: transparent !important; }`}</style>
           )}
           <Cenas sb={sb} ms={ms} X={X} hideText={hideText} />
           <Sobrepostas itens={sb.overlays.filter((o) => o.piece !== "Plantao")} />
-          {!hideText && <Textos texts={sb.texts} />}
+          <Textos texts={sb.texts} />
           <Sobrepostas itens={sb.overlays.filter((o) => o.piece === "Plantao")} />
           <Camadas layers={sb.layers} scenes={sb.scenes} />
           <Grao />

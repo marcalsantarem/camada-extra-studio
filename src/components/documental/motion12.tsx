@@ -309,7 +309,7 @@ export const AmassarLixeira: React.FC<{
   const scaleX = mix(1, 0.34, amassa);
   const scaleY = mix(1, 0.28, amassa);
   const rot = mix(-1.5, 58, amassa) + caiCurva * 125;
-  const yFolha = mix(-180, H * 0.36, entra) + caiCurva * (H * 0.31);
+  const yFolha = mix(-180, H * 0.34, entra) + caiCurva * (H * 0.20);
   const clip =
     amassa < 0.05
       ? undefined
@@ -338,11 +338,11 @@ export const AmassarLixeira: React.FC<{
           zIndex: 2,
         }}
       >
-        <div style={{ fontFamily: fonts.mono, fontWeight: 700, fontSize: 16, letterSpacing: 2, opacity: 0.55, marginBottom: 14 }}>
+        <div style={{ fontFamily: fonts.mono, fontWeight: 700, fontSize: 18, letterSpacing: 2, opacity: 0.86, marginBottom: 14 }}>
           DOCUMENTO OFICIAL
         </div>
         <div style={{ ...titulo, fontSize: 42, lineHeight: 1.08, textTransform: "uppercase" }}>{tit}</div>
-        {sub && <div style={{ fontFamily: fonts.body, fontSize: 24, marginTop: 14, opacity: 0.78 }}>{sub}</div>}
+        {sub && <div style={{ fontFamily: fonts.body, fontSize: 24, marginTop: 14, opacity: 0.9 }}>{sub}</div>}
         {/* Vincos de papel aparecendo no amasso */}
         {amassa > 0.1 && (
           <svg
@@ -357,11 +357,11 @@ export const AmassarLixeira: React.FC<{
         )}
       </div>
 
-      {/* Lixeira de descarte subindo na base */}
+      {/* Lixeira de descarte subindo acima da faixa de legendas */}
       <div
         style={{
           position: "absolute",
-          bottom: mix(-240, H * 0.16, lixeiraEntra),
+          bottom: mix(-240, H * 0.34, lixeiraEntra),
           left: W / 2 + treme,
           transform: "translateX(-50%)",
           zIndex: 3,

@@ -1,0 +1,77 @@
+{
+  "slug": "revolucao-cubana",
+  "aprovado": true,
+  "bloqueantes": [],
+  "avisos": [],
+  "etapas": [
+    {
+      "etapa": "validate_documental",
+      "ok": true,
+      "codigo": 0,
+      "saida": [
+        "Documental revolucao-cubana: 74.3s, 19 cenas (média 3.9s), foto 43% · globo 0% · maquete 0% · motion 57%, 17 textos",
+        "⚠ Short com 74.3s; a meta é 30–50 s",
+        "",
+        "✔ válido (1 aviso(s))",
+        "npm notice run camada-extra-studio@0.1.0 npx",
+        "npm notice run 'tsx' scripts/validate_documental.ts episodes/revolucao-cubana/storyboard.json"
+      ]
+    },
+    {
+      "etapa": "recorte:fidel_1959",
+      "ok": true,
+      "codigo": 0,
+      "saida": [
+        "✔ fidel59_fg.webp: recorte limpo (ocupação 60%, borda α=0.89)"
+      ]
+    },
+    {
+      "etapa": "qa_legibilidade",
+      "ok": true,
+      "codigo": 0,
+      "saida": [
+        "⚠ 022_63709_com.jpg: altura de tinta 26px (< 32px) em [248, 621, 275, 643]",
+        "⚠ 022_63709_com.jpg: altura de tinta 24px (< 32px) em [309, 621, 335, 641]",
+        "⚠ 022_63709_com.jpg: altura de tinta 28px (< 32px) em [395, 621, 447, 644]",
+        "⚠ 022_63709_com.jpg: altura de tinta 6px (< 32px) em [283, 628, 301, 636]",
+        "⚠ 023_66970_com.jpg: altura de tinta 16px (< 32px) em [177, 145, 189, 160]",
+        "⚠ 023_66970_com.jpg: altura de tinta 26px (< 32px) em [165, 583, 192, 604]",
+        "⚠ 023_66970_com.jpg: altura de tinta 24px (< 32px) em [225, 583, 249, 603]",
+        "⚠ 023_66970_com.jpg: altura de tinta 28px (< 32px) em [309, 583, 360, 605]",
+        "⚠ 023_66970_com.jpg: altura de tinta 6px (< 32px) em [200, 589, 217, 597]",
+        "⚠ 026_73442_com.jpg: altura de tinta 28px (< 32px) em [243, 468, 305, 491]",
+        "⚠ 026_73442_com.jpg: altura de tinta 28px (< 32px) em [424, 468, 475, 491]",
+        "✔ legibilidade (27 quadros): 0 erro(s), 22 aviso(s)"
+      ]
+    },
+    {
+      "etapa": "qa_cenas_iguais",
+      "ok": true,
+      "codigo": 0,
+      "saida": [
+        "/home/antigravity/marcalsantarem/camada-extra-studio/scripts/qa_cenas_iguais.py:58: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.",
+        "  gp, bp = list(g.getdata()), list(blur.getdata())",
+        "/home/antigravity/marcalsantarem/camada-extra-studio/scripts/qa_cenas_iguais.py:62: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.",
+        "  cor = [float(c) for px in rgb.getdata() for c in px]",
+        "/home/antigravity/marcalsantarem/camada-extra-studio/scripts/qa_cenas_iguais.py:58: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.",
+        "  gp, bp = list(g.getdata()), list(blur.getdata())",
+        "/home/antigravity/marcalsantarem/camada-extra-studio/scripts/qa_cenas_iguais.py:62: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.",
+        "  cor = [float(c) for px in rgb.getdata() for c in px]",
+        "/home/antigravity/marcalsantarem/camada-extra-studio/scripts/qa_cenas_iguais.py:58: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.",
+        "  gp, bp = list(g.getdata()), list(blur.getdata())",
+        "/home/antigravity/marcalsantarem/camada-extra-studio/scripts/qa_cenas_iguais.py:62: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.",
+        "  cor = [float(c) for px in rgb.getdata() for c in px]"
+      ]
+    },
+    {
+      "etapa": "qa_video",
+      "ok": true,
+      "codigo": 0,
+      "saida": [
+        "✔ qa_video revolucao-cubana: 1080×1920 74.25s, 0 erro(s), 0 aviso(s)",
+        "/home/antigravity/marcalsantarem/camada-extra-studio/scripts/qa_video.py:51: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.",
+        "  vals = [v - 128 for v in lap.getdata()]"
+      ]
+    }
+  ]
+}

@@ -31,7 +31,7 @@ const cols = Number(opt("--cols") ?? 6);
 const safe = args.includes("--safe");
 const cego = args.includes("--cego");
 const diffTexto = args.includes("--diff-texto");
-const tag = safe ? "_safe" : cego ? "_cego" : diffTexto ? "_diff" : "";
+const tag = diffTexto ? "_diff" : safe ? "_safe" : cego ? "_cego" : "";
 
 const sbPath = `episodes/${slug}/storyboard.json`;
 const raw = JSON.parse(readFileSync(resolve(ROOT, sbPath), "utf8"));
@@ -69,12 +69,15 @@ if (diffTexto) {
     console.error("--diff-texto só vale para episódios no formato documental");
     process.exit(2);
   }
+  const inputCom = { storyboard: raw, hideText: false };
   const inputSem = { storyboard: raw, hideText: true };
+  const compCom = await selectComposition({ serveUrl, id: "CamadaExtraDocumental", inputProps: inputCom, chromiumOptions, browserExecutable });
+  const compSem = await selectComposition({ serveUrl, id: "CamadaExtraDocumental", inputProps: inputSem, chromiumOptions, browserExecutable });
   for (const [i, ms] of times.entries()) {
-    const frame = Math.min(composition.durationInFrames - 1, Math.round((ms / 1000) * fps));
+    const frame = Math.min(compCom.durationInFrames - 1, Math.round((ms / 1000) * fps));
     const base = `${String(i).padStart(3, "0")}_${ms}`;
-    await renderStill({ serveUrl, composition, frame, output: resolve(framesDir, `${base}_com.jpg`), inputProps, chromiumOptions, browserExecutable, imageFormat: "jpeg", jpegQuality: 92, scale: Number(opt("--scale") ?? 1) });
-    await renderStill({ serveUrl, composition, frame, output: resolve(framesDir, `${base}_sem.jpg`), inputProps: inputSem, chromiumOptions, browserExecutable, imageFormat: "jpeg", jpegQuality: 92, scale: Number(opt("--scale") ?? 1) });
+    await renderStill({ serveUrl, composition: compCom, frame, output: resolve(framesDir, `${base}_com.jpg`), inputProps: inputCom, chromiumOptions, browserExecutable, imageFormat: "jpeg", jpegQuality: 92, scale: Number(opt("--scale") ?? 1) });
+    await renderStill({ serveUrl, composition: compSem, frame, output: resolve(framesDir, `${base}_sem.jpg`), inputProps: inputSem, chromiumOptions, browserExecutable, imageFormat: "jpeg", jpegQuality: 92, scale: Number(opt("--scale") ?? 1) });
     process.stdout.write(`\r🔎 ${i + 1}/${times.length}`);
   }
   console.log("");

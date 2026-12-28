@@ -176,9 +176,10 @@ def medir_par(com_path: Path, sem_path: Path, limiar: int = 18, anel: int = 12) 
 
         zonas_invadidas = []
         if vertical and not credito_canto:
-            if ny0 < 0.105:
+            # Alinhado com src/theme/safeZones.ts (180/1920 = 9.4% topo; 340/1920 = 17.7% base -> 82.3%)
+            if ny0 < 0.094:
                 zonas_invadidas.append("topo")
-            if ny1 > 0.80:
+            if ny1 > 0.823:
                 zonas_invadidas.append("base")
             if nx1 > 0.88 and ny1 > 0.46:
                 zonas_invadidas.append("trilho_botoes")
