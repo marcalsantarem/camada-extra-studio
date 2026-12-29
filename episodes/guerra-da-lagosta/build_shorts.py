@@ -30,7 +30,7 @@ def canguru():
 def emprestado():
     c = Short(L + "-emprestado", "O Brasil foi para a guerra com navio emprestado", "cronologico", badge="HISTORIA", emphasis=[(q, ("accent", "primary")[i % 2]) for i, q in enumerate("emprestado. lagosta. bala dois Pearl nevoeiro.".split())], bgm="bgm_mystery", longo=L)
     c.tabela(
-        ("abre", "Domingo", "c06:saem", "Carnaval de 1963"),
+        ("abre", "Domingo", "c06:saem", "Brasil contra França, 1963"),
         ("franca", "O Brasil manda", "tartu", "Contra um navio francês"),
         ("emp", "Com navio", "parana", "Navio emprestado", None, dict(x=.45)),
         ("lagosta", "A briga", "dupla", "A briga: lagosta"),
