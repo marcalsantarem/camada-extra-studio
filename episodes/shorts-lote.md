@@ -58,7 +58,7 @@ Etapas: roteiro → voz → montagem (`episodes/<longo>/build_shorts.py`) → re
 | 2027-02-27 21:30 | jules-rimet-broa | ok | ok | – | – | –  | – |
 | 2027-03-01 21:30 | muro-de-berlim-piquenique | ok | ok | – | – | –  | – |
 | 2027-03-02 21:30 | muro-de-berlim-casal | ok | ok | – | – | –  | – |
-| 2027-03-03 21:30 | stuxnet-casamento | – | – | – | – | –  | – |
-| 2027-03-04 21:30 | stuxnet-ladrao | – | – | – | – | –  | – |
-| 2027-03-05 21:30 | alcatraz-cabeca | – | – | – | – | –  | – |
-| 2027-03-06 21:30 | alcatraz-luvas | – | – | – | – | –  | – |
+| 2027-03-03 21:30 | stuxnet-casamento | ok | ok | – | – | –  | – |
+| 2027-03-04 21:30 | stuxnet-ladrao | ok | ok | – | – | –  | – |
+| 2027-03-05 21:30 | alcatraz-cabeca | ok | ok | – | – | –  | – |
+| 2027-03-06 21:30 | alcatraz-luvas | ok | ok | – | – | –  | – |

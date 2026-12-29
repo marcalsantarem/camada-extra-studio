@@ -261,12 +261,12 @@ class Short:
         s.tx.append(topo(a, s.sc[-1]["endMs"], texto, eyebrow="Vídeo completo", size=56))
     def tabela(s, *linhas, data=None):
         """Short inteiro em linhas, para Short tirado de um longo: (id, começo da fala da cena, origem, texto do alto[, sobrancelha[, opções]]).
-        origem: "c03:cena" (qualquer cena do longo) ou o nome de uma foto; "A // B" troca o texto no meio da cena; opções: x, y (ponto da foto), z (zoom), card, som, corpo (tamanho do texto) e as de reusa().
+        origem: "c03:cena" (qualquer cena do longo) ou o nome de uma foto; "A // B" troca o texto no meio da cena; opções: x, y (ponto da foto), z (zoom), card, som, corpo (tamanho do texto), escala (motion) e as de reusa().
         A última linha recebe a data do vídeo completo (`data` enquanto o longo não está agendado)."""
         som = dict(maquette="toque", photo="passagem", motion="clique", globe="passagem", page="passagem")
         for n, (i, _, ref, texto, *r) in enumerate(linhas):
             b = s.e(linhas[n + 1][1]) if n + 1 < len(linhas) else s.fim(1900)
-            k = dict(r[1]) if len(r) > 1 else {}; x, y, z, card, barulho, corpo = (k.pop(q, None) for q in ("x", "y", "z", "card", "som", "corpo"))
+            k = dict(r[1]) if len(r) > 1 else {}; x, y, z, card, barulho, corpo, escala = (k.pop(q, None) for q in ("x", "y", "z", "card", "som", "corpo", "escala"))
             o = next((q for q in json.loads((ROOT / f"episodes/{s.longo}-{ref.split(':')[0]}/storyboard.json").read_text())["scenes"] if q["id"] == ref.split(":")[1]), None) if ":" in ref else None
             if ":" in ref and not o: raise SystemExit(f"{s.slug}: cena {ref} não existe")
             if not o or o.get("sceneType") in ("photo", "page"):
@@ -281,6 +281,8 @@ class Short:
                     vale = [2.3 * (abs(z["position"][0] - meio) + z["width"] / 2) / tudo for z in o["objects"] if z["type"] == "panel" and not (k.get("sem") or (lambda _: False))(z)]
                     k["w"] = round(min(1, max([.62, *vale])), 3)
                 s.reusa(i, b, ref, **{"w": .62, **k})
+                if escala:  # peça de motion mais larga que a tela
+                    for q in s.sc[-1]["layers"]: q["scale"] = round(q.get("scale", 1) * escala, 2)
             if texto and n + 1 < len(linhas):
                 s.tit((i, texto.split(" // ")[0], r[0] if r else None, dict(size=corpo) if corpo else {}))
                 if " // " in texto:  # troca no meio da cena

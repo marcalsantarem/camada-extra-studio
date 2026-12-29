@@ -21,7 +21,7 @@ def piquenique():
         ("fundos", "É como", "c04:fundos", "Sem parede nos fundos"),
         ("concreto", "O concreto", "c_bloco", "O concreto ficou"),
         ("erro", "Mas menos", "coletiva", "Um erro ao vivo"),
-        ("fim", "e o Muro", "r_abre", ""),
+        ("fim", "e o Muro", "r_abre", "", None, dict(card=True)),
         data="2 de março",
     )
     c.salva()
@@ -32,10 +32,10 @@ def casal():
     c.tabela(
         ("abre", "Eles saíram", "c08:voltam", "Só uma olhada"),
         ("filhos0", "E quase", "c08:filhos", "Os filhos, em casa"),
-        ("berlim", "Berlim", "r_portao", "Berlim, 9/11/1989"),
+        ("berlim", "Berlim", "r_portao", "Berlim, 9/11/1989", None, dict(card=True)),
         ("tv", "A televisão", "c06:apresenta", "A TV se engana"),
-        ("multidao", "Mas uma", "r_sobe", "Eles vão ver"),
-        ("ideia", "Os guardas", "c08:ideia", "Uma ideia de cima"),
+        ("multidao", "Mas uma", "born2", "Uma multidão vai ver"),
+        ("ideia", "Os guardas", "c08:ideia", "Ordem que vem de cima", None, dict(sem=lambda x: x["type"] == "panel" and "CIMA" in x.get("text", ""))),
         ("carimbo", "e carimbar", "c08:carimba", "Um carimbo"),
         ("ida", "O carimbo", "c08:ida", "Só de ida"),
         ("voltam", "Minutos", "c08:voltam", "Voltam, sorrindo"),
@@ -47,7 +47,7 @@ def casal():
         ("olha", "Ele olha", "c08:olha", "Ele olha para os pais"),
         ("deixa", "E deixa", "c08:deixa", "Podem voltar"),
         ("primeira", "Foi a", "born4", "1ª ordem desobedecida"),
-        ("fim", "Na segunda", "r_abre", ""),
+        ("fim", "Na segunda", "r_abre", "", None, dict(card=True)),
         data="2 de março",
     )
     c.salva()

@@ -34,7 +34,7 @@ def semanas():
         ("fone", "Julho", "c03:telefone", "Toca o telefone", "Julho de 1982"),
         ("hsw", "para Howard", "hsw", "Howard Scott Warshaw", "Programador da Atari"),
         ("natal", "O ET", "caixa", "Nas lojas no Natal", None, dict(z=1.0, y=.45)),
-        ("seis", "O jogo", "c03:compara", "O anterior: 6 meses", None, dict(w=1.0)),
+        ("seis", "O jogo", "c03:compara", "O anterior: 6 meses", None, dict(layers=[dict(piece="CartoesNumero", props=dict(itens=["6 meses"], em=[200], rotulo="para fazer o jogo anterior"), x=.5, y=.46, scale=1.3)])),
         ("ideia", "Em poucos", "c03:jatinho", "Até Spielberg, de jatinho"),
         ("pacman", "E Spielberg", "c03:spielberg", "“Tipo Pac-Man?”"),
         ("programa", "Warshaw não", "c03:programa", "Ele não muda a ideia"),

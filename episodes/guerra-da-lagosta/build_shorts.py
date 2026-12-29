@@ -9,7 +9,7 @@ def canguru():
     c.tabela(
         ("abre", "O Brasil", "canguru", "Guerra por isto?"),
         ("barcos", "Anos", "barcof", "Pescam sem licença", "Nordeste, anos 60"),
-        ("manda", "O Brasil manda", "c03:papel", "Parem!", None, dict(w=1.0)),
+        ("manda", "O Brasil manda", "c03:papel", "Parem!", None, dict(escala=.72)),
         ("mesa", "E a briga", "c03:mesa", "Briga de diplomatas", None, dict(w=.85)),
         ("anda", "lagosta anda", "c03:anda", "Anda... ou nada?", None, dict(w=.85)),
         ("fortuna", "Parece", "venda", "Valia uma fortuna"),
@@ -40,7 +40,7 @@ def emprestado():
         ("dois", "De madrugada", "c06:cinco", "Só dois saem"),
         ("adido", "Aí", "c06:adido", "Os EUA chamam"),
         ("eua", "Os melhores", "tamandare", "Os navios são deles"),
-        ("aliada", "E o contrato", "c06:emprestimo", "O contrato proíbe", None, dict(w=1.0)),
+        ("aliada", "E o contrato", "c06:emprestimo", "O contrato proíbe", None, dict(layers=[dict(piece="Carimbo", props=dict(texto="PROIBIDO", cor="#C8372D"), x=.5, y=.48, scale=1.5)], background="papel")),
         ("voltem", "O recado", "c06:telefone", "“Voltem”", None, dict(w=.95)),
         ("pearl", "O almirante", "pearl", "Pearl Harbor, 1941 // “Nós fomos à guerra”"),
         ("vez", "Agora", "c06:palavra", "“Declarem guerra”"),

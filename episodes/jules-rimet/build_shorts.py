@@ -11,7 +11,7 @@ def pickles():
         ("londres", "Londres", "c03:londres", "Londres, 1966"),
         ("copa", "Faltam", "w_estadio", "4 meses para a Copa"),
         ("selos", "A taça", "c03:selos", "Guarda dia e noite"),
-        ("hora", "Domingo", "c03:hora", "Domingo, 12h10", None, dict(w=1.0)),
+        ("hora", "Domingo", "c03:hora", "Domingo, 12h10", None, dict(layers=[dict(piece="Relogio", props={"de": 700, "ate": 730, "durMs": 1100}, x=.5, y=.47, scale=1.2)])),
         ("sumiu", "A vitrine", "c03:sumiu", "Sumiu"),
         ("pacote", "Chega", "c03:pacote", "Pague, ou ela derrete", None, dict(w=.8)),
         ("mala", "A polícia", "c03:mala", "Embaixo, só papel"),
