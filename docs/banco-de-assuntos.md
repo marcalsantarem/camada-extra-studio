@@ -30,7 +30,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 15 | O homem que sequestrou um avião, recebeu resgate e desapareceu | Agendado: https://youtu.be/30WrIIoRsew | Sáb 06/02/2027 |
 | 16 | O cofre do fim do mundo: o lugar que guarda o futuro da humanidade | Agendado: https://youtu.be/QtNdUhMf4VQ | Qui 04/02/2027 |
 | 17 | A operação militar que enganou Hitler usando um cadáver | Agendado: https://youtu.be/NqSdzViVo48 | Ter 02/02/2027 |
-| 18 | Quem roubou a Jules Rimet? | Aprovado, na fila de produção | Sáb 27/02/2027 |
+| 18 | Quem roubou a Jules Rimet? | Agendado: https://youtu.be/0lcLaIbXZcE | Sáb 27/02/2027 |
 | 19 | A epidemia de dança | Agendado: https://youtu.be/wpOzuOD6FMc | Ter 16/02/2027 |
 | 20 | O roubo do museu Gardner | Agendado: https://youtu.be/b5_h9ZAG2s0 | Sáb 20/02/2027 |
 | 21 | Césio-137: o pó azul que contaminou Goiânia | Agendado: https://youtu.be/WnyTJHPD_fM | Ter 09/02/2027 |
@@ -201,7 +201,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 - **Fontes:** a pesquisar na produção
 
 ### 18. Quem roubou a Jules Rimet?
-- **Situação:** Aprovado
+- **Situação:** Agendado
 - **Data:** Sáb 27/02/2027, 12:00
 - **Gancho:** A taça original estava na vitrine; a réplica, no cofre.
 - **Checagem inicial:** Roubada da sede da CBF, no Rio, em 19/12/1983, e nunca recuperada. Houve condenações em 1988.
