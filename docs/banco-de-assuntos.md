@@ -39,7 +39,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 24 | O jogo que a Atari enterrou no deserto | Agendado: https://youtu.be/tjGGAeXtdI0 | Qui 18/02/2027 |
 | 25 | A guerra da lagosta: Brasil x França | Agendado: https://youtu.be/3TUFTqtH9Jc | Ter 23/02/2027 |
 | 26 | O Pokémon escondido que ninguém devia achar | Agendado: https://youtu.be/SZCsPW2Jvm0 | Qui 25/02/2027 |
-| 27 | O Muro de Berlim caiu por engano | Aprovado, na fila de produção | Ter 02/03/2027 |
+| 27 | O Muro de Berlim caiu por engano | Agendado: https://youtu.be/NeQINdve54c | Ter 02/03/2027 |
 | 28 | O vírus que quebrou máquinas nucleares (Stuxnet) | Aprovado, na fila de produção | Qui 04/03/2027 |
 | 29 | Os três homens que sumiram de Alcatraz | Aprovado, na fila de produção | Sáb 06/03/2027 |
 
@@ -309,7 +309,7 @@ Só depois de aprovado. Incluir uma linha no Resumo e uma ficha:
   - https://www.gamespot.com/articles/how-mew-saved-pokemon/1100-6490812
 
 ### 27. O Muro de Berlim caiu por engano
-- **Situação:** Aprovado
+- **Situação:** Agendado
 - **Data:** Ter 02/03/2027, 12:00 (`assunto`: historia)
 - **Gancho:** Um porta-voz improvisou uma resposta ao vivo, e a multidão foi para a fronteira.
 - **Checagem inicial:** 9/11/1989: Schabowski anunciou as regras antes da hora; Harald Jäger abriu a passagem da Bornholmer Straße.
