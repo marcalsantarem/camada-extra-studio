@@ -50,6 +50,8 @@ Comece por **um** formato e mantenha a série igual por vários vídeos, para o 
 
 ## Quiz de várias perguntas
 
+**Atalho da série CAMADA QUIZ:** escreva só o `episodes/<slug>/quiz.json` (modelo: `episodes/camada-quiz-02`) e as fotos em `broll/`; `scripts/quiz_serie.py` faz a narração, a capa, o comentário e o storyboard. O passo a passo está no topo do script.
+
 Modelo: `episodes/quiz-historia-01/build.py` (4 perguntas em 74 s, alternando múltipla escolha e verdadeiro ou falso). O limite é 75 s, então:
 
 - timer de 5 s na múltipla escolha e 4 s no verdadeiro ou falso, dificuldade subindo;
