@@ -56,6 +56,16 @@ Modelo: `episodes/quiz-historia-01/build.py` (4 perguntas em 74 s, alternando m�
 - sem falar "Tempo!" nem as letras das alternativas: o relógio e as chapas já mostram (`tempo = revela - suspense`);
 - cada resposta ganha ~3 s com foto real e uma frase; o placar e o "comenta quantas" fecham.
 
+## Capa da série: CAMADA QUIZ #n
+
+A pedido do dono do canal, o quiz **não** segue a receita de capa de foto. A capa é da série: logo do canal, "CAMADA QUIZ #n" e a frase "Você consegue acertar todas?". Só mudam o número e, se quiser, a frase. Composição: `src/compositions/QuizCapa.tsx`.
+
+- `logo`: o logo se abre e o "?" está na camada escondida.
+- `pilha`: quatro camadas empilhadas, a pergunta na de cima.
+- `placas`: as placas do logo ocupam o quadro, com o nome escrito nelas.
+
+No `thumbnail.json`: `"serie": "quiz"`, `"numero"`, `"frase"` e `variants` com `estilo` (modelo: `episodes/quiz-historia-01`). Depois, `npx tsx scripts/render_thumbnail.ts <slug>`. Use o mesmo estilo em todos os números.
+
 ## Peças
 
 | Peça | Para quê |
