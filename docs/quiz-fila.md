@@ -11,3 +11,13 @@ Pedido do dono do canal: produzir em ondas de 4. O quiz pode passar de 75 s.
 - Onda 4: 20 games
 
 Perguntas já usadas: veja `episodes/*quiz*/quiz.json`; não repetir. Cada fato entra em `fatos.json` com fonte.
+
+## Segunda leva (21 a 40)
+
+Pedido: variar os temas, com foco em história (principalmente guerras), curiosidades e games/tecnologia.
+
+- Onda 5: 21 Segunda Guerra 2 · 22 games · 23 mitos · 24 Egito Antigo
+- Onda 6: 25 Guerra Fria · 26 tecnologia · 27 animais · 28 piratas e vikings
+- Onda 7: 29 Roma Antiga · 30 games · 31 guerras malucas · 32 corpo humano
+- Onda 8: 33 Primeira Guerra 2 · 34 marcas de tecnologia · 35 dinossauros · 36 quem sou eu? (líderes)
+- Onda 9: 37 Idade Média e samurais · 38 games · 39 o Brasil na guerra · 40 edição impossível
