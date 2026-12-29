@@ -72,7 +72,7 @@ console.log(`\n▶ renderizando ${out} (${(sb.durationMs / 1000).toFixed(1)}s)`)
 if (documental && !short && !opt("--frames")) {
   // Capítulo de longo: sai em pedaços de 10 s. Se a máquina reiniciar, o próximo render só refaz o pedaço que faltava.
   const fps = 30, bloco = 300;
-  const total = Math.ceil((sb.durationMs / 1000) * fps);
+  const total = Math.round((sb.durationMs / 1000) * fps);
   const fontes = [sbPath, sb.audio.narration, sb.audio.captions, sb.audio.ambience].filter(Boolean).map((f: string) => resolve(ROOT, f)).filter((f) => existsSync(f));
   const limite = Math.max(...fontes.map((f) => statSync(f).mtimeMs));
   const dir = resolve(ROOT, `${bruto}.pedacos`);
