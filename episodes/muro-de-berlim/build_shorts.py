@@ -13,9 +13,9 @@ def piquenique():
         ("torre", "Trezentas", "torre", "302 torres"),
         ("guardas", "E guardas", "c03:guardas", "Podiam atirar"),
         ("hungria", "Só que", "c04:hungria", "Outro caminho // A Hungria"),
-        ("front", "E a Hungria", "picfron", "Hungria e Áustria", None, dict(x=.3)),
+        ("front", "E a Hungria", "picfron", "A fronteira com a Áustria", None, dict(x=.1, y=.62)),
         ("piq", "Um dia", "c04:piquenique", "Um piquenique"),
-        ("portao", "E abrem", "picfron", "Aberto por 3 horas", None, dict(x=.84, y=.6)),
+        ("portao", "E abrem", "picfron", "Aberto por 3 horas", None, dict(x=.9, y=.6)),
         ("correm", "Mais de", "c04:correm", "Mais de 600 pessoas"),
         ("trabi", "Muitos", "trabi", "O carro fica"),
         ("fundos", "É como", "c04:fundos", "Sem parede nos fundos"),
@@ -30,7 +30,7 @@ def piquenique():
 def casal():
     c = Short(L + "-casal", "Eles só queriam dar uma olhada no outro lado do Muro", "cronologico", badge="HISTORIA", emphasis=[(q, ("accent", "primary")[i % 2]) for i, q in enumerate("olhada. filhos. ida. entrar. Jäger. voltar.".split())], bgm="bgm_mystery", longo=L)
     c.tabela(
-        ("abre", "Eles saíram", "c08:voltam", "Só uma olhada"),
+        ("abre", "Eles saíram", "c08:voltam", "Não podem mais voltar?", "Berlim, 1989"),
         ("filhos0", "E quase", "c08:filhos", "Os filhos, em casa"),
         ("berlim", "Berlim", "r_portao", "Berlim, 9/11/1989", None, dict(card=True)),
         ("tv", "A televisão", "c06:apresenta", "A TV se engana"),
@@ -46,7 +46,7 @@ def casal():
         ("ordem", "E a ordem", "c08:chamam", "A ordem"),
         ("olha", "Ele olha", "c08:olha", "Ele olha para os pais"),
         ("deixa", "E deixa", "c08:deixa", "Podem voltar"),
-        ("primeira", "Foi a", "born4", "1ª ordem desobedecida"),
+        ("primeira", "Foi a", "born1", "1ª ordem desobedecida"),
         ("fim", "Na segunda", "r_abre", "", None, dict(card=True)),
         data="2 de março",
     )

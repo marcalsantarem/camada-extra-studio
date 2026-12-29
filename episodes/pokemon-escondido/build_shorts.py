@@ -7,17 +7,17 @@ L = "pokemon-escondido"
 def caminhao():
     c = Short(L + "-caminhao", "O que tinha embaixo do caminhão do Pokémon", "investigacao", badge="CIENCIA", emphasis=[(q, ("accent", "primary")[i % 2]) for i, q in enumerate("caminhão. Mew. navio embora. Nada. segredo.".split())], bgm="bgm_quirky", longo=L)
     c.tabela(
-        ("abre", "Muita", "c06:caminhao", "O caminhão do Pokémon", None, dict(w=1.0)),
+        ("abre", "Muita", "c06:empurra", "O Mew está aqui embaixo?"),
         ("jogo", "Pokémon", "j_turma", "Pokémon, anos 90"),
         ("porto", "Num canto", "g_porto", "Parado no porto", None, dict(card=True)),
         ("parado", "Ele não", "c06:parado", "Por que está ali?", None, dict(w=.9)),
         ("recreio", "No recreio", "c06:recreio", "Todo mundo sabia", None, dict(sem=lambda x: x["type"] == "panel")),
         ("mew", "embaixo dele", "c06:empurra", "“O Mew está embaixo”"),
-        ("lista", "O Pokémon", "mn_fim", "Fora da lista", None, dict(card=True)),
+        ("lista", "O Pokémon", "mn_fim", "O Mew não está na lista", None, dict(card=True)),
         ("navio", "Só tem", "g_atraca", "Só com o navio aqui", None, dict(card=True)),
-        ("partiu", "E para", "g_parte", "E ele já partiu", None, dict(card=True)),
+        ("partiu", "E para", "g_parte", "Já partiu: não dá mais", None, dict(card=True)),
         ("apague", "Quer", "g_ola", "Comece do zero", None, dict(card=True)),
-        ("mentira", "É a mentira", "newyorker", "Difícil de desmentir"),
+        ("mentira", "É a mentira", "j_parque", "Difícil de desmentir"),
         ("nada", "E o que", "c06:nada", "Nada", None, dict(w=1.0)),
         ("existia", "Só que", "mewpix", "Mas o Mew existia", None, dict(card=True)),
         ("dentro", "Estava", "c04:fabrica", "Escondido no cartucho"),

@@ -46,32 +46,12 @@
  "scenes": [
   {
    "id": "abre",
-   "sceneType": "motion",
+   "sceneType": "maquette",
    "startMs": 0,
    "endMs": 3185,
-   "background": "escuro",
-   "layers": [
-    {
-     "piece": "Contador",
-     "props": {
-      "valor": 100000,
-      "durMs": 1000,
-      "largura": 520
-     },
-     "x": 0.5,
-     "y": 0.47,
-     "scale": 1.12
-    }
-   ]
-  },
-  {
-   "id": "nada",
-   "sceneType": "maquette",
-   "startMs": 3185,
-   "endMs": 6098,
    "camera": [
     {
-     "atMs": 2885,
+     "atMs": 0,
      "position": [
       -2.097,
       1.625,
@@ -84,7 +64,7 @@
      ]
     },
     {
-     "atMs": 6398,
+     "atMs": 3485,
      "position": [
       0.416,
       1.501,
@@ -365,7 +345,7 @@
      ],
      "color": "#C22A24",
      "glow": 1.0,
-     "fromMs": 3347
+     "fromMs": 177
     },
     {
      "type": "light",
@@ -377,7 +357,7 @@
      "color": "#FF4A3A",
      "intensity": 1.6,
      "distance": 1.6,
-     "fromMs": 3347
+     "fromMs": 177
     },
     {
      "type": "block",
@@ -464,7 +444,7 @@
      ],
      "color": "#C22A24",
      "glow": 1.0,
-     "fromMs": 3549
+     "fromMs": 398
     },
     {
      "type": "light",
@@ -476,7 +456,7 @@
      "color": "#FF4A3A",
      "intensity": 1.6,
      "distance": 1.6,
-     "fromMs": 3549
+     "fromMs": 398
     },
     {
      "type": "block",
@@ -563,7 +543,7 @@
      ],
      "color": "#C22A24",
      "glow": 1.0,
-     "fromMs": 3751
+     "fromMs": 619
     },
     {
      "type": "light",
@@ -575,7 +555,7 @@
      "color": "#FF4A3A",
      "intensity": 1.6,
      "distance": 1.6,
-     "fromMs": 3751
+     "fromMs": 619
     },
     {
      "type": "block",
@@ -662,7 +642,7 @@
      ],
      "color": "#C22A24",
      "glow": 1.0,
-     "fromMs": 3954
+     "fromMs": 840
     },
     {
      "type": "light",
@@ -674,7 +654,7 @@
      "color": "#FF4A3A",
      "intensity": 1.6,
      "distance": 1.6,
-     "fromMs": 3954
+     "fromMs": 840
     },
     {
      "type": "block",
@@ -761,7 +741,7 @@
      ],
      "color": "#C22A24",
      "glow": 1.0,
-     "fromMs": 4156
+     "fromMs": 1062
     },
     {
      "type": "light",
@@ -773,7 +753,7 @@
      "color": "#FF4A3A",
      "intensity": 1.6,
      "distance": 1.6,
-     "fromMs": 4156
+     "fromMs": 1062
     }
    ],
    "base": {
@@ -800,6 +780,26 @@
    "reconstruction": true,
    "fov": 38,
    "blur": 1.1
+  },
+  {
+   "id": "nada",
+   "sceneType": "motion",
+   "startMs": 3185,
+   "endMs": 6098,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "Contador",
+     "props": {
+      "valor": 100000,
+      "durMs": 1000,
+      "largura": 520
+     },
+     "x": 0.5,
+     "y": 0.47,
+     "scale": 1.12
+    }
+   ]
   },
   {
    "id": "senha",
@@ -14152,9 +14152,9 @@
   {
    "startMs": 0,
    "endMs": 3065,
-   "text": "Computadores invadidos",
+   "text": "100 mil computadores",
    "position": "top",
-   "size": 44
+   "size": 50
   },
   {
    "startMs": 3265,
@@ -14187,9 +14187,9 @@
   {
    "startMs": 16411,
    "endMs": 20766,
-   "text": "Só a que move isto",
+   "text": "Que gire isto bem rápido",
    "position": "top",
-   "size": 50
+   "size": 44
   },
   {
    "startMs": 20966,
@@ -14222,9 +14222,9 @@
   {
    "startMs": 34293,
    "endMs": 37228,
-   "text": "Grupos de 168",
+   "text": "168 em cada grupo",
    "position": "top",
-   "size": 58
+   "size": 50
   },
   {
    "startMs": 37428,
@@ -14269,7 +14269,7 @@
    "atMs": 0
   },
   {
-   "id": "toque",
+   "id": "clique",
    "atMs": 3185
   },
   {

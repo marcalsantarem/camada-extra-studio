@@ -14,7 +14,7 @@ def pickles():
         ("hora", "Domingo", "c03:hora", "Domingo, 12h10", None, dict(layers=[dict(piece="Relogio", props={"de": 700, "ate": 730, "durMs": 1100}, x=.5, y=.47, scale=1.2)])),
         ("sumiu", "A vitrine", "c03:sumiu", "Sumiu"),
         ("pacote", "Chega", "c03:pacote", "Pague, ou ela derrete", None, dict(w=.8)),
-        ("mala", "A polícia", "c03:mala", "Embaixo, só papel"),
+        ("mala", "A polícia", "c03:mala", "Dinheiro? Só por cima"),
         ("preso", "Prende", "c03:preso", "“Sou o mensageiro”"),
         ("nada", "E nada", "yard", "E nada da taça"),
         ("passeio", "Uma semana", "c03:passeio", "7 dias depois", None, dict(w=.85)),
@@ -22,7 +22,7 @@ def pickles():
         ("dentro", "Dentro", "c03:dentro", "A taça!"),
         ("dono", "O dono", "c03:dono", "O dono vira suspeito"),
         ("medalha", "O cachorro", "coleira", "Medalha e ração"),
-        ("rio", "Anos", "r_centro", "Roubada de novo", "Rio, 1983"),
+        ("rio", "Anos", "vitvazia", "Roubada de novo", "Rio, 1983"),
         ("fim", "E dessa", "pickles_alto", "", None, dict(z=1.0, x=.47)),
     )
     c.salva()
@@ -32,7 +32,7 @@ def broa():
     c = Short(L + "-broa", "O ladrão que se recusou a roubar a taça", "cronologico", badge="HISTORIA", emphasis=[(q, ("accent", "primary")[i % 2]) for i, q in enumerate("arrombador irmão Broa. não. infarto, amava.".split())], bgm="bgm_mystery", longo=L)
     c.tabela(
         ("abre", "O melhor", "c05:nao", "Ele disse não", None, dict(w=.85, sem=lambda x: x["type"] == "panel" and x.get("text") in ("BAR", "LUIZ BIGODE"))),
-        ("bar", "Rio", "c05:bar", "Uma proposta no bar // Roubar a taça", "Rio, 1983", dict(w=.85, sem=lambda x: x["type"] == "panel")),
+        ("bar", "Rio", "c05:bar", "Peralta chama Broa // Para roubar a taça", "Rio, 1983", dict(w=.85, sem=lambda x: x["type"] == "panel")),
         ("taca", "roubar", "replica", "A Jules Rimet"),
         ("nossa", "A da Copa", "t_ergue", "Nossa para sempre", None, dict(card=True)),
         ("broa", "O convidado", "c05:broa", "Broa, arrombador"),
