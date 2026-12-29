@@ -1,0 +1,115 @@
+{
+  "slug": "jules-rimet",
+  "subject": "Taça",
+  "videoTitle": "Roubaram a taça do Brasil. A cópia estava no cofre",
+  "promise": "Quem levou a taça de verdade, e por que ninguém provou que ela derreteu.",
+  "storyboard": "episodes/jules-rimet-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: ironia; arquétipo: a cópia guardada no cofre",
+      "background": {
+        "kind": "image",
+        "src": "episodes/jules-rimet/imagens/capa_a.jpg"
+      },
+      "lines": [
+        {
+          "text": "CÓPIA"
+        },
+        {
+          "text": "NO COFRE",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "ROUBARAM A TAÇA VERDADEIRA",
+        "scale": 0.72
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 150,
+          "maxWidth": 0.56,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.045
+          ]
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: ausência; arquétipo: a prova real",
+      "background": {
+        "kind": "image",
+        "src": "episodes/jules-rimet/imagens/capa_b.jpg"
+      },
+      "lines": [
+        {
+          "text": "CADÊ"
+        },
+        {
+          "text": "A TAÇA?",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "ROUBADA DO BRASIL",
+        "scale": 0.95
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 150,
+          "maxWidth": 0.56,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.045
+          ]
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: dúvida; arquétipo: o objeto em perigo",
+      "background": {
+        "kind": "image",
+        "src": "episodes/jules-rimet/imagens/capa_c.jpg"
+      },
+      "lines": [
+        {
+          "text": "NÃO"
+        },
+        {
+          "text": "DERRETEU?",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "TAÇA JULES RIMET",
+        "scale": 0.95
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 150,
+          "maxWidth": 0.56,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.045
+          ]
+        }
+      }
+    }
+  ]
+}

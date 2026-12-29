@@ -1,6 +1,6 @@
 # Banco de assuntos dos vídeos longos
 
-Lugar único para guardar os temas do canal. Atualizado em 28/12/2026.
+Lugar único para guardar os temas do canal. Atualizado em 29/12/2026.
 
 - **Nada daqui começa a ser produzido sem o pedido do dono do canal.**
 - A checagem é só inicial, feita por busca. Antes do roteiro, abrir as fontes e confirmar cada fato.
@@ -31,7 +31,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 16 | O cofre do fim do mundo: o lugar que guarda o futuro da humanidade | Agendado: https://youtu.be/QtNdUhMf4VQ | Qui 04/02/2027 |
 | 17 | A operação militar que enganou Hitler usando um cadáver | Agendado: https://youtu.be/NqSdzViVo48 | Ter 02/02/2027 |
 | 18 | Quem roubou a Jules Rimet? | Aprovado, na fila de produção | Sáb 27/02/2027 |
-| 19 | A epidemia de dança | Aprovado, na fila de produção | Ter 16/02/2027 |
+| 19 | A epidemia de dança | Agendado: https://youtu.be/wpOzuOD6FMc | Ter 16/02/2027 |
 | 20 | O roubo do museu Gardner | Aprovado, na fila de produção | Sáb 20/02/2027 |
 | 21 | Césio-137: o pó azul que contaminou Goiânia | Agendado: https://youtu.be/WnyTJHPD_fM | Ter 09/02/2027 |
 | 22 | Tetris: o jogo que saiu da União Soviética | Agendado: https://youtu.be/Wu3cbNtSbJ0 | Qui 11/02/2027 |
