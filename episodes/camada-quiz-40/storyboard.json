@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-40",
+ "title": "CAMADA QUIZ #40: edição impossível",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 70858,
+ "audio": {
+  "narration": "episodes/camada-quiz-40/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-40/audio/captions.json",
+  "ambience": "episodes/camada-quiz-40/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7068,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12068,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14168,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 21281,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 25281,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 27381,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 36885,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 41885,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 43985,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 54298,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 58298,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 60398,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1913,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#40: edição impossível"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1913,
+   "endMs": 14568,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5155,
+       10155
+      ],
+      "acertoMs": 11355
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual língua tem mais falantes nativos?",
+      "destaque": [
+       "nativos?"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5155,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7155,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11355,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4255
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Inglês"
+       },
+       {
+        "texto": "Espanhol"
+       },
+       {
+        "texto": "Hindi"
+       },
+       {
+        "texto": "Mandarim"
+       }
+      ],
+      "certa": 3,
+      "em": [
+       2153,
+       2901,
+       3628,
+       4313
+      ],
+      "suspenseMs": 10155,
+      "revelaMs": 11355,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11355
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 14568,
+   "endMs": 16868,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "D",
+      "texto": "Mandarim",
+      "nota": "O inglês só ganha quando conta quem aprendeu depois.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-40/broll/mandarim.jpg",
+       "credit": {
+        "title": "KaishuOuyangxun",
+        "author": "Ouyang Xun",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:KaishuOuyangxun.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 16868,
+   "endMs": 27831,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4413,
+       8413
+      ],
+      "acertoMs": 9613
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "A Universidade de Oxford é mais velha que o Império Asteca",
+      "destaque": [
+       "Oxford"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1288
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4413,
+        "pose": "parado"
+       },
+       {
+        "atMs": 5413,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9613,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3513
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 8413,
+      "revelaMs": 9613,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9613
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 27831,
+   "endMs": 32084,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Já havia aulas lá em 1096. O império é do século 15.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-40/broll/oxford.jpg",
+       "credit": {
+        "title": "1 christ church hall 2012",
+        "author": "chensiyuan",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:1_christ_church_hall_2012.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 32084,
+   "endMs": 44535,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4801,
+       9801
+      ],
+      "acertoMs": 11001
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual país tem mais pirâmides?",
+      "destaque": [
+       "mais"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4801,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6801,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11001,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 3901
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Egito"
+       },
+       {
+        "texto": "Sudão"
+       },
+       {
+        "texto": "México"
+       },
+       {
+        "texto": "Peru"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       1873,
+       2589,
+       3274,
+       4022
+      ],
+      "suspenseMs": 9801,
+      "revelaMs": 11001,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11001
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 44535,
+   "endMs": 49217,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "Sudão",
+      "nota": "São umas 255, o dobro do Egito. Quem fez foram os reis da Núbia.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-40/broll/meroe.jpg",
+       "credit": {
+        "title": "Sudan Meroe Pyramids 2001",
+        "author": "Photographer: B N Chagny",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 1.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Sudan_Meroe_Pyramids_2001.JPG"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 49217,
+   "endMs": 60848,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5081,
+       9081
+      ],
+      "acertoMs": 10281
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "A superfície de Plutão é maior que a do Brasil",
+      "destaque": [
+       "Plutão"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2559
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5081,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6081,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10281,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4181
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9081,
+      "revelaMs": 10281,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10281
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 60848,
+   "endMs": 63851,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "É o dobro. Plutão é quase do tamanho da Rússia.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-40/broll/plutao.jpg",
+       "credit": {
+        "title": "Pluto in True Color - High-Res",
+        "author": "NASA/Johns Hopkins University Applied Physics",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.png"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 63851,
+   "endMs": 67045,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Normal, é difícil"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Nada mal"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Quase impossível"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Lenda viva!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 67045,
+   "endMs": 70858,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1428,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 68323,
+   "endMs": 70858,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4066,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4814,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5541,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6226,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7068,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8068,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9068,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10068,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11068,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12068,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12068,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13268,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 21281,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22281,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23281,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24281,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 25281,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 25281,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 26481,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33957,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 34673,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35358,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 36106,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 36885,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 37885,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 38885,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 39885,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 40885,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 41885,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 41885,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 43085,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 54298,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 55298,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 56298,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 57298,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 58298,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 58298,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 59498,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 64551,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 64901,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 65251,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 65601,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 14398,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 27661,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 44365,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 60678,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 66875,
+   "volume": 0.18
+  }
+ ]
+}

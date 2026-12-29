@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-32",
+ "title": "CAMADA QUIZ #32: segredos do seu corpo",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 66492,
+ "audio": {
+  "narration": "episodes/camada-quiz-32/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-32/audio/captions.json",
+  "ambience": "episodes/camada-quiz-32/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7078,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12078,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14178,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 19555,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 23555,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 25655,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 35125,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 40125,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 42225,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 49752,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 53752,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 55852,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1934,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#32: corpo humano, fase 2"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1934,
+   "endMs": 14228,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5144,
+       10144
+      ],
+      "acertoMs": 11344
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Onde fica o menor osso do seu corpo?",
+      "destaque": [
+       "menor"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5144,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7144,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11344,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4244
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "No dedo"
+       },
+       {
+        "texto": "No nariz"
+       },
+       {
+        "texto": "Na orelha"
+       },
+       {
+        "texto": "No pé"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       2037,
+       2774,
+       3596,
+       4397
+      ],
+      "suspenseMs": 10144,
+      "revelaMs": 11344,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11344
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 14228,
+   "endMs": 16455,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "Na orelha",
+      "nota": "É o estribo, com uns 3 milímetros.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-32/broll/orelha.jpg",
+       "credit": {
+        "title": "Human right ear (cropped)",
+        "author": "Genusfotografen (Tomas Gunnarsson) / Wikimedi",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Human_right_ear_%28cropped%29.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 16455,
+   "endMs": 26105,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3100,
+       7100
+      ],
+      "acertoMs": 8300
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Estalar os dedos causa artrite",
+      "destaque": [
+       "artrite"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1267
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3100,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4100,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8300,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2200
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7100,
+      "revelaMs": 8300,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8300
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 26105,
+   "endMs": 29669,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Os estudos não acharam ligação. O estalo é uma bolha de gás.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-32/broll/dedos.jpg",
+       "credit": {
+        "title": "Cracking knuckles",
+        "author": "Jaysin Trevino from Evanston, IL, US",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Cracking_knuckles.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 29669,
+   "endMs": 42275,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5456,
+       10456
+      ],
+      "acertoMs": 11656
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual é a parte mais dura do corpo humano?",
+      "destaque": [
+       "dura"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5456,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7456,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11656,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4556
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Crânio"
+       },
+       {
+        "texto": "Unha"
+       },
+       {
+        "texto": "Fêmur"
+       },
+       {
+        "texto": "Esmalte do dente"
+       }
+      ],
+      "certa": 3,
+      "em": [
+       2308,
+       2960,
+       3454,
+       4127
+      ],
+      "suspenseMs": 10456,
+      "revelaMs": 11656,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11656
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 42275,
+   "endMs": 44386,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "D",
+      "texto": "Esmalte do dente",
+      "nota": "Mas ele não cresce de volta.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-32/broll/dente.jpg",
+       "credit": {
+        "title": "06-10-06smile",
+        "author": "dozenist",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:06-10-06smile.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 44386,
+   "endMs": 56302,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5366,
+       9366
+      ],
+      "acertoMs": 10566
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Existe um bicho com digitais quase iguais às nossas",
+      "destaque": [
+       "digitais"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2538
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5366,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6366,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10566,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4466
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9366,
+      "revelaMs": 10566,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10566
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 56302,
+   "endMs": 59485,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "É o coala. Até no microscópio é difícil separar.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-32/broll/coala.jpg",
+       "credit": {
+        "title": "Koala climbing tree",
+        "author": "Diliff",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 59485,
+   "endMs": 62680,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Distraído"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Curioso"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Sabichão"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Enciclopédia!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 62680,
+   "endMs": 66492,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1428,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 63958,
+   "endMs": 66492,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 3971,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4708,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5530,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6331,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7078,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8078,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9078,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10078,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11078,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12078,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12078,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13278,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 19555,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 20555,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 21555,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22555,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 23555,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 23555,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 24755,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 31977,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 32629,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33123,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33796,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 35125,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 36125,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 37125,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 38125,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 39125,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 40125,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 40125,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 41325,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 49752,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 50752,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 51752,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 52752,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 53752,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 53752,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 54952,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 60185,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 60535,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 60885,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 61235,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 14058,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 25935,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 42105,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 56132,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 62510,
+   "volume": 0.18
+  }
+ ]
+}

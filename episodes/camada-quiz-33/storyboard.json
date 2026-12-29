@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-33",
+ "title": "CAMADA QUIZ #33: a Primeira Guerra, fase 2",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 69511,
+ "audio": {
+  "narration": "episodes/camada-quiz-33/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-33/audio/captions.json",
+  "ambience": "episodes/camada-quiz-33/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7437,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12437,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14537,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 21514,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 25514,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 27614,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 38441,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 43441,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 45541,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 53386,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 57386,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 59486,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1997,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#33: a Primeira Guerra 2"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1997,
+   "endMs": 15087,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5440,
+       10440
+      ],
+      "acertoMs": 11640
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual arma estreou na Primeira Guerra Mundial?",
+      "destaque": [
+       "estreou"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5440,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7440,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11640,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4540
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Tanque"
+       },
+       {
+        "texto": "Canhão"
+       },
+       {
+        "texto": "Espada"
+       },
+       {
+        "texto": "Bomba atômica"
+       }
+      ],
+      "certa": 0,
+      "em": [
+       2344,
+       2954,
+       3564,
+       4301
+      ],
+      "suspenseMs": 10440,
+      "revelaMs": 11640,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11640
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 15087,
+   "endMs": 18456,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "A",
+      "texto": "Tanque",
+      "nota": "Foi em 1916, com os britânicos, na batalha do Somme.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-33/broll/tanque.jpg",
+       "credit": {
+        "title": "British Mark I male tank Somme 25 September 1916",
+        "author": "Ernest Brooks",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:British_Mark_I_male_tank_Somme_25_September_1916.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 18456,
+   "endMs": 28064,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3058,
+       7058
+      ],
+      "acertoMs": 8258
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O Barão Vermelho é só uma lenda",
+      "destaque": [
+       "Barão"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1246
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3058,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4058,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8258,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2158
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7058,
+      "revelaMs": 8258,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8258
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 28064,
+   "endMs": 31459,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Manfred von Richthofen, piloto alemão, teve 80 vitórias.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-33/broll/barao.jpg",
+       "credit": {
+        "title": "Manfred von Richthofen",
+        "author": "C. J. von Dühren",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Manfred_von_Richthofen.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 31459,
+   "endMs": 45687,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6982,
+       11982
+      ],
+      "acertoMs": 13182
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual navio de passageiros foi torpedeado em 1915?",
+      "destaque": [
+       "torpedeado"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6982,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8982,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 13182,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 6082
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Titanic"
+       },
+       {
+        "texto": "Lusitânia"
+       },
+       {
+        "texto": "Queen Mary"
+       },
+       {
+        "texto": "Bismarck"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       3547,
+       4390,
+       5233,
+       6055
+      ],
+      "suspenseMs": 11982,
+      "revelaMs": 13182,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 13182
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 45687,
+   "endMs": 47987,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "Lusitânia",
+      "nota": "Morreram quase 1.200 pessoas.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-33/broll/lusitania.jpg",
+       "credit": {
+        "title": "RMS Lusitania coming into port, possibly in New York, 1907-13-crop",
+        "author": "George Grantham Bain",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:RMS_Lusitania_coming_into_port%2C_possibly_in_New_York%2C_1907-13-crop.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 47987,
+   "endMs": 59936,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5399,
+       9399
+      ],
+      "acertoMs": 10599
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Navios de guerra eram pintados com listras malucas",
+      "destaque": [
+       "listras"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2549
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5399,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6399,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10599,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4499
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9399,
+      "revelaMs": 10599,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10599
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 59936,
+   "endMs": 62504,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Não era para esconder, e sim para confundir a mira.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-33/broll/dazzle.jpg",
+       "credit": {
+        "title": "USS West Mahomet (ID-3681) cropped",
+        "author": "Autor desconhecido",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:USS_West_Mahomet_%28ID-3681%29_cropped.jpg"
+       },
+       "x": 0.5,
+       "y": 0.75,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 62504,
+   "endMs": 65699,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Recruta"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Soldado"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Sargento"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "General!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 65699,
+   "endMs": 69511,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1428,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 66977,
+   "endMs": 69511,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4341,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4951,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5561,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6298,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7437,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8437,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9437,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10437,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11437,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12437,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12437,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13637,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 21514,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22514,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23514,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24514,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 25514,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 25514,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 26714,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35006,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35849,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 36692,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 37514,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 38441,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 39441,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 40441,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 41441,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 42441,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 43441,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 43441,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 44641,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 53386,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 54386,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 55386,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 56386,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 57386,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 57386,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 58586,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 63204,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 63554,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 63904,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 64254,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 14917,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 27894,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 45517,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 59766,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 65529,
+   "volume": 0.18
+  }
+ ]
+}
