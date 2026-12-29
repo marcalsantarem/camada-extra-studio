@@ -38,7 +38,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 23 | A tumba que a China não abre | Agendado: https://youtu.be/MZT0eWbqhgw | Sáb 13/02/2027 |
 | 24 | O jogo que a Atari enterrou no deserto | Agendado: https://youtu.be/tjGGAeXtdI0 | Qui 18/02/2027 |
 | 25 | A guerra da lagosta: Brasil x França | Agendado: https://youtu.be/3TUFTqtH9Jc | Ter 23/02/2027 |
-| 26 | O Pokémon escondido que ninguém devia achar | Aprovado, na fila de produção | Qui 25/02/2027 |
+| 26 | O Pokémon escondido que ninguém devia achar | Agendado: https://youtu.be/SZCsPW2Jvm0 | Qui 25/02/2027 |
 | 27 | O Muro de Berlim caiu por engano | Aprovado, na fila de produção | Ter 02/03/2027 |
 | 28 | O vírus que quebrou máquinas nucleares (Stuxnet) | Aprovado, na fila de produção | Qui 04/03/2027 |
 | 29 | Os três homens que sumiram de Alcatraz | Aprovado, na fila de produção | Sáb 06/03/2027 |
@@ -299,7 +299,7 @@ Só depois de aprovado. Incluir uma linha no Resumo e uma ficha:
   - https://repositorio.unb.br/bitstream/10482/5242/1/ARTIGO_GuerraLagostaOutrasGuerras.pdf
 
 ### 26. O Pokémon escondido que ninguém devia achar
-- **Situação:** Aprovado
+- **Situação:** Agendado
 - **Data:** Qui 25/02/2027, 12:00 (`assunto`: games)
 - **Gancho:** O Mew entrou no jogo escondido, no fim da produção.
 - **Checagem inicial:** Red e Green: planejados em 1990, lançados no Japão em 27/02/1996. Shigeki Morimoto pôs o Mew no espaço liberado.
