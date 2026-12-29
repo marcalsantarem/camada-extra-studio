@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-16",
+ "title": "CAMADA QUIZ #16: você entende de bichos?",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 69493,
+ "audio": {
+  "narration": "episodes/camada-quiz-16/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-16/audio/captions.json",
+  "ambience": "episodes/camada-quiz-16/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7480,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12480,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14580,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 21874,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 25874,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 27974,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 37194,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 42194,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 44294,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 52881,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 56881,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 58981,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1807,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#16: animais"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1807,
+   "endMs": 15130,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5673,
+       10673
+      ],
+      "acertoMs": 11873
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual é o animal mais rápido do mundo?",
+      "destaque": [
+       "rápido"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5673,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7673,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11873,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4773
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Guepardo"
+       },
+       {
+        "texto": "Cavalo"
+       },
+       {
+        "texto": "Falcão-peregrino"
+       },
+       {
+        "texto": "Avestruz"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       2079,
+       2891,
+       3607,
+       4726
+      ],
+      "suspenseMs": 10673,
+      "revelaMs": 11873,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11873
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 15130,
+   "endMs": 18012,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "Falcão-peregrino",
+      "nota": "No mergulho, ele passa dos 300 quilômetros por hora.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-16/broll/falcao.jpg",
+       "credit": {
+        "title": "Falco peregrinus m Humber Bay Park Toronto",
+        "author": "Mykola Swarnyk",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 18012,
+   "endMs": 28424,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3862,
+       7862
+      ],
+      "acertoMs": 9062
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O avestruz enfia a cabeça na areia quando tem medo",
+      "destaque": [
+       "areia"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1288
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3862,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4862,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9062,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2962
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7862,
+      "revelaMs": 9062,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9062
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 28424,
+   "endMs": 31237,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Ele deita com o pescoço no chão, e de longe a cabeça some.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-16/broll/avestruz.jpg",
+       "credit": {
+        "title": "Struthio camelus - Etosha 2014 (3)",
+        "author": "Yathin S Krishnappa",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_Etosha_2014_%283%29.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 31237,
+   "endMs": 44844,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5957,
+       10957
+      ],
+      "acertoMs": 12157
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual destes bichos faz cocô em forma de cubo?",
+      "destaque": [
+       "cubo?"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5957,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7957,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12157,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5057
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Coala"
+       },
+       {
+        "texto": "Canguru"
+       },
+       {
+        "texto": "Ornitorrinco"
+       },
+       {
+        "texto": "Vombate"
+       }
+      ],
+      "certa": 3,
+      "em": [
+       2594,
+       3321,
+       4080,
+       5051
+      ],
+      "suspenseMs": 10957,
+      "revelaMs": 12157,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12157
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 44844,
+   "endMs": 47291,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "D",
+      "texto": "Vombate",
+      "nota": "O cubo não sai rolando, e marca o território dele.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-16/broll/vombate.jpg",
+       "credit": {
+        "title": "Vombatus ursinus -Maria Island National Park",
+        "author": "JJ Harrison ( jjharrison89@facebook.com )",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Vombatus_ursinus_-Maria_Island_National_Park.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 47291,
+   "endMs": 59431,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5590,
+       9590
+      ],
+      "acertoMs": 10790
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "A girafa tem o mesmo número de ossos no pescoço que você",
+      "destaque": [
+       "pescoço"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2538
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5590,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6590,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10790,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4690
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9590,
+      "revelaMs": 10790,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10790
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 59431,
+   "endMs": 62486,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "São 7 em cada um. Só que os dela são enormes.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-16/broll/girafa.jpg",
+       "credit": {
+        "title": "Giraffe skeleton",
+        "author": "Sklmsta",
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Giraffe_skeleton.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 62486,
+   "endMs": 65681,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Bicho-preguiça"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Filhote"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Caçador"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Rei da selva!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 65681,
+   "endMs": 69493,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1428,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 66959,
+   "endMs": 69493,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 3886,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4698,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5414,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6533,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7480,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8480,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9480,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10480,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11480,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12480,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12480,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13680,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 21874,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22874,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23874,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24874,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 25874,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 25874,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 27074,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33831,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 34558,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35317,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 36288,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 37194,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 38194,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 39194,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 40194,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 41194,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 42194,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 42194,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 43394,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 52881,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 53881,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 54881,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 55881,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 56881,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 56881,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 58081,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 63186,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 63536,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 63886,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 64236,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 14960,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 28254,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 44674,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 59261,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 65511,
+   "volume": 0.18
+  }
+ ]
+}
