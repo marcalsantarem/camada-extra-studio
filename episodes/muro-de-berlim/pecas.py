@@ -323,7 +323,8 @@ def multi(linhas=4, n=11, z0=-1.3, dz=.42, dx=.46, e=1.35): return povo(linhas, 
 def passagem(sobe=None, gente=True, w=3.6, g=True):
     """a passagem da rua Bornholmer: ponte, guarita, cancela, multidão atrás"""
     return [*ponte(-2.6), *(multi(4, 9, -1.75, .4, .46) if gente else []), *guarita(-2.75, -.2), *guarita(2.75, -.2), *cancela(0, .15, w, sobe), dict(type="light", position=[-2.2, 2.4, 1.2], color="#FFD98A", intensity=7, distance=6), dict(type="light", position=[2.2, 2.4, 1.2], color="#FFD98A", intensity=7, distance=6)]
-def papelg(a=None, b=None, esc_=1.0):
+def papelg(a=None, b=None, dx=.95): return [dict(i, position=[i["position"][0] + dx, *i["position"][1:]]) for i in papelg_(a, b)]
+def papelg_(a=None, b=None):
     """o papel do porta-voz, grande e simplificado (a palavra de cima e a data de baixo)"""
     return [bloco([2.3, 2.9, .05], [0, 1.55, -.3], "#F1EBD8"), *[bloco([1.7 - .3 * (i % 3 == 2), .05, .02], [-.05 - .1 * (i % 3 == 2), 2.02 - i * .16, -.26], "#8A8270") for i in range(7)], *([CARTAZ("IMEDIATAMENTE", 0, 2.55, -.24, 1.9, .36, 130, VM, fromMs=k(a))] if a is not None else [bloco([1.5, .07, .02], [0, 2.55, -.26], "#5A5344")]), *([CARTAZ("SÓ EM 10 DE NOVEMBRO", 0, .52, -.24, 1.95, .34, 105, "#22335C", fromMs=k(b))] if b is not None else [bloco([1.2, .06, .02], [0, .55, -.26], "#5A5344")])]
 def carimb(x, y, z, e=1.0, **a): return [dict(i, **a) for i in (bola(.13 * e, [x, y + .52 * e, z], "#6B3A22"), cil(.05 * e, .3 * e, .07 * e, [x, y + .32 * e, z], "#6B3A22"), bloco([.4 * e, .12 * e, .3 * e], [x, y + .12 * e, z], "#3A2A1E"), bloco([.36 * e, .04 * e, .26 * e], [x, y + .03 * e, z], "#8E2A5E"))]
