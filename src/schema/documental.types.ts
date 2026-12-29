@@ -138,7 +138,7 @@ export const MaquetteObject = z.discriminatedUnion("type", [
     glow: z.number().min(0).max(4).default(0),
     repeat: z.object({ count: z.number().int().min(1).max(60), step: Vec3 }).optional(),
   }),
-  ObjBase.extend({ type: z.literal("image"), image: z.string(), height: z.number().default(1.6), lean: z.number().default(0).describe("inclinação para trás, em radianos") }),
+  ObjBase.extend({ type: z.literal("image"), image: z.string(), height: z.number().default(1.6), lean: z.number().default(0).describe("inclinação para trás, em radianos"), cutout: z.boolean().default(false).describe("recorte PNG transparente, sem moldura nem fundo") }),
   ObjBase.extend({ type: z.literal("book"), left: z.string(), right: z.string(), scale: z.number().default(0.86), lean: z.number().default(-0.62) }),
   ObjBase.extend({ type: z.literal("radar") }),
   ObjBase.extend({ type: z.literal("fan"), scale: z.number().default(1), power: Chaves.default([{ atMs: 0, value: 1 }]).describe("1 = girando forte; 0 = parado (muda ao longo do tempo)") }),

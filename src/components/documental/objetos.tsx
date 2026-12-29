@@ -86,6 +86,13 @@ const ImageObject: React.FC<{ o: Of<"image"> }> = ({ o }) => {
   const t = useTexture(o.image);
   if (!t) return null;
   const w = o.height * aspectOf(t);
+  if (o.cutout)
+    return (
+      <mesh position={[0, o.height / 2, 0]} rotation={[-o.lean, 0, 0]} castShadow>
+        <planeGeometry args={[w, o.height]} />
+        <meshStandardMaterial map={t} emissive="#fff" emissiveMap={t} emissiveIntensity={0.45} alphaTest={0.4} side={THREE.DoubleSide} roughness={0.6} />
+      </mesh>
+    );
   return (
     <group position={[0, (o.height / 2) * Math.cos(o.lean) + 0.06, 0]} rotation={[-o.lean, 0, 0]}>
       <mesh position={[0, 0, -0.04]} castShadow><boxGeometry args={[w + 0.14, o.height + 0.14, 0.07]} /><meshStandardMaterial color="#1B2129" roughness={0.5} /></mesh>
