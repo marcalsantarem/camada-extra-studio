@@ -24,5 +24,5 @@ c.tx = [topo(perfil + 350, a - 150, "Sua letra diz que você é…", size=44)]
 for i in range(4): c.efeito("pop_in", perfil + fala + 300 + i * 420, .25)
 for x in c.sc[2:]: c.efeito("whoosh_fast", x["startMs"] - 170, .18)
 # música leve na pergunta, tensão no timer, silêncio na revelação
-c.trilha_partes((0, "bgm_quirky", .12), (c.t("Valendo"), "bgm_mystery", .2, 0, 500), (revela - 1400, "silencio"), (revela + 900, "bgm_quirky", .14, 8, 500))
+c.trilha_partes((0, "bgm_quirky", .2), (c.t("Valendo"), "bgm_mystery", 1, 0, 500), (revela - 1400, "silencio"), (revela + 900, "bgm_quirky", .22, 8, 500))
 c.salva()

@@ -300,8 +300,8 @@ class Short:
         for x in em: s.efeito("pop_in", x, .22)
         for j in range(segundos):
             falta = segundos - j
-            s.efeito("quiz_tique_final" if falta <= 3 else "quiz_taque" if j % 2 else "quiz_tique", ini + j * 1000, .5 if falta <= 3 else .3)
-        s.efeito("quiz_tempo", tempo, .4); s.efeito("quiz_suspense", revela - suspense, .45); s.efeito("quiz_certo", revela, .5)
+            s.efeito("quiz_tique_final" if falta <= 3 else "quiz_taque" if j % 2 else "quiz_tique", ini + j * 1000, 1 if falta <= 3 else .85)
+        s.efeito("quiz_tempo", tempo, .5); s.efeito("quiz_suspense", revela - suspense, .8); s.efeito("quiz_certo", revela, .6)
         for o, ms in apaga: s.efeito("quiz_errado", ms, .3)
     def salva(s):
         sb = dict(slug=s.slug, title=s.titulo, formato="documental", format="vertical", **({"longo": s.longo} if s.longo else {}), badge=s.badge, **({"arco": s.arco} if s.arco else {}), durationMs=s.sc[-1]["endMs"],
