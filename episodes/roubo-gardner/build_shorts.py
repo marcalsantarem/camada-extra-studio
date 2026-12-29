@@ -35,7 +35,7 @@ def sala():
         ("sensor", "E o sensor", "c07:ninguem", "O sensor diz: ninguém"),
         ("boston", "Boston", "palacio", "Falsos policiais // 81 minutos lá dentro", "Boston, 1990"),
         ("fita", "Eles levam", "c07:fita", "Levam a fita"),
-        ("disco", "Mas esquecem", "c07:disco", "Esqueceram isto", None, dict(sem=lambda x: x["type"] == "panel")),
+        ("disco", "Mas esquecem", "c07:disco", "Esqueceram isto", None, dict(w=.95, sem=lambda x: x["type"] == "panel")),
         ("seguir", "Então", "c07:seguir", "Passo por passo"),
         ("segundo", "No segundo", "tempestade", "2º andar: passos"),
         ("azul", "Na Sala", "c07:sumiu", "Sala Azul: nada"),
