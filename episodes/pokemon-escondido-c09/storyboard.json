@@ -526,9 +526,9 @@
     {
      "piece": "CartaoData",
      "props": {
-      "semana": "Sáb",
+      "semana": "Abril",
       "dia": "19",
-      "mes": "Abr"
+      "mes": "2003"
      },
      "x": 0.5,
      "y": 0.47,
@@ -540,7 +540,7 @@
    "id": "scythe",
    "sceneType": "maquette",
    "startMs": 16100,
-   "endMs": 20700,
+   "endMs": 21300,
    "camera": [
     {
      "atMs": 15800,
@@ -556,7 +556,7 @@
      ]
     },
     {
-     "atMs": 21000,
+     "atMs": 21600,
      "position": [
       0.0,
       1.3,
@@ -1054,7 +1054,7 @@
   {
    "id": "tente",
    "sceneType": "motion",
-   "startMs": 20700,
+   "startMs": 21300,
    "endMs": 24000,
    "background": "escuro",
    "layers": [
@@ -1065,7 +1065,7 @@
        {
         "texto": "Se não acredita, tente.",
         "lado": "e",
-        "emMs": 800
+        "emMs": 200
        }
       ],
       "largura": 760,
@@ -1999,7 +1999,7 @@
      "piece": "Contador",
      "props": {
       "valor": 21,
-      "rotulo": "o número do Mew",
+      "rotulo": "o número interno do Mew",
       "durMs": 1200
      },
      "x": 0.5,
@@ -2445,7 +2445,7 @@
    "id": "primeira",
    "sceneType": "motion",
    "startMs": 76400,
-   "endMs": 79700,
+   "endMs": 80700,
    "background": "escuro",
    "layers": [
     {
@@ -2468,7 +2468,7 @@
   {
    "id": "falso",
    "sceneType": "motion",
-   "startMs": 79700,
+   "startMs": 80700,
    "endMs": 82900,
    "background": "escuro",
    "layers": [
@@ -2479,7 +2479,7 @@
        {
         "texto": "Falso.",
         "lado": "d",
-        "emMs": 1200
+        "emMs": 200
        }
       ],
       "largura": 600,
@@ -2668,12 +2668,6 @@
    "size": 54
   },
   {
-   "startMs": 13900,
-   "endMs": 15900,
-   "text": "2003",
-   "size": 60
-  },
-  {
    "startMs": 17700,
    "endMs": 20500,
    "text": "TheScythe posta a receita",
@@ -2756,7 +2750,7 @@
   {
    "startMs": 62200,
    "endMs": 65200,
-   "text": "O bicho do garoto: 21",
+   "text": "O atributo do bicho: 21",
    "size": 48
   },
   {
@@ -2783,6 +2777,18 @@
    "text": "Ninguém sabe quem foi",
    "size": 50,
    "color": "secondary"
+  },
+  {
+   "startMs": 96800,
+   "endMs": 99800,
+   "text": "Um defeito e sete anos",
+   "size": 48
+  },
+  {
+   "startMs": 100100,
+   "endMs": 102300,
+   "text": "Tinha um bicho ali",
+   "size": 50
   }
  ],
  "sounds": [

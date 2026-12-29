@@ -1,0 +1,112 @@
+{
+  "slug": "pokemon-escondido",
+  "subject": "Pokémon",
+  "videoTitle": "Esconderam um Pokémon no jogo. Nem a Nintendo sabia",
+  "promise": "Quem escondeu o Mew no cartucho, e como dava para pegá-lo sem trapaça.",
+  "storyboard": "episodes/pokemon-escondido-c01/storyboard.json",
+  "chosen": "a",
+  "variants": [
+    {
+      "id": "a",
+      "note": "gatilho: segredo; arquétipo: a prova saindo da tela",
+      "background": {
+        "kind": "image",
+        "src": "episodes/pokemon-escondido/imagens/capa_a.jpg"
+      },
+      "lines": [
+        {
+          "text": "ESCONDIDO"
+        },
+        {
+          "text": "NO JOGO",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "POKÉMON SECRETO",
+        "scale": 0.95
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 150,
+          "maxWidth": 0.56,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.045
+          ]
+        }
+      }
+    },
+    {
+      "id": "b",
+      "note": "gatilho: lenda; arquétipo: a cena do boato",
+      "background": {
+        "kind": "image",
+        "src": "episodes/pokemon-escondido/imagens/capa_b.jpg"
+      },
+      "lines": [
+        {
+          "text": "EMBAIXO DO"
+        },
+        {
+          "text": "CAMINHÃO?",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "POKÉMON SECRETO",
+        "scale": 0.95
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 140,
+          "maxWidth": 0.56,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.045
+          ]
+        }
+      }
+    },
+    {
+      "id": "c",
+      "note": "gatilho: absurdo; arquétipo: objeto real",
+      "background": {
+        "kind": "image",
+        "src": "episodes/pokemon-escondido/imagens/capa_c.jpg"
+      },
+      "lines": [
+        {
+          "text": "300 BYTES",
+          "color": "accent"
+        }
+      ],
+      "tag": {
+        "text": "POKÉMON ESCONDIDO",
+        "scale": 0.95
+      },
+      "layouts": {
+        "16x9": {
+          "anchor": "left",
+          "size": 160,
+          "maxWidth": 0.56,
+          "badge": false,
+          "textStyle": "flat",
+          "vignette": 0.1,
+          "textOffset": [
+            0,
+            -0.045
+          ]
+        }
+      }
+    }
+  ]
+}

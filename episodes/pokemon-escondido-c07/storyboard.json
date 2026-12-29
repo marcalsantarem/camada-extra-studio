@@ -4501,31 +4501,25 @@
    "background": "escuro",
    "layers": [
     {
-     "piece": "Barras3D",
+     "piece": "FichaFatos",
      "props": {
-      "dados": [
+      "itens": [
        {
-        "v": 0.25,
-        "rotulo": "antes, por mês",
-        "texto": "1x"
+        "valor": "1 MÊS",
+        "texto": "de vendas, agora em 1 semana",
+        "emMs": 2200
        },
        {
-        "v": 0.27,
-        "rotulo": "depois, por semana",
-        "texto": "1x",
-        "cor": "#F2C230"
-       },
-       {
-        "v": 1,
-        "rotulo": "mais tarde",
-        "texto": "3 a 4x",
-        "cor": "#F08DB0"
+        "valor": "3 a 4x",
+        "texto": "mais, pouco depois",
+        "emMs": 5900
        }
-      ]
+      ],
+      "largura": 1000
      },
-     "x": 0.63,
-     "y": 0.46,
-     "scale": 1.0
+     "x": 0.5,
+     "y": 0.44,
+     "scale": 1.15
     }
    ]
   },
@@ -4670,21 +4664,15 @@
   },
   {
    "startMs": 38900,
-   "endMs": 43500,
-   "text": "Um mês em uma semana",
-   "size": 50
-  },
-  {
-   "startMs": 44400,
-   "endMs": 46300,
-   "text": "Depois, 3 a 4 vezes",
-   "size": 50
+   "endMs": 46200,
+   "text": "As vendas viram",
+   "size": 54
   },
   {
    "startMs": 46800,
    "endMs": 49100,
-   "text": "Satoru Iwata",
-   "size": 54
+   "text": "Satoru Iwata, da Nintendo",
+   "size": 48
   },
   {
    "startMs": 49400,
