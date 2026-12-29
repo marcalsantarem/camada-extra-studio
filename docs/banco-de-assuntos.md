@@ -37,7 +37,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 22 | Tetris: o jogo que saiu da União Soviética | Agendado: https://youtu.be/Wu3cbNtSbJ0 | Qui 11/02/2027 |
 | 23 | A tumba que a China não abre | Agendado: https://youtu.be/MZT0eWbqhgw | Sáb 13/02/2027 |
 | 24 | O jogo que a Atari enterrou no deserto | Agendado: https://youtu.be/tjGGAeXtdI0 | Qui 18/02/2027 |
-| 25 | A guerra da lagosta: Brasil x França | Aprovado, na fila de produção | Ter 23/02/2027 |
+| 25 | A guerra da lagosta: Brasil x França | Agendado: https://youtu.be/3TUFTqtH9Jc | Ter 23/02/2027 |
 | 26 | O Pokémon escondido que ninguém devia achar | Aprovado, na fila de produção | Qui 25/02/2027 |
 | 27 | O Muro de Berlim caiu por engano | Aprovado, na fila de produção | Ter 02/03/2027 |
 | 28 | O vírus que quebrou máquinas nucleares (Stuxnet) | Aprovado, na fila de produção | Qui 04/03/2027 |
@@ -289,7 +289,7 @@ Só depois de aprovado. Incluir uma linha no Resumo e uma ficha:
   - https://www.thehenryford.org/explore/blog/atari-tomb/
 
 ### 25. A guerra da lagosta: Brasil x França
-- **Situação:** Aprovado
+- **Situação:** Agendado
 - **Data:** Ter 23/02/2027, 12:00 (`assunto`: historia)
 - **Gancho:** Um navio de guerra francês por causa de lagostas do Nordeste.
 - **Checagem inicial:** Disputa de 1961 a 1963; em 21/02/1963 a França comunicou o envio de navio de guerra (Tartu).
