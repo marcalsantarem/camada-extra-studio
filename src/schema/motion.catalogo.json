@@ -1965,7 +1965,7 @@
  },
  "QuizResposta": {
   "tela": true,
-  "desc": "tela da resposta: letra gigante na chapa âmbar, o texto e uma linha de explicação (`nota`, em `notaMs`)",
+  "desc": "tela da resposta: letra gigante (ou \"✓\"/\"×\") na chapa âmbar, o texto e uma linha de explicação (`nota`, em `notaMs`). Com `foto` (imagem real), a foto ocupa o alto e a letra vira selo no canto dela",
   "props": {
    "letra": {
     "k": "texto"
@@ -1986,6 +1986,10 @@
     "opcional": true
    },
    "figura": {
+    "k": "conteudo",
+    "opcional": true
+   },
+   "foto": {
     "k": "conteudo",
     "opcional": true
    }

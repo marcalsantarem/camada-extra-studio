@@ -79,7 +79,7 @@ Tempos em ms desde a **entrada da peça**. **conteúdo** e **caminho** são obje
 | `FundoQuiz` | fundo do quiz: palco escuro com feixes girando e "?" à deriva. `tensao` = [início, fim] do timer (avermelha e pulsa nos 3 s finais); `acertoMs` = clarão âmbar da resposta | `tensao?`: [número, número]<br>`acertoMs?`: número<br>`ambar?`: true/false |
 | `QuizConfete` | confete em losangos do logo, estourando de um ponto (x, y de 0 a 1) | `x?`: número<br>`y?`: número<br>`quantos?`: número<br>`forca?`: número |
 | `QuizAbertura` | vinheta de ~1,5 s: as letras caem como camadas do logo, uma chapa por vez. Já nasce legível no primeiro quadro | `texto?`: texto<br>`chamada?`: texto<br>`sub?`: texto<br>`passoMs?`: número |
-| `QuizResposta` | tela da resposta: letra gigante na chapa âmbar, o texto e uma linha de explicação (`nota`, em `notaMs`) | `letra`: texto<br>`texto`: texto<br>`nota?`: texto<br>`notaMs?`: número<br>`rotulo?`: texto<br>`figura?`: **conteúdo** |
+| `QuizResposta` | tela da resposta: letra gigante (ou "✓"/"×") na chapa âmbar, o texto e uma linha de explicação (`nota`, em `notaMs`). Com `foto` (imagem real), a foto ocupa o alto e a letra vira selo no canto dela | `letra`: texto<br>`texto`: texto<br>`nota?`: texto<br>`notaMs?`: número<br>`rotulo?`: texto<br>`figura?`: **conteúdo**<br>`foto?`: **conteúdo** |
 
 ## Soltas (posicione com x, y, scale)
 

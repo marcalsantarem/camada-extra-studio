@@ -298,6 +298,19 @@ class Short:
                  P("QuizOpcoes", .48, (chao + alto / 2) / 1280, opcoes=[dict(texto=o) if isinstance(o, str) else o for o in opcoes], certa=certa, em=[q(x) for x in em], suspenseMs=q(revela - suspense), revelaMs=q(revela), formato=formato, **({"apagaMs": [dict(opcao=o, emMs=q(ms)) for o, ms in apaga]} if apaga else {})),
                  P("QuizConfete", y=.6, ini=q(revela)), entra=entra)
         s.quiz_sons(tempo, revela, segundos, suspense, em, apaga)
+    def quiz_vf(s, i, b, pergunta, verdade, tempo, revela, segundos=4, suspense=1200, destaque=(), nivel=None, atual=1, total=1, torcida="padrao", rotulos=("VERDADE", "FALSO"), pergunta_em=0, entra="zoom"):
+        """verdadeiro ou falso numa cena só, com timer e sons; mesmos instantes do c.quiz. `pergunta_em` = quando a afirmação começa a ser lida (até lá, as chapas já estão na tela)"""
+        a = s.ini(); q = lambda ms: int(ms - a); ini = int(tempo - segundos * 1000); em = max(0, q(pergunta_em))
+        if revela - suspense < tempo: raise SystemExit(f"{s.slug}: o suspense de {suspense} ms começaria antes do fim do tempo; aumente a [pausa] antes da resposta")
+        s.motion(i, b,
+                 P("FundoQuiz", tensao=[q(ini), q(tempo)], acertoMs=q(revela)),
+                 P("QuizTopo", .48, 150 / 1280, atual=atual, total=total, **({"nivel": nivel} if nivel else {})),
+                 P("QuizPergunta", .48, 308 / 1280, texto=pergunta, destaque=list(destaque), altura=230, ini=em),
+                 *([P("QuizTorcida", .25, 632 / 1280, variant=torcida, altura=220, poses=[dict(atMs=0, pose="apontando"), dict(atMs=q(ini), pose="parado"), dict(atMs=max(q(ini) + 600, q(tempo - 3000)), pose="em_panico"), dict(atMs=q(revela), pose="pulando")])] if torcida else []),
+                 P("QuizTimer", .68 if torcida else .48, 588 / 1280, ini=max(0, q(ini) - 900), segundos=segundos, iniMs=min(900, q(ini)), tamanho=200),
+                 P("QuizVF", .48, 903 / 1280, verdade=verdade, suspenseMs=q(revela - suspense), revelaMs=q(revela), rotulos=list(rotulos)),
+                 P("QuizConfete", y=.6, ini=q(revela)), entra=entra)
+        s.quiz_sons(tempo, revela, segundos, suspense)
     def quiz_sons(s, tempo, revela, segundos=6, suspense=1400, em=(), apaga=()):
         """sons do timer, do suspense e da resposta; o c.quiz já chama. Use nos formatos montados à mão (QuizAno, QuizImagem, QuizPistas, QuizVF)"""
         ini = int(tempo - segundos * 1000)

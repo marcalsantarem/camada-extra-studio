@@ -39,7 +39,7 @@ Com várias perguntas: 3 a 5, vinheta só na primeira, timer de 4–5 s, dificul
 | Verdadeiro ou falso | `QuizVF` | mito popular; rápido, cabem 4 a 6 por vídeo |
 | Eliminação | `QuizOpcoes` com `apagaMs` | cada pista derruba uma alternativa |
 
-Comece por **um** formato e mantenha a série igual por vários vídeos, para o público reconhecer. Fora da múltipla escolha, monte a cena com `c.motion(...)` e ponha os sons com `c.quiz_sons(tempo, revela, segundos)`.
+Comece por **um** formato e mantenha a série igual por vários vídeos, para o público reconhecer. Verdadeiro ou falso tem atalho próprio, `c.quiz_vf(...)`. Nos outros, monte a cena com `c.motion(...)` e ponha os sons com `c.quiz_sons(tempo, revela, segundos)`.
 
 ## Montagem
 
@@ -47,6 +47,14 @@ Comece por **um** formato e mantenha a série igual por vários vídeos, para o 
 2. `python3 scripts/audio_pipeline.py <slug>` (no exemplo, `EDGE_TTS_RATE=+18%`).
 3. `build.py`: `Short(..., arco=None, badge="QUIZ", legenda="nenhuma")`, `c.vinheta(...)` e `c.quiz(...)`. O `c.quiz` monta a cena e **todos os sons**, e avisa se a pausa ficou curta para o timer.
 4. `npm run validate`, `npm run qa:sheet`, `npm run render`, como em qualquer Short.
+
+## Quiz de várias perguntas
+
+Modelo: `episodes/quiz-historia-01/build.py` (4 perguntas em 74 s, alternando múltipla escolha e verdadeiro ou falso). O limite é 75 s, então:
+
+- timer de 5 s na múltipla escolha e 4 s no verdadeiro ou falso, dificuldade subindo;
+- sem falar "Tempo!" nem as letras das alternativas: o relógio e as chapas já mostram (`tempo = revela - suspense`);
+- cada resposta ganha ~3 s com foto real e uma frase; o placar e o "comenta quantas" fecham.
 
 ## Peças
 
@@ -59,7 +67,7 @@ Comece por **um** formato e mantenha a série igual por vários vídeos, para o 
 | `QuizOpcoes` | 2 a 6 alternativas em `lista`, ou `grade` com imagem; `apagaMs` tira erradas como dica |
 | `QuizTimer` | `hexagono`, `barra` ou `camadas` |
 | `QuizTorcida` | personagem reagindo |
-| `QuizResposta` | revelação em tela cheia |
+| `QuizResposta` | revelação em tela cheia; com `foto=c.figura(...)`, mostra a imagem real do assunto |
 | `QuizConfete` | comemoração |
 | `QuizPerfil` | "sua letra diz que você é…" |
 | `QuizPlacar` | "quantas você acertou?" com títulos por faixa |

@@ -1,0 +1,1172 @@
+{
+ "slug": "quiz-historia-01",
+ "title": "Quiz de história: quantas você acerta?",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 74091,
+ "audio": {
+  "narration": "episodes/quiz-historia-01/audio/narration.mp3",
+  "captions": "episodes/quiz-historia-01/audio/captions.json",
+  "ambience": "episodes/quiz-historia-01/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 8108,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 13108,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 15208,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 22474,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 26474,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 28574,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 40135,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 45135,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 47235,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 57048,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 61048,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 63148,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1489,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "texto": "QUIZ",
+      "sub": "4 perguntas de história"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1489,
+   "endMs": 15658,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6619,
+       11619
+      ],
+      "acertoMs": 12819
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "A Austrália já mandou soldados com metralhadora contra qual bicho?",
+      "destaque": [
+       "bicho"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6619,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8619,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12819,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5719
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Canguru"
+       },
+       {
+        "texto": "Coelho"
+       },
+       {
+        "texto": "Emu"
+       },
+       {
+        "texto": "Crocodilo"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       3467,
+       4236,
+       4952,
+       5756
+      ],
+      "suspenseMs": 11619,
+      "revelaMs": 12819,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12819
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 15658,
+   "endMs": 18895,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "Emu",
+      "nota": "Milhares invadiram as plantações em 1932. Quem recuou foi o exército!",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/quiz-historia-01/broll/emu.jpg",
+       "credit": {
+        "title": "Dromaius novaehollandiae (head) Battersea Park Children's Zoo",
+        "author": "William Warby",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Dromaius_novaehollandiae_%28head%29_Battersea_Park_Children%27s_Zoo.jpg"
+       },
+       "x": 0.5,
+       "y": 0.3,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 18895,
+   "endMs": 29024,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3579,
+       7579
+      ],
+      "acertoMs": 8779
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Os vikings usavam capacete com chifres",
+      "destaque": [
+       "chifres"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1307
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3579,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4579,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8779,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2679
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7579,
+      "revelaMs": 8779,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8779
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 29024,
+   "endMs": 33712,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Nunca acharam um com chifres. A moda pegou com uma ópera, em 1876.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/quiz-historia-01/broll/viking.jpg",
+       "credit": {
+        "title": "Gjermundbu helmet - cropped",
+        "author": "NTNU Vitenskapsmuseet",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Gjermundbu_helmet_-_cropped.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 33712,
+   "endMs": 47835,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6423,
+       11423
+      ],
+      "acertoMs": 12623
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Quanto durou a guerra mais curta da história?",
+      "destaque": [
+       "curta"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6423,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8423,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12623,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5523
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "5 horas"
+       },
+       {
+        "texto": "38 minutos"
+       },
+       {
+        "texto": "2 dias"
+       },
+       {
+        "texto": "1 semana"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       2403,
+       3394,
+       4597,
+       5549
+      ],
+      "suspenseMs": 11423,
+      "revelaMs": 12623,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12623
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 47835,
+   "endMs": 50963,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "38 minutos",
+      "nota": "Reino Unido contra Zanzibar, em 1896. Há quem conte 45 minutos.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/quiz-historia-01/broll/zanzibar.jpg",
+       "credit": {
+        "title": "Bombardement de Zanzibar",
+        "author": "Autor desconhecido",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Bombardement_de_Zanzibar.jpg"
+       },
+       "x": 0.45,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 50963,
+   "endMs": 63598,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6085,
+       10085
+      ],
+      "acertoMs": 11285
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Cleópatra viveu mais perto da chegada à Lua do que da construção da Grande Pirâmide",
+      "destaque": [
+       "Lua",
+       "Pirâmide"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2057
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6085,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7085,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11285,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 5185
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 10085,
+      "revelaMs": 11285,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11285
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 63598,
+   "endMs": 66930,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Ela nasceu quase 2.500 anos depois da pirâmide e uns 2.000 antes da Lua.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/quiz-historia-01/broll/cleopatra.jpg",
+       "credit": {
+        "title": "Marble portrait head of Cleopatra VII, known as the 'Berlin Cleopatra'",
+        "author": "Chappsnet",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Marble_portrait_head_of_Cleopatra_VII%2C_known_as_the_%27Berlin_Cleopatra%27.jpg"
+       },
+       "x": 0.5,
+       "y": 0.35,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 66930,
+   "endMs": 70225,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Dormiu na aula"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Passou raspando"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Quase historiador"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Gabaritou!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 70225,
+   "endMs": 74091,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1555,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 71630,
+   "endMs": 74091,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4956,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5725,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6441,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 7245,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 8108,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 9108,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10108,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11108,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 12108,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 13108,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 13108,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 14308,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 22474,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23474,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24474,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 25474,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 26474,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 26474,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 27674,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 36115,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 37106,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 38309,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 39261,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 40135,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 41135,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 42135,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 43135,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 44135,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 45135,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 45135,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 46335,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 57048,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 58048,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 59048,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 60048,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 61048,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 61048,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 62248,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 67630,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 67980,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 68330,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 68680,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 15488,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 28854,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 47665,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 63428,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 70055,
+   "volume": 0.18
+  }
+ ]
+}

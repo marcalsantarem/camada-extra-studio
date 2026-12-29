@@ -247,15 +247,27 @@ export const QuizTimer: React.FC<{ t: number; segundos: number; iniMs?: number; 
 
 /* ---------- resposta e resultados ---------- */
 
-/** tela da resposta: letra gigante na chapa âmbar, o texto e uma linha de explicação (`nota`, em `notaMs`) */
-export const QuizResposta: React.FC<{ t: number; letra: string; texto: string; nota?: string; notaMs?: number; rotulo?: string; figura?: ReactNode }> = ({ t, letra, texto, nota, notaMs = 900, rotulo = "RESPOSTA CERTA", figura }) => {
+/** tela da resposta: letra gigante (ou "✓"/"×") na chapa âmbar, o texto e uma linha de explicação (`nota`, em `notaMs`). Com `foto` (imagem real), a foto ocupa o alto e a letra vira selo no canto dela */
+export const QuizResposta: React.FC<{ t: number; letra: string; texto: string; nota?: string; notaMs?: number; rotulo?: string; figura?: ReactNode; foto?: ReactNode }> = ({ t, letra, texto, nota, notaMs = 900, rotulo = "RESPOSTA CERTA", figura, foto }) => {
   const { width: W, height: H } = useVideoConfig(), bate = outBack(prog(t, 0, 320), 2.4), k = outCubic(prog(t, 220, 520)), q = outCubic(prog(t, notaMs, notaMs + 340)), corpo = Math.min(92, (W * 0.84) / (texto.length * 0.6));
+  const sinal = letra === "✓" ? "M7 21 L17 31 L34 10" : letra === "×" ? "M9 9 L31 31 M31 9 L9 31" : undefined;
+  const marca = (tam: number) => <div style={{ ...titulo, width: "100%", height: "100%", display: "flex", alignItems: "center", justifyContent: "center", fontSize: tam, lineHeight: 1, color: colors.ink }}>{sinal ? <svg width={tam * 0.9} height={tam * 0.9} viewBox="0 0 40 40"><path d={sinal} fill="none" stroke={colors.ink} strokeWidth={6.5} strokeLinecap="square" /></svg> : letra}</div>;
+  if (foto) return (
+    <AbsoluteFill>
+      <div style={{ position: "absolute", left: W * 0.48 - 290, top: 176, transform: `scale(${mix(1.25, 1, outCubic(prog(t, 0, 300)))}) rotate(${mix(4, -1.2, outCubic(prog(t, 0, 420)))}deg)`, opacity: prog(t, 0, 80) }}>
+        <Chapa cor={colors.ink} aresta={colors.accent} corte={40} funda={14} style={{ width: 580, height: 480 }}><div style={{ position: "absolute", inset: 0, transform: `scale(${1.04 + t / 90000})` }}>{foto}</div></Chapa>
+        <div style={{ position: "absolute", left: -16, bottom: -62, transform: `scale(${bate}) rotate(-6deg)` }}><Chapa cor={colors.accent} aresta="#8A5606" corte={26} funda={11} style={{ width: 136, height: 136 }}>{marca(112)}</Chapa></div>
+      </div>
+      <div style={{ ...titulo, position: "absolute", left: W * 0.48 - 290, width: 580, top: 742, fontSize: Math.min(84, 580 / (texto.length * 0.6)), lineHeight: 1.05, letterSpacing: -2, color: colors.accent, opacity: k, transform: `translateY(${(1 - k) * 40}px)` }}>{texto}</div>
+      {nota && <div style={{ position: "absolute", left: W * 0.48 - 290, width: 580, top: 848, fontFamily: fonts.body, fontWeight: 500, fontSize: 38, lineHeight: 1.24, color: colors.surface, opacity: q, transform: `translateY(${(1 - q) * 20}px)` }}>{nota}</div>}
+    </AbsoluteFill>
+  );
   return (
     <AbsoluteFill>
       <div style={{ ...mono, position: "absolute", left: 0, right: 0, top: H * 0.125, textAlign: "center", fontSize: 29, letterSpacing: 6, color: colors.accent, opacity: prog(t, 60, 260) }}>{rotulo}</div>
       <div style={{ position: "absolute", left: W / 2 - 135, top: H * 0.185, transform: `scale(${mix(1.9, 1, bate)}) rotate(${mix(-14, -4, bate) + Math.sin(t / 700) * 1.2}deg)`, opacity: prog(t, 0, 80) }}>
         <Chapa cor={colors.accent} aresta="#8A5606" corte={48} funda={18} style={{ width: 270, height: 270 }}>
-          {figura ?? <div style={{ ...titulo, width: "100%", height: "100%", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 230, lineHeight: 1, color: colors.ink }}>{letra}</div>}
+          {figura ?? marca(230)}
         </Chapa>
       </div>
       <div style={{ ...titulo, position: "absolute", left: 0, right: 0, top: H * 0.435, textAlign: "center", fontSize: corpo, lineHeight: 1.05, letterSpacing: -2, color: colors.surface, opacity: k, transform: `translateY(${(1 - k) * 40}px)`, textShadow: "0 8px 24px rgba(0,0,0,.6)" }}>{texto}</div>
