@@ -21,3 +21,5 @@ Pedido: variar os temas, com foco em história (principalmente guerras), curiosi
 - Onda 7: 29 Roma Antiga · 30 games · 31 guerras malucas · 32 corpo humano
 - Onda 8: 33 Primeira Guerra 2 · 34 marcas de tecnologia · 35 dinossauros · 36 quem sou eu? (líderes)
 - Onda 9: 37 Idade Média e samurais · 38 games · 39 o Brasil na guerra · 40 edição impossível
+
+Situação: 21 a 40 prontos e entregues; capas e json no Drive (os vídeos são colocados lá à mão).
