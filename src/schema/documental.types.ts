@@ -47,7 +47,7 @@ const Photo = Base.extend({
   from: z.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1), scale: z.number().min(1).max(4) }).default({ x: 0.5, y: 0.5, scale: 1.06 }),
   to: z.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1), scale: z.number().min(1).max(4) }).default({ x: 0.5, y: 0.5, scale: 1.18 }),
   rotate: Faixa.default([0, 0]),
-  look: z.enum(["natural", "escuro", "noite", "noite_duotone", "sepia", "contraste", "vivo"]).default("natural"),
+  look: z.enum(["natural", "escuro", "noite", "noite_duotone", "sepia", "contraste", "vivo", "claro"]).default("natural"),
 });
 
 /** Retrato em duas camadas (pessoa na frente, fundo atrás), com palavra-camada opcional entre elas. Gere os recortes com scripts/recorte_retrato.py. */

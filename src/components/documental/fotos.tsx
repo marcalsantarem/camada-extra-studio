@@ -33,6 +33,7 @@ export const Credito: React.FC<{ c: Credit }> = ({ c }) => {
 const LOOK: Record<SceneOf<"photo">["look"], { filter: string; grade?: string; blend?: React.CSSProperties["mixBlendMode"] }> = {
   natural: { filter: "saturate(.82) contrast(1.1) brightness(.8)" },
   vivo: { filter: "saturate(1.3) contrast(1.08) brightness(.9)" }, // quando a fala aponta uma cor da foto
+  claro: { filter: "saturate(.95) contrast(1.06) brightness(1.14)" }, // padrão dos Shorts tirados de um longo: foto legível no celular
   escuro: { filter: "saturate(.8) contrast(1.18) brightness(.64)" },
   noite: { filter: "brightness(.5) saturate(.55) contrast(1.3)", grade: "linear-gradient(to bottom, rgba(14,18,44,.55), rgba(190,88,40,.28) 75%, rgba(5,7,11,.4))" },
   /** duotone direcionado: sombras em carvão quente, médios em azul da paleta, luzes limpas */

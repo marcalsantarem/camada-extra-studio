@@ -272,7 +272,7 @@ class Short:
             if not o or o.get("sceneType") in ("photo", "page"):
                 f = Path(o["image"]).stem if o else ref; d = (o or {}).get("to") or {}; z = z or (1.0 if card else 1.05)
                 x, y = d.get("x", .5) if x is None else x, d.get("y", .5) if y is None else y; j = (-1) ** n * .03
-                a = ((x - j, y, z), (x + j, y, z * (1.08 if card else 1.17))); extra = dict(layout="card") if card else {}
+                a = ((x - j, y, z), (x + j, y, z * (1.08 if card else 1.17))); extra = dict(layout="card") if card else {}; k.setdefault("look", "claro")
                 if s.fotos[f].get("video"): s.filme(i, b, f, *a, desde=((o or {}).get("video") or {}).get("fromSec", 0), **extra, **k)
                 else: s.foto(i, b, f, *a, **extra, **k)
             else:

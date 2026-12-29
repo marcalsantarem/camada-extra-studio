@@ -23,7 +23,7 @@ def cabeca():
         ("descobre", "Os guardas", "c01:cai", "Só às 7 da manhã"),
         ("sumiram", "Os três", "nevoa", "Já tinham sumido", None, dict(x=.5)),
         ("prova", "Hoje", "cabeca", "Guardada como prova", "Foto real", dict(card=True)),
-        ("fim", "Porque", "c06:tres", "", None, dict(w=1.0)),
+        ("fim", "Porque", "c06:tres", "", None, dict(w=.9, sem=lambda x: x["type"] == "panel")),
         data="6 de março",
     )
     c.salva()
