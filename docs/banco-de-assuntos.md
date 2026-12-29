@@ -32,7 +32,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 17 | A operação militar que enganou Hitler usando um cadáver | Agendado: https://youtu.be/NqSdzViVo48 | Ter 02/02/2027 |
 | 18 | Quem roubou a Jules Rimet? | Aprovado, na fila de produção | Sáb 27/02/2027 |
 | 19 | A epidemia de dança | Agendado: https://youtu.be/wpOzuOD6FMc | Ter 16/02/2027 |
-| 20 | O roubo do museu Gardner | Aprovado, na fila de produção | Sáb 20/02/2027 |
+| 20 | O roubo do museu Gardner | Agendado: https://youtu.be/b5_h9ZAG2s0 | Sáb 20/02/2027 |
 | 21 | Césio-137: o pó azul que contaminou Goiânia | Agendado: https://youtu.be/WnyTJHPD_fM | Ter 09/02/2027 |
 | 22 | Tetris: o jogo que saiu da União Soviética | Agendado: https://youtu.be/Wu3cbNtSbJ0 | Qui 11/02/2027 |
 | 23 | A tumba que a China não abre | Agendado: https://youtu.be/MZT0eWbqhgw | Sáb 13/02/2027 |
@@ -221,7 +221,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
   - https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania
 
 ### 20. O roubo do museu Gardner
-- **Situação:** Aprovado
+- **Situação:** Agendado
 - **Data:** Sáb 20/02/2027, 12:00
 - **Gancho:** As molduras vazias seguem na parede.
 - **Checagem inicial:** Boston, 1990: obras avaliadas em mais de US$ 500 milhões. Caso aberto, nada recuperado até abril de 2026, recompensa de US$ 10 milhões. Os ladrões ficaram 81 minutos, segundo um ex-agente do FBI.
