@@ -44,7 +44,7 @@ Etapas: roteiro → voz → montagem (`episodes/<longo>/build_shorts.py`) → re
 | 2027-01-12 19:30 | tumba-qin-peixe | ok | ok | ok | ok | https://youtu.be/0Lv8YEb8fro 2027-02-13 21:30 | enviado |
 | 2027-01-12 22:00 | super-el-nino-tomate | ok | ok | ok | ok | https://youtu.be/4l3y6x59Htk 2027-01-02 21:30 | enviado |
 | 2027-01-13 08:30 | super-el-nino-depois | ok | ok | ok | ok | https://youtu.be/4ZXG7b4EmCU 2027-01-03 21:30 | enviado |
-| 2027-02-15 21:30 | epidemia-de-danca-pandeiro | ok | ok | ok | ok | –  | – |
+| 2027-02-15 21:30 | epidemia-de-danca-pandeiro | ok | ok | ok | ok | https://youtu.be/BkpkSTThYi0 2027-02-15 21:30 | enviado |
 | 2027-02-16 21:30 | epidemia-de-danca-sapato | ok | ok | – | ok | –  | – |
 | 2027-02-17 21:30 | jogo-enterrado-pacman | ok | ok | – | ok | –  | – |
 | 2027-02-18 21:30 | jogo-enterrado-semanas | ok | ok | – | ok | –  | – |
