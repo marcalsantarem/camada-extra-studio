@@ -197,7 +197,7 @@ class Short:
     def _img(s, f):
         if f not in s.fotos: raise SystemExit(f'{s.slug}: imagem "{f}" não está no inventário ({", ".join(s.fotos) or "vazio"})')
         s.usadas[f] = s.fotos[f]
-        return dict(image=s.fotos[f]["file"], credit={k: v for k, v in s.fotos[f].items() if k in ("title", "author", "source", "site", "license", "url", "year") and v})
+        return dict(image=s.fotos[f]["file"], credit={"author": s.fotos[f].get("source") or "autor não informado", **{k: v for k, v in s.fotos[f].items() if k in ("title", "author", "source", "site", "license", "url", "year") and v}})
     def foto(s, i, b, f, de=(.5, .5, 1.05), ate=(.5, .5, 1.18), **k):
         """foto real em tela cheia; layout="card" para foto larga que não aguenta o corte vertical. Item de filme do inventário toca sozinho."""
         d = s._img(f)
@@ -253,9 +253,41 @@ class Short:
     def fecho(s, a, texto=None):
         """últimos instantes: data do vídeo completo (vale antes e depois da estreia)"""
         from datetime import datetime, timedelta
-        d = datetime.fromisoformat(json.loads((ROOT / f"episodes/{s.longo}/publish.json").read_text())["publishAt"].replace("Z", "+00:00")) - timedelta(hours=3)
-        mes = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()[d.month - 1]
-        s.tx.append(topo(a, s.sc[-1]["endMs"], texto or f"{d.day}{'º' if d.day == 1 else ''} de {mes}", eyebrow="Vídeo completo", size=56))
+        pub = ROOT / f"episodes/{s.longo}/publish.json"
+        if pub.exists() or not texto:
+            d = datetime.fromisoformat(json.loads(pub.read_text())["publishAt"].replace("Z", "+00:00")) - timedelta(hours=3)
+            mes = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()[d.month - 1]
+            texto = f"{d.day}{'º' if d.day == 1 else ''} de {mes}"
+        s.tx.append(topo(a, s.sc[-1]["endMs"], texto, eyebrow="Vídeo completo", size=56))
+    def tabela(s, *linhas, data=None):
+        """Short inteiro em linhas, para Short tirado de um longo: (id, começo da fala da cena, origem, texto do alto[, sobrancelha[, opções]]).
+        origem: "c03:cena" (qualquer cena do longo) ou o nome de uma foto; "A // B" troca o texto no meio da cena; opções: x, y (ponto da foto), z (zoom), card, som, corpo (tamanho do texto) e as de reusa().
+        A última linha recebe a data do vídeo completo (`data` enquanto o longo não está agendado)."""
+        som = dict(maquette="toque", photo="passagem", motion="clique", globe="passagem", page="passagem")
+        for n, (i, _, ref, texto, *r) in enumerate(linhas):
+            b = s.e(linhas[n + 1][1]) if n + 1 < len(linhas) else s.fim(1900)
+            k = dict(r[1]) if len(r) > 1 else {}; x, y, z, card, barulho, corpo = (k.pop(q, None) for q in ("x", "y", "z", "card", "som", "corpo"))
+            o = next((q for q in json.loads((ROOT / f"episodes/{s.longo}-{ref.split(':')[0]}/storyboard.json").read_text())["scenes"] if q["id"] == ref.split(":")[1]), None) if ":" in ref else None
+            if ":" in ref and not o: raise SystemExit(f"{s.slug}: cena {ref} não existe")
+            if not o or o.get("sceneType") in ("photo", "page"):
+                f = Path(o["image"]).stem if o else ref; d = (o or {}).get("to") or {}; z = z or (1.0 if card else 1.05)
+                x, y = d.get("x", .5) if x is None else x, d.get("y", .5) if y is None else y; j = (-1) ** n * .03
+                a = ((x - j, y, z), (x + j, y, z * (1.08 if card else 1.17))); extra = dict(layout="card") if card else {}
+                if s.fotos[f].get("video"): s.filme(i, b, f, *a, desde=((o or {}).get("video") or {}).get("fromSec", 0), **extra, **k)
+                else: s.foto(i, b, f, *a, **extra, **k)
+            else:
+                if o["sceneType"] == "maquette" and "w" not in k:  # abre o quadro até as placas caberem
+                    q = o["camera"][-1]; tudo = 2 * math.dist(q["position"], q["target"]) * math.tan(math.radians(o.get("fov", FOV_LONGO) / 2)) * 16 / 9; meio = k.get("alvo", q["target"])[0]
+                    vale = [2.3 * (abs(z["position"][0] - meio) + z["width"] / 2) / tudo for z in o["objects"] if z["type"] == "panel" and not (k.get("sem") or (lambda _: False))(z)]
+                    k["w"] = round(min(1, max([.62, *vale])), 3)
+                s.reusa(i, b, ref, **{"w": .62, **k})
+            if texto and n + 1 < len(linhas):
+                s.tit((i, texto.split(" // ")[0], r[0] if r else None, dict(size=corpo) if corpo else {}))
+                if " // " in texto:  # troca no meio da cena
+                    c, d = s.tx[-1], texto.split(" // ")[1]; m = (c["startMs"] + c["endMs"]) // 2
+                    s.tx.append(topo(m + 100, c["endMs"], d, size=58 if len(d) <= 14 else 50 if len(d) <= 20 else 44)); c["endMs"] = m - 100
+            s.sons((barulho or ("impacto" if n == 0 else som.get(s.sc[-1]["sceneType"], "toque")), i))
+        s.fecho(s.sc[-1]["startMs"] + 700, data)
     def pag(s, i, b, f, p, q, t, u=None, **k): s.add(i, b, "page", **s._img(f), camera=cam(s.ini(), b, p, q, t, u), **k)
     def globo(s, i, b, camera, sol, **k):
         s.add(i, b, "globe", camera=camera, sun=[dict(atMs=x[2] if len(x) > 2 else 0, lon=x[0], lat=x[1]) for x in (sol if isinstance(sol, list) else [sol])], **k)

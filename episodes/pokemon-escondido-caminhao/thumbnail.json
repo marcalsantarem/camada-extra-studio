@@ -1,0 +1,59 @@
+{
+ "slug": "pokemon-escondido-caminhao",
+ "subject": "POKÉMON",
+ "videoTitle": "",
+ "promise": "gatilho: nostalgia; arquétipo: mito revelado",
+ "storyboard": "episodes/pokemon-escondido-caminhao/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: nostalgia; arquétipo: mito revelado",
+   "background": {
+    "kind": "image",
+    "src": "episodes/pokemon-escondido/imagens/capa_s_caminhao.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "EMBAIXO DO",
+     "color": "surface"
+    },
+    {
+     "text": "CAMINHÃO?",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "A LENDA DO POKÉMON"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "detetive",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

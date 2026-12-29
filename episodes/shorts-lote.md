@@ -44,3 +44,21 @@ Etapas: roteiro → voz → montagem (`episodes/<longo>/build_shorts.py`) → re
 | 2027-01-12 19:30 | tumba-qin-peixe | ok | ok | ok | ok | https://youtu.be/0Lv8YEb8fro 2027-02-13 21:30 | enviado |
 | 2027-01-12 22:00 | super-el-nino-tomate | ok | ok | ok | ok | https://youtu.be/4l3y6x59Htk 2027-01-02 21:30 | enviado |
 | 2027-01-13 08:30 | super-el-nino-depois | ok | ok | ok | ok | https://youtu.be/4ZXG7b4EmCU 2027-01-03 21:30 | enviado |
+| 2027-02-15 21:30 | epidemia-de-danca-pandeiro | ok | ok | – | ok | –  | – |
+| 2027-02-16 21:30 | epidemia-de-danca-sapato | ok | ok | – | ok | –  | – |
+| 2027-02-17 21:30 | jogo-enterrado-pacman | ok | ok | – | ok | –  | – |
+| 2027-02-18 21:30 | jogo-enterrado-semanas | ok | ok | – | – | –  | – |
+| 2027-02-19 21:30 | roubo-gardner-copo | ok | ok | – | ok | –  | – |
+| 2027-02-20 21:30 | roubo-gardner-sala | ok | ok | – | – | –  | – |
+| 2027-02-22 21:30 | guerra-da-lagosta-canguru | ok | ok | – | – | –  | – |
+| 2027-02-23 21:30 | guerra-da-lagosta-emprestado | ok | ok | – | – | –  | – |
+| 2027-02-24 21:30 | pokemon-escondido-caminhao | ok | ok | – | – | –  | – |
+| 2027-02-25 21:30 | pokemon-escondido-missingno | ok | ok | – | – | –  | – |
+| 2027-02-26 21:30 | jules-rimet-pickles | ok | ok | – | – | –  | – |
+| 2027-02-27 21:30 | jules-rimet-broa | ok | ok | – | – | –  | – |
+| 2027-03-01 21:30 | muro-de-berlim-piquenique | ok | ok | – | – | –  | – |
+| 2027-03-02 21:30 | muro-de-berlim-casal | ok | ok | – | – | –  | – |
+| 2027-03-03 21:30 | stuxnet-casamento | – | – | – | – | –  | – |
+| 2027-03-04 21:30 | stuxnet-ladrao | – | – | – | – | –  | – |
+| 2027-03-05 21:30 | alcatraz-cabeca | – | – | – | – | –  | – |
+| 2027-03-06 21:30 | alcatraz-luvas | – | – | – | – | –  | – |

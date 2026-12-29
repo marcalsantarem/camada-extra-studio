@@ -1,0 +1,60 @@
+{
+ "slug": "muro-de-berlim-casal",
+ "subject": "MURO DE BERLIM",
+ "videoTitle": "",
+ "promise": "gatilho: aflição; arquétipo: porta fechada",
+ "storyboard": "episodes/muro-de-berlim-casal/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: aflição; arquétipo: porta fechada",
+   "background": {
+    "kind": "image",
+    "src": "episodes/muro-de-berlim/imagens/capa_s_casal.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "NÃO PODEM",
+     "color": "surface"
+    },
+    {
+     "text": "VOLTAR",
+     "color": "accent",
+     "scale": 1.35
+    }
+   ],
+   "tag": {
+    "text": "MURO DE BERLIM, 1989"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "soldado_guerra",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

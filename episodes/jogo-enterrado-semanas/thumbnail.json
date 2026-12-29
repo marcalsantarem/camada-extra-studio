@@ -1,0 +1,59 @@
+{
+ "slug": "jogo-enterrado-semanas",
+ "subject": "ATARI",
+ "videoTitle": "",
+ "promise": "gatilho: pressão; arquétipo: objeto culpado",
+ "storyboard": "episodes/jogo-enterrado-semanas/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: pressão; arquétipo: objeto culpado",
+   "background": {
+    "kind": "image",
+    "src": "episodes/jogo-enterrado/imagens/capa_s_semanas.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "FEITO EM",
+     "color": "surface"
+    },
+    {
+     "text": "5 SEMANAS",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "O PIOR JOGO DA ATARI?"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "padrao",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

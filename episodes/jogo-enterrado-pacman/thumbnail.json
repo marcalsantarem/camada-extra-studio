@@ -1,0 +1,59 @@
+{
+ "slug": "jogo-enterrado-pacman",
+ "subject": "ATARI",
+ "videoTitle": "A Atari fez mais Pac-Man do que existiam videogames",
+ "promise": "gatilho: contradição; arquétipo: exagero",
+ "storyboard": "episodes/jogo-enterrado-pacman/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: contradição; arquétipo: exagero",
+   "background": {
+    "kind": "image",
+    "src": "episodes/jogo-enterrado/imagens/capa_s_pacman.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "PAC-MAN",
+     "color": "surface"
+    },
+    {
+     "text": "DEMAIS!",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "O ERRO DA ATARI"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "padrao",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

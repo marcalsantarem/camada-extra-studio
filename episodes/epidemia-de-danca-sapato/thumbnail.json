@@ -1,0 +1,59 @@
+{
+ "slug": "epidemia-de-danca-sapato",
+ "subject": "DANÇA",
+ "videoTitle": "Os sapatos vermelhos que pararam a dança",
+ "promise": "gatilho: absurdo; arquétipo: cura improvável",
+ "storyboard": "episodes/epidemia-de-danca-sapato/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: absurdo; arquétipo: cura improvável",
+   "background": {
+    "kind": "image",
+    "src": "episodes/epidemia-de-danca/imagens/capa_s_sapato.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "CURADOS",
+     "color": "surface"
+    },
+    {
+     "text": "POR SAPATOS",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "A EPIDEMIA DE DANÇA"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "padrao",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

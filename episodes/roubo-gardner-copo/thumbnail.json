@@ -1,0 +1,60 @@
+{
+ "slug": "roubo-gardner-copo",
+ "subject": "ROUBO",
+ "videoTitle": "Deixaram um Michelangelo e levaram um copo",
+ "promise": "gatilho: contradição; arquétipo: prova real",
+ "storyboard": "episodes/roubo-gardner-copo/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: contradição; arquétipo: prova real",
+   "background": {
+    "kind": "image",
+    "src": "episodes/roubo-gardner/imagens/capa_s_copo.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "NÃO LEVARAM",
+     "color": "surface"
+    },
+    {
+     "text": "ISTO!",
+     "color": "accent",
+     "scale": 1.35
+    }
+   ],
+   "tag": {
+    "text": "ROUBO DE MEIO BILHÃO"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "detetive",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}

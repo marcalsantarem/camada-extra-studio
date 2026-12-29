@@ -1,0 +1,61 @@
+{
+ "slug": "guerra-da-lagosta-canguru",
+ "subject": "LAGOSTA",
+ "videoTitle": "",
+ "promise": "gatilho: absurdo; arquétipo: argumento maluco",
+ "storyboard": "episodes/guerra-da-lagosta-canguru/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: absurdo; arquétipo: argumento maluco",
+   "background": {
+    "kind": "image",
+    "src": "episodes/guerra-da-lagosta/imagens/capa_s_canguru.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "CANGURU",
+     "color": "surface"
+    },
+    {
+     "text": "É AVE?",
+     "color": "accent",
+     "scale": 1.35
+    }
+   ],
+   "tag": {
+    "text": "BRIGA PELA LAGOSTA"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "padrao",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.18,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": -4,
+      "flip": true
+     }
+    }
+   }
+  }
+ ]
+}

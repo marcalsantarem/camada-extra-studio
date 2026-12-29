@@ -1,0 +1,59 @@
+{
+ "slug": "stuxnet-casamento",
+ "subject": "ARMA",
+ "videoTitle": "",
+ "promise": "gatilho: contradição; arquétipo: tela real",
+ "storyboard": "episodes/stuxnet-casamento/storyboard.json",
+ "chosen": "a",
+ "variants": [
+  {
+   "id": "a",
+   "note": "gatilho: contradição; arquétipo: tela real",
+   "background": {
+    "kind": "image",
+    "src": "episodes/stuxnet/imagens/capa_s_casamento.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1
+   },
+   "lines": [
+    {
+     "text": "ARMA",
+     "color": "surface"
+    },
+    {
+     "text": "SECRETA",
+     "color": "accent"
+    }
+   ],
+   "tag": {
+    "text": "ACHADA NUM CASAMENTO"
+   },
+   "layouts": {
+    "9x16": {
+     "anchor": "top",
+     "maxWidth": 0.94,
+     "size": 150,
+     "textOffset": [
+      0,
+      -0.02
+     ],
+     "host": {
+      "variant": "cientista",
+      "display": "expression",
+      "expression": "chocado",
+      "at": [
+       0.82,
+       0.98
+      ],
+      "height": 0.21,
+      "outline": "surface",
+      "rotate": 4
+     }
+    }
+   }
+  }
+ ]
+}
