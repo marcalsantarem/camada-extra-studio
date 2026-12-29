@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-21",
+ "title": "CAMADA QUIZ #21: a Segunda Guerra, fase 2",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 72563,
+ "audio": {
+  "narration": "episodes/camada-quiz-21/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-21/audio/captions.json",
+  "ambience": "episodes/camada-quiz-21/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7438,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12438,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14538,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 22870,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 26870,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 28970,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 40211,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 45211,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 47311,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 55760,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 59760,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 61860,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 2072,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#21: a Segunda Guerra 2"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 2072,
+   "endMs": 15088,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5366,
+       10366
+      ],
+      "acertoMs": 11566
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Em que país foi o desembarque do Dia D?",
+      "destaque": [
+       "Dia D?"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5366,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7366,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11566,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4466
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Itália"
+       },
+       {
+        "texto": "França"
+       },
+       {
+        "texto": "Alemanha"
+       },
+       {
+        "texto": "Bélgica"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       2206,
+       2890,
+       3616,
+       4407
+      ],
+      "suspenseMs": 10366,
+      "revelaMs": 11566,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11566
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 15088,
+   "endMs": 18605,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "França",
+      "nota": "Foi em 6 de junho de 1944, nas praias da Normandia.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-21/broll/diad.jpg",
+       "credit": {
+        "title": "Into the Jaws of Death 23-0455M edit",
+        "author": "Chief Photographer's Mate (CPHoM) Robert F. S",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 18605,
+   "endMs": 29420,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4265,
+       8265
+      ],
+      "acertoMs": 9465
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Os Estados Unidos lutaram na Segunda Guerra desde o começo",
+      "destaque": [
+       "começo"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1267
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4265,
+        "pose": "parado"
+       },
+       {
+        "atMs": 5265,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9465,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3365
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 8265,
+      "revelaMs": 9465,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9465
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 29420,
+   "endMs": 32666,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Só entraram no fim de 1941. Na foto, o presidente Roosevelt.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-21/broll/roosevelt.jpg",
+       "credit": {
+        "title": "FDR-1944-Campaign-Portrait (3x4 retouched, cropped)",
+        "author": "Leon Perskie",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 32666,
+   "endMs": 47681,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       7545,
+       12545
+      ],
+      "acertoMs": 13745
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Wojtek foi soldado do exército polonês. Que bicho ele era?",
+      "destaque": [
+       "bicho"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 7545,
+        "pose": "parado"
+       },
+       {
+        "atMs": 9545,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 13745,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 6645
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Cachorro"
+       },
+       {
+        "texto": "Cavalo"
+       },
+       {
+        "texto": "Macaco"
+       },
+       {
+        "texto": "Urso"
+       }
+      ],
+      "certa": 3,
+      "em": [
+       4353,
+       5143,
+       5891,
+       6724
+      ],
+      "suspenseMs": 12545,
+      "revelaMs": 13745,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 13745
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 47681,
+   "endMs": 49981,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "D",
+      "texto": "Urso",
+      "nota": "Ele tinha até patente, e carregava caixas de munição.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-21/broll/wojtek.jpg",
+       "credit": {
+        "title": "Wojtek the bear",
+        "author": "Imperial War Museum",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Wojtek_the_bear.jpg"
+       },
+       "x": 0.5,
+       "y": 0.35,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 49981,
+   "endMs": 62310,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5779,
+       9779
+      ],
+      "acertoMs": 10979
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Tanques de borracha, infláveis, enganaram os alemães",
+      "destaque": [
+       "borracha"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2548
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5779,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6779,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10979,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4879
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9779,
+      "revelaMs": 10979,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10979
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 62310,
+   "endMs": 65557,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Era o Exército Fantasma, com tanques falsos e som de caminhão.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-21/broll/fantasma.jpg",
+       "credit": {
+        "title": "Ghost Army dummy tank, International Spy Museum",
+        "author": "ArtemisiaGentileschiFan",
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Ghost_Army_dummy_tank%2C_International_Spy_Museum.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 65557,
+   "endMs": 68752,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Recruta"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Soldado"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Sargento"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "General!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 68752,
+   "endMs": 72563,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1427,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 70029,
+   "endMs": 72563,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4278,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4962,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5688,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6479,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7438,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8438,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9438,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10438,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11438,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12438,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12438,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13638,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 22870,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23870,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24870,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 25870,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 26870,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 26870,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 28070,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 37019,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 37809,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 38557,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 39390,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 40211,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 41211,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 42211,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 43211,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 44211,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 45211,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 45211,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 46411,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 55760,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 56760,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 57760,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 58760,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 59760,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 59760,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 60960,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 66257,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 66607,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 66957,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 67307,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 14918,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 29250,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 47511,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 62140,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 68582,
+   "volume": 0.18
+  }
+ ]
+}
