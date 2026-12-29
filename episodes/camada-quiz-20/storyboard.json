@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-20",
+ "title": "CAMADA QUIZ #20: a fase final dos games",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 71677,
+ "audio": {
+  "narration": "episodes/camada-quiz-20/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-20/audio/captions.json",
+  "ambience": "episodes/camada-quiz-20/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7786,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12786,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14886,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 21909,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 25909,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 28009,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 38774,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 43774,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 45874,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 53909,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 57909,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 60009,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 2474,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#20: games, fase final"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 2474,
+   "endMs": 15436,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5312,
+       10312
+      ],
+      "acertoMs": 11512
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Em The Legend of Zelda, quem você controla?",
+      "destaque": [
+       "controla?"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5312,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7312,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11512,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4412
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Zelda"
+       },
+       {
+        "texto": "Ganon"
+       },
+       {
+        "texto": "Link"
+       },
+       {
+        "texto": "Mario"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       2662,
+       3325,
+       3935,
+       4576
+      ],
+      "suspenseMs": 10312,
+      "revelaMs": 11512,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11512
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 15436,
+   "endMs": 18365,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "Link",
+      "nota": "Zelda é a princesa. O herói de roupa verde é o Link.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-20/broll/zelda.jpg",
+       "credit": {
+        "title": "NES-Console-Set",
+        "author": "Evan-Amos",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:NES-Console-Set.png"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 18365,
+   "endMs": 28459,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3544,
+       7544
+      ],
+      "acertoMs": 8744
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O Pong foi o primeiro jogo eletrônico do mundo",
+      "destaque": [
+       "Pong"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1288
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3544,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4544,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8744,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2644
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7544,
+      "revelaMs": 8744,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8744
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 28459,
+   "endMs": 32500,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Em 1958 já existia um jogo de tênis, na tela de um osciloscópio.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-20/broll/tennis.jpg",
+       "credit": {
+        "title": "Tennis For Two on a DuMont Lab Oscilloscope Type 304-A",
+        "author": "Brookhaven National Laboratory (BNL)",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Tennis_For_Two_on_a_DuMont_Lab_Oscilloscope_Type_304-A.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 32500,
+   "endMs": 45925,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6274,
+       11274
+      ],
+      "acertoMs": 12474
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "A Atari enterrou cartuchos de qual jogo no deserto?",
+      "destaque": [
+       "deserto?"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6274,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8274,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12474,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5374
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Pac-Man 2"
+       },
+       {
+        "texto": "Tetris"
+       },
+       {
+        "texto": "Donkey Kong"
+       },
+       {
+        "texto": "E.T."
+       }
+      ],
+      "certa": 3,
+      "em": [
+       2669,
+       3725,
+       4388,
+       5432
+      ],
+      "suspenseMs": 11274,
+      "revelaMs": 12474,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12474
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 45925,
+   "endMs": 48225,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "D",
+      "texto": "E.T.",
+      "nota": "Eles só foram desenterrados em 2014.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-20/broll/et.jpg",
+       "credit": {
+        "title": "Atari E.T. Dig- Alamogordo, New Mexico (14036097792)",
+        "author": "taylorhatmaker",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Atari_E.T._Dig-_Alamogordo%2C_New_Mexico_%2814036097792%29.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 48225,
+   "endMs": 60459,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5684,
+       9684
+      ],
+      "acertoMs": 10884
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Um Game Boy queimado num bombardeio continuou funcionando",
+      "destaque": [
+       "bombardeio"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2559
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5684,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6684,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10884,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4784
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9684,
+      "revelaMs": 10884,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10884
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 60459,
+   "endMs": 64670,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Foi na Guerra do Golfo. Ele ficou exposto numa loja, rodando Tetris.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-20/broll/gameboy.jpg",
+       "credit": {
+        "title": "Game-Boy-FL",
+        "author": "Transfrom JPEG version and remove white backg",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.png"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 64670,
+   "endMs": 67865,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Game over"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Modo fácil"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Quase pro player"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Zerou o quiz!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 67865,
+   "endMs": 71677,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1427,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 69142,
+   "endMs": 71677,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5136,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5799,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6409,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 7050,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7786,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8786,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9786,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10786,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11786,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12786,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12786,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13986,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 21909,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22909,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23909,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24909,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 25909,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 25909,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 27109,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35169,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 36225,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 36888,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 37932,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 38774,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 39774,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 40774,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 41774,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 42774,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 43774,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 43774,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 44974,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 53909,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 54909,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 55909,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 56909,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 57909,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 57909,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 59109,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 65370,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 65720,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 66070,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 66420,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 15266,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 28289,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 45755,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 60289,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 67695,
+   "volume": 0.18
+  }
+ ]
+}

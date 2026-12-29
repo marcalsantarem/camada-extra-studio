@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-09",
+ "title": "CAMADA QUIZ #9: você entende de games?",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 69003,
+ "audio": {
+  "narration": "episodes/camada-quiz-09/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-09/audio/captions.json",
+  "ambience": "episodes/camada-quiz-09/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 8285,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 13285,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 15385,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 23136,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 27136,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 29236,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 38176,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 43176,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 45276,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 53386,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 57386,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 59486,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1701,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#9: games"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1701,
+   "endMs": 15935,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6584,
+       11584
+      ],
+      "acertoMs": 12784
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Em que jogo o Mario apareceu pela primeira vez?",
+      "destaque": [
+       "primeira"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6584,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8584,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12784,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5684
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Super Mario Bros."
+       },
+       {
+        "texto": "Mario Kart"
+       },
+       {
+        "texto": "Donkey Kong"
+       },
+       {
+        "texto": "Mario Party"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       2439,
+       3706,
+       4603,
+       5584
+      ],
+      "suspenseMs": 11584,
+      "revelaMs": 12784,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12784
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 15935,
+   "endMs": 19569,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "Donkey Kong",
+      "nota": "Foi em 1981. Na foto, Shigeru Miyamoto, criador do Mario.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-09/broll/donkeykong.jpg",
+       "credit": {
+        "title": "Shigeru Miyamoto 20230526",
+        "author": "文部科学省",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Shigeru_Miyamoto_20230526.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 19569,
+   "endMs": 29626,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3567,
+       7567
+      ],
+      "acertoMs": 8767
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O Tetris foi criado nos Estados Unidos",
+      "destaque": [
+       "Tetris"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1278
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3567,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4567,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8767,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2667
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7567,
+      "revelaMs": 8767,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8767
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 29626,
+   "endMs": 31926,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Nasceu na União Soviética. Na foto, o criador, Alexey Pajitnov.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-09/broll/tetris.jpg",
+       "credit": {
+        "title": "Alexey Pajitnov GDC 2024 (cropped)",
+        "author": "Official GDC",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Alexey_Pajitnov_GDC_2024_%28cropped%29.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 31926,
+   "endMs": 45751,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6250,
+       11250
+      ],
+      "acertoMs": 12450
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual é o jogo mais vendido da história?",
+      "destaque": [
+       "vendido"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6250,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8250,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12450,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5350
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "GTA 5"
+       },
+       {
+        "texto": "Minecraft"
+       },
+       {
+        "texto": "Wii Sports"
+       },
+       {
+        "texto": "Mario Kart 8"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       2159,
+       3151,
+       4100,
+       5006
+      ],
+      "suspenseMs": 11250,
+      "revelaMs": 12450,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12450
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 45751,
+   "endMs": 48051,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "Minecraft",
+      "nota": "Mais de 400 milhões de cópias. Na foto, o criador, Markus Persson.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-09/broll/minecraft.jpg",
+       "credit": {
+        "title": "GDC 2016 awards 16-20 42 56-01-7D2 0739 (cropped)",
+        "author": "Official GDC",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:GDC_2016_awards_16-20_42_56-01-7D2_0739_%28cropped%29.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 48051,
+   "endMs": 59696,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5335,
+       9335
+      ],
+      "acertoMs": 10535
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "A Nintendo existe desde 1889",
+      "destaque": [
+       "1889"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2517
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5335,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6335,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10535,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4435
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9335,
+      "revelaMs": 10535,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10535
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 59696,
+   "endMs": 61996,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Ela começou vendendo baralhos, no Japão.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-09/broll/hanafuda.jpg",
+       "credit": {
+        "title": "Nintendo 1889",
+        "author": "Haiko Honten Co., Ltd. License",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Nintendo_1889.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 61996,
+   "endMs": 65191,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Game over"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Modo fácil"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Quase pro player"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Zerou o quiz!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 65191,
+   "endMs": 69003,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1428,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 66469,
+   "endMs": 69003,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4140,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5407,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6304,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 7285,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 8285,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 9285,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10285,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11285,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 12285,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 13285,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 13285,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 14485,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 23136,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24136,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 25136,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 26136,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 27136,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 27136,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 28336,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 34085,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35077,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 36026,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 36932,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 38176,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 39176,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 40176,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 41176,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 42176,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 43176,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 43176,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 44376,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 53386,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 54386,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 55386,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 56386,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 57386,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 57386,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 58586,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 62696,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 63046,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 63396,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 63746,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 15765,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 29456,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 45581,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 59526,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 65021,
+   "volume": 0.18
+  }
+ ]
+}

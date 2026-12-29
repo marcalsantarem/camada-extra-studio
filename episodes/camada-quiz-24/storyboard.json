@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-24",
+ "title": "CAMADA QUIZ #24: o Egito Antigo",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 67784,
+ "audio": {
+  "narration": "episodes/camada-quiz-24/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-24/audio/captions.json",
+  "ambience": "episodes/camada-quiz-24/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 8031,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 13031,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 15131,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 21281,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 25281,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 27381,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 37721,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 42721,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 44821,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 52465,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 56465,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 58565,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1997,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#24: Egito Antigo"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1997,
+   "endMs": 15362,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6034,
+       11034
+      ],
+      "acertoMs": 12234
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Para que serviam as pirâmides do Egito?",
+      "destaque": [
+       "pirâmides"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6034,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8034,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12234,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5134
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Guardar comida"
+       },
+       {
+        "texto": "Ver estrelas"
+       },
+       {
+        "texto": "Túmulo de faraós"
+       },
+       {
+        "texto": "Morar"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       2153,
+       3166,
+       4126,
+       5319
+      ],
+      "suspenseMs": 11034,
+      "revelaMs": 12234,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12234
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 15362,
+   "endMs": 17662,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "Túmulo de faraós",
+      "nota": "A maior foi feita para o faraó Quéops.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-24/broll/piramide.jpg",
+       "credit": {
+        "title": "Great Pyramid of Giza - Pyramid of Khufu",
+        "author": "Douwe C. van der Zee",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 17662,
+   "endMs": 27831,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3619,
+       7619
+      ],
+      "acertoMs": 8819
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Foi Napoleão quem destruiu o nariz da Esfinge",
+      "destaque": [
+       "nariz"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1256
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3619,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4619,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8819,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2719
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7619,
+      "revelaMs": 8819,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8819
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 27831,
+   "endMs": 30717,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Desenhos feitos antes de ele nascer já mostram a Esfinge sem nariz.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-24/broll/esfinge.jpg",
+       "credit": {
+        "title": "Sphinx with the third pyramid",
+        "author": "Hesham Ebaid",
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Sphinx_with_the_third_pyramid.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 30717,
+   "endMs": 45264,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       7004,
+       12004
+      ],
+      "acertoMs": 13204
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual pedra ajudou a decifrar os hieróglifos?",
+      "destaque": [
+       "pedra"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 7004,
+        "pose": "parado"
+       },
+       {
+        "atMs": 9004,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 13204,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 6104
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Pedra de Roseta"
+       },
+       {
+        "texto": "Pedra do Sol"
+       },
+       {
+        "texto": "Pedra Filosofal"
+       },
+       {
+        "texto": "Pedra da Gávea"
+       }
+      ],
+      "certa": 0,
+      "em": [
+       2552,
+       3639,
+       4609,
+       5791
+      ],
+      "suspenseMs": 12004,
+      "revelaMs": 13204,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 13204
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 45264,
+   "endMs": 47564,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "A",
+      "texto": "Pedra de Roseta",
+      "nota": "Ela traz o mesmo texto em três escritas.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-24/broll/roseta.jpg",
+       "credit": {
+        "title": "Rosetta Stone",
+        "author": "Hans Hillewaert",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 47564,
+   "endMs": 58615,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4901,
+       8901
+      ],
+      "acertoMs": 10101
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Tutancâmon tinha uma adaga feita de meteorito",
+      "destaque": [
+       "meteorito"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2538
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4901,
+        "pose": "parado"
+       },
+       {
+        "atMs": 5901,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10101,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4001
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 8901,
+      "revelaMs": 10101,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10101
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 58615,
+   "endMs": 60778,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "O ferro da lâmina veio do espaço. Na foto, a máscara dele.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-24/broll/adaga.jpg",
+       "credit": {
+        "title": "CairoEgMuseumTaaMaskMostlyPhotographed",
+        "author": "Roland Unger",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 60778,
+   "endMs": 63973,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Faltou à aula"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Passou raspando"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Quase historiador"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Mestre da história!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 63973,
+   "endMs": 67784,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1427,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 65250,
+   "endMs": 67784,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4150,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5163,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6123,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 7316,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 8031,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 9031,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10031,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11031,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 12031,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 13031,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 13031,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 14231,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 21281,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22281,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23281,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24281,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 25281,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 25281,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 26481,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33269,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 34356,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35326,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 36508,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 37721,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 38721,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 39721,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 40721,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 41721,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 42721,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 42721,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 43921,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 52465,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 53465,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 54465,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 55465,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 56465,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 56465,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 57665,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 61478,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 61828,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 62178,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 62528,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 15192,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 27661,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 45094,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 58445,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 63803,
+   "volume": 0.18
+  }
+ ]
+}

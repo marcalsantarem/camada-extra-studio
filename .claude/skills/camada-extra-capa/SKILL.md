@@ -27,6 +27,8 @@ Quem vê a capa **sem ler o título** precisa saber, em 1 segundo, **do que é o
 - **Frases que não dizem nada sozinhas** estão proibidas como texto único: "ninguém viu", "eles mentiram", "o segredo", "impossível", "não era isso", "olha isso".
 - **Peso visual:** o texto ocupa cerca de 40% do quadro, em letras de 150 px ou mais no 16:9 e 200 px ou mais no 9:16; a imagem é **prova do assunto** (foto, mapa ou objeto real), não um cenário neutro ou preto.
 
+**Exceção: Short de quiz.** Usa a capa de série "CAMADA QUIZ #n" (`docs/quiz.md`, "Capa da série"); nada deste guia se aplica a ela.
+
 ### Receita aprovada pelo dono do canal (Shorts, 9:16)
 
 É o estilo padrão de toda capa nova. Copie um `episodes/capa-*/thumbnail.json` e troque o conteúdo.

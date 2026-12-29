@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-29",
+ "title": "CAMADA QUIZ #29: a Roma Antiga",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 64767,
+ "audio": {
+  "narration": "episodes/camada-quiz-29/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-29/audio/captions.json",
+  "ambience": "episodes/camada-quiz-29/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7247,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12247,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14347,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 20562,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 24562,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 26662,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 34269,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 39269,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 41369,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 49669,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 53669,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 55769,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1987,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#29: Roma Antiga"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1987,
+   "endMs": 14653,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5260,
+       10260
+      ],
+      "acertoMs": 11460
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Onde os gladiadores lutavam em Roma?",
+      "destaque": [
+       "gladiadores"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5260,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7260,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11460,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4360
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Coliseu"
+       },
+       {
+        "texto": "Partenon"
+       },
+       {
+        "texto": "Vaticano"
+       },
+       {
+        "texto": "Panteão"
+       }
+      ],
+      "certa": 0,
+      "em": [
+       1994,
+       2774,
+       3501,
+       4333
+      ],
+      "suspenseMs": 10260,
+      "revelaMs": 11460,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11460
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 14653,
+   "endMs": 16953,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "A",
+      "texto": "Coliseu",
+      "nota": "Cabiam ali pelo menos 50 mil pessoas.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-29/broll/coliseu.jpg",
+       "credit": {
+        "title": "Colosseo 2020",
+        "author": "FeaturedPics",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 16953,
+   "endMs": 26712,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3609,
+       7609
+      ],
+      "acertoMs": 8809
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Júlio César foi o primeiro imperador de Roma",
+      "destaque": [
+       "primeiro"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1246
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3609,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4609,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8809,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2709
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7609,
+      "revelaMs": 8809,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8809
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 26712,
+   "endMs": 28452,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Foi Augusto, o herdeiro dele.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-29/broll/augusto.jpg",
+       "credit": {
+        "title": "Augustus of Prima Porta",
+        "author": "Justin Benttinen",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Augustus_of_Prima_Porta.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 28452,
+   "endMs": 41919,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5817,
+       10817
+      ],
+      "acertoMs": 12017
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Que cidade romana foi soterrada pelo Vesúvio?",
+      "destaque": [
+       "Vesúvio?"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5817,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7817,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12017,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4917
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Atenas"
+       },
+       {
+        "texto": "Veneza"
+       },
+       {
+        "texto": "Pompeia"
+       },
+       {
+        "texto": "Milão"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       2700,
+       3522,
+       4281,
+       5060
+      ],
+      "suspenseMs": 10817,
+      "revelaMs": 12017,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12017
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 41919,
+   "endMs": 44758,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "Pompeia",
+      "nota": "Foi no ano 79, e as cinzas preservaram quase tudo.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-29/broll/pompeia.jpg",
+       "credit": {
+        "title": "Aerial image of Pompeii and Mount Vesuvius (view from the southeast)",
+        "author": "Carsten Steger",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Pompeii_and_Mount_Vesuvius_%28view_from_the_southeast%29.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 44758,
+   "endMs": 55819,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4911,
+       8911
+      ],
+      "acertoMs": 10111
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Os romanos usavam xixi para lavar roupa",
+      "destaque": [
+       "xixi"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2538
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4911,
+        "pose": "parado"
+       },
+       {
+        "atMs": 5911,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10111,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4011
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 8911,
+      "revelaMs": 10111,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10111
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 55819,
+   "endMs": 57760,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "A amônia do xixi tira manchas.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-29/broll/fullo.jpg",
+       "credit": {
+        "title": "Pompeii - Fullonica of Veranius Hypsaeus 1 - MAN",
+        "author": "WolfgangRieger",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Pompeii_-_Fullonica_of_Veranius_Hypsaeus_1_-_MAN.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 57760,
+   "endMs": 60955,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Faltou à aula"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Passou raspando"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Quase historiador"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Mestre da história!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 60955,
+   "endMs": 64767,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1428,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 62233,
+   "endMs": 64767,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 3981,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4761,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5488,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6320,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7247,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8247,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9247,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10247,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11247,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12247,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12247,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13447,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 20562,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 21562,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22562,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23562,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 24562,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 24562,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 25762,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 31152,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 31974,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 32733,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33512,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 34269,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 35269,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 36269,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 37269,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 38269,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 39269,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 39269,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 40469,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 49669,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 50669,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 51669,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 52669,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 53669,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 53669,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 54869,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 58460,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 58810,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 59160,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 59510,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 14483,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 26542,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 41749,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 55649,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 60785,
+   "volume": 0.18
+  }
+ ]
+}

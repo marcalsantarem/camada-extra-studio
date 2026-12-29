@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-39",
+ "title": "CAMADA QUIZ #39: o Brasil na guerra",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 70686,
+ "audio": {
+  "narration": "episodes/camada-quiz-39/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-39/audio/captions.json",
+  "ambience": "episodes/camada-quiz-39/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 9884,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 14884,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 16984,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 23176,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 27176,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 29276,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 38345,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 43345,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 45445,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 54350,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 58350,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 60450,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 2103,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#39: o Brasil na guerra"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 2103,
+   "endMs": 17034,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       7781,
+       12781
+      ],
+      "acertoMs": 13981
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Contra que país o Brasil lutou de 1864 a 1870?",
+      "destaque": [
+       "país"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 7781,
+        "pose": "parado"
+       },
+       {
+        "atMs": 9781,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 13981,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 6881
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Argentina"
+       },
+       {
+        "texto": "Paraguai"
+       },
+       {
+        "texto": "Chile"
+       },
+       {
+        "texto": "Bolívia"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       4526,
+       5443,
+       6202,
+       6865
+      ],
+      "suspenseMs": 12781,
+      "revelaMs": 13981,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 13981
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 17034,
+   "endMs": 19240,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "Paraguai",
+      "nota": "Foi a guerra mais mortal da América do Sul.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-39/broll/paraguai.jpg",
+       "credit": {
+        "title": "Batalha Naval do Riachuelo Pintura",
+        "author": "Eduardo de Martino",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Batalha_Naval_do_Riachuelo_Pintura.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 19240,
+   "endMs": 29726,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3936,
+       7936
+      ],
+      "acertoMs": 9136
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O Brasil não mandou soldados para a Segunda Guerra",
+      "destaque": [
+       "soldados"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1245
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3936,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4936,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9136,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3036
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7936,
+      "revelaMs": 9136,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9136
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 29726,
+   "endMs": 32231,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Mandou mais de 25 mil, para lutar na Itália.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-39/broll/feb.jpg",
+       "credit": {
+        "title": "Soldados da FEB no segundo assalto da batalha de Monte Castelo",
+        "author": "Força Expedicionária Brasileira - Exército Br",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Soldados_da_FEB_no_segundo_assalto_da_batalha_de_Monte_Castelo.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 32231,
+   "endMs": 45995,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6114,
+       11114
+      ],
+      "acertoMs": 12314
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual era o símbolo dos soldados brasileiros na Itália?",
+      "destaque": [
+       "símbolo"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6114,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8114,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12314,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5214
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Onça"
+       },
+       {
+        "texto": "Tucano"
+       },
+       {
+        "texto": "Cobra fumando"
+       },
+       {
+        "texto": "Jacaré"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       2859,
+       3469,
+       4185,
+       5261
+      ],
+      "suspenseMs": 11114,
+      "revelaMs": 12314,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12314
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 45995,
+   "endMs": 49109,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "Cobra fumando",
+      "nota": "Diziam que era mais fácil uma cobra fumar do que o Brasil ir à guerra.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-39/broll/cobra.jpg",
+       "credit": {
+        "title": "Brazilian Expeditionary Forces insignia (smoking snake)",
+        "author": "Government of Brazil",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Brazilian_Expeditionary_Forces_insignia_%28smoking_snake%29.svg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 49109,
+   "endMs": 60900,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5241,
+       9241
+      ],
+      "acertoMs": 10441
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Brasil e França quase brigaram por causa de lagosta",
+      "destaque": [
+       "lagosta"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2528
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5241,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6241,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10441,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4341
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9241,
+      "revelaMs": 10441,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10441
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 60900,
+   "endMs": 63680,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Na foto, um avião brasileiro sobre um navio de guerra francês, em 1963.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-39/broll/lagosta.jpg",
+       "credit": {
+        "title": "Brazilian Boeing B-17 flies over the French destroyer Tartu (D636) during the 1963 Lobster War",
+        "author": "Marine brésilienne",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Brazilian_Boeing_B-17_flies_over_the_French_destroyer_Tartu_%28D636%29_during_the_1963_Lobster_War.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 63680,
+   "endMs": 66875,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Recruta"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Soldado"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Sargento"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "General!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 66875,
+   "endMs": 70686,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1427,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 68152,
+   "endMs": 70686,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6629,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 7546,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 8305,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 8968,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 9884,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 10884,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11884,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 12884,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 13884,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 14884,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 14884,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 16084,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 23176,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24176,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 25176,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 26176,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 27176,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 27176,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 28376,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35090,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35700,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 36416,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 37492,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 38345,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 39345,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 40345,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 41345,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 42345,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 43345,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 43345,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 44545,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 54350,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 55350,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 56350,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 57350,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 58350,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 58350,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 59550,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 64380,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 64730,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 65080,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 65430,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 16864,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 29556,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 45825,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 60730,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 66705,
+   "volume": 0.18
+  }
+ ]
+}

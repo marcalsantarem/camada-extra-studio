@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-02",
+ "title": "CAMADA QUIZ #2: você entende de espaço?",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 68019,
+ "audio": {
+  "narration": "episodes/camada-quiz-02/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-02/audio/captions.json",
+  "ambience": "episodes/camada-quiz-02/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7215,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12215,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14315,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 22149,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 26149,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 28249,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 37383,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 42383,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 44483,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 52699,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 56699,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 58799,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1722,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#2: o espaço"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1722,
+   "endMs": 14865,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5493,
+       10493
+      ],
+      "acertoMs": 11693
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual é o planeta mais quente do Sistema Solar?",
+      "destaque": [
+       "quente"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5493,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7493,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11693,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4593
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Mercúrio"
+       },
+       {
+        "texto": "Vênus"
+       },
+       {
+        "texto": "Marte"
+       },
+       {
+        "texto": "Júpiter"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       2524,
+       3304,
+       3977,
+       4662
+      ],
+      "suspenseMs": 10493,
+      "revelaMs": 11693,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11693
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 14865,
+   "endMs": 18202,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "Vênus",
+      "nota": "A atmosfera prende o calor: o chão passa dos 460 °C.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-02/broll/venus.jpg",
+       "credit": {
+        "title": "Venus globe",
+        "author": "NASA/JPL",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Venus_globe.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 18202,
+   "endMs": 28699,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3947,
+       7947
+      ],
+      "acertoMs": 9147
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Dá para ver a Muralha da China da Lua, a olho nu",
+      "destaque": [
+       "Muralha"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1246
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3947,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4947,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9147,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3047
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7947,
+      "revelaMs": 9147,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9147
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 28699,
+   "endMs": 31004,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Seria como enxergar um fio de cabelo a 3 km de distância.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-02/broll/muralha.jpg",
+       "credit": {
+        "title": "The Great Wall of China at Jinshanling-edit",
+        "author": "Severin.stalder",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 31004,
+   "endMs": 45033,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6379,
+       11379
+      ],
+      "acertoMs": 12579
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Quanto tempo a luz do Sol leva para chegar à Terra?",
+      "destaque": [
+       "luz"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6379,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8379,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12579,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5479
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "8 segundos"
+       },
+       {
+        "texto": "1 minuto"
+       },
+       {
+        "texto": "8 minutos"
+       },
+       {
+        "texto": "1 hora"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       2827,
+       3829,
+       4588,
+       5537
+      ],
+      "suspenseMs": 11379,
+      "revelaMs": 12579,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12579
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 45033,
+   "endMs": 47544,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "8 minutos",
+      "nota": "Se o Sol apagasse agora, a gente só veria 8 minutos depois.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-02/broll/sol.jpg",
+       "credit": {
+        "title": "The Sun in white light",
+        "author": "Matúš Motlo",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 47544,
+   "endMs": 58849,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5155,
+       9155
+      ],
+      "acertoMs": 10355
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "As pegadas na Lua podem durar milhões de anos",
+      "destaque": [
+       "pegadas"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2538
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5155,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6155,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10355,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4255
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9155,
+      "revelaMs": 10355,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10355
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 58849,
+   "endMs": 61013,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Lá não tem vento nem chuva para apagar.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-02/broll/pegada.jpg",
+       "credit": {
+        "title": "Buzz Aldrin's bootprint on the Moon, AS11-40-5877",
+        "author": "Buzz Aldrin / NASA",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Buzz_Aldrin%27s_bootprint_on_the_Moon%2C_AS11-40-5877.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 61013,
+   "endMs": 64207,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Perdido no espaço"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Em órbita"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Quase astronauta"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Missão cumprida!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 64207,
+   "endMs": 68019,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1428,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 65485,
+   "endMs": 68019,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4246,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5026,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5699,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6384,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7215,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8215,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9215,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10215,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11215,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12215,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12215,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13415,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 22149,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23149,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24149,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 25149,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 26149,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 26149,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 27349,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33831,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 34833,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35592,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 36541,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 37383,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 38383,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 39383,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 40383,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 41383,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 42383,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 42383,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 43583,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 52699,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 53699,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 54699,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 55699,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 56699,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 56699,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 57899,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 61713,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 62063,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 62413,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 62763,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 14695,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 28529,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 44863,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 58679,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 64037,
+   "volume": 0.18
+  }
+ ]
+}

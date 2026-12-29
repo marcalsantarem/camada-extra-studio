@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-25",
+ "title": "CAMADA QUIZ #25: a Guerra Fria",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 71099,
+ "audio": {
+  "narration": "episodes/camada-quiz-25/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-25/audio/captions.json",
+  "ambience": "episodes/camada-quiz-25/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 8285,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 13285,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 15385,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 22774,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 26774,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 28874,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 39468,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 44468,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 46568,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 53851,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 57851,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 59951,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1945,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#25: a Guerra Fria"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1945,
+   "endMs": 15935,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6340,
+       11340
+      ],
+      "acertoMs": 12540
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Que cidade foi dividida por um muro em 1961?",
+      "destaque": [
+       "muro"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6340,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8340,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12540,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5440
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Moscou"
+       },
+       {
+        "texto": "Viena"
+       },
+       {
+        "texto": "Berlim"
+       },
+       {
+        "texto": "Varsóvia"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       3339,
+       4077,
+       4761,
+       5424
+      ],
+      "suspenseMs": 11340,
+      "revelaMs": 12540,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12540
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 15935,
+   "endMs": 19230,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "Berlim",
+      "nota": "O muro só caiu em 1989, 28 anos depois.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-25/broll/muro.jpg",
+       "credit": {
+        "title": "Berlinermauer",
+        "author": "Noir",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Berlinermauer.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 19230,
+   "endMs": 29324,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3544,
+       7544
+      ],
+      "acertoMs": 8744
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "A primeira pessoa no espaço foi um americano",
+      "destaque": [
+       "espaço"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1267
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3544,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4544,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8744,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2644
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7544,
+      "revelaMs": 8744,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8744
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 29324,
+   "endMs": 32041,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Foi o soviético Yuri Gagarin, em 1961.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-25/broll/gagarin.jpg",
+       "credit": {
+        "title": "Yuri Gagarin with awards (cropped) 2",
+        "author": "Александр Моклецов / СовИнформБюро",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Yuri_Gagarin_with_awards_%28cropped%29_2.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 32041,
+   "endMs": 46894,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       7427,
+       12427
+      ],
+      "acertoMs": 13627
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O que era o Sputnik, lançado em 1957?",
+      "destaque": [
+       "Sputnik"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 7427,
+        "pose": "parado"
+       },
+       {
+        "atMs": 9427,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 13627,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 6527
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Um satélite"
+       },
+       {
+        "texto": "Um submarino"
+       },
+       {
+        "texto": "Um avião"
+       },
+       {
+        "texto": "Um tanque"
+       }
+      ],
+      "certa": 0,
+      "em": [
+       3812,
+       4740,
+       5784,
+       6574
+      ],
+      "suspenseMs": 12427,
+      "revelaMs": 13627,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 13627
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 46894,
+   "endMs": 49194,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "A",
+      "texto": "Um satélite",
+      "nota": "Foi o primeiro do mundo, e só fazia bipe.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-25/broll/sputnik.jpg",
+       "credit": {
+        "title": "Первый в мире искусственный спутник Земли",
+        "author": "Andrey Butko",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 49194,
+   "endMs": 60401,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4657,
+       8657
+      ],
+      "acertoMs": 9857
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "A CIA tentou usar um gato como espião",
+      "destaque": [
+       "gato"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2517
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4657,
+        "pose": "parado"
+       },
+       {
+        "atMs": 5657,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9857,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3757
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 8657,
+      "revelaMs": 9857,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9857
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 60401,
+   "endMs": 64092,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Tinha microfone e antena no corpo. O projeto foi cancelado.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-25/broll/gato.jpg",
+       "credit": {
+        "title": "Siam lilacpoint",
+        "author": "Karin Langner-Bahmann , upload von Martin Bah",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 64092,
+   "endMs": 67287,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Recruta"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Soldado"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Sargento"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "General!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 67287,
+   "endMs": 71099,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1428,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 68565,
+   "endMs": 71099,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5284,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6022,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6706,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 7369,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 8285,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 9285,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10285,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11285,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 12285,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 13285,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 13285,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 14485,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 22774,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23774,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24774,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 25774,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 26774,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 26774,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 27974,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35853,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 36781,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 37825,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 38615,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 39468,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 40468,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 41468,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 42468,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 43468,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 44468,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 44468,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 45668,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 53851,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 54851,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 55851,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 56851,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 57851,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 57851,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 59051,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 64792,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 65142,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 65492,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 65842,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 15765,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 29154,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 46724,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 60231,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 67117,
+   "volume": 0.18
+  }
+ ]
+}

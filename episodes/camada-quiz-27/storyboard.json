@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-27",
+ "title": "CAMADA QUIZ #27: bichos que parecem mentira",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 63264,
+ "audio": {
+  "narration": "episodes/camada-quiz-27/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-27/audio/captions.json",
+  "ambience": "episodes/camada-quiz-27/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7460,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12460,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14560,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 20223,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 24223,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 26323,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 35245,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 40245,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 42345,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 48632,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 52632,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 54732,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1807,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#27: animais, fase 2"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1807,
+   "endMs": 15088,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5653,
+       10653
+      ],
+      "acertoMs": 11853
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual é o maior animal que já existiu?",
+      "destaque": [
+       "maior"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5653,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7653,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11853,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4753
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Baleia-azul"
+       },
+       {
+        "texto": "Tiranossauro"
+       },
+       {
+        "texto": "Mamute"
+       },
+       {
+        "texto": "Elefante"
+       }
+      ],
+      "certa": 0,
+      "em": [
+       2100,
+       3018,
+       3957,
+       4716
+      ],
+      "suspenseMs": 10653,
+      "revelaMs": 11853,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11853
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 15088,
+   "endMs": 17388,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "A",
+      "texto": "Baleia-azul",
+      "nota": "Ela pesa mais do que qualquer dinossauro conhecido.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-27/broll/baleia.jpg",
+       "credit": {
+        "title": "Anim1754 - Flickr - NOAA Photo Library",
+        "author": "NOAA Photo Library",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 17388,
+   "endMs": 26773,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       2835,
+       6835
+      ],
+      "acertoMs": 8035
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Os morcegos são cegos",
+      "destaque": [
+       "cegos"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1246
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 2835,
+        "pose": "parado"
+       },
+       {
+        "atMs": 3835,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8035,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 1935
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 6835,
+      "revelaMs": 8035,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8035
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 26773,
+   "endMs": 29841,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Todos enxergam. E muitos ainda se guiam pelo som.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-27/broll/morcego.jpg",
+       "credit": {
+        "title": "Big-eared-townsend-fledermaus",
+        "author": "PD-USGov, exact author unknown",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Big-eared-townsend-fledermaus.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 29841,
+   "endMs": 42395,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5404,
+       10404
+      ],
+      "acertoMs": 11604
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual destes mamíferos bota ovo?",
+      "destaque": [
+       "ovo?"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5404,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7404,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11604,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4504
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Morcego"
+       },
+       {
+        "texto": "Golfinho"
+       },
+       {
+        "texto": "Ornitorrinco"
+       },
+       {
+        "texto": "Canguru"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       2022,
+       2812,
+       3581,
+       4551
+      ],
+      "suspenseMs": 10404,
+      "revelaMs": 11604,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11604
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 42395,
+   "endMs": 44569,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "Ornitorrinco",
+      "nota": "E o macho ainda tem um esporão venenoso.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-27/broll/ornitorrinco.jpg",
+       "credit": {
+        "title": "Duck-billed platypus (Ornithorhynchus anatinus) Scottsdale",
+        "author": "Charles J. Sharp",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 44569,
+   "endMs": 54782,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4063,
+       8063
+      ],
+      "acertoMs": 9263
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Os flamingos nascem cinza",
+      "destaque": [
+       "cinza"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2495
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4063,
+        "pose": "parado"
+       },
+       {
+        "atMs": 5063,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9263,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3163
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 8063,
+      "revelaMs": 9263,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9263
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 54782,
+   "endMs": 56257,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "O rosa vem da comida: algas e camarõezinhos.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-27/broll/flamingo.jpg",
+       "credit": {
+        "title": "Flamingos Laguna Colorada",
+        "author": "Valdiney Pimenta",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Flamingos_Laguna_Colorada.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 56257,
+   "endMs": 59452,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Bicho-preguiça"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Filhote"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Caçador"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Rei da selva!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 59452,
+   "endMs": 63264,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1427,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 60729,
+   "endMs": 63264,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 3907,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4825,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5764,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6523,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7460,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8460,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9460,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10460,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11460,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12460,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12460,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13660,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 20223,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 21223,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22223,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23223,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 24223,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 24223,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 25423,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 31863,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 32653,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33422,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 34392,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 35245,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 36245,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 37245,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 38245,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 39245,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 40245,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 40245,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 41445,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 48632,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 49632,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 50632,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 51632,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 52632,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 52632,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 53832,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 56957,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 57307,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 57657,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 58007,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 14918,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 26603,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 42225,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 54612,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 59282,
+   "volume": 0.18
+  }
+ ]
+}

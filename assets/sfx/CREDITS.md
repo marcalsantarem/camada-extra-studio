@@ -32,3 +32,11 @@ CC0 não exige atribuição, mas registramos a origem de cada arquivo.
 | `bgm_quirky` | real | freesound | Cute Happy Background Music | Seth_Makes_Sounds | CC0 1.0 | [link](https://freesound.org/people/Seth_Makes_Sounds/sounds/666720/) |
 | `bgm_mystery` | real | freesound | time9.wav | levelclearer | CC0 1.0 | [link](https://freesound.org/people/levelclearer/sounds/233350/) |
 | `voz_voyager_pt` | real | NASA | Saudação em português do disco de ouro da Voyager (1977), voz de Janet Sternberg | NASA/JPL | Domínio público | [link](https://archive.org/details/youtube-bVgZIhotpSs) |
+| `quiz_vinheta` | real | proprio | Vinheta de abertura do quiz | Camada Extra | Obra própria | scripts/sfx_quiz.py |
+| `quiz_tique` | real | proprio | Tique do timer | Camada Extra | Obra própria | scripts/sfx_quiz.py |
+| `quiz_taque` | real | proprio | Taque do timer (segundo par) | Camada Extra | Obra própria | scripts/sfx_quiz.py |
+| `quiz_tique_final` | real | proprio | Tique dos 3 segundos finais, com batida de coração | Camada Extra | Obra própria | scripts/sfx_quiz.py |
+| `quiz_tempo` | real | proprio | Fim do tempo | Camada Extra | Obra própria | scripts/sfx_quiz.py |
+| `quiz_suspense` | real | proprio | Rufo antes da resposta | Camada Extra | Obra própria | scripts/sfx_quiz.py |
+| `quiz_certo` | real | proprio | Resposta certa | Camada Extra | Obra própria | scripts/sfx_quiz.py |
+| `quiz_errado` | real | proprio | Resposta errada | Camada Extra | Obra própria | scripts/sfx_quiz.py |

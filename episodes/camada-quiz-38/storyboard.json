@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-38",
+ "title": "CAMADA QUIZ #38: games que marcaram época",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 70453,
+ "audio": {
+  "narration": "episodes/camada-quiz-38/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-38/audio/captions.json",
+  "ambience": "episodes/camada-quiz-38/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 6992,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 11992,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14092,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 19607,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 23607,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 25707,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 36905,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 41905,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 44005,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 52273,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 56273,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 58373,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1701,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#38: games, fase 6"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1701,
+   "endMs": 14142,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5291,
+       10291
+      ],
+      "acertoMs": 11491
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Que empresa criou o Xbox?",
+      "destaque": [
+       "Xbox?"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5291,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7291,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11491,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4391
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Sony"
+       },
+       {
+        "texto": "Sega"
+       },
+       {
+        "texto": "Nintendo"
+       },
+       {
+        "texto": "Microsoft"
+       }
+      ],
+      "certa": 3,
+      "em": [
+       1941,
+       2615,
+       3289,
+       4089
+      ],
+      "suspenseMs": 10291,
+      "revelaMs": 11491,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11491
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 14142,
+   "endMs": 16167,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "D",
+      "texto": "Microsoft",
+      "nota": "O primeiro saiu em 2001.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-38/broll/xbox.jpg",
+       "credit": {
+        "title": "Xbox-Console-wDuke-L",
+        "author": "Remove white background. Original by Evan-Amo",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Xbox-Console-wDuke-L.png"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 16167,
+   "endMs": 26157,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3440,
+       7440
+      ],
+      "acertoMs": 8640
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Ninguém jamais chegou ao fim do Tetris",
+      "destaque": [
+       "Tetris"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1204
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3440,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4440,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8640,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2540
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7440,
+      "revelaMs": 8640,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8640
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 26157,
+   "endMs": 29626,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Um garoto de 13 anos chegou, em 2023: o jogo travou.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-38/broll/tetris.jpg",
+       "credit": {
+        "title": "CTWC 2010",
+        "author": "Al Pavangkanan",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:CTWC_2010.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 29626,
+   "endMs": 44555,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       7279,
+       12279
+      ],
+      "acertoMs": 13479
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Que jogo fez multidões andarem na rua em 2016?",
+      "destaque": [
+       "rua"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 7279,
+        "pose": "parado"
+       },
+       {
+        "atMs": 9279,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 13479,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 6379
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Pokémon GO"
+       },
+       {
+        "texto": "Angry Birds"
+       },
+       {
+        "texto": "Among Us"
+       },
+       {
+        "texto": "Candy Crush"
+       }
+      ],
+      "certa": 0,
+      "em": [
+       3303,
+       4274,
+       5234,
+       6193
+      ],
+      "suspenseMs": 12279,
+      "revelaMs": 13479,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 13479
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 44555,
+   "endMs": 47066,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "A",
+      "texto": "Pokémon GO",
+      "nota": "Os monstrinhos apareciam no mundo real, pela câmera.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-38/broll/pogo.jpg",
+       "credit": {
+        "title": "Pokestop in Alameda Central, Mexico City",
+        "author": "ProtoplasmaKid",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Pokestop_in_Alameda_Central%2C_Mexico_City.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 47066,
+   "endMs": 58823,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5207,
+       9207
+      ],
+      "acertoMs": 10407
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Já existiu um controle de videogame em forma de luva",
+      "destaque": [
+       "luva"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2548
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5207,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6207,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10407,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4307
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9207,
+      "revelaMs": 10407,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10407
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 58823,
+   "endMs": 63447,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "A Power Glove, de 1989, funcionava com o Nintendinho.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-38/broll/luva.jpg",
+       "credit": {
+        "title": "NES-Power-Glove",
+        "author": "Evan-Amos",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:NES-Power-Glove.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 63447,
+   "endMs": 66642,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Game over"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Modo fácil"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Quase pro player"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Zerou o quiz!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 66642,
+   "endMs": 70453,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1427,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 67919,
+   "endMs": 70453,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 3642,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4316,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4990,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5790,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 6992,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 7992,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 8992,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9992,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10992,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 11992,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 11992,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13192,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 19607,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 20607,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 21607,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22607,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 23607,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 23607,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 24807,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 32929,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33900,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 34860,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35819,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 36905,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 37905,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 38905,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 39905,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 40905,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 41905,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 41905,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 43105,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 52273,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 53273,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 54273,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 55273,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 56273,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 56273,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 57473,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 64147,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 64497,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 64847,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 65197,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 13972,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 25987,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 44385,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 58653,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 66472,
+   "volume": 0.18
+  }
+ ]
+}

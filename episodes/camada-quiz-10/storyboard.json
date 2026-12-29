@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-10",
+ "title": "CAMADA QUIZ #10: você conhece o mundo?",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 64914,
+ "audio": {
+  "narration": "episodes/camada-quiz-10/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-10/audio/captions.json",
+  "ambience": "episodes/camada-quiz-10/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 6399,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 11399,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 13499,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 19014,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 23014,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 25114,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 34172,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 39172,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 41272,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 49318,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 53318,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 55418,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1648,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#10: o mundo"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1648,
+   "endMs": 13550,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4751,
+       9751
+      ],
+      "acertoMs": 10951
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual é o menor país do mundo?",
+      "destaque": [
+       "menor"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4751,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6751,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10951,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 3851
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Mônaco"
+       },
+       {
+        "texto": "San Marino"
+       },
+       {
+        "texto": "Malta"
+       },
+       {
+        "texto": "Vaticano"
+       }
+      ],
+      "certa": 3,
+      "em": [
+       1761,
+       2403,
+       3182,
+       3813
+      ],
+      "suspenseMs": 9751,
+      "revelaMs": 10951,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10951
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 13550,
+   "endMs": 15850,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "D",
+      "texto": "Vaticano",
+      "nota": "Ele tem menos de meio quilômetro quadrado (0,49 km²).",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-10/broll/vaticano.jpg",
+       "credit": {
+        "title": "Basilica di San Pietro in Vaticano September 2015-1a",
+        "author": "Alvesgaspar",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 15850,
+   "endMs": 25564,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3164,
+       7164
+      ],
+      "acertoMs": 8364
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O Saara é o maior deserto do mundo",
+      "destaque": [
+       "Saara"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1246
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3164,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4164,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8364,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2264
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7164,
+      "revelaMs": 8364,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8364
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 25564,
+   "endMs": 28927,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "O maior é a Antártida: deserto é onde quase não chove.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-10/broll/antartida.jpg",
+       "credit": {
+        "title": "Mt Herschel, Antarctica, Jan 2006",
+        "author": "Andrew Mandemaker",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 2.5",
+        "url": "https://commons.wikimedia.org/wiki/File:Mt_Herschel%2C_Antarctica%2C_Jan_2006.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 28927,
+   "endMs": 41822,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5245,
+       10245
+      ],
+      "acertoMs": 11445
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual país tem mais fusos horários?",
+      "destaque": [
+       "fusos"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5245,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7245,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11445,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4345
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Rússia"
+       },
+       {
+        "texto": "Estados Unidos"
+       },
+       {
+        "texto": "França"
+       },
+       {
+        "texto": "China"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       2064,
+       2674,
+       3729,
+       4424
+      ],
+      "suspenseMs": 10245,
+      "revelaMs": 11445,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11445
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 41822,
+   "endMs": 44481,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "França",
+      "nota": "São 12, por causa dos territórios espalhados pelo mundo.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-10/broll/franca.jpg",
+       "credit": {
+        "title": "Bora Bora ISS006",
+        "author": "NASA Johnson Space Center",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Bora_Bora_ISS006.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 44481,
+   "endMs": 55607,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4837,
+       8837
+      ],
+      "acertoMs": 10037
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O animal nacional da Escócia é o unicórnio",
+      "destaque": [
+       "Escócia"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2581
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4837,
+        "pose": "parado"
+       },
+       {
+        "atMs": 5837,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10037,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3937
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 8837,
+      "revelaMs": 10037,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10037
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 55607,
+   "endMs": 57907,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Ele aparece no brasão do país há séculos.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-10/broll/unicornio.jpg",
+       "credit": {
+        "title": "The Unicorn in Captivity - Google Art Project",
+        "author": "Autor desconhecido",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Unicorn_in_Captivity_-_Google_Art_Project.jpg"
+       },
+       "x": 0.5,
+       "y": 0.78,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 57907,
+   "endMs": 61102,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Perdeu o voo"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Turista"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Explorador"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Dono do mapa!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 61102,
+   "endMs": 64914,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1428,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 62380,
+   "endMs": 64914,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 3409,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4051,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4830,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5461,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 6399,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 7399,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 8399,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9399,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10399,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 11399,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 11399,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 12599,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 19014,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 20014,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 21014,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22014,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 23014,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 23014,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 24214,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 30991,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 31601,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 32656,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33351,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 34172,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 35172,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 36172,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 37172,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 38172,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 39172,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 39172,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 40372,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 49318,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 50318,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 51318,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 52318,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 53318,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 53318,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 54518,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 58607,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 58957,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 59307,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 59657,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 13380,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 25394,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 41652,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 55437,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 60932,
+   "volume": 0.18
+  }
+ ]
+}

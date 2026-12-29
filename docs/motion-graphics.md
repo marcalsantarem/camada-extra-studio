@@ -184,3 +184,7 @@ Arquivo: `motion12.tsx`. Qualquer peça ou camada também aceita `boil` (`"obj"`
 | `JanelaRasgada` | rasgo de papel com borda branca abrindo sobre `fora` para revelar `dentro` em `(fx, fy)` |
 | `Descasca` | borda rasgada atravessando o quadro em stop-motion (10 qps) para revelar `baixo` sob `cima` |
 
+
+## Oitava leva: quiz
+
+Arquivo: `motion13.tsx`. Pergunta com alternativas, timer, resposta e resultado. Guia completo, com roteiro e regras: `docs/quiz.md`. Modelo: `episodes/exemplo-quiz/build.py`.
