@@ -175,9 +175,9 @@ if (vertical) {
   if (quiz && !pecasUsadas(sb).includes("QuizTimer")) errors.push("Short de quiz sem QuizTimer");
   if (!sb.arco && !quiz) errors.push('Short sem "arco" (skill camada-extra-roteiro)');
   if (!sb.bgm && !sb.bgmParts?.length) warnings.push('Short sem trilha: ponha "bgm" ou "bgmParts"');
-  const teto = sb.badge === "NOTICIA" ? 90_000 : 75_000; // o Short jornalístico vai de 70 a 90 s
+  const teto = quiz ? 180_000 : sb.badge === "NOTICIA" ? 90_000 : 75_000; // o Short jornalístico vai de 70 a 90 s; o quiz só tem o limite do YouTube (3 min)
   if (sb.durationMs > teto || sb.durationMs < 20_000) errors.push(`Short com ${s1(sb.durationMs)}; o limite é 20–${teto / 1000} s`);
-  else if (sb.badge !== "NOTICIA" && sb.durationMs > 60_000) warnings.push(`Short com ${s1(sb.durationMs)}; a meta é 30–50 s`);
+  else if (sb.badge !== "NOTICIA" && !quiz && sb.durationMs > 60_000) warnings.push(`Short com ${s1(sb.durationMs)}; a meta é 30–50 s`);
   if (!quiz && sb.durationMs / sb.scenes.length > 4500) warnings.push(`cenas longas para Short (média ${s1(sb.durationMs / sb.scenes.length)}); a meta é ~3–3,5 s`);
   for (const s of sb.scenes) if (["title_card", "sheet", "flyover"].includes(s.sceneType)) errors.push(`cena ${s.id}: na vertical, use só photo, portrait, page, globe, maquette e motion (${s.sceneType} é do vídeo longo)`);
   if (!quiz && !sb.scenes.some((s) => s.sceneType === "photo" || s.sceneType === "portrait" || s.sceneType === "page")) (pct("motion") >= 60 ? warnings : errors).push(`Short sem nenhuma foto real: a prova é parte do estilo${pct("motion") >= 60 ? " (aceito em Short de motion graphics, se os fatos estiverem conferidos)" : ""}`);
