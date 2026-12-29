@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-17",
+ "title": "CAMADA QUIZ #17: a Segunda Guerra Mundial",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 77448,
+ "audio": {
+  "narration": "episodes/camada-quiz-17/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-17/audio/captions.json",
+  "ambience": "episodes/camada-quiz-17/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 11157,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 16157,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 18257,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 26378,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 30378,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 32478,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 44554,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 49554,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 51654,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 59987,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 63987,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 66087,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 2453,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#17: a Segunda Guerra"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 2453,
+   "endMs": 18807,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       8704,
+       13704
+      ],
+      "acertoMs": 14904
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Em que ano terminou a Segunda Guerra Mundial?",
+      "destaque": [
+       "terminou"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 8704,
+        "pose": "parado"
+       },
+       {
+        "atMs": 10704,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 14904,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 7804
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "1918"
+       },
+       {
+        "texto": "1939"
+       },
+       {
+        "texto": "1945"
+       },
+       {
+        "texto": "1950"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       2418,
+       3918,
+       5461,
+       7110
+      ],
+      "suspenseMs": 13704,
+      "revelaMs": 14904,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 14904
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 18807,
+   "endMs": 22589,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "1945",
+      "nota": "O Japão assinou a rendição em setembro, a bordo de um navio.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-17/broll/rendicao.jpg",
+       "credit": {
+        "title": "Surrender of Japan - USS Missouri (restored)",
+        "author": "Army Signal Corps",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Surrender_of_Japan_-_USS_Missouri_%28restored%29.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 22589,
+   "endMs": 32928,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3789,
+       7789
+      ],
+      "acertoMs": 8989
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "A Segunda Guerra começou com o ataque a Pearl Harbor",
+      "destaque": [
+       "começou"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1289
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3789,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4789,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8989,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2889
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7789,
+      "revelaMs": 8989,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8989
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 32928,
+   "endMs": 38674,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Começou em 1939, com a invasão da Polônia. Pearl Harbor foi em 1941.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-17/broll/polonia.jpg",
+       "credit": {
+        "title": "Bundesarchiv Bild 183-1987-1210-502, Polen, Stukas",
+        "author": "Hoffmann, Heinrich",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0 de",
+        "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-1210-502%2C_Polen%2C_Stukas.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 38674,
+   "endMs": 51704,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5880,
+       10880
+      ],
+      "acertoMs": 12080
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual era o nome da máquina de códigos dos alemães?",
+      "destaque": [
+       "códigos"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5880,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7880,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12080,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4980
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Enigma"
+       },
+       {
+        "texto": "Sputnik"
+       },
+       {
+        "texto": "Titan"
+       },
+       {
+        "texto": "Apollo"
+       }
+      ],
+      "certa": 0,
+      "em": [
+       2721,
+       3480,
+       4355,
+       4996
+      ],
+      "suspenseMs": 10880,
+      "revelaMs": 12080,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12080
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 51704,
+   "endMs": 53995,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "A",
+      "texto": "Enigma",
+      "nota": "Alan Turing ajudou a quebrar o segredo dela.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-17/broll/enigma.jpg",
+       "credit": {
+        "title": "Enigma (crittografia) - Museo scienza e tecnologia Milano",
+        "author": "Alessandro Nassiri",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Enigma_%28crittografia%29_-_Museo_scienza_e_tecnologia_Milano.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 53995,
+   "endMs": 66537,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5992,
+       9992
+      ],
+      "acertoMs": 11192
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Um soldado japonês só se rendeu quase 30 anos depois do fim",
+      "destaque": [
+       "30"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2517
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5992,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6992,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11192,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 5092
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9992,
+      "revelaMs": 11192,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11192
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 66537,
+   "endMs": 70441,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Hiroo Onoda ficou escondido numa ilha das Filipinas até 1974.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-17/broll/onoda.jpg",
+       "credit": {
+        "title": "Hiroo Onoda young",
+        "author": "Autor desconhecido",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Hiroo_Onoda_young.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 70441,
+   "endMs": 73636,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Recruta"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Soldado"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Sargento"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "General!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 73636,
+   "endMs": 77448,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1427,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 74913,
+   "endMs": 77448,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4871,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6371,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 7914,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 9563,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 11157,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 12157,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 13157,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 14157,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 15157,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 16157,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 16157,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 17357,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 26378,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 27378,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 28378,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 29378,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 30378,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 30378,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 31578,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 41395,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 42154,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 43029,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 43670,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 44554,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 45554,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 46554,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 47554,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 48554,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 49554,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 49554,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 50754,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 59987,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 60987,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 61987,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 62987,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 63987,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 63987,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 65187,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 71141,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 71491,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 71841,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 72191,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 18637,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 32758,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 51534,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 66367,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 73466,
+   "volume": 0.18
+  }
+ ]
+}

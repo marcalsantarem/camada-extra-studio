@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-19",
+ "title": "CAMADA QUIZ #19: fase 2 da tecnologia",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 69490,
+ "audio": {
+  "narration": "episodes/camada-quiz-19/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-19/audio/captions.json",
+  "ambience": "episodes/camada-quiz-19/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7140,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12140,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14240,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 20019,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 24019,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 26119,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 35083,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 40083,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 42183,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 51563,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 55563,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 57663,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 2252,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#19: tecnologia, fase 2"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 2252,
+   "endMs": 14290,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4888,
+       9888
+      ],
+      "acertoMs": 11088
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O que significa o G do 5G?",
+      "destaque": [
+       "5G?"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4888,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6888,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11088,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 3988
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Giga"
+       },
+       {
+        "texto": "Global"
+       },
+       {
+        "texto": "Geração"
+       },
+       {
+        "texto": "Google"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       1878,
+       2509,
+       3214,
+       4025
+      ],
+      "suspenseMs": 9888,
+      "revelaMs": 11088,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11088
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 14290,
+   "endMs": 16411,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "Geração",
+      "nota": "É a quinta geração da rede de celular.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-19/broll/antena.jpg",
+       "credit": {
+        "title": "Cell tower aerial",
+        "author": "Wikideas1",
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Cell_tower_aerial.jpg"
+       },
+       "x": 0.5,
+       "y": 0.1,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 16411,
+   "endMs": 26569,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3608,
+       7608
+      ],
+      "acertoMs": 8808
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O primeiro mouse de computador era de madeira",
+      "destaque": [
+       "madeira"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1278
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3608,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4608,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8808,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2708
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 7608,
+      "revelaMs": 8808,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8808
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 26569,
+   "endMs": 29032,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Foi feito nos anos 60, e tinha um botão só.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-19/broll/mouse.jpg",
+       "credit": {
+        "title": "SRI Computer Mouse",
+        "author": "SRI International",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:SRI_Computer_Mouse.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 29032,
+   "endMs": 42733,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6051,
+       11051
+      ],
+      "acertoMs": 12251
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Onde foi gravado o primeiro vídeo do YouTube?",
+      "destaque": [
+       "primeiro"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6051,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8051,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12251,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5151
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Numa praia"
+       },
+       {
+        "texto": "Num zoológico"
+       },
+       {
+        "texto": "Num escritório"
+       },
+       {
+        "texto": "Num show"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       2414,
+       3278,
+       4248,
+       5187
+      ],
+      "suspenseMs": 11051,
+      "revelaMs": 12251,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12251
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 42733,
+   "endMs": 46811,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "Num zoológico",
+      "nota": "Em 2005, um dos fundadores falou dos elefantes por 19 segundos.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-19/broll/elefante.jpg",
+       "credit": {
+        "title": "Elephas maximus (Bandipur)",
+        "author": "Yathin S Krishnappa",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Elephas_maximus_%28Bandipur%29.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 46811,
+   "endMs": 58113,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4752,
+       8752
+      ],
+      "acertoMs": 9952
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "A web e a internet nasceram juntas",
+      "destaque": [
+       "juntas"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2559
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4752,
+        "pose": "parado"
+       },
+       {
+        "atMs": 5752,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9952,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3852
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 8752,
+      "revelaMs": 9952,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9952
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 58113,
+   "endMs": 62483,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "A internet já existia. A web só foi criada em 1989, na Suíça.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-19/broll/next.jpg",
+       "credit": {
+        "title": "NeXTcube",
+        "author": "Autor desconhecido",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:NeXTcube.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 62483,
+   "endMs": 65678,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Conexão perdida"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Modo avião"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Quase hacker"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Gênio da tecnologia!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 65678,
+   "endMs": 69490,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1428,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 66956,
+   "endMs": 69490,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4130,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4761,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5466,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6277,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7140,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8140,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9140,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10140,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11140,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12140,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12140,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13340,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 20019,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 21019,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22019,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23019,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 24019,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 24019,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 25219,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 31446,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 32310,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33280,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 34219,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 35083,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 36083,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 37083,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 38083,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 39083,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 40083,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 40083,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 41283,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 51563,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 52563,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 53563,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 54563,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 55563,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 55563,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 56763,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 63183,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 63533,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 63883,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 64233,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 14120,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 26399,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 42563,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 57943,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 65508,
+   "volume": 0.18
+  }
+ ]
+}

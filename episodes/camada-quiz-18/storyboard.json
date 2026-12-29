@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-18",
+ "title": "CAMADA QUIZ #18: você conhece estas invenções?",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 73402,
+ "audio": {
+  "narration": "episodes/camada-quiz-18/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-18/audio/captions.json",
+  "ambience": "episodes/camada-quiz-18/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7354,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12354,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14454,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 22035,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 26035,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 28135,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 38836,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 43836,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 45936,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 54216,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 58216,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 60316,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1902,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#18: invenções"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1902,
+   "endMs": 15004,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5452,
+       10452
+      ],
+      "acertoMs": 11652
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual destas invenções nasceu na China?",
+      "destaque": [
+       "China?"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5452,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7452,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11652,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4552
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Pólvora"
+       },
+       {
+        "texto": "Telescópio"
+       },
+       {
+        "texto": "Telefone"
+       },
+       {
+        "texto": "Avião"
+       }
+      ],
+      "certa": 0,
+      "em": [
+       2185,
+       2912,
+       3766,
+       4610
+      ],
+      "suspenseMs": 10452,
+      "revelaMs": 11652,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11652
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 15004,
+   "endMs": 18098,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "A",
+      "texto": "Pólvora",
+      "nota": "Ela surgiu nas misturas de alquimistas chineses, há mais de mil anos.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-18/broll/polvora.jpg",
+       "credit": {
+        "title": "Black Powder-1",
+        "author": "Lord Mountbatten",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Black_Powder-1.JPG"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 18098,
+   "endMs": 28585,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3937,
+       7937
+      ],
+      "acertoMs": 9137
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Thomas Edison fez a primeira lâmpada elétrica do mundo",
+      "destaque": [
+       "primeira"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1246
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3937,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4937,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9137,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3037
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7937,
+      "revelaMs": 9137,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9137
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 28585,
+   "endMs": 32150,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Já existiam outras. A dele durava mais, e dava para vender.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-18/broll/edison.jpg",
+       "credit": {
+        "title": "Thomas Edison2",
+        "author": "Louis Bachrach, Bachrach Studios , restored b",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Thomas_Edison2.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 32150,
+   "endMs": 46486,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6686,
+       11686
+      ],
+      "acertoMs": 12886
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O que teria derretido no bolso do inventor do micro-ondas?",
+      "destaque": [
+       "derretido"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6686,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8686,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12886,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5786
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Um sorvete"
+       },
+       {
+        "texto": "Um chocolate"
+       },
+       {
+        "texto": "Uma vela"
+       },
+       {
+        "texto": "Um batom"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       3134,
+       4051,
+       5021,
+       5822
+      ],
+      "suspenseMs": 11686,
+      "revelaMs": 12886,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12886
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 46486,
+   "endMs": 48944,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "Um chocolate",
+      "nota": "Conta a história que ele estava do lado de um radar ligado.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-18/broll/chocolate.jpg",
+       "credit": {
+        "title": "Green and Black's dark chocolate bar 2",
+        "author": "Mx. Granger",
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Green_and_Black%27s_dark_chocolate_bar_2.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 48944,
+   "endMs": 60766,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5272,
+       9272
+      ],
+      "acertoMs": 10472
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O isqueiro foi inventado antes do fósforo de riscar",
+      "destaque": [
+       "isqueiro"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2570
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5272,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6272,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10472,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4372
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9272,
+      "revelaMs": 10472,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10472
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 60766,
+   "endMs": 66396,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "O isqueiro é de 1823. O fósforo de riscar, de 1826.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-18/broll/isqueiro.jpg",
+       "credit": {
+        "title": "White lighter with flame",
+        "author": "Kimmo Palosaari",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:White_lighter_with_flame.JPG"
+       },
+       "x": 0.5,
+       "y": 0.4,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 66396,
+   "endMs": 69590,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Curto-circuito"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Aprendiz"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Quase inventor"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Gênio inventor!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 69590,
+   "endMs": 73402,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1428,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 70868,
+   "endMs": 73402,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4087,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4814,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5668,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6512,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7354,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8354,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9354,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10354,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11354,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12354,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12354,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13554,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 22035,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23035,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24035,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 25035,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 26035,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 26035,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 27235,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35284,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 36201,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 37171,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 37972,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 38836,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 39836,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 40836,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 41836,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 42836,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 43836,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 43836,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 45036,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 54216,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 55216,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 56216,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 57216,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 58216,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 58216,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 59416,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 67096,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 67446,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 67796,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 68146,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 14834,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 28415,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 46316,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 60596,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 69420,
+   "volume": 0.18
+  }
+ ]
+}

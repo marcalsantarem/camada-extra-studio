@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-14",
+ "title": "CAMADA QUIZ #14: a história do Brasil",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 74001,
+ "audio": {
+  "narration": "episodes/camada-quiz-14/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-14/audio/captions.json",
+  "ambience": "episodes/camada-quiz-14/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7393,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12393,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14493,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 22540,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 26540,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 28640,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 39329,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 44329,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 46429,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 55884,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 59884,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 61984,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 2209,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#14: história do Brasil"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 2209,
+   "endMs": 15043,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5184,
+       10184
+      ],
+      "acertoMs": 11384
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "De onde veio o nome do Brasil?",
+      "destaque": [
+       "nome"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5184,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7184,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11384,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4284
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "De um rio"
+       },
+       {
+        "texto": "De um rei"
+       },
+       {
+        "texto": "De uma árvore"
+       },
+       {
+        "texto": "De um navio"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       1856,
+       2593,
+       3309,
+       4215
+      ],
+      "suspenseMs": 10184,
+      "revelaMs": 11384,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11384
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 15043,
+   "endMs": 17925,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "De uma árvore",
+      "nota": "Do pau-brasil, que dava uma tinta vermelha muito valiosa.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-14/broll/paubrasil.jpg",
+       "credit": {
+        "title": "Caesalpinia-echinata",
+        "author": "Der Kolonist",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.5",
+        "url": "https://commons.wikimedia.org/wiki/File:Caesalpinia-echinata.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 17925,
+   "endMs": 29090,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4615,
+       8615
+      ],
+      "acertoMs": 9815
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O quadro do Grito do Ipiranga foi pintado no dia da Independência",
+      "destaque": [
+       "quadro"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1288
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4615,
+        "pose": "parado"
+       },
+       {
+        "atMs": 5615,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9815,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3715
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 8615,
+      "revelaMs": 9815,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9815
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 29090,
+   "endMs": 33067,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Pedro Américo só terminou 66 anos depois, em 1888.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-14/broll/ipiranga.jpg",
+       "credit": {
+        "title": "Pedro Américo - Independência ou Morte - Google Art Project",
+        "author": "Pedro Américo",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_Google_Art_Project.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 33067,
+   "endMs": 46979,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6262,
+       11262
+      ],
+      "acertoMs": 12462
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Quem proclamou a República?",
+      "destaque": [
+       "República?"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6262,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8262,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12462,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5362
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Deodoro da Fonseca"
+       },
+       {
+        "texto": "Dom Pedro I"
+       },
+       {
+        "texto": "Getúlio Vargas"
+       },
+       {
+        "texto": "Tiradentes"
+       }
+      ],
+      "certa": 0,
+      "em": [
+       1694,
+       3014,
+       4069,
+       5177
+      ],
+      "suspenseMs": 11262,
+      "revelaMs": 12462,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12462
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 46979,
+   "endMs": 50730,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "A",
+      "texto": "Deodoro da Fonseca",
+      "nota": "Foi em 15 de novembro de 1889, no Rio de Janeiro.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-14/broll/deodoro.jpg",
+       "credit": {
+        "title": "Deodoro da Fonseca (1889)",
+        "author": "Governo do Brasil",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Deodoro_da_Fonseca_%281889%29.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 50730,
+   "endMs": 62434,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5154,
+       9154
+      ],
+      "acertoMs": 10354
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O Brasil já teve um imperador de 14 anos",
+      "destaque": [
+       "14"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2506
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5154,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6154,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10354,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4254
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9154,
+      "revelaMs": 10354,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10354
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 62434,
+   "endMs": 66994,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Dom Pedro II foi declarado maior de idade em 1840, para poder governar.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-14/broll/pedro2.jpg",
+       "credit": {
+        "title": "Felix-Emile Taunay - Retrato de Sua Majestade o Imperador D. Pedro II, 1835",
+        "author": "Félix Taunay, Baron of Taunay",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Felix-Emile_Taunay_-_Retrato_de_Sua_Majestade_o_Imperador_D._Pedro_II%2C_1835.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 66994,
+   "endMs": 70189,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Faltou à aula"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Passou raspando"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Quase historiador"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Patrimônio!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 70189,
+   "endMs": 74001,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1428,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 71467,
+   "endMs": 74001,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4065,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4802,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5518,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6424,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7393,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8393,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9393,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10393,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11393,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12393,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12393,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13593,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 22540,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23540,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24540,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 25540,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 26540,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 26540,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 27740,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 34761,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 36081,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 37136,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 38244,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 39329,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 40329,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 41329,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 42329,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 43329,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 44329,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 44329,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 45529,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 55884,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 56884,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 57884,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 58884,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 59884,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 59884,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 61084,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 67694,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 68044,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 68394,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 68744,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 14873,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 28920,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 46809,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 62264,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 70019,
+   "volume": 0.18
+  }
+ ]
+}
