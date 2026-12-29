@@ -36,7 +36,7 @@ def missingno():
         ("ilha", "Voe", "m_voa", "2. A ilha", None, dict(card=True)),
         ("nade", "Nade", "n_nada", "3. Nade na costa", None, dict(card=True)),
         ("surge", "E surge", "n_bloco", "MissingNo.", None, dict(card=True)),
-        ("numero", "Número", "n_surge", "“Número faltando”", None, dict(card=True)),
+        ("numero", "Número", "missing", "“Número faltando”", None, dict(card=True)),
         ("memoria", "O que é", "placa", "Leu a memória errada"),
         ("letras", "Ele pega", "telanome", "As letras do seu nome", None, dict(card=True)),
         ("avisa", "A Nintendo", "noa", "“Não toquem nisso”"),

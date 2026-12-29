@@ -9,7 +9,7 @@ def cabeca():
     c.tabela(
         ("abre", "O guarda", "c01:empurra", "7 da manhã"),
         ("cai", "e a cabeça", "c01:cai", "A cabeça cai"),
-        ("ilha", "Alcatraz", "p_ilha", "Alcatraz, 1962"),
+        ("ilha", "Alcatraz", "mar62", "Alcatraz, 1962"),
         ("tres", "Três", "c01:tres", "Três querem fugir", None, dict(w=1.0)),
         ("buraco", "Eles já", "buraco", "Já têm o buraco"),
         ("ofic", "E uma", "oficina", "E uma oficina"),
@@ -34,10 +34,10 @@ def luvas():
     c.tabela(
         ("abre", "A prisão", "c02:jurava", "“Daqui ninguém escapa”"),
         ("luvas", "Aí", "c08:scott", "Luvas de borracha", None, dict(w=.62, sem=lambda x: x["type"] == "panel" and x.get("text") != "JOHN PAUL SCOTT")),
-        ("alc", "Alcatraz", "p_ilha", "Alcatraz, 1962"),
+        ("alc", "Alcatraz", "mar62", "Alcatraz, 1962"),
         ("bote", "Em junho", "c07:enche", "Três, num bote", None, dict(w=1.0)),
         ("corpo", "Nenhum", "remo", "Só acharam o remo"),
-        ("fbi", "Para", "morris", "“Provavelmente afogados”", "Frank Morris, um dos três", dict(card=True)),
+        ("fbi", "Para", "morris", "Afogados?", "FBI: “provavelmente”", dict(card=True)),
         ("gelada", "A água", "p_onda", "Água gelada"),
         ("corrente", "E a", "s_mar", "Puxa para o mar aberto"),
         ("scott", "Só que", "c08:mesma", "Outro preso, dezembro"),

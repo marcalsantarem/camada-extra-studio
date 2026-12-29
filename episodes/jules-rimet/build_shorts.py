@@ -32,7 +32,7 @@ def broa():
     c = Short(L + "-broa", "O ladrão que se recusou a roubar a taça", "cronologico", badge="HISTORIA", emphasis=[(q, ("accent", "primary")[i % 2]) for i, q in enumerate("arrombador irmão Broa. não. infarto, amava.".split())], bgm="bgm_mystery", longo=L)
     c.tabela(
         ("abre", "O melhor", "c05:nao", "Ele disse não", None, dict(w=.85, sem=lambda x: x["type"] == "panel" and x.get("text") in ("BAR", "LUIZ BIGODE"))),
-        ("bar", "Rio", "c05:bar", "Uma proposta no bar // Roubar a taça", "Rio, 1983", dict(sem=lambda x: x["type"] == "panel" and x.get("text") in ("BAR", "LUIZ BIGODE"))),
+        ("bar", "Rio", "c05:bar", "Uma proposta no bar // Roubar a taça", "Rio, 1983", dict(w=.85, sem=lambda x: x["type"] == "panel")),
         ("taca", "roubar", "replica", "A Jules Rimet"),
         ("nossa", "A da Copa", "t_ergue", "Nossa para sempre", None, dict(card=True)),
         ("broa", "O convidado", "c05:broa", "Broa, arrombador"),
@@ -40,9 +40,9 @@ def broa():
         ("nao", "E ele", "c05:nao", "Não é medo", None, dict(sem=lambda x: x["type"] == "panel" and x.get("text") in ("BAR", "LUIZ BIGODE"))),
         ("irmao", "Em 1970", "t_placar", "O irmão teve um infarto", "1970", dict(card=True)),
         ("aquela", "vendo", "t_recebe", "Vendo esta cena", None, dict(card=True)),
-        ("outros", "Peralta procura", "c05:outros", "Peralta acha outros", None, dict(sem=lambda x: x["type"] == "panel" and x.get("text") in ("BAR", "LUIZ BIGODE"))),
+        ("outros", "Peralta procura", "c05:outros", "Peralta acha outros", None, dict(w=.85, sem=lambda x: x["type"] == "panel")),
         ("some", "E numa", "c06:pe", "Dezembro: a taça some"),
-        ("tv", "Broa vê", "c07:tv", "Broa entende na hora", None, dict(sem=lambda x: x["type"] == "panel" and x.get("text") in ("BAR", "LUIZ BIGODE"))),
+        ("tv", "Broa vê", "c07:tv", "Broa entende na hora", None, dict(w=.9, sem=lambda x: x["type"] == "panel")),
         ("denuncia", "O arrombador", "c07:denuncia", "O ladrão denuncia"),
         ("semanas", "Só semanas", "deleg", "Semanas depois..."),
         ("quatro", "Os quatro", "c09:condenados", "Os quatro condenados"),
