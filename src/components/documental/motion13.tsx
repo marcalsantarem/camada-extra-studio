@@ -54,7 +54,7 @@ export const FundoQuiz: React.FC<{ t: number; tensao?: [number, number]; acertoM
         return <div data-decorative="1" key={i} style={{ ...titulo, position: "absolute", left: r("x") * W - tam / 3, top: y * (H + 260) - 200, fontSize: tam, lineHeight: 1, color: "transparent", WebkitTextStroke: `2px rgba(244,239,230,${0.05 + r("o") * 0.06})`, transform: `rotate(${(r("g") - 0.5) * 50 + Math.sin(t / 1900 + i) * 6}deg)` }}>?</div>;
       })}
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 75% 62% at 50% 45%, transparent 45%, rgba(239,68,68,.62) 130%)", opacity: aperto * bate }} />
-      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 55%, #FFD27A, #F59E0B 70%)", mixBlendMode: "screen", opacity: flash * 0.75 }} />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 55%, #FFD27A, #F59E0B 70%)", mixBlendMode: "screen", opacity: flash * 0.5 }} />
     </AbsoluteFill>
   );
 };
@@ -127,10 +127,20 @@ export const QuizTopo: React.FC<{ t: number; atual?: number; total?: number; niv
   );
 };
 
+/** maior letra (até 68 px) em que o texto quebrado em linhas cabe na caixa */
+const corpoQueCabe = (palavras: string[], w: number, h: number) => {
+  for (let c = 68; c > 26; c -= 2) {
+    let linhas = 1, x = 0;
+    for (const p of palavras) { const l = p.length * c * 0.58; if (x > 0 && x + c * 0.27 + l > w) { linhas++; x = l; } else x += (x ? c * 0.27 : 0) + l; }
+    if (linhas * c * 1.1 <= h) return c;
+  }
+  return 26;
+};
+
 /** cartão da pergunta: a chapa abre e cada palavra entra em sequência; `em` = instantes das palavras (senão, `passoMs`); `destaque` fica em vermelho */
 export const QuizPergunta: React.FC<{ t: number; texto: string; destaque?: string[]; em?: number[]; passoMs?: number; largura?: number; altura?: number; corpo?: number; figura?: ReactNode }> = ({ t, texto, destaque = [], em, passoMs = 75, largura = 580, altura = 210, corpo, figura }) => {
   const palavras = texto.split(" "), abre = outBack(prog(t, 0, 340), 1.1), limpa = (p: string) => p.toLowerCase().replace(/[?!.,:;]/g, "");
-  const tam = corpo ?? Math.min(68, Math.max(38, 112 - texto.length * 1.75)), alvo = destaque.map(limpa);
+  const tam = corpo ?? corpoQueCabe(palavras, largura - 76, figura ? altura * 0.4 : altura - 34), alvo = destaque.map(limpa);
   return (
     <div style={{ width: largura, height: altura, transform: `scaleY(${abre}) rotate(${(1 - abre) * -3}deg)`, opacity: prog(t, 0, 90) }}>
       <Chapa cor={colors.surface} aresta={colors.primary} corte={30} funda={11} style={{ width: "100%", height: "100%" }}>
@@ -345,6 +355,107 @@ export const QuizChamada: React.FC<{ t: number; texto?: string; letras?: string;
         </div>
       </Chapa>
       <div style={{ width: 0, height: 0, marginLeft: 70, marginTop: -2, borderTop: `30px solid ${colors.primary}`, borderRight: "34px solid transparent" }} />
+    </div>
+  );
+};
+
+/* ---------- outros formatos de pergunta ---------- */
+
+/** imagem misteriosa: a foto aparece aos poucos entre `iniMs` e `iniMs + durMs` e se completa em `revelaMs`. "blocos" (as chapas saem uma a uma), "zoom" (começa num detalhe em `foco` e abre) ou "desfoque". `sobra` = quanto continua escondido no fim do timer (0 a 1) */
+export const QuizImagem: React.FC<{ t: number; figura: ReactNode; iniMs?: number; durMs?: number; revelaMs?: number; modo?: "blocos" | "zoom" | "desfoque"; foco?: [number, number]; largura?: number; altura?: number; colunas?: number; sobra?: number }> = ({ t, figura, iniMs = 0, durMs = 6000, revelaMs = Infinity, modo = "blocos", foco = [0.5, 0.5], largura = 580, altura = 560, colunas = 6, sobra = 0.35 }) => {
+  const k = prog(t, iniMs, iniMs + durMs), abre = inOut(prog(t, revelaMs, revelaMs + 520)), entra = outBack(prog(t, 0, 340), 1.1), achou = t >= revelaMs;
+  const linhas = Math.round((altura / largura) * colunas), n = colunas * linhas, w = largura / colunas, h = altura / linhas;
+  // ordem sorteada, sempre a mesma; o bloco do foco é dos últimos a sair
+  const nota = (i: number) => random(`img-${i}`) + (Math.floor(foco[0] * colunas) === i % colunas && Math.floor(foco[1] * linhas) === Math.floor(i / colunas) ? 2 : 0);
+  const ordem = Array.from({ length: n }, (_, i) => i).sort((a, b) => nota(a) - nota(b)), saem = Math.round(n * (1 - sobra));
+  const escala = modo === "zoom" ? mix(mix(9, 1 + sobra * 8, 1 - (1 - k) ** 1.6), 1, abre) : 1, borrao = modo === "desfoque" ? mix(mix(46, 46 * sobra, k), 0, abre) : 0;
+  return (
+    <div style={{ width: largura, height: altura, transform: `scale(${entra * (1 + pulso(t, revelaMs, 360) * 0.03)})` }}>
+      <Chapa cor={colors.ink} aresta={achou ? colors.accent : colors.secondary} corte={34} funda={11} style={{ width: "100%", height: "100%" }}>
+        <div style={{ position: "absolute", inset: borrao ? -30 : 0, transform: `scale(${escala})`, transformOrigin: `${foco[0] * 100}% ${foco[1] * 100}%`, filter: borrao ? `blur(${borrao}px)` : undefined }}>{figura}</div>
+        {modo === "blocos" && ordem.map((i, vez) => {
+          const sai = vez < saem ? iniMs + ((vez + 0.4) / saem) * durMs : revelaMs + (vez - saem) * 28, q = outCubic(prog(t, sai, sai + 300));
+          return q < 1 && <div key={i} style={{ position: "absolute", left: (i % colunas) * w, top: Math.floor(i / colunas) * h, width: w + 1, height: h + 1, boxSizing: "border-box", background: (i % colunas + Math.floor(i / colunas)) % 2 ? "#1A2230" : "#212B3A", border: "1.5px solid #0D1117", transform: `translateY(${-q * 60}px) scale(${1 - q * 0.6}) rotate(${q * (random(`gi${i}`) - 0.5) * 90}deg)`, opacity: 1 - q, display: "flex", alignItems: "center", justifyContent: "center", ...titulo, fontSize: w * 0.42, color: "rgba(244,239,230,.14)" }}>?</div>;
+        })}
+      </Chapa>
+    </div>
+  );
+};
+
+/** "que ano foi?": quatro chapas com "?" sobre uma régua de anos (`de` a `ate`) que passeia no timer; de `suspenseMs` a `revelaMs` ela corre, freia e crava no `ano` */
+export const QuizAno: React.FC<{ t: number; ano: number; de: number; ate: number; suspenseMs?: number; revelaMs?: number; largura?: number }> = ({ t, ano, de, ate, suspenseMs, revelaMs = Infinity, largura = 580 }) => {
+  const ini = suspenseMs ?? revelaMs - 1400, meio = (de + ate) / 2, passeia = (u: number) => meio + Math.sin(u / 900) * (ate - de) * 0.3;
+  const correndo = t >= ini && t < revelaMs, achou = t >= revelaMs;
+  const valor = achou ? ano : correndo ? mix(passeia(ini), ano, 1 - (1 - prog(t, ini, revelaMs - 120)) ** 3) : passeia(t), px = 15;
+  const digitos = String(correndo || achou ? Math.round(valor) : 0).padStart(4, "0"), bate = outBack(prog(t, revelaMs, revelaMs + 320), 4), lado = (largura - 48) / 4;
+  return (
+    <div style={{ width: largura }}>
+      <div style={{ display: "flex", gap: 16, transform: `scale(${achou ? 1 + 0.05 * bate : 1})` }}>
+        {[0, 1, 2, 3].map((i) => { const k = outBack(prog(t, i * 80, i * 80 + 320), 1.6); return (
+          <div key={i} style={{ transform: `translateY(${(1 - k) * -90}px)`, opacity: prog(t, i * 80, i * 80 + 100) }}>
+            <Chapa cor={achou ? colors.accent : correndo ? PAINEL : colors.surface} aresta={achou ? "#8A5606" : correndo ? colors.secondary : colors.primary} corte={24} funda={10} style={{ width: lado, height: lado * 1.35 }}>
+              <div style={{ ...titulo, height: "100%", display: "flex", alignItems: "center", justifyContent: "center", fontSize: lado, lineHeight: 1, color: correndo ? colors.surface : colors.ink }}>{correndo || achou ? digitos[i] : "?"}</div>
+            </Chapa>
+          </div>); })}
+      </div>
+      <svg width={largura} height={120} style={{ marginTop: 40, opacity: prog(t, 350, 600), WebkitMaskImage: "linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent)", maskImage: "linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent)" }}>
+        {Array.from({ length: Math.ceil(largura / px) + 12 }, (_, j) => { const a = Math.floor(valor) - Math.ceil(largura / px / 2) - 6 + j, x = largura / 2 + (a - valor) * px, dez = a % 10 === 0; return <g key={a}><line x1={x} x2={x} y1={0} y2={dez ? 46 : a % 5 ? 20 : 32} stroke={dez ? colors.surface : "#5B6675"} strokeWidth={dez ? 4 : 2.5} />{dez && <text x={x} y={82} textAnchor="middle" style={{ ...mono, fontSize: 27, fill: colors.surface }}>{a}</text>}</g>; })}
+        <path d={`M${largura / 2 - 13} 0 H${largura / 2 + 13} L${largura / 2} 24 Z M${largura / 2 - 2} 20 H${largura / 2 + 2} V58 H${largura / 2 - 2} Z`} fill={achou ? colors.accent : colors.primary} />
+      </svg>
+    </div>
+  );
+};
+
+/** "quem sou eu?" em pistas: cada pista entra em `em` valendo menos pontos que a anterior; em `revelaMs` a chapa do "?" vira a `resposta` */
+export const QuizPistas: React.FC<{ t: number; pistas: string[]; resposta: string; em?: number[]; passoMs?: number; revelaMs?: number; largura?: number; altura?: number; pergunta?: string }> = ({ t, pistas, resposta, em, passoMs = 2500, revelaMs = Infinity, largura = 580, altura = 124, pergunta = "Quem sou eu?" }) => {
+  const vira = prog(t, revelaMs, revelaMs + 420), achou = vira > 0.5, giro = achou ? (1 - vira) * -180 : vira * 180, texto = achou ? resposta : pergunta;
+  const atual = pistas.reduce((s, _, i) => (t >= (em?.[i] ?? i * passoMs) ? i : s), -1);
+  return (
+    <div style={{ width: largura, display: "flex", flexDirection: "column", gap: 22 }}>
+      {pistas.map((p, i) => {
+        const ini = em?.[i] ?? i * passoMs, k = outBack(prog(t, ini, ini + 340), 1.2), viva = i === atual && t < revelaMs, pontos = pistas.length - i;
+        if (t < ini) return <div key={i} style={{ height: altura, boxSizing: "border-box", border: "2px dashed #3A4656", opacity: 0.7, ...mono, fontSize: 25, color: APAGADO, display: "flex", alignItems: "center", justifyContent: "center" }}>pista {i + 1}</div>;
+        return (
+          <div key={i} style={{ height: altura, transform: `translateX(${(1 - k) * -380}px)`, opacity: Math.min(1, k * 3) * (viva || t >= revelaMs ? 1 : 0.72) }}>
+            <Chapa aresta={viva ? colors.secondary : "#39424F"} corte={24} style={{ width: "100%", height: "100%" }}>
+              <div style={{ height: "100%", display: "flex", alignItems: "center" }}>
+                <div style={{ ...titulo, height: "100%", width: 112, flexShrink: 0, background: viva ? colors.surface : "#9BA3AE", color: colors.ink, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", clipPath: "polygon(0 0,100% 0,84% 100%,0 100%)" }}><span style={{ fontSize: 54, lineHeight: 0.95 }}>{pontos}</span><span style={{ ...mono, fontSize: 19 }}>{pontos > 1 ? "pontos" : "ponto"}</span></div>
+                <div style={{ ...titulo, flex: 1, padding: "0 18px", fontSize: p.length > 44 ? 30 : 35, lineHeight: 1.12, color: colors.surface }}>{p}</div>
+              </div>
+            </Chapa>
+          </div>
+        );
+      })}
+      <div style={{ height: altura * 1.05, marginTop: 8, perspective: 900 }}>
+        <div style={{ height: "100%", transform: `rotateX(${giro}deg) scale(${1 + pulso(t, revelaMs + 210, 420) * 0.07})` }}>
+          <Chapa cor={achou ? colors.accent : colors.surface} aresta={achou ? "#8A5606" : colors.primary} corte={28} funda={10} style={{ width: "100%", height: "100%" }}>
+            <div style={{ ...titulo, height: "100%", display: "flex", alignItems: "center", justifyContent: "center", fontSize: Math.min(62, 880 / texto.length), color: colors.ink, whiteSpace: "nowrap" }}>{texto}</div>
+          </Chapa>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+/** verdadeiro ou falso: duas chapas grandes; de `suspenseMs` a `revelaMs` a luz alterna entre elas e para na certa */
+export const QuizVF: React.FC<{ t: number; verdade: boolean; suspenseMs?: number; revelaMs?: number; largura?: number; altura?: number; rotulos?: [string, string] }> = ({ t, verdade, suspenseMs, revelaMs = Infinity, largura = 580, altura = 300, rotulos = ["VERDADE", "FALSO"] }) => {
+  const certa = verdade ? 0 : 1, luz = suspenseMs !== undefined && Number.isFinite(revelaMs) ? holofote(t, 2, certa, suspenseMs, revelaMs) : -1, w = (largura - 24) / 2;
+  return (
+    <div style={{ width: largura, display: "flex", gap: 24 }}>
+      {rotulos.map((r, i) => {
+        const k = outBack(prog(t, i * 130, i * 130 + 360), 1.3), venceu = i === certa && t >= revelaMs, morta = i !== certa ? outCubic(prog(t, revelaMs + 60, revelaMs + 380)) : 0, acesa = luz === i;
+        const q = venceu ? outBack(prog(t, revelaMs, revelaMs + 320), 4) : 0, tinta = venceu ? colors.ink : colors.surface;
+        return (
+          <div key={i} style={{ width: w, height: altura, opacity: Math.min(1, k * 3) * mix(1, 0.32, morta) * (luz >= 0 && !acesa ? 0.62 : 1), transform: `translateX(${(1 - k) * (i ? 320 : -320)}px) scale(${(1 + q * 0.06) * (acesa ? 1.03 : 1) * mix(1, 0.95, morta)})`, zIndex: venceu ? 2 : 1 }}>
+            <Chapa cor={venceu ? colors.accent : PAINEL} aresta={venceu ? "#8A5606" : acesa ? colors.accent : morta ? "#2A313B" : colors.secondary} corte={32} funda={11} style={{ width: "100%", height: "100%" }}>
+              <div style={{ height: "100%", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 14 }}>
+                <svg width={130} height={130} viewBox="0 0 40 40">{(i ? ["M9 9 L31 31", "M31 9 L9 31"] : ["M7 21 L17 31 L34 10"]).map((d) => <path key={d} d={d} fill="none" stroke={tinta} strokeWidth={6} strokeLinecap="square" />)}</svg>
+                <div style={{ ...titulo, fontSize: Math.min(46, 330 / r.length), color: tinta }}>{r}</div>
+              </div>
+            </Chapa>
+          </div>
+        );
+      })}
     </div>
   );
 };

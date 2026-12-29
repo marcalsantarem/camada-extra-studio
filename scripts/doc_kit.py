@@ -297,6 +297,10 @@ class Short:
                  P("QuizTimer", (.68 if torcida else .48) if hex_ else .48, ((chao + 385) / 2 - 2) / 1280, ini=max(0, q(ini) - 900), segundos=segundos, iniMs=min(900, q(ini)), formato=timer, tamanho=min(200, chao - 400) if hex_ else 580 if timer == "barra" else 220),
                  P("QuizOpcoes", .48, (chao + alto / 2) / 1280, opcoes=[dict(texto=o) if isinstance(o, str) else o for o in opcoes], certa=certa, em=[q(x) for x in em], suspenseMs=q(revela - suspense), revelaMs=q(revela), formato=formato, **({"apagaMs": [dict(opcao=o, emMs=q(ms)) for o, ms in apaga]} if apaga else {})),
                  P("QuizConfete", y=.6, ini=q(revela)), entra=entra)
+        s.quiz_sons(tempo, revela, segundos, suspense, em, apaga)
+    def quiz_sons(s, tempo, revela, segundos=6, suspense=1400, em=(), apaga=()):
+        """sons do timer, do suspense e da resposta; o c.quiz já chama. Use nos formatos montados à mão (QuizAno, QuizImagem, QuizPistas, QuizVF)"""
+        ini = int(tempo - segundos * 1000)
         for x in em: s.efeito("pop_in", x, .22)
         for j in range(segundos):
             falta = segundos - j

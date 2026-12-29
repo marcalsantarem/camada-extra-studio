@@ -147,7 +147,7 @@ def separa_pausas(texto: str) -> tuple[str, list[tuple[int, int]]]:
 
 
 def insere_pausas(raw: Path, words: list[Word], pausas: list[tuple[int, int]], td: Path) -> list[Word]:
-    """Abre o áudio no meio do respiro entre duas palavras, põe o silêncio e empurra as legendas seguintes."""
+    """Deixa o respiro entre duas palavras com exatamente N ms (estica com silêncio ou corta o meio) e acerta as legendas seguintes."""
     fim_ms, cortes, antes = duration_ms(raw), [], 0
     for alvo, ms in pausas:
         i = conta = 0
@@ -156,12 +156,13 @@ def insere_pausas(raw: Path, words: list[Word], pausas: list[tuple[int, int]], t
             i += 1
         a = words[i - 1].end_ms if i else 0
         b = words[i].start_ms if i < len(words) else fim_ms
-        cortes.append((i, (a + max(a, b)) // 2, max(1, ms - max(0, b - a))))  # N é o silêncio total: desconta o respiro que a voz já fez
+        cortes.append((i, (a + max(a, b)) // 2, ms - max(0, b - a)))  # positivo: falta silêncio; negativo: sobra
     partes, filtros = [], []
     for k, (_, em, ms) in enumerate([*cortes, (None, fim_ms, 0)]):
-        filtros.append(f"[0:a]atrim={antes / 1000}:{em / 1000},asetpts=PTS-STARTPTS,apad=pad_dur={ms / 1000}[p{k}]" if ms else f"[0:a]atrim={antes / 1000}:{em / 1000},asetpts=PTS-STARTPTS[p{k}]")
+        corta = max(0, -ms) / 2
+        filtros.append(f"[0:a]atrim={antes / 1000}:{(em - corta) / 1000},asetpts=PTS-STARTPTS" + (f",apad=pad_dur={ms / 1000}" if ms > 0 else "") + f"[p{k}]")
         partes.append(f"[p{k}]")
-        antes = em
+        antes = em + corta
     out = td / "pausas.wav"
     run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-i", str(raw), "-filter_complex", ";".join(filtros) + f";{''.join(partes)}concat=n={len(partes)}:v=0:a=1[a]", "-map", "[a]", str(out)])
     shutil.move(out, raw.with_suffix(".wav"))

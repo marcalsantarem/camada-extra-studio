@@ -1,6 +1,6 @@
 # Short de quiz (`badge="QUIZ"`)
 
-Pergunta com alternativas, timer na tela e resposta. Exemplo: `episodes/exemplo-quiz/build.py`. Peças: `src/components/documental/motion13.tsx`. Amostra das que o exemplo não usa: `npx remotion render src/index.ts MotionVitrineQuiz out/vitrine-quiz.mp4`.
+Pergunta com alternativas, timer na tela e resposta. Exemplo: `episodes/exemplo-quiz/build.py`. Peças: `src/components/documental/motion13.tsx`. Amostras das que o exemplo não usa: `npx remotion render src/index.ts MotionVitrineQuiz out/vitrine-quiz.mp4` (resultados, timers) e `MotionVitrineQuizFormatos` (os outros formatos de pergunta).
 
 ## Identidade
 
@@ -18,7 +18,7 @@ Certo e errado nunca dependem só da cor: levam ✓ e ×.
 
 | Parte | Duração | O que acontece |
 |---|---|---|
-| Vinheta | até 2 s | as letras de QUIZ caem; o quadro 0 já é legível |
+| Vinheta | até 1,5 s | as letras de QUIZ caem. A pergunta precisa estar na tela **antes de 2 s**; na dúvida, corte a vinheta |
 | Pergunta + leitura | 6–9 s | cada alternativa entra quando é lida; antes, a vaga aparece tracejada |
 | Timer | 5–7 s | sem fala; o personagem entra em pânico nos 3 s finais |
 | Suspense | ~1,4 s | o holofote corre pelas alternativas e para na certa, com a música em silêncio |
@@ -28,9 +28,22 @@ Certo e errado nunca dependem só da cor: levam ✓ e ×.
 
 Com várias perguntas: 3 a 5, vinheta só na primeira, timer de 4–5 s, dificuldade subindo (`nivel`, `atual`, `total`).
 
+## Formatos
+
+| Formato | Peça | Quando usar |
+|---|---|---|
+| Múltipla escolha | `QuizOpcoes` | padrão; o que mais rende comentário ("marquei B") |
+| Que ano foi? | `QuizAno` | datas históricas; ninguém acerta em cheio, todo mundo chega perto e comenta |
+| Imagem misteriosa | `QuizImagem` | foto real de arquivo: `blocos` para lugar e retrato, `zoom` para objeto, `desfoque` para silhueta forte |
+| Quem sou eu? | `QuizPistas` | personagem histórico; 3 pistas, da mais difícil à mais fácil, valendo 3, 2 e 1 ponto |
+| Verdadeiro ou falso | `QuizVF` | mito popular; rápido, cabem 4 a 6 por vídeo |
+| Eliminação | `QuizOpcoes` com `apagaMs` | cada pista derruba uma alternativa |
+
+Comece por **um** formato e mantenha a série igual por vários vídeos, para o público reconhecer. Fora da múltipla escolha, monte a cena com `c.motion(...)` e ponha os sons com `c.quiz_sons(tempo, revela, segundos)`.
+
 ## Montagem
 
-1. `narration.txt`: escreva `[pausa 6.5]` onde o timer roda e `[pausa 1.6]` antes da resposta. O número é o silêncio total entre as duas palavras. Separe as alternativas com `;` (ponto final alonga demais).
+1. `narration.txt`: escreva `[pausa 6.5]` onde o timer roda e `[pausa 1.6]` antes da resposta. O número é o silêncio total entre as duas palavras: também **encurta** o respiro da voz, que põe ~0,8 s em cada ponto (`[pausa 0.3]` entre as alternativas deixa a leitura ágil).
 2. `python3 scripts/audio_pipeline.py <slug>` (no exemplo, `EDGE_TTS_RATE=+18%`).
 3. `build.py`: `Short(..., arco=None, badge="QUIZ", legenda="nenhuma")`, `c.vinheta(...)` e `c.quiz(...)`. O `c.quiz` monta a cena e **todos os sons**, e avisa se a pausa ficou curta para o timer.
 4. `npm run validate`, `npm run qa:sheet`, `npm run render`, como em qualquer Short.
@@ -70,4 +83,7 @@ Movimento e estrutura foram estudados; nenhuma arte foi copiada.
 
 - 40 capas de Shorts de quiz em português e inglês no YouTube: quase todas usam selo no topo, cartão claro com a pergunta, pílulas A–D e timer em círculo ou barra. A certa fica verde e as outras apagam.
 - Modelos de quiz para After Effects e pacotes de programa de TV (quadros dos vídeos de demonstração no YouTube).
-- Resumos de busca, sem abrir as páginas: guias da Typito sobre [desenho](https://typito.com/blog/trivia-video-design-guide/) e [timer](https://typito.com/blog/why-timers-in-trivia-videos-work-and-how-to-use-them-well/) (a revelação é o momento mais forte; o resto fica parado) e textos sobre [Who Wants to Be a Millionaire](https://en.wikipedia.org/wiki/Who_Wants_to_Be_a_Millionaire%3F_(British_game_show)) (luz que fecha e som de coração no suspense). As durações acima são regra prática desses guias, não dado do YouTube.
+- 23 capas de Shorts de imagem misteriosa, "quem sou eu?" e verdadeiro ou falso.
+- Guias da Typito, lidos por inteiro: [desenho](https://typito.com/blog/trivia-video-design-guide/), [timer](https://typito.com/blog/why-timers-in-trivia-videos-work-and-how-to-use-them-well/), [charadas](https://typito.com/blog/riddle-trivia-questions-puzzle-style-quizzes-that-keep-people-watching/) e [formatos](https://typito.com/blog/faceless-quiz-video-ideas/). De lá: pergunta em até 2 s, cartão parado, revelação como o momento mais forte, timer proporcional à dificuldade, dificuldade subindo. É a opinião de quem vende ferramenta de quiz, não dado do YouTube.
+- [Who Wants to Be a Millionaire](https://en.wikipedia.org/wiki/Who_Wants_to_Be_a_Millionaire%3F_(British_game_show)), por resumo de busca: luz que fecha e som de coração no suspense.
+- Dribbble, Behance, Adobe Stock, Mixkit e NewscastStudio recusam acesso automatizado: não foram vistos.
