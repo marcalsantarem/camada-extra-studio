@@ -40,7 +40,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 25 | A guerra da lagosta: Brasil x França | Agendado: https://youtu.be/3TUFTqtH9Jc | Ter 23/02/2027 |
 | 26 | O Pokémon escondido que ninguém devia achar | Agendado: https://youtu.be/SZCsPW2Jvm0 | Qui 25/02/2027 |
 | 27 | O Muro de Berlim caiu por engano | Agendado: https://youtu.be/NeQINdve54c | Ter 02/03/2027 |
-| 28 | O vírus que quebrou máquinas nucleares (Stuxnet) | Aprovado, na fila de produção | Qui 04/03/2027 |
+| 28 | O vírus que quebrou máquinas nucleares (Stuxnet) | Agendado: https://youtu.be/llqu9h-BsYI | Qui 04/03/2027 |
 | 29 | Os três homens que sumiram de Alcatraz | Aprovado, na fila de produção | Sáb 06/03/2027 |
 
 ## Fichas
@@ -319,7 +319,7 @@ Só depois de aprovado. Incluir uma linha no Resumo e uma ficha:
   - https://www.history.com/articles/reasons-berlin-wall-fall
 
 ### 28. O vírus que quebrou máquinas nucleares (Stuxnet)
-- **Situação:** Aprovado
+- **Situação:** Agendado
 - **Data:** Qui 04/03/2027, 12:00 (`assunto`: tecnologia)
 - **Gancho:** Computadores que reiniciavam sozinhos levaram a uma arma digital.
 - **Checagem inicial:** Achado em junho de 2010 pela VirusBlokAda, de Belarus. Estimativa de cerca de 1.000 centrífugas destruídas em Natanz.

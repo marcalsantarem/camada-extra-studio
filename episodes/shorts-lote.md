@@ -61,4 +61,4 @@ Etapas: roteiro → voz → montagem (`episodes/<longo>/build_shorts.py`) → re
 | 2027-03-03 21:30 | stuxnet-casamento | ok | ok | ok | ok | https://youtu.be/4vigszvxngs 2027-03-03 21:30 | enviado |
 | 2027-03-04 21:30 | stuxnet-ladrao | ok | ok | ok | ok | https://youtu.be/f44pdg31iOs 2027-03-04 21:30 | enviado |
 | 2027-03-05 21:30 | alcatraz-cabeca | ok | ok | ok | ok | https://youtu.be/mYg60JvIogw 2027-03-05 21:30 | enviado |
-| 2027-03-06 21:30 | alcatraz-luvas | ok | ok | – | ok | –  | – |
+| 2027-03-06 21:30 | alcatraz-luvas | ok | ok | ok | ok | https://youtu.be/64_1sJ5rz3E 2027-03-06 21:30 | – |
