@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-30",
+ "title": "CAMADA QUIZ #30: games, nível chefão",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 68388,
+ "audio": {
+  "narration": "episodes/camada-quiz-30/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-30/audio/captions.json",
+  "ambience": "episodes/camada-quiz-30/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7903,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12903,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 15003,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 21439,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 25439,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 27539,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 37181,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 42181,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 44281,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 52051,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 56051,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 58151,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1701,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#30: games, fase 5"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1701,
+   "endMs": 15552,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6202,
+       11202
+      ],
+      "acertoMs": 12402
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Quantos jogadores cabem numa partida clássica do Fortnite?",
+      "destaque": [
+       "Fortnite?"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6202,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8202,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12402,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5302
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "20"
+       },
+       {
+        "texto": "50"
+       },
+       {
+        "texto": "100"
+       },
+       {
+        "texto": "500"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       3181,
+       3823,
+       4634,
+       5159
+      ],
+      "suspenseMs": 11202,
+      "revelaMs": 12402,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12402
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 15552,
+   "endMs": 17852,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "100",
+      "nota": "Todos caem do mesmo ônibus voador, e só um vence.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-30/broll/fortnite.jpg",
+       "credit": {
+        "title": "Fortnite Pro-Am stadium at E3 2018 3",
+        "author": "Sergey Galyonkin from Raleigh, USA",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Fortnite_Pro-Am_stadium_at_E3_2018_3.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 17852,
+   "endMs": 27989,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3587,
+       7587
+      ],
+      "acertoMs": 8787
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O Switch foi o primeiro portátil da Nintendo",
+      "destaque": [
+       "primeiro"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1256
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3587,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4587,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8787,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2687
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7587,
+      "revelaMs": 8787,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8787
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 27989,
+   "endMs": 30589,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Em 1980, ela já vendia o Game & Watch.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-30/broll/gamewatch.jpg",
+       "credit": {
+        "title": "Game-and-watch-ball",
+        "author": "masatsu",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Game-and-watch-ball.png"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 30589,
+   "endMs": 44331,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6592,
+       11592
+      ],
+      "acertoMs": 12792
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Que jogo o criador imaginou depois de perder a casa num incêndio?",
+      "destaque": [
+       "incêndio?"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6592,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8592,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12792,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5692
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "FIFA"
+       },
+       {
+        "texto": "The Sims"
+       },
+       {
+        "texto": "Doom"
+       },
+       {
+        "texto": "Counter-Strike"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       3357,
+       4052,
+       4885,
+       5506
+      ],
+      "suspenseMs": 11592,
+      "revelaMs": 12792,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12792
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 44331,
+   "endMs": 46176,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "The Sims",
+      "nota": "Reconstruir a vida virou jogo. Na foto, o criador, Will Wright.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-30/broll/wright.jpg",
+       "credit": {
+        "title": "Will Wright - Game Developers Conference 2010 (2) (cropped)",
+        "author": "Official GDC",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Will_Wright_-_Game_Developers_Conference_2010_%282%29_%28cropped%29.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 46176,
+   "endMs": 58601,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5875,
+       9875
+      ],
+      "acertoMs": 11075
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O Space Invaders acelera por causa de uma limitação do computador",
+      "destaque": [
+       "acelera"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2559
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5875,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6875,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11075,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4975
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9875,
+      "revelaMs": 11075,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11075
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 58601,
+   "endMs": 61382,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Com menos aliens na tela, o chip desenhava mais rápido.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-30/broll/invaders.jpg",
+       "credit": {
+        "title": "Space Invaders",
+        "author": "Tomomarusan",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.5",
+        "url": "https://commons.wikimedia.org/wiki/File:Space_Invaders.JPG"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 61382,
+   "endMs": 64576,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Game over"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Modo fácil"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Quase pro player"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Zerou o quiz!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 64576,
+   "endMs": 68388,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1428,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 65854,
+   "endMs": 68388,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4882,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5524,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6335,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6860,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7903,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8903,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9903,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10903,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11903,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12903,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12903,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 14103,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 21439,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22439,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23439,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24439,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 25439,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 25439,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 26639,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33946,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 34641,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35474,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 36095,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 37181,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 38181,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 39181,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 40181,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 41181,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 42181,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 42181,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 43381,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 52051,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 53051,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 54051,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 55051,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 56051,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 56051,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 57251,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 62082,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 62432,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 62782,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 63132,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 15382,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 27819,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 44161,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 58431,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 64406,
+   "volume": 0.18
+  }
+ ]
+}

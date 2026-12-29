@@ -1,0 +1,1104 @@
+{
+ "slug": "camada-quiz-07",
+ "title": "CAMADA QUIZ #7: você reconhece estes gênios?",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 67530,
+ "audio": {
+  "narration": "episodes/camada-quiz-07/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-07/audio/captions.json",
+  "ambience": "episodes/camada-quiz-07/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 8198,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12198,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14298,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 21466,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 25466,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 27566,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 38169,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 42169,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 44269,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 51298,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 55298,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 57398,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1722,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#7: gênios"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1722,
+   "endMs": 14748,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6476,
+       10476
+      ],
+      "acertoMs": 11676
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6476,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7476,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11676,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.2484375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.234375,
+     "scale": 1,
+     "fromMs": 5576
+    },
+    {
+     "piece": "QuizPistas",
+     "props": {
+      "pistas": [
+       "Me convidaram para ser presidente de Israel",
+       "Ganhei o Nobel de Física",
+       "Criei a teoria da relatividade"
+      ],
+      "resposta": "Albert Einstein",
+      "em": [
+       988,
+       3142,
+       4596
+      ],
+      "revelaMs": 11676,
+      "pergunta": "Quem sou eu?",
+      "valePontos": false
+     },
+     "x": 0.48,
+     "y": 0.58203125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11676
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 14748,
+   "endMs": 17730,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Albert Einstein",
+      "nota": "Ele recusou o convite para presidente, em 1952.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-07/broll/einstein.jpg",
+       "credit": {
+        "title": "Albert Einstein Head cleaned",
+        "author": "Oren Jack Turner",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 17730,
+   "endMs": 27903,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3736,
+       7736
+      ],
+      "acertoMs": 8936
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Einstein foi reprovado em matemática na escola",
+      "destaque": [
+       "reprovado"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1299
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3736,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4736,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8936,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2836
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7736,
+      "revelaMs": 8936,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8936
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 27903,
+   "endMs": 30203,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Antes dos 15 anos, ele já dominava cálculo.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-07/broll/einstein_jovem.jpg",
+       "credit": {
+        "title": "Albert Einstein age 14",
+        "author": "Autor desconhecido",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_age_14.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 30203,
+   "endMs": 44319,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       7966,
+       11966
+      ],
+      "acertoMs": 13166
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 7966,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8966,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 13166,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.2484375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.234375,
+     "scale": 1,
+     "fromMs": 7066
+    },
+    {
+     "piece": "QuizPistas",
+     "props": {
+      "pistas": [
+       "Nasci em Varsóvia, na Polônia",
+       "Meus cadernos ainda são radioativos",
+       "Fui a primeira pessoa a ganhar dois prêmios Nobel"
+      ],
+      "resposta": "Marie Curie",
+      "em": [
+       1058,
+       3127,
+       5387
+      ],
+      "revelaMs": 13166,
+      "pergunta": "Quem sou eu?",
+      "valePontos": false
+     },
+     "x": 0.48,
+     "y": 0.58203125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 13166
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 44319,
+   "endMs": 46090,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Marie Curie",
+      "nota": "Ela ganhou o Nobel de Física e o de Química.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-07/broll/curie.jpg",
+       "credit": {
+        "title": "Marie Curie c. 1920s",
+        "author": "Henri Manuel",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 46090,
+   "endMs": 57848,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5208,
+       9208
+      ],
+      "acertoMs": 10408
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Charles Darwin e Abraham Lincoln nasceram no mesmo dia",
+      "destaque": [
+       "Darwin",
+       "Lincoln"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2517
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5208,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6208,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10408,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4308
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9208,
+      "revelaMs": 10408,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10408
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 57848,
+   "endMs": 60523,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Os dois são de 12 de fevereiro de 1809.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-07/broll/darwin.jpg",
+       "credit": {
+        "title": "Charles Darwin by Julia Margaret Cameron 2",
+        "author": "Julia Margaret Cameron",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_by_Julia_Margaret_Cameron_2.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 60523,
+   "endMs": 63718,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Deu branco"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Curioso"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Quase gênio"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Gênio!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 63718,
+   "endMs": 67530,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1428,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 64996,
+   "endMs": 67530,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 2710,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4864,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6318,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 8198,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9198,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10198,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11198,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12198,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12198,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13398,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 21466,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22466,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23466,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24466,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 25466,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 25466,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 26666,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 31261,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33330,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35590,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 38169,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 39169,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 40169,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 41169,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 42169,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 42169,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 43369,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 51298,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 52298,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 53298,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 54298,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 55298,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 55298,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 56498,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 61223,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 61573,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 61923,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 62273,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 14578,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 27733,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 44149,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 57678,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 63548,
+   "volume": 0.18
+  }
+ ]
+}

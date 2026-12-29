@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-05",
+ "title": "CAMADA QUIZ #5: você conhece o seu corpo?",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 72235,
+ "audio": {
+  "narration": "episodes/camada-quiz-05/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-05/audio/captions.json",
+  "ambience": "episodes/camada-quiz-05/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 6918,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 11918,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14018,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 20179,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 24179,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 26279,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 36408,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 41408,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 43508,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 53897,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 57897,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 59997,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1934,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#5: o corpo humano"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1934,
+   "endMs": 14271,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4984,
+       9984
+      ],
+      "acertoMs": 11184
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual é o maior órgão do corpo humano?",
+      "destaque": [
+       "maior"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4984,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6984,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11184,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4084
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Fígado"
+       },
+       {
+        "texto": "Pulmão"
+       },
+       {
+        "texto": "Pele"
+       },
+       {
+        "texto": "Intestino"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       2058,
+       2742,
+       3426,
+       4026
+      ],
+      "suspenseMs": 9984,
+      "revelaMs": 11184,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11184
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 14271,
+   "endMs": 16571,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "Pele",
+      "nota": "Ela pesa uns 16% do seu corpo inteiro.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-05/broll/pele.jpg",
+       "credit": {
+        "title": "Human Hands Front Back",
+        "author": "Evan-Amos",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Human-Hands-Front-Back.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 16571,
+   "endMs": 26729,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3608,
+       7608
+      ],
+      "acertoMs": 8808
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "A gente só usa 10% do cérebro",
+      "destaque": [
+       "10%"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1235
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3608,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4608,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8808,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2708
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7608,
+      "revelaMs": 8808,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8808
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 26729,
+   "endMs": 29722,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "É mito: quase todo o cérebro trabalha o tempo todo.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-05/broll/cerebro.jpg",
+       "credit": {
+        "title": "PET-image",
+        "author": "Jens Maus ( http://jens-maus.de/ )",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:PET-image.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 29722,
+   "endMs": 44058,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6686,
+       11686
+      ],
+      "acertoMs": 12886
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Quantos ossos tem um adulto?",
+      "destaque": [
+       "adulto?"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6686,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8686,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12886,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5786
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "106"
+       },
+       {
+        "texto": "206"
+       },
+       {
+        "texto": "306"
+       },
+       {
+        "texto": "406"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       1746,
+       2759,
+       3963,
+       5177
+      ],
+      "suspenseMs": 11686,
+      "revelaMs": 12886,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12886
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 44058,
+   "endMs": 49186,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "206",
+      "nota": "O bebê nasce com mais, uns 270. Depois, vários se juntam.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-05/broll/esqueleto.jpg",
+       "credit": {
+        "title": "Vesalius Fabrica p163",
+        "author": "Autor desconhecido",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Vesalius_Fabrica_p163.jpg"
+       },
+       "x": 0.5,
+       "y": 0.08,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 49186,
+   "endMs": 60447,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4711,
+       8711
+      ],
+      "acertoMs": 9911
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Você é mais alto de manhã do que à noite",
+      "destaque": [
+       "manhã"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2496
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4711,
+        "pose": "parado"
+       },
+       {
+        "atMs": 5711,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9911,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3811
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 8711,
+      "revelaMs": 9911,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9911
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 60447,
+   "endMs": 65229,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Durante o dia, os discos da coluna se comprimem: mais de 1 cm.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-05/broll/coluna.jpg",
+       "credit": {
+        "title": "Lateral lumbar x ray",
+        "author": "FitBro",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Lateral_lumbar_x_ray.jpg"
+       },
+       "x": 0.5,
+       "y": 0.3,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 65229,
+   "endMs": 68424,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Matou a aula"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Primeiros socorros"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Quase doutor"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Doutor!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 68424,
+   "endMs": 72235,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1427,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 69701,
+   "endMs": 72235,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 3992,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4676,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5360,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5960,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 6918,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 7918,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 8918,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9918,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10918,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 11918,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 11918,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13118,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 20179,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 21179,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22179,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23179,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 24179,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 24179,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 25379,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 31468,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 32481,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33685,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 34899,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 36408,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 37408,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 38408,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 39408,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 40408,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 41408,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 41408,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 42608,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 53897,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 54897,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 55897,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 56897,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 57897,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 57897,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 59097,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 65929,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 66279,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 66629,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 66979,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 14101,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 26559,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 43888,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 60277,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 68254,
+   "volume": 0.18
+  }
+ ]
+}

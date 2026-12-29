@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-35",
+ "title": "CAMADA QUIZ #35: dinossauros",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 67465,
+ "audio": {
+  "narration": "episodes/camada-quiz-35/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-35/audio/captions.json",
+  "ambience": "episodes/camada-quiz-35/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7988,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12988,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 15088,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 21513,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 25513,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 27613,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 36003,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 41003,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 43103,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 51192,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 55192,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 57292,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1923,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#35: dinossauros"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1923,
+   "endMs": 15638,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6065,
+       11065
+      ],
+      "acertoMs": 12265
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O que acabou com os dinossauros gigantes?",
+      "destaque": [
+       "acabou"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6065,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8065,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12265,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5165
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Uma era do gelo"
+       },
+       {
+        "texto": "Um asteroide"
+       },
+       {
+        "texto": "Os humanos"
+       },
+       {
+        "texto": "Um vírus"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       2344,
+       3431,
+       4359,
+       5170
+      ],
+      "suspenseMs": 11065,
+      "revelaMs": 12265,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12265
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 15638,
+   "endMs": 18276,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "Um asteroide",
+      "nota": "Ele caiu no México, há 66 milhões de anos. (ilustração)",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-35/broll/cratera.jpg",
+       "credit": {
+        "title": "Chicxulub impact - artist impression",
+        "author": "Donald E. Davis",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Chicxulub_impact_-_artist_impression.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 18276,
+   "endMs": 27738,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3237,
+       7237
+      ],
+      "acertoMs": 8437
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Humanos já caçaram tiranossauros",
+      "destaque": [
+       "Humanos"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1277
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3237,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4237,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8437,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2337
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7237,
+      "revelaMs": 8437,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8437
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 27738,
+   "endMs": 30038,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Mais de 60 milhões de anos separam os dois.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-35/broll/trex.jpg",
+       "credit": {
+        "title": "Tyrannosaurus Rex Holotype",
+        "author": "ScottRobertAnselmo",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_Holotype.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 30038,
+   "endMs": 43176,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5965,
+       10965
+      ],
+      "acertoMs": 12165
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual destes bichos descende dos dinossauros?",
+      "destaque": [
+       "descende"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5965,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7965,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12165,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5065
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Crocodilo"
+       },
+       {
+        "texto": "Tartaruga"
+       },
+       {
+        "texto": "Lagarto"
+       },
+       {
+        "texto": "Galinha"
+       }
+      ],
+      "certa": 3,
+      "em": [
+       2541,
+       3427,
+       4291,
+       5102
+      ],
+      "suspenseMs": 10965,
+      "revelaMs": 12165,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12165
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 43176,
+   "endMs": 45476,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "D",
+      "texto": "Galinha",
+      "nota": "Para a ciência, toda ave é um dinossauro.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-35/broll/galinha.jpg",
+       "credit": {
+        "title": "Male and female chicken sitting together",
+        "author": "Andrei Niemimäki from Turku, Finland",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg"
+       },
+       "x": 0.5,
+       "y": 0.25,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 45476,
+   "endMs": 57742,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5716,
+       9716
+      ],
+      "acertoMs": 10916
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O T. rex viveu mais perto de nós do que do estegossauro",
+      "destaque": [
+       "perto"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2580
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5716,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6716,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10916,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4816
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9716,
+      "revelaMs": 10916,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10916
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 57742,
+   "endMs": 60458,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "O estegossauro sumiu uns 80 milhões de anos antes dele.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-35/broll/estego.jpg",
+       "credit": {
+        "title": "Journal.pone.0138352.g001A",
+        "author": "Susannah Maidment et al. & Natural History Mu",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Journal.pone.0138352.g001A.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 60458,
+   "endMs": 63653,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Fóssil"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Filhote"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Caçador"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "T. rex!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 63653,
+   "endMs": 67465,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1428,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 64931,
+   "endMs": 67465,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4267,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5354,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6282,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 7093,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7988,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8988,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9988,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10988,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11988,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12988,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12988,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 14188,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 21513,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22513,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23513,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24513,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 25513,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 25513,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 26713,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 32579,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33465,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 34329,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35140,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 36003,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 37003,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 38003,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 39003,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 40003,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 41003,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 41003,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 42203,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 51192,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 52192,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 53192,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 54192,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 55192,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 55192,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 56392,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 61158,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 61508,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 61858,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 62208,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 15468,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 27568,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 43006,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 57572,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 63483,
+   "volume": 0.18
+  }
+ ]
+}

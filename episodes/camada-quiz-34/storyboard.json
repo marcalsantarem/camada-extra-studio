@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-34",
+ "title": "CAMADA QUIZ #34: marcas de tecnologia",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 71081,
+ "audio": {
+  "narration": "episodes/camada-quiz-34/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-34/audio/captions.json",
+  "ambience": "episodes/camada-quiz-34/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7682,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12682,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14782,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 21685,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 25685,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 27785,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 37554,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 42554,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 44654,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 51959,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 55959,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 58059,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 2517,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#34: marcas de tecnologia"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 2517,
+   "endMs": 15246,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5165,
+       10165
+      ],
+      "acertoMs": 11365
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O nome Google veio de quê?",
+      "destaque": [
+       "Google"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5165,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7165,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11365,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4265
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "De um cachorro"
+       },
+       {
+        "texto": "De um número"
+       },
+       {
+        "texto": "De uma cidade"
+       },
+       {
+        "texto": "De um planeta"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       1539,
+       2467,
+       3226,
+       4154
+      ],
+      "suspenseMs": 10165,
+      "revelaMs": 11365,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11365
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 15246,
+   "endMs": 17546,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "De um número",
+      "nota": "De “googol”: o número 1 seguido de 100 zeros.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-34/broll/google.jpg",
+       "credit": {
+        "title": "Googleplex HQ (cropped)",
+        "author": "Asoundd",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_%28cropped%29.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 17546,
+   "endMs": 28090,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4139,
+       8139
+      ],
+      "acertoMs": 9339
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "A maçã da Apple tem mordida para homenagear Alan Turing",
+      "destaque": [
+       "mordida"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1225
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4139,
+        "pose": "parado"
+       },
+       {
+        "atMs": 5139,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9339,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3239
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 8139,
+      "revelaMs": 9339,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9339
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 28090,
+   "endMs": 30390,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "O designer disse que era para não parecer uma cereja.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-34/broll/maca.jpg",
+       "credit": {
+        "title": "Red Apple",
+        "author": "Abhijit Tembhekar from Mumbai, India",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 30390,
+   "endMs": 44874,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       7164,
+       12164
+      ],
+      "acertoMs": 13364
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O que a Samsung vendia quando começou, em 1938?",
+      "destaque": [
+       "começou"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 7164,
+        "pose": "parado"
+       },
+       {
+        "atMs": 9164,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 13364,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 6264
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Rádios"
+       },
+       {
+        "texto": "Relógios"
+       },
+       {
+        "texto": "Macarrão"
+       },
+       {
+        "texto": "Brinquedos"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       3770,
+       4497,
+       5341,
+       6131
+      ],
+      "suspenseMs": 12164,
+      "revelaMs": 13364,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 13364
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 44874,
+   "endMs": 47174,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "Macarrão",
+      "nota": "Era um pequeno comércio de comida, na Coreia.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-34/broll/samsung.jpg",
+       "credit": {
+        "title": "Samsung headquarters",
+        "author": "Oskar Alexanderson",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Samsung_headquarters.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 47174,
+   "endMs": 58509,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4785,
+       8785
+      ],
+      "acertoMs": 9985
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "A Nokia nasceu como uma fábrica de papel",
+      "destaque": [
+       "papel"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2549
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4785,
+        "pose": "parado"
+       },
+       {
+        "atMs": 5785,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9985,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3885
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 8785,
+      "revelaMs": 9985,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9985
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 58509,
+   "endMs": 64075,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Foi em 1865, na Finlândia. Celular veio mais de 100 anos depois.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-34/broll/nokia.jpg",
+       "credit": {
+        "title": "Nokianvirta 1",
+        "author": "kallerna",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Nokianvirta_1.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 64075,
+   "endMs": 67270,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Conexão perdida"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Modo avião"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Quase hacker"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Gênio digital!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 67270,
+   "endMs": 71081,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1427,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 68547,
+   "endMs": 71081,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4056,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4984,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5743,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6671,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7682,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8682,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9682,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10682,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11682,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12682,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12682,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13882,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 21685,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22685,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23685,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24685,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 25685,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 25685,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 26885,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 34160,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 34887,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35731,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 36521,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 37554,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 38554,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 39554,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 40554,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 41554,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 42554,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 42554,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 43754,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 51959,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 52959,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 53959,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 54959,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 55959,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 55959,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 57159,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 64775,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 65125,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 65475,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 65825,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 15076,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 27920,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 44704,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 58339,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 67100,
+   "volume": 0.18
+  }
+ ]
+}

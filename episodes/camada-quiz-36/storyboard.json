@@ -1,0 +1,1103 @@
+{
+ "slug": "camada-quiz-36",
+ "title": "CAMADA QUIZ #36: quem são estes líderes?",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 65792,
+ "audio": {
+  "narration": "episodes/camada-quiz-36/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-36/audio/captions.json",
+  "ambience": "episodes/camada-quiz-36/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7944,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 11944,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14044,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 19613,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 23613,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 25713,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 35775,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 39775,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 41875,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 49562,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 53562,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 55662,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 2220,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#36: quem sou eu?"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 2220,
+   "endMs": 14307,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5724,
+       9724
+      ],
+      "acertoMs": 10924
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5724,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6724,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10924,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.2484375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.234375,
+     "scale": 1,
+     "fromMs": 4824
+    },
+    {
+     "piece": "QuizPistas",
+     "props": {
+      "pistas": [
+       "Nasci na ilha da Córsega",
+       "Fui derrotado em Waterloo",
+       "Fui imperador da França"
+      ],
+      "resposta": "Napoleão",
+      "em": [
+       988,
+       2612,
+       4268
+      ],
+      "revelaMs": 10924,
+      "pergunta": "Quem sou eu?",
+      "valePontos": false
+     },
+     "x": 0.48,
+     "y": 0.58203125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10924
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 14307,
+   "endMs": 16607,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Napoleão",
+      "nota": "Napoleão Bonaparte virou imperador em 1804.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-36/broll/napoleao.jpg",
+       "credit": {
+        "title": "Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project",
+        "author": "Jacques-Louis David",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 16607,
+   "endMs": 26163,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3006,
+       7006
+      ],
+      "acertoMs": 8206
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Napoleão era muito baixinho",
+      "destaque": [
+       "baixinho"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1236
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3006,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4006,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8206,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2106
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7006,
+      "revelaMs": 8206,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8206
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 26163,
+   "endMs": 29600,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Ele tinha perto de 1 metro e 70. Era normal para a época.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-36/broll/napoleao2.jpg",
+       "credit": {
+        "title": "1801 Antoine-Jean Gros - Bonaparte on the Bridge at Arcole",
+        "author": "Antoine-Jean Gros",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:1801_Antoine-Jean_Gros_-_Bonaparte_on_the_Bridge_at_Arcole.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 29600,
+   "endMs": 41925,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6175,
+       10175
+      ],
+      "acertoMs": 11375
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6175,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7175,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11375,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.2484375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.234375,
+     "scale": 1,
+     "fromMs": 5275
+    },
+    {
+     "piece": "QuizPistas",
+     "props": {
+      "pistas": [
+       "Falava várias línguas",
+       "Tive um filho com Júlio César",
+       "Fui a última rainha do Egito"
+      ],
+      "resposta": "Cleópatra",
+      "em": [
+       1058,
+       2608,
+       4359
+      ],
+      "revelaMs": 11375,
+      "pergunta": "Quem sou eu?",
+      "valePontos": false
+     },
+     "x": 0.48,
+     "y": 0.58203125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11375
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 41925,
+   "endMs": 44152,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Cleópatra",
+      "nota": "E a família dela era de origem grega.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-36/broll/cleopatra.jpg",
+       "credit": {
+        "title": "Kleopatra-VII.-Altes-Museum-Berlin1",
+        "author": "Louis le Grand",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Kleopatra-VII.-Altes-Museum-Berlin1.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 44152,
+   "endMs": 56112,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5410,
+       9410
+      ],
+      "acertoMs": 10610
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Joana d’Arc comandou soldados ainda adolescente",
+      "destaque": [
+       "adolescente"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2517
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5410,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6410,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10610,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4510
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9410,
+      "revelaMs": 10610,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10610
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 56112,
+   "endMs": 58786,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Ela tinha uns 17 anos quando ajudou a salvar Orleans.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-36/broll/joana.jpg",
+       "credit": {
+        "title": "Joan of Arc miniature graded",
+        "author": "Autor desconhecido",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Joan_of_Arc_miniature_graded.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 58786,
+   "endMs": 61981,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Faltou à aula"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Passou raspando"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Quase historiador"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Mestre da história!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 61981,
+   "endMs": 65792,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1427,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 63258,
+   "endMs": 65792,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 3208,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4832,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6488,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7944,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 8944,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9944,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10944,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 11944,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 11944,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13144,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 19613,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 20613,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 21613,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22613,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 23613,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 23613,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 24813,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 30658,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 32208,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33959,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 35775,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 36775,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 37775,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 38775,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 39775,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 39775,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 40975,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 49562,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 50562,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 51562,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 52562,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 53562,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 53562,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 54762,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 59486,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 59836,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 60186,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 60536,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 14137,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 25993,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 41755,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 55942,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 61811,
+   "volume": 0.18
+  }
+ ]
+}

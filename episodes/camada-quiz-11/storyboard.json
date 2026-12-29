@@ -1,0 +1,1172 @@
+{
+ "slug": "camada-quiz-11",
+ "title": "CAMADA QUIZ #11: a Primeira Guerra Mundial",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 78134,
+ "audio": {
+  "narration": "episodes/camada-quiz-11/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-11/audio/captions.json",
+  "ambience": "episodes/camada-quiz-11/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 10869,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 15869,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 17969,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 27880,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 31880,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 33980,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 44066,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 49066,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 51166,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 60229,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 64229,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 66329,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 2432,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#11: a Primeira Guerra"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 2432,
+   "endMs": 18519,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       8437,
+       13437
+      ],
+      "acertoMs": 14637
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Em que ano começou a Primeira Guerra Mundial?",
+      "destaque": [
+       "ano"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 8437,
+        "pose": "parado"
+       },
+       {
+        "atMs": 10437,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 14637,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 7537
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "1904"
+       },
+       {
+        "texto": "1914"
+       },
+       {
+        "texto": "1922"
+       },
+       {
+        "texto": "1939"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       2376,
+       3759,
+       5238,
+       6706
+      ],
+      "suspenseMs": 13437,
+      "revelaMs": 14637,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 14637
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 18519,
+   "endMs": 22058,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "1914",
+      "nota": "O estopim foi o assassinato do arquiduque Francisco Ferdinando.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-11/broll/ferdinando.jpg",
+       "credit": {
+        "title": "Ferdinand Schmutzer - Franz Ferdinand von Österreich-Este, um 1914 (cropped)",
+        "author": "Ferdinand Schmutzer",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Ferdinand_Schmutzer_-_Franz_Ferdinand_von_%C3%96sterreich-Este%2C_um_1914_%28cropped%29.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 22058,
+   "endMs": 34430,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5822,
+       9822
+      ],
+      "acertoMs": 11022
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "No Natal de 1914, soldados inimigos pararam de lutar para festejar",
+      "destaque": [
+       "Natal",
+       "inimigos"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1256
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5822,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6822,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11022,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4922
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9822,
+      "revelaMs": 11022,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11022
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 34430,
+   "endMs": 37560,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Em partes da frente, eles trocaram presentes e cantaram juntos.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-11/broll/tregua.jpg",
+       "credit": {
+        "title": "Christmas Truce 1914 IWM Q 50719",
+        "author": "Harold Burge Robson",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Christmas_Truce_1914_IWM_Q_50719.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 37560,
+   "endMs": 51716,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6506,
+       11506
+      ],
+      "acertoMs": 12706
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Cher Ami virou herói na guerra. Que bicho ele era?",
+      "destaque": [
+       "bicho"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6506,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8506,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12706,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5606
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Cachorro"
+       },
+       {
+        "texto": "Cavalo"
+       },
+       {
+        "texto": "Burro"
+       },
+       {
+        "texto": "Pombo"
+       }
+      ],
+      "certa": 3,
+      "em": [
+       3495,
+       4295,
+       5043,
+       5685
+      ],
+      "suspenseMs": 11506,
+      "revelaMs": 12706,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12706
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 51716,
+   "endMs": 55487,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "D",
+      "texto": "Pombo",
+      "nota": "Mesmo ferido, ele entregou a mensagem que ajudou a salvar 194 soldados.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-11/broll/cherami.jpg",
+       "credit": {
+        "title": "Cher Ami cropped",
+        "author": "United States Signal Corps derivative work: T",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Cher_Ami_cropped.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 55487,
+   "endMs": 66779,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4742,
+       8742
+      ],
+      "acertoMs": 9942
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O Brasil ficou de fora da Primeira Guerra",
+      "destaque": [
+       "Brasil"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2560
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4742,
+        "pose": "parado"
+       },
+       {
+        "atMs": 5742,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9942,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3842
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 8742,
+      "revelaMs": 9942,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9942
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 66779,
+   "endMs": 71127,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Declarou guerra em 1917. Na foto, o presidente Venceslau Brás.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-11/broll/brasilguerra.jpg",
+       "credit": {
+        "title": "Venceslau Brás",
+        "author": "Governo do Brasil",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Venceslau_Br%C3%A1s.jpg"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 71127,
+   "endMs": 74322,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Recruta"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Soldado"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Sargento"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "General!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 74322,
+   "endMs": 78134,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1428,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 75600,
+   "endMs": 78134,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4808,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6191,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 7670,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 9138,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 10869,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 11869,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 12869,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 13869,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 14869,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 15869,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 15869,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 17069,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 27880,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 28880,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 29880,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 30880,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 31880,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 31880,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 33080,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 41055,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 41855,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 42603,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 43245,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 44066,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 45066,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 46066,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 47066,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 48066,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 49066,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 49066,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 50266,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 60229,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 61229,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 62229,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 63229,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 64229,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 64229,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 65429,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 71827,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 72177,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 72527,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 72877,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 18349,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 34260,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 51546,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 66609,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 74152,
+   "volume": 0.18
+  }
+ ]
+}

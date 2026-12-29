@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-23",
+ "title": "CAMADA QUIZ #23: mitos que todo mundo repete",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 67382,
+ "audio": {
+  "narration": "episodes/camada-quiz-23/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-23/audio/captions.json",
+  "ambience": "episodes/camada-quiz-23/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 8782,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 13782,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 15882,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 22117,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 26117,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 28217,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 35867,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 40867,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 42967,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 49647,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 53647,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 55747,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 2781,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#23: mitos"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 2781,
+   "endMs": 15932,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6001,
+       11001
+      ],
+      "acertoMs": 12201
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Na tourada, o que irrita o touro na capa vermelha?",
+      "destaque": [
+       "irrita"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6001,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8001,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12201,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5101
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "A cor"
+       },
+       {
+        "texto": "O movimento"
+       },
+       {
+        "texto": "O cheiro"
+       },
+       {
+        "texto": "O brilho"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       2916,
+       3568,
+       4465,
+       5191
+      ],
+      "suspenseMs": 11001,
+      "revelaMs": 12201,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12201
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 15932,
+   "endMs": 18148,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "O movimento",
+      "nota": "O touro nem enxerga o vermelho direito.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-23/broll/touro.jpg",
+       "credit": {
+        "title": "Matador",
+        "author": "No machine-readable author provided. Manuel G",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Matador.JPG"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 18148,
+   "endMs": 28667,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3969,
+       7969
+      ],
+      "acertoMs": 9169
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O peixinho dourado só tem 3 segundos de memória",
+      "destaque": [
+       "memória"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1267
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3969,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4969,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9169,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3069
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7969,
+      "revelaMs": 9169,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9169
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 28667,
+   "endMs": 30992,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Em testes, ele lembrou de coisas por 3 meses.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-23/broll/peixe.jpg",
+       "credit": {
+        "title": "Gold fish1",
+        "author": "לינה אבוגוש",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Gold_fish1.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 30992,
+   "endMs": 43017,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4875,
+       9875
+      ],
+      "acertoMs": 11075
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "De que cor é a pele do urso-polar?",
+      "destaque": [
+       "pele"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4875,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6875,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11075,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 3975
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Branca"
+       },
+       {
+        "texto": "Rosa"
+       },
+       {
+        "texto": "Azul"
+       },
+       {
+        "texto": "Preta"
+       }
+      ],
+      "certa": 3,
+      "em": [
+       2075,
+       2749,
+       3412,
+       4075
+      ],
+      "suspenseMs": 9875,
+      "revelaMs": 11075,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11075
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 43017,
+   "endMs": 44969,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "D",
+      "texto": "Preta",
+      "nota": "E o pelo não é branco: é transparente.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-23/broll/urso.jpg",
+       "credit": {
+        "title": "Polar Bear - Alaska (cropped)",
+        "author": "Alan Wilson",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Polar_Bear_-_Alaska_%28cropped%29.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 44969,
+   "endMs": 56197,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4678,
+       8678
+      ],
+      "acertoMs": 9878
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O arco-íris pode ser um círculo inteiro",
+      "destaque": [
+       "círculo"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2559
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4678,
+        "pose": "parado"
+       },
+       {
+        "atMs": 5678,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9878,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3778
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 8678,
+      "revelaMs": 9878,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9878
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 56197,
+   "endMs": 60376,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Do chão, a gente só vê metade. De um avião, dá para ver inteiro.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-23/broll/arcoiris.jpg",
+       "credit": {
+        "title": "Double-alaskan-rainbow",
+        "author": "Eric Rolph at English Wikipedia",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 2.5",
+        "url": "https://commons.wikimedia.org/wiki/File:Double-alaskan-rainbow.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 60376,
+   "endMs": 63571,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Distraído"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Curioso"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Sabichão"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Enciclopédia!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 63571,
+   "endMs": 67382,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1427,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 64848,
+   "endMs": 67382,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5697,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6349,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 7246,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 7972,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 8782,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 9782,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10782,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11782,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 12782,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 13782,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 13782,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 14982,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 22117,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23117,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24117,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 25117,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 26117,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 26117,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 27317,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33067,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33741,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 34404,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35067,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 35867,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 36867,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 37867,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 38867,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 39867,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 40867,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 40867,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 42067,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 49647,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 50647,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 51647,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 52647,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 53647,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 53647,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 54847,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 61076,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 61426,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 61776,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 62126,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 15762,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 28497,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 42847,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 56027,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 63401,
+   "volume": 0.18
+  }
+ ]
+}

@@ -113,7 +113,7 @@ if (sb.captionStyle === "falado" && sb.texts.some((t) => t.position === "top")) 
 const dur = (s: DocSceneSpec) => s.endMs - s.startMs;
 for (const s of sb.scenes) {
   if (dur(s) < (s.enter ? 700 : 1000)) errors.push(`cena ${s.id}: ${s1(dur(s))}, menos que a passagem entre cenas permite (mín. 1 s)`);
-  else if (dur(s) > 13_000) warnings.push(`cena ${s.id}: ${s1(dur(s))} na mesma imagem (máx. 13 s, e com o texto mudando)`);
+  else if (dur(s) > 13_000 && sb.badge !== "QUIZ") warnings.push(`cena ${s.id}: ${s1(dur(s))} na mesma imagem (máx. 13 s, e com o texto mudando)`);
   else if (dur(s) > 6500 && s.sceneType !== "motion" && !sb.texts.some((t) => t.startMs > s.startMs + 1200 && t.startMs < s.endMs - 800)) warnings.push(`cena ${s.id}: ${s1(dur(s))} sem nenhuma mudança de texto; corte a cena ou troque o texto no meio`);
   if (s.sceneType === "maquette") {
     const [a, b] = [s.camera[0], s.camera[s.camera.length - 1]];
@@ -170,15 +170,17 @@ for (const s of sb.scenes)
 
 // 5) Short: legenda queimada, ritmo, inventário e enquadramento da maquete em 720×1280
 if (vertical) {
-  if (!sb.burnedCaptions) errors.push('Short sem legenda: use "burnedCaptions": true');
-  if (!sb.arco) errors.push('Short sem "arco" (skill camada-extra-roteiro)');
+  const quiz = sb.badge === "QUIZ"; // pergunta e alternativas já estão escritas na tela; a legenda cobriria as opções (docs/quiz.md)
+  if (!sb.burnedCaptions && !quiz) errors.push('Short sem legenda: use "burnedCaptions": true');
+  if (quiz && !pecasUsadas(sb).includes("QuizTimer")) errors.push("Short de quiz sem QuizTimer");
+  if (!sb.arco && !quiz) errors.push('Short sem "arco" (skill camada-extra-roteiro)');
   if (!sb.bgm && !sb.bgmParts?.length) warnings.push('Short sem trilha: ponha "bgm" ou "bgmParts"');
-  const teto = sb.badge === "NOTICIA" ? 90_000 : 75_000; // o Short jornalístico vai de 70 a 90 s
+  const teto = quiz ? 180_000 : sb.badge === "NOTICIA" ? 90_000 : 75_000; // o Short jornalístico vai de 70 a 90 s; o quiz só tem o limite do YouTube (3 min)
   if (sb.durationMs > teto || sb.durationMs < 20_000) errors.push(`Short com ${s1(sb.durationMs)}; o limite é 20–${teto / 1000} s`);
-  else if (sb.badge !== "NOTICIA" && sb.durationMs > 60_000) warnings.push(`Short com ${s1(sb.durationMs)}; a meta é 30–50 s`);
-  if (sb.durationMs / sb.scenes.length > 4500) warnings.push(`cenas longas para Short (média ${s1(sb.durationMs / sb.scenes.length)}); a meta é ~3–3,5 s`);
+  else if (sb.badge !== "NOTICIA" && !quiz && sb.durationMs > 60_000) warnings.push(`Short com ${s1(sb.durationMs)}; a meta é 30–50 s`);
+  if (!quiz && sb.durationMs / sb.scenes.length > 4500) warnings.push(`cenas longas para Short (média ${s1(sb.durationMs / sb.scenes.length)}); a meta é ~3–3,5 s`);
   for (const s of sb.scenes) if (["title_card", "sheet", "flyover"].includes(s.sceneType)) errors.push(`cena ${s.id}: na vertical, use só photo, portrait, page, globe, maquette e motion (${s.sceneType} é do vídeo longo)`);
-  if (!sb.scenes.some((s) => s.sceneType === "photo" || s.sceneType === "portrait" || s.sceneType === "page")) (pct("motion") >= 60 ? warnings : errors).push(`Short sem nenhuma foto real: a prova é parte do estilo${pct("motion") >= 60 ? " (aceito em Short de motion graphics, se os fatos estiverem conferidos)" : ""}`);
+  if (!quiz && !sb.scenes.some((s) => s.sceneType === "photo" || s.sceneType === "portrait" || s.sceneType === "page")) (pct("motion") >= 60 ? warnings : errors).push(`Short sem nenhuma foto real: a prova é parte do estilo${pct("motion") >= 60 ? " (aceito em Short de motion graphics, se os fatos estiverem conferidos)" : ""}`);
   if (sb.layers.already || sb.layers.lightAt.length) errors.push("a pilha de camadas é do vídeo longo; no Short, tire layers");
 
   // o que o inventário não achou não pode virar cena sem plano B

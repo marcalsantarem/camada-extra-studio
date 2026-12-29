@@ -275,7 +275,7 @@ export const Documental = z
     /** quando true, som_documental.py deriva SFX automáticos das transições e peças (com prioridade e anti-repetição). */
     autoSounds: z.boolean().default(false),
     fps: z.literal(30).default(30),
-    badge: z.enum(["HISTORIA", "CIENCIA", "MISTERIOS", "NOTICIA"]),
+    badge: z.enum(["HISTORIA", "CIENCIA", "MISTERIOS", "NOTICIA", "QUIZ"]),
     arco: z.enum(ARCOS).optional(),
     durationMs: Ms,
     audio: z.object({

@@ -18,6 +18,7 @@ Variáveis (.env): TTS_PROVIDER, EDGE_TTS_VOICE, EDGE_TTS_RATE, EDGE_TTS_PITCH, 
 
 Uso:
   python3 scripts/audio_pipeline.py <slug> [--provider edge_tts] [--lead-in-ms 250]
+  Silêncio de propósito (timer de quiz): escreva [pausa 6] ou [pausa 1.2] no narration.txt, em segundos.
   python3 scripts/audio_pipeline.py <slug> --duracao 30   # ajusta a velocidade da fala para o vídeo fechar em ~30s
 --duracao: duração-alvo do VÍDEO em segundos (a fala fica ~0,5s mais curta, para o respiro final).
   edge_tts: regera a voz na velocidade calculada (até 4 tentativas, faixa -20% a +40%).
@@ -128,6 +129,44 @@ def loudnorm(src: Path, dst: Path, lead_in_ms: int = 0) -> None:
         f":measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true"
     )
     run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-i", str(src), "-af", af, "-ar", "44100", "-ac", "2", "-b:a", "192k", str(dst)])
+
+
+PAUSA = re.compile(r"\[pausa\s+(\d+(?:[.,]\d+)?)\]", re.I)
+
+
+def separa_pausas(texto: str) -> tuple[str, list[tuple[int, int]]]:
+    """Tira os [pausa N] do texto e devolve (texto limpo, [(quantas palavras vêm antes, ms)])."""
+    limpo: list[str] = []
+    pausas: list[tuple[int, int]] = []
+    fim = 0
+    for m in PAUSA.finditer(texto):
+        limpo += texto[fim: m.start()].split()
+        pausas.append((len(limpo), round(float(m.group(1).replace(",", ".")) * 1000)))
+        fim = m.end()
+    return " ".join(limpo + texto[fim:].split()), pausas
+
+
+def insere_pausas(raw: Path, words: list[Word], pausas: list[tuple[int, int]], td: Path) -> list[Word]:
+    """Deixa o respiro entre duas palavras com exatamente N ms (estica com silêncio ou corta o meio) e acerta as legendas seguintes."""
+    fim_ms, cortes, antes = duration_ms(raw), [], 0
+    for alvo, ms in pausas:
+        i = conta = 0
+        while i < len(words) and conta < alvo:  # um token pode juntar duas palavras ("Em 1906")
+            conta += len(words[i].text.split())
+            i += 1
+        a = words[i - 1].end_ms if i else 0
+        b = words[i].start_ms if i < len(words) else fim_ms
+        cortes.append((i, (a + max(a, b)) // 2, ms - max(0, b - a)))  # positivo: falta silêncio; negativo: sobra
+    partes, filtros = [], []
+    for k, (_, em, ms) in enumerate([*cortes, (None, fim_ms, 0)]):
+        corta = max(0, -ms) / 2
+        filtros.append(f"[0:a]atrim={antes / 1000}:{(em - corta) / 1000},asetpts=PTS-STARTPTS" + (f",apad=pad_dur={ms / 1000}" if ms > 0 else "") + f"[p{k}]")
+        partes.append(f"[p{k}]")
+        antes = em + corta
+    out = td / "pausas.wav"
+    run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-i", str(raw), "-filter_complex", ";".join(filtros) + f";{''.join(partes)}concat=n={len(partes)}:v=0:a=1[a]", "-map", "[a]", str(out)])
+    shutil.move(out, raw.with_suffix(".wav"))
+    return [Word(w.text, w.start_ms + d, w.end_ms + d, w.confidence) for n, w in enumerate(words) for d in [sum(ms for i, _, ms in cortes if n >= i)]]
 
 
 def measure_lufs(path: Path) -> float:
@@ -383,14 +422,14 @@ def main() -> int:
     text_path = ep / "narration.txt"
     if not text_path.exists():
         sys.exit(f"Não achei {text_path.relative_to(ROOT)} (só o texto falado, sem marcações).")
-    text = " ".join(text_path.read_text(encoding="utf-8").split())
+    text, pausas = separa_pausas(text_path.read_text(encoding="utf-8"))
     audio_dir = ep / "audio"
     audio_dir.mkdir(parents=True, exist_ok=True)
 
     log(f"Narração '{args.slug}' via {provider} ({len(text.split())} palavras)")
     with tempfile.TemporaryDirectory() as td:
         raw = Path(td) / "raw.mp3"
-        target = (args.duracao * 1000 - 500 - args.lead_in_ms) if args.duracao else None
+        target = (args.duracao * 1000 - 500 - args.lead_in_ms - sum(ms for _, ms in pausas)) if args.duracao else None
         if provider == "edge_tts":
             words = tts_edge(text, raw, env)
             if target:
@@ -405,6 +444,9 @@ def main() -> int:
             words = tts_openai(text, raw, env)
         if target and provider != "edge_tts":
             words = fit_atempo(raw, words, target, Path(td))
+        if pausas and provider != "local_file":  # a gravação própria já traz os silêncios dela
+            words = insere_pausas(raw, words, pausas, Path(td))
+            raw = raw.with_suffix(".wav")
 
         out_mp3 = audio_dir / "narration.mp3"
         loudnorm(raw, out_mp3, args.lead_in_ms)

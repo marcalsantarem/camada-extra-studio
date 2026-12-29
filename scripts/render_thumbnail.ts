@@ -27,6 +27,18 @@ const opt = (n: string) => {
 };
 
 const thumbPath = `episodes/${slug}/thumbnail.json`;
+const bruto = JSON.parse(readFileSync(resolve(ROOT, thumbPath), "utf8"));
+if (bruto.serie === "quiz") {
+  // capa de série (docs/quiz.md): não segue o schema das capas de foto; cada variante só escolhe o estilo de QuizCapa
+  mkdirSync(resolve(ROOT, "out/thumbs", slug), { recursive: true });
+  for (const v of bruto.variants as { id: string; estilo: string }[]) {
+    if (opt("--variant") && opt("--variant") !== v.id) continue;
+    const saida = `out/thumbs/${slug}/${v.id}_9x16.jpg`, exe = process.env.REMOTION_BROWSER_EXECUTABLE;
+    execFileSync("npx", ["remotion", "still", "src/index.ts", "QuizCapa", saida, "--image-format=jpeg", "--jpeg-quality=95", "--log=error", `--props=${JSON.stringify({ numero: bruto.numero, frase: bruto.frase, estilo: v.estilo })}`, ...(exe ? [`--browser-executable=${exe}`] : [])], { stdio: "inherit", cwd: ROOT });
+    console.log(`✔ ${v.id} → ${saida}`);
+  }
+  process.exit(0);
+}
 const parsed = ThumbnailFile.safeParse(JSON.parse(readFileSync(resolve(ROOT, thumbPath), "utf8")));
 if (!parsed.success) {
   console.error("✖ thumbnail.json inválido:");

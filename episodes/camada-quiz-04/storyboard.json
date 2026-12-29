@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-04",
+ "title": "CAMADA QUIZ #4: você conhece o Brasil?",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 72453,
+ "audio": {
+  "narration": "episodes/camada-quiz-04/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-04/audio/captions.json",
+  "ambience": "episodes/camada-quiz-04/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7182,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12182,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14282,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 21999,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 25999,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 28099,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 39603,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 44603,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 46703,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 55088,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 59088,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 61188,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1658,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#4: o Brasil"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1658,
+   "endMs": 14832,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5524,
+       10524
+      ],
+      "acertoMs": 11724
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual foi a primeira capital do Brasil?",
+      "destaque": [
+       "primeira"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5524,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7524,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11724,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4624
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Rio de Janeiro"
+       },
+       {
+        "texto": "Brasília"
+       },
+       {
+        "texto": "Salvador"
+       },
+       {
+        "texto": "São Paulo"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       2058,
+       3028,
+       3797,
+       4576
+      ],
+      "suspenseMs": 10524,
+      "revelaMs": 11724,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11724
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 14832,
+   "endMs": 18413,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "Salvador",
+      "nota": "Foi a capital por mais de 200 anos, de 1549 a 1763.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-04/broll/salvador.jpg",
+       "credit": {
+        "title": "Centro Histórico Salvador Vista Aérea 2021-0933",
+        "author": "Paul R. Burley",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Centro_Hist%C3%B3rico_Salvador_Vista_A%C3%A9rea_2021-0933.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 18413,
+   "endMs": 28549,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3586,
+       7586
+      ],
+      "acertoMs": 8786
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Santos Dumont inventou o relógio de pulso",
+      "destaque": [
+       "relógio"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1245
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3586,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4586,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8786,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2686
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7586,
+      "revelaMs": 8786,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8786
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 28549,
+   "endMs": 33109,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Já existia. Ele ajudou a espalhar a moda, com um Cartier de 1904.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-04/broll/dumont.jpg",
+       "credit": {
+        "title": "Alberto Santos-Dumont b Meurisse 1922",
+        "author": "Agence Meurisse",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Alberto_Santos-Dumont_b_Meurisse_1922.jpg"
+       },
+       "x": 0.5,
+       "y": 0.2,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 33109,
+   "endMs": 47253,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6494,
+       11494
+      ],
+      "acertoMs": 12694
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Em que estado fica o ponto mais alto do Brasil?",
+      "destaque": [
+       "alto"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6494,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8494,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12694,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5594
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Minas Gerais"
+       },
+       {
+        "texto": "Amazonas"
+       },
+       {
+        "texto": "Rio de Janeiro"
+       },
+       {
+        "texto": "Santa Catarina"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       2467,
+       3469,
+       4322,
+       5292
+      ],
+      "suspenseMs": 11494,
+      "revelaMs": 12694,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12694
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 47253,
+   "endMs": 49732,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "Amazonas",
+      "nota": "É o Pico da Neblina, com quase 3 mil metros.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-04/broll/neblina.jpg",
+       "credit": {
+        "title": "Pico da Neblina (FAB)",
+        "author": "Força Aérea Brasileira",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Pico_da_Neblina_%28FAB%29.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 49732,
+   "endMs": 61638,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5356,
+       9356
+      ],
+      "acertoMs": 10556
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O Rio de Janeiro já foi a capital do Império Português",
+      "destaque": [
+       "Português"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2527
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5356,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6356,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10556,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4456
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9356,
+      "revelaMs": 10556,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10556
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 61638,
+   "endMs": 65446,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Em 1808, a corte fugiu de Napoleão e veio governar daqui.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-04/broll/corte.jpg",
+       "credit": {
+        "title": "Chegada da Corte 1808",
+        "author": "Miranda Júnior",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Chegada_da_Corte_1808.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 65446,
+   "endMs": 68641,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Turista"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Já tem visto"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Brasileiro raiz"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Patrimônio!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 68641,
+   "endMs": 72453,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1427,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 69918,
+   "endMs": 72453,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 3716,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4686,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5455,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6234,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7182,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8182,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9182,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10182,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11182,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12182,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12182,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13382,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 21999,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22999,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23999,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24999,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 25999,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 25999,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 27199,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35576,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 36578,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 37431,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 38401,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 39603,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 40603,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 41603,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 42603,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 43603,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 44603,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 44603,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 45803,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 55088,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 56088,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 57088,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 58088,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 59088,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 59088,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 60288,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 66146,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 66496,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 66846,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 67196,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 14662,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 28379,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 47083,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 61468,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 68471,
+   "volume": 0.18
+  }
+ ]
+}

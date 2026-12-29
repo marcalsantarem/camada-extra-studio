@@ -1,0 +1,1172 @@
+{
+ "slug": "camada-quiz-03",
+ "title": "CAMADA QUIZ #3: você entende de natureza?",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 68695,
+ "audio": {
+  "narration": "episodes/camada-quiz-03/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-03/audio/captions.json",
+  "ambience": "episodes/camada-quiz-03/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7045,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12045,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14145,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 20518,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 24518,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 26618,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 36598,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 41598,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 43698,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 51372,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 55372,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 57472,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1796,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#3: a natureza"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1796,
+   "endMs": 14419,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5249,
+       10249
+      ],
+      "acertoMs": 11449
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual destes animais tem três corações?",
+      "destaque": [
+       "três"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5249,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7249,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11449,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4349
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Tubarão"
+       },
+       {
+        "texto": "Baleia"
+       },
+       {
+        "texto": "Golfinho"
+       },
+       {
+        "texto": "Polvo"
+       }
+      ],
+      "certa": 3,
+      "em": [
+       2365,
+       3028,
+       3649,
+       4428
+      ],
+      "suspenseMs": 10249,
+      "revelaMs": 11449,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11449
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 14419,
+   "endMs": 16719,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "D",
+      "texto": "Polvo",
+      "nota": "Dois só para as brânquias e um para o resto do corpo.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-03/broll/polvo.jpg",
+       "credit": {
+        "title": "Octopus2",
+        "author": "albert kok",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Octopus2.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 16719,
+   "endMs": 27068,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3799,
+       7799
+      ],
+      "acertoMs": 8999
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Um raio nunca cai duas vezes no mesmo lugar",
+      "destaque": [
+       "duas"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1246
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3799,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4799,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8999,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2899
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7799,
+      "revelaMs": 8999,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8999
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 27068,
+   "endMs": 29986,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "O Empire State, em Nova York, leva mais de 20 por ano.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-03/broll/raio.jpg",
+       "credit": {
+        "title": "Port and lighthouse overnight storm with lightning in Port-la-Nouvelle",
+        "author": "Maxime Raynal",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 29986,
+   "endMs": 43759,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6612,
+       11612
+      ],
+      "acertoMs": 12812
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Para a ciência, qual destas frutas é uma baga, como a uva?",
+      "destaque": [
+       "baga"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6612,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8612,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12812,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5712
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Banana"
+       },
+       {
+        "texto": "Morango"
+       },
+       {
+        "texto": "Framboesa"
+       },
+       {
+        "texto": "Amora"
+       }
+      ],
+      "certa": 0,
+      "em": [
+       3452,
+       4189,
+       4895,
+       5823
+      ],
+      "suspenseMs": 11612,
+      "revelaMs": 12812,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12812
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 43759,
+   "endMs": 46059,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "A",
+      "texto": "Banana",
+      "nota": "E o morango, que parece uma, não é.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-03/broll/banana.jpg",
+       "credit": {
+        "title": "Bananas",
+        "author": "Steve Hopson",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 2.5",
+        "url": "https://commons.wikimedia.org/wiki/File:Bananas.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 46059,
+   "endMs": 57922,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5313,
+       9313
+      ],
+      "acertoMs": 10513
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Existem mais árvores na Terra do que estrelas na Via Láctea",
+      "destaque": [
+       "árvores",
+       "estrelas"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2389
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5313,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6313,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10513,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4413
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9313,
+      "revelaMs": 10513,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10513
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 57922,
+   "endMs": 61688,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "3 trilhões de árvores, contra até 400 bilhões de estrelas.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-03/broll/floresta.jpg",
+       "credit": {
+        "title": "Aerial view of the Amazon Rainforest",
+        "author": "lubasi",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Amazon_Rainforest.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 61688,
+   "endMs": 64883,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Espécie ameaçada"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Em evolução"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Predador"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Topo da cadeia!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 64883,
+   "endMs": 68695,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1427,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 66160,
+   "endMs": 68695,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4161,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4824,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5445,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6224,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7045,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8045,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9045,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10045,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11045,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12045,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12045,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13245,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 20518,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 21518,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22518,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23518,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 24518,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 24518,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 25718,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 33438,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 34175,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 34881,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 35809,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 36598,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 37598,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 38598,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 39598,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 40598,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 41598,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 41598,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 42798,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 51372,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 52372,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 53372,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 54372,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 55372,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 55372,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 56572,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 62388,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 62738,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 63088,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 63438,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 14249,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 26898,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 43589,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 57752,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 64713,
+   "volume": 0.18
+  }
+ ]
+}

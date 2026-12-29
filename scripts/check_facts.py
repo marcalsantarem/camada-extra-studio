@@ -241,7 +241,7 @@ def main() -> int:
     descobertos: list[str] = []
     narr = ep / "narration.txt"
     if narr.exists():
-        falado = por_extenso(narr.read_text(encoding="utf-8"))
+        falado = por_extenso(re.sub(r"\[pausa [\d.,]+\]", " ", narr.read_text(encoding="utf-8")))
         base = norm(por_extenso(" ".join(f.get("afirmacao", "") + " " + f.get("trecho", "") for f in fatos)))
         for n in sorted(set(numeros(falado))):
             if n in ("0", "1"):  # ruído ("um zero", dígitos soletrados)
