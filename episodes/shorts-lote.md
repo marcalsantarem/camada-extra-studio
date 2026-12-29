@@ -53,9 +53,9 @@ Etapas: roteiro → voz → montagem (`episodes/<longo>/build_shorts.py`) → re
 | 2027-02-22 21:30 | guerra-da-lagosta-canguru | ok | ok | ok | ok | https://youtu.be/lCopc8pROUo 2027-02-22 21:30 | enviado |
 | 2027-02-23 21:30 | guerra-da-lagosta-emprestado | ok | ok | ok | ok | https://youtu.be/tr8Asm6nBKo 2027-02-23 21:30 | enviado |
 | 2027-02-24 21:30 | pokemon-escondido-caminhao | ok | ok | ok | ok | https://youtu.be/Ul-SIn-kpHA 2027-02-24 21:30 | enviado |
-| 2027-02-25 21:30 | pokemon-escondido-missingno | ok | ok | – | ok | –  | – |
-| 2027-02-26 21:30 | jules-rimet-pickles | ok | ok | – | ok | –  | – |
-| 2027-02-27 21:30 | jules-rimet-broa | ok | ok | – | ok | –  | – |
+| 2027-02-25 21:30 | pokemon-escondido-missingno | ok | ok | ok | ok | https://youtu.be/IJcEeVpVBhk 2027-02-25 21:30 | enviado |
+| 2027-02-26 21:30 | jules-rimet-pickles | ok | ok | ok | ok | https://youtu.be/Ei3ujnV0g2o 2027-02-26 21:30 | enviado |
+| 2027-02-27 21:30 | jules-rimet-broa | ok | ok | ok | ok | https://youtu.be/3DjaF2yJs2g 2027-02-27 21:30 | enviado |
 | 2027-03-01 21:30 | muro-de-berlim-piquenique | ok | ok | – | ok | –  | – |
 | 2027-03-02 21:30 | muro-de-berlim-casal | ok | ok | – | ok | –  | – |
 | 2027-03-03 21:30 | stuxnet-casamento | ok | ok | – | ok | –  | – |
