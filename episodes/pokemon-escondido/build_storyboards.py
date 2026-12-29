@@ -98,7 +98,7 @@ c.so += [S("impacto", .1), S("clique", 3.0), S("toque", 7.8), S("impacto", 8.9),
 c.salva()
 
 # 5 ================================================================ alguém viu
-c = Cap(5, 53.8, dict(already=4))
+c = Cap(5, 53.8, dict(already=4, alreadyPaid=[1]))
 fl(c, "chegam", 2.7, "j_turma")
 cena(c, "devagar", 4.4, [1.5, 1.6, 4.8], [.2, 1.4, 3.9], [0, .95, -.2], [*salam("#6E5A7A"), *prat(0, -.9, 3.0, 3, 8, 1.0)], PM, SALA)
 seq(c, ("velho", 6.8, "gb2", *A1)); fl(c, "defeitos", 10.2, "g_anda")
