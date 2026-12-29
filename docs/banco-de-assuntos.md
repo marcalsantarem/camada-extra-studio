@@ -36,7 +36,7 @@ Só entram aqui assuntos **aprovados pelo dono do canal**. Sugestões não aprov
 | 21 | Césio-137: o pó azul que contaminou Goiânia | Agendado: https://youtu.be/WnyTJHPD_fM | Ter 09/02/2027 |
 | 22 | Tetris: o jogo que saiu da União Soviética | Agendado: https://youtu.be/Wu3cbNtSbJ0 | Qui 11/02/2027 |
 | 23 | A tumba que a China não abre | Agendado: https://youtu.be/MZT0eWbqhgw | Sáb 13/02/2027 |
-| 24 | O jogo que a Atari enterrou no deserto | Aprovado, na fila de produção | Qui 18/02/2027 |
+| 24 | O jogo que a Atari enterrou no deserto | Agendado: https://youtu.be/tjGGAeXtdI0 | Qui 18/02/2027 |
 | 25 | A guerra da lagosta: Brasil x França | Aprovado, na fila de produção | Ter 23/02/2027 |
 | 26 | O Pokémon escondido que ninguém devia achar | Aprovado, na fila de produção | Qui 25/02/2027 |
 | 27 | O Muro de Berlim caiu por engano | Aprovado, na fila de produção | Ter 02/03/2027 |
@@ -279,7 +279,7 @@ Só depois de aprovado. Incluir uma linha no Resumo e uma ficha:
 ```
 
 ### 24. O jogo que a Atari enterrou no deserto
-- **Situação:** Aprovado
+- **Situação:** Agendado
 - **Data:** Qui 18/02/2027, 12:00 (`assunto`: games)
 - **Gancho:** O jogo do E.T. foi parar num aterro. Parecia lenda, até a escavação de 2014.
 - **Checagem inicial:** Cerca de 1.300 cartuchos recuperados em 2014 (The Henry Ford). A Atari confirmou cerca de 700 mil enterrados.
