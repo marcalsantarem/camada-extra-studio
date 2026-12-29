@@ -347,7 +347,7 @@
      "piece": "Contador",
      "props": {
       "valor": 2600000,
-      "rotulo": "dólares e perdão",
+      "rotulo": "dólares",
       "durMs": 2000
      },
      "x": 0.5,
@@ -2740,9 +2740,9 @@
     {
      "piece": "Trecho",
      "props": {
-      "antes": "Rembrandt, Vermeer, Manet, Degas...",
-      "frase": "quanto cada um valeria no mercado clandestino",
-      "depois": "lista achada com o jornal de 1990",
+      "antes": "Rembrandt, Vermeer, Manet, Degas:",
+      "frase": "quanto cada um valeria no mercado clandestino.",
+      "depois": "A lista estava junto do jornal de 1990.",
       "marcaMs": 1500,
       "largura": 900,
       "corpo": 40
@@ -3051,7 +3051,7 @@
    "id": "fbi",
    "sceneType": "maquette",
    "startMs": 64100,
-   "endMs": 70400,
+   "endMs": 68300,
    "camera": [
     {
      "atMs": 63800,
@@ -3067,7 +3067,7 @@
      ]
     },
     {
-     "atMs": 70700,
+     "atMs": 68600,
      "position": [
       0.1,
       1.45,
@@ -3112,13 +3112,13 @@
     {
      "type": "block",
      "size": [
-      0.1275,
-      0.9520000000000001,
-      0.323
+      0.14625,
+      1.092,
+      0.3705
      ],
      "position": [
       0,
-      0.49600000000000005,
+      0.5660000000000001,
       -0.2
      ],
      "color": "#17181C",
@@ -3127,13 +3127,13 @@
     {
      "type": "block",
      "size": [
-      0.1955,
+      0.22425,
       0,
       0
      ],
      "position": [
       0,
-      1.1420000000000001,
+      1.307,
       -0.2
      ],
      "color": "#F0C6A6",
@@ -3142,14 +3142,14 @@
     {
      "type": "block",
      "size": [
-      0.20059999999999997,
+      0.23009999999999997,
       0,
       0
      ],
      "position": [
       0,
-      1.1929999999999998,
-      -0.24250000000000002
+      1.3655,
+      -0.24875000000000003
      ],
      "color": "#2E2119",
      "shape": "sphere"
@@ -3157,14 +3157,14 @@
     {
      "type": "block",
      "size": [
-      0.023799999999999998,
+      0.0273,
       0,
       0
      ],
      "position": [
-      -0.0714,
-      1.1675,
-      -0.016400000000000026
+      -0.0819,
+      1.3362500000000002,
+      0.01059999999999997
      ],
      "color": "#17181C",
      "shape": "sphere"
@@ -3172,14 +3172,14 @@
     {
      "type": "block",
      "size": [
-      0.023799999999999998,
+      0.0273,
       0,
       0
      ],
      "position": [
-      0.0714,
-      1.1675,
-      -0.016400000000000026
+      0.0819,
+      1.3362500000000002,
+      0.01059999999999997
      ],
      "color": "#17181C",
      "shape": "sphere"
@@ -3187,60 +3187,30 @@
     {
      "type": "block",
      "size": [
-      0.204,
-      0.34,
+      0.23399999999999999,
+      0.39,
       0.03
      ],
      "position": [
       0,
-      0.734,
-      0.012499999999999983
+      0.839,
+      0.04374999999999998
      ],
      "color": "#F2EFE8"
     },
     {
      "type": "block",
      "size": [
-      0.068,
-      0.34,
+      0.078,
+      0.39,
       0.03
      ],
      "position": [
       0,
-      0.717,
-      0.038000000000000006
+      0.8195,
+      0.07300000000000001
      ],
      "color": "#8E2A32"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.02,
-      0.16,
-      0.02
-     ],
-     "position": [
-      -0.16,
-      1.05,
-      0.45
-     ],
-     "color": "#C9CCD2",
-     "shape": "cylinder"
-    },
-    {
-     "type": "block",
-     "size": [
-      0.02,
-      0.16,
-      0.02
-     ],
-     "position": [
-      0.16,
-      1.05,
-      0.45
-     ],
-     "color": "#C9CCD2",
-     "shape": "cylinder"
     },
     {
      "type": "panel",
@@ -3283,6 +3253,31 @@
    "reconstruction": true,
    "fov": 31,
    "blur": 1.1
+  },
+  {
+   "id": "retrato",
+   "sceneType": "photo",
+   "startMs": 68300,
+   "endMs": 70400,
+   "image": "episodes/roubo-gardner-c08/broll/retrato.jpg",
+   "credit": {
+    "title": "Sketches of Suspects, Isabella Stewart Gardner Museum Theft",
+    "author": "FBI",
+    "source": "Wikimedia Commons",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Sketches_of_Suspects_Isabella_Stewart_Gardner_Museum_Theft.jpg"
+   },
+   "from": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.05
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1.15
+   },
+   "look": "natural"
   },
   {
    "id": "mortos",
@@ -3394,8 +3389,8 @@
   {
    "startMs": 41300,
    "endMs": 44700,
-   "text": "A viúva de um amigo",
-   "size": 50
+   "text": "A viúva contou",
+   "size": 52
   },
   {
    "startMs": 46100,
@@ -3418,7 +3413,7 @@
   {
    "startMs": 58700,
    "endMs": 60800,
-   "text": "“Nunca tive”",
+   "text": "“Nunca tive os quadros”",
    "size": 54
   },
   {

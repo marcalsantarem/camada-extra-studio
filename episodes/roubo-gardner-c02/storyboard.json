@@ -38,13 +38,13 @@
    },
    "from": {
     "x": 0.5,
-    "y": 0.28,
-    "scale": 1.1
+    "y": 0.15,
+    "scale": 1.0
    },
    "to": {
     "x": 0.5,
-    "y": 0.28,
-    "scale": 1.25
+    "y": 0.15,
+    "scale": 1.12
    },
    "look": "natural"
   },
@@ -1117,16 +1117,79 @@
    "background": "escuro",
    "layers": [
     {
-     "piece": "Gente",
+     "piece": "FotoImpressa",
      "props": {
-      "total": 34,
-      "acesos": 34,
-      "colunas": 17,
-      "durMs": 1600
+      "largura": 330,
+      "altura": 390,
+      "presa": "nada",
+      "children": {
+       "$": "foto",
+       "src": "episodes/roubo-gardner-c02/broll/vermA.jpg",
+       "credit": {
+        "title": "Young Woman with a Water Pitcher",
+        "author": "Johannes Vermeer",
+        "source": "The Met",
+        "license": "Domínio público",
+        "url": "https://www.metmuseum.org/art/collection/search/437881"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.24,
+     "y": 0.43,
+     "scale": 1
+    },
+    {
+     "piece": "FotoImpressa",
+     "props": {
+      "largura": 330,
+      "altura": 390,
+      "presa": "nada",
+      "children": {
+       "$": "foto",
+       "src": "episodes/roubo-gardner-c02/broll/concerto.jpg",
+       "credit": {
+        "title": "The Concert",
+        "author": "Johannes Vermeer",
+        "source": "Wikimedia Commons",
+        "license": "Domínio público",
+        "url": "https://commons.wikimedia.org/wiki/File:Vermeer_The_concert.JPG"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
      },
      "x": 0.5,
-     "y": 0.44,
-     "scale": 0.9
+     "y": 0.43,
+     "scale": 1
+    },
+    {
+     "piece": "FotoImpressa",
+     "props": {
+      "largura": 330,
+      "altura": 390,
+      "presa": "nada",
+      "children": {
+       "$": "foto",
+       "src": "episodes/roubo-gardner-c02/broll/vermB.jpg",
+       "credit": {
+        "title": "Study of a Young Woman",
+        "author": "Johannes Vermeer",
+        "source": "The Met",
+        "license": "Domínio público",
+        "url": "https://www.metmuseum.org/art/collection/search/437879"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.76,
+     "y": 0.43,
+     "scale": 1
     }
    ]
   },
@@ -3796,17 +3859,17 @@
       "itens": [
        {
         "texto": "Vender",
-        "emMs": 3500,
+        "emMs": 2000,
         "riscaMs": 4400
        },
        {
         "texto": "Comprar",
-        "emMs": 5100,
+        "emMs": 2400,
         "riscaMs": 6000
        },
        {
         "texto": "Mudar de lugar",
-        "emMs": 6700,
+        "emMs": 2800,
         "riscaMs": 7600
        }
       ]
