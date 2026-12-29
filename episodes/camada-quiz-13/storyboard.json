@@ -1,0 +1,1196 @@
+{
+ "slug": "camada-quiz-13",
+ "title": "CAMADA QUIZ #13: mais bandeiras, você acerta?",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 65391,
+ "audio": {
+  "narration": "episodes/camada-quiz-13/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-13/audio/captions.json",
+  "ambience": "episodes/camada-quiz-13/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7005,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12005,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14105,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 20742,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 24742,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 26842,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 33272,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 38272,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 40372,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 48472,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 52472,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 54572,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 2072,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#13: mais bandeiras"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 2072,
+   "endMs": 14655,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4933,
+       9933
+      ],
+      "acertoMs": 11133
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "De que país é esta bandeira?",
+      "destaque": [
+       "país"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizImagem",
+     "props": {
+      "figura": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-13/broll/coreiadosul.jpg",
+       "credit": {
+        "title": "Bandeira: coreiadosul",
+        "author": "flag-icons",
+        "source": "flag-icons",
+        "license": "MIT",
+        "url": "https://github.com/lipis/flag-icons"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      },
+      "modo": "inteira",
+      "largura": 300,
+      "altura": 200
+     },
+     "x": 0.29,
+     "y": 0.39296875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.72,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4033
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Japão"
+       },
+       {
+        "texto": "China"
+       },
+       {
+        "texto": "Coreia do Sul"
+       },
+       {
+        "texto": "Vietnã"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       1719,
+       2456,
+       3077,
+       4101
+      ],
+      "suspenseMs": 9933,
+      "revelaMs": 11133,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11133
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 14655,
+   "endMs": 17589,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "Coreia do Sul",
+      "nota": "O círculo do meio mostra o equilíbrio entre forças opostas.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-13/broll/coreiadosul.jpg",
+       "credit": {
+        "title": "Bandeira: coreiadosul",
+        "author": "flag-icons",
+        "source": "flag-icons",
+        "license": "MIT",
+        "url": "https://github.com/lipis/flag-icons"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 17589,
+   "endMs": 27292,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3153,
+       7153
+      ],
+      "acertoMs": 8353
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Nenhum país tem roxo na bandeira",
+      "destaque": [
+       "roxo"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1267
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3153,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4153,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8353,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2253
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7153,
+      "revelaMs": 8353,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8353
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 27292,
+   "endMs": 29638,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "A Dominica, no Caribe, tem um papagaio roxo.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-13/broll/dominica.jpg",
+       "credit": {
+        "title": "Bandeira: dominica",
+        "author": "flag-icons",
+        "source": "flag-icons",
+        "license": "MIT",
+        "url": "https://github.com/lipis/flag-icons"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 29638,
+   "endMs": 40922,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3634,
+       8634
+      ],
+      "acertoMs": 9834
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual destas é a bandeira da Irlanda?",
+      "destaque": [
+       "Irlanda?"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 193
+     },
+     "x": 0.48,
+     "y": 0.38046875,
+     "scale": 1,
+     "fromMs": 2734
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "",
+        "figura": {
+         "$": "foto",
+         "src": "episodes/camada-quiz-13/broll/costadomarfim.jpg",
+         "credit": {
+          "title": "Bandeira: costadomarfim",
+          "author": "flag-icons",
+          "source": "flag-icons",
+          "license": "MIT",
+          "url": "https://github.com/lipis/flag-icons"
+         },
+         "x": 0.5,
+         "y": 0.5,
+         "zoom": 1
+        }
+       },
+       {
+        "texto": "",
+        "figura": {
+         "$": "foto",
+         "src": "episodes/camada-quiz-13/broll/irlanda.jpg",
+         "credit": {
+          "title": "Bandeira: irlanda",
+          "author": "flag-icons",
+          "source": "flag-icons",
+          "license": "MIT",
+          "url": "https://github.com/lipis/flag-icons"
+         },
+         "x": 0.5,
+         "y": 0.5,
+         "zoom": 1
+        }
+       },
+       {
+        "texto": "",
+        "figura": {
+         "$": "foto",
+         "src": "episodes/camada-quiz-13/broll/italia.jpg",
+         "credit": {
+          "title": "Bandeira: italia",
+          "author": "flag-icons",
+          "source": "flag-icons",
+          "license": "MIT",
+          "url": "https://github.com/lipis/flag-icons"
+         },
+         "x": 0.5,
+         "y": 0.5,
+         "zoom": 1
+        }
+       },
+       {
+        "texto": "",
+        "figura": {
+         "$": "foto",
+         "src": "episodes/camada-quiz-13/broll/india.jpg",
+         "credit": {
+          "title": "Bandeira: india",
+          "author": "flag-icons",
+          "source": "flag-icons",
+          "license": "MIT",
+          "url": "https://github.com/lipis/flag-icons"
+         },
+         "x": 0.5,
+         "y": 0.5,
+         "zoom": 1
+        }
+       }
+      ],
+      "certa": 1,
+      "em": [
+       2134,
+       2434,
+       2734,
+       3034
+      ],
+      "suspenseMs": 8634,
+      "revelaMs": 9834,
+      "formato": "grade"
+     },
+     "x": 0.48,
+     "y": 0.64296875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9834
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 40922,
+   "endMs": 43783,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "Irlanda",
+      "nota": "A da Costa do Marfim tem as mesmas cores, só que ao contrário.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-13/broll/irlanda.jpg",
+       "credit": {
+        "title": "Bandeira: irlanda",
+        "author": "flag-icons",
+        "source": "flag-icons",
+        "license": "MIT",
+        "url": "https://github.com/lipis/flag-icons"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 43783,
+   "endMs": 55022,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4689,
+       8689
+      ],
+      "acertoMs": 9889
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Existe um país com um fuzil na bandeira",
+      "destaque": [
+       "fuzil"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2559
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4689,
+        "pose": "parado"
+       },
+       {
+        "atMs": 5689,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9889,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3789
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 8689,
+      "revelaMs": 9889,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9889
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 55022,
+   "endMs": 58385,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "É Moçambique. O fuzil representa a defesa do país.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-13/broll/mocambique.jpg",
+       "credit": {
+        "title": "Bandeira: mocambique",
+        "author": "flag-icons",
+        "source": "flag-icons",
+        "license": "MIT",
+        "url": "https://github.com/lipis/flag-icons"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 58385,
+   "endMs": 61579,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Sem passaporte"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Mochileiro"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Viajante"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Cidadão do mundo!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 61579,
+   "endMs": 65391,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1428,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 62857,
+   "endMs": 65391,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 3791,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4528,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5149,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6173,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7005,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8005,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9005,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10005,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11005,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12005,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12005,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13205,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 20742,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 21742,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22742,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 23742,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 24742,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 24742,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 25942,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 31772,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 32072,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 32372,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 32672,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 33272,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 34272,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 35272,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 36272,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 37272,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 38272,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 38272,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 39472,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 48472,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 49472,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 50472,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 51472,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 52472,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 52472,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 53672,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 59085,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 59435,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 59785,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 60135,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 14485,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 27122,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 40752,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 54852,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 61409,
+   "volume": 0.18
+  }
+ ]
+}

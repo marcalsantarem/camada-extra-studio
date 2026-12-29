@@ -278,11 +278,12 @@ class Short:
         a = s.ini()
         s.motion(i, b, P("FundoQuiz"), P("QuizAbertura", texto=texto, sub=sub), **k)
         s.efeito("quiz_vinheta", a, .5)
-    def quiz(s, i, b, pergunta, opcoes, certa, em, tempo, revela, segundos=6, suspense=1400, destaque=(), nivel=None, atual=1, total=1, timer="hexagono", formato="lista", torcida="padrao", apaga=(), entra="zoom"):
+    def quiz(s, i, b, pergunta, opcoes, certa, em, tempo, revela, segundos=6, suspense=1400, destaque=(), nivel=None, atual=1, total=1, timer="hexagono", formato="lista", torcida="padrao", apaga=(), entra="zoom", figura=None):
         """pergunta completa numa cena só: cartão, alternativas, timer, suspense e resposta, com os sons (docs/quiz.md).
         Instantes em ms do vídeo: `em` = quando cada alternativa é lida; `tempo` = fim do timer (a palavra "Tempo!"); `revela` = a resposta.
-        certa = índice (0 = A). opcoes = textos, ou dict(texto=, figura=c.figura(...)) com formato="grade". apaga = [(opção, ms)] para dica. torcida = figurino ou None."""
+        certa = índice (0 = A). opcoes = textos, ou dict(texto=, figura=c.figura(...)) com formato="grade". apaga = [(opção, ms)] para dica. torcida = figurino ou None. figura = c.figura(...) da pergunta (bandeira, objeto), no lugar do personagem."""
         a = s.ini(); q = lambda ms: int(ms - a); ini = int(tempo - segundos * 1000)
+        if figura: torcida = None
         if ini < max(em): raise SystemExit(f"{s.slug}: o timer de {segundos}s começaria antes de ler a última alternativa; aumente a [pausa] no narration.txt")
         if revela - suspense < tempo: raise SystemExit(f"{s.slug}: o suspense de {suspense} ms começaria antes do fim do tempo; aumente a [pausa] antes da resposta")
         n, grade = len(opcoes), formato == "grade"
@@ -293,8 +294,9 @@ class Short:
                  P("FundoQuiz", tensao=[q(ini), q(tempo)], acertoMs=q(revela)),
                  P("QuizTopo", .48, 150 / 1280, atual=atual, total=total, **({"nivel": nivel} if nivel else {})),
                  P("QuizPergunta", .48, 283 / 1280, texto=pergunta, destaque=list(destaque), altura=180),
+                 *([P("QuizImagem", .29, ((chao + 385) / 2 - 2) / 1280, figura=figura, modo="inteira", largura=300, altura=200)] if figura else []),
                  *([P("QuizTorcida", .25, (chao - 97) / 1280, variant=torcida, altura=200, poses=[dict(atMs=0, pose="apontando"), dict(atMs=q(ini), pose="parado"), dict(atMs=q(tempo - 3000), pose="em_panico"), dict(atMs=q(revela), pose="pulando")])] if torcida else []),
-                 P("QuizTimer", (.68 if torcida else .48) if hex_ else .48, ((chao + 385) / 2 - 2) / 1280, ini=max(0, q(ini) - 900), segundos=segundos, iniMs=min(900, q(ini)), formato=timer, tamanho=min(200, chao - 400) if hex_ else 580 if timer == "barra" else 220),
+                 P("QuizTimer", (.72 if figura else .68 if torcida else .48) if hex_ else .48, ((chao + 385) / 2 - 2) / 1280, ini=max(0, q(ini) - 900), segundos=segundos, iniMs=min(900, q(ini)), formato=timer, tamanho=min(200, chao - 400) if hex_ else 580 if timer == "barra" else 220),
                  P("QuizOpcoes", .48, (chao + alto / 2) / 1280, opcoes=[dict(texto=o) if isinstance(o, str) else o for o in opcoes], certa=certa, em=[q(x) for x in em], suspenseMs=q(revela - suspense), revelaMs=q(revela), formato=formato, **({"apagaMs": [dict(opcao=o, emMs=q(ms)) for o, ms in apaga]} if apaga else {})),
                  P("QuizConfete", y=.6, ini=q(revela)), entra=entra)
         s.quiz_sons(tempo, revela, segundos, suspense, em, apaga)
@@ -311,6 +313,19 @@ class Short:
                  P("QuizVF", .48, 903 / 1280, verdade=verdade, suspenseMs=q(revela - suspense), revelaMs=q(revela), rotulos=list(rotulos)),
                  P("QuizConfete", y=.6, ini=q(revela)), entra=entra)
         s.quiz_sons(tempo, revela, segundos, suspense)
+    def quiz_pistas(s, i, b, pistas, resposta, em, tempo, revela, segundos=4, suspense=1200, nivel=None, atual=1, total=1, torcida="padrao", pergunta="Quem sou eu?", entra="zoom"):
+        """"quem sou eu?" numa cena só: três pistas, timer e a chapa que vira a resposta; `em` = quando cada pista é lida, os outros instantes como no c.quiz. As pistas não valem pontos (o placar da série conta acertos)"""
+        a = s.ini(); q = lambda ms: int(ms - a); ini = int(tempo - segundos * 1000)
+        if ini < max(em): raise SystemExit(f"{s.slug}: o timer começaria antes da última pista; aumente a [pausa] no narration.txt")
+        if revela - suspense < tempo: raise SystemExit(f"{s.slug}: o suspense de {suspense} ms começaria antes do fim do tempo; aumente a [pausa] antes da resposta")
+        s.motion(i, b,
+                 P("FundoQuiz", tensao=[q(ini), q(tempo)], acertoMs=q(revela)),
+                 P("QuizTopo", .48, 150 / 1280, atual=atual, total=total, **({"nivel": nivel} if nivel else {})),
+                 *([P("QuizTorcida", .25, 318 / 1280, variant=torcida, altura=220, poses=[dict(atMs=0, pose="apontando"), dict(atMs=q(ini), pose="parado"), dict(atMs=max(q(ini) + 600, q(tempo - 3000)), pose="em_panico"), dict(atMs=q(revela), pose="pulando")])] if torcida else []),
+                 P("QuizTimer", .68 if torcida else .48, 300 / 1280, ini=max(0, q(ini) - 900), segundos=segundos, iniMs=min(900, q(ini)), tamanho=200),
+                 P("QuizPistas", .48, 745 / 1280, pistas=list(pistas), resposta=resposta, em=[q(x) for x in em], revelaMs=q(revela), pergunta=pergunta, valePontos=False),
+                 P("QuizConfete", y=.6, ini=q(revela)), entra=entra)
+        s.quiz_sons(tempo, revela, segundos, suspense, em)
     def quiz_sons(s, tempo, revela, segundos=6, suspense=1400, em=(), apaga=()):
         """sons do timer, do suspense e da resposta; o c.quiz já chama. Use nos formatos montados à mão (QuizAno, QuizImagem, QuizPistas, QuizVF)"""
         ini = int(tempo - segundos * 1000)

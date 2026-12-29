@@ -374,7 +374,7 @@ export const QuizChamada: React.FC<{ t: number; texto?: string; letras?: string;
 /* ---------- outros formatos de pergunta ---------- */
 
 /** imagem misteriosa: a foto aparece aos poucos entre `iniMs` e `iniMs + durMs` e se completa em `revelaMs`. "blocos" (as chapas saem uma a uma), "zoom" (começa num detalhe em `foco` e abre) ou "desfoque". `sobra` = quanto continua escondido no fim do timer (0 a 1) */
-export const QuizImagem: React.FC<{ t: number; figura: ReactNode; iniMs?: number; durMs?: number; revelaMs?: number; modo?: "blocos" | "zoom" | "desfoque"; foco?: [number, number]; largura?: number; altura?: number; colunas?: number; sobra?: number }> = ({ t, figura, iniMs = 0, durMs = 6000, revelaMs = Infinity, modo = "blocos", foco = [0.5, 0.5], largura = 580, altura = 560, colunas = 6, sobra = 0.35 }) => {
+export const QuizImagem: React.FC<{ t: number; figura: ReactNode; iniMs?: number; durMs?: number; revelaMs?: number; modo?: "blocos" | "zoom" | "desfoque" | "inteira"; foco?: [number, number]; largura?: number; altura?: number; colunas?: number; sobra?: number }> = ({ t, figura, iniMs = 0, durMs = 6000, revelaMs = Infinity, modo = "blocos", foco = [0.5, 0.5], largura = 580, altura = 560, colunas = 6, sobra = 0.35 }) => {
   const k = prog(t, iniMs, iniMs + durMs), abre = inOut(prog(t, revelaMs, revelaMs + 520)), entra = outBack(prog(t, 0, 340), 1.1), achou = t >= revelaMs;
   const linhas = Math.round((altura / largura) * colunas), n = colunas * linhas, w = largura / colunas, h = altura / linhas;
   // ordem sorteada, sempre a mesma; o bloco do foco é dos últimos a sair
@@ -419,19 +419,19 @@ export const QuizAno: React.FC<{ t: number; ano: number; de: number; ate: number
 };
 
 /** "quem sou eu?" em pistas: cada pista entra em `em` valendo menos pontos que a anterior; em `revelaMs` a chapa do "?" vira a `resposta` */
-export const QuizPistas: React.FC<{ t: number; pistas: string[]; resposta: string; em?: number[]; passoMs?: number; revelaMs?: number; largura?: number; altura?: number; pergunta?: string }> = ({ t, pistas, resposta, em, passoMs = 2500, revelaMs = Infinity, largura = 580, altura = 124, pergunta = "Quem sou eu?" }) => {
+export const QuizPistas: React.FC<{ t: number; pistas: string[]; resposta: string; em?: number[]; passoMs?: number; revelaMs?: number; largura?: number; altura?: number; pergunta?: string; valePontos?: boolean }> = ({ t, pistas, resposta, em, passoMs = 2500, revelaMs = Infinity, largura = 580, altura = 124, pergunta = "Quem sou eu?", valePontos = true }) => {
   const vira = prog(t, revelaMs, revelaMs + 420), achou = vira > 0.5, giro = achou ? (1 - vira) * -180 : vira * 180, texto = achou ? resposta : pergunta;
   const atual = pistas.reduce((s, _, i) => (t >= (em?.[i] ?? i * passoMs) ? i : s), -1);
   return (
     <div style={{ width: largura, display: "flex", flexDirection: "column", gap: 22 }}>
       {pistas.map((p, i) => {
-        const ini = em?.[i] ?? i * passoMs, k = outBack(prog(t, ini, ini + 340), 1.2), viva = i === atual && t < revelaMs, pontos = pistas.length - i;
+        const ini = em?.[i] ?? i * passoMs, k = outBack(prog(t, ini, ini + 340), 1.2), viva = i === atual && t < revelaMs, pontos = valePontos ? pistas.length - i : i + 1;
         if (t < ini) return <div key={i} style={{ height: altura, boxSizing: "border-box", border: "2px dashed #3A4656", opacity: 0.7, ...mono, fontSize: 25, color: APAGADO, display: "flex", alignItems: "center", justifyContent: "center" }}>pista {i + 1}</div>;
         return (
           <div key={i} style={{ height: altura, transform: `translateX(${(1 - k) * -380}px)`, opacity: Math.min(1, k * 3) * (viva || t >= revelaMs ? 1 : 0.72) }}>
             <Chapa aresta={viva ? colors.secondary : "#39424F"} corte={24} style={{ width: "100%", height: "100%" }}>
               <div style={{ height: "100%", display: "flex", alignItems: "center" }}>
-                <div style={{ ...titulo, height: "100%", width: 112, flexShrink: 0, background: viva ? colors.surface : "#9BA3AE", color: colors.ink, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", clipPath: "polygon(0 0,100% 0,84% 100%,0 100%)" }}><span style={{ fontSize: 54, lineHeight: 0.95 }}>{pontos}</span><span style={{ ...mono, fontSize: 19 }}>{pontos > 1 ? "pontos" : "ponto"}</span></div>
+                <div style={{ ...titulo, height: "100%", width: 112, flexShrink: 0, background: viva ? colors.surface : "#9BA3AE", color: colors.ink, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", clipPath: "polygon(0 0,100% 0,84% 100%,0 100%)" }}><span style={{ fontSize: 54, lineHeight: 0.95 }}>{pontos}</span><span style={{ ...mono, fontSize: 19 }}>{!valePontos ? "pista" : pontos > 1 ? "pontos" : "ponto"}</span></div>
                 <div style={{ ...titulo, flex: 1, padding: "0 18px", fontSize: p.length > 44 ? 30 : 35, lineHeight: 1.12, color: colors.surface }}>{p}</div>
               </div>
             </Chapa>

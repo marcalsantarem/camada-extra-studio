@@ -1,0 +1,1171 @@
+{
+ "slug": "camada-quiz-06",
+ "title": "CAMADA QUIZ #6: você entende de comida?",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 65856,
+ "audio": {
+  "narration": "episodes/camada-quiz-06/audio/narration.mp3",
+  "captions": "episodes/camada-quiz-06/audio/captions.json",
+  "ambience": "episodes/camada-quiz-06/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 6485,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 11485,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 13585,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 19121,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 23121,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 25221,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 33568,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 38568,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 40668,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 48280,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 52280,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 54380,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1669,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "#6: comida"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 1669,
+   "endMs": 13795,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4816,
+       9816
+      ],
+      "acertoMs": 11016
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "De onde veio o tomate?",
+      "destaque": [
+       "tomate?"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4816,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6816,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11016,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 3916
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Itália"
+       },
+       {
+        "texto": "América do Sul"
+       },
+       {
+        "texto": "China"
+       },
+       {
+        "texto": "Grécia"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       1571,
+       2276,
+       3353,
+       3995
+      ],
+      "suspenseMs": 9816,
+      "revelaMs": 11016,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11016
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 13795,
+   "endMs": 16095,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "América do Sul",
+      "nota": "Ele só chegou à Itália depois de Colombo.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-06/broll/tomate.jpg",
+       "credit": {
+        "title": "Tomato je",
+        "author": "Softeis",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 16095,
+   "endMs": 25671,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3026,
+       7026
+      ],
+      "acertoMs": 8226
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "A cenoura sempre foi laranja",
+      "destaque": [
+       "laranja"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1288
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3026,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4026,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8226,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2126
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7026,
+      "revelaMs": 8226,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8226
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 25671,
+   "endMs": 28176,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "As primeiras cenouras cultivadas eram roxas e amarelas.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-06/broll/cenoura.jpg",
+       "credit": {
+        "title": "Carrots of many colors",
+        "author": "Stephen Ausmus",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Carrots_of_many_colors.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 28176,
+   "endMs": 41218,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5392,
+       10392
+      ],
+      "acertoMs": 11592
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual é o tempero mais caro do mundo?",
+      "destaque": [
+       "caro"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5392,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7392,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11592,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4492
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Baunilha"
+       },
+       {
+        "texto": "Canela"
+       },
+       {
+        "texto": "Cardamomo"
+       },
+       {
+        "texto": "Açafrão"
+       }
+      ],
+      "certa": 3,
+      "em": [
+       2085,
+       2854,
+       3559,
+       4423
+      ],
+      "suspenseMs": 10392,
+      "revelaMs": 11592,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11592
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 41218,
+   "endMs": 43888,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "D",
+      "texto": "Açafrão",
+      "nota": "Para 1 grama, é preciso colher umas 150 flores.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-06/broll/acafrao.jpg",
+       "credit": {
+        "title": "Safran-Weinviertel Niederreiter 2 Gramm 8285",
+        "author": "Hubertl",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Safran-Weinviertel_Niederreiter_2_Gramm_8285.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 43888,
+   "endMs": 54830,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4392,
+       8392
+      ],
+      "acertoMs": 9592
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O amendoim é parente do feijão",
+      "destaque": [
+       "amendoim"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2559
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4392,
+        "pose": "parado"
+       },
+       {
+        "atMs": 5392,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9592,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3492
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 8392,
+      "revelaMs": 9592,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9592
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 54830,
+   "endMs": 58850,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Ele não é castanha: é leguminosa, e cresce debaixo da terra.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/camada-quiz-06/broll/amendoim.jpg",
+       "credit": {
+        "title": "Peanut 9417",
+        "author": "Pollinator",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Peanut_9417.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 58850,
+   "endMs": 62045,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Queimou o arroz"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Ajudante de cozinha"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Quase chef"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Chef estrelado!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 62045,
+   "endMs": 65856,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1427,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 63322,
+   "endMs": 65856,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 3240,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 3945,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5022,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5664,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 6485,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 7485,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 8485,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9485,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10485,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 11485,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 11485,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 12685,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 19121,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 20121,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 21121,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 22121,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 23121,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 23121,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 24321,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 30261,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 31030,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 31735,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 32599,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 33568,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 34568,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 35568,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 36568,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 37568,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 38568,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 38568,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 39768,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 48280,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 49280,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 50280,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 51280,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 52280,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 52280,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 53480,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 59550,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 59900,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 60250,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 60600,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 13625,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 25501,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 41048,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 54660,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 61875,
+   "volume": 0.18
+  }
+ ]
+}
