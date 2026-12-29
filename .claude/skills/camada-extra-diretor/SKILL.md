@@ -77,6 +77,10 @@ As referências fixam o **estilo** (luz, texto, ritmo, acabamento), não a monta
 
 `badge="NOTICIA"`, 70–90 s, com as peças de jornalismo de `docs/motion-graphics.md`. Regras em `docs/estilo-documental.md`, "Short jornalístico"; modelo em `episodes/ataque-cuba/build.py`.
 
+## Short de quiz
+
+`badge="QUIZ"`, 30–40 s, só motion: `c.vinheta(...)` + `c.quiz(...)`. Roteiro, peças e regras em `docs/quiz.md`; modelo em `episodes/exemplo-quiz/build.py`.
+
 ## Antes de entregar
 
 **Evidência antes de dizer "pronto":** render sem erro, duração e volume conferidos, folha do `.mp4` olhada nesta rodada. O que não foi verificado é dito.

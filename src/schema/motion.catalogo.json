@@ -1893,6 +1893,104 @@
    }
   }
  },
+ "FundoQuiz": {
+  "tela": true,
+  "desc": "fundo do quiz: palco escuro com feixes girando e \"?\" à deriva. `tensao` = [início, fim] do timer (avermelha e pulsa nos 3 s finais); `acertoMs` = clarão âmbar da resposta",
+  "props": {
+   "tensao": {
+    "k": "tupla",
+    "de": [
+     {
+      "k": "numero"
+     },
+     {
+      "k": "numero"
+     }
+    ],
+    "opcional": true
+   },
+   "acertoMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "ambar": {
+    "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "QuizConfete": {
+  "tela": true,
+  "desc": "confete em losangos do logo, estourando de um ponto (x, y de 0 a 1)",
+  "props": {
+   "x": {
+    "k": "numero",
+    "opcional": true
+   },
+   "y": {
+    "k": "numero",
+    "opcional": true
+   },
+   "quantos": {
+    "k": "numero",
+    "opcional": true
+   },
+   "forca": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "QuizAbertura": {
+  "tela": true,
+  "desc": "vinheta de ~1,5 s: as letras caem como camadas do logo, uma chapa por vez. Já nasce legível no primeiro quadro",
+  "props": {
+   "texto": {
+    "k": "texto",
+    "opcional": true
+   },
+   "chamada": {
+    "k": "texto",
+    "opcional": true
+   },
+   "sub": {
+    "k": "texto",
+    "opcional": true
+   },
+   "passoMs": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "QuizResposta": {
+  "tela": true,
+  "desc": "tela da resposta: letra gigante na chapa âmbar, o texto e uma linha de explicação (`nota`, em `notaMs`)",
+  "props": {
+   "letra": {
+    "k": "texto"
+   },
+   "texto": {
+    "k": "texto"
+   },
+   "nota": {
+    "k": "texto",
+    "opcional": true
+   },
+   "notaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "rotulo": {
+    "k": "texto",
+    "opcional": true
+   },
+   "figura": {
+    "k": "conteudo",
+    "opcional": true
+   }
+  }
+ },
  "Espera": {
   "tela": false,
   "desc": "espera: barras acesas em rodízio, com cauda",
@@ -4110,6 +4208,410 @@
     "opcional": true
    },
    "espessura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "QuizTorcida": {
+  "tela": false,
+  "desc": "personagem que assiste ao quiz: troca de pose nos instantes de `poses`, com um pulinho em cada troca",
+  "props": {
+   "poses": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "atMs": {
+       "k": "numero"
+      },
+      "pose": {
+       "k": "texto"
+      }
+     }
+    }
+   },
+   "variant": {
+    "k": "texto",
+    "opcional": true
+   },
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "flip": {
+    "k": "sim_nao",
+    "opcional": true
+   }
+  }
+ },
+ "QuizTopo": {
+  "tela": false,
+  "desc": "linha do topo: selo [ + QUIZ ], em que pergunta estamos (uma camada por pergunta) e a dificuldade",
+  "props": {
+   "atual": {
+    "k": "numero",
+    "opcional": true
+   },
+   "total": {
+    "k": "numero",
+    "opcional": true
+   },
+   "nivel": {
+    "k": "opcao",
+    "valores": [
+     "FÁCIL",
+     "MÉDIO",
+     "DIFÍCIL",
+     "IMPOSSÍVEL"
+    ],
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "selo": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "QuizPergunta": {
+  "tela": false,
+  "desc": "cartão da pergunta: a chapa abre e cada palavra entra em sequência; `em` = instantes das palavras (senão, `passoMs`); `destaque` fica em vermelho",
+  "props": {
+   "texto": {
+    "k": "texto"
+   },
+   "destaque": {
+    "k": "lista",
+    "de": {
+     "k": "texto"
+    },
+    "opcional": true
+   },
+   "em": {
+    "k": "lista",
+    "de": {
+     "k": "numero"
+    },
+    "opcional": true
+   },
+   "passoMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   },
+   "figura": {
+    "k": "conteudo",
+    "opcional": true
+   }
+  }
+ },
+ "QuizOpcoes": {
+  "tela": false,
+  "desc": "alternativas A–F. Entram nos instantes de `em`; `apagaMs` tira erradas uma a uma antes da hora (dica); de `suspenseMs` a `revelaMs` o holofote corre e para na certa; em `revelaMs` a certa fica âmbar com ✓ e as erradas apagam com ×. `escolha` marca (vermelho) uma resposta errada dada antes. `figura` + formato \"grade\" para opções com imagem.",
+  "props": {
+   "opcoes": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "texto": {
+       "k": "texto"
+      },
+      "figura": {
+       "k": "conteudo",
+       "opcional": true
+      }
+     }
+    }
+   },
+   "certa": {
+    "k": "numero"
+   },
+   "em": {
+    "k": "lista",
+    "de": {
+     "k": "numero"
+    },
+    "opcional": true
+   },
+   "passoMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "suspenseMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "revelaMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "apagaMs": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "opcao": {
+       "k": "numero"
+      },
+      "emMs": {
+       "k": "numero"
+      }
+     }
+    },
+    "opcional": true
+   },
+   "escolha": {
+    "k": "numero",
+    "opcional": true
+   },
+   "formato": {
+    "k": "opcao",
+    "valores": [
+     "lista",
+     "grade"
+    ],
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "vao": {
+    "k": "numero",
+    "opcional": true
+   },
+   "corpo": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "QuizTimer": {
+  "tela": false,
+  "desc": "contagem regressiva de `segundos` a partir de `iniMs`. \"hexagono\" (com régua, a forma do logo), \"barra\" (faixa estreita) ou \"camadas\" (uma chapa some por segundo). Nos 3 s finais fica vermelha e pulsa; em zero, estoura em \"TEMPO!\"",
+  "props": {
+   "segundos": {
+    "k": "numero"
+   },
+   "iniMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "formato": {
+    "k": "opcao",
+    "valores": [
+     "hexagono",
+     "barra",
+     "camadas"
+    ],
+    "opcional": true
+   },
+   "tamanho": {
+    "k": "numero",
+    "opcional": true
+   },
+   "fimTexto": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "QuizPerfil": {
+  "tela": false,
+  "desc": "resultado por letra marcada (\"se você marcou A…\"): cada linha acende em `em`; a `certa` fica âmbar. Bom para uma pergunta só",
+  "props": {
+   "perfis": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "titulo": {
+       "k": "texto"
+      },
+      "texto": {
+       "k": "texto",
+       "opcional": true
+      }
+     }
+    }
+   },
+   "certa": {
+    "k": "numero",
+    "opcional": true
+   },
+   "em": {
+    "k": "lista",
+    "de": {
+     "k": "numero"
+    },
+    "opcional": true
+   },
+   "passoMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "altura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "QuizPlacar": {
+  "tela": false,
+  "desc": "placar final de quiz com várias perguntas: \"quantas você acertou?\" e a escada de títulos, da faixa mais baixa à mais alta (a última, âmbar)",
+  "props": {
+   "total": {
+    "k": "numero"
+   },
+   "faixas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "de": {
+       "k": "numero"
+      },
+      "ate": {
+       "k": "numero"
+      },
+      "titulo": {
+       "k": "texto"
+      }
+     }
+    }
+   },
+   "em": {
+    "k": "lista",
+    "de": {
+     "k": "numero"
+    },
+    "opcional": true
+   },
+   "passoMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   },
+   "pergunta": {
+    "k": "texto",
+    "opcional": true
+   }
+  }
+ },
+ "QuizVotos": {
+  "tela": false,
+  "desc": "como o público respondeu, em % por alternativa. Só com número de verdade (enquete do canal), com a origem em `fonte`",
+  "props": {
+   "votos": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "texto": {
+       "k": "texto"
+      },
+      "pct": {
+       "k": "numero"
+      }
+     }
+    }
+   },
+   "certa": {
+    "k": "numero",
+    "opcional": true
+   },
+   "fonte": {
+    "k": "texto"
+   },
+   "durMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "QuizGabarito": {
+  "tela": false,
+  "desc": "gabarito de quiz com várias perguntas: uma linha por pergunta, com a resposta certa",
+  "props": {
+   "linhas": {
+    "k": "lista",
+    "de": {
+     "k": "objeto",
+     "campos": {
+      "pergunta": {
+       "k": "texto"
+      },
+      "resposta": {
+       "k": "texto"
+      }
+     }
+    }
+   },
+   "em": {
+    "k": "lista",
+    "de": {
+     "k": "numero"
+    },
+    "opcional": true
+   },
+   "passoMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
+    "k": "numero",
+    "opcional": true
+   }
+  }
+ },
+ "QuizChamada": {
+  "tela": false,
+  "desc": "convite para comentar: um balão de comentário em que as letras vão sendo digitadas e apagadas, e param em \"?\"",
+  "props": {
+   "texto": {
+    "k": "texto",
+    "opcional": true
+   },
+   "letras": {
+    "k": "texto",
+    "opcional": true
+   },
+   "passoMs": {
+    "k": "numero",
+    "opcional": true
+   },
+   "largura": {
     "k": "numero",
     "opcional": true
    }

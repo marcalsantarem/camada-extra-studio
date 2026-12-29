@@ -1,0 +1,484 @@
+{
+ "slug": "exemplo-quiz",
+ "title": "Qual IA fez esse vídeo?",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 35550,
+ "audio": {
+  "narration": "episodes/exemplo-quiz/audio/narration.mp3",
+  "captions": "episodes/exemplo-quiz/audio/captions.json",
+  "ambience": "episodes/exemplo-quiz/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.12,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 10741,
+   "id": "bgm_mystery",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 500
+  },
+  {
+   "startMs": 19824,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 22124,
+   "id": "bgm_quirky",
+   "volume": 0.14,
+   "fromSec": 8,
+   "fadeMs": 500
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 1992,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "texto": "QUIZ",
+      "sub": "6 segundos. Vale?"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "pergunta",
+   "sceneType": "motion",
+   "startMs": 1992,
+   "endMs": 22724,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       9853,
+       15853
+      ],
+      "acertoMs": 19232
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 1,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual IA fez esse vídeo?",
+      "destaque": [
+       "IA"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 9853,
+        "pose": "parado"
+       },
+       {
+        "atMs": 12853,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 19232,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 6,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 8953
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Nenhuma"
+       },
+       {
+        "texto": "Claude Code"
+       },
+       {
+        "texto": "Outra qualquer"
+       },
+       {
+        "texto": "Foi Deus"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       2835,
+       3947,
+       5292,
+       6913
+      ],
+      "suspenseMs": 17832,
+      "revelaMs": 19232,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 19232
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "resposta",
+   "sceneType": "motion",
+   "startMs": 22724,
+   "endMs": 26705,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "Claude Code",
+      "nota": "Cenário, relógio e animação: tudo escrito em código.",
+      "notaMs": 354
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 330,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "pulando"
+       },
+       {
+        "atMs": 1500,
+        "pose": "apontando"
+       }
+      ]
+     },
+     "x": 0.5,
+     "y": 0.79,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "perfil",
+   "sceneType": "motion",
+   "startMs": 26705,
+   "endMs": 31271,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPerfil",
+     "props": {
+      "certa": 1,
+      "em": [
+       804,
+       1224,
+       1644,
+       2064
+      ],
+      "perfis": [
+       {
+        "titulo": "Desconfiado",
+        "texto": "Não acredita nem no timer"
+       },
+       {
+        "titulo": "Olho treinado",
+        "texto": "Acertou. Pode se gabar"
+       },
+       {
+        "titulo": "No chute",
+        "texto": "Quase. Só que não"
+       },
+       {
+        "titulo": "Pulou etapas",
+        "texto": "Foi direto na chefia"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.46,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 31271,
+   "endMs": 35550,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {},
+     "x": 0.48,
+     "y": 0.29,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1874,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 2742,
+        "pose": "parado"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.59,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 27055,
+   "endMs": 31121,
+   "text": "Sua letra diz que você é…",
+   "position": "top",
+   "size": 44
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4827,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5939,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 7284,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 8905,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 11845,
+   "volume": 0.3
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 12845,
+   "volume": 0.3
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 13845,
+   "volume": 0.3
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 14845,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 15845,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 16845,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 17845,
+   "volume": 0.4
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 19824,
+   "volume": 0.45
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 21224,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 27509,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 27929,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 28349,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 28769,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 22554,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 26535,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 31101,
+   "volume": 0.18
+  }
+ ]
+}

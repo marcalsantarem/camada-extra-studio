@@ -20,6 +20,7 @@ import * as m9 from "./motion9";
 import * as m10 from "./motion10";
 import * as m11 from "./motion11";
 import * as m12 from "./motion12";
+import * as m13 from "./motion13";
 import { useMs } from "./palco";
 
 /** ocupam o quadro inteiro */
@@ -34,6 +35,7 @@ export const TELA_CHEIA = {
   Plantao: m10.Plantao, Manchete: m10.Manchete, Alvo: m10.Alvo, Citacao: m10.Citacao, Versoes: m10.Versoes,
   Gaveta: m11.Gaveta,
   EscureceFoco: m12.EscureceFoco, FluxoTraco: m12.FluxoTraco, AmassarLixeira: m12.AmassarLixeira, JanelaRasgada: m12.JanelaRasgada, Descasca: m12.Descasca,
+  FundoQuiz: m13.FundoQuiz, QuizConfete: m13.QuizConfete, QuizAbertura: m13.QuizAbertura, QuizResposta: m13.QuizResposta,
 };
 /** têm tamanho próprio; ficam centradas em x, y */
 export const SOLTAS = {
@@ -49,6 +51,7 @@ export const SOLTAS = {
   FichaFatos: m10.FichaFatos, NumeroNoticia: m10.NumeroNoticia,
   Cheque: m11.Cheque,
   RotuloFio: m12.RotuloFio, Proibido: m12.Proibido,
+  QuizTorcida: m13.QuizTorcida, QuizTopo: m13.QuizTopo, QuizPergunta: m13.QuizPergunta, QuizOpcoes: m13.QuizOpcoes, QuizTimer: m13.QuizTimer, QuizPerfil: m13.QuizPerfil, QuizPlacar: m13.QuizPlacar, QuizVotos: m13.QuizVotos, QuizGabarito: m13.QuizGabarito, QuizChamada: m13.QuizChamada,
 };
 const TODAS = { ...TELA_CHEIA, ...SOLTAS } as unknown as Record<string, ComponentType<Record<string, unknown>>>;
 

@@ -125,10 +125,12 @@ BADGE_CATEGORY = {
     "MISTERIOS": "27",  # Education
     "NOTICIA": "25",    # News & Politics
     "CIENCIA": "28",    # Science & Technology
+    "QUIZ": "27",       # Education
 }
 
 BADGE_TAGS = {
     "NOTICIA": ["noticias", "mundo", "shorts", "camadaextra", "jornalismo"],
+    "QUIZ": ["quiz", "perguntas", "curiosidades", "shorts", "camadaextra"],
     "HISTORIA": ["historia", "curiosidades", "shorts", "camadaextra", "fatosreais"],
     "MISTERIOS": ["misterios", "curiosidades", "shorts", "camadaextra", "fatosreais"],
     "CIENCIA": ["ciencia", "curiosidades", "shorts", "camadaextra", "explicacao"],
@@ -328,7 +330,7 @@ def build_metadata(video_path: Path, slug: str | None, title_override: str | Non
         description = desc_override
     else:
         hashtags = "#Shorts #CamadaExtra " + (
-            "#Noticias" if badge == "NOTICIA" else "#Ciencia" if badge == "CIENCIA" else "#Misterios" if badge == "MISTERIOS" else "#Historia"
+            "#Noticias" if badge == "NOTICIA" else "#Quiz" if badge == "QUIZ" else "#Ciencia" if badge == "CIENCIA" else "#Misterios" if badge == "MISTERIOS" else "#Historia"
         )
         description = "\n".join([
             title,

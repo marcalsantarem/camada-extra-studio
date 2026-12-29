@@ -105,7 +105,8 @@
         "HISTORIA",
         "CIENCIA",
         "MISTERIOS",
-        "NOTICIA"
+        "NOTICIA",
+        "QUIZ"
       ]
     },
     "arco": {
@@ -2466,6 +2467,11 @@
                           "default": 0,
                           "description": "inclinação para trás, em radianos",
                           "type": "number"
+                        },
+                        "cutout": {
+                          "default": false,
+                          "description": "recorte PNG transparente, sem moldura nem fundo",
+                          "type": "boolean"
                         }
                       },
                       "required": [
@@ -3541,6 +3547,10 @@
                         "AmassarLixeira",
                         "JanelaRasgada",
                         "Descasca",
+                        "FundoQuiz",
+                        "QuizConfete",
+                        "QuizAbertura",
+                        "QuizResposta",
                         "Espera",
                         "Relogio",
                         "Calendario",
@@ -3620,7 +3630,17 @@
                         "NumeroNoticia",
                         "Cheque",
                         "RotuloFio",
-                        "Proibido"
+                        "Proibido",
+                        "QuizTorcida",
+                        "QuizTopo",
+                        "QuizPergunta",
+                        "QuizOpcoes",
+                        "QuizTimer",
+                        "QuizPerfil",
+                        "QuizPlacar",
+                        "QuizVotos",
+                        "QuizGabarito",
+                        "QuizChamada"
                       ]
                     },
                     "props": {
@@ -3892,6 +3912,10 @@
               "AmassarLixeira",
               "JanelaRasgada",
               "Descasca",
+              "FundoQuiz",
+              "QuizConfete",
+              "QuizAbertura",
+              "QuizResposta",
               "Espera",
               "Relogio",
               "Calendario",
@@ -3971,7 +3995,17 @@
               "NumeroNoticia",
               "Cheque",
               "RotuloFio",
-              "Proibido"
+              "Proibido",
+              "QuizTorcida",
+              "QuizTopo",
+              "QuizPergunta",
+              "QuizOpcoes",
+              "QuizTimer",
+              "QuizPerfil",
+              "QuizPlacar",
+              "QuizVotos",
+              "QuizGabarito",
+              "QuizChamada"
             ]
           },
           "props": {

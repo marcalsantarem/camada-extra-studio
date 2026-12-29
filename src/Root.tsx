@@ -6,6 +6,7 @@ import { legendasDe, MotionCabo, MotionMinuto } from "./compositions/MotionVideo
 import { MotionEliza, MotionFarol, MotionInvasores, MotionZanzibar, QUADROS_SHORT } from "./compositions/MotionShorts";
 import { MotionVitrine4, VITRINE4 } from "./compositions/MotionVitrine4";
 import { MotionVitrine3, VITRINE3 } from "./compositions/MotionVitrine3";
+import { MotionVitrineQuiz, VITRINE_QUIZ } from "./compositions/MotionVitrineQuiz";
 import { MotionVitrine, VITRINE } from "./compositions/MotionVitrine";
 
 /**
@@ -44,6 +45,7 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="MotionVitrine4" component={MotionVitrine4} durationInFrames={VITRINE4} fps={30} width={1280} height={720} />
   <Composition id="MotionVitrine3V" component={MotionVitrine3} durationInFrames={VITRINE3} fps={30} width={720} height={1280} />
   <Composition id="MotionVitrine4V" component={MotionVitrine4} durationInFrames={VITRINE4} fps={30} width={720} height={1280} />
+  <Composition id="MotionVitrineQuiz" component={MotionVitrineQuiz} durationInFrames={VITRINE_QUIZ} fps={30} width={720} height={1280} />
   <Composition id="MotionZanzibar" component={MotionZanzibar} calculateMetadata={legendasDe("motion-zanzibar")} durationInFrames={QUADROS_SHORT} fps={30} width={720} height={1280} />
   <Composition id="MotionFarol" component={MotionFarol} calculateMetadata={legendasDe("motion-farol")} durationInFrames={QUADROS_SHORT} fps={30} width={720} height={1280} />
   <Composition id="MotionEliza" component={MotionEliza} calculateMetadata={legendasDe("motion-eliza")} durationInFrames={QUADROS_SHORT} fps={30} width={720} height={1280} />
