@@ -44,7 +44,7 @@ Comece por **um** formato e mantenha a série igual por vários vídeos, para o 
 ## Montagem
 
 1. `narration.txt`: escreva `[pausa 6.5]` onde o timer roda e `[pausa 1.6]` antes da resposta. O número é o silêncio total entre as duas palavras: também **encurta** o respiro da voz, que põe ~0,8 s em cada ponto (`[pausa 0.3]` entre as alternativas deixa a leitura ágil).
-2. `python3 scripts/audio_pipeline.py <slug>` (no exemplo, `EDGE_TTS_RATE=+18%`).
+2. `python3 scripts/audio_pipeline.py <slug>` (no exemplo, `EDGE_TTS_RATE=+18%`; a voz alterna sozinha entre `brian` e `ava` na fila de `quiz`, ou force com `--voz brian|ava`).
 3. `build.py`: `Short(..., arco=None, badge="QUIZ", legenda="nenhuma")`, `c.vinheta(...)` e `c.quiz(...)`. O `c.quiz` monta a cena e **todos os sons**, e avisa se a pausa ficou curta para o timer.
 4. `npm run validate`, `npm run qa:sheet`, `npm run render`, como em qualquer Short.
 

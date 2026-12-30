@@ -12,12 +12,19 @@ Provedor escolhido por TTS_PROVIDER no .env (ou --provider):
   elevenlabs  (pago, futuro)                → /v1/text-to-speech/{voice}/with-timestamps
   openai      (pago, futuro)                → gpt-4o-mini-tts com instructions + whisper-1 (timestamps por palavra)
 
-Variáveis (.env): TTS_PROVIDER, EDGE_TTS_VOICE, EDGE_TTS_RATE, EDGE_TTS_PITCH, KOKORO_VOICE,
-  WHISPER_MODEL, ELEVENLABS_API_KEY, ELEVENLABS_VOICE_ID, ELEVENLABS_MODEL,
-  OPENAI_API_KEY, OPENAI_TTS_VOICE, OPENAI_TTS_INSTRUCTIONS
+Variáveis (.env): TTS_PROVIDER, EDGE_TTS_VOICE (auto | brian | ava | <id>), EDGE_TTS_VOICES,
+  EDGE_TTS_RATE, EDGE_TTS_PITCH, KOKORO_VOICE, WHISPER_MODEL, ELEVENLABS_API_KEY,
+  ELEVENLABS_VOICE_ID, ELEVENLABS_MODEL, OPENAI_API_KEY, OPENAI_TTS_VOICE, OPENAI_TTS_INSTRUCTIONS
+
+Vozes oficiais (edge_tts): brian (en-US-BrianMultilingualNeural) e ava (en-US-AvaMultilingualNeural).
+Com EDGE_TTS_VOICE=auto (padrão), cada formato (longo, short, quiz) alterna 1 a 1 em
+scripts/vozes_estado.json; capítulos (-cNN) e Shorts derivados herdam a voz do vídeo longo.
 
 Uso:
   python3 scripts/audio_pipeline.py <slug> [--provider edge_tts] [--lead-in-ms 250]
+  python3 scripts/audio_pipeline.py <slug> [--voz brian|ava|auto|<id>] [--longo <slug>] [--formato longo|short|quiz]
+  python3 scripts/audio_pipeline.py <slug> --nao-registrar   # não grava no estado do rodízio
+  python3 scripts/audio_pipeline.py --status-vozes           # mostra última e próxima voz por formato
   Silêncio de propósito (timer de quiz): escreva [pausa 6] ou [pausa 1.2] no narration.txt, em segundos.
   python3 scripts/audio_pipeline.py <slug> --duracao 30   # ajusta a velocidade da fala para o vídeo fechar em ~30s
 --duracao: duração-alvo do VÍDEO em segundos (a fala fica ~0,5s mais curta, para o respiro final).
@@ -37,12 +44,23 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import unicodedata
 from dataclasses import dataclass
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TARGET_LUFS = -14.0
+
+VOZES_OFICIAIS: tuple[tuple[str, str], ...] = (
+    ("brian", "en-US-BrianMultilingualNeural"),
+    ("ava", "en-US-AvaMultilingualNeural"),
+)
+VOZ_POR_APELIDO: dict[str, str] = dict(VOZES_OFICIAIS)
+APELIDO_POR_VOZ: dict[str, str] = {v: k for k, v in VOZES_OFICIAIS}
+ESTADO_VOZES = ROOT / "scripts" / "vozes_estado.json"
+FORMATOS_VOZ = ("longo", "short", "quiz")
+CAPITULO_RE = re.compile(r"^(.+)-c\d{2,}$")
 
 
 # ----------------------------------------------------------------------------
@@ -218,9 +236,234 @@ def align_local(audio: Path, env: dict[str, str], script: str | None) -> list[Wo
 
 
 # ----------------------------------------------------------------------------
+# Vozes oficiais e alternância por formato
+# ----------------------------------------------------------------------------
+@dataclass
+class EscolhaVoz:
+    voice: str
+    formato: str
+    chave_grupo: str
+    motivo: str
+    explicita: bool
+    ja_registrada: bool
+
+
+def normalizar_voz(valor: str) -> str:
+    limpo = valor.strip()
+    return VOZ_POR_APELIDO.get(limpo.lower(), limpo)
+
+
+def nome_curto_voz(voice: str) -> str:
+    apelido = APELIDO_POR_VOZ.get(voice)
+    return apelido.capitalize() if apelido else voice
+
+
+def vozes_do_rodizio(env: dict[str, str]) -> list[str]:
+    bruto = env.get("EDGE_TTS_VOICES", "")
+    lista = [normalizar_voz(item) for item in bruto.split(",") if item.strip()]
+    return lista or [v for _, v in VOZES_OFICIAIS]
+
+
+def carregar_estado_vozes(path: Path = ESTADO_VOZES, vozes_padrao: list[str] | None = None) -> dict:
+    lista = list(vozes_padrao or [v for _, v in VOZES_OFICIAIS])
+    if not path.exists():
+        return {
+            "vozes": lista,
+            "ultimo": {f: {"voz": None, "slug": None} for f in FORMATOS_VOZ},
+            "episodios": {},
+        }
+    estado = json.loads(path.read_text(encoding="utf-8"))
+    estado.setdefault("vozes", lista)
+    ultimo = estado.setdefault("ultimo", {})
+    for fmt in FORMATOS_VOZ:
+        item = ultimo.get(fmt)
+        if not isinstance(item, dict):
+            ultimo[fmt] = {"voz": None, "slug": None}
+        else:
+            item.setdefault("voz", None)
+            item.setdefault("slug", None)
+    if not isinstance(estado.get("episodios"), dict):
+        estado["episodios"] = {}
+    return estado
+
+
+def salvar_estado_vozes(estado: dict, path: Path = ESTADO_VOZES) -> None:
+    estado["episodios"] = dict(sorted(estado.get("episodios", {}).items()))
+    path.write_text(json.dumps(estado, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def encontrar_longo_pai(slug: str, episodes_dir: Path | None = None) -> str | None:
+    eps = episodes_dir or (ROOT / "episodes")
+    if (eps / slug / "longo.json").exists():
+        return slug
+    longos = sorted((p.parent.name for p in eps.glob("*/longo.json")), key=len, reverse=True)
+    for parent in longos:
+        if slug.startswith(parent + "-"):
+            return parent
+    m = CAPITULO_RE.match(slug)
+    if m:
+        return m.group(1)
+    return None
+
+
+def classificar_episodio(
+    slug: str,
+    longo_explicito: str | None = None,
+    formato_explicito: str | None = None,
+    episodes_dir: Path | None = None,
+) -> tuple[str, str, str | None]:
+    eps = episodes_dir or (ROOT / "episodes")
+    if longo_explicito:
+        return ("longo", longo_explicito, longo_explicito)
+    if formato_explicito:
+        if formato_explicito == "longo":
+            pai = encontrar_longo_pai(slug, eps) or slug
+            return ("longo", pai, pai)
+        return (formato_explicito, slug, None)
+    if (eps / slug / "quiz.json").exists() or slug.startswith(("camada-quiz", "quiz-")) or slug == "exemplo-quiz":
+        return ("quiz", slug, None)
+    pai = encontrar_longo_pai(slug, eps)
+    if pai:
+        return ("longo", pai, pai)
+    return ("short", slug, None)
+
+
+def ler_voz_audio_meta(ep_dir: Path) -> str | None:
+    meta_path = ep_dir / "audio" / "audio_meta.json"
+    if not meta_path.exists():
+        return None
+    try:
+        dados = json.loads(meta_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    voz = dados.get("voice")
+    return normalizar_voz(voz) if isinstance(voz, str) and voz.strip() else None
+
+
+def proxima_voz(ultima: str | None, lista: list[str]) -> str:
+    if ultima:
+        ultima_norm = normalizar_voz(ultima)
+        if ultima_norm in lista:
+            return lista[(lista.index(ultima_norm) + 1) % len(lista)]
+    return lista[0]
+
+
+def resolver_voz_edge(
+    slug: str,
+    env: dict[str, str],
+    *,
+    voz_cli: str | None = None,
+    longo_cli: str | None = None,
+    formato_cli: str | None = None,
+    estado_path: Path = ESTADO_VOZES,
+    episodes_dir: Path | None = None,
+) -> EscolhaVoz:
+    eps = episodes_dir or (ROOT / "episodes")
+    lista = vozes_do_rodizio(env)
+    estado = carregar_estado_vozes(estado_path, lista)
+    formato, chave_grupo, longo_pai = classificar_episodio(slug, longo_cli, formato_cli, eps)
+
+    voz_env = env.get("EDGE_TTS_VOICE", "").strip()
+    if voz_cli is not None and voz_cli.strip():
+        if voz_cli.strip().lower() != "auto":
+            return EscolhaVoz(
+                voice=normalizar_voz(voz_cli),
+                formato=formato,
+                chave_grupo=chave_grupo,
+                motivo="manual --voz",
+                explicita=True,
+                ja_registrada=chave_grupo in estado["episodios"],
+            )
+    elif voz_env and voz_env.lower() != "auto":
+        return EscolhaVoz(
+            voice=normalizar_voz(voz_env),
+            formato=formato,
+            chave_grupo=chave_grupo,
+            motivo="EDGE_TTS_VOICE",
+            explicita=True,
+            ja_registrada=chave_grupo in estado["episodios"],
+        )
+
+    if chave_grupo in estado["episodios"]:
+        voz = normalizar_voz(estado["episodios"][chave_grupo])
+        motivo = f"herdada do longo '{longo_pai}'" if longo_pai and slug != longo_pai else "mantida de execução anterior"
+        return EscolhaVoz(
+            voice=voz,
+            formato=formato,
+            chave_grupo=chave_grupo,
+            motivo=motivo,
+            explicita=False,
+            ja_registrada=True,
+        )
+
+    voz_meta = ler_voz_audio_meta(eps / slug)
+    origem_meta = slug
+    if not voz_meta and longo_pai:
+        candidatos = [eps / f"{longo_pai}-c01"] + sorted(p for p in eps.glob(f"{longo_pai}-c*") if p.name != f"{longo_pai}-c01")
+        for cand in candidatos:
+            if cand.is_dir():
+                v = ler_voz_audio_meta(cand)
+                if v:
+                    voz_meta = v
+                    origem_meta = cand.name
+                    break
+    if voz_meta:
+        return EscolhaVoz(
+            voice=voz_meta,
+            formato=formato,
+            chave_grupo=chave_grupo,
+            motivo=f"herdada de audio_meta.json ({origem_meta})",
+            explicita=False,
+            ja_registrada=True,
+        )
+
+    ultima = (estado["ultimo"].get(formato) or {}).get("voz")
+    voz = proxima_voz(ultima, lista)
+    motivo = f"rodízio {formato} (longo '{longo_pai}')" if longo_pai else f"rodízio {formato}"
+    return EscolhaVoz(
+        voice=voz,
+        formato=formato,
+        chave_grupo=chave_grupo,
+        motivo=motivo,
+        explicita=False,
+        ja_registrada=False,
+    )
+
+
+def registrar_voz_edge(escolha: EscolhaVoz, env: dict[str, str], estado_path: Path = ESTADO_VOZES) -> None:
+    lista = vozes_do_rodizio(env)
+    estado = carregar_estado_vozes(estado_path, lista)
+    estado["vozes"] = lista
+    ja_existia = escolha.chave_grupo in estado["episodios"]
+    estado["episodios"][escolha.chave_grupo] = escolha.voice
+    ultimo_slug = (estado["ultimo"].get(escolha.formato) or {}).get("slug")
+    if escolha.voice in lista and (not ja_existia or (escolha.explicita and ultimo_slug == escolha.chave_grupo)):
+        estado["ultimo"][escolha.formato] = {"voz": escolha.voice, "slug": escolha.chave_grupo}
+    salvar_estado_vozes(estado, estado_path)
+
+
+def mostrar_status_vozes(env: dict[str, str], estado_path: Path = ESTADO_VOZES) -> int:
+    lista = vozes_do_rodizio(env)
+    estado = carregar_estado_vozes(estado_path, lista)
+    log("Vozes oficiais do rodízio:")
+    for v in lista:
+        log(f"  · {nome_curto_voz(v)} ({v})")
+    log("Estado por formato:")
+    for fmt in FORMATOS_VOZ:
+        info = estado["ultimo"].get(fmt) or {}
+        ult_voz = info.get("voz")
+        ult_slug = info.get("slug")
+        prox = proxima_voz(ult_voz, lista)
+        ult_txt = f"{nome_curto_voz(ult_voz)} ({ult_slug})" if ult_voz else "nenhuma ainda"
+        log(f"  · {fmt:5s}: última = {ult_txt} | próxima = {nome_curto_voz(prox)}")
+    log(f"Episódios/longos registrados: {len(estado['episodios'])}")
+    return 0
+
+
+# ----------------------------------------------------------------------------
 # Provedores
 # ----------------------------------------------------------------------------
-def tts_edge(text: str, raw: Path, env: dict[str, str]) -> list[Word]:
+def tts_edge(text: str, raw: Path, env: dict[str, str], voice: str | None = None) -> list[Word]:
     import edge_tts  # pip install edge-tts
     import edge_tts.communicate as ec
     import ssl
@@ -229,7 +472,11 @@ def tts_edge(text: str, raw: Path, env: dict[str, str]) -> list[Word]:
     if os.environ.get("SSL_CERT_FILE"):
         ec.SSL_CTX = ssl.create_default_context(cafile=os.environ["SSL_CERT_FILE"])
 
-    voice = env.get("EDGE_TTS_VOICE", "pt-BR-AntonioNeural")
+    escolhida = voice if voice is not None else env.get("EDGE_TTS_VOICE", "")
+    escolhida = escolhida.strip()
+    if not escolhida or escolhida.lower() == "auto":
+        escolhida = VOZES_OFICIAIS[0][1]
+    voice = normalizar_voz(escolhida)
     rate = env.get("EDGE_TTS_RATE", "+10%")
     pitch = env.get("EDGE_TTS_PITCH", "+0Hz")
     log(f"  · edge-tts voz={voice} rate={rate} pitch={pitch}")
@@ -246,7 +493,24 @@ def tts_edge(text: str, raw: Path, env: dict[str, str]) -> list[Word]:
                     words.append(Word(ch["text"], int(start), int(start + ch["duration"] / 10_000)))
         return words
 
-    words = asyncio.run(go())
+    last_err: Exception | None = None
+    words: list[Word] = []
+    for tentativa in range(1, 4):
+        try:
+            words = asyncio.run(go())
+            if raw.exists() and raw.stat().st_size > 1000 and len(words) > 0:
+                break
+            raise RuntimeError("áudio vazio ou sem eventos WordBoundary")
+        except Exception as e:
+            last_err = e
+            raw.unlink(missing_ok=True)
+            if tentativa < 3:
+                espera = 2 * tentativa
+                log(f"  ⚠ edge-tts falhou (tentativa {tentativa}/3): {e}; tentando novamente em {espera}s…")
+                time.sleep(espera)
+    else:
+        raise RuntimeError(f"edge-tts falhou após 3 tentativas ({voice}): {last_err}")
+
     # O WordBoundary pode juntar "Em 1906" num token só: mantém, a legenda mostra junto.
     # Reaplica a pontuação do roteiro (o evento vem sem vírgulas/pontos).
     return attach_punctuation(words, text)
@@ -369,7 +633,14 @@ def _pct(rate: str) -> float:
     return float(m.group(1)) if m else 0.0
 
 
-def fit_edge_rate(text: str, raw: Path, env: dict[str, str], words: list[Word], target_ms: float) -> list[Word]:
+def fit_edge_rate(
+    text: str,
+    raw: Path,
+    env: dict[str, str],
+    words: list[Word],
+    target_ms: float,
+    voice: str | None = None,
+) -> list[Word]:
     """Regera a voz do Edge na velocidade que faz a fala durar ~target_ms (tolerância 0,4s)."""
     rate = _pct(env.get("EDGE_TTS_RATE", "+10%"))
     for _ in range(4):
@@ -382,7 +653,7 @@ def fit_edge_rate(text: str, raw: Path, env: dict[str, str], words: list[Word], 
             break
         rate = new
         log(f"  · fala com {dur / 1000:.2f}s, alvo {target_ms / 1000:.2f}s → velocidade {rate:+.0f}%")
-        words = tts_edge(text, raw, {**env, "EDGE_TTS_RATE": f"{rate:+.0f}%"})
+        words = tts_edge(text, raw, {**env, "EDGE_TTS_RATE": f"{rate:+.0f}%"}, voice=voice)
     dur = duration_ms(raw)
     if abs(dur - target_ms) > 1500:
         n = len(text.split())
@@ -406,14 +677,24 @@ def fit_atempo(raw: Path, words: list[Word], target_ms: float, td: Path) -> list
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("slug")
+    ap.add_argument("slug", nargs="?")
     ap.add_argument("--provider", choices=sorted(PROVIDERS))
     ap.add_argument("--lead-in-ms", type=int, default=0, help="silêncio no início (desloca as legendas)")
     ap.add_argument("--duracao", type=float, help="duração-alvo do vídeo em segundos (ajusta a velocidade da fala)")
     ap.add_argument("--refinar-ilhas", action="store_true", help="ajusta início de palavras após pausa usando ilhas de fala (RMS 10ms)")
+    ap.add_argument("--voz", help="força a voz no edge_tts: brian | ava | auto | <id completo>")
+    ap.add_argument("--longo", help="vincula este Short derivado ao vídeo longo <slug> (herda a mesma voz)")
+    ap.add_argument("--formato", choices=FORMATOS_VOZ, help="força o formato usado no rodízio de vozes")
+    ap.add_argument("--nao-registrar", action="store_true", help="não grava a escolha em scripts/vozes_estado.json")
+    ap.add_argument("--status-vozes", action="store_true", help="mostra última e próxima voz de cada formato e sai")
     args = ap.parse_args()
 
     env = load_env()
+    if args.status_vozes:
+        return mostrar_status_vozes(env)
+    if not args.slug:
+        ap.error("informe <slug> ou use --status-vozes")
+
     provider = args.provider or env.get("TTS_PROVIDER", "edge_tts")
     if provider not in PROVIDERS:
         sys.exit(f"TTS_PROVIDER inválido: {provider}. Opções: {', '.join(sorted(PROVIDERS))}")
@@ -427,13 +708,25 @@ def main() -> int:
     audio_dir.mkdir(parents=True, exist_ok=True)
 
     log(f"Narração '{args.slug}' via {provider} ({len(text.split())} palavras)")
+    escolha_voz: EscolhaVoz | None = None
+    if provider == "edge_tts":
+        escolha_voz = resolver_voz_edge(
+            args.slug,
+            env,
+            voz_cli=args.voz,
+            longo_cli=args.longo,
+            formato_cli=args.formato,
+        )
+        log(f"  · voz oficial: {nome_curto_voz(escolha_voz.voice)} ({escolha_voz.voice}) [{escolha_voz.motivo}]")
+
     with tempfile.TemporaryDirectory() as td:
         raw = Path(td) / "raw.mp3"
         target = (args.duracao * 1000 - 500 - args.lead_in_ms - sum(ms for _, ms in pausas)) if args.duracao else None
         if provider == "edge_tts":
-            words = tts_edge(text, raw, env)
+            assert escolha_voz is not None
+            words = tts_edge(text, raw, env, voice=escolha_voz.voice)
             if target:
-                words = fit_edge_rate(text, raw, env, words, target)
+                words = fit_edge_rate(text, raw, env, words, target, voice=escolha_voz.voice)
         elif provider == "local_file":
             words = tts_local_file(text, raw, env, audio_dir)
         elif provider == "kokoro":
@@ -476,8 +769,22 @@ def main() -> int:
 
     dur = duration_ms(out_mp3)
     lufs = measure_lufs(out_mp3)
-    meta = {"provider": provider, "durationMs": dur, "lufs": lufs, "words": len(caps), "wordsPerSecond": round(len(caps) / (dur / 1000), 2)}
+    meta: dict = {
+        "provider": provider,
+        "durationMs": dur,
+        "lufs": lufs,
+        "words": len(caps),
+        "wordsPerSecond": round(len(caps) / (dur / 1000), 2),
+    }
+    if escolha_voz is not None:
+        meta["voice"] = escolha_voz.voice
+        if escolha_voz.voice in APELIDO_POR_VOZ:
+            meta["voiceAlias"] = APELIDO_POR_VOZ[escolha_voz.voice]
+        meta["formato"] = escolha_voz.formato
+        meta["voiceGroup"] = escolha_voz.chave_grupo
     (audio_dir / "audio_meta.json").write_text(json.dumps(meta, indent=1) + "\n")
+    if escolha_voz is not None and not args.nao_registrar and args.slug != "smoke-test":
+        registrar_voz_edge(escolha_voz, env)
     log(f"✔ {out_mp3.relative_to(ROOT)}  {dur / 1000:.2f}s  {lufs} LUFS  {len(caps)} palavras ({meta['wordsPerSecond']}/s)")
     log(f"✔ {(audio_dir / 'captions.json').relative_to(ROOT)}")
     return 0

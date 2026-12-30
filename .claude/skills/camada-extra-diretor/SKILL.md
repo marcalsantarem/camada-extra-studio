@@ -20,7 +20,7 @@ As referências fixam o **estilo** (luz, texto, ritmo, acabamento), não a monta
 
 1. **Pré-requisitos** (skill `camada-extra-roteiro`): `roteiro.md`, `narration.txt`, `broll_queries.json`, `fatos.json` conferido.
 2. **Imagens antes de tudo:** `python3 scripts/fetch_broll.py <slug> --from-file` e o revisor frio de imagens (`camada-extra-qa/revisores-frios.md` §1). Abra `broll/candidatas.jpg`. Prefira **altura ≥ 1.400 px** e assunto que aguente o corte vertical (rosto, torre, estátua, objeto). Foto larga demais: `layout="card"`. Item `faltando`: siga o `planoB`, nunca um substituto genérico.
-3. **Narração:** `python3 scripts/audio_pipeline.py <slug> --duracao 40`. Fim do vídeo = fim da fala + 600–900 ms.
+3. **Narração:** `python3 scripts/audio_pipeline.py <slug> --duracao 40` (alterna sozinha entre `brian` e `ava` na fila de `short`; Shorts derivados herdam a voz do longo — se o slug não tiver o prefixo do longo, passe `--longo <slug>`; `--voz brian|ava` força uma voz). Fim do vídeo = fim da fala + 600–900 ms.
 4. **Lista de planos** antes do código: `tempo · tipo · o que se vê · texto na tela · som`, uma linha por cena. Confira nela o gancho, a mistura de imagens e o final.
 5. **Montagem:** escreva `episodes/<slug>/build.py` com o kit (o cabeçalho de `scripts/doc_kit.py` traz um modelo) e rode. `c.t("palavra")` dá o tempo da palavra falada; cada cena recebe só o instante em que termina.
 6. **Validação e portão determinístico:** `npx tsx scripts/validate_documental.ts <slug>` + `npx tsx scripts/qa_contact_sheet.ts <slug> --diff-texto --scale 0.75` + `python3 scripts/qa_autorrejeitar.py <slug>`. Zero bloqueantes antes de chamar revisor frio.

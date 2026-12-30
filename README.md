@@ -82,6 +82,8 @@ docs/               estilo-documental.md (visual do canal), style-guide-camada-e
 
 `TTS_PROVIDER` no `.env.local`: `edge_tts` (padrão, grátis), `local_file` (sua gravação em `audio/narration_manual.mp3` + WhisperX), `kokoro` (offline, Apache-2.0), `elevenlabs` e `openai` (pagos, prontos para quando monetizar).
 
+Vozes oficiais gratuitas (`edge_tts`): **Brian** (`brian` = `en-US-BrianMultilingualNeural`) e **Ava** (`ava` = `en-US-AvaMultilingualNeural`). Com `EDGE_TTS_VOICE=auto` (padrão), cada formato (`longo`, `short`, `quiz`) alterna 1 a 1 automaticamente via `scripts/vozes_estado.json`; todos os capítulos (`-cNN`) e Shorts derivados (`previa`/`vd-longo`) herdam a voz do vídeo longo. Use `--voz brian|ava`, `--longo <slug>` (quando o derivado não tiver o prefixo do longo) ou `--status-vozes` para conferir o próximo da fila.
+
 ## Episódio de teste
 
 `episodes/smoke-test/` é um teste de 8s que exercita todos os componentes. É do estilo antigo: serve de teste de regressão, não de modelo.
