@@ -9,7 +9,7 @@ import { z } from "zod";
 import { colors, fonts } from "../theme/tokens";
 
 export const QuizCapaProps = z.object({
-  numero: z.number().int().min(1).default(1),
+  numero: z.number().int().min(1).nullable().optional(),
   frase: z.string().default("Você consegue acertar todas?"),
   estilo: z.enum(["logo", "pilha", "placas"]).default("logo"),
 });
@@ -62,11 +62,11 @@ const Assinatura: React.FC<{ frase: string; topo: number }> = ({ frase, topo }) 
 );
 
 /** CAMADA + QUIZ #n na mesma largura, com as cores do logo (branco + vermelho) */
-const Nome: React.FC<{ topo: number; numero: number }> = ({ topo, numero }) => (
+const Nome: React.FC<{ topo: number; numero?: number | null }> = ({ topo, numero }) => (
   <div style={{ position: "absolute", left: 80, top: topo, width: 920 }}>
     <div style={{ ...forte, fontSize: 243, letterSpacing: -7, color: colors.surface, marginLeft: -10 }}>CAMADA</div>
-    <div style={{ ...forte, fontSize: 316, letterSpacing: -6, color: colors.primary, marginLeft: -13, marginTop: 14 }}>QUIZ</div>
-    <Numero n={numero} tam={numero > 9 ? 106 : 146} style={{ right: 0, top: numero > 9 ? 262 : 252 }} />
+    <div style={{ ...forte, fontSize: numero == null ? 360 : 316, letterSpacing: -6, color: colors.primary, marginLeft: numero == null ? 0 : -13, marginTop: 14, textAlign: numero == null ? "center" : undefined }}>QUIZ</div>
+    {numero != null && <Numero n={numero} tam={numero > 9 ? 106 : 146} style={{ right: 0, top: numero > 9 ? 262 : 252 }} />}
   </div>
 );
 
@@ -134,7 +134,7 @@ const Placas: React.FC<Props> = ({ numero, frase }) => {
       {escrito("QUIZ", 306, colors.ink, 385, 1185, -8)}
       {escrito(frase.slice(0, meio), 74, colors.ink, 400, 1600, -1)}
       {escrito(frase.slice(meio + 1), 74, "#D92F2F", 400, 1690, -1)}
-      <Numero n={numero} tam={numero > 9 ? 130 : 170} style={{ left: 60, top: 1500 }} />
+      {numero != null && <Numero n={numero} tam={numero > 9 ? 130 : 170} style={{ left: 60, top: 1500 }} />}
       <Grao />
     </AbsoluteFill>
   );

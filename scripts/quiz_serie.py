@@ -5,7 +5,7 @@
   EDGE_TTS_RATE=+18% python3 scripts/audio_pipeline.py <slug>
   python3 scripts/quiz_serie.py <slug>             monta o storyboard.json
 
-quiz.json: numero, tema ("o espaço"), abre (opcional: tema mais curto na vinheta), titulo, comentario, placar (4 títulos, de "0–1" a "4") e perguntas, cada uma com:
+quiz.json: numero (opcional; se omitido, não mostra #n), tema ("o espaço"), abre (opcional: tema mais curto na vinheta), titulo, comentario, placar (4 títulos, de "0–1" a "4") e perguntas, cada uma com:
   pergunta (na tela), fala (opcional, se for lida diferente), nivel, destaque[], explica (falado), nota (na tela), foto (nome no broll), foco [x, y]
   múltipla escolha: opcoes[4] e certa (0 = A); figura = imagem mostrada na pergunta; figuras[4] = as opções viram imagens numa grade · verdadeiro ou falso: verdade (true/false)
   quem sou eu?: pistas[3] (da mais difícil à mais fácil) e resposta; não tem pergunta, fala nem destaque
@@ -53,10 +53,14 @@ def texto(slug: str, q: dict) -> None:
     ep = ROOT / "episodes" / slug
     (ep / "narration.txt").write_text("\n".join(f"{x} [pausa {round(s, 2)}]" if s else x for _, x, s in trechos(q)) + "\n")
     (ep / "comentario.txt").write_text(q["comentario"] + "\n")
-    (ep / "thumbnail.json").write_text(json.dumps(dict(
-        slug=slug, serie="quiz", numero=q["numero"], frase="Você consegue acertar todas?", subject="Quiz", videoTitle=q["titulo"],
+    thumb = dict(
+        slug=slug, serie="quiz",
+        **({"numero": q["numero"]} if q.get("numero") is not None else {}),
+        frase=q.get("frase", "Você consegue acertar todas?"), subject="Quiz", videoTitle=q["titulo"],
         promise="Quatro perguntas com timer, e a resposta com imagem real.", chosen="logo",
-        variants=[dict(id="logo", estilo="logo", note="gatilho: desafio; arquétipo: capa de série (o logo se abre e guarda a pergunta)")]), ensure_ascii=False, indent=2) + "\n")
+        variants=[dict(id="logo", estilo="logo", note="gatilho: desafio; arquétipo: capa de série (o logo se abre e guarda a pergunta)")],
+    )
+    (ep / "thumbnail.json").write_text(json.dumps(thumb, ensure_ascii=False, indent=2) + "\n")
     print(f"✔ textos de {slug}")
 
 
@@ -74,7 +78,8 @@ def monta(slug: str, q: dict) -> None:
     if n != conta: raise SystemExit(f"{slug}: narração com {conta} palavras, quiz.json com {n}")
 
     ps, total, cortes, trilha = q["perguntas"], len(q["perguntas"]), [], [(0, "bgm_quirky", .2)]
-    c.motion("vinheta", em["p0"] - 130, P("FundoQuiz"), P("QuizAbertura", chamada="CAMADA", sub=f"#{q['numero']}: {q.get('abre', q['tema'])}"))
+    sub = f"#{q['numero']}: {q.get('abre', q['tema'])}" if q.get("numero") is not None else q.get("abre", q["tema"])
+    c.motion("vinheta", em["p0"] - 130, P("FundoQuiz"), P("QuizAbertura", chamada="CAMADA", sub=sub))
     c.efeito("quiz_vinheta", 0, .5)
     for i, p in enumerate(ps):
         r, comum = em[f"p{i}r"], dict(suspense=SUSP, destaque=p.get("destaque", []), nivel=p["nivel"], atual=i + 1, total=total)

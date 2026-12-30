@@ -1,0 +1,1174 @@
+{
+ "slug": "quiz-reveillon-mundo",
+ "title": "CAMADA QUIZ: tradições de Réveillon pelo mundo",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 81758,
+ "audio": {
+  "narration": "episodes/quiz-reveillon-mundo/audio/narration.mp3",
+  "captions": "episodes/quiz-reveillon-mundo/audio/captions.json",
+  "ambience": "episodes/quiz-reveillon-mundo/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 9155,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 14155,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 16255,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 24015,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 28015,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 30115,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 43655,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 48655,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 50755,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 64531,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 68531,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 70631,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 2400,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "Tradições de Réveillon"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 2400,
+   "endMs": 16805,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       6755,
+       11755
+      ],
+      "acertoMs": 12955
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Na Espanha, o que se come nas 12 badaladas da meia-noite?",
+      "destaque": [
+       "Espanha",
+       "12"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 6755,
+        "pose": "parado"
+       },
+       {
+        "atMs": 8755,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 12955,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 5855
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Azeitonas"
+       },
+       {
+        "texto": "Uvas"
+       },
+       {
+        "texto": "Amêndoas"
+       },
+       {
+        "texto": "Lentilhas"
+       }
+      ],
+      "certa": 1,
+      "em": [
+       3245,
+       4173,
+       4837,
+       5680
+      ],
+      "suspenseMs": 11755,
+      "revelaMs": 12955,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 12955
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 16805,
+   "endMs": 20248,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "B",
+      "texto": "Uvas",
+      "nota": "São 12 uvas, uma por badalada: sorte para cada mês do ano.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/quiz-reveillon-mundo/broll/uvas_1.jpg",
+       "credit": {
+        "author": "Χρήστης:Andrikkos",
+        "title": "Grapes bunch green.png",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Grapes_bunch_green.png"
+       },
+       "x": 0.5,
+       "y": 0.05,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 20248,
+   "endMs": 30565,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       3767,
+       7767
+      ],
+      "acertoMs": 8967
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O Japão é o primeiro país do mundo a virar o ano",
+      "destaque": [
+       "Japão",
+       "primeiro"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1256
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 3767,
+        "pose": "parado"
+       },
+       {
+        "atMs": 4767,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 8967,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 2867
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 7767,
+      "revelaMs": 8967,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 8967
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 30565,
+   "endMs": 34267,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Quem vira primeiro é Kiribati, no fuso mais adiantado (UTC+14).",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/quiz-reveillon-mundo/broll/kiribati_1.jpg",
+       "credit": {
+        "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+        "title": "ISS009-E-6173 - View of Kiribati.jpg",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:ISS009-E-6173_-_View_of_Kiribati.jpg"
+       },
+       "x": 0.5,
+       "y": 0.45,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 34267,
+   "endMs": 51305,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       9388,
+       14388
+      ],
+      "acertoMs": 15588
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Em que ano a bola de Nova York caiu pela primeira vez?",
+      "destaque": [
+       "ano",
+       "bola"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 9388,
+        "pose": "parado"
+       },
+       {
+        "atMs": 11388,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 15588,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 8488
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "1875"
+       },
+       {
+        "texto": "1899"
+       },
+       {
+        "texto": "1907"
+       },
+       {
+        "texto": "1929"
+       }
+      ],
+      "certa": 2,
+      "em": [
+       3007,
+       4793,
+       6378,
+       7740
+      ],
+      "suspenseMs": 14388,
+      "revelaMs": 15588,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 15588
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 51305,
+   "endMs": 58551,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "C",
+      "texto": "1907",
+      "nota": "Caiu em 31 de dezembro de 1907, na virada para 1908.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/quiz-reveillon-mundo/broll/times_square_5.jpg",
+       "credit": {
+        "author": "User697755",
+        "title": "Constellation Ball at Times Square, 2026.jpg",
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Constellation_Ball_at_Times_Square,_2026.jpg"
+       },
+       "x": 0.54,
+       "y": 0.56,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 58551,
+   "endMs": 71081,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5980,
+       9980
+      ],
+      "acertoMs": 11180
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "No Japão, os templos batem o sino 108 vezes na virada",
+      "destaque": [
+       "108"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2495
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5980,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6980,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11180,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 5080
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9980,
+      "revelaMs": 11180,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11180
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 71081,
+   "endMs": 74751,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "É o Joya no Kane: 108 badaladas pelos desejos humanos.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/quiz-reveillon-mundo/broll/sino_japao_2.jpg",
+       "credit": {
+        "author": "小石川人晃",
+        "title": "Gannyu-ji Temple (Oarai Town, Ibaraki Prefecture) 05.jpg",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Gannyu-ji_Temple_(Oarai_Town,_Ibaraki_Prefecture)_05.jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 74751,
+   "endMs": 77946,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Dormiu antes"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Brinde tímido"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Alma da festa"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Rei da virada!"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 77946,
+   "endMs": 81758,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1428,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 79224,
+   "endMs": 81758,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5645,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6573,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 7237,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 8080,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 9155,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 10155,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11155,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 12155,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 13155,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 14155,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 14155,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 15355,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 24015,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 25015,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 26015,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 27015,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 28015,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 28015,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 29215,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 37274,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 39060,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 40645,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 42007,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 43655,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 44655,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 45655,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 46655,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 47655,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 48655,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 48655,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 49855,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 64531,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 65531,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 66531,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 67531,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 68531,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 68531,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 69731,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 75451,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 75801,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 76151,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 76501,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 16635,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 30395,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 51135,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 70911,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 77776,
+   "volume": 0.18
+  }
+ ]
+}

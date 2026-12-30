@@ -1,0 +1,1172 @@
+{
+ "slug": "quiz-reveillon-historia",
+ "title": "CAMADA QUIZ: a história secreta do Réveillon",
+ "formato": "documental",
+ "format": "vertical",
+ "badge": "QUIZ",
+ "durationMs": 74087,
+ "audio": {
+  "narration": "episodes/quiz-reveillon-historia/audio/narration.mp3",
+  "captions": "episodes/quiz-reveillon-historia/audio/captions.json",
+  "ambience": "episodes/quiz-reveillon-historia/audio/ambiente.wav"
+ },
+ "bgm": {
+  "id": "bgm_quirky",
+  "volume": 0.13
+ },
+ "bgmParts": [
+  {
+   "startMs": 0,
+   "id": "bgm_quirky",
+   "volume": 0.2,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 7565,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 12565,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 14665,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 8,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 23093,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 27093,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 29193,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 22,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 39934,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 44934,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 47034,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 36,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 55928,
+   "id": "bgm_mystery",
+   "volume": 1,
+   "fromSec": 0,
+   "fadeMs": 400
+  },
+  {
+   "startMs": 59928,
+   "id": "silencio",
+   "volume": 0.14,
+   "fromSec": 0,
+   "fadeMs": 600
+  },
+  {
+   "startMs": 62028,
+   "id": "bgm_quirky",
+   "volume": 0.22,
+   "fromSec": 50,
+   "fadeMs": 400
+  }
+ ],
+ "burnedCaptions": false,
+ "emphasis": [],
+ "scenes": [
+  {
+   "id": "vinheta",
+   "sceneType": "motion",
+   "startMs": 0,
+   "endMs": 2231,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizAbertura",
+     "props": {
+      "chamada": "CAMADA",
+      "sub": "História do Réveillon"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "sceneType": "motion",
+   "startMs": 2231,
+   "endMs": 15215,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5334,
+       10334
+      ],
+      "acertoMs": 11534
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 1,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "De que idioma veio a palavra Réveillon?",
+      "destaque": [
+       "Réveillon"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5334,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7334,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11534,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4434
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Latim"
+       },
+       {
+        "texto": "Italiano"
+       },
+       {
+        "texto": "Grego"
+       },
+       {
+        "texto": "Francês"
+       }
+      ],
+      "certa": 3,
+      "em": [
+       2164,
+       2858,
+       3691,
+       4354
+      ],
+      "suspenseMs": 10334,
+      "revelaMs": 11534,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11534
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r1",
+   "sceneType": "motion",
+   "startMs": 15215,
+   "endMs": 18563,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "D",
+      "texto": "Francês",
+      "nota": "Vem do francês réveil (acordar): festas que varavam a noite.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/quiz-reveillon-historia/broll/paris_2.jpg",
+       "credit": {
+        "author": "Yann Caradec from Paris, France",
+        "title": "Feu d'artifice du 14 juillet 2017 depuis le champ de Mars à Paris, devant la Tour Eiffel, Bastille day 2017 (35757076652).jpg",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Feu_d%27artifice_du_14_juillet_2017_depuis_le_champ_de_Mars_%C3%A0_Paris,_devant_la_Tour_Eiffel,_Bastille_day_2017_(35757076652).jpg"
+       },
+       "x": 0.5,
+       "y": 0.52,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q2",
+   "sceneType": "motion",
+   "startMs": 18563,
+   "endMs": 29643,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       4530,
+       8530
+      ],
+      "acertoMs": 9730
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 2,
+      "total": 4,
+      "nivel": "FÁCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "O ano sempre começou em 1º de janeiro desde Roma antiga",
+      "destaque": [
+       "sempre",
+       "janeiro"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 1288
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 4530,
+        "pose": "parado"
+       },
+       {
+        "atMs": 5530,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 9730,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 3630
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": false,
+      "suspenseMs": 8530,
+      "revelaMs": 9730,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 9730
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r2",
+   "sceneType": "motion",
+   "startMs": 29643,
+   "endMs": 34489,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "×",
+      "texto": "Falso",
+      "nota": "Em Roma antiga o ano começava em março. Dezembro vem de dez.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/quiz-reveillon-historia/broll/roma_2.jpg",
+       "credit": {
+        "author": "Amphipolis",
+        "title": "Fasti Antiates Maiores (14786905184).jpg",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Fasti_Antiates_Maiores_(14786905184).jpg"
+       },
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q3",
+   "sceneType": "motion",
+   "startMs": 34489,
+   "endMs": 47584,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5445,
+       10445
+      ],
+      "acertoMs": 11645
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 3,
+      "total": 4,
+      "nivel": "MÉDIO"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "Qual deus romano deu nome ao mês de janeiro?",
+      "destaque": [
+       "janeiro"
+      ],
+      "altura": 180
+     },
+     "x": 0.48,
+     "y": 0.22109375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 200,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5445,
+        "pose": "parado"
+       },
+       {
+        "atMs": 7445,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 11645,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.4125,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 5,
+      "iniMs": 900,
+      "formato": "hexagono",
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.39296875,
+     "scale": 1,
+     "fromMs": 4545
+    },
+    {
+     "piece": "QuizOpcoes",
+     "props": {
+      "opcoes": [
+       {
+        "texto": "Jano"
+       },
+       {
+        "texto": "Júpiter"
+       },
+       {
+        "texto": "Marte"
+       },
+       {
+        "texto": "Saturno"
+       }
+      ],
+      "certa": 0,
+      "em": [
+       2477,
+       3119,
+       3846,
+       4519
+      ],
+      "suspenseMs": 10445,
+      "revelaMs": 11645,
+      "formato": "lista"
+     },
+     "x": 0.48,
+     "y": 0.65546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 11645
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r3",
+   "sceneType": "motion",
+   "startMs": 47584,
+   "endMs": 50636,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "A",
+      "texto": "Jano",
+      "nota": "Jano tinha dois rostos: um para o passado, outro para o futuro.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/quiz-reveillon-historia/broll/jano_1.jpg",
+       "credit": {
+        "author": "Fubar Obfusco at en.wikipedia",
+        "title": "Janus-Vatican.jpg",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Janus-Vatican.jpg"
+       },
+       "x": 0.5,
+       "y": 0.35,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "q4",
+   "sceneType": "motion",
+   "startMs": 50636,
+   "endMs": 62478,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "tensao": [
+       5292,
+       9292
+      ],
+      "acertoMs": 10492
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTopo",
+     "props": {
+      "atual": 4,
+      "total": 4,
+      "nivel": "DIFÍCIL"
+     },
+     "x": 0.48,
+     "y": 0.1171875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPergunta",
+     "props": {
+      "texto": "A Corrida de São Silvestre já foi disputada à noite",
+      "destaque": [
+       "noite"
+      ],
+      "altura": 230
+     },
+     "x": 0.48,
+     "y": 0.240625,
+     "scale": 1,
+     "fromMs": 2548
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "variant": "padrao",
+      "altura": 220,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 5292,
+        "pose": "parado"
+       },
+       {
+        "atMs": 6292,
+        "pose": "em_panico"
+       },
+       {
+        "atMs": 10492,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.25,
+     "y": 0.49375,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTimer",
+     "props": {
+      "segundos": 4,
+      "iniMs": 900,
+      "tamanho": 200
+     },
+     "x": 0.68,
+     "y": 0.459375,
+     "scale": 1,
+     "fromMs": 4392
+    },
+    {
+     "piece": "QuizVF",
+     "props": {
+      "verdade": true,
+      "suspenseMs": 9292,
+      "revelaMs": 10492,
+      "rotulos": [
+       "VERDADEIRO",
+       "FALSO"
+      ]
+     },
+     "x": 0.48,
+     "y": 0.70546875,
+     "scale": 1
+    },
+    {
+     "piece": "QuizConfete",
+     "props": {},
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1,
+     "fromMs": 10492
+    }
+   ],
+   "enter": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "r4",
+   "sceneType": "motion",
+   "startMs": 62478,
+   "endMs": 67081,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {
+      "ambar": true
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizResposta",
+     "props": {
+      "letra": "✓",
+      "texto": "Verdadeiro",
+      "nota": "Até 1988, a largada era às 23h30 e a chegada perto da meia-noite.",
+      "notaMs": 300,
+      "foto": {
+       "$": "foto",
+       "src": "episodes/quiz-reveillon-historia/broll/sao_silvestre_2.jpg",
+       "credit": {
+        "author": "Mark Hillary from São Paulo, Brazil",
+        "title": "Corrida São Silvestre 2012.jpg",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Corrida_S%C3%A3o_Silvestre_2012.jpg"
+       },
+       "x": 0.5,
+       "y": 0.42,
+       "zoom": 1
+      }
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  },
+  {
+   "id": "placar",
+   "sceneType": "motion",
+   "startMs": 67081,
+   "endMs": 70276,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizPlacar",
+     "props": {
+      "total": 4,
+      "em": [
+       700,
+       1050,
+       1400,
+       1750
+      ],
+      "faixas": [
+       {
+        "de": 0,
+        "ate": 1,
+        "titulo": "Ficou no passado"
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "titulo": "Na contagem"
+       },
+       {
+        "de": 3,
+        "ate": 3,
+        "titulo": "Virou bem"
+       },
+       {
+        "de": 4,
+        "ate": 4,
+        "titulo": "Mestre da virada"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.47,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "cobre:diagonal"
+   }
+  },
+  {
+   "id": "comenta",
+   "sceneType": "motion",
+   "startMs": 70276,
+   "endMs": 74087,
+   "background": "escuro",
+   "layers": [
+    {
+     "piece": "FundoQuiz",
+     "props": {},
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1
+    },
+    {
+     "piece": "QuizChamada",
+     "props": {
+      "texto": "COMENTA QUANTAS!",
+      "letras": "01234",
+      "passoMs": 300
+     },
+     "x": 0.48,
+     "y": 0.335,
+     "scale": 1
+    },
+    {
+     "piece": "QuizTorcida",
+     "props": {
+      "altura": 440,
+      "poses": [
+       {
+        "atMs": 0,
+        "pose": "apontando"
+       },
+       {
+        "atMs": 1427,
+        "pose": "pulando"
+       }
+      ]
+     },
+     "x": 0.48,
+     "y": 0.62,
+     "scale": 1
+    }
+   ],
+   "enter": {
+    "type": "chicote"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "startMs": 71553,
+   "endMs": 74087,
+   "text": "Segue para mais quiz!",
+   "position": "top",
+   "size": 50
+  }
+ ],
+ "sounds": [],
+ "sfx": [
+  {
+   "file": "quiz_vinheta",
+   "atMs": 0,
+   "volume": 0.5
+  },
+  {
+   "file": "pop_in",
+   "atMs": 4395,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5089,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 5922,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 6585,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 7565,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 8565,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 9565,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 10565,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 11565,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 12565,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 12565,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 13765,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 23093,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 24093,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 25093,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 26093,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 27093,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 27093,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 28293,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 36966,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 37608,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 38335,
+   "volume": 0.22
+  },
+  {
+   "file": "pop_in",
+   "atMs": 39008,
+   "volume": 0.22
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 39934,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_taque",
+   "atMs": 40934,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 41934,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 42934,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 43934,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 44934,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 44934,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 46134,
+   "volume": 0.6
+  },
+  {
+   "file": "quiz_tique",
+   "atMs": 55928,
+   "volume": 0.85
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 56928,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 57928,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tique_final",
+   "atMs": 58928,
+   "volume": 1
+  },
+  {
+   "file": "quiz_tempo",
+   "atMs": 59928,
+   "volume": 0.5
+  },
+  {
+   "file": "quiz_suspense",
+   "atMs": 59928,
+   "volume": 0.8
+  },
+  {
+   "file": "quiz_certo",
+   "atMs": 61128,
+   "volume": 0.6
+  },
+  {
+   "file": "pop_in",
+   "atMs": 67781,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 68131,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 68481,
+   "volume": 0.25
+  },
+  {
+   "file": "pop_in",
+   "atMs": 68831,
+   "volume": 0.25
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 15045,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 29473,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 47414,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 62308,
+   "volume": 0.18
+  },
+  {
+   "file": "whoosh_fast",
+   "atMs": 70106,
+   "volume": 0.18
+  }
+ ]
+}
